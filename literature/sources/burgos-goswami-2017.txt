@@ -1,0 +1,4587 @@
+
+=== PDF page 1 ===
+arXiv:1712.10150v2  [math.AG]  6 Apr 2018
+HIGHER ARITHMETIC INTERSECTION THEOR Y
+JOS´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Abstract. We give a new deﬁnition of higher arithmetic Chow groups
+for smooth projective varieties deﬁned over an arithmetic ﬁ eld, which is
+similar to Gillet and Soul´ e’s deﬁnition of arithmetic Chow groups. We
+also give a compact description of the intersection theory o f such groups.
+A consequence of this theory is the deﬁnition of a heigh pairi ng between
+two higher algebraic cycles, of complementary dimensions, whose real
+regulator class is zero. This description agrees with Beili nson’s height
+pairing for the classical arithmetic Chow groups. We also gi ve examples
+of the higher arithmetric intersection pairing in dimensio n zero that,
+assuming a conjecture by Milnor on the independence of the va lues of
+the dilogarithm, are non-zero.
+Contents
+1. Introduction 2
+1.1. Higher arithmetic Chow groups 2
+1.2. The main deﬁnitions 4
+1.3. Examples of intersection pairing in dimension zero. 7
+1.4. Layout of the paper 7
+2. Preliminaries on homological algebra 8
+2.1. Complexes and simples 8
+2.2. Cubical abelian groups 10
+2.3. Cubical cochain complexes 11
+3. Higher Chow groups 12
+3.1. The cubical Bloch complex for higher Chow groups 13
+3.2. Moving lemmas 14
+3.3. Functoriality 17
+3.4. Product structure 17
+4. Deligne-Beilinson cohomology 19
+4.1. Conventions on diﬀerential forms and currents 19
+4.2. Dolbeault complexes 21
+4.3. Deligne cohomology 22
+4.4. The Thom-Whitney simple for Deligne cohomology 24
+4.5. The Deligne complex 26
+4.6. An analytic lemma 27
+Date: April 9, 2018.
+1991 Mathematics Subject Classiﬁcation. 14C17, 14C25, 14C30, 14C35, 14G40.
+Key words and phrases. Higher arithmetic Chow group, Beilinson regulator, Delign e
+cohomology, Height pairing.
+Burgos Gil was partially supported by the MINECO research pr ojects MTM2016-
+79400-P and SEV-2015-0554 (ICMAT Severo Ochoa). Burgos Gil and Goswami were
+partially supported by the FP7-MC-IRSES project num. 61253 4 (Moduli).
+1
+
+=== PDF page 2 ===
+2 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+5. The cycle class map 29
+5.1. Wang forms and Goncharov regulator 29
+5.2. Diﬀerential forms and aﬃne lines 32
+5.3. Cycle class map with diﬀerential forms 33
+6. Green currents and Green forms 35
+6.1. Green currents 35
+6.2. Green forms 37
+6.3. Functorial properties of Green currents and Green form s 43
+6.4. The ∗-product 45
+7. Higher arithmetic Chow groups 48
+7.1. Higher arithmetic Chow groups 48
+7.2. Exact sequences 51
+7.3. Direct and inverse images 52
+7.4. Product structure 54
+7.5. Height pairing of cycles with trivial real regulator 58
+8. Example: the case of dimension zero 61
+8.1. Higher Arithmetic Chow groups of a number ﬁeld 61
+8.2. Examples of intersection products in dimension zero 63
+References 68
+1. Introduction
+1.1. Higher arithmetic Chow groups. LetX be a smooth and projective
+variety of dimension d, deﬁned over an arithmetic ﬁeld F . In [GS90], Gillet
+and Soul´ e deﬁned the arithmetic Chow groups of X, denoted by ˆCH
+p
+(X).
+In fact, in loc. cit. the arithmetic Chow groups are deﬁned in much greater
+generality for regular quasi-projective schemes over an ar ithmetic ring, but
+in this paper we will only treat the case of smooth and project ive varieties
+deﬁned over an arithmetic ﬁeld F . The elements of ˆCH
+p
+(X) are classes of
+pairs (Z,gZ ), withZ a codimensionp subvariety ofX andgZ a Green current
+for Z. The groups ˆCH
+p
+(X) satisfy the following properties (see [BG97] for
+details):
+• They ﬁt into an exact sequence
+(1.1) CH p(X, 1)
+ρBe
+− − → ˜D2p− 1(X,p ) a− →ˆCH
+p
+(X)
+ζ
+− →CHp(X) → 0,
+where the group CH p(X, 1) is Bloch’s higher Chow group [Blo86a],
+the mapρBe is Beilinson’s regulator, D∗(X,p ) is the Deligne complex
+computing the real Deligne cohomology H ∗
+D(X, R(p)) of X and
+˜D2p− 1(X,p ) = D2p− 1(X,p )/ ImdD.
+• There is an intersection pairing
+ˆCH
+p
+(X) ⊗ ˆCH
+q
+(X) ·− →ˆCH
+p+q
+(X)
+
+=== PDF page 3 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 3
+turning ⊕ p≥ 0ˆCH
+p
+(X) into a commutative graded unitary algebra.
+Note that, since we are working with varieties over a ﬁeld, th ere is
+no need to tensor with Q to have a well deﬁned product.
+• If f : X → Y is a morphism of smooth projective varieties, then
+there exists a pullback
+f ∗ : ˆCH
+p
+(Y ) → ˆCH
+p
+(X),
+and if f is smooth, since it is also proper, there exists a pushforwar d
+map
+f∗ : ˆCH
+p
+(X) → ˆCH
+p−l
+(Y ),
+where l = dim(X) − dim(Y ). The inverse image is an algebra ho-
+momorphism and, together with the direct images, it satisﬁe s the
+projection formula.
+• The intersection product, the direct image and the inverse i mage are
+compatible with the corresponding operations in the classi cal Chow
+groups.
+In parallel with Deligne and Soul´ e’s proposal for a higher a rithmetic K-
+theory, Goncharov [Gon05] introduced the higher arithmeti c Chow groups.
+Temporarily, in this introduction, we denoted them as ˆCH
+p
+(X,n )Go. These
+groups satisfy ˆCH
+p
+(X, 0)Go = ˆCH
+p
+(X) and were constructed to extend the
+exact sequence 1.1 to a long exact sequence
+· · ·a− → ˆCH
+p
+(X,n )Go
+ζ
+− →CHp(X,n )
+ρ
+− →H 2p−n
+D (X, R(p)) a− → · · ·
+→ CHp(X, 1)
+ρBe
+− − → ˜D2p− 1(X,p ) a− → ˆCH
+p
+(X)
+ζ
+− →CHp(X) → 0.
+The construction of Goncharov uses a morphism of complexes
+Zp(X, ∗)0
+P− → D2p−∗
+D (X,p ),
+where Zp(X, ∗)0 is the normalized cubical Bloch complex, whose homology
+computes the higher Chow groups CH p(X, ∗), and D∗
+D(X,p ) is the Deligne
+complex of currents, which computes the real Deligne cohomo logy of X.
+Due to the use of the Deligne complex of currents, this constr uction left
+open the following questions:
+(1) Does the composition of the isomorphism
+Kn(X)Q ∼
+= ⊕ p≥ 0 CHp(X,n )Q
+with the morphism induced by P agree with the Beilinson regulator?
+(2) Can one deﬁne a product structure on ⊕ p,nˆCH
+p
+(X,n )Go?
+(3) Are there well-deﬁned pull-back morphisms?
+All these questions were answered positively by the ﬁrst aut hor together with
+Feliu [BGF12] and with Feliu and Takeda [BGFT11]. Namely, in [BGF12],
+there is a new construction of higher arithmetic Chow groups , that we tem-
+porarily denote ˆCH
+p
+(X,n )BF. These groups satisfy ˆCH
+p
+(X, 0)BF = ˆCH
+p
+(X)
+and ﬁt in the same long exact sequence as the groups ˆCH
+p
+(X,n )Go, but
+they are deﬁned using only diﬀerential forms with logarithmi c singularities.
+
+=== PDF page 4 ===
+4 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+This allows to deﬁne inverse images and products. Latter in [ BGFT11] they
+proved the existence of a natural isomorphism
+ˆCH
+p
+(X,n )BF
+≃− → ˆCH
+p
+(X,n )Go
+and the fact that the morphism induced by P agrees with Beilinson’s regu-
+lator.
+Following Takeda’s alternative deﬁnition of higher arithm etic K-theory
+([Tak05]), one can envision a diﬀerent kind of higher arithme tic Chow groups,
+that we denote by ˆCH
+p
+(X,n ). These new higher arithmetic Chow groups
+should ﬁt in exact sequences of the form
+(1.2) CH p(X,n + 1)
+ρBe
+− − → ˜D2p−n− 1(X,p ) a− → ˆCH
+p
+(X,n )
+ζ
+− →CHp(X,n ) → 0.
+In particular, for this groups the map ˆCH
+p
+(X,n )
+ζ
+− →CHp(X,n ) is surjective.
+Such a deﬁnition was already proposed in Elisenda Feliu’s th esis ([Fel07]),
+but was not developed further. The deﬁnition given there is b ased on homo-
+logical algebra constructions and is not very well suited fo r concrete com-
+putations.
+The relationship between the groups ˆCH
+p
+(X,n ) and the previously de-
+ﬁned ˆCH
+p
+(X,n )BF or ˆCH
+p
+(X,n )Go, is as follows. There is a map
+ω : ˆCH
+p
+(X,n ) → D2p−n(X).
+Writing ˆCH
+p
+(X,n )0 = ker(ω ), we get
+ˆCH
+p
+(X,n )Go = ˆCH
+p
+(X,n )BF =
+{ˆCH
+p
+(X, 0), for n = 0,
+ˆCH
+p
+(X,n )0, for n> 0.
+The aim of this paper is to give a new presentation of higher ar ithmetic
+Chow groups that is closer to the original deﬁnition of arith metic Chow
+groups, and to develop an intersection theory which can be se en as a natural
+generalization of the intersection theory of arithmetic Ch ow groups.
+We emphasize that the use of Bloch’s cubical complex for high er Chow
+groups restricts us to varieties over an arithmetic ﬁeld. Th e question whether
+one can develop a theory for higher arithmetic Chow groups fo r arithmetic
+varieties over general arithmetic rings, is still open.
+1.2. The main deﬁnitions. We now give a brief description of the con-
+struction of the higher arithmetic Chow groups, as presente d in this paper.
+For more details the reader is referred to the main text.
+There are several complexes that compute Deligne cohomolog y of X. Us-
+ing diﬀerential forms, we will consider the complexes D, Dt, DTW described
+in Section 4. The ﬁrst is the simplest one and was introduced i n [Del85],
+the second is the closest to the original deﬁnition of Delign e cohomology,
+while the third, called the Thom-Whitney version of the Deli gne complex,
+is the more involved, but has the advantage of having a produc t that is
+graded commutative and associative at the level of complexe s. In order to
+deﬁne the groups ˆCH
+p
+(X,n )0 it does not matter which complex one uses,
+but the groups ˆCH
+p
+(X,n ) depend on the complex of forms used to deﬁne
+them. Since we want an intersection product that is associat ive and graded
+commutative we will mainly use the complex DTW.
+
+=== PDF page 5 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 5
+There are variants of the three complexes computing Deligne cohomology
+that are deﬁned using currents. They are denoted denoted DD, Dt,D and
+DTW,D. In particular, DTW,D is a module over the algebra DTW.
+The cubical version of Goncharov regulator can be modiﬁed ea sily to give
+a morphism of complexes
+P : Zp(X, ∗)0 → D2p−∗
+TW,D (X,p ).
+Using this map we can extend the notion of Green current for hi gher cycles.
+Deﬁnition 1.1. Let Z ∈ Zp(X,n )0 be a cycle, that is δZ = 0, then a
+DTW-Green current for Z is a current gZ ∈ D2p−n− 1
+TW,D (X,p ) such that
+P(Z) +dgZ = [ω ],
+with ω ∈ D2p−n
+TW (X,n ) a smooth form. The class of gZ in
+˜D2p−n− 1
+TW,D (X,p ) = D2p−n− 1
+TW,D (X,p )/ ImdD
+is denoted by ˜gZ and is called a class of Green currents. Given a Green
+currentgZ we write ω (gZ ) for the only form such that
+P(Z) +dgZ = [ω (gZ )].
+Deﬁnition 1.2. A codimensionp higher arithmetic cycle is a pair ( Z, ˜gZ )
+withZ ∈ Zp(X,n )0 a cycle and ˜gZ a class of Green currents for Z. The group
+of codimension p higher arithmetic cycles will be denoted by ˆZp(X,n )0.
+A higher arithmetic cycle is called rationally equivalent t o zero if it is of
+the form (δT, − ˜P(T )) for T ∈ Zp(X,n + 1)0. The subgroup of cycles ratio-
+nally equivalent to zero is denoted ˆZp
+rat(X,n )0. Finally the higher arithmetic
+Chow groups are deﬁned as
+ˆCH
+p
+(X,n ) = ˆZp(X,n )0/ ˆZp
+rat(X,n )0.
+As in the theory of arithmetic Chow groups ˆCH
+p
+(X), we show that these
+groups are functorial and have a product structure. The deﬁn ition above is
+very well suited to deﬁne direct images and one can also deﬁne inverse images
+for smooth maps. But in order to deﬁne products and inverse im ages we need
+to deﬁne the analogue of a Green form with logarithmic singul arities. The
+main diﬃculty here is that the cycle Z and the current gZ live in diﬀerent
+spaces.
+Let □ = P1 \ {1} and write □n = □ × · · ·
+i
+× □. The varieties □· form
+a cocubical scheme (see Section 2.2). In particular we have f ace maps
+δi
+j : □n → □n+1, for j = 0, 1 and i = 1,...,n + 1.
+An element Z ∈ Zp(X,n )0 is an algebraic cycle in X × □n that in-
+tersects properly all the faces of X × □n with the extra condition that
+Z ∈ ∩ n+1
+i=1 ker(δi
+1)∗, see §3 for more details. We write |Z| ⊂ X × □n for its
+support and let |Z|k ⊂ X × □k be the codimension p subset given as
+|Z|k =
+⋃
+i1,...,i n− k
+(δi1
+0 )− 1... (δin− k
+0 )− 1|Z|.
+
+=== PDF page 6 ===
+6 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+For any quasi-projective variety Y we denote as D∗
+TW,log(Y,p ) the Thom-
+Whitney version of the Deligne complex using diﬀerential for ms with loga-
+rithmic singularities at inﬁnity.
+A Green form with logarithmic singularities for a cycle Z ∈ Zp(X,n )0 is
+a staircase that allows us to go from the current δZ of integration along the
+cycle Z in X × □n to the smooth form ωZ on X.
+Deﬁnition 1.3. Given a cycle Z ∈ Zp(X,n )0, a DTW-Green form (with
+logarithmic singularities) for Z is an n-tuple
+gZ := (gn,gn− 1, · · ·,g 0) ∈ ⊕ 0
+k=nD2p−n+k− 1
+TW,log (X × □k \ |Z|k,p ),
+with
+(δi
+1)∗gk = 0, i = 1,...,k,
+and such that, if n> 0,
+(1) δZ +d[gn] = 0, where δZ is viewed as an element in DTW,D (see
+Example 4.16).
+(2) ( − 1)n−k+1δgk +dgk− 1 = 0, k = 2, · · ·,n .
+(3) ( − 1)nδg1 +dg0 ∈ D2p−n
+TW (X,p ).
+where in the previous equations δ is the diﬀerential in the cocubical direction
+δgk =
+k∑
+i=1
+(− 1)i(δi
+0)∗gk.
+In this case we write ω (gZ) = ( − 1)nδg1 +dg0.
+While, if n = 0 the previous conditions collapse to the classical condit ion
+(1) δZ +d[gn] ∈ [D2p
+TW(X,p )],
+and write [ω (gZ )] = δZ +d[gn].
+Further, we call gZ a basic Green form if gn is a basic Green form for the
+algebraic cycle Z [BG94b, 4.6].
+Every Green form gZ for a cycle Z ∈ Zp(X,n )0 gives rise to a Green
+current for Z, denoted by [ gZ ], see Proposition 6.13 . Moreover, each class
+of Green currents ˜gZ contains a representative of the type [ gZ ] for a basic
+Green form gZ , see Proposition 6.14.
+If Z ∈ Zp(X,n )0 and W ∈ Zq(X,m )0 are two cycles that intersect prop-
+erly (Deﬁnition 3.10), gZ is a Green current for Z and gW a basic Green
+form with logarithmic singularities for W , one can deﬁne in a formal way
+the current P(Z) ·[gW ], see Deﬁnition 6.18, and the ∗-product between the
+Green current and the Green form is deﬁned as
+gZ ∗ gW = P(Z) ·[gW ] +gZ ·ω (gW ).
+This product is well deﬁned on the class of Green currents, se e Deﬁnition
+6.21. Finally, using a moving lemma suited for our purpose (L emma 3.12),
+the ∗-product above, and the product of higher Chow groups, in The orem
+7.12 we deﬁne a product for higher arithmetic Chow groups whi ch is graded
+commutative and associative.
+A fallout of this theory of higher arithmetic Chow groups, is a deﬁnition of
+height pairing between higher cycles with trivial real regu lators. This has
+
+=== PDF page 7 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 7
+been developed in §7.5 (Deﬁnition 7.18). It is a very interesting direction,
+and will be the subject of a future project.
+1.3. Examples of intersection pairing in dimension zero. In order to
+produce the ﬁrst examples of non-zero higher arithmetic pro ducts, we study
+the case of dimension zero. That is, we consider X = Spec(F ) as a smooth
+projective variety over F .
+Higher Chow groups of number ﬁelds have been extensively stu died. They
+are the subject of Goncharov’s programme [Gon05]. For insta nce in [Pet09]
+there are many concrete examples of computations of higher C how groups
+for particular ﬁelds.
+The case of dimension zero is special because, in dimension z ero, there is
+no diﬀerence between forms and currents. Therefore for cycle Z ∈ Zp(F,n )0,
+the current P(Z) is already a form and 0 is a Green current for the cycle
+Z. This gives us many examples of higher arithmetic cycles. On e has to
+be careful that, if Z1 and Z2 are rationally equivalent, that is they deﬁne
+the same class in CH p(F,n )0, then ( Z1, 0) and ( Z2, 0) do not need to be
+rationally equivalent in the arithmetic setting.
+In consequence we can deﬁne a pairing
+( , )2p− 1,2q− 1 : Zp(F, 2p − 1)0 × Zq(F, 2q − 1)0 → H 1
+D(F, R(p +q))
+Im(ρBe) p,q ≥ 1,
+given, for two cycles α ∈ Zp(F, 2p − 1)0 and β ∈ Zq(F, 2q − 1)0, by
+(α,β )2p− 1,2q− 1 :=π∗([(α, 0)] ·[(β, 0)]).
+We note that this pairing is deﬁned at the level of cycles but d oes not descend
+to the level of Chow groups.
+A crucial observation needed to compute this pairing is the f act that
+[(α, 0)] ·[(β, 0)] = [(α ·β, 0)] and that the cycle α ·β is torsion. For instance,
+if p = q = 1 and p = 1,q = 2, such intersection pairing is given by the
+Bloch-Wigner polylogarithm functions. This is the subject of our study in
+the last section.
+1.4. Layout of the paper. Now we brieﬂy describe the layout of this pa-
+per. Sections two to ﬁve are largely preliminary in nature. H ere we ﬁx
+notations and state results that we need for the rest of the pa per. In section
+2 we recall the zig-zag diagrams of complexes. Such diagrams are useful
+in two diﬀerent ways. First, to deﬁne Deligne cohomology and s econd, to
+deﬁne higher arithmetic Chow groups. We also explain the Tho m Whitney
+simple of such diagrams, that will be used to give a graded com mutative
+and associative diﬀerential graded algebra that computes De ligne cohomol-
+ogy. In this section we also recall the theory of cubical abel ian groups and
+complexes.
+In Section 3 we recall the cubical version of Bloch’s Higher C how groups
+as well as the moving lemmas that we will need in the paper.
+Section 4 is devoted to recalling Deligne-Beilinson cohomo logy and the
+diﬀerent complexes that we can use to compute it. Of particula r impor-
+tance for us is the Thom-Whitney complex because the product is graded
+commutative and associative at the level of complexes and no t just at the
+
+=== PDF page 8 ===
+8 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+level of cohomology. We include a key lemma (Lemma 4.22), whi ch is used
+in later sections to prove diﬀerent properties of Green curre nts.
+In Section 5 we recall the cycle class map from higher cycles t o Deligne
+cohomology through the cubical version of Goncharov regula tor.
+In Section 6 we develop the theory of higher Green current and form in
+detail. We show the functorial properties of Green currents , and develop a
+product of Green currents for two cycles intersecting prope rly.
+Section 7 is devoted towards developing the theory of higher arithmetic
+Chow groups, and an intersection theory which generalizes t he one developed
+by Gillet and Soul´ e for arithmetic Chow groups. It also incl udes a deﬁnition
+of a higher height pairing which can be seen as a generalizati on of Beilinson’s
+height pairing, for higher Chow groups.
+Finally, in section 8, we give examples of intersection prod uct in case of
+dimension zero. This section gives the reader a recipe to com pute the higher
+arithmetic intersection pairing for a particular choice of Green current, and
+it is given using Goncharov’s regulator at the level of compl exes.
+Acknowledgements. This paper originated during the second author’s
+stay at ICMAT, Madrid. He is extremely grateful for the wonde rful hospi-
+tality provided by ICMAT. During further elaboration and wr iting of the
+paper, the second author was at Texas A&M University as a post doctoral
+fellow. He wants to thank Greg Pearlstein for being a wonderf ul host, a great
+mentor, and for his suggestions on improving the paper. We wo uld also like
+to thank James Lewis for his constant encouragement and will ingness to
+participate in this project, Herbert Gangl for his help in th e concrete com-
+putations, Vincent Maillot for the initial discussions abo ut this project, and
+Matt Kerr for the numerous email discussions they had during the shaping
+of this project.
+2. Preliminaries on homological algebra
+2.1. Complexes and simples. In this paper we use the standard con-
+ventions on (co)-chain complexes and on diﬀerential graded a lgebras (dg-
+algebras for short). If A is an abelian category, a cochain complex in
+A is a pair A = (A∗,dA), where A∗ = ⨁
+n∈ ZAn is a graded object and
+dA : A∗ → A∗ is a homogeneous map of degree 1 such that d2
+A = 0. The
+cochain complex ( A∗,dA) will usually be denoted by the letter A without
+decoration unless we want to stress the fact that it is a compl ex or we want
+to emphasize the degree.
+Given a cochain complex A = (A∗,dA) in an abelian category, the shift
+by an integer m, denoted by A[m] = (A[m]∗,dA[m]), is the shifted graded
+object A[m]n =Am+n with diﬀerential dA[m] = ( − 1)mdA.
+The simple of a cochain map f : A → B is the cochain complex s(f ) =
+(s(f )∗,ds) with
+(2.1) s(f )n =An ⊕ Bn− 1, d s(a,b ) = (dAa,f (a) − dBb).
+Note that this is same as the cone of −f shifted by − 1. There are maps
+b : B → s(f )[1]
+b ↦→ (0, −b), a : s(f ) → A
+(a,b ) ↦→ a
+
+=== PDF page 9 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 9
+such that
+s(f ) a− →A
+f
+− →B b− →s(f )[1]
+is a distinguished triangle in the derived category. Theref ore there is an
+associated long exact sequence
+· · · →Hn(s(f )) a− →Hn(A)
+f
+− →Hn(B) b− →Hn+1(s(f )) → · · ·
+If f is injective, there is a quasi-isomorphism
+s(f )[1] π− → coker(f ) = B/A, (a,b ) ↦→ [−b],
+while if f is surjective, there is a quasi-isomorphism
+ker(f ) ι− →s(f ), a ↦→ (a, 0).
+Let n ∈ Z. The canonical truncation of A at degree n is the cochain
+complex τ≤nA = (τ≤nA∗,dτ≤ nA) given by
+(2.2) ( τ≤nA)r =
+
+
+
+
+
+Ar r<n,
+ker(dA : An → An+1) r =n,
+0 r>n,
+and diﬀerential induced by dA. It follows from the deﬁnition that
+Hr(τ≤nA) =
+{
+Hr(A), r ≤ n,
+0, r>n.
+Deﬁnition 2.1. ([BGF12], deﬁnition 1.2.2) A k-iterated cochain complex
+A∗ = (A∗,d 1, · · ·,dk) of abelian groups is a k-graded object together with k
+endomorphisms d1, · · ·,dk of multidegrees l1, · · ·,lk, such that, for all i,j ,
+didi = 0 and didj =djdi. The endomorphism di is called the i-th diﬀerential
+of A∗.
+A cochain morphism between two k-iterated cochain complexes is a mor-
+phism of k-graded objects that respects the degrees and that commutes with
+all the diﬀerentials.
+When dealing with k-iterated complexes we will use the multi-index no-
+tation
+j = (j1,...,j k), |j|=
+k∑
+i=1
+ji, , |j|l =
+l∑
+i=1
+ji,
+in particular |j|0 = 0.
+Generalizing the case of a double complex, from a k-iterated complex we
+can construct a simple complex.
+Deﬁnition 2.2. (deﬁnition 1.2.4 of [BGF12]) Let ( A∗,d 1, · · ·,dk) be a k-
+iterated cochain complex. The simple complex of A∗ is a cochain complex
+s(A)∗ whose graded groups are
+s(A)n =
+⨁
+|j|=n
+Aj,
+
+=== PDF page 10 ===
+10 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+and whose diﬀerential s(A)n ds
+− → s(A)n+1 is deﬁned by, for every aj ∈ Aj
+with |j|=n
+ds(aj ) =
+k∑
+l=1
+(− 1)|j|l− 1dl(aj) ∈ s(A)n+1.
+If Ik denote the category of all k-iterated cochain complexes, then the
+simple associated as above describes a functor s(− ) : Ik → I 1. Likewise,
+one can also deﬁne the category Ik of k-iterated chain complexes using a
+similar methodology.
+Example 2.3. Letf : (A∗,d ) → (B∗,d ) be a morphism of complexes, then f
+determines a 2-iterated complex, also denoted by f , that is given by
+f 0,n =An, f1,n =Bn, d1 =f, d2 =d.
+with this convention the simple of f as a cochain morphism of complexes
+described in (2.1), agrees with its simple as a 2-iterated co mplex.
+2.2. Cubical abelian groups. Cubical objects on a category are modeled
+on the cube as simplicial objects are modeled on a simplex (se e [GNAPGP88]
+for details). We describe the holomogical version (with cha in complexes)
+because the higher Chow groups form a homology theory.
+Let C· = {Cn}n≥ 0 be a cubical abelian group with face maps δj
+i : Cn →
+Cn− 1, for i = 1,...,n and j = 0, 1, and degeneracy maps σi : Cn → Cn+1,
+for i = 1,...,n + 1. Let Dn ⊂ Cn be the subgroup of degenerate elements
+of Cn, and let ˜Cn =Cn/D n.
+Let C∗ denote the associated chain complex , that is, the chain complex
+whose n-th graded piece is Cn and whose diﬀerential is given by
+δ =
+n∑
+i=1
+∑
+j=0,1
+(− 1)i+jδj
+i.
+ThusD∗ is a subcomplex and ˜C∗ is a quotient complex. We ﬁx the normal-
+ized chain complex associated to C·, NC ∗, to be the chain complex whose
+n-th graded group is
+NCn :=
+n⋂
+i=1
+kerδ1
+i,
+and whose diﬀerential is δ = ∑n
+i=1(− 1)iδ0
+i. It is well-known that there is a
+decomposition of chain complexes
+(2.3) C∗ ∼
+=NC ∗ ⊕ D∗
+giving an isomorphism NC ∗ ∼
+= ˜C∗. In general the complex D∗ is not acyclic
+and the homology of the complex C∗ does not agree with the homology of
+NC ∗. But it turns out that the homology of NC ∗ is the “right one”. See
+for instance [Mas91, Chapter VII].
+For certain cubical abelian groups, the normalized chain co mplex can be
+further simpliﬁed, up to homotopy equivalence, by consider ing the elements
+which belong to the kernel of all faces but δ0
+1.
+
+=== PDF page 11 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 11
+Deﬁnition 2.4. LetC· be a cubical abelian group. The reﬁned normalized
+complex, denoted N0C∗, is the complex deﬁned by
+(2.4) N0Cn =
+n⋂
+i=1
+kerδ1
+i ∩
+n⋂
+i=2
+kerδ0
+i, and diﬀerential δ = −δ0
+1.
+The proof of the next proposition is analogous to the proof of Theo-
+rem 4.4.2 in [Blo]. The result is proved there only for the cub ical abelian
+group deﬁning the higher Chow complex (see §3.1 below). We give here
+the abstract version of the statement whose proof can be foun d in [BGF12,
+Prop.1.20].
+Proposition 2.5. LetC· be a cubical abelian group. Assume that it comes
+equipped with a collection of maps
+hj :Cn → Cn+1, j = 1,...,n,
+such that, for any l = 0, 1, the following identities are satisﬁed:
+δ1
+jhj = δ1
+j+1hj =sjδ1
+j,
+δ0
+jhj = δ0
+j+1hj = Id,(2.5)
+δl
+ihj =
+{
+hj− 1δl
+i i<j,
+hjδl
+i− 1 i>j + 1.
+Then, the inclusion of complexes
+i : N0C∗֒→NC ∗
+is a homotopy equivalence. More precisely, there is a map π : NC ∗֒→N0C∗
+such that π ◦i = Id and i ◦π is homotopically equivalent to the identity. In
+particularN0C∗ is a direct summand of NC ∗.
+Remark 2.6. To every cubical abelian group C· there are associated four
+chain complexes: C∗,NC ∗,N 0C∗ and ˜C∗. In some situations it will be neces-
+sary to consider the cochain complexes associated to these c hain complexes.
+In this case we will denote them, respectively, by C ∗,NC ∗,N 0C ∗ and ˜C ∗.
+2.3. Cubical cochain complexes. Let X ∗
+· be a cubical cochain complex,
+where ∗ denotes the cochain degree and ·the cubical degree. Then, for every
+m, we have deﬁned the cochain complexes NX ∗
+m,N 0X ∗
+m and ˜X ∗
+m.
+Proposition 2.7. LetX ∗
+·,Y ∗
+· be two cubical cochain complexes and let f :
+X ∗
+· → Y ∗
+· be a morphism. Assume that for every m, the cochain morphism
+X ∗
+m
+fm
+− − →Y ∗
+m
+is a quasi-isomorphism. Then, the induced morphisms
+NX ∗
+m
+fm
+− − →NY ∗
+m and ˜X ∗
+m
+fm
+− − → ˜Y ∗
+m
+are quasi-isomorphisms.
+Proof. See [BGF12, Prop. 1.24]. □
+A similar result holds true for the reﬁned normalized comple x.
+
+=== PDF page 12 ===
+12 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Proposition 2.8. Let X ∗
+·,Y ∗
+· be two cubical cochain complexes and f :
+X ∗
+· → Y ∗
+· a morphism of complexes such that for every m, the cochain
+morphism
+X ∗
+m
+fm
+− − →Y ∗
+m
+is a quasi-isomorphism. Assume furthermore that, for each n, there are
+morphisms of complexes
+hj : X ∗
+n → X ∗
+n+1, h′
+j : Y ∗
+n → Y ∗
+n+1, j = 1,...,n
+satisfying the identities (2.5) and the commutativity fn ◦hj =h′
+j ◦fn. Then
+the induced morphisms
+N0X ∗
+n − → N0Y ∗
+n
+are quasi-isomorphisms.
+Proof. Since the maps hj and h′
+j are morphisms of complexes, then N0X ∗
+n
+is a direct summand as a complex of NX ∗
+n. Similarly for N0Y ∗
+n . By the
+commutation of theh withf , the induced morphism NX ∗
+n − → NY ∗
+n respects
+these direct factors. Thus this proposition follows from Pr oposition 2.7. □
+LetX ∗
+· be a cubical cochain complex, then normalization and cohomo logy
+commute with each other. More precisely, if we normalize wit h respect
+to the cubical direction, for each m, we obtain a cochain complex NX ∗
+m
+with r-th cohomology Hr(NX ∗
+m). On the other hand, if we ﬁrst take r-th
+cohomology in the cochain direction we obtain a cubical obje ct Hr(X ∗
+· ),
+whose normalization is given, in degree m byNHr(X ∗
+· )m.
+Proposition 2.9. With the above setting, the natural morphism
+Hr(NX ∗
+m)
+f
+− →NHr(X ∗
+· )m
+is an isomorphism for all m ≥ 0.
+Proof. See [BGF12, Prop. 1.25] □
+Raising the cubical degree and taking normalization we obta in a 2-iterated
+cochain complex
+NXr,n =NXr
+−n.
+and an associated simple cochain complex sNX ∗. In this situation we will
+denote by by d the cochain (or chain diﬀerential) and by δ the cubical
+diﬀerential. We will always put the cochain diﬀerential as the ﬁrst one,
+therefore the diﬀerential in the simple complex, denoted ds is given, for
+ω ∈ NXr,n by
+(2.6) dsω =dω + (− 1)rδω.
+3. Higher Chow groups
+We recall here the deﬁnition and main properties of the higher Chow
+groups deﬁned by Bloch in [Blo86a]. Initially, they were deﬁned usi ng the
+chain complex associated to a simplicial abelian group. How ever, since we
+are interested in the product structure, it is more convenie nt to use the
+cubical presentation, as given by Levine in [Lev94] .
+
+=== PDF page 13 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 13
+3.1. The cubical Bloch complex for higher Chow groups. Fix a base
+ﬁeldk and let P1 be the projective line over k. Let □ = P1 \ {1}(∼
+= A1). The
+cartesian product ( P1)· has a cocubical scheme structure. For i = 1,...,n ,
+we denote by ti ∈ (k ∪ {∞} ) \ {1} the absolute coordinate of the i-th factor.
+Then the coface and codegeneracy maps are deﬁned as
+δi
+0(t1,...,t n) = ( t1,...,t i− 1, 0,ti,...,t n),
+δi
+1(t1,...,t n) = ( t1,...,t i− 1, ∞ ,ti,...,t n),
+σi(t1,...,t n) = ( t1,...,t i− 1,ti+1,...,t n).
+Then, □· inherits a cocubical scheme structure from that of ( P1)·. An r-
+dimensional face of □n is any subscheme of the form δi1
+j1 · · ·δin− r
+jn− r (□r). Ac-
+cording to the convention used in [KL08], we regard □n as a face.
+In the deﬁnition of higher Chow groups, it is customary to rep resent A1
+as P1 \ {1}, so that the face maps are represented by the inclusion at zer o
+and the inclusion at inﬁnity as in [Lev94]. In this way the cub ical structure
+of □· is compatible with the cubical structure of ( P1)· in [BGW98]. In the
+literature, the usual representation A1 = P1 \ {∞} is used sometimes. One
+can translate from one deﬁnition to the other by using the inv olution
+(3.1) x ↦− → x
+x − 1.
+This involution has the ﬁxed points {0, 2} and interchanges the points 1 and
+∞ .
+LetX be an equidimensional quasi-projective scheme of dimensio nd over
+the ﬁeld k. Let Zp(X,n ) be the free abelian group generated by the codi-
+mensionp closed irreducible subvarieties of X × □n, which intersect properly
+all the faces of □n. The pull-back by the coface and codegeneracy maps of
+□· endowZp(X, ·) with a cubical abelian group structure, given by
+δj
+i = (δi
+j)∗, σi = (σi)∗.
+Note that the indexes are raised or lowered to reﬂect the chan ge from cocu-
+bical to cubical structures.
+Let (Zp(X, ∗),δ ) be the associated chain complex (see §2.2) and consider
+the normalized chain complex associated to Zp(X, ∗),
+Zp(X,n )0 :=NZp(X,n ) =
+n⋂
+i=1
+kerδ1
+i.
+An element Z ∈ Zp(X,n )0 will be called a pre-cycle, and a (higher) cycle if
+it also satisﬁes δ(Z) = 0. We have also the identiﬁcation
+Zp(X,n )0 = ˜Zp(X,n ) :=Zp(X,n )/DZ p(X,n ),
+where DZp(X,n ) is the group of degenerate pre-cycles.
+Deﬁnition 3.1. Let X be a quasi-projective equidimensional scheme over
+a ﬁeld k. The higher Chow groups deﬁned by Bloch are
+CHp(X,n ) :=Hn(Zp(X, ∗)0).
+
+=== PDF page 14 ===
+14 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Let N0 be the reﬁned normalized complex of Deﬁnition (2.4), and let
+Zp(X, ∗)00 be the complex with
+(3.2) Zp(X,n )00 :=N0Zp(X,n ) =
+n⋂
+i=1
+kerδ1
+i ∩
+n⋂
+i=2
+kerδ0
+i.
+Fix n ≥ 0. For every j = 1,...,n , we deﬁne a map
+□n+1 hj
+− → □n(3.3)
+(t1,...,t n+1) ↦→ (t1,...,t j− 1, 1 − (tj − 1)(tj+1 − 1),tj+2,...,t n+1).
+The maps hj are smooth, hence ﬂat, so they induce pull-back maps
+(3.4) hj :Zp(X,n ) − → Zp(X,n + 1), j = 1,...,n + 1,
+that satisfy the conditions of Proposition 2.5. Therefore w e obtain
+Lemma 3.2. The inclusion
+Zp(X,n )00 :=N0Zp(X,n ) → Zp(X,n )0
+is a homotopy equivalence.
+For more details see [Blo, §4.4]. Note that in loc. cit. the reﬁned normal-
+ized complex is given by considering the elements in the kern el of all faces
+but δ1
+1, instead of δ0
+1 like here and □ is deﬁned as A1. After applying the
+involution (3.1), the map hj agrees with the map denoted hn−j in loc. cit.
+3.2. Moving lemmas. We gather some moving lemmas that we will need
+for further discussions. The master moving lemma is Theorem 3.5 below.
+Deﬁnition 3.3. LetX be an equi-dimensional k-scheme of ﬁnite type and
+denote by Xsm the subscheme of smooth points. Let C be a ﬁnite set of
+locally closed irreducible subsets of Xsm and let e : C → Z≥ 0 be a function.
+We deﬁne Zp(X,n )C,e ⊂ Zp(X,n ) to be the subgroup generated by integral
+closed subschemes Z ⊂ X × □n such that, for each C ∈ C and each face F
+of □n (including the case F = □n),
+codimC×F (Z ∩ (C × F )) ≥ p − e(C).
+Lemma 3.4. For eachp ≥ 0, the groups Zp
+C,e(X, ∗) form a sub-cubical group
+of Zp(X, ∗). Moreover, this cubical subgroup is stable under the pull-b ack
+morphisms hj of (3.4).
+Proof. LetZ ∈ Zp
+C,e(X,n ). Then for a face F of □n− 1, each Fi :=δi
+ǫ(F ) is a
+face of □n, where ǫ = 0, 1. Now the ﬁrst part follows from the fact
+codimC×F (δǫ
+i (Z) ∩ (C × F )) = codimC×Fi (Z ∩ (C × Fi)),
+for anyC ∈ C . For the second part, we use a similar argument, now noticing
+the fact that for each face F of □n+1, hj(F ) gives a face in □n (including
+possibly the total space □n if either tj or tj+1 equals zero) and that the
+induced map F → hj(F ) is ﬂat. □
+As a consequence of Lemma 3.4 we can deﬁne the complexes Zp
+C,e(X, ∗)0
+and Zp
+C,e(X, ∗)00.
+
+=== PDF page 15 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 15
+Theorem 3.5. LetX be a quasi-projective scheme over k, C a ﬁnite subset
+of locally closed irreducible subsets of Xsm ande : C → Z≥ 0 a function. Then
+the injective morphism of complexes
+Zp
+C,e(X, ∗)0 → Zp(X, ∗)0
+is a quasi-isomorphism.
+Proof. This is [KL08, Theorem 1.10]. □
+Corollary 3.6. With the hypothesis of Theorem 3.5, the morphism of com-
+plexes
+Zp
+C,e(X, ∗)00 → Zp(X, ∗)00
+is a quasi-isomorphism.
+Proof. Since the morphisms hj respect the subcomplex Zp
+C,e(X, ∗), the argu-
+ment that shows that Zp(X, ∗)00 and Zp(X, ∗)0 are quasi-isomorphic, also
+shows that Zp
+C,e(X, ∗)00 andZp
+C,e(X, ∗)0 are quasi-isomorphic. Therefore the
+corollary is a consequence of Theorem 3.5. □
+We next want to specialize Theorem 3.5 to the particular case s we will
+use in the sequel.
+Deﬁnition 3.7. Let f :X → Y be an arbitrary map between two smooth
+quasi-projective varieties X,Y overk. Let Zp
+f (Y,n ) ⊂ Zp(Y,n ) be the sub-
+group generated by the codimension p irreducible subvarieties Z ⊂ Y × □n,
+such that, for every face F of □n
+codimX×F
+(
+(f × Id)− 1(Z) ∩ (X × F )
+)
+≥ p.
+Lemma 3.8. Let f : X → Y be a morphism of smooth quasi-projective
+varieties. Then there is a ﬁnite subset C of locally closed irreducible subsets
+of Y and a function e : C → Z≥ 0 such that Zp
+f (Y, ∗) = Zp
+C,e(Y, ∗).
+Proof. This is proved in [Lev98, Part I, Chapter II, Lemma 3.5.2]. □
+Corollary 3.9. The inclusions Zp
+f (Y, ∗)0 → Zp(Y, ∗)0 and Zp
+f (Y, ∗)00 →
+Zp(Y, ∗)00 are quasi-isomorphisms.
+Deﬁnition 3.10. Let X be a smooth quasi-projective scheme over k, and
+let p,q,n,m ≥ 0 be positive integers. If Z ∈ Zp(X,n ), W ∈ Zq(X,m ) are
+pre-cycles. We say that Z and W intersect properly if, for any face F of
+□n+m,
+codimX×F
+(
+p− 1
+12 |Z| ∩ p− 1
+13 |W | ∩ (X × F )
+)
+≥ p +q,
+where
+p12 : X × □n × □m → X × □n, p 13 : X × □n × □m → X × □m
+are the projections.
+Remark 3.11. Suppose q = 0. For m ≥ 0 all the elemets of Z 0(X,m ) are
+degenerate. Therefore Z 0(X,m )0 = 0 and the case m = 0 is the only non-
+trivial situation. If W ∈ Z 0(X, 0)0, then it is a component of X and if Z
+intersects properly all the faces of X × □n, then Z necessarily intersects W
+properly.
+
+=== PDF page 16 ===
+16 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Let W ∈ Zq(X,m ) be a pre-cycle. We denote by Zp
+W (X,n ) ⊂ Zp(X,n )
+be the subgroup generated by the codimension p irreducible subvarieties
+Z ⊂ X × □n, such that Z and W intersect properly.
+Lemma 3.12. LetX be a smooth quasi-projective scheme over k and W ∈
+Zq(X,m ) a pre-cycle. Then there is a ﬁnite subset C of locally closed ir-
+reducible subsets of X and a function e : C → Z≥ 0 such that Zp
+W (X, ∗) =
+Zp
+C,e(X, ∗).
+Proof. For simplicity of the discussion we assume W to be irreducible. Being
+a pre-cycle, it intersects all the faces of X × □m properly. For every face H
+of □m (including the total face □m), we deﬁne
+CH,i :=
+{
+x ∈ X
+⏐
+⏐ dim
+(
+π − 1
+m (x) ∩ W ∩ (X × H)
+)
+=i
+}
+,
+where πm : X × □m → X is the projection. Then, CH,i is a constructible
+subset of X. Let Cℓ
+H,i be locally closed, irreducible subsets of X, such that
+CH,i = ⋃
+ℓCℓ
+H,i. Observe that, for every face F of □m, ⋃
+i,ℓCℓ
+H,i =X. From
+the condition of proper intersection, for every face H of □m,
+codimX×H (W ∩ (X × H)) ≥ q =⇒ dim (W ∩ (X × H)) ≤ d +h − q,
+where h = dim(H). Let dℓ
+H,i = dim(Cℓ
+H,i). Then
+dℓ
+H,i +i ≤ dim (W ∩ (X × H)) ≤ d +h − q.
+Let C = {Cℓ
+H,i}, and e(Cℓ
+H,i) = d +h − q − dℓ
+H,i − i ≥ 0.
+We claim that ZC,e(X,n ) = ZW (X,n ). Notice that, any face F of □n+m
+is of the form G × H, where G is a face of □n andH is a face of □m. Write
+g = dim(G) and f = dim(F ), so f =g +h. For any face H of □m we have
+the decomposition X × □n = (⋃
+i,ℓCℓ
+H,i) × □n. Let now Z ∈ Zp(X,n ) be a
+pre-cycle. Then
+(3.5) p− 1
+12 |Z| ∩ p− 1
+13 |W | ∩ (X × F )
+=p− 1
+12 (|Z| ∩ (X × G)) ∩ p− 1
+13 (|W | ∩ (X × H))
+=
+⋃
+i,ℓ
+p− 1
+12
+(
+|Z| ∩ (Cℓ
+H,i × G)
+)
+∩ p− 1
+13 (|W | ∩ (X × H)).
+Now
+codimCℓ
+H,i×G
+(
+|Z| ∩ (Cℓ
+H,i × G)
+)
+≥ p − e(Cℓ
+H,i)
+⇔ dim
+(
+|Z| ∩ (Cℓ
+H,i × G)
+)
+≤ dℓ
+H,i +g − p +e(Cℓ
+H,i).
+Finally, Z belongs to Zp
+C,e(X,n ) if and only if, for every face F = G × H
+and every i,ℓ, the condition
+(3.6) dim( |Z| ∩Cℓ
+H,i × G) ≤ dℓ
+H,i +g − p +e(Cℓ
+H,i)
+holds. By the deﬁnition of Cℓ
+H,i, the condition (3.6) is equivalent to the
+condition
+dimp− 1
+12 (|Z| ∩Cℓ
+H,i × G) ∩ p− 1
+13 (W ∩ X × H)
+≤ dℓ
+H,i +g − p +e(Cℓ
+H,i) +i =d +f − p − q,
+
+=== PDF page 17 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 17
+where, in the last equality we have used the deﬁnition of e(Cℓ
+H,i). Therefore,
+using the decomposition (3.5) we deduce that condition (3.6 ) is satisﬁed for
+every face F and indices ℓ,i if and only if
+codimX×F
+(
+p− 1
+12 |Z| ∩p− 1
+13 |W | ∩ (X × F )
+)
+≥ p +q.
+In other words, Z ∈ Zp
+C,e(X,n ) if and only if Z ∈ Zp
+W (X,n ) proving the
+result. □
+Corollary 3.13. The inclusionsZp
+W (X, ∗)0 → Zp(X, ∗)0 andZp
+W (X, ∗)00 →
+Zp(X, ∗)00 are quasi-isomorphisms.
+Remark 3.14. Lemma 3.12 and Corollary 3.13 can easily be generalized to
+a ﬁnite family of pre-cycles.
+3.3. F unctoriality. It follows easily from the deﬁnition that the complex
+Zp(X, ∗)0 is covariant with respect to proper maps (with a shift in the
+grading) and contravariant for ﬂat maps.
+Let f : X → Y be a morphism between smooth quasi-projective schemes
+overk. Then, Zp
+f (Y, ∗)0 is a chain complex and, by Corollary 3.9 the inclu-
+sion of complexes
+Zp
+f (Y, ∗)0 ⊆ Zp(Y, ∗)0
+is a quasi-isomorphism. Moreover, by the deﬁnition of Zp
+f (Y, ∗), the pull-
+back by f is deﬁned for algebraic cycles in Zp
+f (Y, ∗)0 and hence there is a
+well-deﬁned pull-back morphism
+CHp(Y,n )
+f ∗
+− → CHp(X,n ).
+3.4. Product structure. Let X be a quasi-projective scheme over K and
+α ∈ CHp(X,n ) and β ∈ CHq(X,m ). We can represent β by an element W ∈
+Zq(X,m )0 and, thanks to Corollary 3.13, Z by an element Z ∈ Zp
+W (X,n )0,
+which in turn implies thatW ∈ Zq
+Z(X,m ). Let p12 andp13 be as in Deﬁnition
+3.10. Since Z and W intersect properly, the intersection product
+p∗
+12Z ·p∗
+23W ∈ Zp+q(X,n +m)
+is well deﬁned. This deﬁnes a pairing
+(3.7) α ·β = [p∗
+12Z ·p∗
+23W ].
+Proposition 3.15. LetX be a smooth quasi-projective scheme over k. The
+pairing (3.7) deﬁnes an associative product on
+CH∗(X, ∗) :=
+⨁
+p,n
+CHp(X,n ).
+This product is graded commutative with respect to the degree given by n.
+That is, if α ∈ CHp(X,n ) and β ∈ CHq(X,m ), then
+α ·β = (− 1)nmβ ·α.
+Proof. We ﬁrst show that the intersection product is well deﬁned. If W ′ is
+another representative of β with δT = W − W ′, we can represent α by a
+cycle Z ′ that intersects properly T , W and W ′ (see Remark 3.14). Since
+δ(T ·Z ′) = W ·Z ′ − W ·Z ′,
+
+=== PDF page 18 ===
+18 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+the product is independent on the choice of the representati veW . A similar
+argument shows the independence on the choice of the represe ntativeZ.
+The associativity follows from the fact that the intersecti on product of
+cycles intersecting properly is associative already at the level of cycles.
+The commutativity is more involved because writing
+X × □m
+X × □n+m X × □m × □n
+p′
+12
+→→♥♥♥♥♥♥♥♥♥♥♥♥
+p′
+23 →→PPPPPPPPPPPP
+X × □n,
+it is evident that in general,
+p∗
+12Z ·p∗
+23W ̸= (− 1)nm(p′
+12)∗W ·(p′
+23)∗Z.
+Thus, it is not graded commutative at the level of cycles but o nly at the level
+of Chow groups. The proof of the graded commutativity in [Lev 94] uses a
+explicit homotopy. By technical reasons, this homotopy is o nly deﬁned for
+cycles in the reﬁned normalized complex Zp(X, ∗)00. This is harmless thanks
+to Lemma 3.2.
+We recall brieﬂy the construction of the homotopy H. For details, the
+reader is encouraged to consult §5.4 of [BGF12]. Let
+h∗
+n+m : Zp(X,n +m)0 → Zp(X,n +m + 1)0
+denote the morphism induced by
+(3.8)
+hn+m : X × □n+m+1 → X × □n+m
+(p,x 1, · · ·,xn+m+1) ↦→ (p,x 2, · · ·,xn+m,x 1 +xn+m+1 − x1xn+m+1).
+and let τ be the automorphism of X × □n, given by
+(p,x 1, · · ·,xn) ↦→ (p,x 2, · · ·,xn,x 1).
+Finally, for each n,m ≥ 0, the morphism
+Hn,m : Zp(X,n +m)0 → Zp(X,n +m + 1)0
+is deﬁned by (see Proposition 5.35 of [BGF12])
+(3.9) Hn,m(Z) =
+{ ∑n− 1
+i=0 (− 1)(m+i)(n+m− 1)h∗
+n+m((τ∗)m+i(Z)), n ̸= 0,
+0 n = 0,
+for Z ∈ Zp(X,n +m)0. By [BGF12, Lemma 5.35], if Z ∈ Zp(X,n )00 and
+W ∈ Zq(X,m )00 are cycles intersecting properly, then
+(3.10) δHn,m(Z ·W ) = Z ·W − (− 1)nmW ·Z,
+showing the graded commutativity. □
+
+=== PDF page 19 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 19
+4. Deligne-Beilinson cohomology
+In this section we will recall the deﬁnition real Deligne-Be ilinson coho-
+mology and describe several complexes to compute it. Since w e will work
+mainly with smooth projetive varieties, real Deligne cohom ology agrees with
+real Deligne-Beilinson cohomology and with absolute Hodge cohomology in
+the range of interest [Be ˘ ı83]. Note that to extend the const ructions given
+here to quasi-projective varieties it may be useful to work d irectly with real
+absolute Hodge cohomology instead of real Deligne-Beilins on cohomology..
+As a reference for mixed Hodge structures we will use [PS08].
+4.1. Conventions on diﬀerential forms and currents. When dealing
+with diﬀerential forms, currents and cohomology classes, on e can use the
+topologist convention, where the emphasis is put on having r eal or integral
+valued classes. For instance, in this convention the ﬁrst Ch ern class of a line
+bundle will have integral coeﬃcients. In algebraic geometr y, the fact that
+rational de Rham classes are not rational in the topological , the ubiquitous
+appearance of the period 2 πi , and the fact the choice of a particular square
+root of − 1 is non canonical makes it useful to use a diﬀerent convention .
+In fact, let X be a projective smooth variety of dimension d deﬁned over Q
+and X(C) be the associated complex manifold. Then there is a canonic al
+isomorphism in top degree
+H2d
+Zar(X, Ω∗
+X ) = H 2d
+sing(X(C), (2πi )dQ)
+given by integration of diﬀerential forms. One has to take car e that integra-
+tion of diﬀerential forms depends on the choice of a global ori entation and
+the standard choice of global orientation n a complex manifo ld depends on
+the choice of the square root of 1.
+The algebro-geometric convention aims to control these obv ious powers
+of 2πi and make the above isomorphism canonical. For instance, in t his
+convention the ﬁrst Chern class of a line bundle has coeﬃcien ts in (2πi )Z.
+Of course using one convention or the other is a matter of tast e and one
+can go easily from one to the other by a normalization factor. In this pa-
+per we will follow the algebraic geometry convention. There fore, it is useful
+to incorporate diﬀerent powers of 2 πi in the standard operations regarding
+forms and currents as in [BGKK07, §5.4]. We summarize here the conven-
+tions used because they diﬀer from commonly used notations.
+Let X be a complex manifold. We will denote by E∗
+X the diﬀerential
+graded algebra of complex valued diﬀerential forms on X, by E∗
+X,R the sub-
+algebra of real valued forms and by E∗
+X,c and E∗
+X,R,c the subalgebras of
+diﬀerential forms with compact support. The complexes of cur rents are de-
+ﬁned as the topological dual of the latter ones. Namely E′−n
+X and E′−n
+X,R are
+the topological dual of En
+X,c and En
+X,R,c respectively, with diﬀerential given
+by
+dT (η) = ( − 1)n+1T (dη).
+Assume that X is equidimensional of dimension d. We then write
+Dn
+X =E′n− 2d
+X,c , D n
+X,R = (2πi )−dE′n− 2d
+X,R,c.
+In other words
+DX =E′
+X[− 2d](−d),
+
+=== PDF page 20 ===
+20 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+where the symbol ( −d) refers to the above change of real structures. This
+implies that
+Dn
+X,R = {T ∈ Dn
+X | ∀η ∈ E2d−n
+X,R , T(η) ∈ (2πi )−dR}.
+To be consistent with these choices we need to adjust the deﬁn ition of the
+current associated to a locally integrable form and a cycle. Given a locally
+integrable diﬀerential form ω of degree n, we will denote by [ ω ] ∈ Dn
+X the
+current deﬁned by
+(4.1) [ ω ](η) = 1
+(2πi )d
+∫
+X
+ω ∧ η.
+With this convention, the morphism of complexes [ ·] :E∗
+X → D∗
+X sendsE∗
+X,R
+to D∗
+X,R.
+Iff : X → Y is a proper map of complex manifolds, of dimensions d,d ′ and
+relative dimension e =d − d′, then the push-forward of currents f∗ : D∗
+X →
+D∗− 2e
+Y is deﬁned, for T ∈ Dn
+X and η ∈ E2d−n
+Y,c by
+f∗T (η) = T (f ∗η).
+Then f∗ sends D∗
+X,R to (2πi )−eD∗
+Y,R.
+Finally, assume that X is algebraic and Y ⊂ X is a codimension p sub-
+variety of X. Let ι: ˜Y → X be a resolution of singularities of Y . Then
+the current integration along Y is deﬁned as δY = ι∗[1 ˜Y ], where 1 ˜Y is the
+constant function 1 on ˜Y . Therefore
+(4.2) δY (η) = 1
+(2πi )d−p
+∫
+˜Y
+ι∗η.
+ThenδY ∈ (2πi )pD2p
+X,R. Given any cycle ζ ∈ Zp(X) we deﬁne δζ by linearity.
+Remark 4.1. We stress the fact that the sign of the integral depends on the
+choice of an orientation. If z1,...,z d are local complex coordinates with
+zj =xj +iyj, then the standard orientation is given by the volume form
+Vol =dx1 ∧ dy1 ∧ · · · ∧dxd ∧ dyd.
+If we change the choice of the square root of − 1 from i to −i then Vol is sent
+to (− 1)d Vol, which is the same change of sign suﬀered by (2 πi )d. Therefore
+the symbols [ ω ] and δY as used here do not depend on a particular choice
+of √ − 1.
+Example 4.2. To see how this conventions work in practice, we review the
+classical example of the logarithm. Consider the case X = P1(C) with
+absolute coordinate t. So div( t) = [0] − [∞ ]. Then
+∂ ¯∂[logt¯t] = −δdivt =δ∞ − δ0
+d
+[dt
+t
+]
+=δdivt =δ0 − δ∞ ,(4.3)
+d
+[d¯t
+¯t
+]
+= −δdivt =δ∞ − δ0.
+
+=== PDF page 21 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 21
+More generally, if X is a complex manifold, L is a line bundle provided with
+a smooth hermitian metric ∥ · ∥ands is a nonzero rational section of L, then
+the Poincar´ e-Lelong formula reads
+(4.4) ∂ ¯∂[log ∥s∥2] = [c1(L, ∥ · ∥)] − δdivs,
+where c1(L, ∥ · ∥) ∈ (2πi )E2
+X,R is the ﬁrst Chern form of L.
+4.2. Dolbeault complexes. We recall from [BG97] the notion of Dolbeault
+complex.
+Deﬁnition 4.3. A Dolbeault complex A = (A∗
+R,dA) is a graded complex
+of real vector spaces, which is bounded from below and equipp ed with a
+bigrading on AC =AR ⊗ R C, i.e.,
+An
+C =
+⨁
+p+q=n
+Ap,q,
+satisfying the following properties:
+(i) The diﬀerential dA can be decomposed as the sum dA = ∂ + ¯∂ of
+operators ∂ of type (1, 0), resp. ¯∂ of type (0, 1).
+(ii) It satisﬁes the symmetry property
+Ap,q =Aq,p, where denotes the
+complex conjugation induced by the real structure of AC. In other
+words, if ω ∈ AR and α ∈ C then ω ⊗ α =ω ⊗ α .
+Notation 4.4. Given a Dolbeault complex A = (A∗
+R,dA), we will use the
+following notations. The Hodge ﬁltration F ofA is the decreasing ﬁltration
+of AC given by
+FpAn :=FpAn
+C :=
+⨁
+p′≥p
+Ap′,n−p′
+.
+The ﬁltration
+F of A is the complex conjugate of F , i.e.,
+F
+p
+An =F
+p
+An
+C =
+FpAn
+C.
+For an elementx ∈ AC, we write xi,j for its component in Ai,j. For k,k ′ ≥ 0,
+we deﬁne an operator Fk,k′
+:AC − → AC by the rule
+Fk,k′
+(x) :=
+∑
+l≥k,l′≥k′
+xl,l′
+.
+We note that the operator Fk,k′
+is the projection of A∗
+C onto the subspace
+FkA∗ ∩
+F
+k′
+A∗. We will write Fk =Fk,−∞ .
+We denote by An
+R(p) the subgroup (2 πi )p ·An
+R ⊆ An
+C, and we deﬁne the
+operator
+πp :AC − → AR(p)
+by setting πp(x) := 1
+2 (x + (− 1)p ¯x).
+Deﬁnition 4.5. A Dolbeault algebraA = (A∗
+R,dA, ∧ ) is a Dolbeault complex
+equipped with an associative and graded commutative produc t
+∧ :A∗
+R × A∗
+R − → A∗
+R
+such that the induced multiplication on A∗
+C is compatible with the bigrading,
+i.e.,
+Ap,q ∧ Ap′,q′
+⊆ Ap+p′,q+q′
+.
+
+=== PDF page 22 ===
+22 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+If A is a Dolbeault algebra, the a Dolbeault module over A is a Dolbeault
+complex B = (B∗
+R,dB) together with an A-module structure
+∧ :A∗
+R × B∗
+R − → B∗
+R
+compatible with the bigrading,
+Example 4.6. Let X be a smooth variety over C of dimension d.
+(1) Let E∗
+X,R denote the complex of smooth real valued diﬀerential forms
+onX an =X(C) while E∗
+X denote the one of smooth complex valued
+diﬀerental forms. It is a Dolbeault complex with the usual big rading
+En
+X =
+⨁
+p+q=n
+Ep,q
+X .
+This Dolbeault complex will be denoted EX. It is a Dolbeault alge-
+bra. When X is projective, E∗
+X coputes the cohomology of X with
+its real structure and Hodge ﬁltration.
+(2) Let D∗
+X be the complex of currents on X(C) with the real subcom-
+plex D∗
+X,R as in section 4.1. The complex of currents has also a
+bigrading and is another example of a Dolbeault complex that we
+denote DX. It is a Dolbeault module over EX .
+(3) Assume that X is projective and let Y ⊂ X be a simple normal
+crossing divisor on X. Let E∗
+X,R(logY ) denote the complex of real
+valued smooth diﬀerential forms on U = X(C) \Y (C) with loga-
+rithmic singularities along Y as in [BG94a]. This complex is also
+a Dolbeault complex and computes the cohomology of U with its
+real structure and its Hodge ﬁltration. In fact it also has a w eight
+ﬁltration that allow us to compute the real mixed Hodge struc ture
+of the cohomology of X. Some times it is useful to have a complex
+that depends only on U and not in a particular compactiﬁcation. To
+this end we will write
+EU,log = lim− →
+(X ′,Y ′)
+EX ′(logY ′),
+were the limit is taken for all smooth compactiﬁcations֒→X ′
+with Y ′ =X ′ \U simple normal crossing divisor.
+4.3. Deligne cohomology . We recall now the deﬁnition of Deligne coho-
+mology.
+Deﬁnition 4.7. Let A be a Dolbeault complex. For each p ∈ Z, consider
+the obvious inclusions morphims ιp : FpA∗
+C → A∗
+C and αp : A∗
+R(p) → A∗
+C.
+The total real Deligne complex of A twisted by p is the simple complex
+associated to the map ( ιp, −αp):
+Dt(A,p ) = s
+(
+FpA∗
+C ⊕ A∗
+R(p)
+(ιp,−α p)
+− − − − − →A∗
+C
+)
+.
+More explicitly,
+Dn
+t (A,p ) = (2πi )pAn
+R ⊕ FpAn
+C ⊕ An− 1
+C ,
+with diﬀerential
+d(r,f,ω ) = (dr,df,ιp(f ) − αp(r) − dω ).
+
+=== PDF page 23 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 23
+The Deligne cohomology ofA twisted byp is the cohomology of the complex
+Dt(A,p ),
+Hn
+D(A,p ) = Hn(Dt(A,p )).
+By its construction as the simple of a diagram, Deligne cohom ology ﬁts
+in a long exact sequence.
+Proposition 4.8. LetA be a Dolbeault complex. Then there is a long exact
+sequence
+· · · →Hn− 1(A∗
+R(p)) ⊕ Hn− 1(FpA∗
+C) → Hn− 1(A∗
+C) →
+Hn
+D(A,p ) → Hn(A∗
+R(p)) ⊕ Hn(FpA∗
+C) → Hn(A∗
+C) → ...
+Proof. The result follows from the standard long exact sequence ass ociated
+to the simple of a morphism. □
+Remark 4.9. If the spectral sequence associated to the Hodge ﬁltration F
+degenerates at the term E1 as happens with the Dolbeault complexes EX
+and DX for X projective, the above exact sequence can be written as
+· · · →Hn− 1(A∗
+R(p)) ⊕ FpHn− 1(A∗
+C) → Hn− 1(A∗
+C) →
+Hn
+D(A,p ) → Hn(A∗
+R(p)) ⊕ FpHn(A∗
+C) → Hn(A∗
+C) → ...
+Example 4.10. Let X be a smooth projective variety over C.
+(1) The complex Dt(EX,p ) will be denoted as Dt(X,p ) and its coho-
+mology by H ∗
+D(X, R(p)). It is called the Deligne cohomology of X.
+The complex Dt(DX,p ) will be denoted Dt,D(X,p ). This complex
+is quasi-isomorphic to Dt(X,p ), thus it also computes the Deligne
+cohomology of X.
+(2) Let Y be a simple normal crossing divisor of X andU =X \Y . Then
+the cohomology of the complex Dt(EX (logY ),p ) only depends on U
+and not on the compactiﬁcationX. We will denote it as H ∗
+D(U, R(p)).
+This cohomology is called Deligne-Beilinson cohomology of U . In
+fact,
+H ∗
+D(U, R(p)) = H ∗(Dt(EU,log,p )),
+where EU,log was introduced in Example 4.6 (3). We will write
+Dt,log(U,p ) := Dt(EU,log,p ).
+(3) Let now Z ⊂ X be a proper closed subset and write V = X \Z.
+Then there is a morphism of Dolbeault complexes EX → EV,log that
+induces morphisms Dt(X,p ) → Dt,log(V,p ). We denote
+Dt,Z(X,p ) = s(Dt(X,p ) → Dt,log(V,p )),
+the simple complex associated to these morphisms. We deﬁne t he
+Deligne-Beilinson cohomology of X with support on Z as
+H ∗
+D,Z(X, R(p)) = H ∗(Dt,Z (X,p )).
+(4) Let Zp denote the directed set of algebraic closed subsets of X of
+codimension at least p ordered by inclusion. Then we will write
+Dt,Z p(X,p ) = lim− →
+Z∈Z p
+s(Dt(X,p ) → Dt,log(X \Z,p ))
+and
+H ∗
+D,Z p(X, R(p)) = H ∗(Dt,Z p(X,p )).
+
+=== PDF page 24 ===
+24 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Proposition 4.11. LetX be a smooth complex variety.
+(1) LetZ ⊂ X be an irreducible subvariety of codimension p. Then
+Hn
+D,Z (X, R(p)) =
+{
+0, if n< 2p,
+R ·[Z], if n = 2p,
+where [Z] is the fundamental class of Z.
+(2) Moreover
+Hn
+D,Z p(X, R(p)) =
+{
+0, if n< 2p,
+Zp(X) ⊗ R, if n = 2p,
+whereZp(X) is the group of codimension p cycles on X.
+Proof. By purity, the cohomology of a smooth variety with support on an
+irreducible subvariety of codimension p satisﬁes
+Hn
+Z(X, R) =
+{
+0, if n< 2p,
+R ·[Z], if n = 2p,
+Moreover, the fundamental class satisﬁes
+[Z] ∈ FpH 2p
+Z (X), [Z] ∈ H 2p
+Z (X, (2πi )pR).
+Therefore statement (1) follows from the long exact sequenc e of Proposition
+4.8.
+Statement (2) follows from statement (1). □
+Remark 4.12. The Deligne-Beilinson cohomology groups in degree bigger
+that 2p can be seen as pathological (see [Be ˘ ı83]). It is convenientto truncate
+the total Deligne complex in degree 2 p. Let τ≤ 2p be the canonical truncation
+given by (2.2).
+We will use the notation
+τDt(X,p ) = τ≤ 2pDt(X,p ), τ Dt,Z (X,p ) = τ≤ 2pDt,Z(X,p ).
+Example 4.13. Assume that X is projective. Thus we can use the complex
+Dt,D(X,p ) to compute the Deligne cohomology of X. Let Z be a closed
+subvariety of X of codimension p. Recall that, following the notation (4.2),
+the current δZ already incorporates a twist. Therefore it belongs at the
+same time to (2 πi )pD2p
+X,R and to FpD2p
+X and it represents the image of the
+fundamental class [Z] in H 2p(X, C). The triple
+(4.5) ( δZ,δZ, 0) ∈ Dt,D(X,p ).
+is closed and represents a class in H 2p
+D (X,p ) that is called the fundamental
+class of Z and is denoted as [ Z].
+By abuse of language, the triple (4.5) will also be denoted δZ .
+4.4. The Thom-Whitney simple for Deligne cohomology . Assume
+that A is a Dolbeault algebra. This is the case for the Hodge complex es
+(1) and (3) of Example 4.6. Then the complex Dt(A,p ) has several product
+structures [Be ˘ ı83], [EV88], one for each β ∈ R. All of them are homotopi-
+cally eqivalent. The one for β = 1/ 2 is graded commutative while the ones
+with β = 0, 1 are associative, but none of them is graded commutative and
+
+=== PDF page 25 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 25
+associative at the same time. To have a graded commutative an d associative
+algebra we use the Thom-Whitney simple as in [BGW98, §6].
+Denote by LR = (L∗
+R,d ) the algebraic de Rham complex of A1
+R, that is,
+L0
+R = R[ε], L 1
+R = R[ε]dε,
+where ε is an indeterminate.
+Deﬁnition 4.14. Let A be a Dolbeault complex and p an integer. Then
+the Thom-Whitney Deligne complex of A twisted by p, DTW(A,p ) is the
+subcomplex of
+(2πi )pA∗
+R ⊕ FpA∗
+C ⊕ L∗
+R ⊗ A∗
+C
+given by
+DTW(A,p ) =
+{
+(r,f,ω )
+⏐
+⏐
+⏐
+⏐
+⏐
+ω |ε=0=α (r),
+ω |ε=1=ι(f )
+}
+,
+where ιp and αp are as in Deﬁnition 4.7. Since in a Dolbeault complex,
+the maps αp and ιp are injective, the information conveyed by r and f is
+redundant. Therefore we will simplify the notation by writi ng
+(4.6) DTW(A,p ) =
+{
+ω ∈ L∗
+R ⊗ A∗
+C
+⏐
+⏐
+⏐
+⏐
+⏐
+ω |ε=0 ∈ A∗
+R(p),
+ω |ε=1 ∈ FpA∗
+C.
+}
+Example 4.15. Let X be a smooth projective variety over C. The Thom-
+Whitney simple DTW(EX,p ) will be denoted by DTW(X,p ). The Thom-
+Whitney simple DTW(DX,p ) will be denoted by DTW,D(X,p ). Then
+DTW•(X, ∗) =
+⨁
+p
+DTW•(X,p )
+is a bigraded associative algebra. It is graded-commutativ e with respect to
+the ﬁrst degree. That is, if ω ∈ DTWn(X,p ) and ω ′ ∈ DTWm(X,q ), then
+ω ·ω ′ = (− 1)nmω ′ ·ω.
+The Thom-Whitney simple DTW,D(X, ∗) is a module over DTW(X, ∗).
+Following the notation introduced in Remark 4.12 we will use the notation
+(4.7)
+τDTW•(X,p ) = τ≤ 2p DTW•(X,p ), τ DTW•(X, ∗) =
+⨁
+p
+τDTW•(X,p ).
+Clearly τDTW•(X, ∗) is still an associative, graded commutative algebra.
+Example 4.16. Let X be a smooth projective variety over C and Z a codi-
+mension p subvariety. Then, using the shorthand (4.6), the class [ Z] is
+represented in D2p
+TW,D(X,p ) by
+δZ = 1 ⊗ δZ +dε ⊗ 0.
+
+=== PDF page 26 ===
+26 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+4.5. The Deligne complex. Following [Del85], in [BG97] a concise com-
+plex that computes Deligne cohomology was introduced. If A is a Dolbeault
+complex, the associated Deligne complex is denoted D(A,p ). It is given by
+Dn(A,p ) =
+
+
+
+
+
+
+
+
+
+
+
+
+
+An− 1
+R (p − 1) ∩
+⨁
+p′+q′=n− 1
+p′<p, q′<p
+Ap′,q′
+C , if n< 2p,
+An
+R(p) ∩
+⨁
+p′+q′=n
+p′≥p, q′≥p
+Ap′,q′
+C , if n ≥ 2p.
+with diﬀerential d given, for x ∈ Dn(A,p ) by
+dx =
+
+
+
+
+
+−π (dx), if n< 2p − 1,
+− 2∂ ¯∂x, if n = 2p − 1,
+d(x), if n> 2p − 1,
+where, for n <2p − 1, π : An(C) → Dn(A,p ) is the projection π = πp− 1 ◦
+Fp− 1,p− 1. There are homotopy equivalences
+Dt(A,p )
+H →→
+D(A,p )
+G
+←←
+given, for (r,f,ω ) ∈ Dn
+t (A,p ), by
+H(r,f,ω ) =
+{
+π (ω ), if n ≤ 2p − 1,
+Fp,pr + 2πp(∂ωp− 1,n−p+1), if n ≥ 2p,
+and, for x ∈ Dn(A,p ), by
+G(x) =
+{
+(∂xp− 1,n−p − ¯∂xn−p,p− 1, 2∂xp− 1,n−p,x ), if n ≤ 2p − 1,
+(x,x, 0), if n ≥ 2p.
+IfA is a Dolbeault algebra, then D(A, ∗) has a graded commutative product
+given by
+(4.8) x ·y =H(G(x)⋆1/ 2G(y)).
+This product is only associative up to homotopy. See [BG97, §2] for more
+details.
+The construction above can be applied to the Dolbeault compl exes EX,
+EX(logY ), EU,log and DX . We will use the notation
+D(X,p ) = D(EX,p ), Dlog(U,p ) = D(EU,log,p ), DD(X,p ) = D(DX,p ).
+Example 4.17. Summarizing, let A be a Dolbeault complex, Then we have
+at our disposal the following diagram of complexes and morph isms
+(4.9) DTW(A,p )
+I →→
+Dt(A,p )
+H →→
+E
+←← D(A,p )
+G
+←← ,
+where the arrows are homotopy equivalences. The leftmost co mplex has
+the advantage that, when A is a Dolbeault algebra, it is an associative
+and graded commutative algebra. On the middle complex, we ha ve several
+product structures, but none is at the same time graded commu tative and
+associative. The rightmost complex is the smallest one and g ives a more
+
+=== PDF page 27 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 27
+concise description of Deligne cohomology but again has the disadvantage
+that the product (4.8) is only associative up to homotopy.
+In particular, if X be a smooth projective variety over C, we can specialize
+diagram (4.9) to the case A =E∗
+X to obtain a diagram
+(4.10) DTW(X,p ) →→ Dt(X,p ) →→
+←← D(X,p )←← .
+Example 4.18. There are several variants of the diagram in Example 4.17.
+First we can use currents instead of diﬀerential forms, in thi s case we obtain
+the diagram
+(4.11) DTW,D(X,p ) →→
+Dt,D(X,p ) →→
+←← DD(X,p )←← .
+The complexes of this diagram are covariant with respect to p roper mor-
+phisms.
+Similarly, if U is quasi-projective, we can use diﬀerential forms with log-
+arithmic singularities at inﬁnity as in Example 4.10 2 to obt ain a diagram
+(4.12) DTW,log(U,p ) →→ Dt,log(U,p ) →→
+←← Dlog(U,p )←←
+of complexes that compute the Deligne-Beilinson cohomolog y of U .
+We can also deﬁne complexes that compute Deligne-Beilinson cohomology
+with support in a subvariety or in a family of supports using e xamples 4.10 3
+and 4.10 4.
+4.6. An analytic lemma. We gather in this section some analytic formulas
+that will allow us later to make formal computations with res pect diﬀerential
+forms and currents.
+First we adapt the notion of basic Green form from [BG94b, 4.6 ] to the
+Thom-Whitney complex. Note that this is a variant of the noti on of Green
+form of logarithmic type in [GS90, 1.3.2].
+Deﬁnition 4.19. Let X be a complex projective manifold, D a simple
+normal crossings divisor and U =X \D. Let Y be a codimension p cycle on
+U . A Green form for Y is an element gY ∈ D2p− 1
+TW,log(U \ |Y |,p ) of the form
+(ε + 1) ⊗ ∂g + (ε − 1) ⊗ ¯∂g +dε ⊗ g
+such that, on U ,
+d[gY ] +δY = [ωY ],
+where ωY ∈ D2p
+TW,log(U \ |Y |,p ). We say that the Green form gY is a basic
+Green form if there exists a resolution of singularities ( ˜U,E ) of (U,Y ) such
+that, locally in any coordinate neighborhood with coordina tes (z1,...,z n)
+where E is given by z1...z k = 0, then g can be written as
+g =
+k∑
+i=1
+−αi log |zi|+β
+whereαi,i = 1,...,k and β are smooth forms and αi|{zi=0} is∂-closed and
+¯∂-closed.
+We also deﬁne the product of a form with logarithmic singular ities and
+the current integration along a cycle.
+
+=== PDF page 28 ===
+28 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Deﬁnition 4.20. LetX,D,U as in Deﬁnition 4.19. Let Y be a prime cycle
+on U and g ∈ Dn
+TW,log(U,p ). Let
+Y be the closure of Y on X and ˜Y a
+resolution of singularities of Y . Let η : ˜Y → X the induced map. If η∗g is
+locally integrable in ˜Y then we deﬁne the product
+δY ·g =η∗[η∗g].
+Note that, even if Y is a cycle on U , the current δY ·g is a current in the
+whole X. If g is also locally integrable on X, then this product is also
+denoted as δY ·[g]. We extend this product to arbitrary cycles by linearity.
+Since δY is of even degree, we write
+g1 ·δY ·g2 =δY ·g1 ·g2.
+We use a similar notation for inverse images.
+Deﬁnition 4.21. Let X,D,U and g be as before. Let f : Y → X be a
+morphism such that f − 1(D) is a simple normal crossings divisor. If g and
+f ∗g are locally integrable, we write
+f ∗[g] = [f ∗g].
+Lemma 4.22. LetX, D and U be as before. Let Y0,...,Y r be cycles on U
+intersecting properly of codimensionp0,...,p r respectively,gi ∈ Dni
+TW,log(U \
+|Yi|,qi) and 1 ≤ s ≤ r. Assume that, for 1 ≤ i<s , the condition ni< 2pi− 1
+hold, while for s ≤ i ≤ r,gi is a basic Green form for the cycle Yi, satisfying
+the equation d[gi] +δYi =ωi. Assume furthermore that, for each irreducible
+component Dj of D there is an index i(j) such that gi(j) is smooth in a
+neighbourhood of Dj and gi(j)|Dj = 0. Then the following statements hold:
+(1) The form g1 · · ·gr, and the forms g1 · · ·dgi · · ·gr for i = 1, · · ·,r are
+locally integrable on X, and
+d[g1 · · ·gr] =
+s− 1∑
+i=1
+(− 1)n1+···+ni− 1[g1 · · ·dgi · · ·gr]
++
+r∑
+i=s
+(− 1)n1+···+ni− 1([g1 · · ·ωi · · ·gr] − g1 · · ·δYi · · ·gr).
+(2) Letf : Y → X be a morphism of projective complex manifolds such
+that f − 1(D) is a simple normal crossings divisor. Write V = Y \
+f − 1(D) and f0 : V → U for the restriction of f to V . Assume
+furthermore that codimV f − 1
+0 Yi ≥ codimUYi, i = 1,...,r and that
+the subvarieties f − 1
+0 Yi intersect properly in V . In particular there
+are well deﬁned cycles f ∗
+0Yi. Then the forms
+f ∗(g1 · · ·gr) and f ∗(g1 · · ·dgi · · ·gr), i = 1,...,r
+are locally integrable on Y and
+df∗[g1 · · ·gr] =
+s− 1∑
+i=1
+(− 1)n1+···+ni− 1f ∗[g1 · · ·dgi · · ·gr]
++
+r∑
+i=s
+(− 1)n1+···+ni− 1(f ∗[g1 · · ·ωi · · ·gr] − f ∗g1 · · ·δf ∗
+0Yi · · ·f ∗gr).
+
+=== PDF page 29 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 29
+(3) Let ˜Y0 be a resolution of singularities on the closure Y 0 andη0 : ˜Y0 →
+X as in Deﬁnition 4.20. Then the forms
+η∗
+0(g1 · · ·gr) and η∗
+0(g1 · · ·dgi · · ·gr), i= 1,...,r
+are locally integrable on ˜Y0 and
+dδY0 ·[g1 · · ·gr] =
+s− 1∑
+i=1
+(− 1)n1+···+ni− 1δY0 ·[g1 · · ·dgi · · ·gr]
++
+k∑
+i=s
+(− 1)ns+···+ni− 1(δY0 ·[g1 · · ·ωi · · ·gr] − [g1 · · ·δY0·Yi · · ·gr]),
+where the intersection Y0 ·Yi means the intersection of cycles in U .
+Proof. To prove the lemma, ﬁrst one unwraps the deﬁnition of the Thom -
+Whitney complex to obtain statements about usual diﬀerentia l forms. Then
+the proof that all the involved diﬀerential forms are locally integrable uses
+the techniques of [BG94b, Proposition 3.3]. Note that an arb itrary form
+with logarithmic singularities does not need to be locally i ntegrable. The
+key point in the proof of local integrability is that whereve r one of the forms
+may have arbitrary logarithmic singularities (any compone nt of D), another
+of the forms vanishes. Thus the vanishing condition of some o f the forms
+along the divisor D is a necessary condition for the local integrability. The
+proof of the equations involving the diﬀerential use the tech niques of the
+proof of [GS90, 2.1.4], [GS90, 2.2.2]. Notationally the pro of is more involved
+because it deals with a product of an arbitrary number of func tions while in
+loc. cit. it involves at most three functions. Conceptually is simple r because
+here we are assuming that all the intersections are proper. □
+5. The cycle class map
+The aim of this section is to recall two explicit incarnation s of the cycle
+class map from higher Chow groups to Deligne cohomology. The ﬁrst is a
+cubical version of Goncharov cycle class map deﬁned in [Gon0 5], while the
+second is a minor variant of a construction by Bloch in [Blo86 b], that was
+used in [BGF12]. After composing with the isomorphism betwe enK theory
+and higher Chow groups, both maps induce Beilinson’s regula tor.
+5.1. W ang forms and Goncharov regulator. Consider the inclusion
+Gm(C) ⊂ P1(C), with absolute coordinate t and write D = P1(C)\Gm(C) =
+{0, ∞} . Let λ ∈ (LC ⊗ EP1(logD))1 be the element given by
+(5.1) λ = − 1
+2
+(
+(ε + 1) ⊗ dt
+t + (ε − 1) ⊗ d¯t
+¯t +dε ⊗ logt¯t
+)
+.
+Then
+λ|ε=0 = − 1
+2
+(dt
+t − d¯t
+¯t
+)
+∈ (2πi )E1
+P1,R(logD),
+λ|ε=1 = −dt
+t ∈ F 1E1
+P1(logD).
+
+=== PDF page 30 ===
+30 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Therefore, following the shorthand (4.6), we deduce that
+λ ∈ D1
+TW(EP1(logD), 1).
+The form λ satisﬁes the properties
+λ |t=1 = 0(5.2)
+dλ = 0.(5.3)
+But we are more interested in the associated current. Write
+[λ] = − 1
+2
+(
+(ε + 1) ⊗
+[dt
+t
+]
++ (ε − 1) ⊗
+[d¯t
+¯t
+]
++dε ⊗ [logt¯t]
+)
+.
+One easily veriﬁes that [ λ] ∈ D1
+TW,D(P1, 1) and, using equations (4.3), that
+it satisﬁes
+(5.4) d[λ] = − 1 ⊗ δdivt =δ∞ − δ0.
+In conclusion λ is a basic Green form for the cycle [0] − [∞ ].
+We now consider the cocubical complex manifold P1(C)· and its open
+cocubical submanifold □·. Let Dn ⊂ P1(C)n be the normal crossing divisor
+given as the union of all cofaces of P1(C)·. That is
+Dn =
+{
+(t1,...,t n) ∈ P1(C)n ⏐
+⏐ ∃i, ti ∈ { 0, ∞}
+}
+On ( P1(C))n \Dn, for n ≥ 0, we consider the forms
+W0 = 1
+Wn =π ∗
+1λ · · ·π ∗
+nλ, n> 0,
+where πi : ( P1)n → P1 is the projection onto the i-th factor. Clearly Wn ∈
+Dn
+TW(E∗
+(P1)n(logDn),n ) and satisﬁes
+Wn|(P1)n\□n = 0,(5.5)
+dWn = 0,(5.6)
+while the associated current [ Wn] ∈ DTW,D((P1)n,n ) satisﬁes
+(5.7) d[Wn] =
+n∑
+i=1
+∑
+j=0,1
+(− 1)i+j(δi
+j )∗[Wn− 1].
+This formula follows from the fact that λ is a basic Green form for the
+cycle [0] − [∞ ] and Lemma 4.22. Alternatively, the currents [ Wn] can be
+deﬁned using the Cartesian product (also called tensor product or direct
+product) of currents
+[Wn] = [W1] × · · · ×[W1].
+Then equation (5.7) follows from (5.4) and the fact that the C artesian prod-
+uct satisﬁes Leibnitz rule [Fed69, 4.1.8].
+Let A be any of the complexes of diagram (4.9). Then we will denote b y
+Wn,A the image of Wn in the corresponding complex of forms in (4.10) and
+[Wn]A the image of [ Wn] in the complex of currents in (4.11). For instance
+[Wn]D ∈ Dn
+D((P1)n,n )
+
+=== PDF page 31 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 31
+is the cubical version of the current originally used by Gonc harov. For
+further reference we note that
+(5.8) [ W1]D =
+[
+− 1
+2 logt¯t
+]
+.
+All the diﬀerent families of currents [Wn]A satisfy the analogue of equation
+(5.7). For shorthand, If there is no decoration, we will mean that Thom-
+Whitney version. That is
+[Wn] = [Wn]DTW.
+We can now describe the cubical version of Goncharov’s regul ator for
+projective varieties.
+Deﬁnition 5.1. LetX be a smooth projective complex variety of dimension
+d. We denote by p1,p 2 the two projections from X × (P1)n to the ﬁrst and
+second factor. Let Z ⊂ X × □n be a codimension p subvariety that meets
+properly all the faces. We deﬁne the current P(Z) ∈ D2p−n
+TW,D(X,p ) as
+(5.9) P(Z) = (p1)∗δZ ·[p∗
+2Wn].
+This current is well deﬁned thanks to Lemma 4.22. The map P is extended
+by linearity to deﬁne the cubical Goncharov regulator map P : Zp(X, ∗) →
+D2p−∗
+TW,D(X,p ).
+Deﬁnition 5.1 can be adapted to any of the complexes of curren ts of
+Diagram (4.11). We denote any such complex as AD and PA(Z) will be the
+image of Z in any AD. For instance
+PD(Z) ∈ D2p−n
+D (X,p )
+is the cubical version of the original Goncharov regulator.
+Proposition 5.2.
+(1) The map P : ZP (X, ∗) → D2p−∗
+TW,D(X,p ) is a morphism of complexes.
+(2) If ζ ∈ ˜Zp(X, ∗) is a degenerate pre-cycle then P(ζ) = 0 .
+(3) P induces a morphism of complexes
+˜Zp(X, ∗) → D2p−∗
+TW,D(X,p )
+that agrees with the restriction of P to NZP (X, ∗).
+Proof. The ﬁrst statement follows from equations Lemma 4.22 and the fact
+thatλ is a basic Green form for the cycle [0] − [∞ ] that vanishes at the point 1.
+Formally it follows from follows from equations (5.5) and (5 .7). The second
+statement is a direct check while the third statement is cons equence of the
+other two. □
+Remark 5.3. The regulator Pc used in the paper [BGFT11] (in section 7.2)
+agrees with PD.
+Remark 5.4. The Goncharov regulator is very concrete and well suited for
+computations. Nevertheless it has some drawbacks. In parti cular, due to the
+use of currents, it is diﬃcult to establish its contravarian t functoriality and
+its multiplicativity. In the paper [BGF12], E. Feliu and the ﬁrst author have
+introduced another map that uses only diﬀerential forms and n ot currents,
+making it easier to establish the contravariance and multip licative properties
+
+=== PDF page 32 ===
+32 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+of the regulator. In the paper [BGFT11], in joint work with Ta keda they
+have used this new map to prove that the cubical version of Gon charov’s
+regulator agrees after composing with the isomorphism with K-theory with
+Beilinson’s regulator. The map of Burgos-Feliu is a minor mo diﬁcation of a
+map introduced by Bloch [Blo86b].
+Goncharov regulator is compatible with direct images with r espect to
+proper maps.
+Proposition 5.5. Letf : X → Y be a morphism between smooth projective
+varieties over C of relative dimension e. Thus the map is proper and, for
+integersp,n , there are direct image maps
+f∗ : Zp(X,n )0 → Zp−e(Y,n )0, f ∗ : A2p−n
+D (X,p ) → A2p−n− 2e
+D (X,p − e).
+Then the compatibility
+PA ◦f∗ =f∗ ◦ PA
+holds.
+5.2. Diﬀerential forms and aﬃne lines. Let X be a smooth complex
+projective variety and let A denote any complex appearing in diagram (4.9).
+Then for every n,p ≥ 0, let A∗
+log(X × □n,p ) denote the construction A
+applied to the Dolbeault complex E∗
+X× □n,log. Let τA∗
+log(X × □n,p ) be its
+canonical truncation in degree 2 p. That is
+τA∗
+log(X × □n,p ) = τ≤ 2pA∗(EX× □n,log,p ).
+The structural maps of the cocubical scheme □· induce a cubical structure
+on τAr
+log(X × □∗,p ) for every r and p.
+Following the convention of §2.3, we consider the 2-iterated cochain com-
+plex
+τAr,−n
+A (X,p ) :=τAr
+log(X × □n,p ),
+with diﬀerentials (d,δ = ∑n
+i=1(− 1)i(δ0
+i − δ1
+i )). So d is the diﬀerential in the
+complex A, while δ denotes the diﬀerential in the cubical complex. Let
+τA∗
+A(X,p ) = s(τA∗,∗
+A (X,p ))
+be the associated simple complex. Its diﬀerential ds is given, for every
+α ∈ τAr,−n
+A (X,p ), by ds(α ) = d(α ) + (− 1)rδ(α ). Since we are using cubical
+structures, this complex does not compute the right cohomol ogy and we
+have to normalize it.
+For every r,n , we write
+τAr,−n
+A (X,p )0 =τAr
+log(X × □n,p )0 :=Nτ Ar
+log(X × □n,p ).
+Hence τA∗,∗
+A (X,p )0 is the normalized 2-iterated complex and we denote by
+τA∗
+A(X,p )0 the associated simple complex. The next result is proved in
+[BGF12, Proposition 2.8] for Deligne-Beilinson cohomolog y. The proof ap-
+plies mutatis mutandis to any of the complexes of diagram (4. 9).
+Proposition 5.6.
+(1) For every n> 0 the complex τA∗,−n
+A (X,p )0 is acyclic.
+(2) The natural morphism of complexes
+τA∗(X,p ) :=τ≤ 2pA∗(X,p ) = τA∗,0
+A (X,p )0 → τA∗
+A(X,p )0
+is a quasi-isomorphism.
+
+=== PDF page 33 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 33
+5.3. Cycle class map with diﬀerential forms. LetX be a smooth pro-
+jective variety over C as in the previous section. Let Zp
+n,X be the set of all
+Zariski closed subsets of W ⊂ X × □n of codimension ≥ p such that, for
+every face F of □n,
+codimX×F (W ∩ X × F ) ≥ p.
+We order Zp
+n,X by inclusion. It is a directed set and the subsets of codi-
+mension exactly equal to p is a coﬁnal subset. When there is no source of
+confusion, we simply write Zp
+n or even Zp for Zp
+n,X. Consider the cubical
+abelian group
+Hp(X, ∗) := lim− →
+Z∈Z p
+∗
+H 2p
+D,Z(X × □∗, R(p)),
+with faces and degeneracies induced by those of □∗. Let Hp(X, ∗)0 be the
+associated normalized complex.
+Lemma 5.7. LetX be a smooth projective complex variety. For every p ≥ 0,
+there is a natural isomorphism of chain complexes,
+Zp(X, ∗)0 ⊗ R
+∼
+=− → Hp(X, ∗)0
+sending Z to cl(Z) = [Z].
+Proof. Follows from Proposition 4.11. □
+Remark 5.8. Observe that the complex Hp(X, ∗)0 has the same functorial
+properties as Zp(X, ∗)0 ⊗ R.
+Forn ≥ 0 let A∗,−n
+A,Z p(X,p ) be the complex
+(5.10) A∗,−n
+A,Z p
+n
+(X,p ) = lim− →
+Z∈Z p
+n
+s
+(
+A∗,−n
+A (X,p ) → A(E∗
+X× □n\Z,log,p )
+)
+and write
+(5.11) τA∗,−n
+A,Z p
+n
+(X,p ) = τ≤ 2pA∗,−n
+A,Z p
+n
+(X,p ).
+Note that we are truncating after taking the simple. Varying n the complexes
+(5.11) form a cubical cochain complex and its normalization is a 2-iterated
+cochain complex,
+τAr,−n
+A,Z p(X,p )0 =Nτ Ar,−n
+A,Z p(X,p ).
+Following the convention of §2.3, the diﬀerential will be denoted by ( d,δ )
+where d is the diﬀerential coming from the complex direction and δ the
+diﬀerential coming from the cubical direction.
+We denote by τA∗
+A,Z p(X,p )0 the associated simple complex and by ds its
+diﬀerential.
+We shift from a cochain complex to a chain complex and denote b y
+τA2p−∗
+A,Z p(X,p )0 be the chain complex whose n-graded piece is τA2p−n
+A,Z p (X,p )0.
+The fact that we are using the truncation implies that an elem ent β ∈
+τA2p−n
+A,Z p (X,p )0 is of the form
+β = ((ωn,gn),..., (ω 0,g 0)),
+with (ωi,gi) ∈ A2p−n+i,−i
+A,Z p
+i
+(X,p ) and the top element ( ωn,gn) ∈ A2p,−n
+A,Z p
+n
+(X,p )
+satisﬁes d(ωn,gn) = 0, thus is a cycle in the complex A∗,−n
+A,Z p
+n
+(X,p ) .
+
+=== PDF page 34 ===
+34 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Proposition 5.9. For every p ≥ 0, the family of morphisms
+τA2p−n
+A,Z p (X,p )0
+γ ′
+1
+− → H p(X,n )0
+((ωn,gn),..., (ω 0,g 0)) ↦→ [(ωn,gn)]
+deﬁnes a surjective quasi-isomorphism of chain complexes.
+Proof. Except for the surjectivity, this statement for the complex D is
+[BGF12, Proposition 2.13]. The proof in loc. cit. works for any of the
+complexes of Example 4.17 and shows the surjectivity. The ke y ingredients
+for the proof are Proposition 4.11 and Proposition 2.9. □
+We now consider the map of forgetting supports
+ρ : τA2p−n
+A,Z p (X,p )0 − → τA2p−n
+A (X,p )0
+((ωn,gn),..., (ω 0,g 0)) ↦− → (ωn,...,ω 0)
+Theorem 5.10. The map induced in cohomology by the zig-zag diagram
+(5.12) Hp(X, ∗)0 τA2p−∗
+A (X,p )0
+Zp(X, ∗)0
+γ1
+↗↗ttttttttttt
+τA2p−⋆
+A,Z p(X,p )0
+γ ′
+1
+∼
+↖↖▼▼▼▼▼▼▼▼▼▼▼
+ρ
+→→♦♦♦♦♦♦♦♦♦♦♦♦
+agrees with one induced by the map PA of Deﬁnition 5.1 (Goncharov regu-
+lator).
+Proof. This is essentially the content of [BGFT11, Theorem 7.7].
+Since the tools used in the proof of Theorem 5.10 will be used l ater we
+summarize then here. Consider the diagram of complexes
+Hp(X, ∗)0 τA2p−∗
+A (X,p )0
+τA2p−⋆
+A,Z p (X,p )0
+γ ′
+1
+∼
+↖↖▼▼▼▼▼▼▼▼▼▼▼
+ρ
+→→♦♦♦♦♦♦♦♦♦♦♦
+and denote
+τA2p−∗
+A,H (X,p )0 =s(ρ − γ′
+1)[− 1]∗.
+Composing the map PA with the inverse of the isomorphism γ1 of Lemma
+5.7, we obtain a morphism
+PA : Hp(X, ∗)0 − → τA2p−∗
+D (X,p ).
+There is a morphism that also represents the regulator map
+ρ : Zp(X, ∗)0 − → τA2p−∗
+A,H (X,p )0
+given by ρ(Z) = (0,γ 1(Z), 0).
+Finally there is a morphism of complexes ([BGFT11, Theorem 7 .7] )
+ψ : τA2p−∗
+A,H (X,p )0 − → τA2p−∗
+D (X,p )
+
+=== PDF page 35 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 35
+given by
+(5.13) ψ ((ωn− 1,gn− 1),..., (ω 0,g 0),Z, (αn,...,α 0))
+= P(Z) +
+n∑
+i=0
+(p1)∗[αi ·Wi,A − gi ·Wi,A].
+The fact that the forms appearing in (5.13) are locally integ rable follows
+from Lemma 4.22.
+Putting together the above morphisms we obtain a commutativ e diagram,
+from which the theorem is derived,
+(5.14) Zp(X, ∗)0
+PA →→
+ρ
+↓↓
+τA2p−∗
+D (X,p )0
+τA2p−∗
+A,H (X,p )
+ψ →→τA2p−∗
+D (X,p ).
+□
+Remark 5.11. In [BGF12], it is the complex D∗(X, ∗) that is used. When
+discusing the product we will adopt the Thom-Whitney comple x.
+6. Green currents and Green forms
+In this section we will introduce Green currents and Green fo rms of log-
+arithmic type for higher cycles and study their basic proper ties.
+Notation: The notations in this section will be the same that has been
+used in §5. Let A be any of the complexes that appear in Example 4.17 and
+Example 4.18. To ﬁx ideas we will be thinking mainly in the com plex DTW
+because it has better multiplicative properties. We will us e the notation AD
+for the corresponding complex with currents (Diagram (4.11 )).
+The diﬀerential of any such complex (irrespective of the deﬁn ition by
+forms or by currents) will be denoted by d. The elements of A∗(X, •) will
+be called forms while the elements of A∗
+D(X, •) will be called currents.
+We recall also the map
+PA : Zp(X, ∗) → A2p−∗
+D (X,p )
+given in Deﬁnition 5.1. We will also denote by PA the induced morphism
+P : Zp(X, ∗)0 → A2p−∗
+D (X,p ) (see Proposition 5.2).
+For any cochain complex ( A∗,dA), we will denote
+(6.1) ˜An =An/ ImdA.
+6.1. Green currents. LetX be a smooth and projective variety of dimen-
+sion d deﬁned over C.
+Deﬁnition 6.1. LetZ ∈ Zp(X,n )0 be a higher cycle (that is a pre-cycle Z
+such that δZ = 0). Then an A-Green current for Z is a current
+gZ ∈ A2p−n− 1
+D (X,p )
+
+=== PDF page 36 ===
+36 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+such that
+(6.2) PA(Z) +dgZ = [ωZ], forωZ ∈ A2p−n(X,p ).
+In other words PA(Z) +dgZ is the image of a smooth form. A class of Green
+currents is the class of a Green current in the quotient
+˜A2p−n− 1
+D (X,p ) = A2p−n− 1
+D (X,p )/ Imd.
+IfgZ is a Green current, its class will be denoted ˜gZ . If gZ is a Green current
+for the cycle Z and ˜gZ is its class, we denote ω (gZ ) = ω (˜gZ ) the form in
+A2p−n(X,p ) such that
+[ω (gZ )] = PA(Z) +dgZ.
+Note the parallel between this deﬁnition and [GS90, Deﬁniti on 1.2.3].
+Observe also that equation (6.2) implies that ωZ represents the cycle class
+of Z in H 2p−n
+A (X, R(p)).
+Remark 6.2. From the Green current alone, it is not always possible to
+recover the cycle Z and the smooth form ωZ. For instance in Remark 8.1
+we will see that 0 can be a Green current for a nonzero cycle. Th erefore the
+cycle Z is part of the data of the Green current and will always be eith er
+explicit or implicit.
+Remark 6.3. IfZ ∈ Zp(X,n )0 is a higher cycle, it is also a cycle in X × □n.
+Therefore a Green current for Z could also mean a current g on X × □n
+satisfying dg +δZ smooth. To distinguish between both cases, the second
+will be called a Green current for Z on X × □n. This ambiguity will cause
+more problems for Green forms latter, and we will use the same method to
+distinguish both meanings of Green form.
+Lemma 6.4. Let Z ∈ Zp(X,n )0 be a cycle. Then an A-Green current for
+Z exists. Moreover if ˜gZ and ˜g′
+Z are two classes of A-Green currents for Z
+then the diﬀerence
+˜gZ − ˜g′
+Z ∈ ˜A2p−n− 1(X,p ),
+is the class of a smooth form.
+Proof. Since PA is a morphism of complexes, the condition δZ = 0 implies
+dPA(Z) = 0. Since the inclusion [ ·] : A∗(X,p ) → A∗
+D(X,p ) is a quasi iso-
+morphism, the cohomology class of PA(Z) can be represented by en element
+of A∗(X,p ). In other words, there exist elements gZ ∈ A2p−n− 1
+D (X,p ) and
+ωZ ∈ A2p−n(X,p ) such that PA(Z) +dgZ = [ωZ ], showing the existence of
+Green currents.
+Let now ˜gZ and ˜g′
+Z be two classes of Green currents for Z. Write ω =
+ω (˜gZ ) and ω ′ =ω (˜g′
+Z ) and let gZ andg′
+Z be two representatives of the given
+classes. Then
+d(gZ − g′
+Z ) = [ω − ω ′].
+Thus [ω − ω ′] is exact in the complex A2p−n
+D (X,p ), therefore ω − ω ′ is exact
+in the complex A2p−n(X,p ), and there exists u1 ∈ A2p−n− 1(X,p ) with
+d(gZ − g′
+Z ) = d[u1].
+
+=== PDF page 37 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 37
+The currentgZ −g′
+Z − [u1] is closed, so its cohomology class can be represented
+by a form, and there are elements u2 ∈ A2p−n− 1(X,p ) andv ∈ A2p−n− 2
+D (X,p )
+with
+gZ − g′
+Z − [u1] = [u2] +dv
+proving the second statement. □
+6.2. Green forms. As we will see latter, the deﬁnition of Green current
+is well suited to deﬁne direct images. Nevertheless, as was t he case for
+the classical arithmetic Chow groups, in order to deﬁne inve rse images and
+products we need to represent a Green current by a diﬀerential form with
+singularities only along the cycle. The diﬃculty here is tha t a higher cycle
+lives in X × □n. In order to go from X × □n toX we need a “staircase” of
+diﬀerential forms.
+Let Z ∈ Zp(X,n )0 be a pre-cycle. We denote by |Z| the support of Z
+and, for each k = 0,...,n we denote by |Z|k ⊂ X × □k the codimension p
+subset given as
+|Z|k =
+⋃
+i1,...,i n− k
+(δi1
+0 )− 1... (δin− k
+0 )− 1|Z|.
+In particular |Z|= |Z|n. By abuse of notation, if W ∈ Z p
+n is a closed Zariski
+subset, we will denote
+|W |k =
+⋃
+i1,...,i n− k
+(δi1
+0 )− 1... (δin− k
+0 )− 1W.
+For each k = 0,...,n , let Hk ⊂ X × □k be the normal crossing divisor
+Hk =
+⋃
+i=1,...,k
+X × δi
+1(□k− 1).
+In particular H0 = 0.
+We denote by
+(6.3) A∗
+log(X × □k \ |Z|k,p )0 ⊂ A∗
+log(X × □k \ |Z|k,p )
+the subcomplex of elements x whose restriction x|Hk = 0. As in the case of
+a normalized complex, there is a diﬀerential
+δ: Ar
+log(X × □k \ |Z|k,p )0 → Ar
+log(X × □k− 1 \ |Z|k− 1,p )0
+given by
+δx =
+k∑
+i=1
+(− 1)i(δi
+0)∗x,
+that turns A∗
+log(X × □• \ |Z|•,p )0 into a 2-iterated complex.
+Analogously, we denote by
+(6.4) A∗
+|Z|k (X × □k,p )0 ⊂ A∗
+|Z|k(X × □k,p ),
+the subcomplex of elements x whose restriction x|Hk = 0. Again it has a
+diﬀerentialδ turning it into a 2-iterated complex.
+
+=== PDF page 38 ===
+38 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Deﬁnition 6.5. Given a cycle Z ∈ Zp(X,n )0, an A-Green form (or just a
+Green form is A is understood) for Z is an n-tuple
+gZ := (gn,gn− 1, · · ·,g 0) ∈
+0⨁
+k=n
+A2p−n+k− 1
+log (X × □k \ |Z|k,p )0,
+Such that, if n> 0,
+(1) δZ +d[gn] = 0, where δZ is viewed as an element in AD (see example
+4.16).
+(2) ( − 1)n−k+1δgk +dgk− 1 = 0, k = 2, · · ·,n .
+(3) ( − 1)nδg1 +dg0 ∈ A2p−n(X,p ). In words, the form ( − 1)nδg1 +dg0
+extends to a smooth form on the whole X.
+While, if n = 0 the previous conditions collapse to the condition
+δZ +d[gn] ∈ [A2p(X,p )].
+The case n = 0 will be implicitly understood in the sequel and will not
+be treated separately. As was the case for Green currents, we will use the
+notation
+ω (gZ ) := (− 1)nδg1 +dg0 ∈ A2p−n(X,p ).
+If Z ∈ Zp(X,n )00 is a cycle in the reﬁned normalized complex, then
+a reﬁned Green form is deﬁned as a Green form satisfying the stronger
+condition
+(6.5) gZ ∈ ⊕ n
+k=0A2p−n+k− 1
+log (X × □k \ |Z|′
+k,p )00.
+A Green form or a reﬁned Green form will be called basic if gn is a basic
+Green form for Z on X × □n in the sense of Deﬁnition 4.19 (see Remark
+6.3).
+For deﬁning inverse images and products it is important to ha ve control
+on where the singularities of a Green form are. This is the rea son we ask in
+the deﬁnition of a Green form that
+gk ∈ A2p−n+k− 1
+log (X × □n \ |Z|n,p )0,
+but in intermediate steps, it is useful to relax this conditi on.
+Deﬁnition 6.6. Given a cycle Z ∈ Zp(X,n )0, a loose A-Green form (or
+just a loose Green form is A is understood) for Z is an n-tuple
+gZ := (gn,gn− 1, · · ·,g 0) ∈
+0⨁
+k=n
+A2p−n+k− 1
+log (X × □k \ Zp,p )0,
+satisfying conditions (1), (2) and (3).
+Let gZ = (gn,...,g 0) be a loose Green form for Z. By the deﬁnition of
+A2p−n+k− 1
+log (X × □k \ Zp,p )0 as direct limit, for each k ≥ 0, we can choose a
+Zariski closed subset Wk ∈ Z p
+k such that
+gk ∈ A2p−n+k− 1
+log (X × □k \Wk,p )0.
+Adding to Wn sets of the form π ∗Wk, where π : X × □n → X × □k is the
+projection, we can ﬁnd a subset W ∈ Z p
+n such that Wk ⊂ |W |k.
+
+=== PDF page 39 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 39
+Deﬁnition 6.7. We say that a loose Green form for Z has singular support
+on a subset W ∈ Z p
+n with |Z| ⊂ W if
+gk ∈ A2p−n+k− 1
+log (X × □k \ |W |k,p )0, k = 1,...,n.
+Proposition 6.8. LetZ ∈ Zp(X,n )0 be a cycle (that is, δZ = 0). Then a
+loose Green form for Z exists.
+Proof. Consider the class cl( Z) ∈ H 0(X,n ). Since Z is a cycle, by Proposi-
+tion 5.9, there is an element
+β = ((ωn,gn),..., (ω 0,g 0)) ∈ τA2p−n
+A,Z p (X,p )0
+with dsβ = 0 and
+(6.6) cl( ωn,gn) = γ′
+1(β ) = cl(Z).
+By [BG94b, Theorem 4.4 (1)] (see also [BG97, Theorem 5.9]), t he equation
+(6.6) implies that
+δY +d[gn] = [ωn].
+Consider now the element
+ρ(β ) = (ωn,...,ω 0) ∈ τA2p−n
+A (X,p )0.
+Sinceβ is a cycle, ρ(β ) is a cycle. By Proposition 5.6 (2) there is an element
+(ηn+1, · · ·,η 0) ∈ A2p−n− 1
+A (X,p )0
+such that
+ds(ηn+1, · · ·,η 0) = (ωn,...,ω 0) − (0,..., 0,ω ).
+In particular dηn+1 = 0. Since the complex τA∗,−n
+A (X,p )0 is acyclic for all
+n > 0 (Proposition 5.6) we can ﬁnd an element ˜ ηn+1 ∈ A2p− 1,−n− 1
+A (X,p )0
+such that d˜ηn+1 =ηn+1. Then, one can verify that
+β ′ :=β − ds ((ηn+1, ˜ηn+1), (ηn, 0), · · ·, (η0, 0)) = ((0,g ′
+n),..., (0,g ′
+1), (ω,g ′
+0)).
+Since ˜ηn+1 is a smooth form, cl(0 ,g ′
+n) = cl(ωn,gn) = cl(Z). Therefore
+δZ +d[g′
+n] = 0.
+This equation, plus the condition that dsβ ′ = 0 implies that ( g′
+n,...,g ′
+0) is
+a loose Green form for Z. □
+Proposition 6.9. LetZ ∈ Zp(X,n )0 be a cycle and g = (gn,...,g 0) a loose
+Green form for Z. Assume that g has singular support in W ∈ Z p
+n. Then
+there are elements un,...,u 0,with
+uk ∈ A2p−n+k− 2
+log (X × □k \ |W |k,p )0
+such that
+g′
+n :=gn +dun ∈ A2p− 1
+log (X × □n \ |Z|n,p )0,(6.7)
+g′
+k :=gk + (− 1)n−k− 1δuk+1 +duk ∈ A2p−n+k− 1
+log (X × □k \ |Z|k,p )0,(6.8)
+fork = 0,...,n − 1. In consequence g′ = (g′
+n,...,g ′
+0) is a Green form for Z.
+
+=== PDF page 40 ===
+40 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Proof. We ﬁrst note that the cohomology of the complex A∗
+|Z|k
+(X × □k,p )0,
+ﬁts in a long exact sequence
+→ Hr(A∗
+|Z|k (X × □k,p )0) → Hr
+D,|Z|k(X × □k,p ) → Hr
+D,|Z|k∩Hk (Hk,p ) → ...
+We now prove the existence of un. Since Z ∈ Zp(X,n )0 the cohomology
+class of Z with supports
+[Z] ∈ H 2p
+D,|Z|(X × □n,p )
+satisﬁes [Z] |Hn= 0. Therefore it lifts to a class in
+H 2p(A∗
+|Z|(X × □n,p )0).
+This lifting is unique because H 2p− 1
+A,|Z|∩Hn
+(Hn,p ) = 0 by semipurity and the
+hypothesis that Z intersects properly all the faces.
+The pair (0,gn) represents the class of Z in the cohomology of the complex
+A∗
+|W |n
+(X × □n,p )0. Therefore there exists a pair
+(ηn,un) ∈ A2p− 1
+|W |n
+(X × □n,p )0
+such that
+(0,gn) − d(ηn,un) ∈ A2p
+|Z|(X × □n,p )0.
+In particular equation (6.7) is satisﬁed. Note that this pro of work also when
+n = 0, where Hn = ∅.
+Assume now that n > 0, that 0 ≤ k ≤ n − 1 and that the forms
+un,...,u k+1 have been found. We have to show the existence of uk. Using
+the conditions satisﬁed by the gk and the uk one readily checks that
+(6.9) d(gk + (− 1)n−k+1δuk+1) ∈ A2p−n+k
+log (X × □k \ |Z|k,p )0
+Using semi-purity of Deligne-Beilinson cohomology and Pro position 5.6 one
+can prove that the map
+Hr(A∗
+log(X × □k \ |Z|k,p )0) → Hr(A∗
+log(X × □k \ |W |k,p )0)
+is injective for r = 2p − 1 and an isomorphism for r< 2p − 1. In particular,
+since k ̸= n − 1, it is injective for r = 2p − n +k and surjective for r =
+2p − n +k − 1. Thus the existence of uk follows from Lemma 6.10 below.
+The last statement is clear form the deﬁnition of the g′
+k. □
+Lemma 6.10. Let A∗ → B∗ be an injective morphism of complexes such
+that the map Hr(A∗) → Hr(B∗) is injective for r = n and surjective for
+r = n − 1. Let x ∈ Bn− 1 such that dx ∈ An. Then there is an element
+y ∈ Bn− 2 such that
+x +dy ∈ An− 1.
+Proof. The element dx ∈ An is closed in the complex A∗ and exact in the
+complex B∗. By the injectivity condition it is exact in A∗. So there is z ∈
+An− 1 withdx =dz. The element x − z ∈ Bn− 1 is closed. By the surjectivity
+condition its cohomology class lies in the image of the cohom ology of A∗.
+Thus there is an element y ∈ Bn− 2 such that
+x − z +dy ∈ An− 1
+proving the lemma. □
+
+=== PDF page 41 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 41
+Proposition 6.11. Let Z ∈ Zp(X,n )0 be a cycle and g = (gn,...,g 0) a
+Green form for Z. Then there is an element
+u ∈ A2p− 2
+log (X × □n \ |Z|,p )0
+such that (gn +du,gn− 1 +δu,gn− 2,...,g 0) is a basic Green form for Z.
+Proof. By simplicity we assume that Z is a prime cycle. The general case
+follows from this one by linearity. By [BG94b, Lemma 4.6] a ba sic Green
+formg′ forZ onX × (P1)n exists. By [BG97, Proposition 5.5 (1)] there exist
+u ∈ A2p− 2
+log (X × □n \ |Z|,p ) and α ∈ A2p− 1
+log (X × □n,p ) such that, on X × □n,
+gn +du =g′ +α.
+Since g′ +α is a basic Green form for Z on X × □n, the proposition is
+proved. □
+Theorem 6.12. Let Z ∈ Zp(X,n )0 be a cycle (that is, δZ = 0 ). Then a
+basic Green form for Z exists.
+Proof. Follows from propositions 6.8, 6.9 and 6.11. □
+Given a Green form gZ , we next want to extract a Green current corre-
+sponding to it.
+Proposition 6.13. Let Z ∈ Zp(X,n )0 be a cycle and gZ = (gn,...,g 0) a
+loose Green form for Z. Then the current
+[gZ ] :=
+n∑
+i=0
+(p1)∗[gi ·Wi]
+is a Green current for Z.
+Proof. For simplicity we compute on the Thom-Whitney simple. Stric tly
+speaking, Lemma 4.22 does not apply here because gZ is not a basic Green
+form. Nevertheless [BG94b, Proposition 3.3] still implies that all the forms
+gi ·Wi are locally integrable. Let W be the singular support of gZ . Arguing
+as in Proposition 6.11, there is an element
+u ∈ A2p− 2
+log (X × □n \ |W |n,p )0
+such that g′
+n := gn +du is a basic Green form for Z on X × □n. Write
+g′
+n− 1 =gn− 1 +δu andg′
+k =gk fork ≤ 2. Since, using Lemma 4.22 and (5.7),
+d(p1)∗[u ·Wn] = (p1)∗[du ·Wn] + (p1)∗[δu ·Wn− 1],
+it is enough to prove the result for g′
+Z = (g′
+n,...,g ′
+0). Thus from now on we
+assume that gn is a basic Green form for Z on X × □n.
+By Lemma 4.22 again we have the residue relation
+d[gn ·Wn] = −δZ ·Wn − [δgn ·Wn− 1],
+and for r<n , the relations
+d[gr ·Wr] − [dgr ·Wr] = ( − 1)n−r+1[δgr ·Wr− 1].
+
+=== PDF page 42 ===
+42 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Using the above residue relations, and the step relations de ﬁning gZ, we
+compute
+d[gZ ] =
+n∑
+i=0
+d(p1)∗[gi ·Wi]
+=
+n∑
+i=0
+(p1)∗d[gi ·Wi]
+= − (p1)∗(δZ ·Wn) +
+n∑
+i=1
+(− 1)n−i+1(p1)∗[δgi ·Wi− 1]
+  
+u
++
+n− 1∑
+i=0
+(− 1)n−i− 1(p1)∗[δgi+1 ·Wi]
+  
+v
++ω (gZ)
+=ω (gZ) − (p1)∗(δZ ·Wn)
+=ω (gZ) − P (Z),
+since u and v have opposite signs, they cancel. This proves the statement .
+□
+Proposition 6.14. LetZ ∈ Zp(X,n )0 be a cycle, and ˜gZ a class of A-Green
+currents for Z. Then there exists a basic A-Green form gZ such that
+[gZ] ∈ ˜gZ.
+Proof. By Theorem 6.12, a basic Green form g′
+Z = (gn,...,g 0) for Z exists.
+By Proposition 6.13 the current [ g′
+Z ] is a Green current for Z. By Lemma
+6.4, there is a current u ∈ A2p−n− 2
+D (X,p ) and a form v ∈ A2p−n− 1(X,p ) such
+that
+gZ − [g′
+Z ] = v +du.
+Writing gZ = (gn,...,g 0 +v) we obtain the result. □
+We next discuss when two Green forms give rise to the same Gree n cur-
+rent.
+Proposition 6.15. Let Z ∈ Zp(X,n )0 be a cycle and let g = (gn,...,g 0)
+and g′ = (g′
+n,...,g ′
+0) be two loose Green forms for the cycle Z with singular
+support contained in a subset W ∈ Z p
+n. Then
+(6.10) [ g]∼ = [g′]∼
+if and only if there are elements un,...,u 0,with
+uk ∈ A2p−n+k− 2
+log (X × □k \ |W |k,p )0
+such that
+g′
+n − gn =dun
+g′
+k − gk = (− 1)n−k− 1δuk+1 +duk, k = 0,...,n − 1.
+
+=== PDF page 43 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 43
+If g and g′ are Green forms for Z then we can choose
+uk ∈ A2p−n+k− 2
+log (X × □k \ |Z|k,p )0.
+Proof. Assume that such elements exist. Write
+u =
+n∑
+i=0
+(p1)∗[ui ·Wi,A].
+A computation similar to the one in the proof of Proposition 6 .13 shows
+that
+[g′] − [g] = du
+so [ g′] and [ g] represent the same class of Green currents.
+Conversely, assume that equation (6.10) is satisﬁed. Write g′′ = g′ − g.
+Then g′′is a loose Green form for the cycle zero ans singulr support co ntained
+inW . Moreover ω (g′′) = 0. Applying Proposition 6.9 to g′′we ﬁnd elements
+u′
+n,...,u ′
+0 such that
+αn :=gn − g′
+n +du′
+n ∈ A2p− 1
+log (X × □n,p )0,
+αk :=gk − g′
+k + (− 1)n−k− 1δu′
+k+1 +du′
+k ∈ A2p−n+k− 1
+log (X × □k,p )0,
+for k = 0,...,n − 1. Therefore
+α := (0,α n,...,α 0) ∈ τA2p−n− 1
+A (X,p )0.
+The properties of Green form imply that α is closed. By Proposition 5.6 (1)
+and induction over n − k, we can ﬁnd elements u′′
+n,...,u ′′
+1 such that
+0 = αn +du′′
+n,
+0 = αk + (− 1)n−k− 1δu′′
+k+1 +du′′
+k, k = 1,...,n − 1.
+So α is cohomologous to the element
+(0,..., 0,α 0 + (− 1)n− 1δu′′
+1)
+Now equation (6.10) implies that α 0 + ( − 1)n− 1δu′′
+1 is a boundary in the
+complex A∗(X,p ), so there is a u′′
+0 such that
+α 0 + (− 1)n− 1δu′′
+1 +du′′
+0 = 0.
+Writinguk =u′
+k +u′′
+k we obtain the elements needed to prove the converse
+statement.
+The last statement is the particular case when W = |Z|. □
+6.3. F unctorial properties of Green currents and Green forms. We
+next study the functorial properties of Green currents and G reen forms. For
+the direct image it is better to work with Green currents, whi le for inverse
+images it is necessary to work with Green forms.
+As in the classical case, for the direct image to exists at the level of Green
+currents, we need a smooth proper map.
+Proposition 6.16. Let f be a map between smooth projective complex va-
+rieties. Let Z ∈ Zp(X,n ) be a cycle and gZ a Green current for Z. Then,
+if f is smooth of ω (gZ ) = 0 , then the current f∗gZ is a Green current for
+the cycle f∗Z.
+
+=== PDF page 44 ===
+44 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Proof. Assume that f is smooth, then the compatibility of direct images
+with the diﬀerential of currents, Proposition 5.5 and the fac t that the direct
+image of a smooth form by a smooth map is again a smooth from we o btain
+df∗gZ =f∗dgZ =f∗[ω (gZ )] − f∗P(Z) = [f∗ω (gZ )] − P (f∗Z)
+proving the result in this case. If f is not smooth but ω (gZ ) = 0, then
+df∗gZ =f∗dgZ = −f∗P(Z) = −P (f∗Z)
+proving the result in the remaining case. □
+We next study the inverse image. The inverse image is only deﬁ ned for
+classes of Green currents and not for Green currents. Let f : X → Y be a
+morphism of smooth projective varieties and Z ∈ Zp
+f (X,n )0 be a cycle that
+is in good position with respect to f . Let ˜gZ be a class of Green currents for
+Z. Choose a basic Green form gZ = (gn,...,g 0) for Z such that [ gZ] ∈ ˜gZ .
+We write
+f ∗g := ((f × Id□n)∗gn,...,f ∗g0).
+For shorthand write g′
+k = (f × Id□k )∗gk. By the functoriality of all the
+operations involved and Lemma 4.22, it is easy to check that f ∗gZ satisﬁes
+the conditions
+(1) δf ∗Z +d[g′
+n] = 0,
+(2) ( − 1)n−k+1δg′
+k +dg′
+k− 1 = 0, k = 2, · · ·,n .
+(3) ( − 1)nδg′
+1 +dg′
+0 =f ∗(ω (˜gZ )).
+Since Z is in good position with respect to f , f − 1|Z|k has codimension p
+and f ∗gZ a loose Green form for f ∗Z. In general it is not a Green form
+because |f ∗Z|k may not agree with f − 1|Z|k.
+Proposition 6.17. With the previous notation, the current [f ∗gZ] is a
+Green current for f ∗Z. Moreover, g′
+Z is another choice of Green form for
+Z with [gZ ]∼ = [g′
+Z]∼ , then
+[f ∗gZ ]∼ = [f ∗g′
+Z ]∼.
+That is, the class of [f ∗gZ ] does not depend on the choice of gZ.
+Proof. The ﬁrst statement is proved using the same argument as in the
+proof of Proposition 6.13. To prove the second statement Let g and g′ be
+two Green forms for Z representing the same class of green currents. By
+Proposition 6.15, there are elements uk ∈ A2p−n+k− 2
+log (X × □k \ |Z|k,p )0,
+k = 0,...,n satisfying the conditions in the proposition. Then the elem ents
+f ∗uk satisfy the same conditions for the Green forms f ∗gZ and f ∗g′
+Z, so
+they represent the same class of Green currents. □
+From the last proposition, and for cycles Z ∈ Zp
+f (Y,n )0 we can deﬁne an
+inverse image for a class of Green currents as
+f ∗˜gZ := [f ∗gZ]∼,
+for any choice of green forms of logarithmic type gZ ofZ, such that [gZ ] ∈ ˜gZ .
+
+=== PDF page 45 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 45
+6.4. The ∗-product. In this section we will give the deﬁnition of the prod-
+uct of Green currents. Since we want a graded-commutative an d associative
+product we will work in the Thom-Whitney complex. So in this s ection
+A = DTW.
+We start by giving the deﬁnition of the ∗-product of Green forms and
+Green currents.
+Deﬁnition 6.18. Let Z ∈ Zp(X,n )0 and W ∈ Zq(X,m )0 be cycles in the
+normalized complex, intersecting properly as in Deﬁnition 3.10. Let gZ be
+a Green current for the cycle Z and let gW be a basic Green form for the
+cycle W with components
+gW = (g′
+m,...,g ′
+0).
+Let ωZ = ω (gZ ) and ωW = ω (gW ). We denote formally the product of
+currents
+P(Z) ·[gW ] :=
+m∑
+j=0
+(p1)∗
+(
+δZ ·Wn ·g′
+j ·Wj
+)
+,
+where δZ ·Wn ·g′
+j ·Wj is seen as a current in X × (P1)n+m as in Deﬁnition
+4.20 and p1 : X × (P1)n+m → X is the projection. Then the ∗-product of the
+Green current gZ and the Green form gW is the current deﬁned as
+gZ ∗ gW := (− 1)nP(Z) ·[gW ] +gZ ·ωW
+Proposition 6.19. Let Z, W , gZ and gW be as in Deﬁnition 6.18. Then
+the current gZ ∗ gW satisﬁes
+P(Z ·W ) +d(gZ ∗ gW ) = [ωZ ·ωW ].
+Hence is a Green current for the product Z ·W .
+Proof. We compute, using Lemma 4.22, the fact that Z is a cycle, the prop-
+erties deﬁning Green forms and the properties of the Wang for ms (5.7)
+d(gZ ∗ gW ) = ( − 1)n
+m∑
+j=0
+(p1)∗
+(
+d(δZ ·Wn ·g′
+j ·Wj)
+)
++d(gZ ·ωW )
+= (− 1)n
+m∑
+j=0
+(p1)∗
+(
+δδZ ·Wn− 1 ·g′
+j ·Wj
+)
+− (p1)∗ (δZ·W ·Wn+m)
++
+m− 1∑
+j=0
+(p1)∗
+(
+δZ ·Wn ·dg′
+j ·Wj
+)
++
+m∑
+j=1
+(− 1)m−j− 1(p1)∗
+(
+δZ ·Wn ·δg′
+j ·Wj− 1
+)
++ [ωZ ·ωW ] − P (Z) ·ωW
+= −P (Z ·W ) + (p1)∗(δZ ·Wn ·ωW ) + [ωZ ·ωW ] − P (Z) ·ωW
+= −P (Z ·W ) + [ωZ ·ωW ].
+□
+
+=== PDF page 46 ===
+46 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Proposition 6.20. Ifg′
+Z is another Green current for Z and g′
+W is another
+Green form for W with
+˜gZ = ˜g′
+Z, [gW ]∼ = [g′
+W ]∼,
+then
+(gZ ∗ gW )∼ = (g′
+Z ∗ g′
+W )∼.
+Proof. WritegZ − g′
+Z =dc. Then
+gZ ∗ gW − g′
+Z ∗ gW = (dc) ·ω (gW ) = d(c ·ω (gW )).
+Thus (gZ ∗ gW )∼ = (g′
+Z ∗ gW )∼ . Applying Proposition 6.15 to g′
+W and g′
+W
+we obtain a tuple u =um,...,u 0. Deﬁne
+P(Z) ·[u] =
+m∑
+j=0
+(p)∗ (δZ ·Wn ·uj ·Wj)
+then, using Lemma 4.22, one can verify that
+g′
+Z ∗ g′
+W − g′
+Z ∗ gW =d(P(Z) ·[u]).
+Thus (g′
+Z ∗ g′
+W )∼ = (g′
+Z ∗ gW )∼ . □
+In view of the previous proposition the following deﬁnition makes sense.
+Deﬁnition 6.21. Let Z ∈ Zp(X,n )0 and W ∈ Zq(X,m )0 be cycles inter-
+secting properly and ˜gZ and ˜gW classes of Green currents for Z and W .
+Choose any representative gZ of ˜gZ and a Green form gW with [ gW ] ∈ ˜gW .
+Then the ∗-product of ˜gZ and ˜gW is deﬁned as
+˜gZ ∗ ˜gW = ((− 1)nP(Z) ·[gW ] +gZ ·ω (gW ))∼ .
+Theorem 6.22. Let Z ∈ Zp(X,n )0, W ∈ Zq(X,m )0 and T ∈ Zr(X,ℓ)0
+cycles such that W intersects properly Z and T , Z intersect properly W ·T
+and T intersects properly Z ·W . Let ˜gZ , ˜gW and ˜gT be classes of Green
+currents for Z, W and T respectively. Then
+(1) ˜gZ ∗ ˜gW = (− 1)nm˜gW ∗ ˜gZ.
+(2) ˜gZ ∗ (˜gW ∗ ˜gT ) = ( ˜gZ ∗ ˜gW ) ∗ ˜gT.
+Proof. We start by proving the commutativity. Choose gZ = (gn,...,g 0)
+and gW = (g′
+m,...,g ′
+0) basic Green forms for Z andW withgZ := [gZ] ∈ ˜gZ
+and gW := [gW ] ∈ ˜gW . We deﬁne
+[gZ ] · P(W ) :=
+n∑
+i=0
+(p1)∗ (gi ·Wi ·δW ·Wm),
+and
+gZ ∗′gW := [gZ ] · P(W ) + (− 1)nω (gZ ) ·gW.
+We also deﬁne the product of currents
+[gZ ] ·[gW ] =
+n∑
+i=0
+m∑
+j=0
+(p1)∗
+(
+gi ·Wi ·g′
+j ·Wj
+)
+Then, using Lemma 4.22,
+d([gZ ] ·[gW ]) =
+ωZ ·gW − P (Z) ·[gW ] + (− 1)n− 1gZ ·ωZ) + (− 1)n[gZ] · P(W )).
+
+=== PDF page 47 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 47
+Therefore
+(6.11) ( gZ ∗ gW )∼ = (gZ ∗′gW )∼.
+So we are left to compare gZ ∗′gW and in ( − 1)nmgW ∗ gZ . But inspecting
+all the integrals that appear in both terms, one realizes tha t they are equal
+except for a reordering of the variables of integration. Sin ce the value of an
+integral does not depend on the name of the integration varia bles we deduce
+that
+(gZ ∗ gW )∼ = (− 1)nm(gW ∗ gZ)∼.
+We next prove the associativity. We choose basic Green forms for the
+cycles as follows
+gZ = (gn,...,g 0), g Z := [gZ] ∈ ˜gZ, ω Z :=ω (˜gZ ),
+gW = (g′
+n,...,g ′
+0), g W := [gW ] ∈ ˜gW, ω W :=ω (˜gW ),
+gT = (g′′
+n,...,g ′′
+0 ), g T := [gT ] ∈ ˜gT, ω T :=ω (˜gT ).
+We deﬁne the current
+[gZ ] · P(W ) ·[gT ] =
+n∑
+i=0
+ℓ∑
+k=0
+gi ·Wi ·δW ·Wm ·g′′
+k ·Wk.
+Then, using again Lemma 4.22,
+d
+(
+(− 1)m[gZ ] · P(W ) ·[gT ] + [gZ ] ·[gW ] ·ωT
+)
+= (− 1)m (ωZ · P(W ) ·[gT ] − P (Z ·W ) ·[gT ])
++ (− 1)n (− [gZ] · P(W ) ·ωT + [gZ ] · P(W ·T ))
++ (ωZ ·[gW ] ·ωT − P (Z) ·[gW ] ·ωT )
++ (− 1)n (− [gZ] ·ωW ·ωT + [gZ ] · P(W ) ·ωT )
+= (− 1)n(
+gZ ∗′ (gW ∗ gT ) − (gZ ∗ gW ) ∗ gT
+)
+.
+Applying equation (6.11) we obtain the second statement of t he theorem.
+□
+The product of Green forms is compatible with inverse images and there
+is a projection formula that relates the product, the invers e image and the
+direct image. The next result can be veriﬁed formally thanks to Lemma
+4.22 and the corresponding properties of forms and currents .
+Proposition 6.23. Let f : Y → X be a morphism of complex projective
+manifolds, Let Z ∈ Zp(X,n )0 and W ∈ Zq(X,m )0 cycles in good position
+with respect to f that intersect properly and such that Z ·W is also in good
+position with respect to f and T ∈ Zr(Y,ℓ )0 a cycle that intersects properly
+f ∗Z. Let ˜gZ , ˜gW and ˜gT be classes of Green currents for Z, W and T
+respectively. Then
+(1) f ∗(˜gZ ∗ ˜gW ) = f ∗˜gZ ∗f ∗˜gW ;
+(2) f∗(f ∗˜gZ ∗ ˜gT ) = ˜gZ ∗f∗˜gT .
+
+=== PDF page 48 ===
+48 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+7. Higher arithmetic Chow groups
+In this section we present a deﬁnition of higher arithmetic C how groups for
+a smooth and projective variety X of dimensiond, deﬁned over an arithmetic
+ﬁeld F .
+Adapting Deligne-Soul´ e proposal for higher arithmeticK theory to higher
+arithmetic Chow groups, we can deﬁne them as the relative hom ology of the
+cycle class map between Bloch cycle complex and a complex tha t computes
+Deligne-Beilinson cohomology. We will denote by ˆCH
+∗
+(X, ∗)0 the groups
+obtained following this idea. They ﬁt in a long exact sequenc e
+· · · →H 2p−n− 1
+D (X, R(p)) →
+ˆCH
+p
+(X,n )0 → CHp(X,n ) → H 2p−n
+D (X, R(p)) → ...
+This method is followed by Goncharov [Gon05] and by Burgos an d Feliu
+[BGF12].
+Takeda [Tak05] has proposed a new deﬁnition of higher arithm etic K-
+groups that map surjectively over the higher K groups. Translating his idea
+to higher arithmetic Chow groups, one sought to ﬁnd groups ˆCH
+∗
+(X, ∗) that
+ﬁt into an exact sequence of the form
+CHp(X,n + 1) → D 2p−n− 1(X,p )/ ImdD → ˆCH
+p
+(X,n ) → CHp(X,n ) → 0,
+where D∗(X, ∗) is a complex that computes real Deligne-Beilinson cohomol -
+ogy (or absolute Hodge cohomology). For each n,p , the group ˆCH
+p
+(X,n )0
+would be recovered as a special subgroup of ˆCH
+p
+(X,n ). Clearly such a deﬁni-
+tion would depend on the choice of the complex D∗(X, ∗). A deﬁnition along
+these lines was already proposed in Elisenda Feliu’s thesis ([Fel07], §3.10),
+where it was referred to as the modiﬁed higher arithmetic Chow groups .
+Below we give a deﬁnition of such higher arithmetic Chow grou ps which
+is analogous to the one given by Gillet and Soul´ e.
+7.1. Higher arithmetic Chow groups. Throughout this section, we will
+work over an arithmetic ﬁeld . An arithmetic ﬁeld is a triple ( F, Σ,F ∞ ),
+whereF is a ﬁeld, Σ is a non-empty set of complex embeddings֒→C ofF
+andF∞ is a conjugate-linear C-algebra automorphism of CΣ that leaves the
+image of F under the diagonal immersion invariant. Primarily, we will use
+the notation F , and the triple will be understood. Typical examples of an
+arithmetic ﬁeld are number ﬁelds, R and C. Let A be any of the complexes
+that appear in Example 4.17 and let X be a smooth and projective variety
+of dimension d, deﬁned over an arithmetic ﬁeld F .
+Real varieties. SinceX is deﬁned over an arithmetic ﬁeld F , we consider
+the associated complex space
+XC :=
+∐
+σ
+Xσ ∈ Σ, σ :֒→C.
+Then F∞ induces an antilinear involution on XC also denoted F∞ . We
+will denote by σF∞ , the involution of An(XC,p ) given, for any element η ∈
+An(XC,p ), by
+σF∞ (η) =
+F ∗∞ η.
+
+=== PDF page 49 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 49
+Then, the real Deligne-Beilinson cohomology of X is deﬁned as
+Hn
+D(X, R(p)) :=Hn
+D(XC, R(p))σ F∞ ,
+where the superscript σF∞ means the ﬁxed part under σF∞ . The real Deligne
+cohomology of X is the cohomology of the real complex
+An(X,p ) := An(XC,p )σ F∞ ,
+i.e. there is an isomorphism
+Hn
+D(X, R(p)) ∼
+=Hn(A∗(X,p ),d ).
+We will consider this setting for the rest of the article.
+Deﬁnition 7.1. We deﬁne the group of higher arithmetic cycles , denoted
+ˆZp(X,n, A) as the subgroup of Zp(X,n )0 ⊕ ˜A2p−n− 1
+D (X,p ) consisting of pairs
+(Z, ˜gZ ) such that Z is a cycle and ˜gZ is a class of A-Green current for Z.
+We will frequently omit the simbol ˜ over a Green current in an arithmetic
+cycle as it is understood.
+Let ˆZp
+rat(X,n, A) be the subgroup of ˆZp(X,n, A) generated by elements
+of the form
+(δZ, − ˜PA(Z)), for Z ∈ Zp(X,n + 1)0.
+We deﬁne the higher arithmetic Chow groups to be the quotient
+ˆCH
+p
+(X,n, A) := ˆZp(X,n, A)/ ˆZp
+rat(X,n, A).
+Again when A is understood we omit it from the notation.
+Remark 7.2. Similarly, we can deﬁne ˆZp(X,n, A)00 and ˆZp
+rat(X,n, A)00 using
+cycles in the reﬁned normalized complex and obtain
+ˆCH
+p
+(X,n, A) = ˆZp(X,n, A)00/ ˆZp
+rat(X,n, A)00.
+An arithmetic ﬁeld F is a particular case of an arithmetic ring. Therefore
+we have at our disposal the arithmetic Chow groups ˆCH
+p
+(X) deﬁned in
+[GS90]. We can recover these groups using the Deligne comple x D. We
+recall that d is the dimension of X.
+Proposition 7.3. For each p ≥ 0, the assignment
+(7.1) ( Z,gZ ) ↦→ (Z, 2(2πi )d−p+1gZ )
+deﬁnes an isomorphism
+ˆCH
+p
+(X, 0, D)
+∼
+=− → ˆCH
+p
+(X).
+Proof. One has to take care of the diﬀerent normalization used here an d in
+[GS90]. Let Z ∈ Zp(X) be a cycle of codimension p and denote by δtop
+Z the
+current integration along Z with the topologist convention. Then
+(7.2) δZ = 1
+(2πi )d−pδtop
+Z
+Recall the real operator dc =i/ (4π )( ¯∂ − ∂). The diﬀerential
+dD : D2p− 1(X,p ) → D2p(X,p )
+is given by
+(7.3) dD = − 2∂ ¯∂ = 2(2πi )ddc.
+
+=== PDF page 50 ===
+50 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+The condition for g to be a Green current for Z in the sense of loc. cit. is
+that
+ddcg +δtop
+Z is a smooth form .
+Since we are in the case n = 0, we have that P(Z) = δZ . Therefore g is a
+Green current for Z, in the sense of the present paper, if
+− 2∂ ¯∂gZ +δZ is a smooth form .
+Using (7.2) and (7.3) we deduce that g is a Green current for Z in the sense
+of this paper, if and only if 2(2 πi )d−p+1g is a Green current in the sense
+of loc. cit. Therefore the groups of arithmetic cycles are the same in bot h
+cases.
+Now we have to check that the notion of rational equivalence i n both
+theories are equivalent. The main idea is to follow the proof of [Ful84,
+Proposition 1.6].
+Observe that, if Z ∈ Zp(X, 1) is degenerate, then δZ = 0 and P(Z) =
+0. Thus in order to discuss arithmetic rational equivalence at the level of
+ˆZp(X, 0, A) we can use the group Zp(X, 1) instead of Zp(X, 1)0.
+In [GS90] the group of arithmetic cycles rationally equival ent to zero
+is generated by cycles of the form (div f, (2πi )d−p+1i∗[− log |f |2]), where
+i : W → X is the inclusion of a codimension p− 1 subvariety andf ∈ K(W )×
+is a nonzero rational function. The factor (2 πi )d−p+1 comes from (4.1).
+Consider Γf ⊂ W × P1, the graph of f . By sending it to X × P1 and
+restricting to X × □1 we obtain a subvariety Zf ⊂ X × □1. Since it is
+deﬁned as the graph of a nonzero rational function, it inters ect properly the
+faces of X × □1 and determines a pre-cycle also denoted by Zf .
+Now we compute, using (5.8) and (5.9), and the notation there in,
+−P (Zf ) = 1
+2 (p1)∗ι∗[ι∗p∗
+2 logt¯t] = 1
+2i∗[log |f |2].
+while
+δZf =Zf ∩ X × ∞ − Zf ∩ X × 0 = − div(f ).
+In conclusion, the assignment (7.1) sends ( −δZf, P(Zf )) to the arithmetic
+cycle (div f, (2πi )d−p+1i∗[− log |f |2]) and every arithmetic cycle rationally
+equivalent to zero in loc. cit. is also rationally equivalent to zero here.
+Conversely, let Z be an irreducible subvariety of X × □1 intersecting
+properly all the faces. The restriction of the projection p2 : X × □1 → □1
+determines a nonzero rational function f ′ on Z. Let W ⊂ X be the closure
+of the image of Z by the ﬁrst projection and let p : Z → W be the induced
+map. If codim W >p − 1 then one veriﬁes easily that δZ = 0 and P(Z) = 0.
+If codim W = p − 1, write f = NK(X)/K (W )f ′, where NK(Z)/K (W ) is the
+norm of the ﬁeld extension K(Z)/K (W ). then, by the discussion before
+[Ful84, Proposition 1.6]
+δZ = − divf.
+Let i′: Z → X × □1 and i : W → X denote the inclusions. Then, using the
+deﬁnition of the map P and of the norm of a ﬁeld extension,
+P(Z) = p∗
+1
+2i′
+∗[− log |f ′|2] = 1
+2i∗[− log |f |2].
+
+=== PDF page 51 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 51
+In consequence the notions of rational equivalence agree an d we obtain the
+result. □
+Notation 7.4. Let F be an arithmetic ﬁeld and X a smooth projective
+variety of dimension d deﬁned over F . Let A be any of the complexes in
+Diagram (4.9). When A has been ﬁxed, we will often drop the suﬃx/preﬁx
+A from the deﬁnition. For example, the higher arithmetic Chow groups for
+a ﬁxed complex A will simply be denoted by ˆCH
+∗
+(X, •), and the Goncharov
+regulator by P.
+Remark 7.5. Let
+B
+ϕ →→ A
+ψ
+←←
+be two of the complexes of Example 4.17 with the correspondin g morphisms.
+Then, for each n,p there are induced morphisms
+ˆCH
+p
+(X,n, B)
+ϕ →→ ˆCH
+p
+(X,n, A)
+ψ
+←← .
+7.2. Exact sequences. Like the usual arithmetic Chow groups, the higher
+arithmetic version comes equipped with the following natur al maps:
+˜A2p−n− 1 a− → ˆCH
+p
+(X,n, A), b ↦→ [(0, [b])],
+ˆCH
+p
+(X,n, A)
+ζ
+− →CHp(X,n ), [(Z,g )] ↦→ [Z],
+ˆCH
+p
+(X,n, A) ω− →ZA2p−n, [(Z,gZ )] ↦→ ω (gZ ).
+We will denote
+ˆCH
+p
+(X,n, A)0 = ker(ω ) ⊂ ˆCH
+p
+(X,n, A),
+and write
+ˆCH
+p
+(X,n, A)0 ι− →, ˆCH
+p
+(X,n, A), [(Z,gZ )] ↦→ [(Z,gZ )],
+ZA2p−n− 1 b− →ˆCH
+p
+(X,n, A)0, b ↦→ [(0,b )].
+Remark 7.6. In a later sequel, we will show that for n > 0 the groups
+ˆCH
+p
+(X,n, A)0 are isomorphic to the higher arithmetic Chow groups deﬁned
+in [BGF12]. Hence they don’t depend on the complex A.
+Let ρ : CH p(X,n ) → H 2p−n
+D (X, R(p)) denote the cubical Goncharov reg-
+ulator. Recall that it is represented at the level of complex es by the map P,
+and agrees, after composing with the isomorphism between K-theory and
+higher Chow groups with Beilinson’s regulator.
+Denote also by ρ : CH p(X,n ) → ˜A2p−n the composition
+CHp(X,n ) P− →H 2p−n
+D (X, R(p))֒→˜A2p−n.
+This map is given by [ Z] ↦→ ˜ω (gZ ), for a choice of Green current gZ for Z,
+because P(Z) is cohomologous to ω (gZ ).
+Analogous to the exact sequences that arise for arithmetic C how groups,
+we have the following exact sequences:
+
+=== PDF page 52 ===
+52 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Theorem 7.7. The following sequences are exact
+(1)
+CHp(X,n + 1)
+ρ
+− → ˜A2p−n− 1 a− → ˆCH
+p
+(X,n, A)
+ζ
+− →CHp(X,n ) → 0.
+(2)
+CHp(X,n + 1)
+ρ
+− →H 2p−n− 1
+D (X, R(p)) a− → ˆCH
+p
+(X,n, A)
+ζ⊕ω
+− − →
+CHp(X,n ) ⊕ ZA2p−n → H 2p−n
+D (X, R(p)) → 0.
+(3)
+CHp(X,n + 1)
+ρ
+− → ˜A2p−n− 1 a− → ˆCH
+p
+(X,n, A)0 ζ
+− →CHp(X,n )0 → 0,
+where for (3), CHp(X,n )0 = ker(ρ).
+Proof. Since the ideas involved in all the three sequences are simil ar in na-
+ture, we show the proof for (1), leaving the rest to the reader . We ﬁrst show
+the exactness at ˆCH
+p
+(X,n, A): The inclusion im( a) ⊂ ker(ζ) is obvious. So
+we prove the other inclusion. Notice that ζ([Z,gZ ]) = 0 means the class
+[Z] = 0 ∈ CHp(X,n ). So Z = δ(Z ′) for some precycle Z ′ ∈ Zp(X,n + 1)0.
+We have the following relations in ˆCH
+p
+(X,n, A):
+[(Z,gZ )] = [(Z,gZ )] − [(δ(Z ′), −P (Z ′))] = [(0,gZ + P(Z ′))].
+Let g′
+Z = gZ + P(Z ′), then dg′
+Z = d(gZ + P(Z ′)) = [ ω (gZ )]. Hence, from
+Lemma 6.4, ˜g′
+Z = [η]∼ , for some smooth form η ∈ A2p−n− 1. Thus [(Z,gZ )] =
+a(˜η), and we are done. Next we show the exactness at ˜A2p−n− 1. For an
+element [Z] ∈ CHp(X,n + 1), we have a(ρ([Z])) = [(0, [ω (gZ ))]. Now, since
+Z is a cycle, at the level of higher arithmetic Chow groups, we h ave
+[(0,ω (gZ ))] = [(δ(Z), P(Z))] + [(0,dgZ )] = [(δ(−Z), −P (−Z))],
+which is zero. Thus im( ρ) ⊂ ker(a). On the other hand, if a(˜η) = 0 for
+any element ˜η ∈ ˜A2p−n− 1, then (0 , [η]) = ( δ(Z ′), −P (Z ′)) + (0,du ). Thus
+δ(Z ′) = 0, hence [ Z ′] ∈ CHp(X,n + 1), and du − P (Z ′) = [η]. This means
+that if we take [ −Z ′] ∈ CHp(X,n + 1), then ρ([−Z ′]) = ˜ω (u) = ˜η. This
+shows the inclusion ker( a) ⊂ im(ρ). □
+7.3. Direct and inverse images. We ﬁx an arithmetic ﬁeld F in this
+discussion.
+7.3.1. Direct images.
+Theorem 7.8. Let f : X → Y be a morphism of smooth equidimensional
+projective varieties over F of relative dimension e. Since X and Y are
+assumed to be projective, the morphism f is proper.
+(1) Let Z ∈ Zp(X,n )0 be a cycle, gZ a Green current for Z and ωZ =
+ω (gZ ). If either ωZ = 0 or the map f is smooth, then f∗gZ is a
+Green current for the cycle f∗Z.
+(2) There is a morphism
+f∗ : ˆCH
+p
+(X,n )0 → ˆCH
+p−e
+(Y,n )0,
+given by (Z,gZ ) ↦→ (f∗Z,f ∗gZ ).
+
+=== PDF page 53 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 53
+(3) If f is smooth, there is a morphism
+f∗ : ˆCH
+p
+(X,n ) → ˆCH
+p−e
+(Y,n ),
+given by (Z,gZ ) ↦→ (f∗Z,f ∗gZ ).
+(4) The direct image of higher arithmetic Chow groups is compatibl e with
+the direct image of higher Chow groups, with the direct image i n
+Deligne-Beilinson cohomology and, when f is smooth with the direct
+image of diﬀerential forms. In particular, all the exact sequ ences of
+Theorem 7.7 give rise to commutative diagrams.
+(5) The direct image is functorial, that is, if g : Y → Z is another mor-
+phism then (f ◦g)∗ =f∗ ◦g∗.
+Proof. Note that (1) is essentially the content of Proposition 6.16 . Again
+by the compatibility of direct images with the diﬀerential of currents and
+Proposition 5.5, we see that the maps in (2) and 3 are well deﬁn ed. The use
+of (f∗Z,f ∗gZ ), instead of ( f∗Z,f ∗˜gZ ) is justiﬁed in this deﬁnition from the
+commutativity relation f∗du =d(f∗u), for any current u.
+The compatibility with the other direct images and the funct oriality can
+be veriﬁed easily. □
+7.3.2. Inverse images. The next result is the existence of inverse images. As
+in the previous section the ﬁeld F and the complex A are ﬁxed.
+Letf : X → Y be a morphism of smooth projective varieties over F . The
+higher arithmetic Chow groups can be deﬁned using cycles in g ood posi-
+tion with respect to f . Denote by ˆZp
+f (Y,n, A) the subgroup of ˆZp(Y,n, A)
+consisting of pairs ( Z, ˜gZ ) with Z ∈ Zp
+f (Y,n )0, and by ˆZp
+f,rat(Y,n, A) the
+subgroup of ˆZp
+rat(Y,n, A) consisting of elements of the form
+(δZ, − ˜PA(Z)), for Z ∈ Zp
+f (Y,n + 1)0.
+Lemma 7.9. The natural map
+ˆZp
+f (Y,n, A)
+ˆZp
+f,rat(Y,n, A)
+→ ˆCH
+p
+(Y,n, A)
+is an isomorphism.
+Proof. Repeating the proof of Theorem 7.7 (1) and using Corollary 3. 9 one
+sees that there is a commutative diagram with exact rows
+CHp(X,n + 1) →→
+˜A2p−n− 1 →→
+ˆZ p
+f (Y,n,A)
+ˆZ p
+f,rat(Y,n,A)
+→→
+↓↓
+CHp(X,n ) →→ 0
+CHp(X,n + 1) →→ ˜A2p−n− 1 →→ ˆCH
+p
+(X,n, A) →→ CHp(X,n ) →→ 0
+from which the lemma follows. □
+We use the previous lemma to deﬁne inverse images. Let ( Z, ˜gZ ) ∈
+ˆZp
+f (Y,n, A). By Proposition 6.17, the pair ( f ∗Z,f ∗˜gZ ) is an arithmetic cycle
+on X.
+
+=== PDF page 54 ===
+54 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Theorem 7.10. Letf : X → Y be a morphism of smooth projective varieties
+over F .
+(1) The previous construction induces a morphism
+f ∗ : ˆCH
+p
+(Y,n ) → ˆCH
+p
+(X,n )
+that sends ˆCH
+p
+(Y,n )0 to ˆCH
+p
+(X,n )0.
+(2) The inverse image of higher arithmetic Chow groups is compatib le
+with the inverse image of higher Chow groups, with the inverse im-
+age in Deligne-Beilinson cohomology and with the inverse im age of
+diﬀerential forms. In particular, all the exact sequences of Theorem
+7.7 give rise to commutative diagrams.
+(3) The inverse image is functorial, that is, if g : Y → Z is another
+morphism then (f ◦g)∗ =g∗ ◦f ∗.
+Proof. Let α ∈ ˆCH
+p
+(Y,n ). From Lemma 7.9, we can write α = [(Z, ˜gZ )],
+with Z ∈ Zp
+f (Y,n )0. Then f ∗(α ) = [(f ∗Z,f ∗˜gZ )]. In view of Lemma 7.9, to
+see that f ∗ is well deﬁned as a map between higher arithmetic Chow groups ,
+we need to show that, for any precycle Z ′ ∈ Zp
+f (Y,n + 1)0, the relation
+f ∗(− ˜P(Z ′)) = − ˜P(f ∗Z ′)
+holds, where the inverse image in the left hand side is the inv erse image of
+classes of Green currents. To compute the inverse image on th e left side we
+need a basic Green form for δ(Z ′) representing the class − ˜P(Z ′).
+Since Z ′ ∈ Zp
+f (Y,n + 1) 0, its class in CH p(Y × □n+1) is zero, because,
+(δ1
+1)∗Z ′ = 0 and (δ1
+1)∗ induces an isomorphism between CH p(Y × □n+1) and
+CHp(Y × □n). Therefore there exists a basic Green form gn+1 for Z ′ on
+Y × □n+1 (Deﬁnition 4.19) such that dgn+1 = 0. Then
+(7.4) gδ(Z ′) = (δgn+1, 0, 0, · · ·, 0)
+is a basic Green form for δ(Z ′). Hence, from Proposition 6.13 we know that
+the corresponding current is a Green current for δ(Z ′). We compute, using
+Lemma 4.22
+d((p1)∗[gn+1 ·Wn+1]) = − (p1)∗(δZ ′ ·Wn+1) − (p1)∗[δgn+1 ·Wn]
+= −P (Z ′) − [gδ(Z ′)],
+which implies that gδ(Z ′) represents the class − ˜P(Z ′). So f ∗(− ˜P(Z ′)) =
+[f ∗gδ(Z ′)]∼ and f ∗ is well deﬁned. The compatibility with other inverse
+images and the functoriality are left to the reader. □
+7.4. Product structure. The intersection theory of higher Chow groups
+and the ∗-product of Green currents of higher algebraic cycles descr ibed
+in the last section, combines to give an intersection theory at the level of
+higher arithmetic Chow groups. To this end we ﬁrst use Coroll ary 3.13 to
+see that the higher arithmetic Chow groups can be represente d using cycles
+intersecting properly a given cycle.
+Let X be a smooth projective variety over F and W ∈ Zq(X,m ) a pre-
+cycle. Denote by ˆZp
+W (X,n, A) the subgroup of ˆZp(X,n, A) consisting of
+
+=== PDF page 55 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 55
+pairs (Z, ˜gZ ) with Z ∈ Zp
+W (X,n )0, and by ˆZp
+W,rat(X,n, A) the subgroup of
+ˆZp
+rat(X,n, A) consisting of elements of the form
+(δZ, − ˜PA(Z)), for Z ∈ Zp
+W (Y,n + 1)0.
+The following result is proved as Lemma 7.9.
+Lemma 7.11. The natural map
+ˆZp
+W (X,n, A)
+ˆZp
+W,rat(X,n, A)
+→ ˆCH
+p
+(X,n, A)
+is an isomorphism.
+We now ﬁx the complex DTW and denote ˆCH
+p
+(X,n ) = ˆCH
+p
+(X,n, DTW).
+Theorem 7.12. There is a pairing
+ˆCH
+p
+(X,n ) ⊗ ˆCH
+q
+(X,m ) → ˆCH
+p+q
+(X,n +m),
+which is associative and graded commutative with respect to n, and that
+satisﬁes the following properties:
+(1) The maps
+ζ :
+⨁
+p,n≥ 0
+ˆCH
+p
+(X,n ) →
+⨁
+p,n≥ 0
+CHp(X,n ),
+and
+ω :
+⨁
+p,n≥ 0
+ˆCH
+p
+(X,n ) →
+⨁
+p,n≥ 0
+Z D2p−n
+TW (X,p ),
+are multiplicative.
+(2) For a morphism f : X → Y , the pullback
+f ∗ : ˆCH
+p
+(Y,n ) → ˆCH
+p
+(X,n )
+is multiplicative, i.e., given α ∈ ˆCH
+p
+(Y,n ) and β ∈ ˆCH
+q
+(Y,m ), we
+have
+f ∗(α ·β ) = f ∗(α ) ·f ∗(β ).
+Further if f is smooth and proper, the pushforward morphism satis-
+ﬁes the projection formula: Let α ∈ ˆCH
+p
+(Y,n ) and β ∈ ˆCH
+q
+(X,m ).
+Then
+f∗(f ∗(α ) ·β ) = α ·f∗(β ).
+Proof. Let α ∈ ˆCH
+p
+(X,n ) and β ∈ ˆCH
+q
+(X,m ) be two elements in the
+higher arithmetic Chow groups. Choose a representative ( W, ˜gW ) ofβ . From
+Lemma 7.11,α can be represented as (Z, ˜gZ ) withZ intersectingW properly
+as in Deﬁnition 3.10. We deﬁne
+α ·β := [(Z ·W, ˜gZ ∗ ˜gW )].
+We have to show that this product does not depend on the chosen represen-
+tatives.
+
+=== PDF page 56 ===
+56 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Lemma 7.13. Let (W, ˜gW ) as before. Let Z ′ ∈ Zp
+W (X,n +1)0 be a pre-cycle.
+Then
+(− 1)nm˜gW ∗ (− ˜P(Z ′)) = − ˜P(Z ′) ∗ ˜gW = − ˜P(Z ′ ·W ),
+where the ∗-products are deﬁned using that −P (Z ′) is a Green current for
+δZ′.
+Proof of the lemma. By Theorem 6.22 (1), ˜P (Z ′) ∗ ˜gW = (− 1)nm˜gW ∗ ˜P (Z ′),
+so we only need to compute ˜gW ∗ ˜P (Z ′). Let gδ(Z ′) be as in (7.4). Since W
+and δ(Z ′) intersect properly, we compute using Lemma 4.22, the fact t hat
+W is a cycle and that dgn+1 = 0,
+d(p1)∗(δW ·Wm ·gn+1 ·Wn+1)
+= (− 1)m+1(p1)∗
+(
+(δW ·Z ′ ·Wm+n) + (δW ·Wm ·δgn+1 ·Wn)
+)
+= (− 1)m(−P (W ·Z ′) − gW ∗ gδ(Z ′)).
+This shows that
+˜gW ∗ [gδ(Z ′)]∼ = − ˜P(W ·Z ′).
+Since the integrals deﬁning P(W ·Z ′) and ( − 1)nmP(Z ′ ·W ) are the same
+except for the ordering of the variables, we obtain the lemma . □
+Thanks to Lemma 7.13 the product is well deﬁned. Since the pro duct of
+higher cycles intersecting properly is associative, by (2) of Theorem 6.22 we
+deduce that, if Z, W and T are as in Theorem 6.22,
+(
+(Z, ˜gZ ) ·(W, ˜gW )
+)
+·(T, ˜gT ) =
+(
+(Z ·W ) ·T, (˜gZ ∗ ˜gW ) ∗ ˜gT
+)
+=
+(
+Z ·(W ·T ), ˜gZ ∗ (˜gW ∗ ˜gT )
+)
+= (Z, ˜gZ ) ·
+(
+(W, ˜gW ) ·(T, ˜gT )
+)
+.
+We show the graded commutativity in more details. Let α and β be as
+above, with representatives [( Z,gZ )] and [( W,gW )] respectively, such that
+Z ∈ Zp(X,n )00 andW ∈ Zq(X,m )00 intersect properly. Let Hn,m, given in
+(3.9), be the homotopy that proves the graded commutativity of the product
+in the higher Chow groups. Then, using (1) of Theorem 6.22 and (3.10),
+α ·β − (− 1)nmβ ·α = [(Z ·W,gZ ∗gW )] − (− 1)nm[(W ·Z,gW ∗gZ )]
+= [(Z ·W − (− 1)nmW ·Z,gZ ∗gW − (− 1)nmgW ∗gZ )]
+= [(δ(Hn,m(Z ·W )),dv )].
+If we show that P(Hn,m(Z ·W )) = 0, then
+[(δ(Hn,m(Z ⊗ W )),dv )]
+= [(δ(Hn,m(Z ·W )), −P (Hn,m(Z ·W ))] + [(0,dv )] = 0,
+and the graded commutativity follows.
+Lemma 7.14. The equation
+P(Hn,m(Z ·W )) = 0
+holds.
+
+=== PDF page 57 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 57
+Proof of the lemma. In view of the deﬁnition (3.9) of Hn,m, it is enough to
+show that given a pre-cycle T ∈ Zp(X,n )0, and h∗
+n the morphism given by
+(3.8), we have P(h∗
+n(T )) = 0.
+Fonn ﬁxed, denote by p1 : X × □n → X andp′
+1 : X × □n+1 → X the ﬁrst
+projection. Then
+P(h∗
+n(T )) = (p)∗
+(
+δh∗
+n(T ) ·Wn+1
+)
+.
+Since p′
+1 =p1 ◦hn, we rewrite
+P(h∗
+n(T )) = (p1)∗hn∗
+(
+δh∗
+n(T ) ·Wn+1
+)
+.
+Let
+(1) T ′ =h− 1
+n (T ) ⊂ X × □n+1.
+(2) ˜T → T ′ a resolution of singularities of T ′.
+(3)
+T a smooth compactiﬁcation of ˜T ,
+such that there is a map
+hn : T → X × (P1)n,
+extending hn. We write ηn : ˜T → X × □n+1. Then, by deﬁnition,
+hn∗
+(
+δh∗
+n(T ) ·Wn+1
+)
+=
+hn∗[η∗
+nWn+1].
+So it is enough to prove that hn∗[η∗
+nWn+1] = 0. Let ω be an arbitrary smooth
+test form in X × (P1)n. We have to show that
+hn∗[η∗
+nWn+1](ω ) =
+∫
+T
+η∗
+nWn+1 ·h
+∗
+nω = 0.
+The right hand side is an improper integral that can be comput ed in an
+open dense subset of
+T .
+There are open dense subsets UT ⊂ T andWT ⊂ ˜T , such that the induced
+map
+hn : WT → UT,
+is a ﬁbration. Locally in analytic topology, one can write UT = ∪iUi,T, such
+that
+h
+− 1
+n (Ui,T ) ∩ WT =Ui,T × C.
+HereC is the ﬁbre, a smooth curve inside □2 corresponding to the ﬁrst and
+the last coordinate of □n+1. Recall that
+Wn+1 ·h
+∗
+nω =π ∗
+1λ ·π ∗
+2λ · · ·π ∗
+n+1λ ·
+h
+∗
+nω,
+where πi : X × □n+1 → □ is the projection to the i-th coordinate, and
+λ = − 1
+2
+(
+(ε + 1) ⊗ dt
+t + (ε − 1) ⊗ d¯t
+¯t +dε ⊗ logt¯t
+)
+,
+were t is the coordinate of □. From the deﬁnition of hn, and the fact that
+it is locally a ﬁbration, {π ∗
+iλ}n
+i=2 and
+h
+∗
+nω do not depend on the coordinate
+of C. Thus we can write
+hn∗(η∗Wn+1 ·h
+∗
+nω )bi,T = ± (π ∗
+2λ · · ·π ∗
+nλ ·ω )bi,T
+∫
+C
+π ∗
+1λ ·π ∗
+n+1λ.
+Let
+C ⊂ (P1)2 be the closure of C inside ( P1)2, and p : C → Spec(F ) be the
+structural morphism. Then, the integral on the right hand si de is the same
+as P(C) = p∗[W2|C ]. Thus Lemma 7.14 follows from Lemma 7.15 below. □
+
+=== PDF page 58 ===
+58 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Lemma 7.15. LetC ⊂ □2 be a curve that intersects properly all the faces
+of □2 and C ⊂ (P1)2 its closure. Let p : C → SpecF be the structural
+morphism. Then
+p∗[W2 |C] = 0.
+Proof. Letx,y be the coordinates of □2. Then, the part of type (1 , 1) of W2
+is given by
+(W2)(1,1) = 1
+4 (ε2 − 1) ⊗
+(dx
+x ∧ d¯y
+¯y − dy
+y ∧ d¯x
+¯x )
+)
+= 1
+4 (ε2 − 1) ⊗ d
+(
+logx¯x
+(dy
+y + d¯y
+¯y
+))
+.
+The coordinates x and y restricted to C give rational functions on C that
+we denote also by x and y. The fact that C intersects properly the faces of
+□2 implies that div x and div y are disjoint. Denote by f = log x¯x. As is
+customary, if div(y) = ∑npp, then we write
+f (div(y)) =
+∑
+npf (p).
+Since
+1
+2πi
+∫
+C
+d
+(
+fdy
+y
+)
+= −f (divy), 1
+2πi
+∫
+C
+d
+(
+fd¯y
+¯y
+)
+=f (divy),
+we obtain the lemma. □
+We have proved that the product is graded commutative. The co mpati-
+bility of the product with the morphisms ζ and ω is a direct computation.
+We leave to the reader to check that the product is compatible with inverse
+images and the projection formula. □
+Remark 7.16. Following Remark 7.5, let B be another of the complexes of
+Example 4.17 and let
+ˆCH
+p
+(X,n, B)
+ϕ →→ ˆCH
+p
+(X,n, DTW)
+ψ
+←← .
+be the morphisms of Remark 7.5. We can deﬁne a product in ˆCH
+∗
+(X, ∗, B)
+by the rule
+α ·β =ψ (ϕ (α ) ·ϕ (β )).
+This product is still graded commutative, but in general, it is not associative.
+Using B = D and n = 0 we recover the original arithmetic intersection
+product of [GS90] through Proposition 7.3.
+7.5. Height pairing of cycles with trivial real regulator. In this sub-
+section, we assume that the arithmetic ﬁeld F is a number ﬁeld.
+We denote by Z ∗(X, •)0
+0 the subgroup of cycles whose image by the real
+regulator to Deligne cohomology is zero. That is
+Z ∗(X, •)0
+0 = {Z ∈ Z ∗(X, •)0 |δ(Z) = 0, P(Z) is a boundary. }
+if Z ∈ Zp(X,n )0
+0, since P(Z) is a boundary, there exists a current gZ such
+that P(Z) + d(gZ ) = 0. This current is a Green current for Z. Then
+[(Z,gZ )] ∈ ˆCH
+p
+(X,n )0, since ω (Z,gZ ) = 0.
+
+=== PDF page 59 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 59
+For two elements Z ∈ Zp(X,n )0
+0 and W ∈ Zq(X,m )0
+0. we deﬁne
+(7.5) Z •W := [(Z,gZ )] ·[(W,gW )],
+where gZ and gW are Green currents satisfying
+(7.6) P(Z) +d(gZ ) = 0, P(W ) +d(gW ) = 0.
+If Z and W intersect properly, then
+Z •W = [(Z ·W,gZ ∗gW )].
+To see that this product is well deﬁned we have to show that thi s deﬁnition
+is independent of the choice of Green currents for the cycles Z and W . It
+boils down to the following lemma.
+Lemma 7.17. Letη ∈ ZD2p−n− 1
+TW (X,p ) be a closed form, so we can see the
+current [η] as a Green current for the cycle 0 ∈ Zp(X,n )00, and [(W,gW )] ∈
+ˆCH
+q
+(X,m )0, so ω (gW ) = 0 . Then the relations
+([η] ∗gW )∼ = (gW ∗ [η])∼ = 0(7.7)
+a(η) ·[(W,gW )] = [(W,gW )] ·a(η) = 0(7.8)
+hold true.
+Proof. Since the cycle zero intersects properly any other cycle, th e second
+equation follows from the ﬁrst.
+We compute the product in one direction, choosing a Green for m gW such
+that [ gW ] ∈ ˜gW . We obtain
+[η] ∗gW = P(0) ·[gW ] + [η] ·ω (gW ),
+up to a boundary. By deﬁnition the formal product P(0) ·[gW ] is zero.
+Moreoverω (gW ) = 0 concluding that ([η]∗gW )∼ = 0. On the other direction,
+since ([η] ∗gW )∼ = (− 1)nm(gW ∗ [η])∼ , we conclude that (gW ∗ [η])∼ = 0. □
+We can now deﬁne an analogue of Beilinson’s height pairing fo r higher
+cycles. We take the following notational liberty: CH ∗(Spec(F ), •) will be
+denoted simple by CH ∗(F, •) when there is no cause for confusion. For the
+higher arithmetic Chow groups and Deligne cohomology of F , we will follow
+the same convention.
+Deﬁnition 7.18. Assume that X is equidimensional of dimension d. Let
+p,q,m,n ≥ 0 be integers satisfying the relation 2( p +q − d − 1) = n +m.
+Let π : X → SpecF be the structural morphism. For cycles Z ∈ Zp(X,n )0
+0
+and W ∈ Zq(X,m )0
+0, the height pairing is deﬁned as
+⟨Z,W ⟩ =π∗(Z •W ) ∈ ˆCH
+p+q−d
+(F,n +m)0.
+Assume that Z and W intersect properly. Then we can give a formula
+for the class of the above height pairing in ˆCH
+p+q−d
+(F,n +m)0 ⊗ Q. Since
+n +m = 2(p +q − d − 1) is even, we know that the group CH p+q−d(F,n +m)
+is torsion. We have the exact sequence
+(7.9)
+0 → H 1
+D(F, R(p +q − d))
+(im(ρBe)) → ˆCH
+p+q−d
+(F,n +m) → CHp+q−d(F,n +m) → 0,
+
+=== PDF page 60 ===
+60 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+whereρBe denotes Beilinson’s regulator. The pairing ⟨Z,W ⟩ is given, at the
+level of higher arithmetic cycles, by [( π∗(Z ·W ),π ∗(gZ ∗gW ))]. Since the
+cycle π∗(Z ·W ) ∈ CHp+q−d(F,n +m) is torsion, some integral multiple of
+it is the boundary of a pre-cycle. Formally, let N be the order of π∗(Z ·W ),
+then there is a T ∈ Zp+q−d(F,n +m + 1)0 such that
+N (π∗(Z ·W )) = δ(T ).
+Consider the element
+N [(π∗(Z ·W ),π ∗(gZ ∗gW ))] − [δ(T ), P(T )].
+This element represents the same class as N ⟨Z,W ⟩, but is of the form
+a([Nπ ∗(gZ ∗gW ) − P (T )]).
+The class of the current ( Nπ ∗(gZ ∗gW ) − P (T ))∼ belongs to the group
+˜D1
+TW,D(F,p +q − d). Since D2
+TW,D(F,p +q − d) = 0, this current is closed
+and gives us a class
+[Nπ ∗(gZ ∗gW ) − P (T )] ∈ H 1
+D(F, R(p +q − d)).
+Thus, we the rational height pairing is given by
+⟨Z,W ⟩Q = 1
+N
+(
+Nπ ∗(gZ ∗ gW ) − P (T )
+)
+∈ H 1
+D(F, R(p +q − d))
+(Im(ρBe)) ⊗ Q = ˆCH
+p+q−d
+(F,n +m)Q.
+Here denotes the class in H 1
+D(F, R(p +q − d))/ Im(ρBe).
+The height pairing deﬁned above has two components, the one c oming
+from intersection theory, π∗(Z ·W ), that we have been able to write in term
+of P(T ) and the one coming from the Green currents π∗(gZ ∗gW ). The
+fact that we have written the intersection theoretical part as P(T ) used
+that some higher Chow groups of the ground ﬁeld are torsion. O f course, if
+the ground ﬁeld is not a number ﬁeld, this may not be possible. However,
+the component π∗(gZ ∗gW ) can be deﬁned for any arithmetic ﬁeld. For
+instance when F = C, since all that we have used to deﬁne it involves
+complex geometry. In fact the term π∗(gZ ∗gW ) resembles the Archimedean
+component of Beilinson’s height pairing. By the same reason s as before, the
+currentπ∗(gZ ∗gW ) is closed.
+Deﬁnition 7.19. Let Z ∈ Zp(X,n )0
+0 and W ∈ Zq(X,m )0
+0 be cycles in-
+tersecting properly, then the Archimedean component of the higher height
+pairing is deﬁned as
+⟨Z,W ⟩∞ := (π∗(gZ ∗gW ))∼ ∈ H 1
+D(F,p +q − d),
+for any choice of Green current gZ for Z and a Green current gW for W .
+Proposition 7.20. The Archimedean component ⟨Z,W ⟩∞ of the height
+pairing, does not depend on the choice of Green currents gZ and gW sat-
+isfying ω (gZ ) = 0 and ω (gW ) = 0 .
+Proof. This proposition is a direct consequence of equation (7.7) i n Lemma
+7.17, and the details are omitted. □
+
+=== PDF page 61 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 61
+Remark 7.21. The higher height pairing ⟨Z,W ⟩ only depends on the classes
+[Z], [W ] ∈ CH∗(X, •)0. Indeed, if W ′ =W +δT , then gW ′ =gW − P (T ) is
+a Green current for W ′ satisfying the analogue of conditions (7.6). Thus
+Z •W ′ = [(Z,gZ )] ·[(W ′,gW ′)] = [(Z,gZ )] ·[(W,gW )] = Z •W.
+By contrast the Archimedean component of the height pairing ⟨Z,W ⟩∞
+depends on the cycles Z and W .
+Remark 7.22. The Archimedean part of Beilinson’s height pairing has two
+other incarnations. One via the product in real-Deligne coh omology, and
+another via the theory of biextensions of mixed Hodge struct ures of weight
+− 1 (see [Hai90] for details). It would be interesting to study if such incar-
+nations are possible for the Archimedean component of the hi gher height
+pairing. This will be the subject of a future project.
+8. Example: the case of dimension zero
+Let F be a number ﬁeld and X a smooth projective variety over F . For
+each of the complexes A in diagram (4.9) we have deﬁned higher arithmetic
+Chow groups ˆCH
+p
+(X,n, A) equipped with direct images, inverse images and
+products. In the case of ˆCH
+p
+(X,n, DTW) the product is associative and
+graded commutative. For the other complexes, the product fa ils to be as-
+sociative in general. In this section we specialize to the ca se X = Spec F
+and derive the ﬁrst non trivial examples of a higher arithmet ic intersection
+pairing. For simplicity in the notation, when X = SpecF we will write
+H ∗
+D(F, R(∗)) :=H ∗
+D(X, R(∗)),
+and similarly, CHp(F,n ) and ˆCH
+p
+(F,n ).
+8.1. Higher Arithmetic Chow groups of a number ﬁeld. We now look
+for the groups ˆCH
+p
+(F,n, A) tha may be non-zero. To simplify the discussion,
+we will neglect torsion and work after tensoring with Q.
+Let r1 and r2 denote the number of real and (non-conjugate) complex
+embeddings of F respectively.
+We start by writing down the exact sequence of Theorem 7.7 (1) in case
+of X = Spec(F ) and after tensoring with Q:
+(8.1) CH p(F,n + 1)Q
+ρBe
+− − → A2p−n− 1(F,p )/ Im(d) a− →
+ˆCH
+p
+(F,n, A)Q
+ζ
+− →CHp(F,n )Q → 0.
+By Borel’s Theorem (see for instance [BG02, Theorem 9.9 ]), a fter apply-
+ing the isomorphism between higher Chow groups and motivic c ohomology,
+we have that
+(8.2) CH p(F,n )Q =
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Q, if p =n = 0.
+F × ⊗
+Z
+Q, if p =n = 1,
+Qr1+r2, if 2p − n = 1, p odd,
+Qr2, if 2p − n = 1, p even,
+0, otherwise.
+
+=== PDF page 62 ===
+62 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+We treat ﬁrst the simplest case, when A = D. Note that
+(8.3) Dn(F,p ) =
+
+
+
+
+
+
+
+
+
+Rr1+r2, if n =p = 0,
+R(p − 1)r1+r2, if n = 1,p odd,
+R(p − 1)r2, if n = 1,p even,
+0, otherwise.
+In particular, D1(F,p ) = H 1
+D(F, R(p)).
+Using the exact sequence (8.1) together with (8.2) and (8.3) we deduce
+that
+(8.4) ˆCH
+p
+(F,n, D)Q =
+
+
+
+
+
+
+
+
+
+CH0(F )Q, if p =n = 0,
+CHp(F,n )Q, if 2p − n = 1, p> 0,
+H 1
+D(F, R(p))/ Im(ρBe,Q), if 2p − n = 2, p> 0,
+0, otherwise.
+We now turn our attention to A = DTW . This case is more complicated
+because
+Dn
+TW (F,p ) ̸= {0} ⇐ ⇒ p =n = 0, or p> 0,n = 0, 1.
+In this case we obtain that ˆCH
+p
+(F,n, DTW)Q satisﬁes,
+(1) for p =n = 0, ˆCH
+0
+(F, 0, DTW)Q = CH 0(F )Q = Q;
+(2) for p> 0, n = 2p − 1, there is a short exact sequence
+(8.5) 0 → D0
+TW (F,p ) → ˆCH
+p
+(F,n, DTW)Q → CHp(F,n )Q → 0;
+(3) for p> 0, n = 2p − 2;
+ˆCH
+p
+(F, 2p − 2, DTW)Q =H 1
+D(F, R(p))/ Im(ρBe,Q);
+(4) for other values of p and n, is zero.
+The groups ˆCH
+p
+(F,n )0 do not depend on the complex used to compute
+the cohomology. They are given by the kernel of the Beilinson regulator
+map.
+(1) for p =n = 0, ˆCH
+0
+(F, 0, DTW)Q = CH 0(F )0
+Q = {0};
+(2) for p> 0 and n = 2p − 2,
+ˆCH
+p
+(F, 2p − 2)0 = ˆCH
+p
+(F, 2p − 2) = H 1
+D(F, R(p))/ Im(ρBe,Q);
+(3) for p> 1 and n = 2p − 1, the groups ˆCH
+p
+(F, 2p − 1)0 are torsion by
+Borel’s theorem;
+(4) For p = 1, the group ˆCH
+1
+(F, 1)0 is given by the kernel of the loga-
+rithm map
+log | · |: F × → Rr1+r2, x ↦→ (nσ log |x|σ )σ :֒→C,
+where nσ = 1 if σ is a real embedding and nσ = 2 if σ is a complex
+embedding.
+As an example, for F = Q(i), where i is a solution of the equation x2 +1 = 0,
+ˆCH
+1
+(F, 1)0 consists of all elements a
+c +ib
+c ∈ Q(i), such that a2 +b2 = c2
+(Pythagorean triplets).
+
+=== PDF page 63 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 63
+Remark 8.1. Let Z ∈ Zp(F, 2p − 1)0. Since X = Spec(F ) has dimension
+zero, then D1
+TW,D(F,p ) = D1
+TW(F,p ). Therefore P(Z) already belongs to
+D1
+TW(F,p ), and, in consequence, we can take 0 as the Green current for Z,
+with the result that ωZ = P(Z). We note that, although it is the zero Green
+current it is not trivial, in the sense that the correspondin g Green form may
+be non-zero. We caution the reader also that this in not a spli tting of the
+exact sequence (8.5) because, if Z1, Z2 ∈ Zp(F, 2p − 1)0 are two cycles with
+the same class in CH p(F, 2p − 1), then (Z1, 0) and (Z2, 0) may give diﬀerent
+classes in ˆCH
+p
+(F, 2p − 1, DTW).
+8.2. Examples of intersection products in dimension zero. ForX =
+SpecF , the diagonal map X → X × X is an isomorphism and there is no
+diﬀerence between the external and the intersection product . In particular
+all (admissible) pre-cycles intersect properly.
+Remark 8.2. From the computations on the previous section we observe
+that the only non trivial products among higher arithmetic C how groups in
+the case of number ﬁelds are the product that involve ˆCH
+0
+(F, 0) and the
+products of the form
+ˆCH
+p
+(F, 2p − 1, DTW)Q ⊗ ˆCH
+q
+(F, 2q − 1, DTW)Q →
+ˆCH
+p+q
+(F, 2(p +q) − 2, DTW)Q.
+If we start with two classes, one in ˆCH
+p
+(F, 2p− 1)0 and one in ˆCH
+q
+(F, 2q −
+1)0 then the intersection product in ˆCH
+p+q
+(F, 2(p +q) − 2, DTW)Q is always
+zero. Indeed, for p >1 or q >1, we know that at least one of the groups
+ˆCH
+p
+(F, 2p − 1)0 or ˆCH
+q
+(F, 2q − 1)0 is torsion, and so will be the intersec-
+tion product. While for p = q = 1, the groups ˆCH
+1
+(F, 1)0 are not torsion.
+Since ˆCH1(F, 1)0 ⊂ F × is the kernel of the logarithm map, we can consider
+{α }, {β } ∈ CH1(F, 1)0, with α, β ∈ F × andα ,β in the kernel of the regula-
+tor. Choose and embedding σ : F → C. After enlarging F if needed, we can
+assume that F is stable under complex conjugation and let h be the auto-
+morphism of F induced by complex conjugation. Since |σ (α )|= |σ (β )|= 1,
+then
+h∗{α } = {α − 1}, h ∗{β } = {β − 1}.
+Identifying {α − 1} with −{α } and {β − 1} = −{β } in CH 1(F, 1) (which of
+course, amounts to adding a boundary δT . But as we will see in Lemma
+8.4, all such boundaries have trivial image under P) we deduce
+h∗(⟨{α }, {β }⟩) = ⟨{α }, {β }⟩ ∈ ˆCH
+2
+(F, 2).
+Since any element γ ∈ H 1
+D(F, R(2)) satisﬁes h∗(γ) = −γ, for parity reasons,
+the product ⟨{α }, {β }⟩ = 0.
+By Remark 8.2, if we want to have a non-zero higher arithmetic intersec-
+tion product, we need to look at cycles whose image by the regu lator map
+is non-zero.
+As observed in Remark 8.1, the zero dimensional case is speci al because
+for a cycle α ∈ Zp(F, 2p − 1)0 we can always choose the Green current 0.
+
+=== PDF page 64 ===
+64 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+Therefore we deﬁne a pairing
+( , )p,q : Zp(F, 2p − 1)0 ⊗ Zq(F, 2q − 1)0 →
+ˆCH
+p+q
+(F, 2(p +q) − 2, DTW)Q =H 1
+D(F, R(p +q))/ Im(ρBe,Q).
+given, for α ∈ Zp(F, 2p − 1)0 and β ∈ Zq(F, 2q − 1)0, by
+(α,β )p,q = [(α, 0)] ·[(β, 0)].
+The next lemma will be useful in concrete computations.
+Lemma 8.3. Letα ∈ Zp(F, 2p− 1)0 andβ ∈ Zq(F, 2q− 1)0, then the product
+[(α, 0)] ·[(β, 0)] is given by [(α ·β, 0)].
+Proof. Let gβ = {g′
+2q− 1, · · ·,g ′
+0} be a Green form for β such that the corre-
+sponding Green current satisﬁes [ gβ ] = 0. In other words
+2q− 1∑
+j=0
+(pj)∗(g′
+j ·Wj) = 0.
+The lemma amounts to showing that, writing gα = 0 and ωβ = P(β ),
+gα ∗ gβ = (− 1)2p− 1P(α ) ·[gβ ] +gα ·ωβ = 0.
+Clearly,gα ·ωβ = 0. We now denote by
+pk : □k → Spec(F )
+the structural morphism. From the deﬁnition
+P(α ) ·[gβ ] =
+2q− 1∑
+j=0
+(p2p+j− 1)∗(p∗
+2p− 1(δα ·W2p− 1) ·p∗
+j (g′
+j ·Wj)).
+Since P(α ) is smooth, using the projection formula for forms and curre nts,
+we can write
+P(α ) ·[gβ ] = P(α ) ·
+
+
+2q− 1∑
+j=0
+(pj)∗(g′
+j ·Wj)
+
+ = 0.
+This concludes the proof. □
+Fix α and β as in the previous lemma. we want to devise a method to
+compute (α,β )p,q. Since the group CH p+q(F, 2(p +q) − 2) is torsion, there
+exist an integer N >0 and a pre-cycle T ∈ Zp+q(F, 2(p +q) − 1)0, satisfying
+N (α ·β ) = δ(T ). Therefore, in the group ˆCH
+p+q
+(F, 2(p+q)− 2)Q, by Lemma
+8.3 we derive the equation
+(α, 0) ·(β, 0) = (α ·β, 0) = 1
+N (δ(T ), 0) = 1
+N (0, −P (T )).
+Using the isomorphism
+ˆCH
+p+q
+(F, 2(p +q) − 2)Q ≃
+[
+H 1
+D(F, R(p +q))/ Im(ρBe)
+]
+⊗ Q,
+we obtain a formula for the intersection product
+(8.6) ( α,β )p,q = (α, 0) ·(β, 0) = 1
+N (−P (T )).
+
+=== PDF page 65 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 65
+Here −P (T ) means the class of −P (T ) in
+[
+H 1
+D(F, R(p +q))/ Im(ρBe)
+]
+⊗ Q.
+The pre-cycle T is equation (8.6) can be computed in many cases as
+a linear combination of pre-cycles that explain known relat ions in higher
+Chow groups, like the Totaro pre-cycle that explains the Ste inberg rela-
+tions. Among them, there are the pre-cycles that explain the multilinearity
+relations. The next lemma shows that we do not need to worry ab out them.
+Lemma 8.4. Let α, β ∈ F × \ {1} and Z ∈ Zp(F, 2p − 1)0 a cycle. Let
+T ∈ Zp+1(F, 2p + 1)0 be a pre-cycle such that
+(8.7) δT = {αβ } × Z − {α } × Z − {β } × Z.
+Then P(T ) = 0 .
+Proof. Let T ′ be another pre-cycle satisfying (8.7). Then T − T ′ is a cycle,
+and
+P(T ) − P (T ′) = P(T − T ′) ∈ Im(ρBe,Q).
+Thus if we prove the lemma for a particular choice of pre-cycl e, it is also true
+for any other pre-cycle satisfying (8.7). Consider the pre- cycleT =C × Z ⊂
+□2p+1, where C ⊂ □2 is the curve parameterized by
+t ↦→
+(
+t, (t − α )(t − β )
+(t − 1)2
+)
+.
+It is straigtforward to check that, being Z a cycle in the normalized complex,
+then T ∈ Zp+1(F, 2p + 1)0 satisﬁes (8.7). Using the multiplicativity of the
+Thom-Whitney complex we deduce.
+P(T ) = P(C) · P(Z).
+Finally, P(C) = 0 by Lemma 7.15, and we obtain this result. □
+Remark 8.5. The pairing ( , )p,q above is a pairing between cycles and
+does not descend to a pairing of higher Chow groups. There is a n obvious
+problem: Suppose Z ∈ Zp(F, 2p − 1)0 is a boundary, i.e., there exists a
+(pre)-cycle Z ′ ∈ Zp(F, 2p)0, such that Z = δ(Z ′). Now, by assigning the 0
+Green current to Z, the height pairing for any cycle W ∈ Zq(F, 2q − 1)0 is
+given by
+(Z,W )p,q = −P (Z ′ ·W ),
+which for appropriate choices of W , may be non-trivial (even after taking
+the class mod the image of the regulator).
+At the level of cycles, we can compute speciﬁc examples of thi s intersection
+pairing ( , )p,q. We do so in two situations: the case p =q = 1 and the case
+p = 1, q = 2.
+Case p =q = 1. We want to compute examples of the pairing
+( , )1,1 : Z 1(F, 1)0 ⊗ Z 1(F, 1)0 → H 1
+D(F, R(2))
+Im(ρBe) ⊗ Q.
+given by
+(α,β )1,1 = (α, 0) ·(β, 0)
+
+=== PDF page 66 ===
+66 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+We start with the case β = 1 − α . As we will see later, this is the main
+ingredient of the general case.
+It is well known and easily veriﬁable that α ·(1 − α ) = δ(Cα ), where
+Cα :=
+(
+z, 1 − α
+z, 1 − z
+)
+,
+is the Totaro pre-cycle. Thus the height pairing is given by
+(α, 1 − α )1,1 = −P (Cα ).
+We can identify
+H 1
+D(F, R(2)) = R(1)r2,
+where r2 is the number of non-equivalent complex immersions of F . Let L2
+be the Bloch-Wigner dilogarithm function. By [Gon95, Theor em 3.6] (see
+also §2 and §3 of loc. cit. )
+(8.8) P(Cα ) = − 1
+2π (iL2(σ1(α )),...,i L2(σr2(α )).
+We specialize to the case F = Q(i). As we will recall in the next section,
+by [Pet09], we know that iL2(i) (up to factors of π ) generates
+Im(ρBe,Q : CH 2(F, 3)Q → H 1
+D(F, R(2))Q).
+It will be interesting to prove that, for certain α ∈ Q(i)× \ {1}, the value
+L2(α ) is not a (rational) multiple of L2(i). This would be an example of the
+non-triviality of the deﬁned intersection pairing. By a con jecture of Milnor
+(stated in [Mil82], end of page 21), such a α exists.
+Now, let α,β inZ 1(F, 1). We want to reduce the computation of ( α,β )1,1
+to the previous case. Using that K2(F ) = F × ⊗F ×/ ∼ , where ∼ is generated
+by the Steinberg relations, is torsion and that CH 2(F, 2)Q = K2(F )Q, we
+know that there is an integer N > 0 such that α × β ∈ Z 2(F, 2)Q can be
+written as
+α × β = 1
+N
+∑
+i
+γi × (1 − γi) +
+∑
+j
+δ(Tj),
+where the pre-cycles Tj are of the form discussed in Lemma 8.4. By Lemma
+8.4, the height pairing ( α,β )1,1 is given by
+(α,β )1,1 =
+∑
+i
+−P (Cγi).
+To simplify the computation latter we need another lemma.
+Lemma 8.6. Letα, β ∈ F × \1.
+(1) For any pre-cycle T ∈ Z 2(F, 3)0 with
+(8.9) δT = {α } × {− α },
+we have P(T ) = 0 .
+(2) For any pre-cycle T ∈ Z 2(F, 3)0 with
+(8.10) δT = {α } × {β } + {β } × {α },
+we have P(T ) = 0 .
+
+=== PDF page 67 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 67
+Proof. By the same argument as in the proof of Lemma 8.4, it is enough t o
+prove the result for one single T for each equation. For the ﬁrst statement
+we use that
+α ⊗ (−α ) = α ⊗ (1 − α ) +α − 1 ⊗ 1 − α − 1,
+thanks to the identity −α = (1 − α )/ (1 − α − 1). Therefore
+{α } × {− α } =δCα +δCα − 1 +δT,
+where T is a linear combination of pre-cycles of the form considered in
+Lemma 8.4. Using Lemma 8.4, equation (8.8) together with the fact that
+L2(u− 1) = −L u(u), we obtain the ﬁrst statement.
+The second statement follows from the ﬁrst statement and Lem ma 8.4,
+using the identity
+α ⊗ β +β ⊗ α =αβ ⊗ (−αβ ) − α ⊗ (−α ) − β ⊗ (−β ).
+□
+We ilustrate this procedure with a prototypical example. Ag ain we con-
+sider the case F = Q(i) and let α = 2 + 3i and β = 1 − 2i. We want to
+compute (α,β )1,1. Using the identities
+1 − (− 1 − i)6 = (2 + i)(2 + 3i),
+1 − (2 + 3i) = i(− 1 − i)(1 − 2i),
+one can check that, in F × ⊗ F × , the following relation holds true.
+12 (α ⊗ β ) = − 12 (( − 1 − i) ⊗ (1 − (− 1 − i))) +
+2
+(
+(− 1 − i)6 ⊗ (1 − (− 1 − i)6)
+)
++
+12 ((2 + 3i) ⊗ (1 − (2 + 3i))) +...,
+where ... contains terms of the form u ⊗ v +v ⊗ u. Using lemmas 8.4, 8.6,
+and equation (8.8), we deduce that
+1
+i (α,β )1,1 = − 1
+2π L2(− 1 − i) + 1
+12π L2((− 1 − i)6) + 1
+2π L2(2 + 3i),
+modulo of course, the image of the regulator.
+Case p = 1,q = 2, F = Q(i). We consider the higher cycles
+i ∈ Z 1(F, 1)0, Z i ∈ Z 2(F, 3)0,
+where
+Zi := 4
+(
+z, 1 − i
+z, 1 − z
+)
+−
+(
+z, (z − i)4
+(z − 1)4, 1 − z
+)
+.
+By [Pet09], the element [ Zi] is a generator of the free part of CH 2(F, 3).
+Therefore, P(Zi) = iL2(i) generates
+Im
+(
+ρBe,Q : CH 2(F, 3)Q → H 1
+D(F, R(2))Q
+)
+.
+Further, the intersection i ·Zi is given by
+i ·Zi =δ
+
+
+ 4(C ′
+i − C ′′
+i ) − Ξi
+ 
+∈Z 3(F,5)0
+
+
+ ,
+
+=== PDF page 68 ===
+68 JOS ´E IGNACIO BURGOS AND SOUVIK GOSW AMI
+where
+C ′
+i =
+(
+z2, 1 − i
+z2
+,z 1, 1 − z2
+z1
+, 1 − z1
+)
+,
+C ′′
+i =
+(
+z1, 1 − i
+z2
+,z 2, 1 − z2
+z1
+, 1 − z1
+)
+,
+and
+Ξi =
+(
+z2, 1 − i
+z2
+,z 1, (z1 − i)4
+(z1 − 1)4, 1 − z2
+)
+.
+The cycles C ′
+i,C ′′
+i are higher analogues of the Totaro cycle. They are closely
+related to Goncharov’s programme of associating the Bloch g roup to the
+higher Chow group of points (see [Gon05] for details).
+Hence, the intersection pairing is given by
+(i,Zi)1,2 =
+− (4P(C ′
+i − C ′′
+i ) − P (Ξi)).
+Using Lemma 7.15, now for the curve C =
+(
+z1, (z1−i)4
+(z1− 1)4
+)
+, and the multiplica-
+tivity of the Thom-Whitney complex, it is easy to show that P(Ξi) = 0.
+Thus we get the pairing
+(i,Zi)1,2 = − 4P(C ′
+i − C ′′
+i ) = 2
+π 2 (L3(i)),
+where L3 denotes the (Bloch-Wigner) tri-logarithm. The last equali ty fol-
+lows from Theorem 3.6 of [Gon95] once again.
+Remark 8.7. Based on Goncharov’s programme ([Gon05]) and Zagier’s con-
+jecture [Zag91], one can ask whether the intersection pairi ngs (α,β )p,q can
+be written as a combination of polylogarithms.
+References
+[]Be ˘ ı83 A.A. Be ˘ ılinson, Notes on absolute Hodge cohomology , Applications of Al-
+gebraic K-Theory to Algebraic Geometry and Number Theory (S. Bloch,
+ed.), Contemporary Mathematics, vol. 55, AMS, 1983, pp. 35– 68.
+[]BG94a J. I. Burgos Gil, A C ∞ -logarithmic Dolbeault complex , Compositio Math.
+92 (1994), 61–86.
+[]BG94b
+, Green forms and their product , Duke Math. J. 75 (1994), 529–574.
+[]BG97 , Arithmetic Chow rings and Deligne-Beilinson cohomology , J. Alg.
+Geom. 6 (1997), 335–377.
+[]BG02 , The regulators of Beilinson and Borel , CRM Monograph Series,
+vol. 15, AMS, 2002.
+[]BGF12 Jos´ e Ignacio Burgos Gil and Elisenda Feliu, Higher arithmetic Chow groups ,
+Comment. Math. Helv. 87 (2012), no. 3, 521–587.
+[]BGFT11 Jos´ e Ignacio Burgos Gil, Elisenda Feliu, and Yuic hiro Takeda, On Gon-
+charov’s regulator and higher arithmetic Chow groups , Int. Math. Res. Not.
+IMRN (2011), no. 1, 40–73.
+[]BGKK07 J. I. Burgos Gil, J. Kramer, and U. K¨ uhn, Cohomological arithmetic Chow
+rings, J. Inst. Math. Jussieu 6 (2007), no. 1, 1–172.
+[]BGW98 J. I. Burgos Gil and S. Wang, Higher Bott-Chern forms and Beilinson ’s
+regulator, Invent. Math. 132 (1998), 261–305.
+[]Blo S. Bloch, Some notes on elementary properties of higher chow groups, i n-
+cluding functoriality properties and cubical chow groups .
+[]Blo86a , Algebraic cycles and higher K-theory, Adv. in Math. 61 (1986),
+no. 3, 267–304.
+
+=== PDF page 69 ===
+HIGHER ARITHMETIC INTERSECTION THEORY 69
+[]Blo86b , Algebraic cycles and the Be ˘ ılinson conjectures, The Lefschetz cen-
+tennial conference, Part I (Mexico City, 1984), Contemp. Ma th., vol. 58,
+Amer. Math. Soc., Providence, RI, 1986, pp. 65–79.
+[]Del85 P. Deligne, Le d´ eterminant de la cohomologie , Current Trends in Arith-
+metic Algebraic Geometry (K.A. Ribet, ed.), Contemporary M athematics,
+vol. 67, AMS, 1985, pp. 93–177.
+[]EV88 H. Esnault and E. Viehweg, Deligne-Beilinson cohomology, Beilinson’s con-
+jectures on special values of L-functions, Perspect. Math., vol. 4, Academic
+Press, Boston, MA, 1988, pp. 43–91.
+[]Fed69 H. Federer, Geometric measure theory , Grund. Math. Wiss., Band 153,
+Springer-Verlag, 1969.
+[]Fel07 E. Feliu, On higher arithmetic intersection theory , PhD Thesis,
+http://www.tesisenxarxa.net/TESIS UB/A V AILABLE/TDX-1220107-
+112706//EFT THESIS.pdf, 2007.
+[]Ful84 W. Fulton, Intersection theory, Ergeb. der Math. und ihrer Grenzgebiete,
+vol. 3, Springer-Verlag, 1984.
+[]GNAPGP88 F. Guill´ en, V. Navarro Aznar, P. Pascual Gainza , and F. Puerta, Hy-
+perr´ esolutions cubiques et descente cohomologique, Lecture Notes in Math-
+ematics, vol. 1335, Springer-Verlag, Berlin, 1988, Papers from the Seminar
+on Hodge-Deligne Theory held in Barcelona, 1982.
+[]Gon95 A.B. Goncharov, Chow polylogarithms and regulators , Math. Research Let-
+ters 2 (1995), 95–112.
+[]Gon05 A. B. Goncharov, Polylogarithms, regulators, and Arakelov motivic com-
+plexes, J. Amer. Math. Soc. 18 (2005), no. 1, 1–60 (electronic).
+[]GS90 H. Gillet and C. Soul´ e, Arithmetic intersection theory, Publ. Math. I.H.E.S.
+72 (1990), 94–174.
+[]Hai90 R. Hain, Biextensions and heights associated to curves of odd genus , Duke
+Mathematical Journal 61 (1990), no. 3, 859–898.
+[]KL08 Amalendu Krishna and Marc Levine, Additive higher Chow groups of
+schemes, J. Reine Angew. Math. 619 (2008), 75–140.
+[]Lev94 M. Levine, Bloch’s higher Chow groups revisited , Ast´ erisque226 (1994),
+10, 235–320, K-theory (Strasbourg, 1992).
+[]Lev98 , Mixed motives , Mathematical Surveys and Monographs, vol. 57,
+American Mathematical Society, Providence, RI, 1998.
+[]Mas91 William S. Massey, A basic course in algebraic topology , Graduate Texts in
+Mathematics, vol. 127, Springer-Verlag, New York, 1991.
+[]Mil82 J.W. Milnor, Hyperbolic Geometry: The First 150 Years , Bulletin of the
+American Mathematical Society 6 (1982), 9–24.
+[]Pet09 O. Petras, Functional equations of the dilogarithm in motivic cohomol ogy,
+Journal of Number Theory 129 (2009), 2346–2368.
+[]PS08 C. A. M. Peters and J. H. M. Steenbrink, Mixed hodge structures , Ergeb-
+nisse der Mathematik und ihrer Grenzgebiete. 3. Folge., vol . 52, Springer-
+Verlag, Berlin, 2008.
+[]Tak05 Y. Takeda, Higher arithmetic K-theory, Publ. Res. Inst. Math. Sci. 41
+(2005), no. 3, 599–681.
+[]Zag91 D. Zagier, Polylogarithms, Dedekind zeta functions and the algebraic K-
+theory of ﬁelds , Arithmetic algebraic geometry (Texel, 1989), Progr. Math .,
+vol. 89, Birkh¨ auser Boston, Boston, MA, 1991, pp. 391–430. MR 1085270
+Instituto de Ciencias Matem ´aticas (CSIC-UAM-UCM-UCM3). Calle Nicol ´as
+Cabrera 15, Campus UAM, Cantoblanco, 28049 Madrid, Spain
+E-mail address : burgos@icmat.es
+Office 601D, Department of Mathematics, Texas A&M Universi ty, College
+Station, TX, USA
+E-mail address : souvikjoy@math.tamu.edu

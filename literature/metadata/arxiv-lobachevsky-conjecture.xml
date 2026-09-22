@@ -1,0 +1,368 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/43KXmrFs3Q22Pas+cgLv6U8t3x8</id>
+  <title>arXiv Query: search_query=(ti:Lobachevsky OR abs:Lobachevsky) AND (all:conjecture OR all:independence)&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-09-22T10:33:09Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(ti:Lobachevsky+OR+abs:Lobachevsky)+AND+(all:conjecture+OR+all:independence)&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>17</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2505.03754v5</id>
+    <title>A Unified Substitution Method for Integration</title>
+    <updated>2026-08-22T22:05:56Z</updated>
+    <link href="https://arxiv.org/abs/2505.03754v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.03754v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a branch-consistent framework for integrals involving quadratic radicals by expressing exponentials of principal inverse trigonometric functions in algebraic form. Two identities for $e^{\pm i\arccos(y)}$ and $e^{\pm i\operatorname{arcsec}(y)}$ on principal branches yield five explicit substitution templates that map common radicals and half-angle composites to rational functions of a single parameter. The resulting differentials are independent of the sign choice once the branches are fixed, reducing domain bookkeeping across circular and hyperbolic regimes. For several natural families, cancellation between the parametrized radical and the Jacobian makes the transformed integrand a finite Laurent polynomial, so it can be integrated term by term. We recover Euler's first and second substitutions from these transforms after the necessary scaling, sign choices, and component-dependent reciprocal reparametrizations and provide worked examples; in particular, the classical Weierstrass substitution is obtained as a local direct corollary of Transform 5. The framework also yields Lobachevsky's formula $\tan(Π(u)/2)=e^{-u}$ as the positive hyperbolic specialization of one core identity, with an equivalent derivation through the reciprocal coordinate $y=\operatorname{sech}u$. Binomial sum-and-difference identities streamline the back-substitution of paired Laurent powers such as $p^n\pm p^{-n}$. Under the reported computational protocol, all tested instances for Transforms 2--5 passed the reported derivative/numerical checks, as did 94 of 100 instances for Transform 1. Selected benchmark families also exhibited reduced expression swell or improved completion coverage relative to the native Wolfram Language function $\texttt{Integrate}$ under the reported protocol, although these results concern the targeted test families and do not establish general superiority.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-18T17:42:57Z</published>
+    <arxiv:comment>29 pages. Revised version: clarified and streamlined the proofs of the core identities, added componentwise back-substitution details, and refined the benchmark description and limitations. Main results unchanged</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Emmanuel Antonio José García</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.01727v2</id>
+    <title>New Progress in Classic Area: Polynomial Root-squaring and Root-finding</title>
+    <updated>2022-06-30T03:38:26Z</updated>
+    <link href="https://arxiv.org/abs/2206.01727v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.01727v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The DLG root-squaring iterations, due to Dandelin 1826 and rediscovered by Lobachevsky 1834 and Graeffe 1837, have been the main approach to root-finding for a univariate polynomial p(x) in the 19th century and beyond, but not so nowadays because these iterations are prone to severe numerical stability problems. Trying to avoid these problems we have found simple but novel reduction of the iterations applied for Newton's inverse ratio -p'(x)/p(x) to approximation of the power sums of the zeros of p(x) and its reverse polynomial. The resulting polynomial root-finders can be devised and performed independently of DLG iterations, based on Newton's identities or Cauchy integrals. In the former case the computation involve a set of leading or tailing coefficients of an input polynomial. In the latter case we must scale the variable and increase the arithmetic computational cost to ensure numerical stability. Nevertheless the cost is still manageable, at least for fast root-refinement, and the algorithms can be applied to a black box polynomial p(x)--given by a black box for the evaluation of the ratio p'(x)/p(x) rather than by its coefficients. This enables important computational benefits, including efficient recursive as well as concurrent approximation of a set of zeros of p(x) or even all of its zeros, acceleration where an input polynomial can be evaluated fast, and extension to approximation of the eigenvalues of a matrix or a polynomial matrix, being efficient if the matrix can be inverted fast, e.g., is data sparse. We also recall our recent fast algorithms for approximation of the root radii, that is, the distances to the roots from the origin or any complex value to the zeros of p(x), and apply it for fast black box initialization of polynomial root-finding by means of functional iterations, e.g., Newton's, Ehrlich's, and Weierstrass's.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-30T22:09:22Z</published>
+    <arxiv:comment>21 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Victor Y. Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.05599v2</id>
+    <title>On the Goncharov depth conjecture and a formula for volumes of orthoschemes</title>
+    <updated>2022-05-14T23:13:49Z</updated>
+    <link href="https://arxiv.org/abs/2012.05599v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.05599v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove a conjecture of Goncharov, which says that any multiple polylogarithm can be expressed via polylogarithms of depth at most half of the weight. We give an explicit formula for this presentation, involving a summation over trees that correspond to decompositions of a polygon into quadrangles.
+  Our second result is a formula for volume of hyperbolic orthoschemes, generalizing the formula of Lobachevsky in dimension $3$ to an arbitrary dimension. We show a surprising relation between two results, which comes from the fact that hyperbolic orthoschemes are parametrized by configurations of points on $\mathbb{P}^1.$ In particular, we derive both formulas from their common generalization.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-10T11:40:00Z</published>
+    <arxiv:comment>49 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Daniil Rudenko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.10194v2</id>
+    <title>Extremals for a series of sub-Finsler problems with 2-dimensional control via convex trigonometry</title>
+    <updated>2021-04-11T21:50:30Z</updated>
+    <link href="https://arxiv.org/abs/2004.10194v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.10194v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a series of optimal control problems with 2-dimensional control lying in an arbitrary convex compact set $Ω$. The considered problems are well studied for the case when $Ω$ is a unit disc, but barely studied for arbitrary $Ω$. We derive extremals to these problems in general case by using machinery of convex trigonometry, which allows us to do this identically and independently on the shape of $Ω$. The paper describes geodesics in (i) the Finsler problem on the Lobachevsky hyperbolic plane; (ii) left-invariant sub-Finsler problems on all unimodular 3D Lie groups (SU(2), SL(2), SE(2), SH(2)); (iii) the problem of rolling ball on a plane with distance function given by $Ω$; (iv) a series of "yacht problems" generalizing Euler's elastic problem, Markov-Dubins problem, Reeds-Shepp problem and a new sub-Riemannian problem on SE(2); and (v) the plane dynamic motion problem.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-21T17:59:59Z</published>
+    <arxiv:comment>50 pages, 56 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>A. A. Ardentov</name>
+    </author>
+    <author>
+      <name>L. V. Lokutsievskiy</name>
+    </author>
+    <author>
+      <name>Yu. L. Sachkov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.03393v4</id>
+    <title>LUDB: a new open-access validation tool for electrocardiogram delineation algorithms</title>
+    <updated>2020-09-16T09:08:54Z</updated>
+    <link href="https://arxiv.org/abs/1809.03393v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.03393v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We report Lobachevsky University Database (LUDB) of ECG signals, an open tool for validating ECG delineation algorithms, that is superior to the existing publicly available data bases in several aspects. LUDB contains 200 recordings of 10-second 12-lead electrocardiograms (ECG) from different subjects, representative of a variety of signal morphologies. The boundaries and peaks of QRS complexes and P and T waves are manually annotated by cardiologists for all recordings and independently for each lead, and all records received an expert classification by abnormalities. We present a case study for the recently proposed wavelet-based algorithm and the broadly used ecg-kit tool, and demonstrate the advantage of multi-lead ECG data analysis. LUDB contributes to the diversity of public databases employed in developing and validating novel ECG analysis algorithms, including the most advanced based on deep learning neural networks.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.med-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-30T16:05:16Z</published>
+    <arxiv:comment>11 pages, 10 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Alena I. Kalyakulina</name>
+    </author>
+    <author>
+      <name>Igor I. Yusipov</name>
+    </author>
+    <author>
+      <name>Victor A. Moskalenko</name>
+    </author>
+    <author>
+      <name>Alexander V. Nikolskiy</name>
+    </author>
+    <author>
+      <name>Konstantin A. Kosonogov</name>
+    </author>
+    <author>
+      <name>Grigory V. Osipov</name>
+    </author>
+    <author>
+      <name>Nikolai Yu. Zolotykh</name>
+    </author>
+    <author>
+      <name>Mikhail V. Ivanchenko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.02132v5</id>
+    <title>Correlation Functions of Classical and Quantum Artin System defined on Lobachevsky Plane and Scrambling Time</title>
+    <updated>2019-10-11T18:40:04Z</updated>
+    <link href="https://arxiv.org/abs/1808.02132v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.02132v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the quantisation of the Artin dynamical system defined on the fundamental region of the modular group. In classical regime the geodesic flow in the fundamental region represents one of the most chaotic dynamical systems, it has mixing of all orders, Lebesgue spectrum and non-zero Kolmogorov entropy. As a result, the classical correlation functions decay exponentially. In order to investigate the influence of the classical chaotic behaviour on the quantum-mechanical properties of the Artin system we calculated the corresponding thermal quantum-mechanical correlation functions. It was conjectured by Maldacena, Shenker and Stanford that the classical chaos can be diagnosed in thermal quantum systems by using an out-of-time-order correlation function as well as the square of the commutator of operators separated in time. We demonstrated that the two- and four-point correlation functions of the Louiville-like operators decay exponentially with a temperature dependent exponent. As conjectured the square of the commutator of the Louiville-like operators separated in time grows exponentially, similar to the exponential divergency of trajectories in the classical regime. The corresponding exponent does not saturate the maximal growth condition.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-06T21:59:36Z</published>
+    <arxiv:comment>23 pages, 5 figures, the correlation functions are analysed in a higher precision, figures added,</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Hrachya Babujian</name>
+    </author>
+    <author>
+      <name>Rubik Poghossian</name>
+    </author>
+    <author>
+      <name>George Savvidy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1710.11247v1</id>
+    <title>Dehn invariant of flexible polyhedra</title>
+    <updated>2017-10-30T21:21:35Z</updated>
+    <link href="https://arxiv.org/abs/1710.11247v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1710.11247v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that the Dehn invariant of any flexible polyhedron in Euclidean space of dimension greater than or equal to 3 is constant during the flexion. In dimensions 3 and 4 this implies that any flexible polyhedron remains scissors congruent to itself during the flexion. This proves the Strong Bellows Conjecture posed by Connelly in 1979. It was believed that this conjecture was disproved by Alexandrov and Connelly in 2009. However, we find an error in their counterexample. Further, we show that the Dehn invariant of a flexible polyhedron in either sphere or Lobachevsky space of dimension greater than or equal to 3 is constant during the flexion if and only if this polyhedron satisfies the usual Bellows Conjecture, i.e., its volume is constant during every flexion of it. Using previous results due to the first listed author, we deduce that the Dehn invariant is constant during the flexion for every bounded flexible polyhedron in odd-dimensional Lobachevsky space and for every flexible polyhedron with sufficiently small edge lengths in any space of constant curvature of dimension greater than or equal to 3.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-10-30T21:21:35Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="math.MG"/>
+    <arxiv:journal_ref>Trudy Mat. Inst. Steklova, 302 (2018), 143-160; Proc. Steklov Inst. Math., 302 (2018), 130-145</arxiv:journal_ref>
+    <author>
+      <name>Alexander A. Gaifullin</name>
+    </author>
+    <author>
+      <name>Leonid Ignashchenko</name>
+    </author>
+    <arxiv:doi>10.1134/S0081543818060068</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1134/S0081543818060068" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.04030v7</id>
+    <title>On polynomially integrable Birkhoff billiards on surfaces of constant curvature</title>
+    <updated>2019-02-22T03:40:08Z</updated>
+    <link href="https://arxiv.org/abs/1706.04030v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.04030v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a solution of the algebraic version of Birkhoff Conjecture on integrable billiards. Namely we show that every polynomially integrable real bounded convex planar billiard with smooth boundary is an ellipse. We extend this result to billiards with piecewise-smooth and not necessarily convex boundary on arbitrary two-dimensional surface of constant curvature: plane, sphere, Lobachevsky (hyperbolic) plane; each of them being modeled as a plane or a (pseudo-) sphere in $\mathbb R^3$ equipped with appropriate quadratic form. Namely, we show that a billiard is polynomially integrable, if and only if its boundary is a union of confocal conical arcs and appropriate geodesic segments. We also present a complexification of these results. These are joint results of Mikhail Bialy, Andrey Mironov and the author. The proof is split into two parts. The first part is given by Bialy and Mironov in their two joint papers. They considered the tautological projection of the boundary to $\mathbb{RP}^2$ and studied its orthogonal-polar dual curve, which is piecewise algebraic, by S.V.Bolotin's theorem. By their arguments and another Bolotin's theorem, it suffices to show that each non-linear complex irreducible component of the dual curve is a conic. They have proved that all its singularities and inflection points (if any) lie in the projectivized zero locus of the corresponding quadratic form on $\mathbb C^3$. The present paper provides the second part of the proof: we show that each above irreducible component is a conic and finish the solution of the Algebraic Birkhoff Conjecture in constant curvature.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-13T12:52:37Z</published>
+    <arxiv:comment>To appear in the Journal of the European Mathematical Society (JEMS), 69 pages, 2 figures. A shorter proof of Theorem 4.24. Minor precisions and misprint corrections</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Alexey Glutsyuk</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.04568v1</id>
+    <title>The bellows conjecture for small flexible polyhedra in non-Euclidean spaces</title>
+    <updated>2016-05-15T15:52:12Z</updated>
+    <link href="https://arxiv.org/abs/1605.04568v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.04568v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The bellows conjecture claims that the volume of any flexible polyhedron of dimension 3 or higher is constant during the flexion. The bellows conjecture was proved for flexible polyhedra in the Euclidean spaces of dimensions 3 and higher, and for bounded flexible polyhedra in the odd-dimensional Lobachevsky spaces. Counterexamples to the bellows conjecture are known in all open hemispheres of dimensions 3 and higher. The aim of this paper is to prove that, nonetheless, the bellows conjecture is true for all flexible polyhedra in either spheres or Lobachevsky spaces of dimensions greater than or equal to 3 with sufficiently small edge lengths.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-15T15:52:12Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.MG"/>
+    <arxiv:journal_ref>Mosc. Math. J., 17:2 (2017), 269-290</arxiv:journal_ref>
+    <author>
+      <name>Alexander A. Gaifullin</name>
+    </author>
+    <arxiv:doi>10.17323/1609-4514-2017-17-2-269-290</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.17323/1609-4514-2017-17-2-269-290" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1504.02977v2</id>
+    <title>The analytic continuation of volume and the Bellows conjecture in Lobachevsky spaces</title>
+    <updated>2015-08-22T09:08:14Z</updated>
+    <link href="https://arxiv.org/abs/1504.02977v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.02977v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A flexible polyhedron in an n-dimensional space of constant curvature, namely, in the Euclidean space, or in the Lobachevsky space, or in the sphere, is a polyhedron with rigid (n-1)-dimensional faces and hinges at (n-2)-dimensional faces. The Bellows conjecture claims that, for n greater than or equal to 3, the volume of any flexible polyhedron is constant during the flexion. The Bellows conjecture in Euclidean spaces was proved by Sabitov in dimension 3 (1996) and by the author in dimensions 4 and higher (2012). Counterexamples to the Bellows conjecture in open hemispheres were constructed by Alexandrov in dimension 3 (1997) and by the author in dimensions 4 and higher (2015). In this paper we prove the Bellows conjecture for bounded flexible polyhedra in odd-dimensional Lobachevsky spaces. The proof is based on the study of the analytic continuation of the volume of a simplex in the Lobachevsky space considered as a function of the hyperbolic cosines of its edge lengths.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-12T14:47:36Z</published>
+    <arxiv:comment>41 pages, two errors corrected, in Lemma 3.6 (former Lemma 3.5) and in the proof of Theorem 1.2</arxiv:comment>
+    <arxiv:primary_category term="math.MG"/>
+    <arxiv:journal_ref>Mat. Sb., 206:11 (2015), 61-112; Sb. Math., 206:11 (2015), 1564-1609</arxiv:journal_ref>
+    <author>
+      <name>Alexander A. Gaifullin</name>
+    </author>
+    <arxiv:doi>10.1070/SM2015v206n11ABEH004505</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1070/SM2015v206n11ABEH004505" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1501.06198v1</id>
+    <title>Embedded flexible spherical cross-polytopes with non-constant volumes</title>
+    <updated>2015-01-25T19:28:18Z</updated>
+    <link href="https://arxiv.org/abs/1501.06198v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1501.06198v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct examples of embedded flexible cross-polytopes in the spheres of all dimensions. These examples are interesting from two points of view. First, in dimensions 4 and higher, they are the first examples of embedded flexible polyhedra. Notice that, unlike in the spheres, in the Euclidean spaces and the Lobachevsky spaces of dimensions 4 and higher, still no example of an embedded flexible polyhedron is known. Second, we show that the volumes of the constructed flexible cross-polytopes are non-constant during the flexion. Hence these cross-polytopes give counterexamples to the Bellows Conjecture for spherical polyhedra. Earlier a counterexample to this conjecture was built only in dimension 3 (Alexandrov, 1997), and was not embedded. For flexible polyhedra in spheres we suggest a weakening of the Bellows Conjecture, which we call the Modified Bellows Conjecture. We show that this conjecture holds for all flexible cross-polytopes of the simplest type among which there are our counterexamples to the usual Bellows Conjecture. By the way, we obtain several geometric results on flexible cross-polytopes of the simplest type. In particular, we write relations on the volumes of their faces of codimensions 1 and 2.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-01-25T19:28:18Z</published>
+    <arxiv:comment>27 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.MG"/>
+    <arxiv:journal_ref>Trudy Mat. Inst. Steklova, 288 (2015), 67-94 (in Russian); English transl. in: Proc. Steklov Inst. Math., 288 (2015), 56-80</arxiv:journal_ref>
+    <author>
+      <name>Alexander A. Gaifullin</name>
+    </author>
+    <arxiv:doi>10.1134/S0081543815010058</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1134/S0081543815010058" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1411.0441v2</id>
+    <title>Chaos Removal in the $R+qR^2$ gravity: the Mixmaster model</title>
+    <updated>2014-11-13T16:08:51Z</updated>
+    <link href="https://arxiv.org/abs/1411.0441v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1411.0441v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the asymptotic dynamics of the Mixmaster Universe, near the cosmological singularity, considering $f(R)$ gravity up to a quadratic corrections in the Ricci scalar $R$. The analysis is performed in the scalar-tensor framework and adopting Misner-Chitré-like variables to describe the Mixmaster Universe, whose dynamics resembles asymptotically a billiard-ball in a given domain of the half-Poincaré space. The form of the potential well depends on the spatial curvature of the model and on the particular form of the self-interacting scalar field potential. We demonstrate that the potential walls determine an open domain in the configuration region, allowing the point-Universe to reach the absolute of the considered Lobachevsky space. In other words, we outline the existence of a stable final Kasner regime in the Mixmaster evolution, implying the chaos removal near the cosmological singularity. The relevance of the present issue relies both on the general nature of the considered dynamics, allowing its direct extension to the BKL conjecture too, as well as the possibility to regard the considered modified theory of gravity as the first correction to the Einstein-Hilbert action as a Taylor expansion of a generic function $f(R)$ (as soon as a cut-off on the space-time curvature takes place).</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.HE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-11-03T11:52:32Z</published>
+    <arxiv:comment>7 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <author>
+      <name>Riccardo Moriconi</name>
+    </author>
+    <author>
+      <name>Giovanni Montani</name>
+    </author>
+    <author>
+      <name>Salvatore Capozziello</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.90.101503</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.90.101503" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1303.4253v1</id>
+    <title>Renormalization flow towards gravitational catalysis in the 3d Gross-Neveu model</title>
+    <updated>2013-03-18T14:01:04Z</updated>
+    <link href="https://arxiv.org/abs/1303.4253v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1303.4253v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Catalyzed symmetry breaking arises from a parametric enhancement of critical fluctuations independently of the coupling strength. Symmetry-breaking fermionic long-range fluctuations exhibit such an enhancement on negatively curved spaces, as is known from mean-field studies. We study gravitational catalysis from the viewpoint of the functional renormalization group using the 3d Gross-Neveu model as a specific example. We observe gravitational catalysis towards a phase of broken discrete chiral symmetry both on a maximally symmetric (AdS) and on a purely spatially curved manifold for constant negative curvature (Lobachevsky plane). The resulting picture for gravitational catalysis obtained from the renormalization flow is closely related to that of magnetic catalysis. As an application, we estimate the curvature required for subcritical systems of finite length to acquire a gravitionally catalyzed gap.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-03-18T14:01:04Z</published>
+    <arxiv:comment>13 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Holger Gies</name>
+    </author>
+    <author>
+      <name>Stefan Lippoldt</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.87.104026</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.87.104026" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1110.2106v1</id>
+    <title>Quaternionic Analysis and the Schrodinger Model for the Minimal Representation of O(3,3)</title>
+    <updated>2011-10-10T16:57:50Z</updated>
+    <link href="https://arxiv.org/abs/1110.2106v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1110.2106v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the series of papers [FL,FL2] we approach quaternionic analysis from the point of view of representation theory of the conformal group SL(4,C) and its real forms. This approach has proven very fruitful and pushed further the parallel with complex analysis and develop a rich theory. In [FL2] we study the counterparts of Cauchy-Fueter and Poisson formulas on the spaces of split quaternions H_R and Minkowski space M and show that they solve the problem of separation of the discrete and continuous series on SL(2,R) and the imaginary Lobachevski space SL(2,C)/SL(2,R). In particular, we introduce an operator Pl_R, compute its effect on the discrete and continuous series components of the space of functions H(H_R) and obtain a surprising formula for the Plancherel measure of SL(2,R). The proof is based on a transition to the Minkowski space M and some pretty lengthy computations. In this paper we introduce an operator d/dR Pl_R on H(H_R) and show that its effect on the discrete and continuous series components can be easily computed using the Schrodinger model for the minimal representation of O(p,q) (with p=q=3) and the results of Kobayashi-Mano from [KM], particularly their computation of the integral expression for the operator F_C. This provides an independent verification of the coefficients involved in the formula for Pl_R. This paper once again demonstrates a close connection between quaternionic analysis and representation theory of various O(p,q)'s.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-10-10T16:57:50Z</published>
+    <arxiv:comment>14 pages, no figures, to appear in IMRN</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Igor Frenkel</name>
+    </author>
+    <author>
+      <name>Matvei Libine</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0709.2415v1</id>
+    <title>Maxwell equations in Riemannian space-time, geometry effect on material equations in media</title>
+    <updated>2007-09-15T09:33:17Z</updated>
+    <link href="https://arxiv.org/abs/0709.2415v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0709.2415v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The known possibility to consider the (vacuum) Maxwell equations in a curved space-time as Maxwell equations in flat space-time(Mandel'stam L.I., Tamm I.E.) taken in an effective media the properties of which are determined by metrical structure of the curved model is studied. Metrical structure of the curved space-time generates effective constitutive equations for electromagnetic fields, the form of four corresponding symmetrical tensors is found explicitly for general case of an arbitrary Riemannian space - time. Four constitutive tensors are not independent and obey some additional constraints between them. Several simple examples are specified in detail:itis given geometrical modeling of the anisotropic media (magnetic crystals) and the geometrical modeling of a uniform media in moving reference frame in the Minkowsky electrodynamics -- the latter is realized trough the use of a non-diagonal metrical tensor determined by 4-vector velocity of the moving uniform media. Also the effective material equations generated by geometry of space of constant curvature (Lobachevsky and Riemann models) are determined.</summary>
+    <category term="physics.class-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.gen-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-09-15T09:33:17Z</published>
+    <arxiv:comment>14 pages, Report to: XIV Annual Seminar Nonlinear Penomena in Complex Systems. Minsk, May 22-25, 2007</arxiv:comment>
+    <arxiv:primary_category term="physics.class-ph"/>
+    <arxiv:journal_ref>NPCS (Nonlinear Phenomena in Complex Systems), 2009, Vol. 12. No 3, P. 232--250</arxiv:journal_ref>
+    <author>
+      <name>V. M. Red'kov</name>
+    </author>
+    <author>
+      <name>N. G. Tokarevskaya</name>
+    </author>
+    <author>
+      <name>E. M. Bychkouskaya</name>
+    </author>
+    <author>
+      <name>George J. Spix</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/0701093v1</id>
+    <title>Covariant Description of the Inhomogeneous Mixmaster Chaos</title>
+    <updated>2007-01-16T14:22:37Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/0701093v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/0701093v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We outline the covariant nature of the chaos characterizing the generic cosmological solution near the initial singularity. Our analysis is based on a "gauge" independent ADM-reduction of the dynamics to the physical degrees of freedom, and shows that the dynamics is isomorphic point by point in space to a billiard on a Lobachevsky plane. The Jacobi metric associated to the geodesic flow is constructed and a non-zero Lyapunov exponent is explicitly calculated. The chaos covariance emerges from the independence of the form of the lapse function and the shift vector.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-01-16T14:22:37Z</published>
+    <arxiv:comment>3 pages, 1 figure, proceedings of the XI Marcel Grossmann meeting on Relativistic Astrophysics, July 23-29, 2006, Berlin</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <author>
+      <name>Riccardo Benini</name>
+    </author>
+    <author>
+      <name>Giovanni Montani</name>
+    </author>
+    <arxiv:doi>10.1142/9789812834300_0272</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/9789812834300_0272" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/0411044v1</id>
+    <title>Frame-independence of the Inhomogeneous Mixmaster Chaos via Misner-Chitre'-like variables</title>
+    <updated>2004-11-09T11:46:45Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/0411044v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/0411044v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We outline the covariant nature,with respect to the choice of a reference frame, of the chaos characterizing the generic cosmological solution near the initial singularity, i.e. the so-called inhomogeneous Mixmaster model. Our analysis is based on a "gauge" independent ADM-reduction of the dynamics to the physical degrees of freedom. The out coming picture shows how the inhomogeneous Mixmaster model is isomorphic point by point in space to a billiard on a Lobachevsky plane. Indeed, the existence of an asymptotic (energy-like) constant of the motion allows to construct the Jacobi metric associated to the geodesic flow and to calculate a non-zero Lyapunov exponent in each space point. The chaos covariance emerges from the independence of our scheme with respect to the form of the lapse function and the shift vector; the origin of this result relies on the dynamical decoupling of the space-points which takes place near the singularity, due to the asymptotic approach of the potential term to infinite walls. At the ground of the obtained dynamical scheme is the choice of Misner-Chitre' like variables which allows to fix the billiard potential walls.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-11-09T11:46:45Z</published>
+    <arxiv:comment>8 pages,2 figures, to appear on Phys Rev D</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Phys.Rev. D70 (2004) 103527</arxiv:journal_ref>
+    <author>
+      <name>Giovanni Montani</name>
+    </author>
+    <author>
+      <name>Riccardo Benini</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.70.103527</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.70.103527" title="doi"/>
+  </entry>
+</feed>

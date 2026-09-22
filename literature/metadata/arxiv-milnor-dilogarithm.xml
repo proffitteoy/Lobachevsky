@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5bLvLmHtjx0rmQZAOWNlOjzp0zU</id>
+  <title>arXiv Query: search_query=all:Milnor AND all:dilogarithm&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-09-22T11:06:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Milnor+AND+all:dilogarithm&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>6</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2108.11862v4</id>
+    <title>Chow dilogarithm and strong Suslin reciprocity law</title>
+    <updated>2023-02-21T17:40:14Z</updated>
+    <link href="https://arxiv.org/abs/2108.11862v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.11862v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove a conjecture of A. Goncharov concerning strong Suslin reciprocity law. The main idea of the proof is the construction of the norm map on so-called lifted reciprocity maps. This construction is similar to the construction of the norm map on Milnor $K$-theory. As an application, we express Chow dilogarithm in terms of Bloch-Wigner dilogarithm. Also, we obtain a new reciprocity law for four rational functions on an arbitrary algebraic surface with values in the pre-Bloch group.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-26T15:39:35Z</published>
+    <arxiv:comment>The final version</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Vasily Bolbachan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.00627v1</id>
+    <title>Arithmetic topology in Ihara theory II: Milnor invariants, dilogarithmic Heisenberg coverings and triple power residue symbols</title>
+    <updated>2019-06-03T08:22:54Z</updated>
+    <link href="https://arxiv.org/abs/1906.00627v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.00627v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce mod $l$ Milnor invariants of a Galois element associated to Ihara's Galois representation on the pro-$l$ fundamental group of a punctured projective line ($l$ being a prime number), as arithmetic analogues of Milnor invariants of a pure braid. We then show that triple quadratic (resp. cubic) residue symbols of primes in the rational (resp. Eisenstein) number field are expressed by mod $2$ (resp. mod $3$) triple Milnor invariants of Frobenius elements. For this, we introduce dilogarithmic mod $l$ Heisenberg ramified covering ${\cal D}^{(l)}$ of $\mathbb{P}^1$, which may be regarded as a higher analog of the dilogarithmic function, for the gerbe associated to the mod $l$ Heisenberg group, and we study the monodromy transformations of certain functions on ${\cal D}^{(l)}$ along the pro-$l$ longitudes of Frobenius elements for $l=2,3$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-03T08:22:54Z</published>
+    <arxiv:comment>33 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>J. Number Theory 198, 2019</arxiv:journal_ref>
+    <author>
+      <name>Hikaru Hirano</name>
+    </author>
+    <author>
+      <name>Masanori Morishita</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1712.10150v2</id>
+    <title>Higher Arithmetic Intersection Theory</title>
+    <updated>2018-04-06T08:45:24Z</updated>
+    <link href="https://arxiv.org/abs/1712.10150v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1712.10150v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a new definition of higher arithmetic Chow groups for smooth projective varieties defined over a number field, which is similar to Gillet and Soulé's definition of arithmetic Chow groups. We also give a compact description of the intersection theory of such groups. A consequence of this theory is the definition of a height pairing between two higher algebraic cycles, of complementary dimensions, whose real regulator class is zero. This description agrees with Beilinson's height pairing for the classical arithmetic Chow groups. We also give examples of the higher arithmetic intersection pairing in dimension zero that, assuming a conjecture by Milnor on the independence of the values of the dilogarithm, are non zero.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-12-29T08:59:15Z</published>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>José Ignacio Burgos-Gil</name>
+    </author>
+    <author>
+      <name>Souvik Goswami</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0801.1405v2</id>
+    <title>On multilinearity and skew-symmetry of certain symbols in motivic cohomology of fields</title>
+    <updated>2008-09-15T09:03:22Z</updated>
+    <link href="https://arxiv.org/abs/0801.1405v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0801.1405v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The purpose of the present article is to show the multilinearity for symbols in Goodwillie-Lichtenbaum complex in two cases.
+  The first case shown is where the degree is equal to the weight. In this case, the motivic cohomology groups of a field are isomorphic to the Milnor's K-groups as shown by Nesterenko-Suslin, Totaro and Suslin-Voevodsky for various motivic complexes, but we give an explicit isomorphism for Goodwillie-Lichtenbaum complex in a form which visibly carries multilinearity of Milnor's symbols to our multilinearity of motivic symbols. Next, we establish multilinearity and skew-symmetry for irreducible Goodwillie-Lichtenbaum symbols in H^{l-1} (Spec k, Z(l)). These properties have been expected to hold from the author's construction of a bilinear form of dilogarithm in case k is a subfield of the field of complex numbers and l=2.
+  Next, we establish multilinearity and skew-symmetry for Goodwillie-Lichtenbaum symbols in H^{l-1} (Spec k, Z(l)). These properties have been expected to hold from the author's construction of a bilinear form of dilogarithm in case k is a subfield of the field of complex numbers and l=2.
+  The multilinearity of symbols may be viewed as a generalization of the well-known formula det(AB) = det(A) det(B) for tuples of commuting matrices.</summary>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-01-09T12:07:45Z</published>
+    <arxiv:comment>We acknowledge that mutilinearity does not hold for arbitrary symbols in H^{l-1} (Spec k, Z(l)) as claimed in the 1st version and this mistake has been corrected in the 2nd version</arxiv:comment>
+    <arxiv:primary_category term="math.KT"/>
+    <arxiv:journal_ref>Math. Res. Lett. 16 (2009): 303-322</arxiv:journal_ref>
+    <author>
+      <name>Sung Myung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0602186v1</id>
+    <title>Value at 2 of the L-function of an elliptic curve</title>
+    <updated>2006-02-09T19:10:49Z</updated>
+    <link href="https://arxiv.org/abs/math/0602186v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0602186v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We study the special value at 2 of L-functions of modular forms of weight 2 on congruence subgroups of the modular group. We prove an explicit version of Beilinson's theorem for the modular curve X_1(N). When N is prime, we deduce that the target space of Beilinson's regulator map is generated by the images of Milnor symbols associated to modular units of X_1(N). We also suggest a reformulation of Zagier's conjecture on L(E,2) for the jacobian J_1(N) of X_1(N), where E is an elliptic curve of conductor N. In this direction we define an analogue of the elliptic dilogarithm for any jacobian J : it is a function R_J from the complex points of J to a finite-dimensional vector space. In the case J=J_1(N), we establish a link between the aforementioned L-values and the function R_J evaluated at \Q-rational points of the cuspidal subgroup of J.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-02-09T19:10:49Z</published>
+    <arxiv:comment>155 pages, PhD thesis, French, with an appendix by Loic Merel</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Francois Brunault</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0207036v3</id>
+    <title>Polylogarithms, regulators and Arakelov motivic complexes</title>
+    <updated>2004-06-17T12:21:47Z</updated>
+    <link href="https://arxiv.org/abs/math/0207036v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0207036v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We construct an explicit regulator map from the weigh n Bloch Higher Chow group complexto the weight n Deligne complex of a regular complex projective algebraic variety X. We define the Arakelovweight n motivic complex as the cone of this map shifted by one. Its last cohomology group is (a version of) the Arakelov Chow group defined by H. Gillet. and C.Soule.
+  We relate the Grassmannian n-logarithms (defined as in [G5]) to geometry of the symmetric space for GL_n(C). For n=2 we recover Lobachevsky's formula for the volume of an ideal geodesic tetrahedron via the dilogarithm.
+  Using the relationship with symmetric spaces we construct the Borel regulator on K_{2n-1}(C) via the Grassmannian n-logarithms.
+  We study the Chow dilogarithm and prove a reciprocity law which strengthens Suslin's reciprocity law for Milnor's K_3 on curves.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2002-07-03T15:57:12Z</published>
+    <arxiv:comment>Version 3: It is the final version, as it will appear in JAMS. 71 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>A. B. Goncharov</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JWQ5/oISXvqa0c2624lEpLxHTIo</id>
+  <title>arXiv Query: search_query=au:Calegari AND au:Dimitrov AND au:Tang&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-09-22T10:33:08Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:Calegari+AND+(au:Dimitrov+AND+au:Tang)&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2510.04156v1</id>
+    <title>Arithmetic holonomy bounds and effective Diophantine approximation</title>
+    <updated>2025-10-05T11:17:39Z</updated>
+    <link href="https://arxiv.org/abs/2510.04156v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.04156v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we explore several threads arising from our recent joint work on arithmetic holonomy bounds, which were originally devised to prove new irrationality results based on the method of Apéry limits. We propose a new method to address effective Diophantine approximation on the projective line and the multiplicative group. This method, and all our other results in the paper, emerged from quantifying our holonomy bounds in a way that directly yields effective measures of irrationality and linear independence. Applying these to a dihedral algebraic construction, we derive good effective irrationality measures for high order roots of an algebraic number, in an approach that might be considered a multivalent continuation of the classical hypergeometric method of Thue, Siegel, and Baker. A well-known Dirichlet approximation argument of Bombieri allows one to derive from this the classical effective Diophantine theorems, hitherto only approachable by Baker's linear forms in logarithms or by Bombieri's equivariant Thue--Siegel method. These include the algorithmic resolution of the two-variable $S$-unit equation, the Thue--Mahler equation, and the hyperelliptic and superelliptic equations, as well as the Baker--Feldman effective power sharpening of Liouville's theorem. We also give some other applications, including irrationality measures for the classical $L(2,χ_{-3})$ and the $2$-adic $ζ(5)$, and a new proof of the transcendence of $π$. Due to space limitations, a full development of these ideas will be deferred to future work.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-05T11:17:39Z</published>
+    <arxiv:comment>This is our submission for the (ICM) Proceedings 2026</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Frank Calegari</name>
+    </author>
+    <author>
+      <name>Vesselin Dimitrov</name>
+    </author>
+    <author>
+      <name>Yunqing Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.15403v2</id>
+    <title>The linear independence of $1$, $ζ(2)$, and $L(2,χ_{-3})$</title>
+    <updated>2024-09-16T18:04:56Z</updated>
+    <link href="https://arxiv.org/abs/2408.15403v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.15403v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove the irrationality of the classical Dirichlet L-value $L(2,χ_{-3})$. The argument applies a new kind of arithmetic holonomy bound to a well-known construction of Zagier. In fact our work also establishes the $\mathbf{Q}$-linear independence of $1$, $ζ(2)$, and $L(2,χ_{-3})$. We also give a number of other applications of our method to other problems in irrationality.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-27T20:54:15Z</published>
+    <arxiv:comment>218 pages, comments welcome, minor expository changes, this is the submitted version of the paper</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Frank Calegari</name>
+    </author>
+    <author>
+      <name>Vesselin Dimitrov</name>
+    </author>
+    <author>
+      <name>Yunqing Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.09040v4</id>
+    <title>The Unbounded Denominators Conjecture</title>
+    <updated>2024-09-16T18:13:56Z</updated>
+    <link href="https://arxiv.org/abs/2109.09040v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.09040v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove the unbounded denominators conjecture in the theory of noncongruence modular forms for finite index subgroups of SL_2(Z). Our result includes also Mason's generalization of the original conjecture to the setting of vector-valued modular forms, thereby supplying a new path to the congruence property in rational conformal field theory. The proof involves a new arithmetic holonomicity bound of a potential-theoretic flavor, together with Nevanlinna's second main theorem, the congruence subgroup property of SL_2(Z[1/p]), and a close description of the Fuchsian uniformization D(0,1)/Γ_N of the Riemann surface C \setminus μ_N.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-19T01:29:23Z</published>
+    <arxiv:comment>Improved exposition and minor improvements taking into account the suggestions of the referees; results remain unchanged</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Frank Calegari</name>
+    </author>
+    <author>
+      <name>Vesselin Dimitrov</name>
+    </author>
+    <author>
+      <name>Yunqing Tang</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,250 @@
+
+=== PDF page 1 ===
+arXiv:1308.6445v1  [math.NT]  29 Aug 2013
+ON THE DIMENSION OF CHOWLA-MILNOR SPACE
+TAPAS CHATTERJEE
+Abstract. In a recent work, Gun, Murty and Rath deﬁned the Chowla-
+Milnor space and proved a non-trivial lower bound for these spaces .
+They also obtained a conditional improvement of this lower bound and
+noted that an unconditional improvement of their lower bound will lea d
+to irrationality of ζ(k)/πk for odd positive integers k > 1. In this paper,
+we give an alternate proof of their theorem about the conditional lo wer
+bound.
+Introduction
+For any complex number s ∈ C, with ℜ (s) > 1, one deﬁnes the Riemann
+zeta function as
+ζ(s) =
+∞∑
+n=1
+1
+ns
+which has an Euler product
+ζ(s) =
+∏
+p
+(1 − p−s)−1.
+The Riemann zeta function deﬁnes an analytic function in the region ℜ (s) > 1
+and can be extended meromorphically to the whole complex plane with a
+simple pole at s = 1 having residue 1. Hurwitz generalized the Riemann
+zeta function by ζ(s, x) which is deﬁned as
+ζ(s, x) =
+∞∑
+n=0
+1
+(n + x)s
+where 0 < x ≤ 1 and s ∈ C with ℜ (s) > 1. He proved that ζ(s, x) can be
+extended meromorphically to the entire complex plane with a pole at s = 1.
+Note that for x = 1, ζ(s, 1) is the classical Riemann zeta function.
+Deﬁnition. For integers k > 1, q ≥ 2, deﬁne the Chowla- Milnor space
+Vk(q) by
+Vk(q) := Q − span of {ζ(k, a/q) : 1 ≤ a < q, (a, q) = 1 }.
+1
+
+=== PDF page 2 ===
+2 TAPAS CHATTERJEE
+As described in [1], the conjecture of Chowla and Milnor is the assertio n
+that the dimension of Vk(q) is equal to ϕ(q), where ϕ is the Euler’s phi-
+function. Gun, Murty and Rath [1] show that the dimension of the a bove
+spaces is at least ϕ(q)/2. They also derived the following theorem.
+Theorem. Let k > 1 be an odd integer and q, r > 2 be two co-prime
+integers. Then either
+dimQVk(q) ≥ ϕ(q)
+2 + 1
+or
+dimQVk(r) ≥ ϕ(r)
+2 + 1.
+The proof in [1] uses the expansion of Bernoulli polynomials. In this
+note, we give an alternate proof of the theorem by an explicit evalua tion of
+co-tangent derivatives.
+Proof of the Theorem
+The following lemma 1 due to Okada [2] about the linear independence o f
+co-tangent values at rational arguments plays a signiﬁcant role in p roving
+the theorem.
+Lemma 1. Let k and q be positive integers with k ≥ 1 and q > 2. Let
+T be a set of ϕ(q)/2 representations mod q such that the union T ∪ (− T )
+constitutes a complete set of co-prime residue classes mod q. Then the set
+of real numbers
+dk−1
+dzk−1 cot(πz)|z=a/q, a ∈ T
+are linearly independent over Q.
+We ﬁrst have the following lemma.
+Lemma 2. For an integer k ≥ 1,
+Dk−1(π cot πz) = πk × Z linear combination of (csc πz)2l(cot πz)k−2l,
+for some non-negative integer l. Here Dk−1 = dk−1
+dzk−1 .
+Proof. We will prove this by induction on k. For k = 1, we have
+Dk−1(π cot(πz)) = π cot(πz). Assume that the statement is true for k − 1,
+i.e.
+Dk−2(π cot(πz)) = πk−1
+∑
+ai(csc πz)2li(cot πz)(k−1)−2li
+where ai’s are integers.
+Diﬀerentiating both sides with respect to z we get,
+Dk−1(π cot πz) = πk
+∑ [
+bi(csc πz)2li(cot πz)k−2li
++ ci(csc πz)2li+2(cot πz)k−(2li+2)]
+,
+
+=== PDF page 3 ===
+ON THE DIMENSION OF CHOWLA-MILNOR SPACE 3
+where bi, ci’s are integers. This completes the proof of lemma 2.
+Lemma 3. For an integer k ≥ 2,
+ζ(k, a/q) + (− 1)kζ(k, 1 − a/q) = (− 1)k−1
+(k − 1)! Dk−1(π cot πz)|z=a/q.
+Proof.
+L.H.S. = ζ(k, a/q) + (− 1)kζ(k, 1 − a/q)
+=
+∞∑
+n≥0
+1
+(n + a/q)k + (− 1)k
+∞∑
+n≥0
+1
+(n + 1 − a/q)k
+=
+∞∑
+n≥0
+1
+(n + a/q)k + (− 1)k
+∞∑
+n=1
+1
+(n − a/q)k
+=
+∞∑
+n≥0
+1
+(n + a/q)k + (− 1)2k
+∞∑
+n=1
+1
+(− n + a/q)k
+=
+∑
+n∈Z
+1
+(n + a/q)k .
+Again we know that for z /∈ Z,
+π cot πz =
+∑
+n∈Z
+1
+z + n .
+This implies that
+Dk−1(π cot πz) = ( − 1)k−1(k − 1)!
+∑
+n∈Z
+1
+(z + n)k .
+So,
+(− 1)k−1
+(k − 1)! Dk−1(π cot πz)|z=a/q =
+∑
+n∈Z
+1
+(n + a/q)k ,
+which completes the proof of lemma 3.
+Finally, we have lemma 4, whose proof is standard.
+Lemma 4. Let P be the set of primes. We have
+ζ(k)
+∏
+p∈P,
+p|q
+(1 − p−k) = q−k
+q−1∑
+a=1
+(a,q)=1
+ζ(k, a/q).
+
+=== PDF page 4 ===
+4 TAPAS CHATTERJEE
+Proof of the Theorem. First note that the space Vk(q) is also spanned
+by the following sets of real numbers:
+{ζ(k, a/q) + ζ(k, 1 − a/q)|(a, q) = 1 , 1 ≤ a < q/ 2},
+{ζ(k, a/q) − ζ(k, 1 − a/q)|(a, q) = 1 , 1 ≤ a < q/ 2}.
+Now from the lemma 3, we have the following
+ζ(k, a/q) + (− 1)kζ(k, 1 − a/q) = (− 1)k−1
+(k − 1)! Dk−1(π cot πz)|z=a/q.
+Applying the above lemma 1, we see that
+dimQVk(q) ≥ ϕ(q)
+2 .
+Now from lemma 2 and lemma 3 for an odd integer k, we have
+ζ(k, a/q) − ζ(k, 1 − a/q)
+(2πi)k
+= i
+2k × Q linear combinations of (csc πa/q)2l(cot πa/q)k−2l.
+We note that
+i cot(πa/q) = 1 + ζ a
+q
+1 − ζ aq
+belongs to Q(ζq) and hence so do the numbers csc( πa/q)2l and cot( πa/q)2l.
+Since k is odd, we have
+ζ(k, a/q) − ζ(k, 1 − a/q)
+(2πi)k ∈ Q(ζq) (1)
+Now we go back to the main part of the proof. Let q and r be two co-prime
+integers. Suppose that
+dimQVk(q) = ϕ(q)
+2 .
+Then the numbers
+ζ(k, a/q) − ζ(k, 1 − a/q), where ( a, q) = 1 , 1 ≤ a < q/ 2
+generate Vk(q). Now from lemma 4, we get
+ζ(k)
+∏
+p|q
+(1 − p−k) = q−k
+q−1∑
+a=1,
+(a,q)=1
+ζ(k, a/q) ∈ Vk(q).
+and hence
+ζ(k) =
+∑
+(a,q)=1
+1≤a<q/2
+λa[ζ(k, a/q) − ζ(k, 1 − a/q)], λ a ∈ Q
+
+=== PDF page 5 ===
+ON THE DIMENSION OF CHOWLA-MILNOR SPACE 5
+so that
+ζ(k)
+(2πi)k =
+∑
+(a,q)=1
+1≤a<q/2
+λa[ζ(k, a/q) − ζ(k, 1 − a/q)]
+(2πi)k
+Thus by (1)
+ζ(k)
+iπk ∈ Q(ζq).
+Similarly , if
+dimQVk(r) = ϕ(r)
+2 ,
+then
+ζ(k)
+iπk ∈ Q(ζr)
+and hence
+ζ(k)
+iπk ∈ Q(ζq) ∩ Q(ζr).
+Since any non-trivial ﬁnite extension of Q is ramiﬁed, if Q(ζq) ∩ Q(ζr) ̸= Q
+then there exists a prime which is ramiﬁed in Q(ζq) ∩ Q(ζr), hence both
+in Q(ζq) and Q(ζr). Note a prime which ramiﬁes in this intersection must
+necessarily divide both q and r. This is impossible because ( q, r) = 1. So
+Q(ζq) ∩ Q(ζr) = Q. Hence we arrive at a contradiction as ζ(k)
+πk is a real
+number. Thus
+dimQVk(q) ≥ ϕ(q)
+2 + 1 or dim QVk(r) ≥ ϕ(r)
+2 + 1.
+This completes the proof of the theorem.
+Acknowledgement. I would like to thank Sanoli Gun for helpful discus-
+sions.
+References
+[1] S. Gun, M. Ram Murty and P. Rath, On a conjecture of Chowla and Milnor , Cana-
+dian J. Math. 63(6),2011, 1328-1344.
+[2] T. Okada, On an extension of a theorem of S. Chowla , Acta Arith. 38 (1980/81),
+no. 4, 341–345.
+(Tapas Chatterjee) The Institute of Mathematical Sciences, CIT Campus,
+Taramani, Chennai 600 113 India
+E-mail address , Tapas Chatterjee: tapasc@imsc.res.in

@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/I2AT1e4fjA9cF7Hlnp/BJMxC3Hw</id>
+  <title>arXiv Query: search_query=all:Milnor AND all:Lobachevsky&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-09-22T10:29:04Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Milnor+AND+all:Lobachevsky&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2602.22389v1</id>
+    <title>Volumes of ideal hyperbolic drums</title>
+    <updated>2026-02-25T20:36:25Z</updated>
+    <link href="https://arxiv.org/abs/2602.22389v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.22389v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Milnor computed the volumes of ideal hyperbolic prisms as part of an effort to construct 3-manifolds whose volumes are finite rational sums of the Lobachevsky function evaluated at rational multiples of pi. Motivated by these results and with an eye to related applications, we prove a volume formula for arbitrary ideal hyperbolic antiprisms, also called drums.</summary>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-25T20:36:25Z</published>
+    <arxiv:comment>6 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="math.GT"/>
+    <author>
+      <name>Eric Chesebro</name>
+    </author>
+    <author>
+      <name>Justin Lanier</name>
+    </author>
+    <author>
+      <name>Emma N. McQuire</name>
+    </author>
+    <author>
+      <name>James Morgan</name>
+    </author>
+    <author>
+      <name>Jessica S. Purcell</name>
+    </author>
+    <author>
+      <name>Henry Segerman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.08302v1</id>
+    <title>Some footnotes on Thurston's Notes ''The Geometry and Topology of 3-manifolds''</title>
+    <updated>2024-02-13T09:06:12Z</updated>
+    <link href="https://arxiv.org/abs/2402.08302v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.08302v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>These are a few historical remarks, addenda and references with comments  on some topics discussed by Thurston in his notes ''The geometry and topology of three-manifolds''. The topics are mainly hyperbolic geometry, geometric structures, volumes of hyperbolic polyhedra  and the so-called Koebe--Andreev--Thurston theorem. I discuss in particular some works of Lobachevsky, Andreev and Milnor, with an excursus in Dante's cosmology, based on the insight of Pavel Florensky.  The final version of this paper will appear as a chapter in the book ''In the tradition of Thurston. III'', ed. K. Ohshika and A. Papadopoulos, Springer Nature Switzerland, 2024.</summary>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.HO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-13T09:06:12Z</published>
+    <arxiv:primary_category term="math.GT"/>
+    <author>
+      <name>Athanase Papadopoulos</name>
+      <arxiv:affiliation>IRMA, CREAA</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.09192v1</id>
+    <title>Isometric embedding of a weighted Fermat-Frechet multitree for isoperimetric deformations of the boundary of a simplex to a Frechet multisimplex in the $K$-Space</title>
+    <updated>2022-09-13T13:29:41Z</updated>
+    <link href="https://arxiv.org/abs/2209.09192v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.09192v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the weighted Fermat-Frechet problem for a $\frac{N (N+1)}{2}-$tuple of positive real numbers determining $N$-simplexes in the $N$ dimensional $K$-Space ($N$-dimensional Euclidean space $\mathbb{R}^{N}$ if $K=0,$ the $N$-dimensional open hemisphere of radius $\frac{1}{\sqrt{K}}$ ($\mathbb{S}_{\frac{1}{\sqrt{K}}}^{N}$) if $K &gt;0$ and the Lobachevsky space $\mathbb{H}_{K}^{N}$ of constant curvature $K$ if $K&lt;0$). The (weighted) Fermat-Frechet problem is a new generalization of the (weighted) Fermat problem for $N$-simplexes. We control the number of solutions (weighted Fermat trees) with respect to the weighted Fermat-Frechet problem that we call a weighted Fermat-Frechet multitree, by using some conditions for the edge lengths discovered by Dekster-Wilker. In order to construct an isometric immersion of a weighted Fermat-Frechet multitree in the $K$- Space, we use the isometric immersion of Godel-Schoenberg for $N$-simplexes in the $N$-sphere and the isometric immersion of Gromov (up to an additive constant) for weighted Fermat (Steiner) trees in the $N$-hyperbolic space $\mathbb{H}_{K}^{N}$. Finally, we create a new variational method, which differs from Schafli's, Luo's and Milnor's techniques to differentiate the length of a geodesic arc with respect to a variable geodesic arc, in the 3$K$-Space. By applying this method, we eliminate one variable geodesic arc from a system of equations, which give the weighted Fermat-Frechet solution for a sextuple of edge lengths determining (Frechet) tetrahedra.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-13T13:29:41Z</published>
+    <arxiv:comment>47 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Anastasios N. Zachos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1909.00932v4</id>
+    <title>Lightlike and ideal tetrahedra</title>
+    <updated>2021-10-28T07:08:09Z</updated>
+    <link href="https://arxiv.org/abs/1909.00932v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.00932v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a unified description of tetrahedra with lightlike faces in 3d anti-de Sitter, de Sitter and Minkowski spaces and of their duals in 3d anti-de Sitter, hyperbolic and half-pipe spaces. We show that both types of tetrahedra are determined by a generalized cross-ratio with values in a commutative 2d real algebra that generalizes the complex numbers. Equivalently, tetrahedra with lightlike faces are determined by a pair of edge lengths and their duals by a pair of dihedral angles. We prove that the dual tetrahedra are precisely the generalized ideal tetrahedra introduced by Danciger. Finally, we compute the volumes of both types of tetrahedra as functions of their edge lengths or dihedral angles, obtaining generalizations of the Milnor-Lobachevsky volume formula of ideal hyperbolic tetrahedra.</summary>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-03T03:14:42Z</published>
+    <arxiv:comment>39 pages, 5 figures. Revised version</arxiv:comment>
+    <arxiv:primary_category term="math.GT"/>
+    <arxiv:journal_ref>Geom Dedicata 216, 26 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Catherine Meusburger</name>
+    </author>
+    <author>
+      <name>Carlos Scarinci</name>
+    </author>
+    <arxiv:doi>10.1007/s10711-022-00687-6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10711-022-00687-6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0207036v3</id>
+    <title>Polylogarithms, regulators and Arakelov motivic complexes</title>
+    <updated>2004-06-17T12:21:47Z</updated>
+    <link href="https://arxiv.org/abs/math/0207036v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0207036v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We construct an explicit regulator map from the weigh n Bloch Higher Chow group complexto the weight n Deligne complex of a regular complex projective algebraic variety X. We define the Arakelovweight n motivic complex as the cone of this map shifted by one. Its last cohomology group is (a version of) the Arakelov Chow group defined by H. Gillet. and C.Soule.
+  We relate the Grassmannian n-logarithms (defined as in [G5]) to geometry of the symmetric space for GL_n(C). For n=2 we recover Lobachevsky's formula for the volume of an ideal geodesic tetrahedron via the dilogarithm.
+  Using the relationship with symmetric spaces we construct the Borel regulator on K_{2n-1}(C) via the Grassmannian n-logarithms.
+  We study the Chow dilogarithm and prove a reciprocity law which strengthens Suslin's reciprocity law for Milnor's K_3 on curves.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2002-07-03T15:57:12Z</published>
+    <arxiv:comment>Version 3: It is the final version, as it will appear in JAMS. 71 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>A. B. Goncharov</name>
+    </author>
+  </entry>
+</feed>

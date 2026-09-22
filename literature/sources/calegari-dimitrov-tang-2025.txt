@@ -1,0 +1,1732 @@
+
+=== PDF page 1 ===
+Arithmetic holonomy bounds and effective Diophantine approximation∗
+Frank Calegari†, Vesselin Dimitrov ‡, and Yunqing Tang §
+Abstract.Inthispaper, weexploreseveralthreadsarisingfromourrecentjointworkonarithmeticholonomy
+bounds, which were originally devised to prove new irrationality results based on the method of Apéry limits. We
+propose a new method to address effective Diophantine approximation on the projective line and the multiplicative
+group. This method, and all our other results in the paper, emerged from quantifying our holonomy bounds in a
+way that directly yields effective measures of irrationality and linear independence. Applying these to a dihedral
+algebraic construction, we derive good effective irrationality measures for high order roots of an algebraic number,
+in an approach that might be considered a multivalent continuation of the classical hypergeometric method of
+Thue, Siegel, and Baker. A well-known Dirichlet approximation argument of Bombieri allows one to derive from
+this the classical effective Diophantine theorems, hitherto only approachable by Baker’s linear forms in logarithms
+or by Bombieri’s equivariant Thue–Siegel method. These include the algorithmic resolution of the two-variable
+S-unit equation, the Thue–Mahler equation, and the hyperelliptic and superelliptic equations, as well as the
+Baker–Feldman effective power sharpening of Liouville’s theorem. We also give some other applications, including
+irrationality measures for the classicalL(2, χ−3)and the2-adicζ(5), and a new proof of the transcendence ofπ.
+Due to space limitations, a full development of these ideas will be deferred to future work.
+1 Effective Diophantine approximation onG m.Denote byh:G m(Q)→[0,∞)the canonical
+logarithmic absolute Weil height on the multiplicative group of the field of algebraic numbers, and byH:= exp(h)
+its exponentiated (“multiplicative”) version. We refer to Bombieri and Gubler’s book [23, § 1.5.7] for the definitions
+and basic properties of these notions, and in particular [23, § 1.4.3] for the normalization| · |v we will be using of
+the absolute value in the placev∈MK of a number fieldK. These are the normalizations (see also subsection 1.1)
+such that, withlog+(t) := max (0,log|t|)andα∈ Qis arbitrary, we haveh(α) =P
+v∈MK
+log+ |α|v independently
+of a choice of number fieldKcontainingα.
+A landmark theorem in Diophantine analysis takes on the following minimalistic but structurally robust form.
+Theorem1.1.Consider the following data:
+•a number fieldK;
+•a placevofK;
+•a finitely generated subgroupΓ< K × of the multiplicative groupGm(K) =K ×;
+•a positive numberε >0.
+From these data, one can extract an effectively computable functionC(K, v,Γ, ε)∈R, for which the following
+Diophantine boundedness property takes place: For everyA∈K×, all solutionsγ∈Γof the Diophantine inequality
+(1.1)|1−Aγ| v ≤H(γ) −ε
+satisfy the effective height bound
+(1.2)h(γ)≤C(K, v,Γ, ε) (1 +h(A)).
+∗2020 Mathematics Subject Classification. 11J68, 11J72
+†The University of Chicago, 5734 S University Ave, Chicago, IL 60637, USA. Supported in part by NSF Grants DMS-2001097 and
+DMS-2450123. (fcale@math.uchicago.edu)
+‡Department of Mathematics, California Institute of Technology, Pasadena, CA 91125, USA. (dimitrov@caltech.edu)
+§Department of Mathematics, University of California, Berkeley, Evans Hall, Berkeley, CA 94720, USA. Supported in part by NSF
+Grant DMS-2231958 and a Sloan Research Fellowship. (yunqing.tang@berkeley.edu).
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+arXiv:2510.04156v1  [math.NT]  5 Oct 2025
+
+=== PDF page 2 ===
+One goal of this paper is to outline a new proof of Theorem 1.1. We begin, however, with an abridged history.
+Theorem 1.1 was first proved by Alan Baker [7] in the Archimedean case (enhancing his original method for
+lower bounds on linear forms in logarithms in many variables through ideas of Stark and Feldman), and Kunrui
+Yu [65] in the nonarchimedean case. The effectivity clause is the important one—it is the feature allowing for an
+algorithmic output of all solutions to many Diophantine equations and inequalities (in the spirit of Hilbert’s Tenth
+Problem). In contrast, the mere existence of someC(K, v,Γ, ε)∈Rfollows easily from Roth’s (or indeed from
+Siegel’s) ineffective Diophantine exponent of an arbitrary algebraic number, as Gelfond observed based on Siegel’s
+argument with collecting coset representatives under a high degree isogeny[r] :Gm →G m. (See, for example,
+[62, Theorem 1.9] for how theA= 1case follows ineffectively from Roth’s theorem. The general argument
+forA∈K × is similar and implicit in this reduction scheme, see also section 4 below.)
+By a standard and easy argument (see [23, § 5.4.3]), the special caseA= 1of Theorem 1.1 (formulated as
+Theorem 5.4.1 in [23]) provides an effective height bound on the generalS-unit equationx+y= 1in two variables,
+to be solved in the group ofS-unitsx, y∈ O×
+K,S in a number fieldK, withS⊂M K signifying an arbitrary finite
+set of places that contains all Archimedean places, namely:
+(1.3)h(x) +h(y)≤log 16 + 2 max
+v∈S
+ 
+C
+ 
+K, v,O ×
+K,S, 1
+2|S|
+  
+.
+Inturn, bytheclassicalargumentsofSiegelandMahler(see[23, §5.3]or[42, §9.6]), aneffectiveheightbound(1.3)
+leads in theory to an algorithmic resolution of the general Thue–MahlerF(x, y)∈ O ×
+K,S and superelliptic
+ym =f(x)equations inS-integersx, y∈ O K,S, and more broadly to compute the set of integral points on
+various other (although far from all) affine algebraic curves. Here,F(x, y)∈K[x, y]is an arbitrary homogeneous
+form andf(x)∈K[x]is an arbitrary polynomial. Furthermore, the linear dependence in Equation (1.2) on the
+parameterh(A), which in the Archimedean case is formulated and proved as Baker’s Theorem 1.10 in [30, §§ 1,
+4, 11, E], also allows one (via the Thue equation, see [30, §§ 4.3, 4.4]) to derive a form of the Baker–Feldman
+theorem [43] on the effective improvementµeff(α)≤degα−ϵ(Q(α))of Liouville’s Diophantine exponentd= degα
+for an arbitrary algebraic number of a degreed≥3.
+The best (known) dependence
+(1.4)C(K, v,Γ, ε)≪ [K:Q],v,ε,t
+tY
+i=1
+(1 +h(ξ i))
+on the heights of a set of generatorsξ1, . . . , ξt ofΓ(apart from an absolute numerical coefficient involved, which
+however is frequently quite important in practical applications) comes from Baker’s theory of linear forms in
+logarithms in many variables, cf. [9] or [61, 62] in the Archimedean case, and [66, 67, 68] in the nonarchimedean
+case. Note that the ultimate Baker–Wüstholz dependency in the form (1.4) eliminates the special role of the
+cosetAΓ, andA= 1is no longer any loss of generality in this formulation. The form (1.4) has no reason to have
+any finality; the most optimistic folklore conjecture closely related toabcspeculates that the product in (1.4)
+should get replaced by a sum. For simplicity of the exposition, we shall hence stick to the minimalistic essential
+form of Theorem 1.1, including the distinguished coset parameterAin the shape of Baker’sSharpening II[7], and
+we abstain from pursuing here the refinement to the form (1.4). A number of different and easier proofs [16, 29],
+[30, § 4.1], [62, Corollary 10.18] of Theorem 1.1 were obtained using Bombieri’s geometry of numbers argument.
+The most rudimentary form of Bombieri’s idea [30, Lemma 4.2] goes back to an observation of Stark [58, page 262]
+which we will use ourselves in section 4. This argument only requires relatively simpler-to-prove bounds [51, 52, 31]
+for two logarithms, and in particular it does not require the optimal (logarithmic) dependence on the variables
+of the linear form (or the exponents, as one frequently says). What theydorequire, however, is that they come
+with Waldschmidt’s optimal range of uniformity in the arguments (inputs) of the logarithms. (This feature was
+first introduced in [61,parameterMon page 179], see also [62,Theorem 9.1 (ii) with the modified parameterB].)
+Once the reduction to softer bounds on linear forms in two logarithms (given Waldschmidt’s uniformity
+feature) had been made, it opened up a second and more algebraic path to Theorem 1.1 independent from the
+analytic theory of linear forms in logarithms. This was carried out by Bombieri in the 1990s, grounded in a
+Galois equivariant form of the Thue–Siegel principle found by Bombieri, van der Poorten, and Vaaler [18, 24]. A
+general and completely explicit bound (1.2), which for large enoughh(A)is also of the Baker–Wüstholz form (1.4)
+(although with an inferior dependence on the implicit parameters[K:Q], v, ε, andt= rank (Γ)), can be found in
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 3 ===
+Bombieri [17] in the Archimedean case, and Bombieri–Cohen [21] and [22] in the nonarchimedean case. Bombieri’s
+original work [17] was founded upon Viola’s geometric form [60] of Dyson’s nonvanishing lemma, whereupon the
+introduction of an extrapolation parameter thereafter in [21, 22] denoted “M” led in [21] (worked out in detail
+only in the nonarchimedean case) to a logarithmically improved implicit coefficient in the final estimate of the
+form (1.4). Finally in [22] the appeal to Viola’s theorem was bypassed and replaced by an elementary Wronskian
+argument, and the final implicit coefficient in the form (1.4) (once again forh(A)≫[K:Q],v,ε,t 1, and worked out
+there in the nonarchimedean case) was improved some further.
+Ultimately, both the Baker–Waldschmidt and the Thue–Siegel (Bombieri) paths to Theorem 1.1 (the only
+known proofs) remain fairly complicated, and there is no easy path known to such a theorem, even in the
+special caseA= 1. This is despite the central role of Theorem 1.1 in modern Diophantine analysis, and after
+several decades of intensive research (see [30, 8, 10, 54] for a panorama of this subject, and to [19, 20, 39] for
+an introduction to the paradigm’s history and some speculation about its future in the light of the famous and
+elusiveabcconjecture). In this paper, we give a new—and perhaps simpler—proof of Theorem 1.1 by applying
+our quantitative arithmetic holonomy bounds that we develop below. Explicit bounds will be given in a future
+paper as we continue to explore the potential of the method we outline here. Two longstanding unsolved problems
+in the area are to give an effective height bound on the multivariableS-unit equation, and to effectivize Thue’s
+theorem for general algebraic numbers besides those of the binomial formr
+p
+a/b.
+1.1 Notation.As we already said in the introduction, all our conventions and notations for heights
+and absolute values are the ones found in Bombieri and Gubler’s book [23]. We spell out, in particular, that
+| · | v is normalized so that|p| v =p −
+[Kv :Qp ]
+[K:Q] ifv|p, and|x| v =|x|
+[Kv :R]
+[K:Q]
+∞ forv| ∞and| · | ∞ the Euclidean
+norm onK v ⊂C. We letD v(R)and Dv(R)denote the open and closed unit discs of radiusRinC v,
+andT v(R) =∂ Dv(R) :={|x| v =R}; we sometimes omit the subscript whenv=∞, and we also abridge
+Dv :=D v(1), Dv := Dv(1),T v :=T v(1). More generally, we follow the notation of [34]. We will usec0,c 1, . . .
+to denote a sequence of effective constants readily computable in a constructive function of a datum indicated
+within (possibly empty) brackets. Similarly, the Vinogradov symbols≪,≍, and≫used without subscripts will
+imply absolute effective constants, and in general implicit constants that are effectively and straightforwardly
+computable in terms of the data listed in the subscript. The semantical meaning of every occurrence of those
+symbols is that effective implicit conditions can be written down for which the given statement holds.
+2 Arithmetic holonomy bounds: a quantitative theory.
+2.1 Holonomy bounds and irrationality.Let us recall the framework in [34, § 1.2, § 2] for proving the
+irrationality of certain periodsη. We start (typically) withA(x)∈ZJxKandB(x)∈QJxKsuch thatB(x)−ηA(x)
+has larger convergence radius than bothA(x)andB(x)as power series inRJxK. By analogy with [59, 15], we callη
+an Apéry limit. We pick a holomorphic mappingφ: (D,0)→(C,0)such thatφ ∗(B(x)−ηA(x))is meromorphic
+onD⊂ D. We then bound the largest number ofQ(x)-linearly independent power seriesf1, . . . , fm ∈QJxKsuch
+that the denominators of their coefficients have the same shape (or better) as those ofB(x), and additionally that
+φ∗fi is meromorphic onDfor alli. If we assume for contradiction thatη∈Q, then we can take some of these
+fi’s to beB(x)−ηA(x)and its derivatives, but there may exist (unconditionally) additional such functions. Our
+holonomy bound (see Theorem 2.1 below) provides an upper bound ofmin terms ofφand denominator types
+when|φ ′(0)|is sufficiently large comparing to the denominators. We deduce thatη /∈Qprecisely when we find
+more functionsf i (includingB(x)−ηA(x)and its derivatives) than the upper bound provided by the following
+theorem proved in [34, Theorem 2.5.1].
+Theorem2.1.Consider two positive integersm, r∈N >0 and anm×rrectangular array of nonnegative real
+numbersb:=
+ 
+bi,j
+ 
+1≤i≤m,1≤j≤r ,all of whose columns have the form0 =b 1,j =· · ·=b uj ,j < b uj+1,j =· · ·=
+bm,j =:b j,∀j= 1, . . . , r,for someu j ∈ {0,1, . . . , m}depending on the column. Letσ i :=b i,1 +. . .+b i,r, i=
+1, . . . , mbe thei-th row sum, and defineτ(b) := 1
+m2
+mX
+i=1
+(2i−1)σ i =σ m − 1
+m2
+rX
+j=1
+u2
+j bj ∈[0, σ m].
+Consider a holomorphic mappingφ: ( D,0)→(C,0)as above with derivative (conformal size) satisfying the
+conditionlog|φ ′(0)|> τ(b). Suppose there exists anm-tuplef 1, . . . , fm ∈QJxKofQ(x)-linearly independent
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 4 ===
+formal functions with denominator types of the form
+(2.1)f i(x) =
+∞X
+n=0
+ai,n
+xn
+[1, . . . , bi,1 ·n]· · ·[1, . . . , b i,r ·n] , a i,n ∈Z,
+such thatf i(φ(z))∈CJzKis the germ of a meromorphic function on|z|<1for alli= 1, . . . , m; assume that all
+fi are holonomic. Then
+(2.2)m≤
+RR
+T2 log|φ(z)−φ(w)|µ Haar(z)µHaar(w)
+log|φ ′(0)| −τ(b) .
+Let ⃗b:= (b 1, . . . , br)andV(φ, ⃗b)denote theQ(x)-span of power seriesfwhereφ ∗fis meromorphic onDand
+(2.3)f(x) =
+∞X
+n=0
+an
+xn
+[1, . . . , b1 ·n]· · ·[1, . . . , b r ·n] , a n ∈Z.
+Whenlog|φ ′(0)|> Pr
+j=1 bj, Theorem 2.1 provides an upper bound ofdimQ(x) V(φ, ⃗b).
+Remark2.2. In [34, §§ 6–8], we allow more general denominators offi, and we have various improvements
+and alternative bounds. For the rest of this section, we will discuss upper bounds on the irrationality measure of
+ηand use the bound (2.2) as a showcase. We hope it will be clear to the reader how the proof idea of Theorem 2.6
+can be used to refine all our qualitative holonomy bounds in [34, §§ 6–8] to include an irrationality measure. By
+the same token, simpler proofs of the bounds needed for the application to Theorem 1.1 can be more directly
+obtained with the Perelli–Zannier dynamic box principle technique that we explain in [34, Appendix B].
+2.2 Irrationality measures.We recall the definition of irrationality measure.
+Definition2.3.Letvbe a place ofQ. The irrationality exponent/measure ofη∈Q v ∖Q, denoted byµ(η), is
+the supremum of the set of numbersκsuch that0<
+    η− p
+q
+    
+v
+< 1
+qκ is satisfied by infinitely many(p, q)∈Z×Z >0.
+In other words, forκ > µ(η), the above inequality only has finitely many solutions(p, q)as above; thus there
+exists a constantC=C(η, κ)∈R >0 such that for all(p, q)∈Z×Z >0, we have
+    η− p
+q
+    
+v
+> C
+qκ. Whenηis
+algebraic of degreed≥2, Liouville’s theorem [54, ch. 1 § 1.6] givesκ=dwith an effective constantC, and in
+this case there is a distinction to be made between Definition 2.3 (which, by Roth’s theorem, readsµ(η) = 2
+whenever2≤[Q(η) :Q]<∞), and exponentsκfor which an explicitC(η, κ)can be provided. The infimum of
+the latterκ, though this not a mathematical definition, is commonly denotedµeff(η), and it is the notion featured
+in all our theorems in this paper (see Theorem 2.7). We denote byµeff,K,v(η)the straightforward generalization
+over a number fieldKand placev∈M K forv-adicK-rational approximations to anη∈K v ∖K.
+Theorem 2.1 extends to a quantitative refinement that includes an explicit upper bound on the irrationality
+measureµ(η)for an Apéry limitη∈R∖Qas considered in subsection 2.1; for concreteness we formulate our
+next proposition for the case of the Archimedean place ofQ. LetV(φ,⃗b, η)denote theR(x)-span of power series
+g∈RJxKof formg(x) =B(x)−ηA(x)such thatφ ∗gis meromorphic onDandA(x), B(x)satisfy (2.3).
+Proposition2.4.Fixφ: ( D,0)→(C,0)and a denominator type ⃗bwith|φ ′(0)|> e
+Pr
+j=1 bj. Let
+m= dim R(x) V(φ, ⃗b, η)≥dim Q(x) V(φ, ⃗b) =γ·m, γ∈Q∩(0,1].
+Takeρ∈(0,1]so that there exists a basis{g i =B i −ηA i}ofV(φ, ⃗b, η)whereφ ∗Ai andφ ∗Bi both individually
+converge on|z|< ρ. Considerbas in Theorem2.1such thatA i, Bi satisfy(2.1). Assume that allg i are
+holonomic. Then
+(2.4)m≤
+RR
+T2 log|φ(z)−φ(w)|µ Haar(z)µHaar(w)
+log|φ ′(0)| −τ(b)−(1−γ) (2µ(η) −1 −(1−γ)µ(η) −2) log 1
+ρ
+,
+conditionally on the positive denominator.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 5 ===
+If we setµ(η)→ ∞in (2.4), we recover (2.2). In particular, every qualitative irrationality proof by the holonomy
+bounds method of Theorem 2.1 automatically refines via (2.4) to an explicit measure of irrationality. It must be
+said, however, that in this form of the result, the extra coefficient2ofµ(η)−1 in (2.4) means that, when theusual
+Apéry limit works, Proposition 2.4 doesnotrecover the most basic standard bound on the irrationality measure.
+It remains an open problem to give anε-improvement over the usual irrationality measure in every single case.
+Remark2.5. Consider the general denominator type as in [34, Thm 6.0.2 and 7.0.1], i.e.,Ai, Bi are of the
+form
+ai,0 +
+∞X
+n=1
+ai,n
+xn
+nei[1, . . . , bi,1 ·n]· · ·[1, . . . , b i,r ·n] , a i,n ∈Z,
+wheree= (e 1, . . . , em)∈N m. Defineτ ♯(e)as in [34, §6]. Then we have the following bound onµ(η):
+(2.5)m≤
+RR
+T2 log|φ(z)−φ(w)|µ Haar(z)µHaar(w)
+log|φ ′(0)| −τ(b)−τ ♯(e)−(1−γ) (2µ(η) −1 −(1−γ)µ(η) −2) log 1
+ρ
+.
+Proposition 2.4 is a special case, withK=QandS={v}a singleton, of Theorem 2.6 below. For our
+more general setup, we consider a number fieldKtogether with a finite subsetS⊂M K of its places, whereby
+K-rational approximations (sometimes restricted to be from a subfield ofK) are to be made simultaneously in all
+places fromS. We organize the targets of the approximation into a “soft” collectionη= (ηu)u∈S of local elements
+ηu ∈K u, which in theory do not have to be related, but in practice always have some sort of structural connection,
+although not always by a rule as simple as to take theu-embedding of an underlying elementη∈K. One central
+example of this, which in a Kummer equivariant form occurs within the proofs of Propositions 3.3 and 3.4, is
+similar to the equivariant setup [18, page 75] of Bombieri, van der Poorten, and Vaaler: the approximantsβare
+to be drawn from a subfieldF⊂K, withK/Fbeing Galois and the setS⊂M K beingGal(K/F)-stable, and
+the assignmentu⇝η u transforms according to a given projective representationπ: Gal(K/F)→PGL 2(F).
+Following the framework of André [2, § VIII] but now combined with axiomatics of Apéry limits, we consider
+a collection(φ v)v∈MK of analytic functions on an unspecified open neighborhood ofDv, withφ v(z) =zfor all
+but finitely manyv; and a collection(ρ u)u∈S of radiiρ u ∈(0,1]. These data are to be used for imposing and
+controlling convergence properties of the formal functions in the Apéry limits method. Though one may consider
+more general linear independence settings, the focus here on single Apéry limits, but used in a power system
+{1, H, . . . , Hk}, compels us to consider only the powersηj := (ηj
+u)u∈S of the original Apéry limit, along with the
+impliedK-rational approximationsβ j. We defineV({φ v},{ρ u},⃗b, η, ν)to be the formal1 K(η, x)-linear span of
+all formal power seriesg∈K(η)JxKof the formg(x) = Pν
+j=0 ηjAj(x)such that:
+1. For allu∈S,φ ∗
+ug∈ M(D u)is meromorphic onD u, and every individualφ∗
+uAj is convergent on|z|u < ρ u.
+2. For allv∈M K ∖S, every individualφ ∗
+vAj is meromorphic onDv.
+3. There exists a finite subsetS′ ⊂M K for whichA 0, . . . , Aν ∈P∞
+n=0
+xn OK,S′
+[1,...,b1·n]···[1,...,br·n].
+Theorem2.6.Given(φ v)v∈MK , η= (η u)u∈S,(ρ u)u∈S ∈(0,1] S as above, considerr, µ∈Nand, for
+ν= 0,1, . . . , µ, a vector ⃗bν ∈[0,∞) r, and a list ofholonomic(overK(x)) elements
+gν,1, . . . , gν,mν ∈ V({φ v},{ρ u},⃗bν, η, ν)∖V({φ v},{ρ u},⃗bν, η, ν−1)
+satisfying conditions (1)–(3) above. Assume the totality{gν,i}0≤ν≤µ,1≤i≤m ν of thesem=m 0+. . .+m µ holonomic
+functions to beK(η, x)-linearly independent, and order them in some arbitrary way. Consider for the chosen
+ordering a denominators cappingm×r-matrixbobeying the constraint spelled out in Theorem2.1, and having
+itsk-th row vector dominate entrywise the⃗b-vector ⃗bν of thek-th functiong ν,i.
+1This we take to mean to consider in every realizationu∈StheK u(x)-linear span of the power seriesPν
+j=0 ηj
+uAj (x)∈K uJxK.
+AK(η, x)-linear dependence is defined to be aK(η, x)-linear form which evaluates to aKu(x)-linear dependence simultaneously in
+all placesu∈S.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 6 ===
+Consider a vector of exponentsκ= (κu)u∈S ∈R S
+>0 subjected to the inequalities:
+(2.6)
+m >
+P
+v∈MK ,v|∞
+RR
+T2v
+log|φ v(z)−φ v(w)|µ Haar +P
+v∈MK ,v∤∞ supz∈Tv log|φ v(z)|v
+P
+v∈MK
+log|φ ′(0)|v −τ(b)− P
+u∈S logρ −1u + (
+P
+u∈S κu−Pµ
+ν=0 νmν /m)
+2
+P
+u∈S
+κ2u
+logρ −1u
+,
+κu ≤
+logρ −1
+u
+P
+v∈S
+κ2
+v
+logρ −1
+vP
+v∈S κv −Pµ
+ν=0 νmν/m ,∀u∈S.
+Then there exists a constantC∈R >0 such that the following Diophantine property is in place:
+(2.7)For allβ∈Kwith heighth(β)> C, there exists a placev∈Swhere|η v −β| v ≥H(β) −κv .
+Remark2.7. By Northcott’s theorem [23, Theorem 1.6.8], (2.7) is another way to say that all but finitely
+manyβ∈Khave somev=v(β)where|η v −β| v ≥H(β) −κv. As in Theorem 1.1, the point of writing it this way
+is thatCin our proof can readily be made explicit in terms of meromorphic presentationsφ∗
+ugν,i =R u
+ν,i/V u
+ν,i and
+φ∗
+vAν,i,j =S v
+ν,i,j/W v
+ν,i,j withV v
+ν,i(0) =W v
+ν,i,j(0) = 1along with the data
+ 
+|ηu|u, κu, ρu
+ 
+u∈S,b,sup Tv log|R u
+ν,i|,
+supTv log|V u
+ν,i|,sup Tv(ρv) log|S u
+ν,i,j|, andsup Tv(ρv) log|W u
+ν,i,j|for allu∈Sandv∈M K (extendingρ v := 1to
+v∈M K ∖S), in a linear dependence on those four suprema uniformly in terms of the Chudnovsky–Osgood
+functional bad approximability constant for the system{Aν,i,j}, as discussed in [34, § 3.2] and bounded explicitly
+by Chudnovsky’s [34, Theorem 3.2.10] in the case of a differentially closed system.
+Remark2.8. Comparing to (2.2), the extra term subtracted off in the denominator of (2.6) isP
+u∈S αu − P
+u∈S κu −E
+ 2
+/
+ P
+u∈S κ2
+u/αu
+ 
+,whereα u := logρ −1
+u ,γ ν :=m ν/mwith Pµ
+ν=0 γν = 1,E:= Pµ
+ν=0 νγν ∈[0, µ].
+The positivity of this term for the case P
+u∈S κu > Efollows by the Cauchy–Schwarz inequality. In the
+proportionality regimeκ u :=α uT, the second condition in (2.6) is automatically fulfilled, and the subtracted
+term reduces to2/(ET)−(E/T) 2/(P
+u αu). This withT→ ∞is how Theorem 2.6 subsumes Theorem 2.1.
+2.3 Proof of Theorem 2.6.We use the framework of Bost’s slopes method [25, §§4.1, 4.2]. Without loss
+of generality upon permuting the columns ofb, the indicesui in the condition spelled out in Theorem 2.1 satisfy
+u1 ≤u 2 ≤. . .≤u r. In our ordering, let us denote bygi thei-th function{g ν,j}, and byν(i)the index for which
+gi ∈ V({φ v},{ρ u},⃗b, η, ν(i))∖V({φ v},{ρ u},⃗b, η, ν(i)−1).
+We present the argument in its qualitative form: assume for contradiction that the constantCdoes not
+exist. This means there is someε >0and an infinite sequence ofβ∈KwithH(β)→ ∞along which
+|ηu −β| u < H(β) −κu+ε,simultaneously for allu∈S. (We shall letε→0at the end of the proof.) Consider the
+followingO K-module of rankm(D+ 1):
+ED :=
+rM
+h=0
+uh+1M
+i=uh+1
+1
+[1, . . . , uh+1bh+1D]· · ·[1, . . . , u rbrD] yi · OK[1/x]≤D,
+where the orthogonal direct sum is in the category of Hermitian vector bundles overSpecOK: forv∤∞, the
+vectorsy i, yix−1, . . . , yix−D are equipped with the norm∥yixk∥v := max(|β|v,1) ν(i)(maxTv log|φ v|v)k. Forv| ∞,
+the Hermitian metric is defined (as in [34, §§ 7.3.1, 7.3.3]) fors∈ OK[1/x]≤D by∥y is∥v := max(|β|v,1) ν(i)∥s∥BC,
+where∥ · ∥ BC signifies the Bost–Charles metric [26, §§ 8.2-8.3]. We useED to denoteE D with this Hermitian
+metric. Approximately speaking, we will choose an optimizingDin linear proportion withh(β) = logH(β).
+This allows us to focus onD→ ∞asymptotic estimates as we will leth(β)→ ∞running along our sequence of
+counterexamplesβ∈K. It will be apparent from the local estimates that the argument is actually effective.
+By the arithmetic Hilbert–Samuel theorem and a theorem of Bost and Charles [26, Theorem 5.4.1 and
+Proposition 5.4.2], we have
+ddeg ED =
+
+ m
+2
+
+X
+v|∞
+ZZ
+T2v
+log|φ v(z)−φ v(w)|µ Haar +
+X
+v∤∞
+sup
+Tv
+log|φ v|v
+
+ +
+rX
+h=1
+u2
+hbh
+
+ D2
+−
+ µX
+ν=0
+νγν
+!
+h(β)mD+o(D 2 +Dh(β)).
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 7 ===
+Writeg i(x) = Pµ
+j=0 ηjAi,j(x). We evaluateE D ony i :=Pµ
+j=0 βjAi,j(x),and thus forh(β)≫1we obtain
+an injective homomorphismψ D :E D ,→x −DKJxK.We filterx −DKJxKasx −DKJxK⊇x 1−DKJxK⊇. . .⊇
+xn−DKJxK⊇. . ., and we metricize the graded quotientsx n−DKJxK/x n+1−DKJxKby∥x n−D∥v = 1for all
+v∈M K. We defineE (n)
+D :=ψ −1
+D
+ 
+xn−DKJxK
+ 
+. For eachn∈N, the evaluation mapψ D induces an injective
+homomorphismψ (n)
+D :E (n)
+D /E(n+1)
+D ,→x n−DKJxK/x n+1−DKJxK.Therefore,rank
+ 
+E(n)
+D /E(n+1)
+D
+ 
+∈ {0,1}. Let
+VD :=
+n
+n∈N: rank
+ 
+E(n)
+D /E(n+1)
+D
+ 
+= 1
+o
+. We have#VD = rankE D =m(D+ 1). By the Chudnovsky–Osgood
+functional bad approximability theorem [34, Theorem 3.2.13], we haveVD ⊂ {0,1, . . . ,(m+δ)D}onceδ >0and
+D≫ δ 1.
+Bost’s slopes inequality in our setting givesddeg ED ≤P
+n∈VD
+P
+v∈MK
+hv(ψ(n)
+D ). We provide an upper bound
+on each local evaluation heighthv(ψ(n)
+D )as follows. For the ease of notation, we will adopt the convention that
+02
+log 1−1 = 0and setρ v := 1,κ v := 0, andη v :=βforv /∈S. Writeh i(x) :=f i(x)−g i(x) =Pµ
+j=0(βj −η j)Ai,j(x).
+LetLdenote the line bundleO([0])onP 1
+OK.
+Lemma2.9.Forv| ∞, we have (here we can replaceεby0ifv /∈S) the local evaluation height upper bound:
+hv(ψ(n)
+D )≤ −nlog|φ ′
+v(0)|v +D
+ZZ
+T2v
+log|φ v(z)−φ v(w)|µ Haar + (−(κv −ε)h(β) +nlog(1/ρ v))+ +o(n).
+Proof.For simplicity of notation, we dropvfrom the subscript and set|β|+ := max(|β|,1). An easy reduction,
+see [34, Lemma 7.4.1], lets us to assume that allφ∗gi ∈ O( D), as well as allφ∗Ai,j ∈ O( Dρ), are holomorphic on
+their respective closed discs, rather than merely meromorphic on the open discs.
+Given{P i}m
+i=1 ⊂K[1/x] ≤D with∥y iPi∥ ≤1, sets:= Pm
+i=1 Pifi =c nxn−D +. . ., which is a section of the
+line bundleL ⊗D on the formal neighborhood of0inP 1
+K; we writes 1 :=Pm
+i=1 Pigi ands 2 :=Pm
+i=1 Pihi. Let
+(hi(φ(z))≤n denote theO(z n+1)truncation of thez-power seriesh i(φ(z)). Note thatx D ·sis a formal function
+onP 1
+K andφ ∗(xD ·s) =c nφ′(0)nzn +. . .. The functionF(z) :=φ ∗(xD ·s 1) +Pm
+i=1 φ∗(xDPi)·(h i(φ(z))≤n is
+holomorphic onDand has the same lowest order term asφ∗(xD ·s). Thereforelog|z −nF(z)|is subharmonic, and
+log|c n|+nlog|φ ′(0)| ≤
+Z
+T
+log|F(z)|µ Haar
+≤
+Z
+T
+log sup
+1≤i≤m
+{|φ∗(xDPi)·φ ∗gi|,|φ ∗(xDPi)·(h i(φ(z))≤n|}µHaar +O(1)
+≤
+Z
+T
+log sup
+1≤i≤m
+{|φ∗(xDPi)| · |β| ν(i)
++ }µHaar + (−κh(β) +nlog(1/ρ)) + +O(1)
+= (−κh(β) +nlog(1/ρ)) + −
+Z
+T
+log∥φ ∗x−D∥φ∗L
+⊗D µHaar +
+Z
+T
+log sup
+1≤i≤m
+∥φ∗Pi∥φ∗L
+⊗D · |β| ν(i)
++ µHaar +O(1)
+= (−κh(β) +nlog(1/ρ)) + +D
+ZZ
+T2
+log|φ v(z)−φ v(w)|µ Haar +
+Z
+T
+log sup
+1≤i≤m
+∥φ∗Pi∥φ∗L
+⊗D · |β| ν(i)
++ µHaar +O(1).
+For the third inequality, note that onT,
+|φ∗gi| · |β| −ν(i)
++ =O(1),|(h i(φ(z))≤n| · |β| −ν(i)
++ =O
+ 
+|β−η|max
+0≤l≤n,1≤i≤m,0≤j≤µ
+|bi,j,l|
+ 
+=O(H(β) −κ+ερ−n),
+whereb i,j,l is thez l-coefficient ofφ ∗Ai,j. At the fourth and the fifth lines, by a mild abuse of notation upon
+embedding by the givenv:K ,→C, we use Lto denote the line bundleL C equipped with the Bost–Charles
+Hermitian metric as in [34, § 7.3.1] (i.e., we ignore all other places, only focus onv:K ,→C). The final equality
+is a computation due to Bost and Charles performed in [34, (7.3.5), (7.4.3)].
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 8 ===
+It remains to bound
+Z
+T
+log sup
+1≤i≤m
+∥φ∗Pi∥φ∗L
+⊗D · |β| ν(i)
++ µHaar under the conditionlog sup1≤i≤m ∥yiPi∥ ≤0:
+Z
+T
+log sup
+1≤i≤m
+∥φ∗Pi∥φ∗L
+⊗D · |β| ν(i)
++ µHaar ≤log
+Z
+T
+sup
+1≤i≤m
+∥φ∗Pi∥φ∗L
+⊗D · |β| ν(i)
++ µHaar
+≤log
+Z
+T
+mX
+i=1
+∥φ∗Pi∥φ∗L
+⊗D · |β| ν(i)
++ µHaar = log
+mX
+i=1
+Z
+T
+∥φ∗Pi∥φ∗L
+⊗D · |β| ν(i)
++ µHaar
+≤log sup
+1≤i≤m
+∥yiPi∥+ logm+o(n)≤o(n).
+The estimate forv∤∞is similar, with the subharmonicity oflog|z −nF(z)|being replaced by the maximum
+principle forz −nF(z). Summing the local estimates we derive for then-th global evaluation height:
+X
+v∈M fin
+K
+hv(ψ(n)
+D ) =
+rX
+h=1
+bh max{n, uhD} −n
+X
+v∈M fin
+K
+log|φ ′
+v(0)|v +D
+X
+v∈M fin
+K
+sup
+Tv
+log|φ v|v
++
+X
+u∈S
+(nlog(1/ρ u)−(κ u −ε)h(β)) + +o(n).
+We plug our estimates ofddeg ED andh v(ψ(n)
+D )into the slopes inequalityddeg ED ≤P
+n∈VD
+P
+v∈MK
+hv(ψ(n)
+D ). The
+optimal choice ofDfor a givenh(β)is found by minimizing
+(2.8)
+ µX
+ν=0
+νγν
+!
+mh(β)/D+
+X
+u∈S
+Z m
+0
+max{0, tlogρ −1
+u −(κ u −ε)h(β)/D}dt.
+Setq:=h(β)/D,χ u := (κu−ε)q
+logρ −1
+u
+forρ u <1, andχ u := 0otherwise. Later we will pickqso thatχ u ≤mfor all
+u∈S. Under this conditionχ u ≤m, a direct computation transforms (2.8) into
+ µX
+ν=0
+νγν
+!
+mq+
+X
+u∈S
+  m2 −χ 2
+u
+2 logρ −1
+u −(κ u −ε)(m−χ u)q
+ 
+=
+ X
+u∈S
+(κu −ε) 2
+logρ −1u
+!
+q2
+2 −
+ X
+u∈S
+(κu −ε)−
+µX
+ν=0
+νγν
+!
+mq+
+ X
+u∈S
+logρ −1
+u
+!
+m2
+2 ,
+This is a quadratic form inq, with minimum taken atq:=
+P
+u∈S(κu −ε)− Pµ
+ν=0 νγν
+P
+u∈S
+(κv−ε)2
+logρ −1
+u
+m.Note that the condition
+χu < mdoes indeed follow from (2.6) forεsufficiently small.
+Now we leth(β)→ ∞and takeD:=⌊qh(β)⌋. The leading (orderD 2) terms in the slopes inequality give
+m2
+2
+
+ X
+v∈MK
+log|φ ′
+v(0)|v −τ(b)−
+X
+u∈S
+logρ −1
+u +
+ P
+u∈S(κu −ε)− Pµ
+ν=0 νγν
+ 2
+P
+u∈S
+(κu−ε)2
+logρ −1
+u
+
+
+≤ m
+2
+
+X
+v|∞
+ZZ
+T2v
+log|φ v(z)−φ v(w)|µ Haar +
+X
+v∤∞
+sup
+z∈Tv
+log|φ v|v
+
+ ,
+which withε→0converges to the thesis of the theorem.
+3 A dihedral method.We begin by recalling the classical hypergeometric method [54, ch. 1, § 3], by
+which Thue originally proved his ineffective finiteness theorem on the integer solutions(X, Y)∈Z2 of the equation
+aX r −bY r =cforr≥3anda, b, c∈Z∖{0}. The hypergeometric equation with three parametersα, β, γis the
+second-order linear ODE
+x(x−1) d2F
+dx2 + ((α+β+ 1)x−γ) dF
+dx +αβF= 0,
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 9 ===
+with one solution, regular at the singular pointx= 0, being given by the power series
+F(x) = 2F1
+  α β
+γ ;x
+ 
+:=
+∞X
+k=0
+α(α+ 1)· · ·(α+k−1)·β(β+ 1)· · ·(β+k−1)
+γ(γ+ 1)· · ·(γ+k−1)
+xk
+k! .
+A well-known fact going back to Gauss and Jacobi [48, page 160] is that the Hermite–Padé approximants to
+the hypergeometric functions of the special form2F1
+h
+α1
+γ ;x
+i
+are all explicitly given in terms of hypergeometric
+polynomials themselves. This applies in particular to the logarithm functionlog(1−x) =−x·2F1
+  1 1
+2 ;x
+ 
+as well
+as the binomial functions(1−x) ν = 2F1
+  −ν1
+1 ;x
+ 
+, and we have:
+(3.1)
+2F1
+  −ν−n−m
+−m−n ;x
+ 
+−(1−x) ν · 2F1
+  ν−m−n
+−m−n ;x
+ 
+= (−1)m
+  n+ν
+m+n+1
+ 
+ m+n
+m
+  2F1
+  −ν+m+ 1n+ 1
+m+n+ 2 ;x
+ 
+xm+n+1 = (−1)m
+  n+ν
+m+n+1
+ 
+ m+n
+m
+  xm+n+1 +O(x m+n+2).
+In a famous paper [4] in 1964 preceding his first general lower bounds on linear forms in logarithms of algebraic
+numbers, Baker followed the method of Thue and Siegel [57] to establish the explicit Diophantine inequality
+|
+3√
+2−p/q|>10 −6q−2.955 by considering the sequence of rational approximations to
+3√
+2obtained from the
+specializationsm=n,ν= 1/3, andx:= 3/128in (3.1). A crucial point of the numerology is that the linear
+forms thus specialized in1and 3
+p
+1−3/128 = (5/8)
+3√
+2have exponentially small denominators, for instance of
+the form
+ 2n
+n
+ 
+27n3⌊n/2⌋. More in line with the Apéry limits method and our holonomy bounds, the generating
+function of those linear forms is aG-function in the sense of Siegel [69, § VII, page 43], obeying a certain third-
+order linear homogeneous ODE on the domainP1 ∖
+n
+0,∞,
+ 
+(1±
+p
+1−3/128 )/2
+ −2o
+, overconvergent at the first
+singularity((1 +
+p
+1−3/128 )/2) −2 ≈1.012, and, as a result, holomorphic all the way up to the next singularity
+((1−
+p
+1−3/128 )/2) −2 ≈28784.766. Chudnovsky’s improvements in [38] came from a close study of which
+primes dividing
+ 2n
+n
+ 
+actually appear in the denominator, and therefore to compute the exact asymptotics of the
+true denominator. In more recent times, Bennett has refined the hypergeometric method, improving [11] Baker’s
+example to the clean bound|
+3√
+2−p/q|> q −2.5/4, and establishing in collaboration with de Weger the striking
+theorem [12, 13] that for everyr≥3anda, b∈Zthe original Thue equationaX r −bY r = 1has not more than
+one solution in positive integers(X, Y)∈N 2 (in particular, by bridging the gap to the wholly complementary
+range of applicability of the theory of linear forms in logarithms).
+3.1 Multivalence.The behavior of the generating functions of them=ndiagonal specializations of
+the Hermite–Padé forms (3.1)—namely, that they are holonomic and overconvergent at the smallest non-zero
+singularity—exemplifies the mechanism of overconvergence for Apéry limits described in subsection 2.1. Follow-
+ing [34], we seek to continue the traditional hypergeometric method by considering the analytic continuations
+of these functions beyond their convergence discs. Ideally, we can find conformally large, possibly multivalent
+analytic mappingsφ: ( D,0)→(C,0), and then apply our holonomy bounds. To obtain better multivalence
+properties, it turns out to be advantageous to ignore the arithmetic denominator savings in [38], and instead
+take the generating function of (3.1) after first clearing through the binomial coefficient. Forν∈Q—as it turns
+out—we obtain an algebraic (dihedral) generating function on the domainy∈P 1 ∖
+ 
+((1± √1−x)/x) 2,∞
+	
+(y= 0is no longer a singularity!). We have the clean hypergeometric polynomial generating function identity
+∞X
+m,n=0
+2F1
+  −ν−n−m
+−m−n ;x
+  m+n
+m
+ 
+ymzn = (1−xy) ν
+1−y−z+xyz .
+On them=ndiagonal, this gives, by a standard Cauchy integral (over a “vanishing cycle” [44, 41]):
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 10 ===
+Proposition3.1.Forν∈Qrational of denominatorr, the functions
+(3.2)
+Aν(x, y) :=
+∞X
+n=0
+nX
+k=0
+ (n−ν)(n−1−ν)· · ·(k+ 1−ν)
+(n−k)!
+ n+k
+k
+ 
+(−x)n−k
+ 
+yn
+=
+∞X
+n=0
+2F1
+  −ν−n−n
+−2n ;x
+  2n
+n
+ 
+yn ∈ZJy, xy/r 2K,
+Bν(x, y) :=A −ν(x, y) =
+∞X
+n=0
+2F1
+  ν−n−n
+−2n ;x
+  2n
+n
+ 
+yn ∈ZJy, xy/r 2K
+are algebraic functions ofyoverQ(x), with Galois group the spherical triangle group of signature(2,2, r), that
+isD r, ifris odd, andD r/2, ifris even. They form aC-basis ofy= 0formal solutions to the second-order linear
+ODE of “associated Legendre kind” ony∈P1 ∖
+ 
+((1± √1−x)/x) 2,∞
+	
+:
+(3.3) (1−4y+ 2xy+x 2y2) d2f
+dy2 + 3(x2y+x−2) d f
+dy +x 2(1−ν 2)f= 0.
+AnotherC-basis of solutions to(3.3)are the basic dihedral functions
+(3.4)
+cos
+ 
+νarccos x2y+x−2
+2√1−x
+ 
+p
+1−4y+ 2xy+x 2y2 and
+sin
+ 
+νarccos x2y+x−2
+2√1−x
+ 
+p
+1−4y+ 2xy+x 2y2 .
+For|x| ≤1, the particular linear combinationBν(x, y)−(1−x) νAν(x, y)spans the one-dimensionalC-vector space
+of solutions of(3.3)that are regular(“overconverge”)at the singularityy= ((1− √1−x)/x) 2. The functions
+Aν(x, y), Bν(x, y)of(3.2)have the property that, at every finite placev∈M fin
+Q(x,Q
+p|r−1 p1/(p−1)) whenx∈ Qis
+algebraic, they map the closedv-adic disc|y|v ≤max(1,|x| v)−1 |rQ
+p|r p1/(p−1)|v to the closed unit disc|Y|v ≤1.
+The local monodromies of (3.3) areZ/2Zat the finite singularitiesy= ((1± √1−x)/x) 2, andZ/rZ
+aty=∞. We take up David and Gregory Chudnovskys’ arithmetic algebraization method [37] for cases of
+Grothendieck’sp-curvature conjecture (as extended by André [2, §§ 1.2–1.4] and Bost [25] when the monodromy
+group isa priorivirtually solvable). The exponential map to a commutative algebraic group gives rise [55] to
+certain entire meromorphic resolutionsφ(generally in several variables) of growth order≤2. One then exploits
+these resolutions to prove algebraicity (under the running hypotheses) in a manner similar to that of section 2.
+In our situation, we have ana priorialgebraic functionH=B−ηAwith holonomic rank2, but one of a high
+algebraicity degree∈ {r,2r}, with an algebraic Apéry limit of the formη= r√a(if we specializex:= 1−awith
+a∈ Q); and we can take the entire mapφ∈ O(C)to be holomorphic in just one single variable, and with growth
+order1(forAandBsimultaneously), or1/2(for the overconvergent combinationH:=B−ηA). This pair
+of maps is universal for the general (“spherical triangle type(2,2,∞)”) ODE onP1 ∖{α, β,∞}having order2
+local monodromies around the two finite singularitiesαandβ. The latter map—crucially for our application,
+of growth order strictly<1—has never apparently been considered in this circle of problems before. In these
+arrangements, even though both our functions as well as our Apéry limits area priorialgebraic, we continue to
+get striking conclusions when we apply the Diophantine extensions in section 2 of the holonomy bounds to the
+case of the system{1, H, H 2, . . . , Hk}, for an optimal choice of the powerk < r. We can write down explicit
+entire holomorphic mapsφthat apply to every local system of ramification type(2,2,•)onP 1 ∖{α, β,∞}, as
+follows:
+Lemma3.2.Letα̸=β, and letf∈CJxKbe a holomorphic function germ which analytically continues as a
+meromorphic function along all paths inP1 ∖{α, β,∞}, with monodromy of order2around bothαandβ.
+1.ψ ∗
+α,βfis meromorphic onC, whereψ α,β(z) = α+β
+2 ·
+ 
+1−cosh
+  z√αβ
+  
++
+p
+αβ·sinh
+  z√αβ
+ 
+=z+. . ..
+2. Suppose moreover thatfextends analytically atz=αalong some pathγfrom0toα. Then, for some
+choice ofuwithu:= 1
+2 log
+√β+ √α√β− √α andtanh 2(u) =α/β, the pullbackφ ∗
+α,βfis meromorphic onC, where
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 11 ===
+(3.5)φ α,β(z) =α
+
+1−
+sinh
+ p
+u(u−ztanh(u)/α
+ 2
+sinh2(u)
+
+ =z+. . .
+The entire holomorphic mapsψα,β andφ α,β have growth orders1and1/2, respectively.
+If|α|<|β|, and the pathγlies within the disc of radius|α|, then one can takeu= tanh −1(
+p
+α/β)
+to be given by the corresponding convergent power series. Lemma 3.2 can be verified by an elementary but
+unenlightening calculation, so instead we give some hints as to where these formulas come from. For the first
+claim, we can pull back via a quadratic map ramifying overαandβ, and thus reduce to the caseP1 ∖{1,∞}
+with monodromyZand universal covering mapeψ(z) = 1−e −z. For the second claim, there is a unique quadratic
+maph:P 1 →P 1 withh(z) =z+O(z 2)that ramifies over{β,∞}, soh −1(∞) ={∞}and the order2singularity
+atβis resolved; explicitly,h(z) =z−z 2/(4β). Leth −1(α) ={eα,eβ}. The overconvergence alongγpulls back to
+an overconvergence along a patheγfrom0toeα(which distinguisheseαfromeβ). Moreover, the monodromy ofh∗f
+is once again of type(2,2,•). One can now successively iterate these quadratic maps, and the limit converges—in
+some neighborhood ofz= 0—toφ α,β (where the choice ofγdeterminesu).
+3.2 An effective irrationality type for high order roots.Whereas thex=−1/nspecialization
+to
+r√1−xin (3.1) directly constructs a sequence of rational approximations to r
+p
+1 + 1/nwhich converge fast
+enough to supply an effective irrationality measureµ→2in the limitn≫ r 1, historically it was not easy to
+obtain any nontrivial effective irrationality measure for
+r√
+2for larger. This had to wait until 1971 with the first
+of Baker’sSharpeningseries of papers [5]. The asymptotic boundµeff(
+r√
+2)≪logrin [6] is, up to the absolute
+constant, still the state-of-art today. But Theorem 2.6 with the dihedral algebraic construction work together to
+directly supply a sub-Liouville effective boundµeff(
+r√
+2)≪
+p
+r(logr) 3. This irrationality measure is essentially of
+Siegel’s strength, but it is effective, and applies just as well to any binomial algebraic numberr
+p
+a/b. In a way, our
+argument effectivizes Mahler’s explicit Hermite–Padé treatment [53] of Siegel’s [56] ineffective exponent2√rfor
+the particular case of binomial numbersr
+p
+a/bwith0< a < b. Thue, Siegel, and Mahler worked with the explicit
+type I Hermite–Padé form directly for the extended binomial system{1,(1−x)1/r, . . . ,(1−x) k/r}and, with
+an optimal choice ofk < r, specializedx:= 1−aq r
+0/bpr
+0 ≈0for a hypothetical exceptionally good “anchoring”
+approximationp 0/q0 ≈ r
+p
+a/b. By Baker’s theorem, such a “Thue ghost lever”p0/q0 is known tonotexist, and this
+is the ultimate source of the ineffectivity in the whole Thue paradigm. In contrast, we work with the “dual” system
+{1, H, . . . , Hk}whereHis the dihedral algebraic generating function of the Hermite–Padé forms of{1,(1−x)1/r},
+specialized directly at the requisite pointx= 1−a/b∈(0,1)∩Q. The growth properties of the entire multivalent
+maps of Lemma 3.2 (2) are restricted to a suitable choice of radius, and input into Proposition 2.4. The ensuing
+holonomy bound enables us to make a choice ofk=m−1closely similar to Siegel’s (and, by extension, Mahler’s)
+optimizing choice, but now the Diophantine bound is effective as we have used the multivalence ofφα,β, in place
+of the ghost Thue leverp0/q0, for increasing the overconvergence as far as possible.
+Concretely in our
+r√
+2example, considerH(y) :=B 1/r(−1, y)−2 1/rA1/r(−1, y)∈QJyK+ 2 1/rQJyKfrom
+Proposition 3.1, where the corresponding ODE has singularities atα= 3−2
+√
+2(the overconvergent singularity)
+andβ= 3 + 2
+√
+2. WithK=Q, we haveb=0, and thep-adic convergence radii haveR p = 1, forp∤r, andQ
+p|r R−1
+p =r Q
+p|r p1/(p−1). Hence P
+p∈M fin
+Q
+logR p =−logr− P
+p|r
+logp
+p−1 ≥ −logr−log logr−O(1). At the
+Archimedean place, we select the mapφ∞(z) =φ(z) :=φ α,β(Rz)whereφ α,β is given by (3.5). Conditionally on
+k < rand the positive denominator, and making use both of the explicit formula (3.5) and its low asymptotic
+growth order of1/2, our holonomy bound reads
+(3.6)k+ 1≪
+√
+R
+logR−log (rlogr)−c 0 −(c 0k/µeff(
+r√
+2)) logR .
+The choicesR:=c 1rlograndk:=c 2
+√rlogrgive an effective measure of irrationalityµ eff(
+r√
+2)≪
+p
+r(logr) 3.
+ThiscomputationextendsdirectlytotheK-relativeirrationalitymeasuresofarbitraryroots r√afromelements
+a∈K. But to get to Theorem 1.1 by Bombieri’s elementary geometry of numbers reduction in section 4,
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 12 ===
+we need a bound that has Waldschmidt’s feature of remaining asymptotically sub-Liouville in the uniformity
+ranger≫1 +h(a), as in Bombieri’s [17, Theorem 1]. The best such bounds [61, 46, 36] have the form
+|loga−rlogb| u ≫pv −d4hmax(1,log(r/h)), withd= [K:Q],h= 1 +h(a), and a toweru|v|p v of places
+withu∈M K( r√a),p v ∈M Q. However, any effective bound of the shape≫ −r/g(r/h)withg(t) =g K,v(t)→ ∞
+is sufficient. (The papers [17, 21, 22] on the Thue–Siegel principle reach ag(t)proportional to√logt,t/(logt) 7,
+andt/(logt) 5, respectively.) Our method with applying the arithmetic holonomy bounds to Proposition 3.1 leads
+quite straightforwardly to a bound withg(t) =t
+1
+2d (logt) −3, at least under the assumption — entirely harmless
+for the application to Theorem 1.1 — thatrfactorizes suitably.
+The above example and computation, contained in the next proposition as the special caseK=Q,l= 1,
+anda= 2, extends with Waldschmidt’s uniformity as follows. In the following, we considera∈Kin our arbitrary
+number fieldK. We writed:= [K:Q], and we consider two alternatives on the placev∈M K.
+Proposition3.3 (Archimedean case).Letl, s∈Nandr=ls. For every placeu|vofK( r√a),
+(3.7)log| r√a−b| u ≫d −
+ 
+1 +h(a 1/r) +h(b)
+ 
+eh(a)/l ls
+d
+d+1 (logs)
+2d+1
+d+1 ,
+holds for allb∈K, provideds≥c 3. In particular,
+(3.8)µ eff,K,u( r√a)≪ d eh(a)/l ls
+[K:Q]
+[K:Q]+1 (logs)
+2[K:Q]+1
+[K:Q]+1 .
+Proof.We describe the basic idea, whose proper detail is deferred to a subsequent publication. By a standard
+reduction, we may replaceabya ±m for some1≤m≤6so that|1−a 1/l|u ≤1. Apply Proposition 3.1
+to the exponentν:= 1/sand the specializationx:= 1−a 1/l of heighth(a)/l+O(1). WithH:=
+B1/s(1−a 1/l, y)− r√a A1/s(1−a 1/l, y)∈K[a 1/l]JyK+ r√a K[a1/l]JyK, we apply Theorem 2.6 to the system
+{1, H, . . . , Hk}, changing the variable notationxof section 2 to our present variabley, and working over the
+number fieldK ′ :=K(a 1/l)to replace the field denotedKthere. The extensionK ′/Khas degree at mostl. At
+each placew∈M K′ extendingv, we selectη w :=ζ r√afor thel-th root of unityζ=ζ w for which thew-place of
+ζ r√ais equal to theu-place of r√a. Here again,k < sis a parameter to optimize. Withα, β∈Cthe dihedral ODE
+singularities, we take the mapφw(z) :=φ α,β(R2z)of Lemma 3.2, forw|v, and the mapφ w(z) :=ψ α,β(Rz), for
+the other Archimedean placesw∤v. This time the holonomy quotient (3.6) reads (upon a positive denominator):
+(3.9)k+ 1≪ R
+d+1
+d logR−log (slogs)−c 0 −h(a)/l−c 4 −(c 4 kl/µeff,K,u( r√a)) logR .
+The similar choices ofRandkas in the
+r√
+2illustrative example now lead directly to the bound (3.8). The
+uniform dependence on the heighth(a)is traced back to the dependence of the constantCin Theorem 2.7.
+In the nonarchimedean case we have a closely similar bound, now based on an Archimedean multivalence
+in Lemma 3.2 together with the special circumstance of Teichmüller representatives:limn→∞ apn
+∈µ p∞(Kv), if
+pis the residual characteristic ofKv.
+Proposition3.4 (Nonarchimedean case).Letp=p v be the residual characteristic ofvandh∈[1, r/e]a
+parameter. Considerr=lswithl≡1 modp, wheres≍
+p
+r/handl≍
+√
+rh. Then, for alla∈Kwithh(a)≤h,
+and at every placeu|vofK( r√a),
+(3.10)µ eff,K,u( r√a)≪ v,d h(r/h)
+2d−1
+2d log2(r/h).
+More precisely, for allb∈K, the conditionr≥c 5himplies
+(3.11)log| r√a−b| u ≫v,d −
+ 
+1 +h( r√a) +h(b)
+ 
+h(r/h)
+2d−1
+2d log2(r/h).
+Proof.We indicate only a brief guideline. A standard reduction allows us to assume that(1−a)/pis an
+algebraicp-integer. Writeq:=p n withna parameter, and apply Proposition 3.1 to the exponentν:= 1/(qs)and
+the specializationx:= 1−a q/l, with|x| w ≤ |q| w for allw|p, and of heightqh(a)/l+O(1). As in subsection 5.2
+below, the multivalence input will be Archimedean with a choice of radiusR, this time applied to a map
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 13 ===
+from Lemma 3.2 (1) at all Archimedean places. Now the holonomy quotient reads (upon a positive denominator):
+(3.12)k+ 1≪ v,d
+R+d −1 logq
+logR+d −1 logq−log (slogs)−c 6 −qh(a)/l−(c 6 kl/µeff,K,u( r√a)) logq .
+Selectq≍ p s≍
+p
+r/h, so thatqh(a)/l≪1, andR≍ c6 (slogs)/q 1/d ≍s 1−1/d logs. Withk:=⌊c 7 s1−1/d logs⌋
+the holonomy bound (3.12) amounts to (3.10). The refinement to (3.11) is once again routine from tracking the
+constantCin Theorem 2.7, as we will do in proper detail in a subsequent paper.
+3.3 A new proof of the transcendence ofπand other logarithms.If we take theν→0limit
+of (3.3), we obtain an ODE whose solutions are given byA(x, y) :=
+ 
+1−4y+ 2xy+x 2y2 −1/2
+andB(x, y) :=
+2A(x, y) log
+ 
+1−x
+ 
+1 +xy−
+p
+1−4y+ 2xy+x 2y2
+ 
+/2
+ 
+, and such thatH:=B(x, y)−log(1−x)A(x, y)is the
+y-generating series of the diagonal Hermite–Padé approximants of the logarithm function [34, § 3.3.7]. The domain
+y∈P 1 ∖{((1± √1−x)/x),∞}and overconvergence property ofHare exactly the same as in the discussion
+with the algebraic dihedral functions in subsection 3.1, but nowHis a transcendental function with an infinite
+dihedral monodromyD ∞ ∼= (Z/2Z)∗(Z/2Z), and correspondinglyB∈Q[x]JyKhas[1, . . . , n]type denominators.
+Examining the analog of the holonomy quotients (3.9) and (3.12) leads in this context to a new proof of the
+transcendence of the complex andp-adic logarithmslogaat all algebraic argumentsa= 1−x∈ Q
+×
+∖{1},→C
+ora∈ Q
+×
+∖µ p∞ ,→C p with|1−a| p <1. We illustrate this on the case ofπ(withx= 2). Replacingybyiz,
+we apply the dihedral method toH(z) :=B(z)−πA(z)onz∈P 1 ∖{−1/2,1/2,∞}, where:
+(3.13)A(z) := (1−4z 2)−1/2 ∈ZJzK, B(z) :=−2A(z) arcsin(2z)∈
+X
+n≥0
+zn Z
+[1, . . . , n].
+Ifπwere contained by some number fieldKof some degreed, the system{1, H, . . . , H k}would fit Theorem 2.6
+with type[1, . . . , n][1, . . . , n/2]· · ·[1, . . . , n/k], which hasτ(b) = Pk
+j=1 1/j= logk+O(1). At this point, taking
+again the mapsφ−1/2,1/2(R2z)at one (the “overconvergent”) embeddingK ,→Candψ−1/2,1/2(Rz)at thed−1
+other complex embeddings, the—qualitative, for simplicity—holonomy quotient bound similar to (3.9) becomes
+k+ 1≪R
+  
+d+1
+d logR− Pk
+j=1 1/j
+ 
+,provided a positive denominator. With the choice of radiusR:= (4k)
+d
+d+1,
+this yields a contradiction fork≫d 1.
+The alternate specializationx=−1recovers exactly the approximations used by [1, 59] to produce an explicit
+irrationality measure forlog 2. In contrast, thex= 2specialization considered above does not even directly give
+a sequence of rational numbers converging toπ, but yet still leads to the transcendence ofπ, and even to explicit
+(if not impressive) irrationality measures such asµ(π)≤15.086.
+4 Conclusion of the new proof of Theorem 1.1.In Propositions 3.3 and 3.4 we constructed a
+monotonic functiong=g K,v :R ≥0 →R >1 which can be made fully explicit, depending only onKandvand
+havinglim x→∞ g(x) =∞, such that, for allr∈Npossessing a factorl≍1+h(a), resp. a factorl≍
+p
+r(1 +h(a))
+congruent to1 modp, the following lower bound in two logarithms holds uniformly for all placesu|vofK( r√a)
+and all elementsa, η∈K:
+(4.1)log|1−a 1/rη|u ≥ −
+ 
+log 2 +h(a1/r) +h(η)
+ 
+r
+ 
+g(r/h(a)).
+Constructc 8(K, v, ε)∈R ≥1 so thatg K,v(x)≥2/εfor allx≥c 8(K, v, ε). Then, for all exponentsrthat meet our
+ad hocfactorizability condition for (4.1), we derive:
+(4.2)a, η∈Kwithr≥c 8(K, v, ε)h(a) =⇒ |1−a 1/rη|u ≥H(a) −ε/2(2H(η)) −εr/2.
+The next type of argument to conclude Theorem 1.1 is due to Bombieri [17, § 8] and is now standard. The
+simplest form of [17, Lemma 4] is:
+Lemma4.1.Considern 1, . . . , nt ∈Zand two integer parametersQ, N∈N. There exists a positive integerr
+of the formr=Q!N/qfor someq∈ {1, . . . , Q}and rational integersp 1, . . . , pt ∈Zsatisfying
+(4.3)|n i −rp i| ≤rQ −1/t, i= 1, . . . , t.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 14 ===
+Proof.Dirichlet’s approximation theorem applied to the vector(n1/Q!N, . . . , nt/Q!N)and withQas the
+Dirichlet parameter gives a simultaneous rational approximation(p1/q, . . . , pt/q)with some common denominator
+q∈ {1, . . . , Q}for which (4.3) holds withr:=Q!N/q∈N.
+Remark4.2. Of course, one can replaceQ!in this argument by the lowest common multiple[1, . . . , Q].
+Bombieri and Cohen used a slightly more involved version [17, Lemma 4], [21, § 6] with weights, which for large
+h(A)leads to the bounds with (1.4). We suppress this feature for our introductory purposes in this paper.
+Consider an arbitraryγ=ζξ n1
+1 · · ·ξ nt
+t as in Theorem 1.1, whereζ∈Γ tors is a root of unity andξ1, . . . , ξt are
+generators for the free partΓ/Γtors. To bound the height ofγmeans to bound the largest absolute value of an
+exponentn i. With therand thep 1, . . . , pt coming from Lemma 4.1, there exists a decomposition
+γ=a 0ηr, η:=ξ p1
+1 · · ·ξ pt
+t , a 0 :=ζξ n1−rp1
+1 · · ·ξ nt−rpt
+t ,withh(a 0)≤c 9(Γ)rQ −1/t.
+We arrive at a coset representativea:=Aa0 ∈AγΓ r < AΓwith height satisfying
+(4.4)|h(a)−h(A)| ≤h(a 0)≤c 9(Γ)rQ −1/t.
+In Lemma 4.1, we select
+(4.5)Q=Q(K, v,Γ, ε) :=⌈(2c 8(K, v, ε))tc9(Γ)t⌉,
+getting by (4.4) the boundh(a)≤h(A) +r/(2c 8(K, v, ε)).Upon changing the coset representativeAofAΓ,
+for the purpose of proving Theorem 1.1 we may and do assume thath(A)≥L, with another and arbitrary
+constructive functionL:=L(K, v,Γ, ε)of the data which we are free to select later. Chooseα:= r√ain a place
+u|vofL:=K( r√a)to be the branch closest to theK-rational elementη −1 ∈Γ⊂K. Then(αη) r =Aγ. To
+supply the requisite exponent factorizationr=ls, we will take the parameterNin Lemma 4.1 to be a prime
+powerN=g m, whereg∈ {2,3}is2unlessvis nonarchimedean of residual characteristic2, andg= 3in the
+latter case.DefineNto be the smallest power ofgthat exceeds2c 8(K, v, ε)h(A)/(Q−1)!.Our remark regarding
+h(A)> Lthen allows us to assumeN > Q! 2. This in turn ensures thatr=N Q!/qdoes indeed possess both
+requisite factorizations. The bound (4.1) is therefore in place, and (4.2) follows.
+Our (or rather Bombieri’s) choices ofQandNwere selected precisely to supply the conditionr≥
+c8(K, v, ε)h(a)for (4.2). First, (4.4) with the choice (4.5) giveh(a)≤h(A) +r/(2c8(K, v, ε)). Then the requisite
+boundr≥c 8(K, v, ε)h(a)follows from the implication
+(4.6)r≥(Q−1)!N≥2c 8(K, v, ε)h(A) =⇒r≥c 8(K, v, ε) (h(A) +r/(2c 8(K, v, ε)))≥c 8(K, v, ε)h(a),
+In the direction opposite to (4.2), as in [17, Equation (8.4)], we have
+(4.7)|1−αη| u <2 r|1−Aγ| v ≤2 rH(γ) −ε ≤2 Q!N H(A) εH(Aγ) −ε = 2Q!N H(A) εH(αη) −εr,
+under our assumption (1.1) in the theorem-under-proof. Together these conditions boundh(αη)≤c10(K, v,Γ, ε),
+thereforeh(Aγ)≤c 10(K, v,Γ, ε)r≤c 10(K, v,Γ, ε)Q!N. Hence ultimatelyh(γ)≤h(A) +h(Aγ)≤h(A) +
+c10(K, v,Γ, ε)Q!N≤c 11(K, v,Γ, ε)(1 +h(A))due to the choice ofN. We arrive atC(K, v,Γ, ε) :=c 11(K, v,Γ, ε).
+5 Irrationality measures: Examples.We finish with two illustrative examples of Theorem 2.6 and its
+variants. The first is an irrationality measure forL(2, χ−3), making one of the main irrationality results of [34]
+effective (see Theorem 2.7). The second is the irrationality ofζ2(5)∈Q 2, which in early 2020 had been our first
+joint result in this collaboration.
+5.1 An irrationality measure forL(2, χ−3).We can apply Proposition 2.4 (in the form Theorem 2.5) to
+give an explicit irrationality measure forL(2, χ−3)using the explicit templateφ(z) =h(ψ(z))of [34, Def A.4.2].
+The overconvergent singularity in this setting corresponds to−1/72. The unique preimagexof−1/72ofhin the
+image ofψ(z)is computed in ([34, Lemma A.4.4]); theρwithψ(ρ) =xand thusφ(ρ) =−1/72is
+ρ∼0.000049668−0.000070341i,|ρ −1|<11614.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 15 ===
+Precisely7of ourm= 14functions are genuine (Lemma [34, 12.1.1]), and soγ= 1/2. Thus (2.5) becomes
+(5.1)14< 11.845
+log
+ 
+256· 5448339453535586608000000000
+8658833407565631122430056127
+ 
+−
+ 27
+80 + 191
+49
+ 
+−log(11614)
+  κ−(1/4)
+κ2
+ 
+Asκ→ ∞, the RHS converges to13.9938. . . <14(cf. [34, A.5.1]), which shows thatL(2, χ −3)/∈Q. From (5.1),
+we deduce a contradiction as soon asκis sufficiently large. Explicitly, we deduce:
+Theorem5.1.For allp/q∈Qexcept possibly a finite and computable list, we have
+    L(2, χ−3)− p
+q
+     > 1
+q24781.
+Thesame theorem(andproof)holds withL(2, χ −3)replaced byanyQ-linearcombination ofL(2, χ −3)andπ 2.
+5.2 The irrationality ofζ 2(5)∈Q 2.LetW + be the space of continuous homomorphismsκ:Z ×
+p →C ×
+p
+withκ(−1) = 1. Thep-adic zeta functionζ p(κ)is a rigid analytic function onW + away from the pointκ= 1,
+at which it has a simple pole. Ifκhas the formx7→χ(x)x k for an integerk, thenζ p(κ) =L p(χ,1−k),
+whereL p(χ, k)is the Kubota–Leopoldtp-adicL-function [47]. Ifκhas the formx7→x 2k for an integerk, then
+we writeζ p(1 + 2k) :=ζ p(κ). Forcomplexs, writeζ ∗(s) = (1−p −s)ζ(s)for thep-deprived zeta function, that is,
+the usual Riemann zeta function with the local factor atpremoved. For a negative integerk, there is an equality
+(5.2)ζ p(1 + 2k) =ζ ∗(1 + 2k)
+which should be interpreted as meaning that both values (a priorielements ofCp andCrespectively) are both
+insideQand are equal. For apositiveintegerk, the continuity ofζ p(κ)together with (5.2) implies the equality
+(5.3)ζ p(1 + 2k) = lim
+m→k
+ζ ∗(1 + 2m),
+where the limit is is overm∈Zsubject to the condition that2m≡2kmodp−1and the topology onZ
+is induced from the inclusionZ⊂Z p. One can view (5.3) as interpolating the Kummer congruences on the
+Bernoulli numbers. The characterization ofζp(1+2k)relevant for us is that, for any2k∈Z∖{0}, it is the unique
+p-adic number for which the formal power series
+(5.4)E ∗
+−2k := ζp(1 + 2k)
+2 +
+∞X
+n=1
+
+ X
+d|n, p∤d
+d−2k−1
+
+ qn ∈Q p +qQJqK
+is theq-expansion of an overconvergentp-adic modular form of levelΓ 0(p)and weight−2k([40, §2.2]). The
+specializationsE ∗
+2k whenkis apositiveinteger are just the classicalp-stabilized Eisenstein series of levelΓ 0(p);
+they have coefficients inQby (5.2). We now prove that the2-adic zeta valueζ2(5)∈Q 2 is irrational.
+Theorem5.2.For sufficiently largeporq, we have
+    ζ2(5)− p
+q
+    
+2
+> 1
+max(|p|,|q|) 20.
+Proof.We begin with the same setup as [33], where it is proved thatζ2(3)/∈Q. The new input is to consider a
+non-trivial templateφ(z)at the Archimedean place. We have an identificationX0(2) ∼= P1
+x with the Hauptmodul
+(5.5)x=x(q) := ∆(2τ)
+∆(τ) =q
+∞Y
+n=1
+(1 +q n)24,
+where the ordinary locus ofX0(2)is given by the two components|x|2 ≤1and|x| 2 ≥2 12 and the complementary
+annulus is the supersingular locus. We may formally invert (5.5) to obtain the expansion
+q=x−24x 2 + 852x3 −35744x 4 +· · · ∈x+x 2ZJxK.
+We now consider (forp= 2) the following pair of Eisenstein series (5.4):
+E∗
+2k ∈Q+xZJxK, E ∗
+−2k ∈ ζ2(1 + 2k)
+2 +xQJxK.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 16 ===
+We haveτ(E ∗
+2k(x)) = 0in thex-coordinate andτ(E ′
+−2k(x)) = 2k+ 1in thex-coordinate, whereE ′
+−2k ∈xQJxK
+isE ∗
+−2k with the constant term omitted. Suppose for contradiction thatζ2(2k+ 1)∈Q, so thatE ∗
+−2k ∈QJxK. It
+follows that the overconvergent modularfunctionH:=E ∗
+2kE∗
+−2k forΓ 0(2)has rational coefficientsand satisfies
+τ(H) = 2k+ 1. One finds that radiiR p = 1forp /∈ {2,∞}. Forp= 2, Buzzard’s theorem [32, Thm 5.2] gives
+analyticity ofE ∗
+2k and thus ofHon the union of the component of the ordinary locus containing∞and the entire
+supersingular locus. This region is precisely the disk|x|2 < R2 of radiusR 2 = 212: hence this is (a lower bound
+for) the2-adic convergence radius of the power seriesH(x). The Archimedean convergence radius of the power
+seriesH(x)is1/64. Fork= 1, the usual Apéry argument gives thatζ 2(3)/∈Q, and this is essentially the content
+of [33]. Fork= 2, it is crucial that we exploit the analytic continuation ofH(x)to a region beyond this disc.
+In particular,H(x) =H(x(q))is analytic on the larger region{|q|<1}, which has conformal radius64times
+the naïve disc in the coordinatex. As in [34, §A], the goal is to choose a simply connected regionΩ⊂D(0,1)
+so thatx(q)restricted toΩis not too large and yet the conformal radius ofΩis not too small. Without trying
+too hard to optimizeΩ, we initially chooseΩto be the circle:Ω = Ωcirc =
+ 
+z∈D(0,1),
+    z+ 2
+5
+     ≤ 3
+5
+ 
+, and thus
+(composingx(q)with the standard uniformizationD(0,1)→Ω circ sending0to0) the choice
+φ(z) =x
+  z
+2z+ 3
+ 
+= z
+2z+ 3
+∞Y
+n=1
+ 
+1 +
+  z
+2z+ 3
+ n 24
+.
+with|φ ′(0)|= 1/3. By Kontsevich and Zagier ([49], the proof of Fact 1 in section 2.3), the power seriesH(x)
+satisfies a linear inhomogeneous differential equation overQ(x)of the exact minimal order5 = 2k+ 1, so that the
+functions1, H(x), H ′(x), H′′(x), H′′′(x)andH (iv)(x)exhibitsixQ(x)-linearly independent elements of the space
+V
+ 
+φ2(z) = 2−12z, φ ∞(z) =φ(z); ⃗(5)
+ 
+. WithR p = 1forp̸= 2andR 2 = 212, and withr= 1,b= (0,5,5,5,5,5)
+andτ(b) = 1
+36
+6X
+i=2
+5(2i−1) = 35
+36 ·5, our holonomy bound Theorem 2.1 implies that
+(5.6) 6≤m≤
+RR
+T2 log|φ(z)−φ(w)|+ P
+p logR p
+log|φ ′(0)|+ P
+p logR p −τ(b) = 2.13322. . .+ 12 log 2
+−log 3 + 12 log 2−175/36 = 4.43206. . . <6,
+which is the desired contradiction. We now turn to the irrationality measure. Of them= 6functions, only one
+lies inQJxK. Henceγ= 1/6. Withρ 2 = 2−12, we get an irrationality measure for anyκsatisfying (cf. (5.6))
+(5.7) 6> 2.13322. . .+ 12 log 2
+−log 3 + 12 log 2−175/36−12 log(2) 2(1−γ)κ−(1−γ) 2
+κ2
+,
+orκ∼22.0724. This can be improved with a more involved choice ofΩ. For example, consider the alternate
+choiceφ(z) =x(ψ(z))with the lune contour [34, (A.1.1)]ψ:D(0,1)
+≃
+− →Ωlune ⊂ D(0,2/3)given explicitly by:
+ψ(z) = 2
+3 h
+ 
+−z, 2
+5
+ 
+= 2
+3 · (52 + 22)
+2(52 −2 2)
+ 
+1 +z−
+s
+1− 2(54 −6·5 222 + 24)
+(52 + 22)2 z+z 2
+!
+= 14
+29 ·z+. . .
+This leads to the estimateκ <19.7439<20, where the analogue of (5.7) is
+6< 3.92881. . .+ 12 log 2
+(log 14−log 29) + 12 log 2−175/36−12 log(2) 2(1−γ)κ−(1−γ) 2
+κ2
+.
+We bound the value of the Bost–Charles integral above by the rearrangement integral [34, Prop 8.1.13] which is
+easier to compute rigorously.
+Remark5.3. As far as the qualitative irrationality in Theorem 5.2 is concerned, the proof ofζ2(5)/∈Qneither
+requires the full force of the holonomy bounds in [34], nor even of their precursors in [35]. Indeed, the proof goes
+through (with the sameφ ∞ corresponding toΩ circ) even after replacing the Bost–Charles integral term in the
+numerator bysup T log|φ|, andτ(b)byτ= 5. The corresponding computation for (5.6) is:
+(5.8)6≤m≤
+max log|φ(z)|+ P
+p logR p
+log|φ ′(0)|+ P
+p logR p −τ = log
+ 
+(1/5)Q∞
+n=1(1 + (1/5)n)24 
++ 12 log 2
+−log 3 + 12 log 2−5 = 5.52667. . . <6.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 17 ===
+We proved such bounds (together with the application toζ2(5)) in 2020 (see [34, §15.7]), but we put the argument
+aside in order to work towards the main theorems of [34]; we apologize for the delay! Quite recently, Lai, Sprang,
+and Zudilin [50] have found a completely new proof of the irrationality ofζ2(5), more in the spirit of Apéry’s
+original argument, by working with a differential equation with better convergence properties. The corresponding
+local system in their case appears to have a genuinely different geometric origin, coming from a moduli space of
+Calabi–Yau3-folds rather than a symmetric power of the Picard–Fuchs equation of a modular curve. Neither of
+these results, however, have any direct bearing on the (ir)rationality of the classicalζ(5).2
+Acknowledgments.As discussed in [34], our work on arithmetic holonomy bounds owes an obvious debt
+to the mathematics of the Chudnovskys [37, 38], André [2], Bost [25], and Bost–Charles [26].
+References
+[1]K. Alladi and M. L. Robinson,Legendre polynomials and irrationality, J. Reine Angew. Math., 318
+(1980), pp. 137–155.
+[2]Y. André,G-Functions and Geometry, no. E13 in Aspects of Mathematics, Friedr. Vieweg Sohn,
+Braunschweig, 1989.
+[3]Y. André,Galois theory, motives and transcendental numbers, in Renormalization and Galois theories,
+vol. 15 of IRMA Lect. Math. Theor. Phys., Eur. Math. Soc., Zürich, 2009, pp. 165–177.
+[4]A. Baker,Rational approximations to
+3√
+2and other algebraic numbers, Quart. J. Math. Oxford Ser. (2),
+15 (1964), pp. 375–383.
+2One may wonder why one can prove the irrationality ofζ2(5)∈Q 2 but not the irrationality ofζ(5)∈R. We give a heuristic
+explanation why the first problem is easier. LetMT(Z)denote the Tannakian category of mixed Tate motives overZ. Associated
+toMT(Z)is aQ-algebra of real (fixed by complex conjugation) motivic periodsP[27]. The comparison theorem between Betti
+cohomology and de Rham cohomology (overC) induces a period mapP →R, and Grothendieck’s period conjecture implies that
+this map is injective [3]. A consequence of this conjecture is that theQ-algebra generated byζ(2)and the odd valuesζ(2k+ 1)
+fork≥1is free on these generators; equivalently, that these values are all transcendental and moreover algebraically independent.
+What is perhaps surprising at first is that thep-adic analogue of this story behaves somewhat differently [14, 45]. One of the most
+basic manifestations of this difference is that thep-adic comparison theorem naturally places thep-adic analogue of2πias an element
+inB +
+dR which maps to zero inCp. In particular, the only sensible definition ofζp(2)returnsζ p(2) = 0([63, Rem 3.7]). One nonetheless
+conjectures [64] that theQ-algebraQ(ζ p(3), ζp(5), ζp(7), . . .)is free (on the obvious generators). Let us consider how the vanishing
+ofζ p(2)affects approaches to irrationality. The first step in any Apéry type scheme is to produce a motivic local system where the
+correspondingL-value arises as a period. One issue, when trying to construct such local systems is that various periods get “mixed”
+together and it is hard to separate the period one is particularly interested in. (One interesting discussion of these issues from a
+geometric point of view can be found in [28].) The point is now that,p-adically, the vanishing ofζp(2)makes it easier to realize the odd
+zeta values on their own. Relevantly for us, the construction in [33] directly generalizes to produce an ODE overP1 ∖{0,−1/2 6,∞}
+associated toζ 2(2k+ 1)for anyk; we know of no simple analogous construction forζ(2k+ 1)∈R. As another example; the ODE
+for the2-adic Catalan’s constant in [33] has the formLF= 0overP1 ∖{0,−1/2 4,∞}where
+L=x(1 + 16x) 2 d2
+dx2 + (1 + 16x) 2 d
+dx −4.
+Up to scaling this is a hypergeometric equation which one can solve explicitly, namely, with:
+(5.9)A(x) = (1 + 16x) 1/2 · 2F1
+  1/2 1/2
+1 ;−16x
+ 
+, C(x) = (1 + 16x) 1/2 · 2F1
+  1/2 1/2
+1 ; 1 + 16x
+ 
+.
+The holomorphic solutionB(x)∈QJxKto the non-homogenous equationLF= 1+16xwithB(0) = 0andB ′(0) = 1is of denominator
+typeτ= [1,2, . . . , n] 2. Another solution to this equationLF= 1 + 16xis given explicitly by
+D(x) =− 1 + 16x
+4 · 3F2
+  1 1 1
+3/2 3/2 ; 1 + 16x
+ 
+.
+Over the real numbers,D(x)is singular atx= 0, and we have the equality
+(5.10)D(x) =B(x)− G
+2 ·A(x)− π2
+16 ·C(x),
+whereG∈Ris now the usual Catalan’s constant. In contrast,2-adically, we see thatD(x)converges for|1 + 16x| 2 <2 4, or
+for|x| 2 <2 8, and so it is certainly regular atx= 0. Now the2-adic avatar of (5.10) simplifies to the formula
+(5.11)D(x) =B(x)− G2
+2 ·A(x),
+in whichG 2 ∈Q 2 is the2-adic Catalan constant. Thus (5.11) realizesG 2 as an Apéry limit. The key point is now that (5.10) is
+precisely the “same” equation as (5.11) as long as we interpret the2-adic meaning of(2πi)2 to be zero, but Apéry’s method only
+allows one to deduce thatG2 ∈Q 2 ∖Q, but not thatG∈R∖Q. That said, while this is an argument to explain why thep-adic zeta
+values of small weight should be easier to study than their Archimedean counterparts, there is also the contrasting remark that we
+can’t as yet even rule out the possibility thatζp(3) = 0for all sufficiently largep, let alone prove that all those values are irrational.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 18 ===
+[5]A. Baker,A sharpening of the bounds for linear forms in logarithms, Acta Arith., 21 (1972), pp. 117–129.
+[6]A. Baker,Recent advances in transcendence theory, Trudy Mat. Inst. Steklov., 132 (1973), pp. 67–69, 264.
+[7]A. Baker,A sharpening of the bounds for linear forms in logarithms. II, Acta Arith., 24 (1973), pp. 33–36.
+[8]A. Baker,Transcendental number theory, Cambridge Mathematical Library, Cambridge University Press,
+Cambridge, 2022. With an introduction by David Masser, Reprint of the 1975 original.
+[9]A. Baker and G. Wüstholz,Logarithmic forms and group varieties, J. Reine Angew. Math., 442 (1993),
+pp. 19–62.
+[10]A. Baker and G. Wüstholz,Logarithmic forms and Diophantine geometry, vol. 9 of New Mathematical
+Monographs, Cambridge University Press, Cambridge, 2007.
+[11]M. A. Bennett,Effective measures of irrationality for certain algebraic numbers, J. Austral. Math. Soc.
+Ser. A, 62 (1997), pp. 329–344.
+[12]M. A. Bennett,Rational approximation to algebraic numbers of small height: the Diophantine equation
+|axn −by n|= 1, J. Reine Angew. Math., 535 (2001), pp. 1–49.
+[13]M. A. Bennett and B. M. M. de Weger,On the Diophantine equation|ax n −by n|= 1, Math. Comp.,
+67 (1998), pp. 413–438.
+[14]A. Besser, P. Buckingham, R. de Jeu, and X.-F. Roblot,On thep-adic Beilinson conjecture for
+number fields, Pure Appl. Math. Q., 5 (2009), pp. 375–434.
+[15]F. Beukers,Irrationality proofs using modular forms, 1987. Journées arithmétiques (Besançon, 1985).
+[16]Y. Bilu and Y. Bugeaud,Démonstration du théorème de Baker–Feldman via les formes linéaires en deux
+logarithmes, J. Théor. Nombres Bordeaux, 12 (2000), pp. 13–23.
+[17]E. Bombieri,Effective Diophantine approximation onG m, Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4), 20
+(1993), pp. 61–89.
+[18]E. Bombieri,The equivariant Thue–Siegel method, in Arithmetic geometry (Cortona, 1994), vol. XXXVII
+of Sympos. Math., Cambridge Univ. Press, Cambridge, 1997, pp. 70–86.
+[19]E. Bombieri,Diophantine equations in low dimension, Atti Accad. Naz. Lincei Cl. Sci. Fis. Mat. Natur.
+Rend. Lincei (9) Mat. Appl., (2000), pp. 11–29. Mathematics towards the third millennium (Rome, 1999).
+[20]E. Bombieri,Forty years of effective results in Diophantine theory, in A panorama of number theory or the
+view from Baker’s garden (Zürich, 1999), Cambridge Univ. Press, Cambridge, 2002, pp. 194–213.
+[21]E. Bombieri and P. B. Cohen,Effective Diophantine approximation onG m. II, Ann. Scuola Norm. Sup.
+Pisa Cl. Sci. (4), 24 (1997), pp. 205–225.
+[22]E. Bombieri and P. B. Cohen,An elementary approach to effective Diophantine approximation onGm, in
+Number theory and algebraic geometry, vol. 303 of London Math. Soc. Lecture Note Ser., Cambridge Univ.
+Press, Cambridge, 2003, pp. 41–62.
+[23]E. Bombieri and W. Gubler,Heights in Diophantine Geometry, no. 4 in Cambridge New Mathematical
+Monographs, Cambridge University Press, 2006.
+[24]E. Bombieri, A. J. V an der Poorten, and J. D. V aaler,Effective measures of irrationality for cubic
+extensions of number fields, Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4), 23 (1996), pp. 211–248.
+[25]J.-B. Bost,Algebraic leaves of algebraic foliations over number fields, Publ. Math. Inst. Hautes Études Sci.,
+(2001), pp. 161–221.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 19 ===
+[26]J.-B. Bost and F. Charles,Quasi-projective and formal-analytic arithmetic surfaces, 2022.
+arXiv:2206.14242v2.
+[27]F. Brown,Notes on motivic periods, Commun. Number Theory Phys., 11 (2017), pp. 557–655.
+[28]F. Brown and W. Zudilin,On cellular rational approximations toζ(5), 2022. arXiv:2210.03391v2.
+[29]Y. Bugeaud,Bornes effectives pour les solutions des équations enS-unités et des équations de Thue–Mahler,
+J. Number Theory, 71 (1998), pp. 227–244.
+[30]Y. Bugeaud,Linear Forms in Logarithms and Applications, vol. 28 of IRMA Lectures in Mathematics and
+Theoretical Physics, European Mathematical Society (EMS), Zürich, 2018.
+[31]Y. Bugeaud and M. Laurent,Minoration effective de la distancep-adique entre puissances de nombres
+algébriques, J. Number Theory, 61 (1996), pp. 311–342.
+[32]K. Buzzard,Analytic continuation of overconvergent eigenforms, J. Amer. Math. Soc., 16 (2003), pp. 29–55.
+[33]F. Calegari,Irrationality of certainp-adic periods for smallp, Int. Math. Res. Not., (2005), pp. 1235–1249.
+[34]F. Calegari, V. Dimitrov, and Y. Tang,The linear independence of1,ζ(2), andL(2, χ −3), 2024.
+arXiv:2408.15403.
+[35]F. Calegari, V. Dimitrov, and Y. Tang,The unbounded denominators conjecture, J. Amer. Math. Soc.,
+38 (2025), pp. 627–702.
+[36]K. C. Chim,Lower bounds for linear forms in twop-adic logarithms, J. Number Theory, 266 (2025), pp. 295–
+349.
+[37]D. V. Chudnovsky and G. V. Chudnovsky,Applications of Padé approximations to the Grothendieck
+conjecture on linear differential equations, in Number theory (New York, 1983–84), vol. 1135 of Lecture Notes
+in Math., Springer, Berlin, 1985, pp. 52–100.
+[38]G. V. Chudnovsky,On the method of Thue–Siegel, Ann. of Math. (2), 117 (1983), pp. 325–382.
+[39]P. B. Cohen,Perspectives de l’approximation diophantienne et de la transcendance, 2003. Rankin memorial
+issues.
+[40]R. Coleman and B. Mazur,The eigencurve, in Galois representations in arithmetic algebraic geometry
+(Durham, 1996), vol. 254 of London Math. Soc. Lecture Note Ser., CUP, Cambridge, 1998, pp. 1–113.
+[41]P. Deligne,Intégration sur un cycle évanescent, Invent. Math., 76 (1984), pp. 129–143.
+[42]J.-H. Evertse and K. Győry,Unit equations in Diophantine number theory, vol. 146 of Cambridge Studies
+in Advanced Mathematics, Cambridge University Press, Cambridge, 2015.
+[43]N. I. Feldman,An effective power sharpening of a theorem of Liouville, Izv. Akad. Nauk SSSR Ser. Mat.,
+35 (1971), pp. 973–990.
+[44]H. Furstenberg,Algebraic functions over finite fields, J. Algebra, 7 (1967), pp. 271–277.
+[45]H. Furusho,p-adic multiple zeta values. I.p-adic multiple polylogarithms and thep-adic KZ equation,
+Invent. Math., 155 (2004), pp. 253–286.
+[46]N. Gouillon,Explicit lower bounds for linear forms in two logarithms, J. Théor. Nombres Bordeaux, 18
+(2006), pp. 125–146.
+[47]K. Iw asa w a,Lectures onp-adicL-functions, Annals of Mathematics Studies, No. 74, Princeton University
+Press, Princeton, NJ; University of Tokyo Press, Tokyo, 1972.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited
+
+=== PDF page 20 ===
+[48]C. G. J. Jacobi,Untersuchungen über die Differentialgleichung der hypergeometrischen Reihe, J. Reine
+Angew. Math., 56 (1859), pp. 149–165.
+[49]M. Kontsevich and D. Zagier,Periods, in Mathematics unlimited—2001 and beyond, Springer, Berlin,
+2001, pp. 771–808.
+[50]L. Lai, J. Sprang, and W. Zudilin,A note on the irrationality ofζ 2(5), 2025. arXiv:2505.05005.
+[51]M. Laurent,Linear forms in two logarithms and interpolation determinants, Acta Arith., 66 (1994),
+pp. 181–199.
+[52]M. Laurent, M. Mignotte, and Y. Nesterenko,Formes linéaires en deux logarithmes et déterminants
+d’interpolation, J. Number Theory, 55 (1995), pp. 285–321.
+[53]K. Mahler,Ein Beweis des Thue–Siegelschen Satzes über die Approximation algebraischer Zahlen für
+binomische Gleichungen, Math. Ann., 105 (1931), pp. 267–276.
+[54]A. N. Parshin and I. R. Shaf arevich,Number theory. IV, vol. 44 of Encyclopaedia of Mathematical
+Sciences, Springer-Verlag, Berlin, 1998. Transcendental Numbers,by Naum I. Fel’dman and Yuri V.
+Nesterenko, Translation by N. Koblitz.
+[55]J.-P. Serre,Quelques propriétés des groupes algébriques commutatifs, Astérisque, 69–70 (1979), pp. 191–
+202.
+[56]C. L. Siegel,Approximation algebraischer Zahlen, Math. Z., 10 (1921), pp. 173–213.
+[57]C. L. Siegel,Die Gleichungax n −by n =c, Math. Ann., 114 (1937), pp. 57–68.
+[58]H. M. Stark,Further advances in the theory of linear forms in logarithms, in Diophantine approximation
+and its applications (Proc. Conf., Washington, D.C., 1972), Academic Press, 1973, pp. 255–293.
+[59]A. v an der Poorten,A proof that Euler missed. . .Apéry’s proof of the irrationality ofζ(3), Math.
+Intelligencer, 1 (1978/79), pp. 195–203. An informal report.
+[60]C. Viola,On Dyson’s lemma, Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4), 12 (1985), pp. 105–135.
+[61]M. W aldschmidt,Minorations de combinaisons linéaires de logarithmes de nombres algébriques, Canad. J.
+Math., 45 (1993), pp. 176–224.
+[62]M. W aldschmidt,Diophantine approximation on linear algebraic groups: Transcendence properties of
+the exponential function in several variables, vol. 326 of Grundlehren der mathematischen Wissenschaften,
+Springer-Verlag, Berlin, 2000.
+[63]G. Yamashita,Bounds for the dimensions ofp-adic multipleL-value spaces, Doc. Math., (2010), pp. 687–
+723.
+[64]G. Yamashita,p-adic multiple zeta values,p-adic multipleL-values, and motivic Galois groups, in Galois-
+Teichmüller theory and arithmetic geometry, vol. 63 of Adv. Stud. Pure Math., Math. Soc. Japan, Tokyo,
+2012, pp. 629–658.
+[65]K. Yu,Linear forms inp-adic logarithms. II, Compositio Math., 74 (1990), pp. 15–113.
+[66]K. Yu,p-adic logarithmic forms and group varieties. I, J. Reine Angew. Math., 502 (1998), pp. 29–92.
+[67]K. Yu,p-adic logarithmic forms and group varieties. II, Acta Arith., 89 (1999), pp. 337–378.
+[68]K. Yu,p-adic logarithmic forms and group varieties. III, Forum Math., 19 (2007), pp. 187–280.
+[69]U. Zannier, ed.,On some applications of Diophantine approximations, vol. 2 of Quaderni/Monographs,
+Edizioni della Normale, Pisa, 2014. A translation of Carl Ludwig Siegel’s “Über einige Anwendungen
+diophantischer Approximationen” by Clemens Fuchs, With a commentary and the article “Integral points
+on curves: Siegel’s theorem after Siegel’s proof” by Fuchs and Umberto Zannier.
+Copyright©2026 by SIAM
+Unauthorized reproduction of this article is prohibited

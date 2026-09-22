@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/lAKJzi9DGCgfh7H+k5l6Phpuknc</id>
+  <title>arXiv Query: search_query=all:"Chowla-Milnor"&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-09-22T10:29:38Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Chowla-Milnor%22&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2505.12687v2</id>
+    <title>A partial result towards the Chowla--Milnor conjecture</title>
+    <updated>2026-04-09T21:10:02Z</updated>
+    <link href="https://arxiv.org/abs/2505.12687v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.12687v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Chowla--Milnor conjecture predicts the linear independence of certain Hurwitz zeta values. In this paper, we prove that for any fixed integer $k \geqslant 2$, the dimension of the $\mathbb{Q}$-linear span of $ζ(k,a/q)-(-1)^{k}ζ(k,1-a/q)$ ($1 \leqslant a &lt; q/2$, $\gcd(a,q)=1$) is at least $(c -o(1)) \cdot \log q$ as the positive integer $q \to +\infty$ for some absolute constant $c&gt;0$. It is well known that $ζ(k,a/q)+(-1)^{k}ζ(k,1-a/q) \in \overline{\mathbb{Q}}π^k$, but much less is known previously for $ζ(k,a/q)-(-1)^{k}ζ(k,1-a/q)$. Our proof is similar to those of Ball--Rivoal (2001) and Zudilin (2002) concerning the linear independence of Riemann zeta values. However, we use a new type of rational functions to construct linear forms.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-19T04:17:27Z</published>
+    <arxiv:comment>39 pages, 7 figures, v2 improved the constant by using a refined version of Nesterenko's linear independence criterion</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Li Lai</name>
+    </author>
+    <author>
+      <name>Jia Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1308.6448v1</id>
+    <title>The Strong Chowla-Milnor spaces and a conjecture of Gun, Murty and Rath</title>
+    <updated>2013-08-29T12:29:50Z</updated>
+    <link href="https://arxiv.org/abs/1308.6448v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1308.6448v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a recent work, Gun, Murty and Rath formulated the Strong Chowla-Milnor conjecture and defined the Strong Chowla-Milnor space. In this paper, we prove a non-trivial lower bound for the dimension of these spaces. We also obtain a conditional improvement of this lower bound and noted that an unconditional improvement of this lower bound will lead to irrationality of both $ζ(k)$ and $ζ(k)/ π^k$ for all odd positive integers $k&gt;1$. Following Gun, Murty and Rath, we define generalized Zagier spaces $V_p(K)$ for multiple zeta values over a number field $K$. We prove that the dimension of $V_{4d+2}(K)$ for $d\geq 1$, is at least 2, assuming a conjecture of Gun, Murty and Rath.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-08-29T12:29:50Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Int. J. Number Theory, (8) (5),(2012), 1301-1314</arxiv:journal_ref>
+    <author>
+      <name>Tapas Chatterjee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1308.6445v1</id>
+    <title>On the dimension of Chowla-Milnor space</title>
+    <updated>2013-08-29T12:23:28Z</updated>
+    <link href="https://arxiv.org/abs/1308.6445v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1308.6445v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a recent work, Gun, Murty and Rath defined the Chowla-Milnor space and proved a non-trivial lower bound for these spaces. They also obtained a conditional improvement of this lower bound and noted that an unconditional improvement of their lower bound will lead to irrationality of $ζ(k)/ π^k$ for odd positive integers $k&gt;1$. In this paper, we give an alternate proof of their theorem about the conditional lower bound.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-08-29T12:23:28Z</published>
+    <arxiv:comment>5 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Proc. Indian Acad. Sci. Math. Sci., (122) (3), (2012), 313-317</arxiv:journal_ref>
+    <author>
+      <name>Tapas Chatterjee</name>
+    </author>
+  </entry>
+</feed>
