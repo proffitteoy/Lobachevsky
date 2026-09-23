@@ -1,0 +1,291 @@
+{
+  "python_version": "3.13.5",
+  "sympy_version": "1.14.0",
+  "mpmath_version": "1.3.0",
+  "exact_checks": {
+    "polynomial": "x**2*y - x*y**2 + x*y - x + y",
+    "resultants_eliminating_Y": [
+      {
+        "index": 1,
+        "resultant": "4*x**2*(x**2 + x + 1)**2"
+      },
+      {
+        "index": 2,
+        "resultant": "4*x**2*(x**2 + 1)**2"
+      },
+      {
+        "index": 3,
+        "resultant": "4*x**4"
+      },
+      {
+        "index": 4,
+        "resultant": "4*x**6*(x**2 + 1)**2"
+      },
+      {
+        "index": 5,
+        "resultant": "4*x**4*(x**4 + x**3 + x**2 + x + 1)**2"
+      },
+      {
+        "index": 6,
+        "resultant": "4*x**4*(x + 1)**4*(x**2 - x + 1)**2"
+      },
+      {
+        "index": 7,
+        "resultant": "4*x**6*(x**2 + x + 1)**2"
+      }
+    ],
+    "quartic": "y**4 - 2*y**3 - y**2 - 2*y + 1",
+    "quartic_discriminant": -3840,
+    "family_discriminant": "256*k**2*(k - 4)*(k + 4)",
+    "toric_torsion_point_count": 20,
+    "toric_torsion_order_counts": [
+      {
+        "order_X": 2,
+        "order_Y": 3,
+        "count": 2
+      },
+      {
+        "order_X": 3,
+        "order_Y": 4,
+        "count": 4
+      },
+      {
+        "order_X": 4,
+        "order_Y": 6,
+        "count": 4
+      },
+      {
+        "order_X": 5,
+        "order_Y": 10,
+        "count": 8
+      },
+      {
+        "order_X": 6,
+        "order_Y": 1,
+        "count": 2
+      }
+    ],
+    "toric_torsion_points": [
+      {
+        "a": 10,
+        "b": 0,
+        "common_root_order": 60,
+        "order_X": 6,
+        "order_Y": 1,
+        "u_over_pi": "1/3",
+        "t_over_pi": "0"
+      },
+      {
+        "a": 12,
+        "b": 6,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "2/5",
+        "t_over_pi": "1/5"
+      },
+      {
+        "a": 12,
+        "b": 54,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "2/5",
+        "t_over_pi": "9/5"
+      },
+      {
+        "a": 15,
+        "b": 10,
+        "common_root_order": 60,
+        "order_X": 4,
+        "order_Y": 6,
+        "u_over_pi": "1/2",
+        "t_over_pi": "1/3"
+      },
+      {
+        "a": 15,
+        "b": 50,
+        "common_root_order": 60,
+        "order_X": 4,
+        "order_Y": 6,
+        "u_over_pi": "1/2",
+        "t_over_pi": "5/3"
+      },
+      {
+        "a": 20,
+        "b": 15,
+        "common_root_order": 60,
+        "order_X": 3,
+        "order_Y": 4,
+        "u_over_pi": "2/3",
+        "t_over_pi": "1/2"
+      },
+      {
+        "a": 20,
+        "b": 45,
+        "common_root_order": 60,
+        "order_X": 3,
+        "order_Y": 4,
+        "u_over_pi": "2/3",
+        "t_over_pi": "3/2"
+      },
+      {
+        "a": 24,
+        "b": 18,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "4/5",
+        "t_over_pi": "3/5"
+      },
+      {
+        "a": 24,
+        "b": 42,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "4/5",
+        "t_over_pi": "7/5"
+      },
+      {
+        "a": 30,
+        "b": 20,
+        "common_root_order": 60,
+        "order_X": 2,
+        "order_Y": 3,
+        "u_over_pi": "1",
+        "t_over_pi": "2/3"
+      },
+      {
+        "a": 30,
+        "b": 40,
+        "common_root_order": 60,
+        "order_X": 2,
+        "order_Y": 3,
+        "u_over_pi": "1",
+        "t_over_pi": "4/3"
+      },
+      {
+        "a": 36,
+        "b": 18,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "6/5",
+        "t_over_pi": "3/5"
+      },
+      {
+        "a": 36,
+        "b": 42,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "6/5",
+        "t_over_pi": "7/5"
+      },
+      {
+        "a": 40,
+        "b": 15,
+        "common_root_order": 60,
+        "order_X": 3,
+        "order_Y": 4,
+        "u_over_pi": "4/3",
+        "t_over_pi": "1/2"
+      },
+      {
+        "a": 40,
+        "b": 45,
+        "common_root_order": 60,
+        "order_X": 3,
+        "order_Y": 4,
+        "u_over_pi": "4/3",
+        "t_over_pi": "3/2"
+      },
+      {
+        "a": 45,
+        "b": 10,
+        "common_root_order": 60,
+        "order_X": 4,
+        "order_Y": 6,
+        "u_over_pi": "3/2",
+        "t_over_pi": "1/3"
+      },
+      {
+        "a": 45,
+        "b": 50,
+        "common_root_order": 60,
+        "order_X": 4,
+        "order_Y": 6,
+        "u_over_pi": "3/2",
+        "t_over_pi": "5/3"
+      },
+      {
+        "a": 48,
+        "b": 6,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "8/5",
+        "t_over_pi": "1/5"
+      },
+      {
+        "a": 48,
+        "b": 54,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "8/5",
+        "t_over_pi": "9/5"
+      },
+      {
+        "a": 50,
+        "b": 0,
+        "common_root_order": 60,
+        "order_X": 6,
+        "order_Y": 1,
+        "u_over_pi": "5/3",
+        "t_over_pi": "0"
+      }
+    ],
+    "drum_arc_points": [
+      {
+        "a": 12,
+        "b": 6,
+        "common_root_order": 60,
+        "order_X": 5,
+        "order_Y": 10,
+        "u_over_pi": "2/5",
+        "t_over_pi": "1/5"
+      },
+      {
+        "a": 15,
+        "b": 10,
+        "common_root_order": 60,
+        "order_X": 4,
+        "order_Y": 6,
+        "u_over_pi": "1/2",
+        "t_over_pi": "1/3"
+      }
+    ],
+    "monge_ampere_determinant": 1,
+    "multiplicative_curve_identity_verified": true,
+    "cauchy_kernel_normalization_verified": true
+  },
+  "numerical_sanity_checks": {
+    "precision_decimal_digits": 70,
+    "method": "mpmath; non-interval sanity checks only",
+    "errors": {
+      "hessian_determinant_error": "9.0556791e-72",
+      "radial_kernel_error": "9.0556791e-72",
+      "simplified_maximum_volume_error": "3.6222716e-71",
+      "maximum_volume_second_derivative_error": "1.8111358e-71"
+    }
+  },
+  "limitations": [
+    "No assertion of literature priority.",
+    "Toric torsion is not elliptic-curve group-law torsion.",
+    "The completeness proof additionally uses the seven-transform lemma.",
+    "No Milnor rational linear independence assertion follows from these checks.",
+    "Numerical sanity checks are not rigorous interval certificates."
+  ]
+}

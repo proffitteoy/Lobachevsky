@@ -1,0 +1,323 @@
+{
+  "scope": "Exact algebraic-model checks only, not numerical period independence.",
+  "all_N_3_through_40": [
+    {
+      "N": 3,
+      "expected_dimension": 1,
+      "primitive_Q_rank": 1,
+      "continuous_Q_rank": 1,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 4,
+      "expected_dimension": 1,
+      "primitive_Q_rank": 1,
+      "continuous_Q_rank": 1,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 5,
+      "expected_dimension": 2,
+      "primitive_Q_rank": 2,
+      "continuous_Q_rank": 2,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 6,
+      "expected_dimension": 1,
+      "primitive_Q_rank": 1,
+      "continuous_Q_rank": 1,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 7,
+      "expected_dimension": 3,
+      "primitive_Q_rank": 3,
+      "continuous_Q_rank": 3,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 8,
+      "expected_dimension": 2,
+      "primitive_Q_rank": 2,
+      "continuous_Q_rank": 2,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 9,
+      "expected_dimension": 3,
+      "primitive_Q_rank": 3,
+      "continuous_Q_rank": 3,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 10,
+      "expected_dimension": 2,
+      "primitive_Q_rank": 2,
+      "continuous_Q_rank": 2,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 11,
+      "expected_dimension": 5,
+      "primitive_Q_rank": 5,
+      "continuous_Q_rank": 5,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 12,
+      "expected_dimension": 2,
+      "primitive_Q_rank": 2,
+      "continuous_Q_rank": 2,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 13,
+      "expected_dimension": 6,
+      "primitive_Q_rank": 6,
+      "continuous_Q_rank": 6,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 14,
+      "expected_dimension": 3,
+      "primitive_Q_rank": 3,
+      "continuous_Q_rank": 3,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 15,
+      "expected_dimension": 4,
+      "primitive_Q_rank": 4,
+      "continuous_Q_rank": 4,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 16,
+      "expected_dimension": 4,
+      "primitive_Q_rank": 4,
+      "continuous_Q_rank": 4,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 17,
+      "expected_dimension": 8,
+      "primitive_Q_rank": 8,
+      "continuous_Q_rank": 8,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 18,
+      "expected_dimension": 3,
+      "primitive_Q_rank": 3,
+      "continuous_Q_rank": 3,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 19,
+      "expected_dimension": 9,
+      "primitive_Q_rank": 9,
+      "continuous_Q_rank": 9,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 20,
+      "expected_dimension": 4,
+      "primitive_Q_rank": 4,
+      "continuous_Q_rank": 4,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 21,
+      "expected_dimension": 6,
+      "primitive_Q_rank": 6,
+      "continuous_Q_rank": 6,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 22,
+      "expected_dimension": 5,
+      "primitive_Q_rank": 5,
+      "continuous_Q_rank": 5,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 23,
+      "expected_dimension": 11,
+      "primitive_Q_rank": 11,
+      "continuous_Q_rank": 11,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 24,
+      "expected_dimension": 4,
+      "primitive_Q_rank": 4,
+      "continuous_Q_rank": 4,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 25,
+      "expected_dimension": 10,
+      "primitive_Q_rank": 10,
+      "continuous_Q_rank": 10,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 26,
+      "expected_dimension": 6,
+      "primitive_Q_rank": 6,
+      "continuous_Q_rank": 6,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 27,
+      "expected_dimension": 9,
+      "primitive_Q_rank": 9,
+      "continuous_Q_rank": 9,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 28,
+      "expected_dimension": 6,
+      "primitive_Q_rank": 6,
+      "continuous_Q_rank": 6,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 29,
+      "expected_dimension": 14,
+      "primitive_Q_rank": 14,
+      "continuous_Q_rank": 14,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 30,
+      "expected_dimension": 4,
+      "primitive_Q_rank": 4,
+      "continuous_Q_rank": 4,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 31,
+      "expected_dimension": 15,
+      "primitive_Q_rank": 15,
+      "continuous_Q_rank": 15,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 32,
+      "expected_dimension": 8,
+      "primitive_Q_rank": 8,
+      "continuous_Q_rank": 8,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 33,
+      "expected_dimension": 10,
+      "primitive_Q_rank": 10,
+      "continuous_Q_rank": 10,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 34,
+      "expected_dimension": 8,
+      "primitive_Q_rank": 8,
+      "continuous_Q_rank": 8,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 35,
+      "expected_dimension": 12,
+      "primitive_Q_rank": 12,
+      "continuous_Q_rank": 12,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 36,
+      "expected_dimension": 6,
+      "primitive_Q_rank": 6,
+      "continuous_Q_rank": 6,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 37,
+      "expected_dimension": 18,
+      "primitive_Q_rank": 18,
+      "continuous_Q_rank": 18,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 38,
+      "expected_dimension": 9,
+      "primitive_Q_rank": 9,
+      "continuous_Q_rank": 9,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 39,
+      "expected_dimension": 12,
+      "primitive_Q_rank": 12,
+      "continuous_Q_rank": 12,
+      "distribution_relations_zero": true
+    },
+    {
+      "N": 40,
+      "expected_dimension": 8,
+      "primitive_Q_rank": 8,
+      "continuous_Q_rank": 8,
+      "distribution_relations_zero": true
+    }
+  ],
+  "naturality_checks": [
+    {
+      "N": 3,
+      "M": 6,
+      "naturality_verified": true
+    },
+    {
+      "N": 3,
+      "M": 9,
+      "naturality_verified": true
+    },
+    {
+      "N": 4,
+      "M": 8,
+      "naturality_verified": true
+    },
+    {
+      "N": 4,
+      "M": 12,
+      "naturality_verified": true
+    },
+    {
+      "N": 5,
+      "M": 15,
+      "naturality_verified": true
+    },
+    {
+      "N": 6,
+      "M": 12,
+      "naturality_verified": true
+    },
+    {
+      "N": 8,
+      "M": 24,
+      "naturality_verified": true
+    },
+    {
+      "N": 9,
+      "M": 36,
+      "naturality_verified": true
+    },
+    {
+      "N": 10,
+      "M": 30,
+      "naturality_verified": true
+    },
+    {
+      "N": 12,
+      "M": 36,
+      "naturality_verified": true
+    }
+  ]
+}

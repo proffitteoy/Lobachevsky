@@ -1,0 +1,706 @@
+{
+  "title": "Lobachevsky continuation verification",
+  "date": "2026-09-23",
+  "repository_baseline": "proffitteoy/Lobachevsky@6cb3d972d71fd1b350e88e189add75aded1d2b84",
+  "software": {
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "scope": {
+    "formal_checks": "Every nontrivial prime power p^k <= 400, k>=2; exact integer algebra",
+    "numeric_checks": "Supplementary mpmath evaluations, not interval certificates",
+    "logical_limit": "No assertion of full rational independence for a fixed denominator"
+  },
+  "prime_power_count": 19,
+  "prime_powers": [
+    {
+      "p": 2,
+      "k": 2,
+      "N": 4,
+      "dimension": 1,
+      "relation_count": 0,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "1",
+      "smith_diagonal_histogram": {},
+      "optimal_common_denominator": 1,
+      "passed": true
+    },
+    {
+      "p": 2,
+      "k": 3,
+      "N": 8,
+      "dimension": 2,
+      "relation_count": 1,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "2",
+      "smith_diagonal_histogram": {
+        "2": 1
+      },
+      "optimal_common_denominator": 2,
+      "passed": true
+    },
+    {
+      "p": 3,
+      "k": 2,
+      "N": 9,
+      "dimension": 3,
+      "relation_count": 1,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "3",
+      "smith_diagonal_histogram": {
+        "3": 1
+      },
+      "optimal_common_denominator": 3,
+      "passed": true
+    },
+    {
+      "p": 2,
+      "k": 4,
+      "N": 16,
+      "dimension": 4,
+      "relation_count": 3,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "8",
+      "smith_diagonal_histogram": {
+        "1": 1,
+        "2": 1,
+        "4": 1
+      },
+      "optimal_common_denominator": 4,
+      "passed": true
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "N": 25,
+      "dimension": 10,
+      "relation_count": 2,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "25",
+      "smith_diagonal_histogram": {
+        "5": 2
+      },
+      "optimal_common_denominator": 5,
+      "passed": true
+    },
+    {
+      "p": 3,
+      "k": 3,
+      "N": 27,
+      "dimension": 9,
+      "relation_count": 4,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "81",
+      "smith_diagonal_histogram": {
+        "1": 1,
+        "3": 2,
+        "9": 1
+      },
+      "optimal_common_denominator": 9,
+      "passed": true
+    },
+    {
+      "p": 2,
+      "k": 5,
+      "N": 32,
+      "dimension": 8,
+      "relation_count": 7,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "128",
+      "smith_diagonal_histogram": {
+        "1": 3,
+        "2": 2,
+        "4": 1,
+        "8": 1
+      },
+      "optimal_common_denominator": 8,
+      "passed": true
+    },
+    {
+      "p": 7,
+      "k": 2,
+      "N": 49,
+      "dimension": 21,
+      "relation_count": 3,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "343",
+      "smith_diagonal_histogram": {
+        "7": 3
+      },
+      "optimal_common_denominator": 7,
+      "passed": true
+    },
+    {
+      "p": 2,
+      "k": 6,
+      "N": 64,
+      "dimension": 16,
+      "relation_count": 15,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "32768",
+      "smith_diagonal_histogram": {
+        "1": 7,
+        "2": 4,
+        "4": 2,
+        "8": 1,
+        "16": 1
+      },
+      "optimal_common_denominator": 16,
+      "passed": true
+    },
+    {
+      "p": 3,
+      "k": 4,
+      "N": 81,
+      "dimension": 27,
+      "relation_count": 13,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "1594323",
+      "smith_diagonal_histogram": {
+        "1": 4,
+        "3": 6,
+        "9": 2,
+        "27": 1
+      },
+      "optimal_common_denominator": 27,
+      "passed": true
+    },
+    {
+      "p": 11,
+      "k": 2,
+      "N": 121,
+      "dimension": 55,
+      "relation_count": 5,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "161051",
+      "smith_diagonal_histogram": {
+        "11": 5
+      },
+      "optimal_common_denominator": 11,
+      "passed": true
+    },
+    {
+      "p": 5,
+      "k": 3,
+      "N": 125,
+      "dimension": 50,
+      "relation_count": 12,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "244140625",
+      "smith_diagonal_histogram": {
+        "1": 2,
+        "5": 8,
+        "25": 2
+      },
+      "optimal_common_denominator": 25,
+      "passed": true
+    },
+    {
+      "p": 2,
+      "k": 7,
+      "N": 128,
+      "dimension": 32,
+      "relation_count": 31,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "2147483648",
+      "smith_diagonal_histogram": {
+        "1": 15,
+        "2": 8,
+        "4": 4,
+        "8": 2,
+        "16": 1,
+        "32": 1
+      },
+      "optimal_common_denominator": 32,
+      "passed": true
+    },
+    {
+      "p": 13,
+      "k": 2,
+      "N": 169,
+      "dimension": 78,
+      "relation_count": 6,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "4826809",
+      "smith_diagonal_histogram": {
+        "13": 6
+      },
+      "optimal_common_denominator": 13,
+      "passed": true
+    },
+    {
+      "p": 3,
+      "k": 5,
+      "N": 243,
+      "dimension": 81,
+      "relation_count": 40,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "12157665459056928801",
+      "smith_diagonal_histogram": {
+        "1": 13,
+        "3": 18,
+        "9": 6,
+        "27": 2,
+        "81": 1
+      },
+      "optimal_common_denominator": 81,
+      "passed": true
+    },
+    {
+      "p": 2,
+      "k": 8,
+      "N": 256,
+      "dimension": 64,
+      "relation_count": 63,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "9223372036854775808",
+      "smith_diagonal_histogram": {
+        "1": 31,
+        "2": 16,
+        "4": 8,
+        "8": 4,
+        "16": 2,
+        "32": 1,
+        "64": 1
+      },
+      "optimal_common_denominator": 64,
+      "passed": true
+    },
+    {
+      "p": 17,
+      "k": 2,
+      "N": 289,
+      "dimension": 136,
+      "relation_count": 8,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "6975757441",
+      "smith_diagonal_histogram": {
+        "17": 8
+      },
+      "optimal_common_denominator": 17,
+      "passed": true
+    },
+    {
+      "p": 7,
+      "k": 3,
+      "N": 343,
+      "dimension": 147,
+      "relation_count": 24,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "191581231380566414401",
+      "smith_diagonal_histogram": {
+        "1": 3,
+        "7": 18,
+        "49": 3
+      },
+      "optimal_common_denominator": 49,
+      "passed": true
+    },
+    {
+      "p": 19,
+      "k": 2,
+      "N": 361,
+      "dimension": 171,
+      "relation_count": 9,
+      "primitive_pivot_determinant": 1,
+      "continuous_index": "322687697779",
+      "smith_diagonal_histogram": {
+        "19": 9
+      },
+      "optimal_common_denominator": 19,
+      "passed": true
+    }
+  ],
+  "dyadic_template_count": 8,
+  "dyadic_templates": [
+    {
+      "r": 1,
+      "indices": [
+        1,
+        2,
+        4
+      ],
+      "coefficients": [
+        4,
+        -4,
+        1
+      ],
+      "first_moment": 0,
+      "log2_exponent": 0,
+      "vanishing_higher_moment_orders": [],
+      "first_nonzero_odd_moment": "36",
+      "asymptotic_numerator": "2*pi**3",
+      "asymptotic_N_power": 3,
+      "positive_for_integer_N_at_least": 5,
+      "passed": true
+    },
+    {
+      "r": 2,
+      "indices": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "coefficients": [
+        -32,
+        36,
+        -12,
+        1
+      ],
+      "first_moment": 0,
+      "log2_exponent": 0,
+      "vanishing_higher_moment_orders": [
+        3
+      ],
+      "first_nonzero_odd_moment": "21600",
+      "asymptotic_numerator": "24*pi**5",
+      "asymptotic_N_power": 5,
+      "positive_for_integer_N_at_least": 9,
+      "passed": true
+    },
+    {
+      "r": 3,
+      "indices": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "coefficients": [
+        1024,
+        -1184,
+        420,
+        -44,
+        1
+      ],
+      "first_moment": 0,
+      "log2_exponent": 0,
+      "vanishing_higher_moment_orders": [
+        3,
+        5
+      ],
+      "first_nonzero_odd_moment": "182891520",
+      "asymptotic_numerator": "9216*pi**7",
+      "asymptotic_N_power": 7,
+      "positive_for_integer_N_at_least": 17,
+      "passed": true
+    },
+    {
+      "r": 4,
+      "indices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "coefficients": [
+        -131072,
+        152576,
+        -54944,
+        6052,
+        -172,
+        1
+      ],
+      "first_moment": 0,
+      "log2_exponent": 0,
+      "vanishing_higher_moment_orders": [
+        3,
+        5,
+        7
+      ],
+      "first_nonzero_odd_moment": "24162582528000",
+      "asymptotic_numerator": "71024640*pi**9",
+      "asymptotic_N_power": 9,
+      "positive_for_integer_N_at_least": 33,
+      "passed": true
+    },
+    {
+      "r": 5,
+      "indices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "coefficients": [
+        67108864,
+        -78249984,
+        28283904,
+        -3153568,
+        94116,
+        -684,
+        1
+      ],
+      "first_moment": 0,
+      "log2_exponent": 0,
+      "vanishing_higher_moment_orders": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "first_nonzero_odd_moment": "50772014843874508800",
+      "asymptotic_numerator": "9867217600512*pi**11",
+      "asymptotic_N_power": 11,
+      "positive_for_integer_N_at_least": 65,
+      "passed": true
+    },
+    {
+      "r": 6,
+      "indices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "coefficients": [
+        -137438953472,
+        160323076096,
+        -58003685376,
+        6486791168,
+        -195903136,
+        1494948,
+        -2732,
+        1
+      ],
+      "first_moment": 0,
+      "log2_exponent": 0,
+      "vanishing_higher_moment_orders": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "first_nonzero_odd_moment": "1704458883062596286545920000",
+      "asymptotic_numerator": "23648321172815216640*pi**13",
+      "asymptotic_N_power": 13,
+      "positive_for_integer_N_at_least": 129,
+      "passed": true
+    },
+    {
+      "r": 7,
+      "indices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "coefficients": [
+        1125899906842624,
+        -1313504078331904,
+        475326513676288,
+        -53197796933632,
+        1611325281280,
+        -12442517152,
+        23875492,
+        -10924,
+        1
+      ],
+      "first_moment": 0,
+      "log2_exponent": 0,
+      "vanishing_higher_moment_orders": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      "first_nonzero_odd_moment": "915186129121429833841206538272768000",
+      "asymptotic_numerator": "955539206755937728837189632*pi**15",
+      "asymptotic_N_power": 15,
+      "positive_for_integer_N_at_least": 257,
+      "passed": true
+    },
+    {
+      "r": 8,
+      "indices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "coefficients": [
+        -36893488147419103232,
+        43042027538686672896,
+        -15576812704222937088,
+        1743660736434929664,
+        -52853104613916672,
+        409327727318016,
+        -794794639008,
+        381833124,
+        -43692,
+        1
+      ],
+      "first_moment": 0,
+      "log2_exponent": 0,
+      "vanishing_higher_moment_orders": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "first_nonzero_odd_moment": "7861628915685736945384247401817924488396800000",
+      "asymptotic_numerator": "642069892698348475225395851490754560*pi**17",
+      "asymptotic_N_power": 17,
+      "positive_for_integer_N_at_least": 513,
+      "passed": true
+    }
+  ],
+  "higher_moment_sign_certificate_example": {
+    "coefficients": [
+      4,
+      -4,
+      0,
+      1
+    ],
+    "applicability": {
+      "N": "618970019642690137449562112",
+      "m": 4,
+      "H": 4,
+      "B": 40,
+      "threshold": "618970019642690137449562112",
+      "applies": true,
+      "lower_bound": "pi / (4 * 4^2 * N^7)",
+      "scope": "all nonzero integer vectors of length m and sup norm <= H",
+      "method": "exact integer comparison plus Theorem A, not floating point"
+    },
+    "sign": {
+      "case": "higher odd moment",
+      "r": 1,
+      "witness": "36",
+      "sign": 1
+    }
+  },
+  "numerical_box_count": 6,
+  "numerical_vector_count": 1208,
+  "numerical_boxes": [
+    {
+      "m": 2,
+      "H": 1,
+      "N": "256",
+      "precision_decimal_digits": 70,
+      "vectors_checked": 8,
+      "case_counts": {
+        "first moment": 8
+      },
+      "minimum_absolute_value_approx": "0.0407555941338195914336138987962",
+      "theorem_lower_bound_approx": "0.0000000117033446341372774484107024345",
+      "minimum_to_theorem_bound_ratio_approx": "3482388.61692069846722319039669",
+      "all_signs_and_lower_bounds_matched": true,
+      "certified_interval_arithmetic": false
+    },
+    {
+      "m": 3,
+      "H": 1,
+      "N": "52488",
+      "precision_decimal_digits": 89,
+      "vectors_checked": 26,
+      "case_counts": {
+        "first moment": 24,
+        "integer product comparison": 2
+      },
+      "minimum_absolute_value_approx": "0.000114292880159423421758436785475",
+      "theorem_lower_bound_approx": "2.1905201282663192234425256637e-25",
+      "minimum_to_theorem_bound_ratio_approx": "521761378426046187172.78523493",
+      "all_signs_and_lower_bounds_matched": true,
+      "certified_interval_arithmetic": false
+    },
+    {
+      "m": 4,
+      "H": 1,
+      "N": "134217728",
+      "precision_decimal_digits": 126,
+      "vectors_checked": 80,
+      "case_counts": {
+        "first moment": 74,
+        "integer product comparison": 6
+      },
+      "minimum_absolute_value_approx": "0.0000000202010546337962294373349480882",
+      "theorem_lower_bound_approx": "6.25605730563379477602812754179e-59",
+      "minimum_to_theorem_bound_ratio_approx": "3.22903925697811062884317283098e+50",
+      "all_signs_and_lower_bounds_matched": true,
+      "certified_interval_arithmetic": false
+    },
+    {
+      "m": 5,
+      "H": 1,
+      "N": "6103515625000",
+      "precision_decimal_digits": 188,
+      "vectors_checked": 242,
+      "case_counts": {
+        "first moment": 228,
+        "integer product comparison": 14
+      },
+      "minimum_absolute_value_approx": "3.04955094313876298570332762467e-13",
+      "theorem_lower_bound_approx": "2.6725714601624168696492009329e-117",
+      "minimum_to_theorem_bound_ratio_approx": "1.1410549684435515185929053638e+104",
+      "all_signs_and_lower_bounds_matched": true,
+      "certified_interval_arithmetic": false
+    },
+    {
+      "m": 6,
+      "H": 1,
+      "N": "6317841784428822528",
+      "precision_decimal_digits": 286,
+      "vectors_checked": 728,
+      "case_counts": {
+        "first moment": 694,
+        "integer product comparison": 34
+      },
+      "minimum_absolute_value_approx": "2.25768057275156964091178893129e-19",
+      "theorem_lower_bound_approx": "3.40824790654693430277672816851e-209",
+      "minimum_to_theorem_bound_ratio_approx": "6.6241677092055732232312042664e+189",
+      "all_signs_and_lower_bounds_matched": true,
+      "certified_interval_arithmetic": false
+    },
+    {
+      "m": 3,
+      "H": 2,
+      "N": "76527504",
+      "precision_decimal_digits": 108,
+      "vectors_checked": 124,
+      "case_counts": {
+        "first moment": 116,
+        "integer product comparison": 8
+      },
+      "minimum_absolute_value_approx": "0.0000000214802840617302235901594705295",
+      "theorem_lower_bound_approx": "3.32475485038636844005292021719e-41",
+      "minimum_to_theorem_bound_ratio_approx": "6.46071215122342277797123306371e+32",
+      "all_signs_and_lower_bounds_matched": true,
+      "certified_interval_arithmetic": false
+    }
+  ],
+  "additional_api_checks": {
+    "threshold_below_boundary": true,
+    "threshold_at_boundary": true,
+    "invalid_input_rejection_cases": 4
+  },
+  "status": "All executed checks passed"
+}

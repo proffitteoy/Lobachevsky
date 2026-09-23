@@ -1,0 +1,73 @@
+{
+  "scope": "Exact rational-polynomial sign certificates for specified balanced vectors.",
+  "examples": [
+    {
+      "coefficients": [
+        4,
+        -4,
+        0,
+        1
+      ],
+      "N": 9,
+      "certified": true,
+      "numerator": "144*z**2 + 36*z",
+      "denominator": "-64*z**3 + 84*z**2 - 21*z + 1",
+      "vanishing_order_at_zero": 1,
+      "nonzero_numerator_roots_in_closed_interval": 0,
+      "interval_end": "1/81",
+      "sign_of_lobachevsky_linear_form": 1
+    },
+    {
+      "coefficients": [
+        -32,
+        36,
+        0,
+        -12,
+        0,
+        0,
+        0,
+        1
+      ],
+      "N": 17,
+      "certified": true,
+      "numerator": "69120*z**3 + 21600*z**2",
+      "denominator": "4096*z**4 - 5440*z**3 + 1428*z**2 - 85*z + 1",
+      "vanishing_order_at_zero": 2,
+      "nonzero_numerator_roots_in_closed_interval": 0,
+      "interval_end": "1/289",
+      "sign_of_lobachevsky_linear_form": 1
+    },
+    {
+      "coefficients": [
+        -4,
+        4,
+        0,
+        -1
+      ],
+      "N": 9,
+      "certified": true,
+      "numerator": "-144*z**2 - 36*z",
+      "denominator": "-64*z**3 + 84*z**2 - 21*z + 1",
+      "vanishing_order_at_zero": 1,
+      "nonzero_numerator_roots_in_closed_interval": 0,
+      "interval_end": "1/81",
+      "sign_of_lobachevsky_linear_form": -1
+    },
+    {
+      "coefficients": [
+        4000000,
+        -4000000,
+        0,
+        1000000
+      ],
+      "N": 9,
+      "certified": true,
+      "numerator": "144000000*z**2 + 36000000*z",
+      "denominator": "-64*z**3 + 84*z**2 - 21*z + 1",
+      "vanishing_order_at_zero": 1,
+      "nonzero_numerator_roots_in_closed_interval": 0,
+      "interval_end": "1/81",
+      "sign_of_lobachevsky_linear_form": 1
+    }
+  ]
+}

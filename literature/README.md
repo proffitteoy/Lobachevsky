@@ -39,3 +39,20 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 - 未下载文献的 `local_pdf` 在清单中为 `null`，不以空文件占位。
 - 参考文献中提及的 Okada、Nesterenko、Fischler、Bloch 群和 Borel 调节子等是后续可追踪线索，本轮没有冒充逐篇核查。
 - 这些材料仅作本地研究收集；如以后准备公开仓库，应先检查各 PDF 的分发许可。
+
+## 2026-09-23 新成果包引用的待核查文献
+
+以下条目来自 [新增资产接收记录](../docs/research-intake-2026-09-23.md) 所列三组成果包。本仓库尚未下载这些文献的 PDF 或独立核对所引定理、版本及优先权；现登记为引文线索，不计入上方首轮“11 项、8 份 PDF”的核查统计，也不加入只记录已查来源的 manifest.json。
+
+| 编号 | 成果包给出的来源 | 待核查用途 |
+|---|---|---|
+| Mat98 | E. M. Matveev, 1998，[DOI](https://doi.org/10.1070/IM1998V062N04ABEH000190) | 固定底数对数线性形式下界；核对常数和适用条件 |
+| Mat00 | E. M. Matveev, 2000，[DOI](https://doi.org/10.1070/IM2000V064N06ABEH000314) | 上述下界的后续版本 |
+| CS | L. Caffarelli、L. Silvestre，[arXiv](https://arxiv.org/abs/math/0608640) | 调和延拓与分数阶算子背景 |
+| KOS | R. Kenyon、A. Okounkov、S. Sheffield，[arXiv](https://arxiv.org/abs/math-ph/0311005) | Ronkin–Legendre 对偶与 Monge–Ampère 背景 |
+| BS | F. Beukers、C. J. Smyth，[作者版本](https://www.maths.ed.ac.uk/~chris/preprints/beukers_smyth.pdf) | 曲线上单位根坐标点算法的完备性条件 |
+| RZ | M. Rogers、W. Zudilin，[arXiv](https://arxiv.org/abs/1102.1153) | 相关多项式 Mahler 测度与椭圆曲线 L 值 |
+| BRV | D. W. Boyd、F. Rodriguez-Villegas，[arXiv](https://arxiv.org/abs/math/0308041) | 调节子微分形式与 Mahler 测度 |
+| O | T. Okada, Acta Arithmetica 38 (1980/81), 341–345 | 余切值无关性；成果包通过已收录 C12 间接引用 |
+
+上述条目的 BibTeX 仅据成果包建立；使用其数学结论前须核对原文。Milnor 1983 的 Kubert 模块论证仍是形式结构优先权核查的关键缺口。

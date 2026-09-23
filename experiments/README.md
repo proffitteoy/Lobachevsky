@@ -1,5 +1,9 @@
 # 后续数值实验
 
+2026-09-23 新增三组原始复现材料：[证明推进](results/2026-09-23-progress/README.md)、[跨领域笔记](results/2026-09-23-crossfield/README.md)、[续推](results/2026-09-23-continuation/README.md)。提交者的运行报告与本地独立复核须区分。
+
+
+
 2026-09-22 已接收并复核一组精确形式秩与高精度数值结果，见 [研究方向计算记录](results/2026-09-22-research-directions/README.md)。该组计算未运行 PSLQ，也不构成 Milnor 猜想的证明。下文仍作为后续实验规范。
 
 建议使用 Python + mpmath 或 SageMath，先从一个脚本开始。每次运行保留以下信息：

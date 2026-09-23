@@ -1,5 +1,7 @@
 # 首轮研究进展综述
 
+**2026-09-23 补充：**[2026-09-23 新增研究资产](research-intake-2026-09-23.md)包括有限高度非零性、素数幂形式结构及跨领域几何笔记；提交者提供证明和复现材料，但本仓库尚未完成独立数学审稿。后续优先级见[行动文档](research-main-direction-action.md)。Milnor 猜想 B 的一般情形仍未解决。
+
 2026-09-22 新接收的推导和计算结果见 [成果接收记录](research-intake-2026-09-22.md)；后续主线见 [行动文档](research-main-direction-action.md)。一般 Milnor 猜想仍未解决。本页其余部分保留首轮文献核查的原始结论。
 
 **检索与核查截至：2026-09-22。** 研究对象见 [problem.md](problem.md)。文献编号对应 [文献导读](../literature/README.md) 与 [references.bib](../literature/references.bib)。
