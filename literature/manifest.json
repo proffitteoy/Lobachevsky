@@ -8,6 +8,25 @@
   },
   "entries": [
     {
+      "id": "SZ25",
+      "bibtex_key": "sunZhou2025IrrationalSeries",
+      "title": "Fast converging irrational series for L(2,(d/·))",
+      "authors": ["Sun, Zhi-Wei", "Zhou, Yajun"],
+      "bibliographic_year": 2025,
+      "version": "2506.01865v3",
+      "first_submitted": "2025-06-02",
+      "version_updated": "2025-07-14",
+      "source_url": "https://arxiv.org/pdf/2506.01865v3",
+      "version_url": "https://arxiv.org/abs/2506.01865v3",
+      "local_pdf": "literature/sources/sun-zhou-2025-v3.pdf",
+      "sha256": "3de9d38c227733ea576e51302b13465344b3113e9507c1a81b3975e2752fada3",
+      "bytes": 489454,
+      "pdf_pages": 20,
+      "checked_pdf_pages": [3, 4],
+      "reading_scope": "Theorem 1.2(b), equations (1.17)-(1.18); formulas checked against PDF, not a full proof audit",
+      "status": "pdf_saved_relevant_sections_checked"
+    },
+    {
       "id": "T",
       "bibtex_key": "milnorThurstonChapter7",
       "title": "Computation of volume",

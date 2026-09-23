@@ -1,6 +1,8 @@
 # 首轮研究进展综述
 
-**2026-09-23 补充：**[2026-09-23 新增研究资产](research-intake-2026-09-23.md)包括有限高度非零性、素数幂形式结构及跨领域几何笔记；提交者提供证明和复现材料，但本仓库尚未完成独立数学审稿。后续优先级见[行动文档](research-main-direction-action.md)。Milnor 猜想 B 的一般情形仍未解决。
+**2026-09-23 主线更新：** 当前唯一主攻 $N=12$，等价目标为 $G/(\sqrt3K)\notin\mathbb Q$，又等价于 Sun–Zhou 特殊级数 $S_1/S_2\notin\mathbb Q$，其中 $K=L(2,\chi_{-3})$，且 [约化文档](N12_REDUCTION.md) 已证明 $S_2<0$。Sun–Zhou Theorem 1.2(b) 的两条恒等式已据 v3 PDF 第 3–4 页核对；比值无理性、低分母同时逼近及 arithmetic holonomy 适用性仍待证。[行动文档](research-main-direction-action.md) 现以分母算术和整数线性形式为优先研究任务。原方案中的数值预算未经本仓库复现，不能作为失败定理。下文保留历次研究综述。
+
+**2026-09-23 补充：**[2026-09-23 新增研究资产](research-intake-2026-09-23.md)包括有限高度非零性、素数幂形式结构及跨领域几何笔记；提交者当时提供了证明和复现材料；原始正文及 ZIP 后由用户删除，现存来源记录、脚本与结果，完整证明尚未独立审稿。后续优先级见[行动文档](research-main-direction-action.md)。Milnor 猜想 B 的一般情形仍未解决。
 
 2026-09-22 新接收的推导和计算结果见 [成果接收记录](research-intake-2026-09-22.md)；后续主线见 [行动文档](research-main-direction-action.md)。一般 Milnor 猜想仍未解决。本页其余部分保留首轮文献核查的原始结论。
 

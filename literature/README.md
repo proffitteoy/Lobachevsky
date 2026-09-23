@@ -1,5 +1,7 @@
 # 文献导读与核查记录
 
+**2026-09-23 新增主线文献：** [SZ25] Zhi-Wei Sun、Yajun Zhou, *Fast converging irrational series for $L(2,(d/\cdot))$*, [arXiv:2506.01865v3](https://arxiv.org/abs/2506.01865v3)，首稿 2025-06-02，v3 2025-07-14。已保存 [20 页 PDF](sources/sun-zhou-2025-v3.pdf)，核对 Theorem 1.2(b) 与 (1.17)–(1.18)，PDF 第 3–4 页；它提供 $G$ 与 $L(2,\chi_{-3})$ 的共同级数表达，不证明其比值无理。[N=12 约化](../docs/N12_REDUCTION.md) 记载仓库推导。下文的“11 项、8 份 PDF”是 2026-09-22 首轮快照统计，不含本次新增。
+
 核查日期：2026-09-22。共整理 **11 项文献（含 2 项待分辨的延伸线索），8 份公开 PDF 已保存**。全文已保存不代表已完整审查证明；下面明确记录本轮阅读范围。版本、页数和 SHA256 见 [manifest.json](manifest.json)，可引用条目见 [references.bib](references.bib)。
 
 ## 建议阅读顺序

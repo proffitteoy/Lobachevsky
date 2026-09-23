@@ -1,12 +1,12 @@
 # 2026-09-23 新增研究资产接收记录
 
-本次接收三组成果包及各自独立正文。六份原件保存在仓库根目录；三份 Markdown 与对应 ZIP 成员逐字节相同。复现所需脚本与结果按组保存于实验目录。此处登记提交材料的结论和证据范围，不构成独立数学审稿或首创性认定。
+本次接收三组成果包及各自独立正文。接收时六份原件位于仓库根目录，三份 Markdown 与对应 ZIP 成员逐字节相同；这些原件后来由用户主动删除。当前仓库保留接收时记录的文件名和 SHA-256，以及按组提取的复现脚本与结果。此处登记提交材料的结论和证据范围，不构成独立数学审稿或首创性认定。
 
 | 组别 | 正文及 SHA-256 | ZIP 及 SHA-256 | 复现材料 |
 |---|---|---|---|
-| 证明推进 | [progress_2026-09-23_zh.md](../progress_2026-09-23_zh.md)，72f01e47b7c32ff7b0d822f266c38ad58f8ae9e6d899ae445cd4cde2fce083b8 | [lobachevsky_progress_2026-09-23.zip](../lobachevsky_progress_2026-09-23.zip)，6a200f087d087c936ecf63ad3739cdec3db18d3defba5c91ec046a2414b59bb2 | [progress](../experiments/results/2026-09-23-progress/README.md) |
-| 跨领域笔记 | [research_note_zh.md](../research_note_zh.md)，9634ad88803ae1b75687faa4f52b954ba15e78cda20fa36be46fcf5431faa1ee | [lobachevsky_crossfield_2026-09-23.zip](../lobachevsky_crossfield_2026-09-23.zip)，6dcfc72221b805ba5d8379a7395d94e176f05e2552eba68de2c48e58003c45bc | [crossfield](../experiments/results/2026-09-23-crossfield/README.md) |
-| 续推 | [continuation_2026-09-23_zh.md](../continuation_2026-09-23_zh.md)，c1da7aba9249a37fe73be619c4c29a8a914231ed68c905f97570d4e8ed46356b | [Lobachevsky_continuation_2026-09-23.zip](../Lobachevsky_continuation_2026-09-23.zip)，5f8b16cf7cccbe1e3463303222ae69ce24a2dfb4bbc662b485df06d155e305d5 | [continuation](../experiments/results/2026-09-23-continuation/README.md) |
+| 证明推进 | progress_2026-09-23_zh.md（原件已删除），72f01e47b7c32ff7b0d822f266c38ad58f8ae9e6d899ae445cd4cde2fce083b8 | lobachevsky_progress_2026-09-23.zip（原件已删除），6a200f087d087c936ecf63ad3739cdec3db18d3defba5c91ec046a2414b59bb2 | [progress](../experiments/results/2026-09-23-progress/README.md) |
+| 跨领域笔记 | research_note_zh.md（原件已删除），9634ad88803ae1b75687faa4f52b954ba15e78cda20fa36be46fcf5431faa1ee | lobachevsky_crossfield_2026-09-23.zip（原件已删除），6dcfc72221b805ba5d8379a7395d94e176f05e2552eba68de2c48e58003c45bc | [crossfield](../experiments/results/2026-09-23-crossfield/README.md) |
+| 续推 | continuation_2026-09-23_zh.md（原件已删除），c1da7aba9249a37fe73be619c4c29a8a914231ed68c905f97570d4e8ed46356b | Lobachevsky_continuation_2026-09-23.zip（原件已删除），5f8b16cf7cccbe1e3463303222ae69ce24a2dfb4bbc662b485df06d155e305d5 | [continuation](../experiments/results/2026-09-23-continuation/README.md) |
 
 三个包均声明以仓库提交 6cb3d972d71fd1b350e88e189add75aded1d2b84 为基线，未修改远程仓库。本地此前的成果接收记录见 [2026-09-22 记录](research-intake-2026-09-22.md)。
 
@@ -24,4 +24,4 @@
 
 ## 证据状态与后续
 
-原件与复现文件已归位；本次未重跑脚本、未逐式独立审稿，也未取得或逐篇核对新增引用的外部全文。包内 JSON 和 README 反映提交者的运行报告；精确计算仅覆盖记录的有限对象，高精度 mpmath 检查没有区间误差证书。需先检查解析证明的常数、量词和边界情形，再对照 Milnor 1983 等文献判断形式结构的优先权。后续研究任务见 [更新后的行动文档](research-main-direction-action.md)。
+原件已由用户主动删除；现存的是接收记录、提取的复现脚本与 JSON。本次未重跑脚本、未逐式独立审稿，也未取得或逐篇核对新增引用的外部全文。现存 JSON 与接收时读取的包内 README 反映提交者的运行报告；精确计算仅覆盖记录的有限对象，高精度 mpmath 检查没有区间误差证书。需先检查解析证明的常数、量词和边界情形，再对照 Milnor 1983 等文献判断形式结构的优先权。后续研究任务见 [更新后的行动文档](research-main-direction-action.md)。

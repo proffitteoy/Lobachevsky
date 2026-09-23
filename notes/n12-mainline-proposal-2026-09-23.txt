@@ -1,0 +1,645 @@
+可以。既然决定主攻固定 \(N\)，我会把项目彻底收缩到 **\(N=12\)**，而且现在有一条比我上一条回复里“去找共同递推”更具体的路线。
+
+我刚继续查文献，发现一个非常关键的入口：**Sun–Zhou 2025 已经把我们需要比较的 \(G\) 和 \(\sqrt3L(2,\chi_{-3})\) 同时装进了同一个 hypergeometric / modular family 里。**所以不需要从零开始硬找“共同递推”。([arXiv][1])
+
+我会把整个项目命名成：
+
+> **N12-CM Project：证明同一个 level-3 hypergeometric family 的两个 CM 特殊值之比无理。**
+
+这应该成为仓库接下来的绝对主线。
+
+---
+
+### 1. 先把目标换一个长相
+
+记
+
+$$
+K=L(2,\chi_{-3}),\qquad
+r=\frac{G}{\sqrt3K}.
+$$
+
+我们真正需要证明的只有
+
+$$
+\boxed{r\notin\mathbb Q}.
+$$
+
+Sun–Zhou 证明了两个非常巧的公式。定义
+
+$$
+S_1=
+\sum_{k\ge1}
+\frac{[(3\sqrt3+7)k-\sqrt3-2]\,[24(12-7\sqrt3)]^k}
+{k^3\binom{2k}{k}^2\binom{3k}{k}},
+$$
+
+$$
+S_2=
+\sum_{k\ge1}
+\frac{[3(17\sqrt3+27)k-16\sqrt3-27]\,[54(265-153\sqrt3)]^k}
+{k^3\binom{2k}{k}^2\binom{3k}{k}}.
+$$
+
+他们证明
+
+$$
+S_1=\frac56(9\sqrt3K-16G),
+$$
+
+$$
+S_2=135\left(G-\frac{11}{16}\sqrt3K\right).
+$$
+
+这不是猜测，而是他们 Theorem 1.2(b) 的已证公式。([arXiv][1])
+
+于是令
+
+$$
+t=\frac{S_1}{S_2},
+$$
+
+直接代数消元得到
+
+$$
+t=
+\frac{8(9-16r)}
+{81(16r-11)},
+$$
+
+反过来
+
+$$
+r=
+\frac{72+891t}
+{128+1296t}.
+$$
+
+所以，在排除显然的零分母情形之后，
+
+$$
+\boxed{
+r\in\mathbb Q
+\iff
+t\in\mathbb Q.
+}
+$$
+
+也就是说，**Milnor \(N=12\) 可以重新表述为：证明两个非常具体的 hypergeometric 特殊值 \(S_1,S_2\) 的比值无理。**
+
+这比“证明 Catalan 常数和另一个 \(L\)-值线性无关”好操作得多。
+
+---
+
+### 2. 更重要的是，它们其实来自同一个函数
+
+定义
+
+$$
+F(x)=
+\sum_{k\ge1}
+\frac{x^k}
+{k^3\binom{2k}{k}^2\binom{3k}{k}}.
+$$
+
+它实际上就是
+
+$$
+F(x)
+=
+\frac{x}{12}
+{}_4F_3
+\left(
+\begin{matrix}
+1,1,1,1\\
+3/2,4/3,5/3
+\end{matrix};
+\frac{x}{108}
+\right).
+$$
+
+记
+
+$$
+\theta=x\frac{d}{dx}.
+$$
+
+那么 \(S_1,S_2\) 都只是 \(F\) 和 \(F'\) 在两个代数点上的线性组合：
+
+$$
+x_1=24(12-7\sqrt3),
+\qquad
+x_2=54(265-153\sqrt3).
+$$
+
+因此问题真正变成：
+
+> **一个确定的四阶 hypergeometric differential equation，在两个确定的 CM 点上产生的两个 period，其 projective slope 是否为有理数？**
+
+Sun–Zhou 更进一步告诉我们，这两个点不是偶然凑出来的：它们对应同一个 Guillera–Rogers level \(N=3\) modular family \(\Sigma^{GR}_{-1/3}(z)\)，两个 CM 点分别是
+
+$$
+z_1=\frac12+\frac i2,
+\qquad
+z_2=\frac12+\frac{i}{\sqrt6}.
+$$
+
+他们通过 Epstein zeta / Kronecker 理论算出了这两个值。([arXiv][1])
+
+这个结构非常适合做 Diophantine approximation。
+
+---
+
+# 我会这样推进
+
+整个路线分四层。前两层是探索，第三层是真正主攻，第四层是重武器。
+
+## 第一阶段：把 \(N=12\) 做成一个封闭数学对象
+
+时间我会控制在一周左右。
+
+不要再碰一般 \(N\)，也暂时别碰 drum。
+
+需要完整证明、记录：
+
+$$
+N=12\text{ Milnor}
+\iff
+\frac{G}{\sqrt3K}\notin\mathbb Q
+\iff
+\frac{S_1}{S_2}\notin\mathbb Q.
+$$
+
+然后围绕 \(F\) 把下面东西全部算清：
+
+$$
+Y(z)={}_4F_3
+\left(
+\begin{matrix}1,1,1,1\\3/2,4/3,5/3\end{matrix};
+z
+\right)
+$$
+
+满足
+
+$$
+\left[
+\theta(\theta+\tfrac12)
+(\theta+\tfrac13)(\theta+\tfrac23)
+-
+z(\theta+1)^4
+\right]Y=0.
+$$
+
+所以原 \(x\)-变量的有限奇点就是
+
+$$
+0,\qquad108,\qquad\infty.
+$$
+
+同时把两个 evaluation functionals 写成
+
+$$
+S_1=
+[(3\sqrt3+7)\theta-(\sqrt3+2)]F(x_1),
+$$
+
+$$
+S_2=
+[3(17\sqrt3+27)\theta-(16\sqrt3+27)]F(x_2).
+$$
+
+第一阶段不要研究“怎么证明无理”，只把对象彻底剥干净。
+
+最终应该得到一份五到十页左右的
+
+`N12_REDUCTION.md`
+
+从此以后整个项目只引用它。
+
+---
+
+# 第二阶段：研究一个我认为很关键的现象
+
+两个点数值上是
+
+$$
+x_1\approx-2.98454,
+\qquad
+x_2\approx-0.203772.
+$$
+
+它们距离收敛圆边界 \(108\) 非常远。
+
+因此两个级数收敛得极快。
+
+但现在做 Galois conjugation
+
+$$
+\sqrt3\mapsto-\sqrt3.
+$$
+
+两个点立刻变成
+
+$$
+x_1'=24(12+7\sqrt3)
+\approx578.985,
+$$
+
+$$
+x_2'=54(265+153\sqrt3)
+\approx28620.204.
+$$
+
+也就是：
+
+$$
+|x_1|,|x_2|\ll108
+$$
+
+但
+
+$$
+x_1',x_2'>108.
+$$
+
+这张图非常重要：
+
+> 在真实 embedding 下，两个 series 都处在极强收敛区；
+> 在另一个 Galois embedding 下，两个点全被扔到第一奇点 \(108\) 外面。
+
+这正是 Diophantine proof 喜欢看到的“两个 embedding 极端不对称”。
+
+直觉上，如果假设
+
+$$
+S_1/S_2\in\mathbb Q,
+$$
+
+我们就可以把有限截断放进
+
+$$
+\mathbb Q(\sqrt3)
+$$
+
+里，然后取 algebraic norm。
+
+一个 embedding 非常小，另一个 embedding 非常大。
+
+如果“小”的速度能够压过“共轭的大 + 分母”，就产生
+
+$$
+0<
+|\operatorname{Norm}(\alpha_n)|
+<1,
+$$
+
+而 norm 又是非零整数，直接矛盾。
+
+这是最便宜、最应该先试的证明。
+
+---
+
+## 但是我已经先替这条朴素版本算了一下
+
+如果两个截断长度分别取 \(m,n\)，忽略分母时，最优大约是
+
+$$
+n\approx0.301m.
+$$
+
+这样一个 embedding 的指数衰减与另一个 embedding 的增长相抵后，还能留下大约
+
+$$
+e^{-1.91m}
+$$
+
+的理论空间。
+
+因为 quadratic norm 中清分母要平方，所以分母允许的增长率大约最多是
+
+$$
+D_m\lesssim e^{0.955m}.
+$$
+
+我刚对前 \(m\le150\) 项做了 \(\mathbb Q(\sqrt3)\) 精确分母试算，实际 raw partial sum 的
+
+$$
+\frac{\log D_m}{m}
+$$
+
+已经在 \(5.5\) 左右，而不是 \(<0.955\)。
+
+所以：
+
+> **直接“截断 + 清分母 + 取 norm”的朴素版本基本可以现在就判死刑。**
+
+这个结论反而很好，因为省掉我们一两个月。
+
+真正的问题明确了：
+
+$$
+\boxed{\text{必须把分母成本大幅压下来。}}
+$$
+
+这就是接下来研究的中心。
+
+---
+
+# 第三阶段：真正的主攻——造新的 simultaneous approximants
+
+这里我认为是项目最值得投入的地方。
+
+不要分别给 \(G\) 和 \(K\) 找逼近。
+
+而是利用它们已经处于**同一个 \(F\)** 中这一事实，直接构造针对
+
+$$
+S_1/S_2
+$$
+
+的 simultaneous Hermite–Padé approximants。
+
+目标非常具体：
+
+寻找显式整数序列
+
+$$
+P_n,Q_n\in\mathbb Z
+$$
+
+使得
+
+$$
+0<
+|Q_nS_1-P_nS_2|
+\longrightarrow0.
+$$
+
+注意这个目标比一般 irrationality measure 要简单。
+
+如果
+
+$$
+S_1/S_2=a/b\in\mathbb Q,
+$$
+
+那么任何非零整数线性形式都有
+
+$$
+|Q_nS_1-P_nS_2|
+=
+|S_2|
+\left|Q_n\frac ab-P_n\right|
+\ge
+\frac{|S_2|}{b}.
+$$
+
+它不可能趋于零。
+
+所以只要构造出这样一列**非零整数线性形式趋于零**，
+
+$$
+\boxed{N=12\text{ 就结束了}.}
+$$
+
+不一定需要漂亮的 irrationality exponent。
+
+---
+
+## 怎么找 \(P_n,Q_n\)
+
+这一步我会计算实验和理论同时推进。
+
+利用基本 kernel
+
+$$
+a_k=
+\frac1{k^3\binom{2k}{k}^2\binom{3k}{k}},
+$$
+
+不要简单取
+
+$$
+\sum_{k\le n}a_kx^k.
+$$
+
+而是加一个待设计的 polynomial weight：
+
+$$
+\sum_k P_n(k)a_kx^k.
+$$
+
+\(P_n(k)\) 的任务有两个：
+
+第一，制造大量 cancellation，让真实 embedding 下误差仍然非常小。
+
+第二，更重要：
+
+> **专门消灭 Galois conjugate 那边最大的增长项。**
+
+我们的共轭点中
+
+$$
+x_2'\approx28620
+$$
+
+最危险。
+
+那就先设计 \(P_n\) 把 \(x_2'\) 那个 dominant saddle / singular contribution 消掉。
+
+再消 \(x_1'\)。
+
+这是一个很典型的 Hermite–Padé / multiple orthogonality 思路。
+
+---
+
+### 实验上具体做什么
+
+先不要证明。
+
+直接用精确有理数线性代数做：
+
+给定 degree \(d\)，令
+
+$$
+P_n(k)=c_0+c_1k+\cdots+c_dk^d.
+$$
+
+强迫前若干 dominant asymptotic terms 消失。
+
+然后观察：
+
+* 系数 \(c_j\) 有没有异常简单的闭式；
+* denominator 是否从 \(e^{5.5n}\) 大幅降低；
+* 是否出现整数序列；
+* 是否满足低阶 recurrence；
+* recurrence 的 characteristic roots 是什么；
+* 小线性形式的 decay root 是什么；
+* 共轭增长 root 是什么。
+
+如果跑 \(n=1,\dots,50\) 就出现漂亮 P-recursive sequence，那就很值得继续。
+
+随后用 creative telescoping / Ore algebra 去证明 recurrence。
+
+---
+
+# 第四阶段：如果第三阶段差一点，就上 arithmetic holonomy
+
+这里才去认真吃 CDT。
+
+不是一开始就啃他们 218 页。
+
+CDT 已证明
+
+$$
+1,\zeta(2),K
+$$
+
+在 \(\mathbb Q\) 上线性无关，而且明确是把 arithmetic holonomy 用在一个 modular Picard–Fuchs 系统上；他们的 \(K\) 也作为 Eichler period 出现。([arXiv][2])
+
+但非常值得注意：
+
+他们自己专门分析过 Catalan \(G\)。
+
+对两个经典 Catalan approximant families，他们算出 denominator cost 太大，并明确说这些 family **无法用他们当前的方法**证明 \(G\) 无理，除非加入全新的想法。
+
+所以我们绝对不要干这件事：
+
+> “拿经典 Catalan recurrence + 拿 CDT theorem 套一下。”
+
+他们已经告诉我们这条路不行。
+
+我们真正有价值的地方是：
+
+> **Sun–Zhou 这个 2025 年的新 family 同时含 \(G\) 和 \(K\)，而 CDT 讨论的那些 Catalan families 并不是它。**
+
+这给了一个新的攻击窗口。
+
+---
+
+## arithmetic holonomy 阶段真正要证明什么
+
+把上面的四阶 hypergeometric equation 看成 rank-4 differential module
+
+$$
+\mathcal M.
+$$
+
+两个代数点
+
+$$
+P_1=x_1/108,
+\qquad
+P_2=x_2/108
+$$
+
+给出两个 evaluation modules。
+
+于是我们研究
+
+$$
+\mathcal M_{P_1}\oplus\mathcal M_{P_2}.
+$$
+
+假设
+
+$$
+S_1/S_2\in\mathbb Q
+$$
+
+就等于说：
+
+> 这个 product evaluation module 中出现了一个额外的 rational hyperplane。
+
+然后目标变成：
+
+$$
+\boxed{
+\text{用 arithmetic holonomy 证明这个 rational hyperplane 不可能存在。}
+}
+$$
+
+这已经不是一句空话。
+
+需要依次拿下四件东西：
+
+1. hypergeometric differential module 的 functional linear independence；
+2. 两个 evaluation functional 的确切位置；
+3. denominator type；
+4. analytic continuation / holonomy cost。
+
+CDT 本身就专门发展了 Cartesian products、evaluation modules、Hermite–Padé approximants 和 functional linear independence 这些工具；后来的 quantitative arithmetic holonomy 工作又进一步面向 projective Diophantine approximation。([arXiv][3])
+
+这和我们的“证明一个 ratio 不在 \(\mathbb Q\)”非常对口。
+
+---
+
+# 我建议的实际项目树
+
+只保留一条主干：
+
+```text
+Milnor N=12
+│
+├── A. Exact reduction
+│   └── G/(sqrt(3)K) ∉ Q
+│
+├── B. Sun–Zhou reduction
+│   └── S1/S2 ∉ Q
+│
+├── C. Common hypergeometric structure
+│   ├── 4F3 differential equation
+│   ├── CM point z1
+│   ├── CM point z2
+│   └── Galois-conjugate singularity geometry
+│
+├── D. Simultaneous approximation
+│   ├── denominator arithmetic
+│   ├── Hermite–Padé search
+│   ├── weighted hypergeometric sums
+│   └── recurrence discovery
+│
+└── E. Proof
+    ├── elementary integer-linear-form criterion  ← 最希望
+    └── arithmetic holonomy                     ← 重武器
+```
+
+不要再从这里长出“顺便做一般 \(N\)”之类的枝。
+
+---
+
+# 第一批任务我会这样排
+
+按优先级只有五件事：
+
+1. **独立复核 Sun–Zhou (1.17)、(1.18)**，把 \(N=12\leftrightarrow S_1/S_2\notin\mathbb Q\) 写成严格 lemma。Sun–Zhou 已证明这两个公式，而且它们来自同一个 level-3 CM/Epstein-zeta framework。([arXiv][1])
+2. **完整建立 \(F\) 的 differential module**：ODE、singularities、local exponents、monodromy、Galois conjugates。
+3. **做 denominator arithmetic**：不是再盲跑高精度数值，而是逐素数研究 \(v_p\)；先搞明白为什么 raw sums 的 denominator cost 那么大。
+4. **自动搜索 weighted Hermite–Padé family**。这是最可能真正出现突破的实验阶段。
+5. 只有在找到一个“差一点够用”的 family 后，才把 CDT 的 arithmetic holonomy 接进来。
+
+如果第 4 步能产生整数 recurrence，使某个
+
+$$
+A_nS_1+B_nS_2
+$$
+
+非零且趋于零，那么这个项目会在那一刻从“探索猜想”直接变成“证明 N=12”。
+
+---
+
+我现在对这条路线的直觉比上一轮更强，主要原因并不是 CDT，而是 **Sun–Zhou 已经替我们找到了正确的共同母函数**。这意味着最难的“怎样让 \(G\) 和 \(K\) 出现在同一个 holonomic object 里”其实已经解决了。剩下真正的问题非常集中：
+
+$$
+\boxed{
+\text{能不能从这个共同 }{}_4F_3
+\text{ 对象中提取出分母足够便宜的同时逼近？}
+}
+$$
+
+我会把这个当成接下来唯一的核心研究问题。
+
+[1]: https://arxiv.org/html/2506.01865v3 "Fast converging irrational series for 𝐿(2,(𝑑/⋅))"
+[2]: https://arxiv.org/abs/2408.15403 "[2408.15403] The linear independence of $1$, $ζ(2)$, and $L(2,χ_{-3})$"
+[3]: https://arxiv.org/abs/2510.04156?utm_source=chatgpt.com "Arithmetic holonomy bounds and effective Diophantine approximation"
