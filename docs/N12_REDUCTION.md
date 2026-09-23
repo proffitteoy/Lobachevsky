@@ -87,4 +87,4 @@ $$
 
 若能构造 $P_n,Q_n\in\mathbb Z$，并严格证明 $0<|Q_nS_1-P_nS_2|\to0$，则 $S_1/S_2$ 无理：若 $t=a/b\in\mathbb Q$（$b>0$），每个非零形式的绝对值至少为 $|S_2|/b$。非零性、整数性及衰减三项必须分别证明；仅有候选递推或高精度数值不足够。
 
-[原方案](../notes/n12-mainline-proposal-2026-09-23.txt) 中 $m\le150$ 的分母增长率约 $5.5$、范数预算 $0.955$、长度比例 $0.301$ 是尚无随附脚本与分母定义的初步试算，**未在本仓库复现**。它们提示先研究逐素数分母成本，不能作为朴素范数法失败的定理。两个 CM 点同属模族的具体对应，以及 Hermite–Padé 与 arithmetic holonomy 路线的适用条件，仍需从论文逐项核查和建立；“额外 rational hyperplane”目前只是方案中的几何解释，不是已证明命题。
+**2026-09-23 新成果更新：** [完整报告](../N12_RESEARCH_2026-09-23.md)在明确分母定义下复现了旧方案“150 项附近约 5.5”的有限观察，并指出旧长度比例约 $0.301$、范数预算 $0.955$ 漏算第二个真实截断误差；指定朴素模型的更正预算约 $0.198273$。[接收记录](research-intake-n12-2026-09-23.md)按报告 §10 整理四个未完成突破点：[A 整数线性形式与范数](N12_BREAKTHROUGH_A_INTEGER_FORM.md)、[B 全阶分母约消](N12_BREAKTHROUGH_B_DENOMINATOR_CANCELLATION.md)、[C 全阶非零性](N12_BREAKTHROUGH_C_NONVANISHING.md)、[D 连接矩阵与 holonomy](N12_BREAKTHROUGH_D_HOLONOMY.md)。三阶结构、分母计算和显式同时逼近是已有输入，均未使 $N=12$ 闭合。

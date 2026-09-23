@@ -1,0 +1,12 @@
+{
+  "hp_n_range": [
+    1,
+    50
+  ],
+  "vanishing_degrees": "3n+1 through 4n, for ell=0,1,2",
+  "exact_nonzero_error_certificates": 100,
+  "denominator_divisibility_all_finite_cases": true,
+  "arithmetic_type": "Python arbitrary-precision integer/Fraction",
+  "numerical_decimal_precision": 1600,
+  "ratio_irrationality_proved": false
+}

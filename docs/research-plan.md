@@ -1,5 +1,7 @@
 # 下一步研究计划
 
+**新成果后的下一步：** 以[四个未完成突破点](research-intake-n12-2026-09-23.md)为准：优先攻克 [A 整数线性形式及范数成本](N12_BREAKTHROUGH_A_INTEGER_FORM.md) 与 [C 全阶非零性](N12_BREAKTHROUGH_C_NONVANISHING.md)，独立研究 [B 全阶分母约消](N12_BREAKTHROUGH_B_DENOMINATOR_CANCELLATION.md)；[D 连接矩阵与 holonomy](N12_BREAKTHROUGH_D_HOLONOMY.md)仍为有条件后备。详见[行动文档](research-main-direction-action.md)。下文为此前计划快照。
+
 **当前计划已改为 $N=12$ 单一主线。** 先使用 [严格约化](N12_REDUCTION.md) 固定 $S_1,S_2,F$ 和正确的微分方程，再完成逐素数分母分析与用户初步试算复现，随后搜索带整数性、非零性、衰减证明的同时逼近；具体交付见 [行动文档](research-main-direction-action.md)。以下首轮计划仅作历史记录，不再代表当前优先级。
 
 **后续更新：**[2026-09-23 新增研究资产](research-intake-2026-09-23.md)已经提供有限高度定理、素数幂形式基及复现材料。以下首轮计划保留作历史记录；当前应按[行动文档](research-main-direction-action.md)先审阅这些推导，再攻克固定分母任意高度与一般合数连续形式基的缺口。

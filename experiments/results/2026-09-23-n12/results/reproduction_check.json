@@ -1,0 +1,38 @@
+{
+  "analytic_diagnostics.json": {
+    "json_semantically_identical": true
+  },
+  "hp_exact_small.json": {
+    "json_semantically_identical": true
+  },
+  "hp_interval_certificates.json": {
+    "json_semantically_identical": true
+  },
+  "hp_verified_1_to_50.csv": {
+    "rows": 50,
+    "max_numeric_log_difference": 0.0,
+    "exact_columns_identical": true
+  },
+  "pade_exact.json": {
+    "json_semantically_identical": true
+  },
+  "pade_results.csv": {
+    "rows": 11,
+    "max_numeric_log_difference": 0.0,
+    "exact_columns_identical": true
+  },
+  "prime_block_diagnostics.json": {
+    "json_semantically_identical": true
+  },
+  "raw_denominators.csv": {
+    "rows": 600,
+    "max_numeric_log_difference": 0.0,
+    "exact_columns_identical": true
+  },
+  "raw_valuations.json": {
+    "json_semantically_identical": true
+  },
+  "verification_summary.json": {
+    "json_semantically_identical": true
+  }
+}

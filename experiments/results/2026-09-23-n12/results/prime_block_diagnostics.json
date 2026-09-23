@@ -1,0 +1,35 @@
+{
+  "tested_prime_cases": 46276,
+  "failures_of_minimum_loss": [],
+  "extra_cancellations": [
+    {
+      "case": 1,
+      "n": 8,
+      "p": 19,
+      "predicted_minimum_loss": 0,
+      "observed_loss": 1
+    },
+    {
+      "case": 2,
+      "n": 14,
+      "p": 7,
+      "predicted_minimum_loss": 1,
+      "observed_loss": 2
+    },
+    {
+      "case": 2,
+      "n": 15,
+      "p": 7,
+      "predicted_minimum_loss": 1,
+      "observed_loss": 2
+    },
+    {
+      "case": 2,
+      "n": 16,
+      "p": 7,
+      "predicted_minimum_loss": 1,
+      "observed_loss": 2
+    }
+  ],
+  "universal_congruence_proved": false
+}
