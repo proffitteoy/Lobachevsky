@@ -1,5 +1,7 @@
 # 下一步研究计划
 
+**2026-09-23 更新：**新成果已在 [接收记录](research-intake-2026-09-22.md) 登记，后续按 [主要方向行动文档](research-main-direction-action.md) 执行。下文为首轮计划的历史版本；其中“建立数值基线”已有阶段成果，详见 [计算目录](../experiments/results/2026-09-22-research-directions/README.md)。
+
 首轮文献收集已完成；以下为后续研究，尚未登记为已完成成果。
 
 ## 1. 先补齐理论基础

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-09-22T12:15:22.452830+00:00",
+  "task": {
+    "file": "task.md",
+    "sha256": "84e7d426b8c82e96a9069be653c93fed12d1628b9ac9078e66c1b96d8aded002",
+    "object": "复现成果包中的有限精确形式秩计算与 65 位高精度 Lobachevsky/drum 公式检查",
+    "deliverables": ["保存两段原始 Python 脚本及两份原始结果 JSON", "逐条核对 3<=N<=400 的 398 条精确结果", "核对高精度数值输出并记录误差与证据边界"]
+  },
+  "mathematical_context": {
+    "assumptions": ["形式秩脚本只使用同一层 N 内由 N 的素因子生成的分布关系和奇性约化", "数值脚本采用文档给出的 Lobachevsky、Bloch-Wigner 和 drum 形状公式", "随机比较使用脚本内固定种子 20260922"],
+    "domain": "形式部分在有理数域上；数值部分使用实数和复数任意精度浮点运算",
+    "precision": {"mode": "mixed", "working_digits": 65, "target_tolerance": "精确部分要求整数/有理结果逐条相等；数值部分要求输出字段复现且残差保持在约 1e-60 以下"}
+  },
+  "implementation_discovery": {
+    "mathematica": {"candidate_implementations": ["精确矩阵秩与任意精度 Bloch-Wigner 公式"], "existence_evidence": "一般 CAS 路线原则上可实现该任务", "local_availability": "unavailable", "availability_evidence": "2026-09-22 后端清单未发现本地 Mathematica 或 wolframscript"},
+    "sagemath": {"candidate_implementations": ["QQ 上矩阵秩和任意精度数值计算"], "existence_evidence": "SageMath 的有理矩阵和高精度实复数对象原则上可实现该任务", "local_availability": "unavailable", "availability_evidence": "2026-09-22 后端清单未发现本地 SageMath；未请求 WSL 探测"},
+    "python": {"candidate_implementations": ["包内 check_formal_bases.py：SymPy DomainMatrix 精确行消元", "包内 verify_reductions_and_drums.py：mpmath 65 位数值复核"], "existence_evidence": "成果包冻结了完整 Python 实现和结果文件", "local_availability": "available", "availability_evidence": "实际导入并运行 CPython 3.12.0rc3、SymPy 1.14.0、mpmath 1.3.0"}
+  },
+  "decision": {"selected_backend": "python", "backend_version": "CPython 3.12.0rc3; SymPy 1.14.0; mpmath 1.3.0", "selection_reason": "任务是冻结 Python 成果的复现，原实现可调用且同时覆盖精确有理运算与高精度数值检查", "fallback_reason": "not-required：原实现已现场验证并完成；本地 Mathematica 与 SageMath 不可用"},
+  "execution": {"status": "complete", "interface": "Windows PowerShell 调用 py -3.12", "command_or_input": "py -3.12 -B check_formal_bases.py 3 400；逐条调用 check(N) 比对 JSON；py -3.12 -B verify_reductions_and_drums.py", "code_artifact": "check_formal_bases.py"},
+  "artifacts": [
+    {"role": "code", "path": "check_formal_bases.py", "sha256": "1c421895c09f5afb1495e0352b434ec10ee1b482bb72ad3d1933c831091b6f18"},
+    {"role": "result", "path": "formal_basis_results.json", "sha256": "1070c69dac9bbbccde74d7f9473d8448a84bd84bffb6c22dd338ada65a27655c"},
+    {"role": "code", "path": "verify_reductions_and_drums.py", "sha256": "608ec1b2f18ccc12feb4d403657f0e2ec4bc5142efc1278cc8d0b94bfdbaba3f"},
+    {"role": "result", "path": "numerical_checks.json", "sha256": "e00edd076fde4d481d5df910b00cffecd14af6b83e4521fcec90730a81c68643"}
+  ],
+  "result": {"status": "complete", "summary": "398 条精确形式秩结果逐条一致且无异常。高精度重算的 JSON 与包内结果语义完全相同；重算文件只因 Windows CRLF 换行而与包内 LF 文件字节哈希不同。最大约化误差约 2.374e-66，最大导数误差约 3.703e-64，60 个固定种子样本均未超过候选最大值。", "result_artifact": "formal_basis_results.json"},
+  "verification": {
+    "methods": ["完整运行 check_formal_bases.py 3 400 并检查 bad=[]", "逐个 N 调用 check(N)，与 formal_basis_results.json 的五个字段严格相等", "完整运行 verify_reductions_and_drums.py，比较解析后的所有 JSON 字段", "检查重新生成 JSON 与包内 JSON 的首个字节差异，确认仅为 LF/CRLF 换行"],
+    "evidence_level": "bounded-check",
+    "residual_or_error": "精确部分无不一致；最大约化误差 2.37389193643994968686831056739048928855524146e-66；最大导数误差 3.70327142084632151151456448512916329014617668e-64",
+    "limitations": ["精确检查只覆盖 3<=N<=400 和脚本编码的层内关系，不证明任意 N 的结构定理或求值映射单射", "数值检查没有区间算术，不能作为浮点误差证书或全局极值证明", "随机比较只有 60 个固定种子样本", "未使用第二个独立 CAS 实现；复现验证的是冻结脚本及其输出"]
+  }
+}

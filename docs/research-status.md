@@ -1,5 +1,7 @@
 # 首轮研究进展综述
 
+2026-09-22 新接收的推导和计算结果见 [成果接收记录](research-intake-2026-09-22.md)；后续主线见 [行动文档](research-main-direction-action.md)。一般 Milnor 猜想仍未解决。本页其余部分保留首轮文献核查的原始结论。
+
 **检索与核查截至：2026-09-22。** 研究对象见 [problem.md](problem.md)。文献编号对应 [文献导读](../literature/README.md) 与 [references.bib](../literature/references.bib)。
 
 ## 1. 当前判断

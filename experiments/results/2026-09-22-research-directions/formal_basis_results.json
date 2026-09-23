@@ -1,0 +1,2796 @@
+{
+  "arithmetic": "Exact rational linear algebra using sympy DomainMatrix",
+  "scope": "Only prime-factor distribution relations inside level N. No numerical value independence is tested.",
+  "N_min": 3,
+  "N_max": 400,
+  "total_levels": 398,
+  "all_dimensions_agree": true,
+  "results": [
+    {
+      "N": 3,
+      "quotient_dimension": 1,
+      "primitive_rank": 1,
+      "consecutive_rank": 1,
+      "phi_over_2": 1
+    },
+    {
+      "N": 4,
+      "quotient_dimension": 1,
+      "primitive_rank": 1,
+      "consecutive_rank": 1,
+      "phi_over_2": 1
+    },
+    {
+      "N": 5,
+      "quotient_dimension": 2,
+      "primitive_rank": 2,
+      "consecutive_rank": 2,
+      "phi_over_2": 2
+    },
+    {
+      "N": 6,
+      "quotient_dimension": 1,
+      "primitive_rank": 1,
+      "consecutive_rank": 1,
+      "phi_over_2": 1
+    },
+    {
+      "N": 7,
+      "quotient_dimension": 3,
+      "primitive_rank": 3,
+      "consecutive_rank": 3,
+      "phi_over_2": 3
+    },
+    {
+      "N": 8,
+      "quotient_dimension": 2,
+      "primitive_rank": 2,
+      "consecutive_rank": 2,
+      "phi_over_2": 2
+    },
+    {
+      "N": 9,
+      "quotient_dimension": 3,
+      "primitive_rank": 3,
+      "consecutive_rank": 3,
+      "phi_over_2": 3
+    },
+    {
+      "N": 10,
+      "quotient_dimension": 2,
+      "primitive_rank": 2,
+      "consecutive_rank": 2,
+      "phi_over_2": 2
+    },
+    {
+      "N": 11,
+      "quotient_dimension": 5,
+      "primitive_rank": 5,
+      "consecutive_rank": 5,
+      "phi_over_2": 5
+    },
+    {
+      "N": 12,
+      "quotient_dimension": 2,
+      "primitive_rank": 2,
+      "consecutive_rank": 2,
+      "phi_over_2": 2
+    },
+    {
+      "N": 13,
+      "quotient_dimension": 6,
+      "primitive_rank": 6,
+      "consecutive_rank": 6,
+      "phi_over_2": 6
+    },
+    {
+      "N": 14,
+      "quotient_dimension": 3,
+      "primitive_rank": 3,
+      "consecutive_rank": 3,
+      "phi_over_2": 3
+    },
+    {
+      "N": 15,
+      "quotient_dimension": 4,
+      "primitive_rank": 4,
+      "consecutive_rank": 4,
+      "phi_over_2": 4
+    },
+    {
+      "N": 16,
+      "quotient_dimension": 4,
+      "primitive_rank": 4,
+      "consecutive_rank": 4,
+      "phi_over_2": 4
+    },
+    {
+      "N": 17,
+      "quotient_dimension": 8,
+      "primitive_rank": 8,
+      "consecutive_rank": 8,
+      "phi_over_2": 8
+    },
+    {
+      "N": 18,
+      "quotient_dimension": 3,
+      "primitive_rank": 3,
+      "consecutive_rank": 3,
+      "phi_over_2": 3
+    },
+    {
+      "N": 19,
+      "quotient_dimension": 9,
+      "primitive_rank": 9,
+      "consecutive_rank": 9,
+      "phi_over_2": 9
+    },
+    {
+      "N": 20,
+      "quotient_dimension": 4,
+      "primitive_rank": 4,
+      "consecutive_rank": 4,
+      "phi_over_2": 4
+    },
+    {
+      "N": 21,
+      "quotient_dimension": 6,
+      "primitive_rank": 6,
+      "consecutive_rank": 6,
+      "phi_over_2": 6
+    },
+    {
+      "N": 22,
+      "quotient_dimension": 5,
+      "primitive_rank": 5,
+      "consecutive_rank": 5,
+      "phi_over_2": 5
+    },
+    {
+      "N": 23,
+      "quotient_dimension": 11,
+      "primitive_rank": 11,
+      "consecutive_rank": 11,
+      "phi_over_2": 11
+    },
+    {
+      "N": 24,
+      "quotient_dimension": 4,
+      "primitive_rank": 4,
+      "consecutive_rank": 4,
+      "phi_over_2": 4
+    },
+    {
+      "N": 25,
+      "quotient_dimension": 10,
+      "primitive_rank": 10,
+      "consecutive_rank": 10,
+      "phi_over_2": 10
+    },
+    {
+      "N": 26,
+      "quotient_dimension": 6,
+      "primitive_rank": 6,
+      "consecutive_rank": 6,
+      "phi_over_2": 6
+    },
+    {
+      "N": 27,
+      "quotient_dimension": 9,
+      "primitive_rank": 9,
+      "consecutive_rank": 9,
+      "phi_over_2": 9
+    },
+    {
+      "N": 28,
+      "quotient_dimension": 6,
+      "primitive_rank": 6,
+      "consecutive_rank": 6,
+      "phi_over_2": 6
+    },
+    {
+      "N": 29,
+      "quotient_dimension": 14,
+      "primitive_rank": 14,
+      "consecutive_rank": 14,
+      "phi_over_2": 14
+    },
+    {
+      "N": 30,
+      "quotient_dimension": 4,
+      "primitive_rank": 4,
+      "consecutive_rank": 4,
+      "phi_over_2": 4
+    },
+    {
+      "N": 31,
+      "quotient_dimension": 15,
+      "primitive_rank": 15,
+      "consecutive_rank": 15,
+      "phi_over_2": 15
+    },
+    {
+      "N": 32,
+      "quotient_dimension": 8,
+      "primitive_rank": 8,
+      "consecutive_rank": 8,
+      "phi_over_2": 8
+    },
+    {
+      "N": 33,
+      "quotient_dimension": 10,
+      "primitive_rank": 10,
+      "consecutive_rank": 10,
+      "phi_over_2": 10
+    },
+    {
+      "N": 34,
+      "quotient_dimension": 8,
+      "primitive_rank": 8,
+      "consecutive_rank": 8,
+      "phi_over_2": 8
+    },
+    {
+      "N": 35,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 36,
+      "quotient_dimension": 6,
+      "primitive_rank": 6,
+      "consecutive_rank": 6,
+      "phi_over_2": 6
+    },
+    {
+      "N": 37,
+      "quotient_dimension": 18,
+      "primitive_rank": 18,
+      "consecutive_rank": 18,
+      "phi_over_2": 18
+    },
+    {
+      "N": 38,
+      "quotient_dimension": 9,
+      "primitive_rank": 9,
+      "consecutive_rank": 9,
+      "phi_over_2": 9
+    },
+    {
+      "N": 39,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 40,
+      "quotient_dimension": 8,
+      "primitive_rank": 8,
+      "consecutive_rank": 8,
+      "phi_over_2": 8
+    },
+    {
+      "N": 41,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 42,
+      "quotient_dimension": 6,
+      "primitive_rank": 6,
+      "consecutive_rank": 6,
+      "phi_over_2": 6
+    },
+    {
+      "N": 43,
+      "quotient_dimension": 21,
+      "primitive_rank": 21,
+      "consecutive_rank": 21,
+      "phi_over_2": 21
+    },
+    {
+      "N": 44,
+      "quotient_dimension": 10,
+      "primitive_rank": 10,
+      "consecutive_rank": 10,
+      "phi_over_2": 10
+    },
+    {
+      "N": 45,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 46,
+      "quotient_dimension": 11,
+      "primitive_rank": 11,
+      "consecutive_rank": 11,
+      "phi_over_2": 11
+    },
+    {
+      "N": 47,
+      "quotient_dimension": 23,
+      "primitive_rank": 23,
+      "consecutive_rank": 23,
+      "phi_over_2": 23
+    },
+    {
+      "N": 48,
+      "quotient_dimension": 8,
+      "primitive_rank": 8,
+      "consecutive_rank": 8,
+      "phi_over_2": 8
+    },
+    {
+      "N": 49,
+      "quotient_dimension": 21,
+      "primitive_rank": 21,
+      "consecutive_rank": 21,
+      "phi_over_2": 21
+    },
+    {
+      "N": 50,
+      "quotient_dimension": 10,
+      "primitive_rank": 10,
+      "consecutive_rank": 10,
+      "phi_over_2": 10
+    },
+    {
+      "N": 51,
+      "quotient_dimension": 16,
+      "primitive_rank": 16,
+      "consecutive_rank": 16,
+      "phi_over_2": 16
+    },
+    {
+      "N": 52,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 53,
+      "quotient_dimension": 26,
+      "primitive_rank": 26,
+      "consecutive_rank": 26,
+      "phi_over_2": 26
+    },
+    {
+      "N": 54,
+      "quotient_dimension": 9,
+      "primitive_rank": 9,
+      "consecutive_rank": 9,
+      "phi_over_2": 9
+    },
+    {
+      "N": 55,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 56,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 57,
+      "quotient_dimension": 18,
+      "primitive_rank": 18,
+      "consecutive_rank": 18,
+      "phi_over_2": 18
+    },
+    {
+      "N": 58,
+      "quotient_dimension": 14,
+      "primitive_rank": 14,
+      "consecutive_rank": 14,
+      "phi_over_2": 14
+    },
+    {
+      "N": 59,
+      "quotient_dimension": 29,
+      "primitive_rank": 29,
+      "consecutive_rank": 29,
+      "phi_over_2": 29
+    },
+    {
+      "N": 60,
+      "quotient_dimension": 8,
+      "primitive_rank": 8,
+      "consecutive_rank": 8,
+      "phi_over_2": 8
+    },
+    {
+      "N": 61,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 62,
+      "quotient_dimension": 15,
+      "primitive_rank": 15,
+      "consecutive_rank": 15,
+      "phi_over_2": 15
+    },
+    {
+      "N": 63,
+      "quotient_dimension": 18,
+      "primitive_rank": 18,
+      "consecutive_rank": 18,
+      "phi_over_2": 18
+    },
+    {
+      "N": 64,
+      "quotient_dimension": 16,
+      "primitive_rank": 16,
+      "consecutive_rank": 16,
+      "phi_over_2": 16
+    },
+    {
+      "N": 65,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 66,
+      "quotient_dimension": 10,
+      "primitive_rank": 10,
+      "consecutive_rank": 10,
+      "phi_over_2": 10
+    },
+    {
+      "N": 67,
+      "quotient_dimension": 33,
+      "primitive_rank": 33,
+      "consecutive_rank": 33,
+      "phi_over_2": 33
+    },
+    {
+      "N": 68,
+      "quotient_dimension": 16,
+      "primitive_rank": 16,
+      "consecutive_rank": 16,
+      "phi_over_2": 16
+    },
+    {
+      "N": 69,
+      "quotient_dimension": 22,
+      "primitive_rank": 22,
+      "consecutive_rank": 22,
+      "phi_over_2": 22
+    },
+    {
+      "N": 70,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 71,
+      "quotient_dimension": 35,
+      "primitive_rank": 35,
+      "consecutive_rank": 35,
+      "phi_over_2": 35
+    },
+    {
+      "N": 72,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 73,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 74,
+      "quotient_dimension": 18,
+      "primitive_rank": 18,
+      "consecutive_rank": 18,
+      "phi_over_2": 18
+    },
+    {
+      "N": 75,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 76,
+      "quotient_dimension": 18,
+      "primitive_rank": 18,
+      "consecutive_rank": 18,
+      "phi_over_2": 18
+    },
+    {
+      "N": 77,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 78,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 79,
+      "quotient_dimension": 39,
+      "primitive_rank": 39,
+      "consecutive_rank": 39,
+      "phi_over_2": 39
+    },
+    {
+      "N": 80,
+      "quotient_dimension": 16,
+      "primitive_rank": 16,
+      "consecutive_rank": 16,
+      "phi_over_2": 16
+    },
+    {
+      "N": 81,
+      "quotient_dimension": 27,
+      "primitive_rank": 27,
+      "consecutive_rank": 27,
+      "phi_over_2": 27
+    },
+    {
+      "N": 82,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 83,
+      "quotient_dimension": 41,
+      "primitive_rank": 41,
+      "consecutive_rank": 41,
+      "phi_over_2": 41
+    },
+    {
+      "N": 84,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 85,
+      "quotient_dimension": 32,
+      "primitive_rank": 32,
+      "consecutive_rank": 32,
+      "phi_over_2": 32
+    },
+    {
+      "N": 86,
+      "quotient_dimension": 21,
+      "primitive_rank": 21,
+      "consecutive_rank": 21,
+      "phi_over_2": 21
+    },
+    {
+      "N": 87,
+      "quotient_dimension": 28,
+      "primitive_rank": 28,
+      "consecutive_rank": 28,
+      "phi_over_2": 28
+    },
+    {
+      "N": 88,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 89,
+      "quotient_dimension": 44,
+      "primitive_rank": 44,
+      "consecutive_rank": 44,
+      "phi_over_2": 44
+    },
+    {
+      "N": 90,
+      "quotient_dimension": 12,
+      "primitive_rank": 12,
+      "consecutive_rank": 12,
+      "phi_over_2": 12
+    },
+    {
+      "N": 91,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 92,
+      "quotient_dimension": 22,
+      "primitive_rank": 22,
+      "consecutive_rank": 22,
+      "phi_over_2": 22
+    },
+    {
+      "N": 93,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 94,
+      "quotient_dimension": 23,
+      "primitive_rank": 23,
+      "consecutive_rank": 23,
+      "phi_over_2": 23
+    },
+    {
+      "N": 95,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 96,
+      "quotient_dimension": 16,
+      "primitive_rank": 16,
+      "consecutive_rank": 16,
+      "phi_over_2": 16
+    },
+    {
+      "N": 97,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 98,
+      "quotient_dimension": 21,
+      "primitive_rank": 21,
+      "consecutive_rank": 21,
+      "phi_over_2": 21
+    },
+    {
+      "N": 99,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 100,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 101,
+      "quotient_dimension": 50,
+      "primitive_rank": 50,
+      "consecutive_rank": 50,
+      "phi_over_2": 50
+    },
+    {
+      "N": 102,
+      "quotient_dimension": 16,
+      "primitive_rank": 16,
+      "consecutive_rank": 16,
+      "phi_over_2": 16
+    },
+    {
+      "N": 103,
+      "quotient_dimension": 51,
+      "primitive_rank": 51,
+      "consecutive_rank": 51,
+      "phi_over_2": 51
+    },
+    {
+      "N": 104,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 105,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 106,
+      "quotient_dimension": 26,
+      "primitive_rank": 26,
+      "consecutive_rank": 26,
+      "phi_over_2": 26
+    },
+    {
+      "N": 107,
+      "quotient_dimension": 53,
+      "primitive_rank": 53,
+      "consecutive_rank": 53,
+      "phi_over_2": 53
+    },
+    {
+      "N": 108,
+      "quotient_dimension": 18,
+      "primitive_rank": 18,
+      "consecutive_rank": 18,
+      "phi_over_2": 18
+    },
+    {
+      "N": 109,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 110,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 111,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 112,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 113,
+      "quotient_dimension": 56,
+      "primitive_rank": 56,
+      "consecutive_rank": 56,
+      "phi_over_2": 56
+    },
+    {
+      "N": 114,
+      "quotient_dimension": 18,
+      "primitive_rank": 18,
+      "consecutive_rank": 18,
+      "phi_over_2": 18
+    },
+    {
+      "N": 115,
+      "quotient_dimension": 44,
+      "primitive_rank": 44,
+      "consecutive_rank": 44,
+      "phi_over_2": 44
+    },
+    {
+      "N": 116,
+      "quotient_dimension": 28,
+      "primitive_rank": 28,
+      "consecutive_rank": 28,
+      "phi_over_2": 28
+    },
+    {
+      "N": 117,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 118,
+      "quotient_dimension": 29,
+      "primitive_rank": 29,
+      "consecutive_rank": 29,
+      "phi_over_2": 29
+    },
+    {
+      "N": 119,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 120,
+      "quotient_dimension": 16,
+      "primitive_rank": 16,
+      "consecutive_rank": 16,
+      "phi_over_2": 16
+    },
+    {
+      "N": 121,
+      "quotient_dimension": 55,
+      "primitive_rank": 55,
+      "consecutive_rank": 55,
+      "phi_over_2": 55
+    },
+    {
+      "N": 122,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 123,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 124,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 125,
+      "quotient_dimension": 50,
+      "primitive_rank": 50,
+      "consecutive_rank": 50,
+      "phi_over_2": 50
+    },
+    {
+      "N": 126,
+      "quotient_dimension": 18,
+      "primitive_rank": 18,
+      "consecutive_rank": 18,
+      "phi_over_2": 18
+    },
+    {
+      "N": 127,
+      "quotient_dimension": 63,
+      "primitive_rank": 63,
+      "consecutive_rank": 63,
+      "phi_over_2": 63
+    },
+    {
+      "N": 128,
+      "quotient_dimension": 32,
+      "primitive_rank": 32,
+      "consecutive_rank": 32,
+      "phi_over_2": 32
+    },
+    {
+      "N": 129,
+      "quotient_dimension": 42,
+      "primitive_rank": 42,
+      "consecutive_rank": 42,
+      "phi_over_2": 42
+    },
+    {
+      "N": 130,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 131,
+      "quotient_dimension": 65,
+      "primitive_rank": 65,
+      "consecutive_rank": 65,
+      "phi_over_2": 65
+    },
+    {
+      "N": 132,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 133,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 134,
+      "quotient_dimension": 33,
+      "primitive_rank": 33,
+      "consecutive_rank": 33,
+      "phi_over_2": 33
+    },
+    {
+      "N": 135,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 136,
+      "quotient_dimension": 32,
+      "primitive_rank": 32,
+      "consecutive_rank": 32,
+      "phi_over_2": 32
+    },
+    {
+      "N": 137,
+      "quotient_dimension": 68,
+      "primitive_rank": 68,
+      "consecutive_rank": 68,
+      "phi_over_2": 68
+    },
+    {
+      "N": 138,
+      "quotient_dimension": 22,
+      "primitive_rank": 22,
+      "consecutive_rank": 22,
+      "phi_over_2": 22
+    },
+    {
+      "N": 139,
+      "quotient_dimension": 69,
+      "primitive_rank": 69,
+      "consecutive_rank": 69,
+      "phi_over_2": 69
+    },
+    {
+      "N": 140,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 141,
+      "quotient_dimension": 46,
+      "primitive_rank": 46,
+      "consecutive_rank": 46,
+      "phi_over_2": 46
+    },
+    {
+      "N": 142,
+      "quotient_dimension": 35,
+      "primitive_rank": 35,
+      "consecutive_rank": 35,
+      "phi_over_2": 35
+    },
+    {
+      "N": 143,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 144,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 145,
+      "quotient_dimension": 56,
+      "primitive_rank": 56,
+      "consecutive_rank": 56,
+      "phi_over_2": 56
+    },
+    {
+      "N": 146,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 147,
+      "quotient_dimension": 42,
+      "primitive_rank": 42,
+      "consecutive_rank": 42,
+      "phi_over_2": 42
+    },
+    {
+      "N": 148,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 149,
+      "quotient_dimension": 74,
+      "primitive_rank": 74,
+      "consecutive_rank": 74,
+      "phi_over_2": 74
+    },
+    {
+      "N": 150,
+      "quotient_dimension": 20,
+      "primitive_rank": 20,
+      "consecutive_rank": 20,
+      "phi_over_2": 20
+    },
+    {
+      "N": 151,
+      "quotient_dimension": 75,
+      "primitive_rank": 75,
+      "consecutive_rank": 75,
+      "phi_over_2": 75
+    },
+    {
+      "N": 152,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 153,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 154,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 155,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 156,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 157,
+      "quotient_dimension": 78,
+      "primitive_rank": 78,
+      "consecutive_rank": 78,
+      "phi_over_2": 78
+    },
+    {
+      "N": 158,
+      "quotient_dimension": 39,
+      "primitive_rank": 39,
+      "consecutive_rank": 39,
+      "phi_over_2": 39
+    },
+    {
+      "N": 159,
+      "quotient_dimension": 52,
+      "primitive_rank": 52,
+      "consecutive_rank": 52,
+      "phi_over_2": 52
+    },
+    {
+      "N": 160,
+      "quotient_dimension": 32,
+      "primitive_rank": 32,
+      "consecutive_rank": 32,
+      "phi_over_2": 32
+    },
+    {
+      "N": 161,
+      "quotient_dimension": 66,
+      "primitive_rank": 66,
+      "consecutive_rank": 66,
+      "phi_over_2": 66
+    },
+    {
+      "N": 162,
+      "quotient_dimension": 27,
+      "primitive_rank": 27,
+      "consecutive_rank": 27,
+      "phi_over_2": 27
+    },
+    {
+      "N": 163,
+      "quotient_dimension": 81,
+      "primitive_rank": 81,
+      "consecutive_rank": 81,
+      "phi_over_2": 81
+    },
+    {
+      "N": 164,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 165,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 166,
+      "quotient_dimension": 41,
+      "primitive_rank": 41,
+      "consecutive_rank": 41,
+      "phi_over_2": 41
+    },
+    {
+      "N": 167,
+      "quotient_dimension": 83,
+      "primitive_rank": 83,
+      "consecutive_rank": 83,
+      "phi_over_2": 83
+    },
+    {
+      "N": 168,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 169,
+      "quotient_dimension": 78,
+      "primitive_rank": 78,
+      "consecutive_rank": 78,
+      "phi_over_2": 78
+    },
+    {
+      "N": 170,
+      "quotient_dimension": 32,
+      "primitive_rank": 32,
+      "consecutive_rank": 32,
+      "phi_over_2": 32
+    },
+    {
+      "N": 171,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 172,
+      "quotient_dimension": 42,
+      "primitive_rank": 42,
+      "consecutive_rank": 42,
+      "phi_over_2": 42
+    },
+    {
+      "N": 173,
+      "quotient_dimension": 86,
+      "primitive_rank": 86,
+      "consecutive_rank": 86,
+      "phi_over_2": 86
+    },
+    {
+      "N": 174,
+      "quotient_dimension": 28,
+      "primitive_rank": 28,
+      "consecutive_rank": 28,
+      "phi_over_2": 28
+    },
+    {
+      "N": 175,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 176,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 177,
+      "quotient_dimension": 58,
+      "primitive_rank": 58,
+      "consecutive_rank": 58,
+      "phi_over_2": 58
+    },
+    {
+      "N": 178,
+      "quotient_dimension": 44,
+      "primitive_rank": 44,
+      "consecutive_rank": 44,
+      "phi_over_2": 44
+    },
+    {
+      "N": 179,
+      "quotient_dimension": 89,
+      "primitive_rank": 89,
+      "consecutive_rank": 89,
+      "phi_over_2": 89
+    },
+    {
+      "N": 180,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 181,
+      "quotient_dimension": 90,
+      "primitive_rank": 90,
+      "consecutive_rank": 90,
+      "phi_over_2": 90
+    },
+    {
+      "N": 182,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 183,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 184,
+      "quotient_dimension": 44,
+      "primitive_rank": 44,
+      "consecutive_rank": 44,
+      "phi_over_2": 44
+    },
+    {
+      "N": 185,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 186,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 187,
+      "quotient_dimension": 80,
+      "primitive_rank": 80,
+      "consecutive_rank": 80,
+      "phi_over_2": 80
+    },
+    {
+      "N": 188,
+      "quotient_dimension": 46,
+      "primitive_rank": 46,
+      "consecutive_rank": 46,
+      "phi_over_2": 46
+    },
+    {
+      "N": 189,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 190,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 191,
+      "quotient_dimension": 95,
+      "primitive_rank": 95,
+      "consecutive_rank": 95,
+      "phi_over_2": 95
+    },
+    {
+      "N": 192,
+      "quotient_dimension": 32,
+      "primitive_rank": 32,
+      "consecutive_rank": 32,
+      "phi_over_2": 32
+    },
+    {
+      "N": 193,
+      "quotient_dimension": 96,
+      "primitive_rank": 96,
+      "consecutive_rank": 96,
+      "phi_over_2": 96
+    },
+    {
+      "N": 194,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 195,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 196,
+      "quotient_dimension": 42,
+      "primitive_rank": 42,
+      "consecutive_rank": 42,
+      "phi_over_2": 42
+    },
+    {
+      "N": 197,
+      "quotient_dimension": 98,
+      "primitive_rank": 98,
+      "consecutive_rank": 98,
+      "phi_over_2": 98
+    },
+    {
+      "N": 198,
+      "quotient_dimension": 30,
+      "primitive_rank": 30,
+      "consecutive_rank": 30,
+      "phi_over_2": 30
+    },
+    {
+      "N": 199,
+      "quotient_dimension": 99,
+      "primitive_rank": 99,
+      "consecutive_rank": 99,
+      "phi_over_2": 99
+    },
+    {
+      "N": 200,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 201,
+      "quotient_dimension": 66,
+      "primitive_rank": 66,
+      "consecutive_rank": 66,
+      "phi_over_2": 66
+    },
+    {
+      "N": 202,
+      "quotient_dimension": 50,
+      "primitive_rank": 50,
+      "consecutive_rank": 50,
+      "phi_over_2": 50
+    },
+    {
+      "N": 203,
+      "quotient_dimension": 84,
+      "primitive_rank": 84,
+      "consecutive_rank": 84,
+      "phi_over_2": 84
+    },
+    {
+      "N": 204,
+      "quotient_dimension": 32,
+      "primitive_rank": 32,
+      "consecutive_rank": 32,
+      "phi_over_2": 32
+    },
+    {
+      "N": 205,
+      "quotient_dimension": 80,
+      "primitive_rank": 80,
+      "consecutive_rank": 80,
+      "phi_over_2": 80
+    },
+    {
+      "N": 206,
+      "quotient_dimension": 51,
+      "primitive_rank": 51,
+      "consecutive_rank": 51,
+      "phi_over_2": 51
+    },
+    {
+      "N": 207,
+      "quotient_dimension": 66,
+      "primitive_rank": 66,
+      "consecutive_rank": 66,
+      "phi_over_2": 66
+    },
+    {
+      "N": 208,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 209,
+      "quotient_dimension": 90,
+      "primitive_rank": 90,
+      "consecutive_rank": 90,
+      "phi_over_2": 90
+    },
+    {
+      "N": 210,
+      "quotient_dimension": 24,
+      "primitive_rank": 24,
+      "consecutive_rank": 24,
+      "phi_over_2": 24
+    },
+    {
+      "N": 211,
+      "quotient_dimension": 105,
+      "primitive_rank": 105,
+      "consecutive_rank": 105,
+      "phi_over_2": 105
+    },
+    {
+      "N": 212,
+      "quotient_dimension": 52,
+      "primitive_rank": 52,
+      "consecutive_rank": 52,
+      "phi_over_2": 52
+    },
+    {
+      "N": 213,
+      "quotient_dimension": 70,
+      "primitive_rank": 70,
+      "consecutive_rank": 70,
+      "phi_over_2": 70
+    },
+    {
+      "N": 214,
+      "quotient_dimension": 53,
+      "primitive_rank": 53,
+      "consecutive_rank": 53,
+      "phi_over_2": 53
+    },
+    {
+      "N": 215,
+      "quotient_dimension": 84,
+      "primitive_rank": 84,
+      "consecutive_rank": 84,
+      "phi_over_2": 84
+    },
+    {
+      "N": 216,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 217,
+      "quotient_dimension": 90,
+      "primitive_rank": 90,
+      "consecutive_rank": 90,
+      "phi_over_2": 90
+    },
+    {
+      "N": 218,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 219,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 220,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 221,
+      "quotient_dimension": 96,
+      "primitive_rank": 96,
+      "consecutive_rank": 96,
+      "phi_over_2": 96
+    },
+    {
+      "N": 222,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 223,
+      "quotient_dimension": 111,
+      "primitive_rank": 111,
+      "consecutive_rank": 111,
+      "phi_over_2": 111
+    },
+    {
+      "N": 224,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 225,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 226,
+      "quotient_dimension": 56,
+      "primitive_rank": 56,
+      "consecutive_rank": 56,
+      "phi_over_2": 56
+    },
+    {
+      "N": 227,
+      "quotient_dimension": 113,
+      "primitive_rank": 113,
+      "consecutive_rank": 113,
+      "phi_over_2": 113
+    },
+    {
+      "N": 228,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 229,
+      "quotient_dimension": 114,
+      "primitive_rank": 114,
+      "consecutive_rank": 114,
+      "phi_over_2": 114
+    },
+    {
+      "N": 230,
+      "quotient_dimension": 44,
+      "primitive_rank": 44,
+      "consecutive_rank": 44,
+      "phi_over_2": 44
+    },
+    {
+      "N": 231,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 232,
+      "quotient_dimension": 56,
+      "primitive_rank": 56,
+      "consecutive_rank": 56,
+      "phi_over_2": 56
+    },
+    {
+      "N": 233,
+      "quotient_dimension": 116,
+      "primitive_rank": 116,
+      "consecutive_rank": 116,
+      "phi_over_2": 116
+    },
+    {
+      "N": 234,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 235,
+      "quotient_dimension": 92,
+      "primitive_rank": 92,
+      "consecutive_rank": 92,
+      "phi_over_2": 92
+    },
+    {
+      "N": 236,
+      "quotient_dimension": 58,
+      "primitive_rank": 58,
+      "consecutive_rank": 58,
+      "phi_over_2": 58
+    },
+    {
+      "N": 237,
+      "quotient_dimension": 78,
+      "primitive_rank": 78,
+      "consecutive_rank": 78,
+      "phi_over_2": 78
+    },
+    {
+      "N": 238,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 239,
+      "quotient_dimension": 119,
+      "primitive_rank": 119,
+      "consecutive_rank": 119,
+      "phi_over_2": 119
+    },
+    {
+      "N": 240,
+      "quotient_dimension": 32,
+      "primitive_rank": 32,
+      "consecutive_rank": 32,
+      "phi_over_2": 32
+    },
+    {
+      "N": 241,
+      "quotient_dimension": 120,
+      "primitive_rank": 120,
+      "consecutive_rank": 120,
+      "phi_over_2": 120
+    },
+    {
+      "N": 242,
+      "quotient_dimension": 55,
+      "primitive_rank": 55,
+      "consecutive_rank": 55,
+      "phi_over_2": 55
+    },
+    {
+      "N": 243,
+      "quotient_dimension": 81,
+      "primitive_rank": 81,
+      "consecutive_rank": 81,
+      "phi_over_2": 81
+    },
+    {
+      "N": 244,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 245,
+      "quotient_dimension": 84,
+      "primitive_rank": 84,
+      "consecutive_rank": 84,
+      "phi_over_2": 84
+    },
+    {
+      "N": 246,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 247,
+      "quotient_dimension": 108,
+      "primitive_rank": 108,
+      "consecutive_rank": 108,
+      "phi_over_2": 108
+    },
+    {
+      "N": 248,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 249,
+      "quotient_dimension": 82,
+      "primitive_rank": 82,
+      "consecutive_rank": 82,
+      "phi_over_2": 82
+    },
+    {
+      "N": 250,
+      "quotient_dimension": 50,
+      "primitive_rank": 50,
+      "consecutive_rank": 50,
+      "phi_over_2": 50
+    },
+    {
+      "N": 251,
+      "quotient_dimension": 125,
+      "primitive_rank": 125,
+      "consecutive_rank": 125,
+      "phi_over_2": 125
+    },
+    {
+      "N": 252,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 253,
+      "quotient_dimension": 110,
+      "primitive_rank": 110,
+      "consecutive_rank": 110,
+      "phi_over_2": 110
+    },
+    {
+      "N": 254,
+      "quotient_dimension": 63,
+      "primitive_rank": 63,
+      "consecutive_rank": 63,
+      "phi_over_2": 63
+    },
+    {
+      "N": 255,
+      "quotient_dimension": 64,
+      "primitive_rank": 64,
+      "consecutive_rank": 64,
+      "phi_over_2": 64
+    },
+    {
+      "N": 256,
+      "quotient_dimension": 64,
+      "primitive_rank": 64,
+      "consecutive_rank": 64,
+      "phi_over_2": 64
+    },
+    {
+      "N": 257,
+      "quotient_dimension": 128,
+      "primitive_rank": 128,
+      "consecutive_rank": 128,
+      "phi_over_2": 128
+    },
+    {
+      "N": 258,
+      "quotient_dimension": 42,
+      "primitive_rank": 42,
+      "consecutive_rank": 42,
+      "phi_over_2": 42
+    },
+    {
+      "N": 259,
+      "quotient_dimension": 108,
+      "primitive_rank": 108,
+      "consecutive_rank": 108,
+      "phi_over_2": 108
+    },
+    {
+      "N": 260,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 261,
+      "quotient_dimension": 84,
+      "primitive_rank": 84,
+      "consecutive_rank": 84,
+      "phi_over_2": 84
+    },
+    {
+      "N": 262,
+      "quotient_dimension": 65,
+      "primitive_rank": 65,
+      "consecutive_rank": 65,
+      "phi_over_2": 65
+    },
+    {
+      "N": 263,
+      "quotient_dimension": 131,
+      "primitive_rank": 131,
+      "consecutive_rank": 131,
+      "phi_over_2": 131
+    },
+    {
+      "N": 264,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 265,
+      "quotient_dimension": 104,
+      "primitive_rank": 104,
+      "consecutive_rank": 104,
+      "phi_over_2": 104
+    },
+    {
+      "N": 266,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 267,
+      "quotient_dimension": 88,
+      "primitive_rank": 88,
+      "consecutive_rank": 88,
+      "phi_over_2": 88
+    },
+    {
+      "N": 268,
+      "quotient_dimension": 66,
+      "primitive_rank": 66,
+      "consecutive_rank": 66,
+      "phi_over_2": 66
+    },
+    {
+      "N": 269,
+      "quotient_dimension": 134,
+      "primitive_rank": 134,
+      "consecutive_rank": 134,
+      "phi_over_2": 134
+    },
+    {
+      "N": 270,
+      "quotient_dimension": 36,
+      "primitive_rank": 36,
+      "consecutive_rank": 36,
+      "phi_over_2": 36
+    },
+    {
+      "N": 271,
+      "quotient_dimension": 135,
+      "primitive_rank": 135,
+      "consecutive_rank": 135,
+      "phi_over_2": 135
+    },
+    {
+      "N": 272,
+      "quotient_dimension": 64,
+      "primitive_rank": 64,
+      "consecutive_rank": 64,
+      "phi_over_2": 64
+    },
+    {
+      "N": 273,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 274,
+      "quotient_dimension": 68,
+      "primitive_rank": 68,
+      "consecutive_rank": 68,
+      "phi_over_2": 68
+    },
+    {
+      "N": 275,
+      "quotient_dimension": 100,
+      "primitive_rank": 100,
+      "consecutive_rank": 100,
+      "phi_over_2": 100
+    },
+    {
+      "N": 276,
+      "quotient_dimension": 44,
+      "primitive_rank": 44,
+      "consecutive_rank": 44,
+      "phi_over_2": 44
+    },
+    {
+      "N": 277,
+      "quotient_dimension": 138,
+      "primitive_rank": 138,
+      "consecutive_rank": 138,
+      "phi_over_2": 138
+    },
+    {
+      "N": 278,
+      "quotient_dimension": 69,
+      "primitive_rank": 69,
+      "consecutive_rank": 69,
+      "phi_over_2": 69
+    },
+    {
+      "N": 279,
+      "quotient_dimension": 90,
+      "primitive_rank": 90,
+      "consecutive_rank": 90,
+      "phi_over_2": 90
+    },
+    {
+      "N": 280,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 281,
+      "quotient_dimension": 140,
+      "primitive_rank": 140,
+      "consecutive_rank": 140,
+      "phi_over_2": 140
+    },
+    {
+      "N": 282,
+      "quotient_dimension": 46,
+      "primitive_rank": 46,
+      "consecutive_rank": 46,
+      "phi_over_2": 46
+    },
+    {
+      "N": 283,
+      "quotient_dimension": 141,
+      "primitive_rank": 141,
+      "consecutive_rank": 141,
+      "phi_over_2": 141
+    },
+    {
+      "N": 284,
+      "quotient_dimension": 70,
+      "primitive_rank": 70,
+      "consecutive_rank": 70,
+      "phi_over_2": 70
+    },
+    {
+      "N": 285,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 286,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 287,
+      "quotient_dimension": 120,
+      "primitive_rank": 120,
+      "consecutive_rank": 120,
+      "phi_over_2": 120
+    },
+    {
+      "N": 288,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 289,
+      "quotient_dimension": 136,
+      "primitive_rank": 136,
+      "consecutive_rank": 136,
+      "phi_over_2": 136
+    },
+    {
+      "N": 290,
+      "quotient_dimension": 56,
+      "primitive_rank": 56,
+      "consecutive_rank": 56,
+      "phi_over_2": 56
+    },
+    {
+      "N": 291,
+      "quotient_dimension": 96,
+      "primitive_rank": 96,
+      "consecutive_rank": 96,
+      "phi_over_2": 96
+    },
+    {
+      "N": 292,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 293,
+      "quotient_dimension": 146,
+      "primitive_rank": 146,
+      "consecutive_rank": 146,
+      "phi_over_2": 146
+    },
+    {
+      "N": 294,
+      "quotient_dimension": 42,
+      "primitive_rank": 42,
+      "consecutive_rank": 42,
+      "phi_over_2": 42
+    },
+    {
+      "N": 295,
+      "quotient_dimension": 116,
+      "primitive_rank": 116,
+      "consecutive_rank": 116,
+      "phi_over_2": 116
+    },
+    {
+      "N": 296,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 297,
+      "quotient_dimension": 90,
+      "primitive_rank": 90,
+      "consecutive_rank": 90,
+      "phi_over_2": 90
+    },
+    {
+      "N": 298,
+      "quotient_dimension": 74,
+      "primitive_rank": 74,
+      "consecutive_rank": 74,
+      "phi_over_2": 74
+    },
+    {
+      "N": 299,
+      "quotient_dimension": 132,
+      "primitive_rank": 132,
+      "consecutive_rank": 132,
+      "phi_over_2": 132
+    },
+    {
+      "N": 300,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 301,
+      "quotient_dimension": 126,
+      "primitive_rank": 126,
+      "consecutive_rank": 126,
+      "phi_over_2": 126
+    },
+    {
+      "N": 302,
+      "quotient_dimension": 75,
+      "primitive_rank": 75,
+      "consecutive_rank": 75,
+      "phi_over_2": 75
+    },
+    {
+      "N": 303,
+      "quotient_dimension": 100,
+      "primitive_rank": 100,
+      "consecutive_rank": 100,
+      "phi_over_2": 100
+    },
+    {
+      "N": 304,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 305,
+      "quotient_dimension": 120,
+      "primitive_rank": 120,
+      "consecutive_rank": 120,
+      "phi_over_2": 120
+    },
+    {
+      "N": 306,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 307,
+      "quotient_dimension": 153,
+      "primitive_rank": 153,
+      "consecutive_rank": 153,
+      "phi_over_2": 153
+    },
+    {
+      "N": 308,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 309,
+      "quotient_dimension": 102,
+      "primitive_rank": 102,
+      "consecutive_rank": 102,
+      "phi_over_2": 102
+    },
+    {
+      "N": 310,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 311,
+      "quotient_dimension": 155,
+      "primitive_rank": 155,
+      "consecutive_rank": 155,
+      "phi_over_2": 155
+    },
+    {
+      "N": 312,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 313,
+      "quotient_dimension": 156,
+      "primitive_rank": 156,
+      "consecutive_rank": 156,
+      "phi_over_2": 156
+    },
+    {
+      "N": 314,
+      "quotient_dimension": 78,
+      "primitive_rank": 78,
+      "consecutive_rank": 78,
+      "phi_over_2": 78
+    },
+    {
+      "N": 315,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 316,
+      "quotient_dimension": 78,
+      "primitive_rank": 78,
+      "consecutive_rank": 78,
+      "phi_over_2": 78
+    },
+    {
+      "N": 317,
+      "quotient_dimension": 158,
+      "primitive_rank": 158,
+      "consecutive_rank": 158,
+      "phi_over_2": 158
+    },
+    {
+      "N": 318,
+      "quotient_dimension": 52,
+      "primitive_rank": 52,
+      "consecutive_rank": 52,
+      "phi_over_2": 52
+    },
+    {
+      "N": 319,
+      "quotient_dimension": 140,
+      "primitive_rank": 140,
+      "consecutive_rank": 140,
+      "phi_over_2": 140
+    },
+    {
+      "N": 320,
+      "quotient_dimension": 64,
+      "primitive_rank": 64,
+      "consecutive_rank": 64,
+      "phi_over_2": 64
+    },
+    {
+      "N": 321,
+      "quotient_dimension": 106,
+      "primitive_rank": 106,
+      "consecutive_rank": 106,
+      "phi_over_2": 106
+    },
+    {
+      "N": 322,
+      "quotient_dimension": 66,
+      "primitive_rank": 66,
+      "consecutive_rank": 66,
+      "phi_over_2": 66
+    },
+    {
+      "N": 323,
+      "quotient_dimension": 144,
+      "primitive_rank": 144,
+      "consecutive_rank": 144,
+      "phi_over_2": 144
+    },
+    {
+      "N": 324,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 325,
+      "quotient_dimension": 120,
+      "primitive_rank": 120,
+      "consecutive_rank": 120,
+      "phi_over_2": 120
+    },
+    {
+      "N": 326,
+      "quotient_dimension": 81,
+      "primitive_rank": 81,
+      "consecutive_rank": 81,
+      "phi_over_2": 81
+    },
+    {
+      "N": 327,
+      "quotient_dimension": 108,
+      "primitive_rank": 108,
+      "consecutive_rank": 108,
+      "phi_over_2": 108
+    },
+    {
+      "N": 328,
+      "quotient_dimension": 80,
+      "primitive_rank": 80,
+      "consecutive_rank": 80,
+      "phi_over_2": 80
+    },
+    {
+      "N": 329,
+      "quotient_dimension": 138,
+      "primitive_rank": 138,
+      "consecutive_rank": 138,
+      "phi_over_2": 138
+    },
+    {
+      "N": 330,
+      "quotient_dimension": 40,
+      "primitive_rank": 40,
+      "consecutive_rank": 40,
+      "phi_over_2": 40
+    },
+    {
+      "N": 331,
+      "quotient_dimension": 165,
+      "primitive_rank": 165,
+      "consecutive_rank": 165,
+      "phi_over_2": 165
+    },
+    {
+      "N": 332,
+      "quotient_dimension": 82,
+      "primitive_rank": 82,
+      "consecutive_rank": 82,
+      "phi_over_2": 82
+    },
+    {
+      "N": 333,
+      "quotient_dimension": 108,
+      "primitive_rank": 108,
+      "consecutive_rank": 108,
+      "phi_over_2": 108
+    },
+    {
+      "N": 334,
+      "quotient_dimension": 83,
+      "primitive_rank": 83,
+      "consecutive_rank": 83,
+      "phi_over_2": 83
+    },
+    {
+      "N": 335,
+      "quotient_dimension": 132,
+      "primitive_rank": 132,
+      "consecutive_rank": 132,
+      "phi_over_2": 132
+    },
+    {
+      "N": 336,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 337,
+      "quotient_dimension": 168,
+      "primitive_rank": 168,
+      "consecutive_rank": 168,
+      "phi_over_2": 168
+    },
+    {
+      "N": 338,
+      "quotient_dimension": 78,
+      "primitive_rank": 78,
+      "consecutive_rank": 78,
+      "phi_over_2": 78
+    },
+    {
+      "N": 339,
+      "quotient_dimension": 112,
+      "primitive_rank": 112,
+      "consecutive_rank": 112,
+      "phi_over_2": 112
+    },
+    {
+      "N": 340,
+      "quotient_dimension": 64,
+      "primitive_rank": 64,
+      "consecutive_rank": 64,
+      "phi_over_2": 64
+    },
+    {
+      "N": 341,
+      "quotient_dimension": 150,
+      "primitive_rank": 150,
+      "consecutive_rank": 150,
+      "phi_over_2": 150
+    },
+    {
+      "N": 342,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 343,
+      "quotient_dimension": 147,
+      "primitive_rank": 147,
+      "consecutive_rank": 147,
+      "phi_over_2": 147
+    },
+    {
+      "N": 344,
+      "quotient_dimension": 84,
+      "primitive_rank": 84,
+      "consecutive_rank": 84,
+      "phi_over_2": 84
+    },
+    {
+      "N": 345,
+      "quotient_dimension": 88,
+      "primitive_rank": 88,
+      "consecutive_rank": 88,
+      "phi_over_2": 88
+    },
+    {
+      "N": 346,
+      "quotient_dimension": 86,
+      "primitive_rank": 86,
+      "consecutive_rank": 86,
+      "phi_over_2": 86
+    },
+    {
+      "N": 347,
+      "quotient_dimension": 173,
+      "primitive_rank": 173,
+      "consecutive_rank": 173,
+      "phi_over_2": 173
+    },
+    {
+      "N": 348,
+      "quotient_dimension": 56,
+      "primitive_rank": 56,
+      "consecutive_rank": 56,
+      "phi_over_2": 56
+    },
+    {
+      "N": 349,
+      "quotient_dimension": 174,
+      "primitive_rank": 174,
+      "consecutive_rank": 174,
+      "phi_over_2": 174
+    },
+    {
+      "N": 350,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 351,
+      "quotient_dimension": 108,
+      "primitive_rank": 108,
+      "consecutive_rank": 108,
+      "phi_over_2": 108
+    },
+    {
+      "N": 352,
+      "quotient_dimension": 80,
+      "primitive_rank": 80,
+      "consecutive_rank": 80,
+      "phi_over_2": 80
+    },
+    {
+      "N": 353,
+      "quotient_dimension": 176,
+      "primitive_rank": 176,
+      "consecutive_rank": 176,
+      "phi_over_2": 176
+    },
+    {
+      "N": 354,
+      "quotient_dimension": 58,
+      "primitive_rank": 58,
+      "consecutive_rank": 58,
+      "phi_over_2": 58
+    },
+    {
+      "N": 355,
+      "quotient_dimension": 140,
+      "primitive_rank": 140,
+      "consecutive_rank": 140,
+      "phi_over_2": 140
+    },
+    {
+      "N": 356,
+      "quotient_dimension": 88,
+      "primitive_rank": 88,
+      "consecutive_rank": 88,
+      "phi_over_2": 88
+    },
+    {
+      "N": 357,
+      "quotient_dimension": 96,
+      "primitive_rank": 96,
+      "consecutive_rank": 96,
+      "phi_over_2": 96
+    },
+    {
+      "N": 358,
+      "quotient_dimension": 89,
+      "primitive_rank": 89,
+      "consecutive_rank": 89,
+      "phi_over_2": 89
+    },
+    {
+      "N": 359,
+      "quotient_dimension": 179,
+      "primitive_rank": 179,
+      "consecutive_rank": 179,
+      "phi_over_2": 179
+    },
+    {
+      "N": 360,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 361,
+      "quotient_dimension": 171,
+      "primitive_rank": 171,
+      "consecutive_rank": 171,
+      "phi_over_2": 171
+    },
+    {
+      "N": 362,
+      "quotient_dimension": 90,
+      "primitive_rank": 90,
+      "consecutive_rank": 90,
+      "phi_over_2": 90
+    },
+    {
+      "N": 363,
+      "quotient_dimension": 110,
+      "primitive_rank": 110,
+      "consecutive_rank": 110,
+      "phi_over_2": 110
+    },
+    {
+      "N": 364,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 365,
+      "quotient_dimension": 144,
+      "primitive_rank": 144,
+      "consecutive_rank": 144,
+      "phi_over_2": 144
+    },
+    {
+      "N": 366,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 367,
+      "quotient_dimension": 183,
+      "primitive_rank": 183,
+      "consecutive_rank": 183,
+      "phi_over_2": 183
+    },
+    {
+      "N": 368,
+      "quotient_dimension": 88,
+      "primitive_rank": 88,
+      "consecutive_rank": 88,
+      "phi_over_2": 88
+    },
+    {
+      "N": 369,
+      "quotient_dimension": 120,
+      "primitive_rank": 120,
+      "consecutive_rank": 120,
+      "phi_over_2": 120
+    },
+    {
+      "N": 370,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 371,
+      "quotient_dimension": 156,
+      "primitive_rank": 156,
+      "consecutive_rank": 156,
+      "phi_over_2": 156
+    },
+    {
+      "N": 372,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 373,
+      "quotient_dimension": 186,
+      "primitive_rank": 186,
+      "consecutive_rank": 186,
+      "phi_over_2": 186
+    },
+    {
+      "N": 374,
+      "quotient_dimension": 80,
+      "primitive_rank": 80,
+      "consecutive_rank": 80,
+      "phi_over_2": 80
+    },
+    {
+      "N": 375,
+      "quotient_dimension": 100,
+      "primitive_rank": 100,
+      "consecutive_rank": 100,
+      "phi_over_2": 100
+    },
+    {
+      "N": 376,
+      "quotient_dimension": 92,
+      "primitive_rank": 92,
+      "consecutive_rank": 92,
+      "phi_over_2": 92
+    },
+    {
+      "N": 377,
+      "quotient_dimension": 168,
+      "primitive_rank": 168,
+      "consecutive_rank": 168,
+      "phi_over_2": 168
+    },
+    {
+      "N": 378,
+      "quotient_dimension": 54,
+      "primitive_rank": 54,
+      "consecutive_rank": 54,
+      "phi_over_2": 54
+    },
+    {
+      "N": 379,
+      "quotient_dimension": 189,
+      "primitive_rank": 189,
+      "consecutive_rank": 189,
+      "phi_over_2": 189
+    },
+    {
+      "N": 380,
+      "quotient_dimension": 72,
+      "primitive_rank": 72,
+      "consecutive_rank": 72,
+      "phi_over_2": 72
+    },
+    {
+      "N": 381,
+      "quotient_dimension": 126,
+      "primitive_rank": 126,
+      "consecutive_rank": 126,
+      "phi_over_2": 126
+    },
+    {
+      "N": 382,
+      "quotient_dimension": 95,
+      "primitive_rank": 95,
+      "consecutive_rank": 95,
+      "phi_over_2": 95
+    },
+    {
+      "N": 383,
+      "quotient_dimension": 191,
+      "primitive_rank": 191,
+      "consecutive_rank": 191,
+      "phi_over_2": 191
+    },
+    {
+      "N": 384,
+      "quotient_dimension": 64,
+      "primitive_rank": 64,
+      "consecutive_rank": 64,
+      "phi_over_2": 64
+    },
+    {
+      "N": 385,
+      "quotient_dimension": 120,
+      "primitive_rank": 120,
+      "consecutive_rank": 120,
+      "phi_over_2": 120
+    },
+    {
+      "N": 386,
+      "quotient_dimension": 96,
+      "primitive_rank": 96,
+      "consecutive_rank": 96,
+      "phi_over_2": 96
+    },
+    {
+      "N": 387,
+      "quotient_dimension": 126,
+      "primitive_rank": 126,
+      "consecutive_rank": 126,
+      "phi_over_2": 126
+    },
+    {
+      "N": 388,
+      "quotient_dimension": 96,
+      "primitive_rank": 96,
+      "consecutive_rank": 96,
+      "phi_over_2": 96
+    },
+    {
+      "N": 389,
+      "quotient_dimension": 194,
+      "primitive_rank": 194,
+      "consecutive_rank": 194,
+      "phi_over_2": 194
+    },
+    {
+      "N": 390,
+      "quotient_dimension": 48,
+      "primitive_rank": 48,
+      "consecutive_rank": 48,
+      "phi_over_2": 48
+    },
+    {
+      "N": 391,
+      "quotient_dimension": 176,
+      "primitive_rank": 176,
+      "consecutive_rank": 176,
+      "phi_over_2": 176
+    },
+    {
+      "N": 392,
+      "quotient_dimension": 84,
+      "primitive_rank": 84,
+      "consecutive_rank": 84,
+      "phi_over_2": 84
+    },
+    {
+      "N": 393,
+      "quotient_dimension": 130,
+      "primitive_rank": 130,
+      "consecutive_rank": 130,
+      "phi_over_2": 130
+    },
+    {
+      "N": 394,
+      "quotient_dimension": 98,
+      "primitive_rank": 98,
+      "consecutive_rank": 98,
+      "phi_over_2": 98
+    },
+    {
+      "N": 395,
+      "quotient_dimension": 156,
+      "primitive_rank": 156,
+      "consecutive_rank": 156,
+      "phi_over_2": 156
+    },
+    {
+      "N": 396,
+      "quotient_dimension": 60,
+      "primitive_rank": 60,
+      "consecutive_rank": 60,
+      "phi_over_2": 60
+    },
+    {
+      "N": 397,
+      "quotient_dimension": 198,
+      "primitive_rank": 198,
+      "consecutive_rank": 198,
+      "phi_over_2": 198
+    },
+    {
+      "N": 398,
+      "quotient_dimension": 99,
+      "primitive_rank": 99,
+      "consecutive_rank": 99,
+      "phi_over_2": 99
+    },
+    {
+      "N": 399,
+      "quotient_dimension": 108,
+      "primitive_rank": 108,
+      "consecutive_rank": 108,
+      "phi_over_2": 108
+    },
+    {
+      "N": 400,
+      "quotient_dimension": 80,
+      "primitive_rank": 80,
+      "consecutive_rank": 80,
+      "phi_over_2": 80
+    }
+  ]
+}
