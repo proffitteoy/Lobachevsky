@@ -1,0 +1,3 @@
+d,m,integer_kernel_rank,projection_rank_found,best_log_bound_over_d,second_log_bound_over_d,best_log_abs_form_over_d,seconds
+4,6,5,2,2.715051878336458,3.190890572592983,1.9349119087321573,0.086
+4,8,3,2,8.477369073275103,9.376348122319008,7.25626962750745,0.069

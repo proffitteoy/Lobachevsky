@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "scripts_completed": [
+    "attack_a.py",
+    "unit_bridge.py",
+    "shared_parameter.py",
+    "norm_anchored.py",
+    "pole_recurrence.py",
+    "direct_type_i.py",
+    "validate_results.py"
+  ],
+  "all_subprocesses_passed": true,
+  "seconds": 19.903,
+  "ratio_irrationality_proved": false
+}

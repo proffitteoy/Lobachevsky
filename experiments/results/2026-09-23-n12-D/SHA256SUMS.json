@@ -1,0 +1,11 @@
+{
+  "N12_BLOCKER_D_2026-09-23.md": "2bef87e56b7c10a36f8880e77a69a8b64e143d410089a0519767d02ee25e3e90",
+  "README.md": "10c004b41632ca2a6993e90e17252d7624cb3c25178bf1951ed7ee543f01124b",
+  "requirements.txt": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f",
+  "results/connection_checks.json": "907e7e6fd8804899850fb94f3ac11f102673c3f8bebc47332a40d34d5e195aa7",
+  "results/geometry_denominators.json": "5b9cf746f236ac5e63a597cbd005463624c0f19a3b1201083c2be785a9f31b33",
+  "results/monodromy_checks.json": "aab1ed938104c6c32f4030d00164f8c8fe815066481f331a3066fbfdfbb26493",
+  "scripts/check_connection.py": "02476ec5fffc246fc9400bbe9024e785d558698135575f52568986b6bd9382ce",
+  "scripts/check_geometry_and_denominators.py": "6cded32c4ca3c18bad7ab2b997b035e8e974cf92400f586157e43273e0f36b11",
+  "scripts/check_monodromy.py": "034df8803e233925fce2e35cde986dc9c3b2b39c5934a2653ec4e382d5bb2ffc"
+}

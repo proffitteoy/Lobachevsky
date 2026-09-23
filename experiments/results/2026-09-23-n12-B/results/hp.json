@@ -1,0 +1,19 @@
+{
+  "baseline_commit": "083866755dcbbbb4349e9176fa38ba22f3182edc",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "mode": "hp",
+  "arithmetic": "Exact integer/rational/modular assertions; logs display-only",
+  "scope": "Finite regression tests; universal proofs are in the accompanying report",
+  "hp": {
+    "n_max": 120,
+    "content_checks": 120,
+    "termwise_integrality_checks": 2635380,
+    "independent_polynomial_n_max": 40,
+    "coefficient_checks": 7380,
+    "known_vanishing_checks": 2460,
+    "failures": [],
+    "elapsed_seconds": 13.659672260284424
+  },
+  "elapsed_seconds": 13.662144660949707
+}

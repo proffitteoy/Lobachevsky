@@ -1,0 +1,11 @@
+{
+  "exact_json_identical": {
+    "projective_exact.json": true,
+    "unit_bridge_exact.json": true,
+    "pole_recurrence_exact.json": true,
+    "shared_parameter_exact.json": true,
+    "norm_anchored_exact.json": true,
+    "direct_type_i_exact.json": true
+  },
+  "all_identical": true
+}

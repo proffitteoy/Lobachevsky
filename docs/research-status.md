@@ -1,6 +1,6 @@
 # 首轮研究进展综述
 
-**2026-09-23 N=12 新成果接收：** [接收记录](research-intake-n12-2026-09-23.md)按原报告 §10 的 A–D 分别整理四个未完成突破点：[最终整数线性形式与范数成本](N12_BREAKTHROUGH_A_INTEGER_FORM.md)、[全阶分母约消](N12_BREAKTHROUGH_B_DENOMINATOR_CANCELLATION.md)、[全阶非零性](N12_BREAKTHROUGH_C_NONVANISHING.md)、[全局连接矩阵与 holonomy](N12_BREAKTHROUGH_D_HOLONOMY.md)。已有三阶结构、显式同时逼近和有限证书，但四个完成条件均未闭合，$N=12$ 尚未解决。下文较早的“未复现”与原始预算描述为接收前快照。
+**2026-09-23 四线返回更新：** [汇总与下一阶段阻塞点](N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)登记 A–D 新结果：A 有本原范数和整数投影工具，但清分母后衰减未得；B 给出分子整性及大素数最低约消的全阶推导；C 在原 HP 族的 3 幂射线上证明可用的无限非零性；D 给出全局连接和函数域独立性，容量正差仍失败。四份均为提交者推导，已核对包内哈希，尚未独立审完证明。$N=12$ 未解决；以下早期记录保留为历史快照。
 
 **2026-09-23 主线更新：** 当前唯一主攻 $N=12$，等价目标为 $G/(\sqrt3K)\notin\mathbb Q$，又等价于 Sun–Zhou 特殊级数 $S_1/S_2\notin\mathbb Q$，其中 $K=L(2,\chi_{-3})$，且 [约化文档](N12_REDUCTION.md) 已证明 $S_2<0$。Sun–Zhou Theorem 1.2(b) 的两条恒等式已据 v3 PDF 第 3–4 页核对；比值无理性、低分母同时逼近及 arithmetic holonomy 适用性仍待证。[行动文档](research-main-direction-action.md) 现以分母算术和整数线性形式为优先研究任务。原方案中的数值预算未经本仓库复现，不能作为失败定理。下文保留历次研究综述。
 

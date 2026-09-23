@@ -1,6 +1,6 @@
 # 后续数值实验
 
-2026-09-23 N=12 新复现包：[脚本、清单与结果](results/2026-09-23-n12/README.md)，[接收记录](../docs/research-intake-n12-2026-09-23.md)。本机已校验包内文件哈希并做聚焦精确复核；完整 300 项／50 阶运行仍为提交者自述。报告 §10 的四个未完成突破点及其证据边界见接收记录。
+2026-09-23 A–D 四线成果包已分别落盘：[A](results/2026-09-23-n12-A/README.md)、[B](results/2026-09-23-n12-B/README.md)、[C](results/2026-09-23-n12-C/README.md)、[D](results/2026-09-23-n12-D/README.md)。独立正文与包内正文一致，清单哈希已核对；数学结论和下一阶段阻塞点见[四线汇总](../docs/N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)。本次未重跑完整实验。
 
 2026-09-23 新增三组原始复现材料：[证明推进](results/2026-09-23-progress/README.md)、[跨领域笔记](results/2026-09-23-crossfield/README.md)、[续推](results/2026-09-23-continuation/README.md)。提交者的运行报告与本地独立复核须区分。
 

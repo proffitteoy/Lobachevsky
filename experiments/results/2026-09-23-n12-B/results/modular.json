@@ -1,0 +1,15 @@
+{
+  "baseline_commit": "083866755dcbbbb4349e9176fa38ba22f3182edc",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "mode": "modular",
+  "arithmetic": "Exact integer/rational/modular assertions; logs display-only",
+  "scope": "Finite regression tests; universal proofs are in the accompanying report",
+  "modular": {
+    "prime_max": 10000,
+    "parameter_prime_checks": 2454,
+    "failures": [],
+    "elapsed_seconds": 4.587784767150879
+  },
+  "elapsed_seconds": 4.589389801025391
+}

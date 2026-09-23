@@ -1,0 +1,45 @@
+{
+  "baseline_commit": "083866755dcbbbb4349e9176fa38ba22f3182edc",
+  "date": "2026-09-23",
+  "proved_with_derivations": [
+    {
+      "statement": "content(mathcal_Q_n)=C_n for all n>=1",
+      "proof_section": "2"
+    },
+    {
+      "statement": "L_(3n)^3 q_(n,j)/(k^3 C_k) is integral for all 1<=k<=j<=3n",
+      "proof_section": "2"
+    },
+    {
+      "statement": "L_(3n)^3 P_(ell,n) in Z[x], ell=0,1,2, for all n>=1",
+      "proof_section": "2"
+    },
+    {
+      "statement": "Z_(i,p)=0 for i=1,2 and every prime p>3",
+      "proof_section": "3-6"
+    },
+    {
+      "statement": "For p>max(3,sqrt(3n)), p<=n, 3(n mod p)<2p: v_p(D_(i,n))<=2",
+      "proof_section": "7"
+    },
+    {
+      "statement": "limsup log(D_(i,n))/n <= 5-pi/(2sqrt(3))+(3/2)log(3), i=1,2",
+      "proof_section": "8"
+    }
+  ],
+  "still_open_in_this_report": [
+    "Closed structural classification of all additional cancellations",
+    "Exact asymptotic or existence of the limit log(D_(i,n))/n",
+    "Final nonzero integer linear form tending to zero / Milnor N=12"
+  ],
+  "finite_extra_example": {
+    "i": 1,
+    "n": 374,
+    "p": 67,
+    "v_p_Delta": 3,
+    "v_p_D": 1
+  },
+  "independent_peer_review_completed": false,
+  "priority_search_exhaustive": false,
+  "remote_repository_modified": false
+}

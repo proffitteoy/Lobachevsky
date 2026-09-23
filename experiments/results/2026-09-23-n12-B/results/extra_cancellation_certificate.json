@@ -1,0 +1,16 @@
+{
+  "i": 1,
+  "n": 374,
+  "p": 67,
+  "modulus": 300763,
+  "p_cubed_T_residue_coordinates": [
+    143648,
+    202005
+  ],
+  "divided_by_p_squared_coordinates": [
+    32,
+    45
+  ],
+  "valuation_D": 1,
+  "valuation_Delta": 3
+}

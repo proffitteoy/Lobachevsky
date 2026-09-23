@@ -1,6 +1,6 @@
 # 下一步研究计划
 
-**新成果后的下一步：** 以[四个未完成突破点](research-intake-n12-2026-09-23.md)为准：优先攻克 [A 整数线性形式及范数成本](N12_BREAKTHROUGH_A_INTEGER_FORM.md) 与 [C 全阶非零性](N12_BREAKTHROUGH_C_NONVANISHING.md)，独立研究 [B 全阶分母约消](N12_BREAKTHROUGH_B_DENOMINATOR_CANCELLATION.md)；[D 连接矩阵与 holonomy](N12_BREAKTHROUGH_D_HOLONOMY.md)仍为有条件后备。详见[行动文档](research-main-direction-action.md)。下文为此前计划快照。
+**四线返回后的计划：** 以[新汇总](N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)为准。首要攻克 A：在 C 允许的同一 3 幂射线上控制旧 HP 的本原范数预算，或构造先带整数约束的新逼近族，使清分母后仍趋零；新族须重证非零。B 转入额外约消与精确分母渐近，且要量化它对 A 总范数的实际帮助。D 的连接及独立性不再是缺口，后备任务是满足同一 holonomy 判据的正容量差和维数矛盾。下文旧计划仅作历史记录。
 
 **当前计划已改为 $N=12$ 单一主线。** 先使用 [严格约化](N12_REDUCTION.md) 固定 $S_1,S_2,F$ 和正确的微分方程，再完成逐素数分母分析与用户初步试算复现，随后搜索带整数性、非零性、衰减证明的同时逼近；具体交付见 [行动文档](research-main-direction-action.md)。以下首轮计划仅作历史记录，不再代表当前优先级。
 

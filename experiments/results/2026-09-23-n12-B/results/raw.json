@@ -1,0 +1,160 @@
+{
+  "baseline_commit": "083866755dcbbbb4349e9176fa38ba22f3182edc",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "mode": "raw",
+  "arithmetic": "Exact integer/rational/modular assertions; logs display-only",
+  "scope": "Finite regression tests; universal proofs are in the accompanying report",
+  "raw": {
+    "n_max": 1000,
+    "exact_partial_sums": 2000,
+    "large_prime_bound_checks": 441386,
+    "minimum_cancellation_checks": 122434,
+    "block_formula_n_max": 400,
+    "block_formula_checks": 79268,
+    "all_prime_local_formula_n_max": 60,
+    "exact_local_formula_checks": 2786,
+    "extra_cancellations_in_this_finite_range": [
+      {
+        "i": 1,
+        "n": 8,
+        "p": 19,
+        "actual": 0,
+        "basic_upper": 1
+      },
+      {
+        "i": 1,
+        "n": 374,
+        "p": 67,
+        "actual": 1,
+        "basic_upper": 2
+      },
+      {
+        "i": 2,
+        "n": 14,
+        "p": 7,
+        "actual": 1,
+        "basic_upper": 2
+      },
+      {
+        "i": 2,
+        "n": 15,
+        "p": 7,
+        "actual": 1,
+        "basic_upper": 2
+      },
+      {
+        "i": 2,
+        "n": 16,
+        "p": 7,
+        "actual": 1,
+        "basic_upper": 2
+      }
+    ],
+    "samples_display_only": [
+      {
+        "i": 1,
+        "n": 8,
+        "log_D_over_n_display_only": 3.175373527035297
+      },
+      {
+        "i": 1,
+        "n": 14,
+        "log_D_over_n_display_only": 4.256744109724812
+      },
+      {
+        "i": 1,
+        "n": 15,
+        "log_D_over_n_display_only": 4.340898371292886
+      },
+      {
+        "i": 1,
+        "n": 16,
+        "log_D_over_n_display_only": 4.7208190369698535
+      },
+      {
+        "i": 1,
+        "n": 50,
+        "log_D_over_n_display_only": 5.131849689472748
+      },
+      {
+        "i": 1,
+        "n": 100,
+        "log_D_over_n_display_only": 5.540769167326996
+      },
+      {
+        "i": 1,
+        "n": 200,
+        "log_D_over_n_display_only": 5.566912433446891
+      },
+      {
+        "i": 1,
+        "n": 300,
+        "log_D_over_n_display_only": 5.633702555113097
+      },
+      {
+        "i": 1,
+        "n": 500,
+        "log_D_over_n_display_only": 5.6598343468747165
+      },
+      {
+        "i": 1,
+        "n": 1000,
+        "log_D_over_n_display_only": 5.705132016050684
+      },
+      {
+        "i": 2,
+        "n": 8,
+        "log_D_over_n_display_only": 3.6300717970010954
+      },
+      {
+        "i": 2,
+        "n": 14,
+        "log_D_over_n_display_only": 4.167261040546571
+      },
+      {
+        "i": 2,
+        "n": 15,
+        "log_D_over_n_display_only": 4.257380840059862
+      },
+      {
+        "i": 2,
+        "n": 16,
+        "log_D_over_n_display_only": 4.6425213514388926
+      },
+      {
+        "i": 2,
+        "n": 50,
+        "log_D_over_n_display_only": 5.145712633083947
+      },
+      {
+        "i": 2,
+        "n": 100,
+        "log_D_over_n_display_only": 5.528241537642042
+      },
+      {
+        "i": 2,
+        "n": 200,
+        "log_D_over_n_display_only": 5.570378169349692
+      },
+      {
+        "i": 2,
+        "n": 300,
+        "log_D_over_n_display_only": 5.6360130457149635
+      },
+      {
+        "i": 2,
+        "n": 500,
+        "log_D_over_n_display_only": 5.661220641235836
+      },
+      {
+        "i": 2,
+        "n": 1000,
+        "log_D_over_n_display_only": 5.705825163231243
+      }
+    ],
+    "failures": [],
+    "elapsed_seconds": 5.437968969345093
+  },
+  "elapsed_seconds": 5.439733028411865
+}

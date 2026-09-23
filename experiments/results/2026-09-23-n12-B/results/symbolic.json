@@ -1,0 +1,19 @@
+{
+  "baseline_commit": "083866755dcbbbb4349e9176fa38ba22f3182edc",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "mode": "symbolic",
+  "arithmetic": "Exact integer/rational/modular assertions; logs display-only",
+  "scope": "Finite regression tests; universal proofs are in the accompanying report",
+  "symbolic": {
+    "sympy_version": "1.14.0",
+    "differential_certificate": "exact zero",
+    "isogeny_and_parameter_identities": "exact zero",
+    "finite_Clausen_degrees": "0..24",
+    "Hasse_Legendre_prime_checks": 23,
+    "quadratic_coefficient_prime_checks": 23,
+    "failures": [],
+    "elapsed_seconds": 2.2483859062194824
+  },
+  "elapsed_seconds": 2.249952793121338
+}
