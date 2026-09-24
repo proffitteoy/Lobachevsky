@@ -1,0 +1,13 @@
+{
+  "repository_commit": "9a95fea7ecbd854b19ec5f6fa97b6d69e9b812da",
+  "repository_blob": "6d51ff0fdc9a3560e5504a7fc6912025943496be",
+  "G8_exact_match": true,
+  "previous_basis_matches": [
+    12,
+    16,
+    20,
+    24,
+    32,
+    40
+  ]
+}

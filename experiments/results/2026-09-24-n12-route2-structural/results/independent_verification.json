@@ -1,0 +1,10 @@
+{
+  "independent_Taylor_coefficients": 80,
+  "direct_metric_checks": 7,
+  "Gauss_basis_checks": 78,
+  "monotone_updates": 38,
+  "uniform_equivalence_checks": 39,
+  "uniform_tail_bound_all_d_ge_40": "<7/10000",
+  "N12_proved": false,
+  "standard_library_only": true
+}

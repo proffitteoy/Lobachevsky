@@ -1,0 +1,9 @@
+{
+  "status": "floating diagnostic only",
+  "polynomial_truncation": 100,
+  "FFT_points": 16384,
+  "a0_squared": 0.028720538769727258,
+  "a_tau_squared": 0.02861676421220954,
+  "eta": 0.027794302333267237,
+  "c_infinity": 90.52133860865703
+}

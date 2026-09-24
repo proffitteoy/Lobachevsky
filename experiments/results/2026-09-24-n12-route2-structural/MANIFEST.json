@@ -1,0 +1,130 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24.md",
+      "bytes": 23077,
+      "sha256": "3e6049950e16db57a605706e0bdb0fa926ff484ed7aa09b3eb5c8a5a31ca3a7f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1930,
+      "sha256": "1fbef1cba2f72baf8d4942d43e09fe88e0c84f68688c7902fe87ac471c8f2168"
+    },
+    {
+      "path": "THEOREM_STATUS.json",
+      "bytes": 1150,
+      "sha256": "ef23b207435a24d768ba893b015aed6df2c9119e423d023e148028245baafa47"
+    },
+    {
+      "path": "results/analysis_log.txt",
+      "bytes": 5265,
+      "sha256": "75a2e7c9d1a31bff84a206a6720e5fba1cf0afbbe255a48ad2f1ce77c0427664"
+    },
+    {
+      "path": "results/environment.json",
+      "bytes": 222,
+      "sha256": "c9d7cf4d1913785abbf1ac426a728fd5ed105f4ea7d99a70d7b90eca0b7e5020"
+    },
+    {
+      "path": "results/hardy_certificates.json",
+      "bytes": 196066,
+      "sha256": "fa79defeb1a973c219e4c42747c6bb7b01096663f243a048a49c8441eb7a0c1a"
+    },
+    {
+      "path": "results/independent_verification.json",
+      "bytes": 266,
+      "sha256": "6df7ecdd05a592253b7a5e3b5d030b074263775a5d14a270f10625e89b16bead"
+    },
+    {
+      "path": "results/outer_factor_diagnostic.json",
+      "bytes": 241,
+      "sha256": "b83abbae4402dce0b76ef332e47f8f98cc7f49c1acd4b78397e09dc51257649e"
+    },
+    {
+      "path": "results/rational_control_diagnostics.json",
+      "bytes": 10185,
+      "sha256": "67a4bdc0e3efb3968c3dd8bc01461e3c1bc48715d9b9a050f6caf4bd98968b21"
+    },
+    {
+      "path": "results/rational_control_exact.jsonl",
+      "bytes": 119677,
+      "sha256": "355e04e32f3510df21b955f54f485cc7f84f9b99cae75bcfd1db4a626693bc10"
+    },
+    {
+      "path": "results/rational_control_input.txt",
+      "bytes": 117,
+      "sha256": "ecdc853288cac79ef0b7328a857275e315b7a18dde42461ad030768186dc8373"
+    },
+    {
+      "path": "results/rational_control_verification.json",
+      "bytes": 485,
+      "sha256": "ae80219d56ef4c4793a7a1436078f15eb00eeb5fd59726996dd82779b8b76dc7"
+    },
+    {
+      "path": "results/recurrence_template_exclusion.json",
+      "bytes": 1862,
+      "sha256": "7aec3a1dbd10105fe12d59d770aa56baeed4a00a4bd121c29151e016c4eaecda"
+    },
+    {
+      "path": "results/repository_crosscheck.json",
+      "bytes": 242,
+      "sha256": "f34012cc17e62ced9a0225c2c314a4fbd7656982b44bb6391fce36967478ab72"
+    },
+    {
+      "path": "results/target_diagnostics.json",
+      "bytes": 28162,
+      "sha256": "1b110a849ecfd38b28c070de2f672d6beea6fc474ddb3e3fc67e9620a49f6542"
+    },
+    {
+      "path": "results/target_exact.jsonl",
+      "bytes": 1450125,
+      "sha256": "9344326d23c6d555981f436006eb4231f7e032567e0a430b42a70992d8c70ccb"
+    },
+    {
+      "path": "results/target_input.txt",
+      "bytes": 4811,
+      "sha256": "a52f21bd8a86ff2bf7d2326f9e5dc0a7433f7d0cea8d905e64f32c57bfe16d69"
+    },
+    {
+      "path": "results/target_verification.json",
+      "bytes": 603,
+      "sha256": "e711c770bf9d64bd02972f125de372c004435dd97b432052375e6fccbc6a25f7"
+    },
+    {
+      "path": "results/uniform_tail_certificate.json",
+      "bytes": 56235,
+      "sha256": "d8691c05db2cc5cc8589bcd49181bb2eb5648a1d4db14578448dd7df10ee12dc"
+    },
+    {
+      "path": "scripts/analyze_results.py",
+      "bytes": 5940,
+      "sha256": "0048afc02a9d70fc0cdb9845efcf001c7f389f000bde496d86ccc96976fabd49"
+    },
+    {
+      "path": "scripts/recurrence_obstruction.py",
+      "bytes": 2039,
+      "sha256": "7fbde7ed596102d8d5bc69246cf2fa1c8a9a533d4f4117bc906377ec8bac0c85"
+    },
+    {
+      "path": "scripts/run_exact.py",
+      "bytes": 2130,
+      "sha256": "e5cc65e6ab694b1b24088543b88d18033783a1466c3eab2885634981861f832d"
+    },
+    {
+      "path": "scripts/schur_metric.cpp",
+      "bytes": 5543,
+      "sha256": "86dd44f6dc5fbbe49140a08f799d91f0a813ada8f151bd86d85d9eb55e2f4300"
+    },
+    {
+      "path": "scripts/series_exact.py",
+      "bytes": 1233,
+      "sha256": "218018b2743766cf1c1c4100a77cf1a251f416fea1c6b145a2b2025b1156fa66"
+    },
+    {
+      "path": "scripts/verify_delivery.py",
+      "bytes": 5507,
+      "sha256": "79d73cbb838ef895c38a7ef4add3cbfe68122a11e79235aabd98f4b06bbb9cbe"
+    }
+  ]
+}

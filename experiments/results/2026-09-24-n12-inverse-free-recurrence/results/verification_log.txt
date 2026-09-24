@@ -1,0 +1,20 @@
+{
+  "independent_H_coefficients": 164,
+  "independent_forcing_coefficients": 164,
+  "state_transitions": 74,
+  "scalar_ODE_coefficient_checks": 164,
+  "metric_order_checks": 39,
+  "Gauss_basis_checks": 39,
+  "canonical_lifts": 78,
+  "Taylor_vanishing_coefficients": 1638,
+  "monotone_minimum_checks": 39,
+  "control_fixed_direction": [
+    2,
+    -1
+  ],
+  "control_exact_bounded_energy": "713083432/3",
+  "base_commit": "9a95fea7ecbd854b19ec5f6fa97b6d69e9b812da",
+  "N12_proved": false,
+  "construction_uses_target_values": false,
+  "standard_library_only": true
+}

@@ -1,0 +1,25 @@
+{
+  "base_commit": "9a95fea7ecbd854b19ec5f6fa97b6d69e9b812da",
+  "N12_proved": false,
+  "remote_modified": false,
+  "evidence_label": "full derivations supplied in report; finite checks executed; no independent peer review claimed",
+  "convolution_gram_identity_all_orders": true,
+  "uniform_positive_definiteness_explicit": true,
+  "exact_schur_update_all_orders": true,
+  "monotone_companion_uniformly_equivalent": true,
+  "normalized_rank_one_limit_proved_in_report": true,
+  "spectral_factor_formula_proved_in_report": true,
+  "fixed_dimension_closed_recurrence_proved": false,
+  "integer_minimum_unbounded_proved": false,
+  "two_direction_limit_zero_proved": false,
+  "uniform_fixed_tail_bound": {"all_d_at_least": 40, "common_hardy_bound": "7/10000"},
+  "exact_target_degrees": {"first": 2, "last": 40},
+  "target_lifts_checked": 78,
+  "target_Taylor_equations_checked": 1638,
+  "independent_standard_library_verifier_passed": true,
+  "low_order_recurrence_templates_excluded": {
+    "max_order": 4, "max_polynomial_degree": 4,
+    "windows": [[2,36],[8,36]],
+    "scope": "only relations holding throughout the indicated finite windows"
+  }
+}

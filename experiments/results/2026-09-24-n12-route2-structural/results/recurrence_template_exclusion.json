@@ -1,0 +1,54 @@
+[
+  {
+    "sequence": "innovation_variance",
+    "prime": 1000000007,
+    "start": 2,
+    "last_equation_index": 36,
+    "order_at_most": 4,
+    "polynomial_degree_at_most": 4,
+    "unknowns": 25,
+    "matrix_rows": 35,
+    "rank_mod_prime": 25,
+    "full_column_rank": true,
+    "meaning": "No nonzero rational-coefficient recurrence in this template can hold on the entire indicated finite window. No claim about larger orders/degrees or recurrences beginning later."
+  },
+  {
+    "sequence": "innovation_variance",
+    "prime": 1000000007,
+    "start": 8,
+    "last_equation_index": 36,
+    "order_at_most": 4,
+    "polynomial_degree_at_most": 4,
+    "unknowns": 25,
+    "matrix_rows": 29,
+    "rank_mod_prime": 25,
+    "full_column_rank": true,
+    "meaning": "No nonzero rational-coefficient recurrence in this template can hold on the entire indicated finite window. No claim about larger orders/degrees or recurrences beginning later."
+  },
+  {
+    "sequence": "G11",
+    "prime": 1000000007,
+    "start": 2,
+    "last_equation_index": 36,
+    "order_at_most": 4,
+    "polynomial_degree_at_most": 4,
+    "unknowns": 25,
+    "matrix_rows": 35,
+    "rank_mod_prime": 25,
+    "full_column_rank": true,
+    "meaning": "No nonzero rational-coefficient recurrence in this template can hold on the entire indicated finite window. No claim about larger orders/degrees or recurrences beginning later."
+  },
+  {
+    "sequence": "G11",
+    "prime": 1000000007,
+    "start": 8,
+    "last_equation_index": 36,
+    "order_at_most": 4,
+    "polynomial_degree_at_most": 4,
+    "unknowns": 25,
+    "matrix_rows": 29,
+    "rank_mod_prime": 25,
+    "full_column_rank": true,
+    "meaning": "No nonzero rational-coefficient recurrence in this template can hold on the entire indicated finite window. No claim about larger orders/degrees or recurrences beginning later."
+  }
+]

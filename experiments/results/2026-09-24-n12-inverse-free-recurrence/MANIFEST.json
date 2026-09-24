@@ -1,0 +1,94 @@
+{
+  "files": [
+    {
+      "path": "N12_INVERSE_FREE_RECURRENCE_2026-09-24.md",
+      "size": 15754,
+      "sha256": "8e5d8108b443135790dcb2a4358adec165b1d8212263b2ed2f651761711ddcbc"
+    },
+    {
+      "path": "README.md",
+      "size": 835,
+      "sha256": "0784a515e5c6e35ea716d1ea0e98b2955d7f79fd119a16f5908c6d13e621a9f1"
+    },
+    {
+      "path": "THEOREM_STATUS.json",
+      "size": 1200,
+      "sha256": "33d956b86902e62446aaaeed9b37756e34ecf955e2f2141f3afbc11701c7300e"
+    },
+    {
+      "path": "input/prior_metrics.json",
+      "size": 782880,
+      "sha256": "c59c231bc52a88fda43a17a682278d3aca895d0757588a95fc9b97d4099699bd"
+    },
+    {
+      "path": "input/source_hashes.json",
+      "size": 342,
+      "sha256": "5d3f37d646f550aef023fb5ef91583f26173d7d782216521fee3458212312af9"
+    },
+    {
+      "path": "results/canonical_lifts.json",
+      "size": 920573,
+      "sha256": "47e99e123696a8c4fd097ec4d4df2e225f163226b67a96446da5b3a9a20af66d"
+    },
+    {
+      "path": "results/environment.json",
+      "size": 115,
+      "sha256": "48c3046ea337b095b3a34d42d6c7ff4760bc2cd2bccc20c61396da15b735cfd9"
+    },
+    {
+      "path": "results/forcing_gram.json",
+      "size": 43428,
+      "sha256": "20726db00fba51971af4c67288b5b4365fac4b08f52b15fb2ee89c2d935192f6"
+    },
+    {
+      "path": "results/generation_log.txt",
+      "size": 445,
+      "sha256": "9f71ca685824de4e5b9b96f11669b4a36917dc496290d217ace467be376752d1"
+    },
+    {
+      "path": "results/independent_verification.json",
+      "size": 565,
+      "sha256": "d5645458ffc29783168f7c75c7a1e08476ed2ff323506390c171e1caf4021822"
+    },
+    {
+      "path": "results/scalar_ode_f1.json",
+      "size": 4302,
+      "sha256": "a93a932258e7215547aa986053e19ed911617b9b2103c45d9ab7c8be15ca817e"
+    },
+    {
+      "path": "results/scalar_ode_f1_log.txt",
+      "size": 187,
+      "sha256": "38a3c1154f741b2f01d0cc1609d726c4ce2626f0d8944016422dec7713ba7adb"
+    },
+    {
+      "path": "results/scalar_ode_f2.json",
+      "size": 6288,
+      "sha256": "656f06106c67581916036a9c636cdae0be57e5ee6d60248d7fb145bf5c6438f2"
+    },
+    {
+      "path": "results/scalar_ode_f2_log.txt",
+      "size": 188,
+      "sha256": "dbac987be057efe4a613d37a32bc2e962b26dc902df797b2d718da9f98308894"
+    },
+    {
+      "path": "results/verification_log.txt",
+      "size": 566,
+      "sha256": "302c8781e0a1e4572efb698d9af6a365d283849f165618af20b1cc4c35b52fff"
+    },
+    {
+      "path": "scripts/derive_scalar_ode.py",
+      "size": 2566,
+      "sha256": "92cb7b8c602f86f568a9fd041b39aec169f4c3c8e6eafaa15b3fc5215d55ac3a"
+    },
+    {
+      "path": "scripts/forcing_system.py",
+      "size": 6503,
+      "sha256": "62eeda5159c145b61d5ae147886dddaab8a99f5a8d25bb159df46dd2a91d071a"
+    },
+    {
+      "path": "scripts/verify_continuation.py",
+      "size": 6347,
+      "sha256": "4ac982bafed97aad229335438995f94ed2c9745f73e9dd9575626490285d27e8"
+    }
+  ]
+}
