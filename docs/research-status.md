@@ -13,3 +13,5 @@
 2026-09-24 续稿[算术与正规性报告](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)给出 Smith／指标审计、辅助行列式有理下降、固定正余量的最终正规性，以及合并圆分余项的严格新上界；35 份有限模型已在独立副本复核。全阶证明仍属提交稿，尚未独立逐式审稿。状态与完成接口见[一般 N 当前页](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
 
 2026-09-24 后续两轮[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)和[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)修正了路线：旧固定余量逐点取模证书对 $N\ge7$ 有统一发散下界；新正核构造对全部分母给出有理接入、每阶辅助正规性及显式代数逼近。57 份有限模型及偶部分对照已复核；无限满秩整数矩阵族和最终判据量趋零仍未证明。最新口径见[一般 $N$ 状态页](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
+
+2026-09-24 又接收[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)：提交稿区分总 regulator 可逆、单实评价单射及模 $p$ 幂类满维；15 组有限素数检测在本机精确复核。假设实关系所产生的标准非幂单位序列尚无排除定理，因此没有证明新的非平凡分母或 $N=12$。外部模 $p$ regulator 定理的适用性本仓库尚未独立审读全文。

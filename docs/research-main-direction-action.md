@@ -16,3 +16,7 @@
 ## 一般 N 圆分路线的下一步
 
 按[当前状态](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)与[正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)，直接研究显式代数向量 $b_d$ 的整数非集中：在同一无限子列构造满秩 $Q_d$，并严格控制行误差、本原外幂高度和子式 gcd，使最终判据量趋零。需要可复核的无限量词，不能由每阶正规性、连续实斜率或 $d=255$ 的有限高度排除替代。[斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)已排除 $N\ge7$ 的旧固定余量逐点取模证书直接闭合；若重新采用旧族，应明确换用不在该禁阻范围内的证书。
+
+## 角色调节子路线的下一步
+
+以[原报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)中的固定 $q$、标准代表 $V_p(q)$ 为对象，寻找能把一个实嵌入的有界渐近与模 $p$ 非幂类联系起来的全嵌入高度或有限处定理。须明确控制数域次数随 $p$ 增长的影响，以及只在标准代表上成立的额外条件。模 $p$ 满维、总 regulator 非退化和关系核的 Galois 稳定性均不能作为免费的闭合步骤；最后一个性质在该空间中与猜想等价。

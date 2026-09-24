@@ -1,5 +1,7 @@
 # 后续数值实验
 
+2026-09-24 [角色调节子算术包](results/2026-09-24-regulator-arithmetic/README.md)：原 ZIP 的 11 项清单 SHA-256 匹配；独立副本运行验证器通过 15 组有限素数检测、42 行分裂素数数据、35 个奇表示对照与 5 组余切秩检查。85 位渐近数值仅作诊断。主猜想的实单射步骤仍未证明，见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
+
 2026-09-24 新增[误差斜率包](results/2026-09-24-cyclotomic-slope/README.md)与[一般分母正滤波包](results/2026-09-24-global-chebyshev/README.md)。原 ZIP 清单分别 39 项、73 项匹配；独立副本复核斜率包 19 个模型、15 份 Bernstein 证书、10 份二幂证书，以及正滤波包 57 个模型和 7 组偶部分对照。全阶证明见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)及两份原报告；有限复核不证明 Milnor B。
 
 2026-09-24 一般 N 圆分路线：[完整原稿与 20 份有限证书](results/2026-09-24-global-cyclotomic/README.md)。原 ZIP 的 33 项清单哈希全部匹配；独立暂存副本运行 verify_results.py 通过。结构证明、满维判据与无限阶缺口见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。

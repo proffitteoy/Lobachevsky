@@ -1,0 +1,12 @@
+{
+  "repository_sha": "8360441f1ffcb57246ed3be1d27e77eb0335d445",
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0",
+  "diagnostic_digits": 85,
+  "exact_detector_cases": 15,
+  "full_rank_cases": 15,
+  "odd_module_countermodels": 35,
+  "asymptotic_diagnostics": 28,
+  "does_not_prove_real_period_independence": true
+}

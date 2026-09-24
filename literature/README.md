@@ -64,3 +64,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-24 一般 N 报告的外部引文状态
 
 [一般 N 原报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)的 [S1] Fischler, arXiv:1202.2279v2, §4.3 Proposition 1，以及 [S2] David–Hirata-Kohno–Kawashima, arXiv:1912.03811v2, Theorem 2.1，属于提交者报告其已核对的来源；本轮整合没有取得或独立审读这两篇全文，故暂登记为待核查引文，不加入只记录本仓库已查来源的 manifest.json 和 references.bib。[S3] Lai–Li 与 [S4] Calegari–Dimitrov–Tang 已在上方目录，但本轮没有把报告所称的新阅读范围升级为本仓库独立核查。主报告关于一般 N 的核心结构命题给出了自身推导，引用这些论文不等于其完成定理已可直接套用。
+
+## 2026-09-24 角色调节子报告的外部定理
+
+[提交报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)引用 F. Calegari、S. Garoufalidis、D. Zagier, Bloch groups, algebraic K-theory, units, and Nahm’s conjecture, arXiv:1712.04887v3, Theorem 1.2 与公式 (7)–(8)，用于模 $p$ regulator 的单射性和根单位专门化。该阅读与适用范围是提交稿的陈述；本仓库本轮未独立取得并审读论文全文。因此暂列为待核查引文，不加入仅记录已核实来源的 manifest.json 与 references.bib。有限域检测器的本机复核也不替代对所引一般定理的审稿。

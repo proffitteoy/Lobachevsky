@@ -1,0 +1,13 @@
+{
+  "status": "ALL EXACT CHECKS PASSED",
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "finite_prime_cases": 15,
+  "splitting_prime_rows": 42,
+  "unit_coordinate_residues": 132,
+  "inverse_character_tests": 264,
+  "odd_countermodels": 35,
+  "cotangent_rank_checks": 5,
+  "not_tested": "A finite residue class test is not a test of vanishing of a real regulator.",
+  "diagnostics": "ASYMPTOTIC_DIAGNOSTICS.json contains 85-digit numerical evidence, not proof or interval certificates."
+}

@@ -18,6 +18,7 @@
 | 2026-09-24 圆分算术续稿 | [原报告](submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[ZIP](submissions/2026-09-24/cyclotomic_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-cyclotomic-arithmetic/README.md) | 固定正余量最终正规性、算术下降与合并余项；净判据量趋零仍未证。 |
 | 2026-09-24 误差斜率 | [原报告](submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/cyclotomic_slope_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-cyclotomic-slope/README.md) | 对 $N\ge7$ 的旧固定余量逐点取模证书给出禁阻；共同因子与二幂分母的连续斜率仍缺整数方向。 |
 | 2026-09-24 一般分母正滤波 | [原报告](submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/global_chebyshev_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-global-chebyshev/README.md) | 全 $N$ 有理接入、每阶正规、Chebyshev 正核与有限高度证书；无限满秩整数方向仍未证。 |
+| 2026-09-24 角色调节子算术 | [原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/regulator_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-regulator-arithmetic/README.md) | 显式奇循环单位、模幂检测和实渐近；指定实 regulator 非零仍未证。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -66,3 +67,7 @@
 | global_chebyshev_2026-09-24.zip | 718ef148f48986a317dc6abb2b5d4d10b9cfa412dd435b62423bc0b3a2c95ae2 |
 
 独立正文分别与 ZIP 内正文逐字节相同；两包清单受控文件分别 39 项、73 项匹配，有限验证只在独立副本运行。
+
+## 角色调节子提交完整性
+
+[原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)的 SHA-256 为 8bee1dbe50c51c25104d48783e29ea9b790af19d45f86cf2c39405f5b8a207bc；[原 ZIP](submissions/2026-09-24/regulator_arithmetic_2026-09-24.zip)的 SHA-256 为 f70d8d457f4053f42094cbe7cc5c24f9ee7da668b367ed8d703df81f898f26f9。独立正文与 ZIP 内正文一致；包内 11 项清单匹配，有限验证在独立副本运行。
