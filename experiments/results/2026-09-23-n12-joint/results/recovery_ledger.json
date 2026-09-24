@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "f96e160fb88f95b5d63d1aa8bbaf8fe86e15c968",
+  "recovered_prior_runs": [
+    {"d":8,"m":8,"log_bounds_over_d":[0.1695505737802923,0.350821245329482]},
+    {"d":12,"m":12,"log_bounds_over_d":[0.058446371760439465,0.07850814926043606]},
+    {"d":16,"m":16,"log_bounds_over_d":[-0.003714885120839846,0.030007503869734962],"candidate_pairs":[[-16,17],[-1,1]]},
+    {"d":16,"m":20,"log_bounds_over_d":[0.003989026145226546,0.035830359922897195]},
+    {"d":20,"m":20,"log_bounds_over_d":[-0.04853658989231216,-0.04431704652895383],"candidate_pairs":[[-65,69],[357,-379]]},
+    {"d":24,"m":24,"log_bounds_over_d":[-0.09275124194418594,-0.06788083731170728],"candidate_pairs":[[146,-155],[-211,224]]},
+    {"d":32,"m":32,"log_bounds_over_d":[-0.15072468981230439,-0.126984951827283],"candidate_pairs":[[3164,-3359],[-503,534]],"determinant":-1}
+  ],
+  "notes": [
+    "Rows d<=24 were also rerun during artifact recovery with the reconstructed exact-GMP script; those current JSON files are in results/weighted_typeI_gmp.",
+    "The original d=32 exact run completed using a previously built integer-kernel checkpoint. Rebuilding that checkpoint from scratch exceeded the current tool-call time limit, so the d=32 summary is restored from the exact prior run and independently checked at the target-coefficient level."
+  ]
+}

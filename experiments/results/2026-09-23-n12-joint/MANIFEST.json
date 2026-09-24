@@ -1,0 +1,117 @@
+{
+  "title": "N12 joint attack recovery package",
+  "date": "2026-09-23",
+  "baseline_commit": "f96e160fb88f95b5d63d1aa8bbaf8fe86e15c968",
+  "files": [
+    {
+      "path": "N12_JOINT_ATTACK_2026-09-23.md",
+      "size": 11517,
+      "sha256": "e4d4052cdbecd776a77dc85ac6a30a1601ec5acf52b3eb0d684ad3bd235db422"
+    },
+    {
+      "path": "README.md",
+      "size": 1022,
+      "sha256": "52ec113438970606cee53bdd6ecc0d6eff7872a068ee25631a0601c8bbccc917"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 28,
+      "sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f"
+    },
+    {
+      "path": "results/current_rerun_summary.csv",
+      "size": 662,
+      "sha256": "c9cc465c3e757fa4bbd7bce40ce9f8d1055eefc8dada4210922d30dbadf0994c"
+    },
+    {
+      "path": "results/d32_independent_checks.json",
+      "size": 1817,
+      "sha256": "30cb6af2f7a9b119f6a609935d93df15604956398fb4971a8b2acc1eaec33b23"
+    },
+    {
+      "path": "results/d32_independent_checks.log",
+      "size": 1818,
+      "sha256": "bcf6e89c3173f8da12c5e1138a8e887ce706e3d24c24431c62f063cf01686db7"
+    },
+    {
+      "path": "results/d32_m32_recovered_exact.json",
+      "size": 1277,
+      "sha256": "cc5fff347fd5f31a046b401a70b83569b9273158d44c7363cde1125ed8de72c0"
+    },
+    {
+      "path": "results/d40_attempts_recovered.txt",
+      "size": 381,
+      "sha256": "aade5aa800bfba490f0014b5fdd4adbee63444ee92e32a1eafeb2e8d4a94c6a3"
+    },
+    {
+      "path": "results/recovery_ledger.json",
+      "size": 1338,
+      "sha256": "7a97d302a61cf35f37f08422391b327c8899352d633c1793efcef0d67aa4d4e9"
+    },
+    {
+      "path": "results/weighted_typeI_gmp/d12_m12.json",
+      "size": 3254,
+      "sha256": "d214747db7e027a7b982beb30cadd89588e16ebcb18430cae199719e864f4590"
+    },
+    {
+      "path": "results/weighted_typeI_gmp/d16_m16.json",
+      "size": 4023,
+      "sha256": "6753f32c08c33403ed99469e6686e1cd231d0dbcafcf779f811b953120556cf6"
+    },
+    {
+      "path": "results/weighted_typeI_gmp/d16_m20.json",
+      "size": 4399,
+      "sha256": "e8cdaabc77ff934b54e91da7ece1789c0c58de403783676f359aee1781cb27b3"
+    },
+    {
+      "path": "results/weighted_typeI_gmp/d20_m20.json",
+      "size": 5156,
+      "sha256": "093f01c7d9bef2f00ca0c42d479c11f36013798fecbf4674c94e7308909eeb42"
+    },
+    {
+      "path": "results/weighted_typeI_gmp/d24_m24.json",
+      "size": 6099,
+      "sha256": "c80e559f321c705c964c34cb2377d84d9b0ba90ef210455c528605cf67effac5"
+    },
+    {
+      "path": "results/weighted_typeI_gmp/d8_m8.json",
+      "size": 2803,
+      "sha256": "72eb8d9d976b5cf882242444ff49c279170d9d7e7c007d0f447d5e5df2830485"
+    },
+    {
+      "path": "scripts/__pycache__/attack_a.cpython-313.pyc",
+      "size": 15095,
+      "sha256": "10955a3ca22cc199d8d5557eb8d8834f28203f8fe8c25557e5fe45faaf17c23e"
+    },
+    {
+      "path": "scripts/attack_a.py",
+      "size": 5566,
+      "sha256": "37bc2894db8ad214523a0681acca344a88ddb79d8978a290bcd4f823d4333941"
+    },
+    {
+      "path": "scripts/direct_type_i.py",
+      "size": 5619,
+      "sha256": "a46ca9fbe93b8129e25536a9cac370889a7d32c979edb28204e1c0c2bab78739"
+    },
+    {
+      "path": "scripts/exact_lll.cpp",
+      "size": 2105,
+      "sha256": "77a861f7b25531497bbf292c49ea9290631e9e0860abd7f43de70d170afd082c"
+    },
+    {
+      "path": "scripts/shared_parameter.py",
+      "size": 4847,
+      "sha256": "6e7233145540ea6b89f85259e30cb9b0343edee3b3965566ee4da69bf5417111"
+    },
+    {
+      "path": "scripts/verify_d32_recovered.py",
+      "size": 1168,
+      "sha256": "73b01cfdda2cd87dc431e413def11937b05d9b2eeaaeb24a5042babf41ab1322"
+    },
+    {
+      "path": "scripts/weighted_typeI.py",
+      "size": 4545,
+      "sha256": "208c85ceb950287b711748348823592b585f5b9fa6d00f0b7145abadf897227a"
+    }
+  ]
+}

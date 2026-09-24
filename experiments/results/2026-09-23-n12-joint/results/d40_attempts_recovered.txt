@@ -1,0 +1,5 @@
+Recovered normalized status for d=40,m=40 attempts:
+- Multiple exact/incremental-kernel runs were attempted.
+- Runs reached approximately constraints 35--36 with basis coefficient sizes around 237 bits in the recorded attempt.
+- Tool-call timeouts occurred before a complete saturated kernel and weighted candidate set were produced.
+- No d=40 candidate is registered as a result.

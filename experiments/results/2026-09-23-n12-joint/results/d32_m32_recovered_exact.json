@@ -1,0 +1,35 @@
+{
+  "provenance": "Recovered from the prior exact-GMP run in this conversation; the original runtime directory was later unavailable. The target coefficients, bounds, normalized logarithms, determinant, and actual forms were independently rechecked. The full auxiliary lattice vectors were not present in the recoverable tool output.",
+  "method": "exact GMP-rational LLL on the saturated integral Type-I kernel; radius R=1.00",
+  "summary": {
+    "d": 32,
+    "m": 32,
+    "rank": 63,
+    "projected_rank": 2,
+    "log_bound_over_d": [-0.15072468981230439, -0.126984951827283],
+    "log_abs_form_over_d": [-0.3468591098377152, -0.2309721832753216],
+    "seconds_in_original_run": 30.10587785199982
+  },
+  "selected": [
+    {
+      "a": 3164,
+      "b": -3359,
+      "aux_divisor": 5,
+      "radius": 1.0,
+      "cauchy_bound": 0.008041094493742613,
+      "form": "3164*S1-3359*S2",
+      "actual_value_approx": "-1.5120010166782159446927853622360914568784e-5"
+    },
+    {
+      "a": -503,
+      "b": 534,
+      "aux_divisor": 1,
+      "radius": 1.0,
+      "cauchy_bound": 0.017188435800326505,
+      "form": "-503*S1+534*S2",
+      "actual_value_approx": "6.167111075802656416574419361479386759804e-4"
+    }
+  ],
+  "determinant": -1,
+  "auxiliary_vectors_recovered": false
+}
