@@ -11,9 +11,10 @@
 | 联合 Type-I | [联合攻关](docs/N12_JOINT_ATTACK_FINAL_BLOCKER_2026-09-23.md)、[最后阻塞](docs/N12_FINAL_BLOCKER_RESULTS_2026-09-24.md) | 整数目标预设与单方向弱趋零；实际形式可能为零，双方向仅有有限证书。 |
 | C–Type-I 嫁接 | [结果](docs/N12_C_TYPEI_GRAFT_RESULTS_2026-09-24.md) | 同一新族两方向联合非零；实数端清分母预算未趋零。 |
 | 2026-09-24 矩阵算术 | [原报告](submissions/2026-09-24/N12_MATRIX_ARITHMETIC_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_matrix_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-matrix-arithmetic/README.md) | 满投影、gcd 约消、二维度量和统一比较的证明稿；第二方向没有无限阶上界。 |
-| 2026-09-24 完成性尝试 | [原报告](submissions/2026-09-24/N12_COMPLETION_ATTEMPT_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_completion_attempt_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-completion-attempt/README.md) | 稀疏子列等价判据、递推试探、定理适用性检查与 \(10^{60}\) 有限高度证书；仍无无理性证明。 |
+| 2026-09-24 完成性尝试 | [原报告](submissions/2026-09-24/N12_COMPLETION_ATTEMPT_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_completion_attempt_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-completion-attempt/README.md) | 稀疏子列等价判据、递推试探、定理适用性检查与 $10^{60}$ 有限高度证书；仍无无理性证明。 |
 | 2026-09-24 Route 2 结构 | [原报告](submissions/2026-09-24/N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_route2_structural_results_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-route2-structural/README.md) | 原度量卷积／Schur 结构、秩一极限、全尾部固定双方向上界；整数最小值逃逸未证。 |
 | 2026-09-24 无逆矩阵续推 | [原报告](submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_inverse_free_recurrence_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-inverse-free-recurrence/README.md) | 一致等价单调 Gram、40 维系数状态、823 维线性系统；无理性仍未证明。 |
+| 2026-09-24 一般 N 圆分路线 | [原报告](submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/global_cyclotomic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-global-cyclotomic/README.md) | 全 N 结构、满维判据及 Padé 原型；无限正规性和判据量趋零未证。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -37,4 +38,13 @@
 | N12_INVERSE_FREE_RECURRENCE_2026-09-24.md | 8e5d8108b443135790dcb2a4358adec165b1d8212263b2ed2f651761711ddcbc |
 | N12_inverse_free_recurrence_2026-09-24.zip | fae7704a6ffb2d30111e314b66814a8ee53847ba5965bfae4db26defc4981310 |
 
-两份独立 Markdown 分别与各自 ZIP 内正文逐字节一致。清单受控的提取包未被修改；有限验证在独立暂存副本运行。
+两份独立 Markdown 分别与各自 ZIP 内正文逐字节一致。清单受控的提取包未被修改；
+
+## 一般 N 新提交原件完整性
+
+| 文件 | SHA-256 |
+|---|---|
+| GLOBAL_CYCLOTOMIC_RESULTS_ZH.md | 3db4d173da28324fb132f9febdfcbcc225872c51e10e8d5b709733dcb8aebccd |
+| global_cyclotomic_2026-09-24.zip | c620521fb797f9275254be80261a8243380f23b77703ca4eba9d43106f019bc1 |
+
+独立正文与 ZIP 内正文一致；提取包的 33 项 SHA-256 全部匹配。验证脚本在独立暂存副本运行。

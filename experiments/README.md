@@ -1,6 +1,9 @@
 # 后续数值实验
 
+2026-09-24 一般 N 圆分路线：[完整原稿与 20 份有限证书](results/2026-09-24-global-cyclotomic/README.md)。原 ZIP 的 33 项清单哈希全部匹配；独立暂存副本运行 verify_results.py 通过。结构证明、满维判据与无限阶缺口见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
+
 2026-09-24 Route 2 新成果包：[卷积／Schur 结构与有限证书](results/2026-09-24-n12-route2-structural/README.md)；[无逆矩阵续推与有限证书](results/2026-09-24-n12-inverse-free-recurrence/README.md)。两包清单分别 25 项、18 项，原始提取物全部通过 SHA-256；在独立暂存副本运行三个标准库验证命令通过。全阶推导、条件性收尾及未解决的整数最小值逃逸见[完整论证稿](../docs/N12_PROOF_WITH_GAP.md)。有限验证不构成 N=12 证明。
+
 2026-09-24 C–Type-I 嫁接成果包已落盘：[原报告与有限证书](results/2026-09-24-n12-c-typei-graft/README.md)；全阶局部结论、34 个有限失败候选与剩余实数端阻塞见[最新整理](../history/docs/N12_C_TYPEI_GRAFT_RESULTS_2026-09-24.md)。本机只读运行包内 verify_delivery.py 通过；没有重跑全量指数扫描或独立审完全阶证明。
 
 2026-09-24 最后阻塞成果包已落盘：[原报告、脚本和证书](results/2026-09-24-n12-final-blocker/README.md)；状态及剩余证明义务见[最新整理](../history/docs/N12_FINAL_BLOCKER_RESULTS_2026-09-24.md)。本机只读运行了包内 verify_delivery.py，已保存十个有限形式的精确断言通过；未独立审完全阶证明，也未重跑格搜索。

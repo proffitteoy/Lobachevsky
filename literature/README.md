@@ -59,4 +59,8 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 | BRV | D. W. Boyd、F. Rodriguez-Villegas，[arXiv](https://arxiv.org/abs/math/0308041) | 调节子微分形式与 Mahler 测度 |
 | O | T. Okada, Acta Arithmetica 38 (1980/81), 341–345 | 余切值无关性；成果包通过已收录 C12 间接引用 |
 
-上述条目的 BibTeX 仅据成果包建立；使用其数学结论前须核对原文。Milnor 1983 的 Kubert 模块论证仍是形式结构优先权核查的关键缺口。
+上述条目的 BibTeX 仅据成果包建立；使用其数学结论前须核对原文。Milnor 1983 的 Kubert 模块论证仍是
+
+## 2026-09-24 一般 N 报告的外部引文状态
+
+[一般 N 原报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)的 [S1] Fischler, arXiv:1202.2279v2, §4.3 Proposition 1，以及 [S2] David–Hirata-Kohno–Kawashima, arXiv:1912.03811v2, Theorem 2.1，属于提交者报告其已核对的来源；本轮整合没有取得或独立审读这两篇全文，故暂登记为待核查引文，不加入只记录本仓库已查来源的 manifest.json 和 references.bib。[S3] Lai–Li 与 [S4] Calegari–Dimitrov–Tang 已在上方目录，但本轮没有把报告所称的新阅读范围升级为本仓库独立核查。主报告关于一般 N 的核心结构命题给出了自身推导，引用这些论文不等于其完成定理已可直接套用。

@@ -1,0 +1,394 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0",
+    "mpmath_dps": 90,
+    "rational_isolation_width": "<=1e-65",
+    "sqrt_floor_digits": 35
+  },
+  "finite_certificate_count": 20,
+  "checks": [
+    {
+      "file": "N12_n3_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.29567183062492301399770307417540893601491861579432151160174881883311091772205799936725573"
+    },
+    {
+      "file": "N12_n4_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0191052024662319348709238108875182364707921859390442289918014408053855999127869580174568002"
+    },
+    {
+      "file": "N12_n6_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0117622657164932396333726245354471067878664839625971373297523597645805468251243398992895249"
+    },
+    {
+      "file": "N12_n8_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.00170982275183482892952975555688151659596327310317816363013195476306023936803682405097483069"
+    },
+    {
+      "file": "N15_n3_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.274976608037233599679982458724158888726347814922974204591075118796712062192345613395890866"
+    },
+    {
+      "file": "N15_n4_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0552591621570731169259853285262110537319410698309582901843250694152992706399804743255295204"
+    },
+    {
+      "file": "N15_n6_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0322447167138162538403655938131620432012733072993895352183204459944643767225132921001893383"
+    },
+    {
+      "file": "N15_n8_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.00252568561160958600769178044675845715215541608937205424117288150268576246818867654032998767"
+    },
+    {
+      "file": "N16_n3_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.259689787458437780579937965905489995025056575641953392555254414672096742254799386938754933"
+    },
+    {
+      "file": "N16_n4_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0743592804870729424482655525172970662465219822679460179491713489089500954730897547505087564"
+    },
+    {
+      "file": "N16_n6_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0116813263231179095593956007533855945827670577617172402969354973767890668771387752445145926"
+    },
+    {
+      "file": "N16_n8_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.00143271955552675834503739523041148616784476188857888011505255707728477600397624900128503551"
+    },
+    {
+      "file": "N5_n3_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.294669791284051373960335296550720116081790181527434529188334264453519675810270598653711504"
+    },
+    {
+      "file": "N5_n4_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0493612425256470331202619908171333798133909876268254955666405646396016814998823910333547711"
+    },
+    {
+      "file": "N5_n6_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0407583851699593186690202683784116247222458993838534720766870562053937817254492739718832397"
+    },
+    {
+      "file": "N5_n8_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.00119632626890384544164079977236728293246580664802813732580473055561835428138243749999423704"
+    },
+    {
+      "file": "N8_n3_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.523686771122856336580663525759199127885365033845051058772939286339189137840894355669736573"
+    },
+    {
+      "file": "N8_n4_m1.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0918497762267194356763854975940085615671682904960619099899262048556528864701556474237610307"
+    },
+    {
+      "file": "N8_n6_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.0466198829702310718633986519045001210706822155644757268534689156687441402795235012011783509"
+    },
+    {
+      "file": "N8_n8_m2.json",
+      "exact_endpoint_and_Taylor_checks": true,
+      "det_Q_nonzero": true,
+      "high_precision_all_embedding_sanity_check": true,
+      "largest_observed_actual_to_bound_ratio": "0.000700672642051058248013942840319854357040414528909605351841227781914002264833011260747358178"
+    }
+  ],
+  "lattice_refinement_checks": [
+    {
+      "N": 5,
+      "n": 3,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 5,
+      "n": 4,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 5,
+      "n": 6,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 5,
+      "n": 8,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 8,
+      "n": 3,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 8,
+      "n": 6,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 8,
+      "n": 8,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 12,
+      "n": 3,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 12,
+      "n": 4,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 12,
+      "n": 6,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 12,
+      "n": 8,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 15,
+      "n": 3,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 15,
+      "n": 4,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 15,
+      "n": 6,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 15,
+      "n": 8,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 16,
+      "n": 3,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 16,
+      "n": 4,
+      "m": 1,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 16,
+      "n": 6,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    },
+    {
+      "N": 16,
+      "n": 8,
+      "m": 2,
+      "exact_bound_recalculation": true,
+      "diagnostic_endpoint_check": true
+    }
+  ],
+  "structural_checks": [
+    {
+      "N": 5,
+      "r": 2,
+      "formal_module_exact_check": {
+        "odd_symbols": 2,
+        "prime_relation_rank": 0,
+        "quotient_dimension": 2,
+        "primitive_symbols_generate": true
+      },
+      "norm_Kplus_of_2_minus_T": "5",
+      "truncation_order": 21,
+      "exact_truncation_Q_rank": 2,
+      "exact_truncation_determinant": "4424876517134635501990476511361/4698901784941180928611136372736",
+      "period_matrix_min_singular_value_diagnostic": "0.542081067634694759685687615016604249895984262651681825220476693133804313618330701263460425",
+      "proven_uniform_lower_bound": "1/20",
+      "max_beta_decay_exponent_diagnostic": "0.481211825059603447497758913424368423135184334385660519661018168840163867608221774412009429",
+      "optimal_rho_diagnostic": "0.276393202250021030359082633126872376455938164038847427572910275458947907436219510058558559"
+    },
+    {
+      "N": 8,
+      "r": 2,
+      "formal_module_exact_check": {
+        "odd_symbols": 3,
+        "prime_relation_rank": 1,
+        "quotient_dimension": 2,
+        "primitive_symbols_generate": true
+      },
+      "norm_Kplus_of_2_minus_T": "2",
+      "truncation_order": 33,
+      "exact_truncation_Q_rank": 2,
+      "exact_truncation_determinant": "-20104925411582175960847491085411904/41318922088414313139040491262640625",
+      "period_matrix_min_singular_value_diagnostic": "0.228991398544304753763650878733096027693537343570418033566624529905440754944063692369839128",
+      "proven_uniform_lower_bound": "1/32",
+      "max_beta_decay_exponent_diagnostic": "0.481211825059603447497758913424368423135184334385660519661018168840163867608221774412009429",
+      "optimal_rho_diagnostic": "0.276393202250021030359082633126872376455938164038847427572910275458947907436219510058558559"
+    },
+    {
+      "N": 12,
+      "r": 2,
+      "formal_module_exact_check": {
+        "odd_symbols": 5,
+        "prime_relation_rank": 3,
+        "quotient_dimension": 2,
+        "primitive_symbols_generate": true
+      },
+      "norm_Kplus_of_2_minus_T": "1",
+      "truncation_order": 49,
+      "exact_truncation_Q_rank": 2,
+      "exact_truncation_determinant": "-15967656801334746407851689097814141820171715102560751907/22353115461549651515193581295898760328911052372936000000",
+      "period_matrix_min_singular_value_diagnostic": "0.253735401602413406255300638568630071485422326882574948004372276694149369064561005534117588",
+      "proven_uniform_lower_bound": "1/48",
+      "max_beta_decay_exponent_diagnostic": "0.481211825059603447497758913424368423135184334385660519661018168840163867608221774412009429",
+      "optimal_rho_diagnostic": "0.276393202250021030359082633126872376455938164038847427572910275458947907436219510058558559"
+    },
+    {
+      "N": 15,
+      "r": 4,
+      "formal_module_exact_check": {
+        "odd_symbols": 7,
+        "prime_relation_rank": 3,
+        "quotient_dimension": 4,
+        "primitive_symbols_generate": true
+      },
+      "norm_Kplus_of_2_minus_T": "1",
+      "truncation_order": 121,
+      "exact_truncation_Q_rank": 4,
+      "exact_truncation_determinant": "-18055442937204373003459586896559179755930688179846597546776418187052223714530221269712814438786766678555434614686957852382305042087712700712835477637923080848532852640329687707287214443859354923038754572884279440040323714114233428506168144762711354111640305118758258684832113575913133941160171098304053925081383069799950550458782485655013818558541275698166132323614348397941018719025983309629298776353/14217316145005382358113157537899379842846615107430161851818330686384838421269083086772502972203247979714811504267372742846601526680755218830305734270420225869746660481988712322995190002729369003550025483958963674573843292440209990795202189356083537867519903778580246150705561019556281538126828327125267186422130563213018302095141909199725872794338063599984679036434106117344125381131585330935234560000",
+      "period_matrix_min_singular_value_diagnostic": "0.405976642563861450008481021709808114376675723012119916806995642710638990503297608854588142",
+      "proven_uniform_lower_bound": "1/60",
+      "max_beta_decay_exponent_diagnostic": "0.644569231942060120072470972578278470910886229614927736607449013402830452258867632935601797",
+      "optimal_rho_diagnostic": "0.301674680920398343793162505979557745998461714568896470523886809848460851628472815339062162"
+    },
+    {
+      "N": 16,
+      "r": 4,
+      "formal_module_exact_check": {
+        "odd_symbols": 7,
+        "prime_relation_rank": 3,
+        "quotient_dimension": 4,
+        "primitive_symbols_generate": true
+      },
+      "norm_Kplus_of_2_minus_T": "2",
+      "truncation_order": 129,
+      "exact_truncation_Q_rank": 4,
+      "exact_truncation_determinant": "-2529677135046015960992733245412041317530716895463142830391738834171992285854645021681563132332105822496149271787409424930004818814476727630258914442787608882712651181727511522864239908709728796257214526002066063082709476336124485032489533174440353838008878814737144279581785779055362048/20077837057603114883923255759872048130408979062587307892709102011827212526712261945738476223735433101645041763634467120295020395331700992711417038905281782784706292337766914969380410853742859299664862699785446051214430628761464435295312220637437673508476989813632258117276096343994140625",
+      "period_matrix_min_singular_value_diagnostic": "0.114495699272152376881825439366548013846768671785209016783312264952720377472031846184919564",
+      "proven_uniform_lower_bound": "1/64",
+      "max_beta_decay_exponent_diagnostic": "0.644569231942060120072470972578278470910886229614927736607449013402830452258867632935601797",
+      "optimal_rho_diagnostic": "0.301674680920398343793162505979557745998461714568896470523886809848460851628472815339062162"
+    }
+  ],
+  "claims_not_made": [
+    "Milnor B proved",
+    "infinite sequence certified",
+    "all-order auxiliary normality",
+    "numerical evidence proves irrationality"
+  ]
+}

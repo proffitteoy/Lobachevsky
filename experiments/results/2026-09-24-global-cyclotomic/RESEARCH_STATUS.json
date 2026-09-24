@@ -1,0 +1,63 @@
+{
+  "date": "2026-09-24",
+  "repository": "proffitteoy/Lobachevsky",
+  "base_commit": "50e7305b74f1292a1ecbd043cb27e58087dcc467",
+  "remote_modified": false,
+  "research_scope": "general N; N=12 is a regression case, not a prerequisite",
+  "main_conjecture_proved": false,
+  "N12_proved": false,
+  "local_proofs": [
+    "finite/global odd Kubert module primitive basis",
+    "all-embedding period matrix nonsingularity with explicit lower bound",
+    "long algebraic truncation Q-basis for J>N*phi(N)",
+    "rational differential system of dimension 1+phi(N)",
+    "integer matrix minor criterion for full Q-dimension",
+    "endpoint-preserving monodromy-damped Type-I construction conditional on explicit finite determinant",
+    "exact beta-tail error estimate",
+    "logarithmic-in-r upper bound for this beta decay factor"
+  ],
+  "proof_status": "Local written proofs, not independently peer-reviewed; no priority claim",
+  "finite_tests": {
+    "N": [
+      5,
+      8,
+      12,
+      15,
+      16
+    ],
+    "n_m": [
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "exact_algebraic_constructions": 20,
+    "lattice_refinement_certificates": 20,
+    "all_finite_verifications_passed": true
+  },
+  "remaining_target": "An infinite subsequence of nonsingular lifts and rank-r integer targets Q with (C_(r-2)(Q)/Delta_(r-1)(Q))*I(r*(n-2m),m)*K_(n,m)(Q)/2 -> 0",
+  "missing_theorems": [
+    "infinite-subsequence auxiliary normality",
+    "uniform coefficient-map/minor budget sufficient for the displayed limit"
+  ],
+  "prohibited_inferences": [
+    "finite certificates imply irrationality",
+    "real/algebraic invertible matrix transfers rational dimension",
+    "all target embeddings of a nonzero integer form can simultaneously tend to zero",
+    "an algebraic norm argument creates nonvanishing without a separate argument",
+    "the beta-tail exponent is a universal upper bound for every possible Padé construction",
+    "rational coordinate system values automatically have the same Q-span dimension as original target values"
+  ]
+}
