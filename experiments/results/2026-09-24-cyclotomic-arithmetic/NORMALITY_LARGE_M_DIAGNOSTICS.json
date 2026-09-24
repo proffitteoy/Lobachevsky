@@ -1,0 +1,44 @@
+[
+  {
+    "N": 5,
+    "s": 1,
+    "m": 512,
+    "scaled_determinant_ratio_diagnostic": "1.020559158511994122580830813732373596555250653930421160537277633642169",
+    "method": "70-digit complex integral, not a certificate"
+  },
+  {
+    "N": 5,
+    "s": 1,
+    "m": 2048,
+    "scaled_determinant_ratio_diagnostic": "1.004943680503055105650473108537094714882847937501407639903646519910954",
+    "method": "70-digit complex integral, not a certificate"
+  },
+  {
+    "N": 15,
+    "s": 1,
+    "m": 512,
+    "scaled_determinant_ratio_diagnostic": "6.300427136184141373051363898871129960139014340984423648675877612626163",
+    "method": "70-digit complex integral, not a certificate"
+  },
+  {
+    "N": 15,
+    "s": 1,
+    "m": 2048,
+    "scaled_determinant_ratio_diagnostic": "1.274853305588942509000936608365500194520638597604194145526550069194208",
+    "method": "70-digit complex integral, not a certificate"
+  },
+  {
+    "N": 16,
+    "s": 1,
+    "m": 512,
+    "scaled_determinant_ratio_diagnostic": "1.093173966200256677609808752896737347854456428376702208201574672600277",
+    "method": "70-digit complex integral, not a certificate"
+  },
+  {
+    "N": 16,
+    "s": 1,
+    "m": 2048,
+    "scaled_determinant_ratio_diagnostic": "1.021908874862625488469847559958899744984360794528100884153799969715961",
+    "method": "70-digit complex integral, not a certificate"
+  }
+]

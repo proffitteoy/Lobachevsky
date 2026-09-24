@@ -1,0 +1,72 @@
+[
+  {
+    "N": 5,
+    "r": 2,
+    "rational_system_dimension": 5,
+    "status": "exact finite prototype completed; Milnor B not established",
+    "seconds": 0.033728599548339844,
+    "H": 5,
+    "det_Q": "-1",
+    "epsilon_upper": 0.33240631628571005,
+    "matrix_score_upper": 0.33240631628571005,
+    "smith_score_upper": 0.33240631628571005,
+    "auxiliary_size": 2,
+    "M": 5
+  },
+  {
+    "N": 8,
+    "r": 2,
+    "rational_system_dimension": 5,
+    "status": "exact finite prototype completed; Milnor B not established",
+    "seconds": 0.011609315872192383,
+    "H": 2,
+    "det_Q": "-1",
+    "epsilon_upper": 0.5350878718904487,
+    "matrix_score_upper": 0.5350878718904487,
+    "smith_score_upper": 0.5350878718904487,
+    "auxiliary_size": 2,
+    "M": 5
+  },
+  {
+    "N": 12,
+    "r": 2,
+    "rational_system_dimension": 5,
+    "status": "exact finite prototype completed; Milnor B not established",
+    "seconds": 0.011281728744506836,
+    "H": 2,
+    "det_Q": "-1",
+    "epsilon_upper": 1.2885989826840543,
+    "matrix_score_upper": 1.2885989826840543,
+    "smith_score_upper": 1.2885989826840543,
+    "auxiliary_size": 2,
+    "M": 5
+  },
+  {
+    "N": 15,
+    "r": 4,
+    "rational_system_dimension": 9,
+    "status": "exact finite prototype completed; Milnor B not established",
+    "seconds": 0.14434385299682617,
+    "H": 7,
+    "det_Q": "1",
+    "epsilon_upper": 0.5057790444212967,
+    "matrix_score_upper": 24.783173176643537,
+    "smith_score_upper": 6.06934853305556,
+    "auxiliary_size": 4,
+    "M": 7
+  },
+  {
+    "N": 16,
+    "r": 4,
+    "rational_system_dimension": 9,
+    "status": "exact finite prototype completed; Milnor B not established",
+    "seconds": 0.1201627254486084,
+    "H": 8,
+    "det_Q": "-1",
+    "epsilon_upper": 0.4111644645890085,
+    "matrix_score_upper": 26.314525733696545,
+    "smith_score_upper": 11.923769473081247,
+    "auxiliary_size": 4,
+    "M": 7
+  }
+]

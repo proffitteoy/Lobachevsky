@@ -2,7 +2,7 @@
 
 更新：2026-09-24。**本稿不是 N=12 无理性的完整证明。** 它把现有结果接成一条从 Milnor 猜想 B 到明确待证命题的完整论证链，保留最后一步为“缺口 G”。其中“提交稿证明”表示原报告给出全阶推导；本仓库本次只复核了包内清单和有限证书，并未对所有全阶解析论证作独立同行审稿。
 
-主要来源：[精确约化](N12_REDUCTION.md)、[矩阵算术原报告](../history/submissions/2026-09-24/N12_MATRIX_ARITHMETIC_2026-09-24.md)、[完成性原报告](../history/submissions/2026-09-24/N12_COMPLETION_ATTEMPT_2026-09-24.md)、[Route 2 结构原报告](../history/submissions/2026-09-24/N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24.md)、[无逆矩阵递推原报告](../history/submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24.md)。后两份的原 ZIP 和提取包见[历史提交库](../history/README.md)与[实验索引](../experiments/README.md)。
+主要来源：[精确约化](N12_REDUCTION.md)、[矩阵算术原报告](../history/submissions/2026-09-24/N12_MATRIX_ARITHMETIC_2026-09-24.md)、[完成性原报告](../history/submissions/2026-09-24/N12_COMPLETION_ATTEMPT_2026-09-24.md)、[Route 2 结构阅读版](../history/submissions/2026-09-24/N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24_READABLE.md)（[原稿](../history/submissions/2026-09-24/N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24.md)）、[无逆矩阵递推阅读版](../history/submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24_READABLE.md)（[原稿](../history/submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24.md)）。后两份的原 ZIP 和提取包见[历史提交库](../history/README.md)与[实验索引](../experiments/README.md)。
 
 ## 1. 原命题到两个指定特殊值
 

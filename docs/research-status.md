@@ -6,6 +6,8 @@
 
 当前最后阻塞和下一步验收标准见 [行动文档](research-main-direction-action.md)。[历史状态快照](../history/docs/research-status.md)保留此前各轮记录，不能作为最新结论引用。
 
-2026-09-24 又整合[Route 2 与无逆矩阵递推的完整论证稿（保留缺口）](N12_PROOF_WITH_GAP.md)。它给出单调等价度量、固定维数递推和一般 N 的条件性接口；核心整数最小值逃逸与目标无理性等价，尚未获独立证明。原件、ZIP 与完整性证书见[历史提交库](../history/README.md)和[实验索引]
+2026-09-24 又整合[Route 2 与无逆矩阵递推的完整论证稿（保留缺口）](N12_PROOF_WITH_GAP.md)。它给出单调等价度量、固定维数递推和一般 N 的条件性接口；核心整数最小值逃逸与目标无理性等价，尚未获独立证明。原件、ZIP 与完整性证书见[历史提交库](../history/README.md)和[实验索引](../experiments/README.md)。
 
-2026-09-24 新增[一般 N 圆分路线状态](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)：提交稿给出全圆分评价矩阵非退化、形式模块、有理微分系统、子式／误差充分判据及端点预约束 Padé 原型；20 份有限证书通过本机验证。辅助系统的无限正规子列和最终判据量趋零尚未证明。原件与 ZIP 见[历史提交库](../history/README.md)，干净证书包见[实验索引]
+2026-09-24 新增[一般 N 圆分路线状态](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)：提交稿给出全圆分评价矩阵非退化、形式模块、有理微分系统、子式／误差充分判据及端点预约束 Padé 原型；20 份有限证书通过本机验证。续稿已证明每个固定正余量族的最终正规性；最终子式／误差判据量沿无限子列趋零仍未证明。原件与 ZIP 见[历史提交库](../history/README.md)，干净证书包见[实验索引](../experiments/README.md)。
+
+2026-09-24 续稿[算术与正规性报告](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)给出 Smith／指标审计、辅助行列式有理下降、固定正余量的最终正规性，以及合并圆分余项的严格新上界；35 份有限模型已在独立副本复核。全阶证明仍属提交稿，尚未独立逐式审稿。状态与完成接口见[一般 N 当前页](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。

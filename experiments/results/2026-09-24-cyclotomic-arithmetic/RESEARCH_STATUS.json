@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-24",
+  "Milnor_B_proved": false,
+  "N12_proved": false,
+  "all_order_results_with_proofs": [
+    "Unimodular invariance and scalar cancellation audit",
+    "Integral lift lattice Smith/index identity",
+    "Auxiliary determinant rational descent by explicit W_N^s",
+    "Eventual auxiliary normality for each fixed N != 4 and fixed s, n=2m+s",
+    "Polynomial inverse growth at all real embeddings for that fixed-s family",
+    "Combined cyclotomic remainder identity and positive Bernstein bounds"
+  ],
+  "finite_model_count": 35,
+  "finite_verification_all_passed": true,
+  "open": [
+    "Score tends to zero on an infinite sequence",
+    "Arithmetic denominator/target-height control beyond scalar normalization",
+    "Uniformity when s grows with m",
+    "Explicit numerical normality threshold"
+  ],
+  "scope_notes": [
+    "Finite decreases are not proofs of irrationality",
+    "Integral-lift lattice selection was heuristic, not globally optimal",
+    "No remote repository writes"
+  ],
+  "next_interface": "Bound the fixed-s combined-remainder operator and its integer-target exterior-power budget, using the proved auxiliary inverse asymptotic."
+}

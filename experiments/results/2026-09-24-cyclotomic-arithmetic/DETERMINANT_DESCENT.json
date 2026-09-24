@@ -1,0 +1,611 @@
+[
+  {
+    "N": 12,
+    "n": 3,
+    "m": 1,
+    "s": 1,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "221/5184",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      5
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 12,
+    "n": 4,
+    "m": 1,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "4136627/12192768000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      5
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 12,
+    "n": 6,
+    "m": 2,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "11935442507179/177844628505600000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      5
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 12,
+    "n": 8,
+    "m": 2,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "127722036991494100019320286639096664644716433/28388870057904551489126626137612312683407531478876160000000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      5
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 15,
+    "n": 3,
+    "m": 1,
+    "s": 1,
+    "normalizing_factor_W_N": [
+      "75",
+      "-135",
+      "30",
+      "15"
+    ],
+    "normalized_auxiliary_determinant_rational": "3121/124416000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 15,
+    "n": 4,
+    "m": 1,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "75",
+      "-135",
+      "30",
+      "15"
+    ],
+    "normalized_auxiliary_determinant_rational": "307068736940630789/403013550712644199828684800000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 15,
+    "n": 6,
+    "m": 2,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "75",
+      "-135",
+      "30",
+      "15"
+    ],
+    "normalized_auxiliary_determinant_rational": "15194129783919113445152710272827/28275597899588134227160496147177574236160000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 15,
+    "n": 8,
+    "m": 2,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "75",
+      "-135",
+      "30",
+      "15"
+    ],
+    "normalized_auxiliary_determinant_rational": "6525942111405898085206124633353303035773062330237138782381392265989337927752121758111701362100462609560541/14397092584573466687539765379577811632293372336906844835677666165197024158197572745146697691456640998853459298257487177536463572103227619377623188111360000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 16,
+    "n": 3,
+    "m": 1,
+    "s": 1,
+    "normalizing_factor_W_N": [
+      "96",
+      "0",
+      "-64"
+    ],
+    "normalized_auxiliary_determinant_rational": "1927/38880000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 16,
+    "n": 4,
+    "m": 1,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "96",
+      "0",
+      "-64"
+    ],
+    "normalized_auxiliary_determinant_rational": "-23397652866647347/91489481546679943372800000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 16,
+    "n": 6,
+    "m": 2,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "96",
+      "0",
+      "-64"
+    ],
+    "normalized_auxiliary_determinant_rational": "2860149414216416636189387191681/1685356968616732014844447144697760000000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 16,
+    "n": 8,
+    "m": 2,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "96",
+      "0",
+      "-64"
+    ],
+    "normalized_auxiliary_determinant_rational": "825159138300184338898832258349951047645760453290455155853539776124618627236858028520046623236721/348065130382291413406276733758922192768569859761317296072762545493210035370357124970080468598452612094344728491938325155520690977573394775390625000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 5,
+    "n": 3,
+    "m": 1,
+    "s": 1,
+    "normalizing_factor_W_N": [
+      "1",
+      "-2"
+    ],
+    "normalized_auxiliary_determinant_rational": "505/5184",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 5,
+    "n": 4,
+    "m": 1,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "1",
+      "-2"
+    ],
+    "normalized_auxiliary_determinant_rational": "34429/21069103104",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 5,
+    "n": 6,
+    "m": 2,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "1",
+      "-2"
+    ],
+    "normalized_auxiliary_determinant_rational": "-8780343275/7284515983589376",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 5,
+    "n": 8,
+    "m": 2,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "1",
+      "-2"
+    ],
+    "normalized_auxiliary_determinant_rational": "-892272356589850291019245436421025390625/34445698751383188022332253306267291987566508485250255945728",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 8,
+    "n": 3,
+    "m": 1,
+    "s": 1,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "55/648",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 8,
+    "n": 4,
+    "m": 1,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "398099/107163000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 8,
+    "n": 6,
+    "m": 2,
+    "s": 2,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "-45456571/301521519140625",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 8,
+    "n": 8,
+    "m": 2,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "-4391600185179482117983176069257152/5228454198664323190812994464855813310705366461181640625",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 12,
+    "n": 10,
+    "m": 3,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "59966107460643913424344311299678581536023359196582261/61753646111478504430488405450803401964810769992054043786419896320000000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      5
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 12,
+    "n": 12,
+    "m": 4,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "192010443083202130153382603014331041136625917370623818453537781/378199264019586176031935617669071955484678580532296674647769119847238978659942400000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      5
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 12,
+    "n": 16,
+    "m": 6,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "2028334036830941739265984981094452992206696832284863513017075354443898303598069213/5272003431393480902851533467074396927213625108849492050804119607063031196170474033419982401571276193792000000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      5
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 15,
+    "n": 10,
+    "m": 3,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "75",
+      "-135",
+      "30",
+      "15"
+    ],
+    "normalized_auxiliary_determinant_rational": "-33687786237630402781432750673666967397167345777271661195322040837378923708460970289655621346052629651879688550159105266241301244353/18153883034864970602015108978402854169181747483266835827061104585759946206487097268078331686826247108573546664532122418602443020113476159625710654486091318508870825753236119637458944000000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 15,
+    "n": 12,
+    "m": 4,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "75",
+      "-135",
+      "30",
+      "15"
+    ],
+    "normalized_auxiliary_determinant_rational": "-65559799645203348549931868802168644817013661673317972536480630489812044525944428853082856636850657115320874820900706256474896430058427695828516792462825237716027/300373373660891594219738525896744623337589240569400177296198263942482989106349692618367788527063383515807013236373686555389345584027254331689159575192567278866334226148251418507388620239962857446135861830746112000000000000000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 15,
+    "n": 16,
+    "m": 6,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "75",
+      "-135",
+      "30",
+      "15"
+    ],
+    "normalized_auxiliary_determinant_rational": "-153367019750503349781471368612747093203201515809078637651334947543267920189053313388706344997533506912404853565886078032618979226576050454216724623607197464354566474203950396561667336267640404338759725418367/2143287705908925065526063668237628290388268659108893043300018314021632893158776209328330133286838893073591712001868719023678755841071426793226707299872580261968958613856652473831351311371125713843425355256822958970025738065805828076614585376143251841189150720000000000000000000000000000000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 16,
+    "n": 10,
+    "m": 3,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "96",
+      "0",
+      "-64"
+    ],
+    "normalized_auxiliary_determinant_rational": "136199702821816352414890249664548992432893640547082870965972059878899333429669018927447338646221474455291472904984822/3185578773508610913194667729348352659709124703276771333781274231235392927971173669810979624028454626563833770615027774586974563559963133778248303336884918971918523311614990234375",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 16,
+    "n": 12,
+    "m": 4,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "96",
+      "0",
+      "-64"
+    ],
+    "normalized_auxiliary_determinant_rational": "2568342683133406382909305366141241028267681791013591836960664255210846622643956737110949282869901657646265563837965147348706361113399728505316/487385697752360909020993071894730492173808229723872855179303124087571869483007607700929542363001247427550622567803034720417092298033782363603811058986405227028023361559496071086147297770367003977298736572265625",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 16,
+    "n": 16,
+    "m": 6,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "96",
+      "0",
+      "-64"
+    ],
+    "normalized_auxiliary_determinant_rational": "170243985052953618463542511859553368462870679185429401453102505425264490148432896406907606554987765847235570362592390280102659079835505272951704098081124451832251317381964000748228708441/71744494861795408800378391126994592210885741674495707735958409363771553388501069231032279688605468152506745991968892651003488645421722593033603582569947121512377025209209099650303124992030419075495967352606461492043758247620935143067981698550283908843994140625000000",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 5,
+    "n": 10,
+    "m": 3,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "1",
+      "-2"
+    ],
+    "normalized_auxiliary_determinant_rational": "-11337044230186983941879206738824471908380126953125/116556104204981431671066858421166930433576152319338509831300252566552576",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 5,
+    "n": 12,
+    "m": 4,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "1",
+      "-2"
+    ],
+    "normalized_auxiliary_determinant_rational": "-69458383344578976502964197302217253050390005566959381103515625/111039788011208446353281618225230142542404651632865385016328562731622768600451773366272",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 5,
+    "n": 16,
+    "m": 6,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "1",
+      "-2"
+    ],
+    "normalized_auxiliary_determinant_rational": "-503158309139215212803710784249482660096615868151379181225052522794606685638427734375/4779039225481437370662414641828531948566535373167406222326011160487254262115860272268259922970797166594027945984",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      2
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 8,
+    "n": 10,
+    "m": 3,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "13654262744180691372765033926782266261979136/3159259534887192670989836921405814210193608061720660737579345703125",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 8,
+    "n": 12,
+    "m": 4,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "2600914467208076776372408247843817099508810187276288/77914853527974710723154490335843858690678874983181532855069728725684814453125",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3
+    ],
+    "exact_rational_descent": true
+  },
+  {
+    "N": 8,
+    "n": 16,
+    "m": 6,
+    "s": 4,
+    "normalizing_factor_W_N": [
+      "-2",
+      "0"
+    ],
+    "normalized_auxiliary_determinant_rational": "10191299443006907247203375539728675676628232906520131646879035050426368/5548250658173589206865212840599894029245304180890198127430906809504268504303453798956681954345703125",
+    "exact_Galois_covariance_checked_for_b": [
+      1,
+      3
+    ],
+    "exact_rational_descent": true
+  }
+]
