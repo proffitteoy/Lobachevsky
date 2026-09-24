@@ -1,6 +1,6 @@
 # 2026-09-23 续推包
 
-原始正文 continuation_2026-09-23_zh.md 与成果包 Lobachevsky_continuation_2026-09-23.zip 已由用户删除；来源文件名及 SHA-256 见 [接收记录](../../../docs/research-intake-2026-09-23.md)。
+原始正文 continuation_2026-09-23_zh.md 与成果包 Lobachevsky_continuation_2026-09-23.zip 已由用户删除；来源文件名及 SHA-256 见 [接收记录](../../../history/docs/research-intake-2026-09-23.md)。
 
 本目录保留接收时从成果包提取的四个脚本与四个 JSON 结果。接收时已核对正文与包内笔记逐字节一致；目前正文、包内 README、manifest.json 和 structural_run.log 均不在仓库内。现存脚本与结果不能替代完整证明；运行日志原本也只是提交者的执行记录。
 

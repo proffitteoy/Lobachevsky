@@ -1,0 +1,18 @@
+{
+  "direct_type_i.py": {
+    "sha256": "a46ca9fbe93b8129e25536a9cac370889a7d32c979edb28204e1c0c2bab78739",
+    "git_blob_sha1": "6a0ade2f7f64b662ea8fb9fadd8864e271ac443b"
+  },
+  "independent_coefficients.py": {
+    "sha256": "b1c485a2bef6009e878bc3a52c5a61f81ce61900c2b3d8e6a83ea200f7d1cefd",
+    "git_blob_sha1": "5a4f09dbd6092e49ee718e086f4ab66852b718f7"
+  },
+  "shared_parameter.py": {
+    "sha256": "6e7233145540ea6b89f85259e30cb9b0343edee3b3965566ee4da69bf5417111",
+    "git_blob_sha1": "eef63f330e6ed362384527fbe2a4202e4573e2c0"
+  },
+  "attack_a.py": {
+    "sha256": "37bc2894db8ad214523a0681acca344a88ddb79d8978a290bcd4f823d4333941",
+    "git_blob_sha1": "f6d38f1787629d53dddf6fb8b370b113d63d613a"
+  }
+}

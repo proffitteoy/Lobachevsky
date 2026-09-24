@@ -1,0 +1,100 @@
+{
+  "d": 4,
+  "m": 4,
+  "columns": 11,
+  "kernel_rank": 7,
+  "zero_projection_kernel_rank": 5,
+  "HNF": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "35",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "auxiliary_HNF": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "35",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "maximal_minor_gcd": "35",
+  "auxiliary_maximal_minor_gcd": "35",
+  "projected_index": 1,
+  "smith_invariants": [
+    "1",
+    "1",
+    "1",
+    "35"
+  ],
+  "prime_valuations": {
+    "5": 1,
+    "7": 1
+  },
+  "local_smith_exponents": {
+    "5": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "7": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "gram_determinant": "335467553739591398054405987700",
+  "auxiliary_gram_determinant": "3946096789375417354182222025",
+  "weighted_integer_gram_determinant": "414597946070505066289757477763615269821057026308331256459664587563825",
+  "weighted_auxiliary_integer_gram_determinant": "44529360590838699479702861782118232909418445643886408254620552025",
+  "weight_common_multiple": 3792582,
+  "log_kernel_covolume": 30.43731331471513,
+  "log_zero_projection_covolume": 28.21591416181916,
+  "log_quotient_covolume": 2.2213991528959696,
+  "BV_one_vector_log_height_over_d": 1.087046904096969,
+  "weighted_log_kernel_covolume": 84.40241197644775,
+  "weighted_log_zero_projection_covolume": 66.47615595168145,
+  "weighted_log_quotient_covolume": 17.926256024766303,
+  "weighted_BV_one_vector_log_height_over_d": 3.0143718563017052,
+  "seconds": 0.008163989000024685
+}

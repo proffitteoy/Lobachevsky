@@ -1,0 +1,37 @@
+{
+  "base_commit": "6691e9ec74e00bbb97db295a4354622658589136",
+  "N12_proved": false,
+  "projection_surjective_all_d_ge_3": true,
+  "maximal_minor_gcd_cancellation_all_d_ge_3": true,
+  "explicit_2_by_2_metric": true,
+  "quotient_covolume_exponent_log_2_plus_sqrt3_proved": true,
+  "two_projected_directions_decay_all_orders_proved": false,
+  "irrationality_exponent_of_target_bounded": false,
+  "exact_matrices_computed": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40
+  ],
+  "exact_metric_cases": [
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40
+  ],
+  "finite_forms_independently_certified": 14,
+  "construction_uses_target_numeric_values": false,
+  "construction_uses_LLL": false,
+  "remote_modified": false
+}

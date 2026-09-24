@@ -1,0 +1,20 @@
+{
+  "N12_proved": false,
+  "pole_coefficient_forms_independently_certified_abs_gt_1": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40
+  ],
+  "target_intervals_match_independent_coefficient_recurrence": true,
+  "farey_certificate_valid": true,
+  "rational_denominators_excluded_through": 1000000000000000000000000000000000000000000000000000000000000,
+  "farey_small_interval_regressions": 500
+}

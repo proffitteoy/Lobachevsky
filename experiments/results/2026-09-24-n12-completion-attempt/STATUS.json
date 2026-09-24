@@ -1,0 +1,9 @@
+{
+  "N12_proved": false,
+  "scope": "Finite-height nonvanishing and attempted all-order completion; no claim of full proof",
+  "bounded_height_nonvanishing_proved": 1000000000000000000000000000000000000000000000000000000000000,
+  "sparse_subsequence_equivalence_is_conditional_not_an_irrationality_proof": true,
+  "recurrence_target_cases": 11,
+  "all_recorded_recurrence_target_forms_abs_gt_1": true,
+  "remote_repository_modified": false
+}

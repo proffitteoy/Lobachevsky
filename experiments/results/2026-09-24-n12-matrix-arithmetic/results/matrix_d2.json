@@ -1,0 +1,50 @@
+{
+  "d": 2,
+  "m": 2,
+  "columns": 5,
+  "kernel_rank": 3,
+  "zero_projection_kernel_rank": 1,
+  "HNF": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "auxiliary_HNF": [
+    [
+      "59",
+      "43"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "maximal_minor_gcd": "1",
+  "auxiliary_maximal_minor_gcd": "59",
+  "projected_index": 59,
+  "smith_invariants": [
+    "1",
+    "1"
+  ],
+  "prime_valuations": {},
+  "local_smith_exponents": {},
+  "gram_determinant": "17234",
+  "auxiliary_gram_determinant": "3481",
+  "weighted_integer_gram_determinant": "39476743197743480598078669",
+  "weighted_auxiliary_integer_gram_determinant": "330575928435593024355081",
+  "weight_common_multiple": 3792582,
+  "log_kernel_covolume": 4.877319727899856,
+  "log_zero_projection_covolume": 0.0,
+  "log_quotient_covolume": 4.877319727899856,
+  "BV_one_vector_log_height_over_d": 0.8128866213166427,
+  "weighted_log_kernel_covolume": 31.260636444508716,
+  "weighted_log_zero_projection_covolume": 11.434985544888395,
+  "weighted_log_quotient_covolume": 19.82565089962032,
+  "weighted_BV_one_vector_log_height_over_d": 5.210106074084786,
+  "seconds": 0.008886012999994364
+}

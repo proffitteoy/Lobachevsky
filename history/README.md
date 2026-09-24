@@ -1,0 +1,27 @@
+# 历史研究库
+
+这里保存阶段性整理和用户提交原件；**当前结论以[研究全貌](../docs/N12_CURRENT_STATE.md)为准**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。`docs/` 仍保留问题、约化及当前入口；可复现原包提取物留在 `experiments/results/`，不改其清单受控内容。
+
+## 阶段索引
+
+| 阶段 | 归档整理 | 主要进展及当时限制 |
+|---|---|---|
+| 2026-09-22/23 初始接收 | [接收 1](docs/research-intake-2026-09-22.md)、[接收 2](docs/research-intake-2026-09-23.md)、[N=12 接收](docs/research-intake-n12-2026-09-23.md) | 初始推导、形式关系、跨领域材料及被用户删除原件的来源记录；有限范围事实不能提升为一般无理性。 |
+| A–D 四线 | [A](docs/N12_BREAKTHROUGH_A_INTEGER_FORM.md)、[B](docs/N12_BREAKTHROUGH_B_DENOMINATOR_CANCELLATION.md)、[C](docs/N12_BREAKTHROUGH_C_NONVANISHING.md)、[D](docs/N12_BREAKTHROUGH_D_HOLONOMY.md)、[汇总](docs/N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md) | 各线有全阶推导和局部结果，但适用族不同，整数化后衰减未闭合。 |
+| 联合 Type-I | [联合攻关](docs/N12_JOINT_ATTACK_FINAL_BLOCKER_2026-09-23.md)、[最后阻塞](docs/N12_FINAL_BLOCKER_RESULTS_2026-09-24.md) | 整数目标预设与单方向弱趋零；实际形式可能为零，双方向仅有有限证书。 |
+| C–Type-I 嫁接 | [结果](docs/N12_C_TYPEI_GRAFT_RESULTS_2026-09-24.md) | 同一新族两方向联合非零；实数端清分母预算未趋零。 |
+| 2026-09-24 矩阵算术 | [原报告](submissions/2026-09-24/N12_MATRIX_ARITHMETIC_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_matrix_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-matrix-arithmetic/README.md) | 满投影、gcd 约消、二维度量和统一比较的证明稿；第二方向没有无限阶上界。 |
+| 2026-09-24 完成性尝试 | [原报告](submissions/2026-09-24/N12_COMPLETION_ATTEMPT_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_completion_attempt_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-completion-attempt/README.md) | 稀疏子列等价判据、递推试探、定理适用性检查与 \(10^{60}\) 有限高度证书；仍无无理性证明。 |
+
+早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
+
+## 本轮原件完整性
+
+| 文件 | SHA-256 |
+|---|---|
+| `N12_MATRIX_ARITHMETIC_2026-09-24.md` | `9951d22dd6560d4f4b9728d0235b8ecfb0c68a2057b63da5110351519847822c` |
+| `N12_matrix_arithmetic_2026-09-24.zip` | `9c5cf0b33fa151559abccade77477b70c4bc78a34b8682fe886d42cbcc01f05b` |
+| `N12_COMPLETION_ATTEMPT_2026-09-24.md` | `ea44b95eca45195c0d6ea8caec374bb288486e6e30a036133ba96c07f0494e12` |
+| `N12_completion_attempt_2026-09-24.zip` | `7e5fba12600ef2228f2bd168e311691d14043b21a025624c1bf4938acc7b4bc2` |
+
+上述哈希指原提交字节；提取包内清单受控文件未被修改。历史整理文档移动时仅调整 Markdown 相对链接，故其字节可能与搬迁前不同。提交者的全阶证明与本机有限证书复核必须分开引用。

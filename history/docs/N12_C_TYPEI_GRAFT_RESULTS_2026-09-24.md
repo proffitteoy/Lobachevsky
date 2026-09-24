@@ -1,6 +1,6 @@
 # N=12：C–Type-I 嫁接结果与剩余算术衰减阻塞
 
-整合日期：2026-09-24。主目标仍为 $S_1/S_2\notin\mathbb Q$，等价于 Milnor B 的 $N=12$ 情形。本页接续 [C 线](N12_BREAKTHROUGH_C_NONVANISHING.md)、[A 线](N12_BREAKTHROUGH_A_INTEGER_FORM.md)及[上一轮最后阻塞](N12_FINAL_BLOCKER_RESULTS_2026-09-24.md)；[提交者报告](../experiments/results/2026-09-24-n12-c-typei-graft/N12_C_TYPEI_GRAFT_2026-09-24.md)和[完整成果包](../experiments/results/2026-09-24-n12-c-typei-graft/README.md)保留推导与证书。**本轮没有证明 $N=12$。**
+整合日期：2026-09-24。主目标仍为 $S_1/S_2\notin\mathbb Q$，等价于 Milnor B 的 $N=12$ 情形。本页接续 [C 线](N12_BREAKTHROUGH_C_NONVANISHING.md)、[A 线](N12_BREAKTHROUGH_A_INTEGER_FORM.md)及[上一轮最后阻塞](N12_FINAL_BLOCKER_RESULTS_2026-09-24.md)；[提交者报告](../../experiments/results/2026-09-24-n12-c-typei-graft/N12_C_TYPEI_GRAFT_2026-09-24.md)和[完整成果包](../../experiments/results/2026-09-24-n12-c-typei-graft/README.md)保留推导与证书。**本轮没有证明 $N=12$。**
 
 ## 全阶局部接口：已迁移，但只保证联合非零
 

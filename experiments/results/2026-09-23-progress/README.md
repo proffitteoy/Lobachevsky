@@ -1,6 +1,6 @@
 # 2026-09-23 证明推进包
 
-原始正文 progress_2026-09-23_zh.md 与成果包 lobachevsky_progress_2026-09-23.zip 已由用户删除；来源文件名及 SHA-256 见 [接收记录](../../../docs/research-intake-2026-09-23.md)。
+原始正文 progress_2026-09-23_zh.md 与成果包 lobachevsky_progress_2026-09-23.zip 已由用户删除；来源文件名及 SHA-256 见 [接收记录](../../../history/docs/research-intake-2026-09-23.md)。
 
 本目录保留接收时从成果包提取的 verify_progress.py 与 verification_results.json。接收时已核对正文与包内同名文件逐字节一致；目前正文、包内 README 和 SHA256SUMS.txt 均不在仓库内，不能仅凭本目录完成证明审稿。
 

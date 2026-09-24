@@ -2,7 +2,7 @@
 
 **后续嫁接状态：** [C–Type-I 新报告](N12_C_TYPEI_GRAFT_RESULTS_2026-09-24.md)已在一个新直接截断族上给出全阶局部非退化、两个整数目标方向联合非零及 Type-I 表示；仍缺同一族在整数化后的实数趋零估计。下文的弱单方向定理和双方向完成判据不变。
 
-整合日期：2026-09-24。主目标仍为 $S_1/S_2\notin\mathbb Q$，等价于 Milnor B 的 $N=12$ 情形。本文接续[联合 Type-I 攻关](N12_JOINT_ATTACK_FINAL_BLOCKER_2026-09-23.md)；[提交者完整报告](../experiments/results/2026-09-24-n12-final-blocker/N12_FINAL_BLOCKER_2026-09-24.md)和[复现包](../experiments/results/2026-09-24-n12-final-blocker/README.md)保留原始推导、脚本与结果。**本轮仍未证明 $N=12$。**
+整合日期：2026-09-24。主目标仍为 $S_1/S_2\notin\mathbb Q$，等价于 Milnor B 的 $N=12$ 情形。本文接续[联合 Type-I 攻关](N12_JOINT_ATTACK_FINAL_BLOCKER_2026-09-23.md)；[提交者完整报告](../../experiments/results/2026-09-24-n12-final-blocker/N12_FINAL_BLOCKER_2026-09-24.md)和[复现包](../../experiments/results/2026-09-24-n12-final-blocker/README.md)保留原始推导、脚本与结果。**本轮仍未证明 $N=12$。**
 
 ## 本轮数学结论及其限度
 

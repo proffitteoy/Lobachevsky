@@ -1,6 +1,6 @@
 # B：全阶分母约消定理
 
-**最新状态（2026-09-23）：原定的两项主要全阶子命题已有报告给出的证明；精细分母结构仍未完成。** 见[四线汇总](N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)、[B 报告](../experiments/results/2026-09-23-n12-B/B_DENOMINATOR_PROOFS.md)和[复现材料](../experiments/results/2026-09-23-n12-B/README.md)。尚待独立逐式审稿及文献优先权核对。
+**最新状态（2026-09-23）：原定的两项主要全阶子命题已有报告给出的证明；精细分母结构仍未完成。** 见[四线汇总](N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)、[B 报告](../../experiments/results/2026-09-23-n12-B/B_DENOMINATOR_PROOFS.md)和[复现材料](../../experiments/results/2026-09-23-n12-B/README.md)。尚待独立逐式审稿及文献优先权核对。
 
 令 $C_n=\binom{2n}{n}^2\binom{3n}{n}$。报告证明原 Hermite–Padé 分母多项式 $\mathcal Q_n$ 的整数系数最大公因数恰为 $C_n$，故本原 $Q_n=\mathcal Q_n/C_n$；令 $L_m=\operatorname{lcm}(1,\ldots,m)$，则对全部 $n\ge1$ 和 $\ell=0,1,2$，
 $$

@@ -4,9 +4,9 @@
 
 | 组别 | 正文及 SHA-256 | ZIP 及 SHA-256 | 复现材料 |
 |---|---|---|---|
-| 证明推进 | progress_2026-09-23_zh.md（原件已删除），72f01e47b7c32ff7b0d822f266c38ad58f8ae9e6d899ae445cd4cde2fce083b8 | lobachevsky_progress_2026-09-23.zip（原件已删除），6a200f087d087c936ecf63ad3739cdec3db18d3defba5c91ec046a2414b59bb2 | [progress](../experiments/results/2026-09-23-progress/README.md) |
-| 跨领域笔记 | research_note_zh.md（原件已删除），9634ad88803ae1b75687faa4f52b954ba15e78cda20fa36be46fcf5431faa1ee | lobachevsky_crossfield_2026-09-23.zip（原件已删除），6dcfc72221b805ba5d8379a7395d94e176f05e2552eba68de2c48e58003c45bc | [crossfield](../experiments/results/2026-09-23-crossfield/README.md) |
-| 续推 | continuation_2026-09-23_zh.md（原件已删除），c1da7aba9249a37fe73be619c4c29a8a914231ed68c905f97570d4e8ed46356b | Lobachevsky_continuation_2026-09-23.zip（原件已删除），5f8b16cf7cccbe1e3463303222ae69ce24a2dfb4bbc662b485df06d155e305d5 | [continuation](../experiments/results/2026-09-23-continuation/README.md) |
+| 证明推进 | progress_2026-09-23_zh.md（原件已删除），72f01e47b7c32ff7b0d822f266c38ad58f8ae9e6d899ae445cd4cde2fce083b8 | lobachevsky_progress_2026-09-23.zip（原件已删除），6a200f087d087c936ecf63ad3739cdec3db18d3defba5c91ec046a2414b59bb2 | [progress](../../experiments/results/2026-09-23-progress/README.md) |
+| 跨领域笔记 | research_note_zh.md（原件已删除），9634ad88803ae1b75687faa4f52b954ba15e78cda20fa36be46fcf5431faa1ee | lobachevsky_crossfield_2026-09-23.zip（原件已删除），6dcfc72221b805ba5d8379a7395d94e176f05e2552eba68de2c48e58003c45bc | [crossfield](../../experiments/results/2026-09-23-crossfield/README.md) |
+| 续推 | continuation_2026-09-23_zh.md（原件已删除），c1da7aba9249a37fe73be619c4c29a8a914231ed68c905f97570d4e8ed46356b | Lobachevsky_continuation_2026-09-23.zip（原件已删除），5f8b16cf7cccbe1e3463303222ae69ce24a2dfb4bbc662b485df06d155e305d5 | [continuation](../../experiments/results/2026-09-23-continuation/README.md) |
 
 三个包均声明以仓库提交 6cb3d972d71fd1b350e88e189add75aded1d2b84 为基线，未修改远程仓库。本地此前的成果接收记录见 [2026-09-22 记录](research-intake-2026-09-22.md)。
 

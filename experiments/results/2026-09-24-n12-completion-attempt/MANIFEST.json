@@ -1,0 +1,54 @@
+{
+  "N12_COMPLETION_ATTEMPT_2026-09-24.md": {
+    "bytes": 11217,
+    "sha256": "ea44b95eca45195c0d6ea8caec374bb288486e6e30a036133ba96c07f0494e12"
+  },
+  "README.md": {
+    "bytes": 593,
+    "sha256": "d60422ee6246e9659474c16ad627ed76695c4ed90276de3c1b3ef515f691f12c"
+  },
+  "STATUS.json": {
+    "bytes": 441,
+    "sha256": "9bc5564f894852ab5a9c19e88ce2989e7fb5a77dd1527c78740ba8f310c01d9a"
+  },
+  "input_scripts/independent_coefficients.py": {
+    "bytes": 7552,
+    "sha256": "b1c485a2bef6009e878bc3a52c5a61f81ce61900c2b3d8e6a83ea200f7d1cefd"
+  },
+  "results/environment.json": {
+    "bytes": 154,
+    "sha256": "03303d4310e84551b7869f613b4b04eeda3569d728081e445aac831acd6cca66"
+  },
+  "results/finite_relation_certificate.json": {
+    "bytes": 9286,
+    "sha256": "dfc03ef343b3bda10c943bf314a46182cfbe8e2a98c07c94af770878b002ce6b"
+  },
+  "results/pole_coefficients.json": {
+    "bytes": 35158,
+    "sha256": "64c1fc21989dace00008a9b8ac134135cdfb4c368432b710fbfca17118dbd49c"
+  },
+  "results/prior_verification_this_turn.log": {
+    "bytes": 548,
+    "sha256": "aca5fb2e1e896da8d056cfdfa683e0f77b660bd75215bd8b06edff736fa0a93e"
+  },
+  "results/verification.json": {
+    "bytes": 429,
+    "sha256": "5dfa7aac1b80536bed1d8f403538b7b59a8fe0f5036958fc0739c39a89fae885"
+  },
+  "results/verification_run.log": {
+    "bytes": 430,
+    "sha256": "e93d4203ea4b00663fb1573629c007822fb60099efd351e7eb267de92f56f3a6"
+  },
+  "scripts/finite_relation_certificate.py": {
+    "bytes": 1932,
+    "sha256": "a749cff7c367cbc9d97efdf3175c3b673fc20243d2d0faabee9ba247f2e58b88"
+  },
+  "scripts/probe_pole_coefficients.py": {
+    "bytes": 1043,
+    "sha256": "847cf1e12bf1ce7da8211d117be4b5340e007425803df65435617445f71b3f41"
+  },
+  "scripts/verify_current.py": {
+    "bytes": 3168,
+    "sha256": "e46625d035b837fb9e67f49e8f0681201791002a2348bdd5f927c3c641675929"
+  }
+}

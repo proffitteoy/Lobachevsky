@@ -10,10 +10,10 @@
 
 | 线 | 独立正文、ZIP | 提取的复现材料 | ZIP SHA-256 |
 |---|---|---|---|
-| A | [报告](../experiments/results/2026-09-23-n12-A/N12_BLOCKER_A_2026-09-23.md)；原 ZIP：N12_BLOCKER_A_2026-09-23.zip | [A 目录](../experiments/results/2026-09-23-n12-A/README.md) | 14660ddfb4b90432b3ce4575bbcdfa6e4e03ab90b6c9c8bb3009831a962f364a |
-| B | [报告](../experiments/results/2026-09-23-n12-B/B_DENOMINATOR_PROOFS.md)；原 ZIP：N12_blocker_B_2026-09-23.zip | [B 目录](../experiments/results/2026-09-23-n12-B/README.md) | 8b01746dbce7ed19424e9f65b1a871c8f9f90343c3d885b5b2977e734ec1b5b0 |
-| C | [报告](../experiments/results/2026-09-23-n12-C/N12_C_NONVANISHING_3POWER_RAYS.md)；原 ZIP：N12_C_nonvanishing_2026-09-23.zip | [C 目录](../experiments/results/2026-09-23-n12-C/README.md) | 410b55d3eeac939b69d28e8aff4662338ef8004c474df519cdaf189e10d7c6ff |
-| D | [报告](../experiments/results/2026-09-23-n12-D/N12_BLOCKER_D_2026-09-23.md)；原 ZIP：N12_blocker_D_2026-09-23.zip | [D 目录](../experiments/results/2026-09-23-n12-D/README.md) | cdda62ea6cc239cdfc80954de412a65d672463d66bdd15cdc2c1887739e51205 |
+| A | [报告](../../experiments/results/2026-09-23-n12-A/N12_BLOCKER_A_2026-09-23.md)；原 ZIP：N12_BLOCKER_A_2026-09-23.zip | [A 目录](../../experiments/results/2026-09-23-n12-A/README.md) | 14660ddfb4b90432b3ce4575bbcdfa6e4e03ab90b6c9c8bb3009831a962f364a |
+| B | [报告](../../experiments/results/2026-09-23-n12-B/B_DENOMINATOR_PROOFS.md)；原 ZIP：N12_blocker_B_2026-09-23.zip | [B 目录](../../experiments/results/2026-09-23-n12-B/README.md) | 8b01746dbce7ed19424e9f65b1a871c8f9f90343c3d885b5b2977e734ec1b5b0 |
+| C | [报告](../../experiments/results/2026-09-23-n12-C/N12_C_NONVANISHING_3POWER_RAYS.md)；原 ZIP：N12_C_nonvanishing_2026-09-23.zip | [C 目录](../../experiments/results/2026-09-23-n12-C/README.md) | 410b55d3eeac939b69d28e8aff4662338ef8004c474df519cdaf189e10d7c6ff |
+| D | [报告](../../experiments/results/2026-09-23-n12-D/N12_BLOCKER_D_2026-09-23.md)；原 ZIP：N12_blocker_D_2026-09-23.zip | [D 目录](../../experiments/results/2026-09-23-n12-D/README.md) | cdda62ea6cc239cdfc80954de412a65d672463d66bdd15cdc2c1887739e51205 |
 
 四份 ZIP 的所有成员均通过压缩包完整性检查；各自清单的 29、11、5、9 个文件哈希均匹配，独立正文与 ZIP 内同名正文逐字节相同。本机另用精确整数／有理数独立抽查了 B 的前五阶本原公因数与分子整性，以及 D 所列整数 monodromy 矩阵的乘积、二阶和六阶关系；这仍不构成全阶证明审稿。本次整合没有重跑完整脚本、逐式审完长证明或完成文献优先权调查。下面的“证明”是**报告给出的证明**，尚待独立审阅；有限计算不替代它。
 

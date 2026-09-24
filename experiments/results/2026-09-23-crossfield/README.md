@@ -1,6 +1,6 @@
 # 2026-09-23 跨领域研究包
 
-原始正文 research_note_zh.md 与成果包 lobachevsky_crossfield_2026-09-23.zip 已由用户删除；来源文件名及 SHA-256 见 [接收记录](../../../docs/research-intake-2026-09-23.md)。
+原始正文 research_note_zh.md 与成果包 lobachevsky_crossfield_2026-09-23.zip 已由用户删除；来源文件名及 SHA-256 见 [接收记录](../../../history/docs/research-intake-2026-09-23.md)。
 
 本目录保留接收时提取的 verify.py、verification_results.json 和 requirements.txt。接收时已核对正文与包内同名文件逐字节一致；目前正文不在仓库内，不能仅凭本目录完成证明审稿。
 

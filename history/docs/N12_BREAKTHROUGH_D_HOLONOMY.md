@@ -1,6 +1,6 @@
 # D：全局连接矩阵与 arithmetic holonomy
 
-**最新状态（2026-09-23）：连接、单值化和函数域独立性等解析子问题已有报告给出的完整推导；arithmetic-holonomy 容量正差仍阻塞。** 见[四线汇总](N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)、[D 报告](../experiments/results/2026-09-23-n12-D/N12_BLOCKER_D_2026-09-23.md)及[复现材料](../experiments/results/2026-09-23-n12-D/README.md)。尚未独立逐式审稿或将 CDT 定理真正用于本题。
+**最新状态（2026-09-23）：连接、单值化和函数域独立性等解析子问题已有报告给出的完整推导；arithmetic-holonomy 容量正差仍阻塞。** 见[四线汇总](N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)、[D 报告](../../experiments/results/2026-09-23-n12-D/N12_BLOCKER_D_2026-09-23.md)及[复现材料](../../experiments/results/2026-09-23-n12-D/README.md)。尚未独立逐式审稿或将 CDT 定理真正用于本题。
 
 报告给出三阶核心和非齐次扩张的精确 $0$–$\infty$ 连接矩阵、$108$ 处局部基变换、同一全局基中的整数 monodromy 及非分裂扩张。其论证还给出原八函数在 $\mathbb C(t)$ 上独立、有理 Taylor 坐标系统精确十五维，以及全阶安全 LCM 分母类型。**整数 monodromy 不等于整系数 Taylor 展开，函数域独立不等于特殊点值无关。**
 

@@ -2,7 +2,7 @@
 
 **后续状态（2026-09-24）：** [最终阻塞新报告](N12_FINAL_BLOCKER_RESULTS_2026-09-24.md)已给出单方向上界趋零的弱全阶推导和目标实数形式可恒为零的反例，并新增 d=m=40 的有限精确证书。下方“全阶加权高度与非零性”是当时的目标表述；现在必须明确推进到两独立方向同时全阶趋零，或单方向实际值在无限多个阶数上严格非零。d=32 原完整辅助向量仍未由新报告补回。
 
-日期：2026-09-23；整合日期：2026-09-24。主目标仍是证明 $S_1/S_2\notin\mathbb Q$，等价于 Milnor 猜想 B 的 $N=12$ 情形；$S_2<0$ 已在[精确约化](N12_REDUCTION.md)中证明。本文接续 [A–D 四线汇总](N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)，不是把四个突破点重新分类。[联合攻关原报告](../experiments/results/2026-09-23-n12-joint/N12_JOINT_ATTACK_2026-09-23.md)及[成果包](../experiments/results/2026-09-23-n12-joint/README.md)保留完整细节。
+日期：2026-09-23；整合日期：2026-09-24。主目标仍是证明 $S_1/S_2\notin\mathbb Q$，等价于 Milnor 猜想 B 的 $N=12$ 情形；$S_2<0$ 已在[精确约化](../../docs/N12_REDUCTION.md)中证明。本文接续 [A–D 四线汇总](N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)，不是把四个突破点重新分类。[联合攻关原报告](../../experiments/results/2026-09-23-n12-joint/N12_JOINT_ATTACK_2026-09-23.md)及[成果包](../../experiments/results/2026-09-23-n12-joint/README.md)保留完整细节。
 
 ## 来源与保留范围
 
