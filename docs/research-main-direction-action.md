@@ -15,4 +15,4 @@
 
 ## 一般 N 圆分路线的下一步
 
-按[当前状态](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)与[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)，从固定正余量 $s=n-2m$ 的最终正规族出发，在同族构造满秩整数目标矩阵，统一控制提升系数、分母、本原外幂高度与 Smith 因子，再以合并圆分余项的严格上界证明净判据量趋零。若令 $s$ 随 $m$ 增长，需要另证正规性。五个 $N$ 的 35 份有限证书仅作回归，不替代无限阶证明。
+按[当前状态](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)与[正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)，直接研究显式代数向量 $b_d$ 的整数非集中：在同一无限子列构造满秩 $Q_d$，并严格控制行误差、本原外幂高度和子式 gcd，使最终判据量趋零。需要可复核的无限量词，不能由每阶正规性、连续实斜率或 $d=255$ 的有限高度排除替代。[斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)已排除 $N\ge7$ 的旧固定余量逐点取模证书直接闭合；若重新采用旧族，应明确换用不在该禁阻范围内的证书。

@@ -1,5 +1,7 @@
 # 后续数值实验
 
+2026-09-24 新增[误差斜率包](results/2026-09-24-cyclotomic-slope/README.md)与[一般分母正滤波包](results/2026-09-24-global-chebyshev/README.md)。原 ZIP 清单分别 39 项、73 项匹配；独立副本复核斜率包 19 个模型、15 份 Bernstein 证书、10 份二幂证书，以及正滤波包 57 个模型和 7 组偶部分对照。全阶证明见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)及两份原报告；有限复核不证明 Milnor B。
+
 2026-09-24 一般 N 圆分路线：[完整原稿与 20 份有限证书](results/2026-09-24-global-cyclotomic/README.md)。原 ZIP 的 33 项清单哈希全部匹配；独立暂存副本运行 verify_results.py 通过。结构证明、满维判据与无限阶缺口见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
 
 2026-09-24 Route 2 新成果包：[卷积／Schur 结构与有限证书](results/2026-09-24-n12-route2-structural/README.md)；[无逆矩阵续推与有限证书](results/2026-09-24-n12-inverse-free-recurrence/README.md)。两包清单分别 25 项、18 项，原始提取物全部通过 SHA-256；在独立暂存副本运行三个标准库验证命令通过。全阶推导、条件性收尾及未解决的整数最小值逃逸见[完整论证稿](../docs/N12_PROOF_WITH_GAP.md)。有限验证不构成 N=12 证明。

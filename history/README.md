@@ -16,6 +16,8 @@
 | 2026-09-24 无逆矩阵续推 | [原报告](submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24.md)、[排版阅读版](submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24_READABLE.md)、[ZIP](submissions/2026-09-24/N12_inverse_free_recurrence_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-inverse-free-recurrence/README.md) | 一致等价单调 Gram、40 维系数状态、823 维线性系统；无理性仍未证明。 |
 | 2026-09-24 一般 N 圆分路线 | [原报告](submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/global_cyclotomic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-global-cyclotomic/README.md) | 全 $N$ 结构、满维判据及 Padé 原型；当时无限正规性和判据量趋零未证。 |
 | 2026-09-24 圆分算术续稿 | [原报告](submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[ZIP](submissions/2026-09-24/cyclotomic_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-cyclotomic-arithmetic/README.md) | 固定正余量最终正规性、算术下降与合并余项；净判据量趋零仍未证。 |
+| 2026-09-24 误差斜率 | [原报告](submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/cyclotomic_slope_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-cyclotomic-slope/README.md) | 对 $N\ge7$ 的旧固定余量逐点取模证书给出禁阻；共同因子与二幂分母的连续斜率仍缺整数方向。 |
+| 2026-09-24 一般分母正滤波 | [原报告](submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/global_chebyshev_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-global-chebyshev/README.md) | 全 $N$ 有理接入、每阶正规、Chebyshev 正核与有限高度证书；无限满秩整数方向仍未证。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -53,3 +55,14 @@
 ## 圆分算术与正规性续稿
 
 [原报告](submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)与[原 ZIP](submissions/2026-09-24/cyclotomic_arithmetic_2026-09-24.zip)的 SHA-256 分别为 e8092aa3485e48f33484de6a780c1deeae1b0465e03eff1f1e39c7732603cb03、b07cd48de584ba0d99d1c14aabd17fd19d64ee6a49557cce63b3861176d7c239。独立正文与 ZIP 内正文相同；63 项清单匹配。[干净证书包](../experiments/results/2026-09-24-cyclotomic-arithmetic/README.md)保留原内容，验证在独立副本运行。提交稿证明固定正余量最终正规性，但主猜想及 $N=12$ 未闭合。
+
+## 后两轮原件完整性
+
+| 文件 | SHA-256 |
+|---|---|
+| ERROR_SLOPE_RESULTS_ZH.md | 1245803dc915916a0329cde618cb750416808821d1333169bf3942612c4e98f9 |
+| cyclotomic_slope_2026-09-24.zip | e9160166ea560d6b32cb7d44c492959ee97ca74670a1ac88f986ec912de199a1 |
+| GLOBAL_FILTER_RESULTS_ZH.md | 69c6f1188eb490120f185eaa3a6ce10bc607387ae443108f10cbcb713e4b6cff |
+| global_chebyshev_2026-09-24.zip | 718ef148f48986a317dc6abb2b5d4d10b9cfa412dd435b62423bc0b3a2c95ae2 |
+
+独立正文分别与 ZIP 内正文逐字节相同；两包清单受控文件分别 39 项、73 项匹配，有限验证只在独立副本运行。

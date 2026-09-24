@@ -1,0 +1,102 @@
+[
+  {
+    "N": 8,
+    "m": 1,
+    "denominator": "3600",
+    "decimal_digits": 4,
+    "log_D_over_m_diagnostic": 8.1886891244442,
+    "r_log_D_over_m_diagnostic": 16.3773782488884,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 8,
+    "m": 2,
+    "denominator": "1587600",
+    "decimal_digits": 7,
+    "log_D_over_m_diagnostic": 7.138866999945524,
+    "r_log_D_over_m_diagnostic": 14.277733999891048,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 8,
+    "m": 4,
+    "denominator": "9382336563600",
+    "decimal_digits": 13,
+    "log_D_over_m_diagnostic": 7.467462487130824,
+    "r_log_D_over_m_diagnostic": 14.934924974261648,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 8,
+    "m": 8,
+    "denominator": "36202059181067244675210000",
+    "decimal_digits": 26,
+    "log_D_over_m_diagnostic": 7.35639477906574,
+    "r_log_D_over_m_diagnostic": 14.71278955813148,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 8,
+    "m": 16,
+    "denominator": "5459980411117953826732485334197995340621035492010000",
+    "decimal_digits": 52,
+    "log_D_over_m_diagnostic": 7.4455803090462105,
+    "r_log_D_over_m_diagnostic": 14.891160618092421,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 16,
+    "m": 1,
+    "denominator": "768398400",
+    "decimal_digits": 9,
+    "log_D_over_m_diagnostic": 20.45981890660768,
+    "r_log_D_over_m_diagnostic": 81.83927562643072,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 16,
+    "m": 2,
+    "denominator": "13548093997838400",
+    "decimal_digits": 17,
+    "log_D_over_m_diagnostic": 18.572511133988034,
+    "r_log_D_over_m_diagnostic": 74.29004453595213,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 16,
+    "m": 4,
+    "denominator": "260654826103684161661512000",
+    "decimal_digits": 27,
+    "log_D_over_m_diagnostic": 15.206309814636981,
+    "r_log_D_over_m_diagnostic": 60.825239258547924,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 16,
+    "m": 8,
+    "denominator": "32679802754011326304269502220286401445397104431510520000",
+    "decimal_digits": 56,
+    "log_D_over_m_diagnostic": 15.978294031996636,
+    "r_log_D_over_m_diagnostic": 63.913176127986546,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  },
+  {
+    "N": 16,
+    "m": 16,
+    "denominator": "11953896877434577796014526696001556222034576224903821113675121194414942273836797513583880453365114106757729000000",
+    "decimal_digits": 113,
+    "log_D_over_m_diagnostic": 16.12925016538051,
+    "r_log_D_over_m_diagnostic": 64.51700066152203,
+    "target_decay_log_2": 0.6931471805599453,
+    "status": "Raw denominator diagnostic, not an optimized arithmetic obstruction theorem."
+  }
+]

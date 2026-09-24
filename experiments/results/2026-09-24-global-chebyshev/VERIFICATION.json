@@ -1,0 +1,1206 @@
+{
+  "status": "all stored finite cases verified; no asymptotic integer-frame theorem",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sympy": "1.14.0",
+  "total_models": 57,
+  "matrix_factorization_checks": 35,
+  "records": [
+    {
+      "file": "N12_d127_chebyshev.json",
+      "N": 12,
+      "d": 127,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 8.442358565833319e-49,
+      "excluded_relation_height": "2047719542621849285983116946575430904081409062118",
+      "diagnostics": {
+        "precision_decimal_digits": 191,
+        "max_actual_error_over_certified_delta": "0.663978354845",
+        "max_actual_row_form": "3.05183113355e-49",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N12_d15_chebyshev.json",
+      "N": 12,
+      "d": 15,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 6.664303660330971e-06,
+      "excluded_relation_height": "259405",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.654681547044",
+        "max_actual_row_form": "2.91206411947e-6",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N12_d1_chebyshev.json",
+      "N": 12,
+      "d": 1,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.8925084911979791,
+      "excluded_relation_height": "1",
+      "diagnostics": {
+        "precision_decimal_digits": 90,
+        "max_actual_error_over_certified_delta": "0.679608174044",
+        "max_actual_row_form": "0.713816655698",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N12_d255_chebyshev.json",
+      "N": 12,
+      "d": 255,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 9.62963063206596e-98,
+      "excluded_relation_height": "17952487776126613565990595578704203625651703669477085743273090579128308251417347798732588640698499",
+      "diagnostics": {
+        "precision_decimal_digits": 294,
+        "max_actual_error_over_certified_delta": "0.664717282108",
+        "max_actual_row_form": "4.98203248411e-98",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N12_d31_chebyshev.json",
+      "N": 12,
+      "d": 31,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 4.375452360174853e-12,
+      "excluded_relation_height": "395103893220",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.659671244966",
+        "max_actual_row_form": "3.57509803856e-12",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N12_d3_chebyshev.json",
+      "N": 12,
+      "d": 3,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.16154793052127586,
+      "excluded_relation_height": "10",
+      "diagnostics": {
+        "precision_decimal_digits": 92,
+        "max_actual_error_over_certified_delta": "0.670367506012",
+        "max_actual_row_form": "0.111566754275",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N12_d63_chebyshev.json",
+      "N": 12,
+      "d": 63,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 2.74464112668638e-24,
+      "excluded_relation_height": "629866777590309089194833",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.662505043877",
+        "max_actual_row_form": "1.44186499415e-24",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N12_d7_chebyshev.json",
+      "N": 12,
+      "d": 7,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.010766330532515836,
+      "excluded_relation_height": "160",
+      "diagnostics": {
+        "precision_decimal_digits": 95,
+        "max_actual_error_over_certified_delta": "0.648632061732",
+        "max_actual_row_form": "0.00347080974868",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N15_d127_chebyshev.json",
+      "N": 15,
+      "d": 127,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 8.421410363200303e-24,
+      "excluded_relation_height": "63094701596479630082579",
+      "diagnostics": {
+        "precision_decimal_digits": 191,
+        "max_actual_error_over_certified_delta": "0.276431402379",
+        "max_actual_row_form": "3.21355609857e-73",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N15_d15_chebyshev.json",
+      "N": 15,
+      "d": 15,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.01742323486349409,
+      "excluded_relation_height": "30",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.258793508625",
+        "max_actual_row_form": "9.64800675926e-9",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N15_d1_chebyshev.json",
+      "N": 15,
+      "d": 1,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 5.71130213498089,
+      "excluded_relation_height": "0",
+      "diagnostics": {
+        "precision_decimal_digits": 90,
+        "max_actual_error_over_certified_delta": "0.282823265479",
+        "max_actual_row_form": "4.78211736499",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N15_d255_chebyshev.json",
+      "N": 15,
+      "d": 255,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 1.5822766634247438e-48,
+      "excluded_relation_height": "335811294048637834362790777819900997649445703786",
+      "diagnostics": {
+        "precision_decimal_digits": 294,
+        "max_actual_error_over_certified_delta": "0.28009341268",
+        "max_actual_row_form": "1.6338226493e-146",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N15_d31_chebyshev.json",
+      "N": 15,
+      "d": 31,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 1.8662787353663423e-05,
+      "excluded_relation_height": "28470",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.265622650425",
+        "max_actual_row_form": "2.58886952263e-16",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N15_d3_chebyshev.json",
+      "N": 15,
+      "d": 3,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 3.3876873527193765,
+      "excluded_relation_height": "0",
+      "diagnostics": {
+        "precision_decimal_digits": 92,
+        "max_actual_error_over_certified_delta": "0.257708980546",
+        "max_actual_row_form": "0.132533741347",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N15_d63_chebyshev.json",
+      "N": 15,
+      "d": 63,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 1.5059382012996135e-11,
+      "excluded_relation_height": "35283411592",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.271621742054",
+        "max_actual_row_form": "1.26931584087e-34",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N15_d7_chebyshev.json",
+      "N": 15,
+      "d": 7,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.8451713579608716,
+      "excluded_relation_height": "0",
+      "diagnostics": {
+        "precision_decimal_digits": 95,
+        "max_actual_error_over_certified_delta": "0.252823593255",
+        "max_actual_row_form": "0.014177631263",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N16_d127_chebyshev.json",
+      "N": 16,
+      "d": 127,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 3.5015118655097346e-24,
+      "excluded_relation_height": "83573656071313713365476",
+      "diagnostics": {
+        "precision_decimal_digits": 191,
+        "max_actual_error_over_certified_delta": "0.343984057489",
+        "max_actual_row_form": "2.28624500155e-72",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N16_d15_chebyshev.json",
+      "N": 16,
+      "d": 15,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.007394362429049531,
+      "excluded_relation_height": "39",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.341171592574",
+        "max_actual_row_form": "6.1365561473e-8",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N16_d1_chebyshev.json",
+      "N": 16,
+      "d": 1,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 2.737450332053463,
+      "excluded_relation_height": "0",
+      "diagnostics": {
+        "precision_decimal_digits": 90,
+        "max_actual_error_over_certified_delta": "0.381125937172",
+        "max_actual_row_form": "2.6337073354",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N16_d255_chebyshev.json",
+      "N": 16,
+      "d": 255,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 9.624605490425089e-49,
+      "excluded_relation_height": "304047941153388428428861338236740863177577392917",
+      "diagnostics": {
+        "precision_decimal_digits": 294,
+        "max_actual_error_over_certified_delta": "0.344169495817",
+        "max_actual_row_form": "1.18643319657e-145",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N16_d31_chebyshev.json",
+      "N": 16,
+      "d": 31,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 5.5699796683647e-06,
+      "excluded_relation_height": "52537",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.342648851",
+        "max_actual_row_form": "4.6299024072e-17",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N16_d3_chebyshev.json",
+      "N": 16,
+      "d": 3,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 1.9594079839319847,
+      "excluded_relation_height": "0",
+      "diagnostics": {
+        "precision_decimal_digits": 92,
+        "max_actual_error_over_certified_delta": "0.397028679624",
+        "max_actual_row_form": "0.64616051463",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N16_d63_chebyshev.json",
+      "N": 16,
+      "d": 63,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 7.376323525971513e-12,
+      "excluded_relation_height": "39672086961",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.343556035592",
+        "max_actual_row_form": "2.2922857873e-35",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N16_d7_chebyshev.json",
+      "N": 16,
+      "d": 7,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.20081053082168865,
+      "excluded_relation_height": "1",
+      "diagnostics": {
+        "precision_decimal_digits": 95,
+        "max_actual_error_over_certified_delta": "0.342394278166",
+        "max_actual_row_form": "0.000103356694715",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N20_d15_chebyshev.json",
+      "N": 20,
+      "d": 15,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.006830090531283309,
+      "excluded_relation_height": "53",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.550778240537",
+        "max_actual_row_form": "3.14805611737e-9",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N20_d31_chebyshev.json",
+      "N": 20,
+      "d": 31,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 1.1101385730158051e-05,
+      "excluded_relation_height": "32712",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.556911544049",
+        "max_actual_row_form": "8.20614916902e-17",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N20_d63_chebyshev.json",
+      "N": 20,
+      "d": 63,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 6.631623546324726e-12,
+      "excluded_relation_height": "54761254686",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.560460078209",
+        "max_actual_row_form": "1.68595239606e-35",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N24_d15_chebyshev.json",
+      "N": 24,
+      "d": 15,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.010119158492948423,
+      "excluded_relation_height": "41",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.591647321069",
+        "max_actual_row_form": "1.1582330737e-7",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N24_d31_chebyshev.json",
+      "N": 24,
+      "d": 31,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 8.154739058317407e-06,
+      "excluded_relation_height": "52010",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.60270401594",
+        "max_actual_row_form": "2.34650632303e-18",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N24_d63_chebyshev.json",
+      "N": 24,
+      "d": 63,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 6.2159658800678624e-12,
+      "excluded_relation_height": "68232539576",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.610473167385",
+        "max_actual_row_form": "9.6396871932e-37",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N30_d15_chebyshev.json",
+      "N": 30,
+      "d": 15,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.008911756565281377,
+      "excluded_relation_height": "56",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.545510515746",
+        "max_actual_row_form": "1.13500157824e-7",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N30_d31_chebyshev.json",
+      "N": 30,
+      "d": 31,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 2.5687319393016517e-05,
+      "excluded_relation_height": "19752",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.558109198814",
+        "max_actual_row_form": "2.97574802407e-18",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N30_d63_chebyshev.json",
+      "N": 30,
+      "d": 63,
+      "r": 4,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 7.266343799015895e-12,
+      "excluded_relation_height": "69826532638",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.569151047914",
+        "max_actual_row_form": "1.73600119539e-36",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N5_d127_chebyshev.json",
+      "N": 5,
+      "d": 127,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 1.0012854824305727e-48,
+      "excluded_relation_height": "1694622741143332910506343719938044589394856226484",
+      "diagnostics": {
+        "precision_decimal_digits": 191,
+        "max_actual_error_over_certified_delta": "0.380283237208",
+        "max_actual_row_form": "8.94396798212e-49",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N5_d15_chebyshev.json",
+      "N": 5,
+      "d": 15,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 1.2316234337503848e-05,
+      "excluded_relation_height": "137769",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.381086621997",
+        "max_actual_row_form": "1.23068314e-5",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N5_d1_chebyshev.json",
+      "N": 5,
+      "d": 1,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.9522591349878381,
+      "excluded_relation_height": "1",
+      "diagnostics": {
+        "precision_decimal_digits": 90,
+        "max_actual_error_over_certified_delta": "0.405816009211",
+        "max_actual_row_form": "0.472755610526",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N5_d255_chebyshev.json",
+      "N": 5,
+      "d": 255,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 5.582171625986468e-98,
+      "excluded_relation_height": "30396792907700449914686348477772070200075621675899527714164305957475742634898160778688242447079486",
+      "diagnostics": {
+        "precision_decimal_digits": 294,
+        "max_actual_error_over_certified_delta": "0.380314241086",
+        "max_actual_row_form": "2.84347120209e-98",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N5_d31_chebyshev.json",
+      "N": 5,
+      "d": 31,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 4.103376506809125e-12,
+      "excluded_relation_height": "413513394661",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.380363607644",
+        "max_actual_row_form": "1.54562943544e-12",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N5_d3_chebyshev.json",
+      "N": 5,
+      "d": 3,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.25687143532875645,
+      "excluded_relation_height": "6",
+      "diagnostics": {
+        "precision_decimal_digits": 92,
+        "max_actual_error_over_certified_delta": "0.422565343548",
+        "max_actual_row_form": "0.138012610448",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N5_d63_chebyshev.json",
+      "N": 5,
+      "d": 63,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 3.407841137657392e-24,
+      "excluded_relation_height": "497910870948031274378403",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.38026401717",
+        "max_actual_row_form": "7.27296837281e-25",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N5_d7_chebyshev.json",
+      "N": 5,
+      "d": 7,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.003600717169682474,
+      "excluded_relation_height": "471",
+      "diagnostics": {
+        "precision_decimal_digits": 95,
+        "max_actual_error_over_certified_delta": "0.385367041392",
+        "max_actual_row_form": "0.0025090964294",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N7_d127_chebyshev.json",
+      "N": 7,
+      "d": 127,
+      "r": 3,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 1.9826052517629007e-32,
+      "excluded_relation_height": "29197558197822847590636182891782",
+      "diagnostics": {
+        "precision_decimal_digits": 191,
+        "max_actual_error_over_certified_delta": "0.291309668481",
+        "max_actual_row_form": "2.24879196898e-65",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N7_d15_chebyshev.json",
+      "N": 7,
+      "d": 15,
+      "r": 3,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.0010430012785635986,
+      "excluded_relation_height": "555",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.288927787126",
+        "max_actual_row_form": "5.16072825045e-8",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N7_d31_chebyshev.json",
+      "N": 7,
+      "d": 31,
+      "r": 3,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 1.048518144785628e-07,
+      "excluded_relation_height": "5520861",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.290199869012",
+        "max_actual_row_form": "2.37351463635e-16",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N7_d63_chebyshev.json",
+      "N": 7,
+      "d": 63,
+      "r": 3,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 3.410073063967665e-16,
+      "excluded_relation_height": "1697536420357631",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.290946349403",
+        "max_actual_row_form": "1.45770785797e-32",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N8_d127_chebyshev.json",
+      "N": 8,
+      "d": 127,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 2.7782790023335617e-49,
+      "excluded_relation_height": "4997975046297846175219010571625933604924985534181",
+      "diagnostics": {
+        "precision_decimal_digits": 191,
+        "max_actual_error_over_certified_delta": "0.424905148546",
+        "max_actual_row_form": "2.28204097016e-49",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N8_d15_chebyshev.json",
+      "N": 8,
+      "d": 15,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 3.084118758487523e-06,
+      "excluded_relation_height": "450234",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.424566410048",
+        "max_actual_row_form": "2.26162393256e-6",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N8_d1_chebyshev.json",
+      "N": 8,
+      "d": 1,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.8492289668122381,
+      "excluded_relation_height": "1",
+      "diagnostics": {
+        "precision_decimal_digits": 90,
+        "max_actual_error_over_certified_delta": "0.4327026904",
+        "max_actual_row_form": "0.647685482976",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N8_d255_chebyshev.json",
+      "N": 8,
+      "d": 255,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 4.219698247169087e-98,
+      "excluded_relation_height": "32907019203641183570947503492461844050370511745253364195344018108339838568974262489801714444800178",
+      "diagnostics": {
+        "precision_decimal_digits": 294,
+        "max_actual_error_over_certified_delta": "0.424960421423",
+        "max_actual_row_form": "1.76136728715e-98",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N8_d31_chebyshev.json",
+      "N": 8,
+      "d": 31,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 2.050668981363154e-12,
+      "excluded_relation_height": "677133620858",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.424604815302",
+        "max_actual_row_form": "8.75480921166e-13",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N8_d3_chebyshev.json",
+      "N": 8,
+      "d": 3,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.09837044564999317,
+      "excluded_relation_height": "14",
+      "diagnostics": {
+        "precision_decimal_digits": 92,
+        "max_actual_error_over_certified_delta": "0.439669946086",
+        "max_actual_row_form": "0.0932059465791",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N8_d63_chebyshev.json",
+      "N": 8,
+      "d": 63,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 2.4270493807729648e-24,
+      "excluded_relation_height": "572125529678925982145696",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.424790690907",
+        "max_actual_row_form": "1.74827454085e-24",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N8_d7_chebyshev.json",
+      "N": 8,
+      "d": 7,
+      "r": 2,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.0029843061547633358,
+      "excluded_relation_height": "465",
+      "diagnostics": {
+        "precision_decimal_digits": 95,
+        "max_actual_error_over_certified_delta": "0.426362666012",
+        "max_actual_row_form": "0.00191691496772",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N9_d127_chebyshev.json",
+      "N": 9,
+      "d": 127,
+      "r": 3,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 1.9422903844304254e-32,
+      "excluded_relation_height": "36443296502299076005197170764718",
+      "diagnostics": {
+        "precision_decimal_digits": 191,
+        "max_actual_error_over_certified_delta": "0.367491715224",
+        "max_actual_row_form": "2.90040217519e-65",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N9_d15_chebyshev.json",
+      "N": 9,
+      "d": 15,
+      "r": 3,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 0.0009210700370531455,
+      "excluded_relation_height": "768",
+      "diagnostics": {
+        "precision_decimal_digits": 102,
+        "max_actual_error_over_certified_delta": "0.356714806654",
+        "max_actual_row_form": "3.81017894629e-8",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N9_d31_chebyshev.json",
+      "N": 9,
+      "d": 31,
+      "r": 3,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": true,
+      "Xi_display": 8.405426511687903e-08,
+      "excluded_relation_height": "8421162",
+      "diagnostics": {
+        "precision_decimal_digits": 114,
+        "max_actual_error_over_certified_delta": "0.361984442747",
+        "max_actual_row_form": "2.99297018916e-16",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    },
+    {
+      "file": "N9_d63_chebyshev.json",
+      "N": 9,
+      "d": 63,
+      "r": 3,
+      "exact_filter_checked": true,
+      "beta_independent_prefix_reconstruction": true,
+      "root_and_interval_checked": true,
+      "exact_integer_frame_bound_checked": true,
+      "auxiliary_coefficient_matrix_checked": false,
+      "Xi_display": 4.225163854623045e-16,
+      "excluded_relation_height": "1675283298088270",
+      "diagnostics": {
+        "precision_decimal_digits": 140,
+        "max_actual_error_over_certified_delta": "0.365413097212",
+        "max_actual_row_form": "1.60408356417e-32",
+        "role": "diagnostic only; not used to build bounds or decide zero"
+      }
+    }
+  ],
+  "rational_limit_counterexamples": [
+    {
+      "m": 1,
+      "k": "1",
+      "basis_coefficient_det": "3/4",
+      "fixed_relation_in_limit": [
+        2,
+        -1
+      ],
+      "limit_vector": [
+        1,
+        2
+      ],
+      "finite_basis_nonzero": true
+    },
+    {
+      "m": 2,
+      "k": "2",
+      "basis_coefficient_det": "3/4",
+      "fixed_relation_in_limit": [
+        2,
+        -1
+      ],
+      "limit_vector": [
+        1,
+        2
+      ],
+      "finite_basis_nonzero": true
+    },
+    {
+      "m": 4,
+      "k": "11",
+      "basis_coefficient_det": "33/32",
+      "fixed_relation_in_limit": [
+        2,
+        -1
+      ],
+      "limit_vector": [
+        1,
+        2
+      ],
+      "finite_basis_nonzero": true
+    },
+    {
+      "m": 8,
+      "k": "181",
+      "basis_coefficient_det": "543/512",
+      "fixed_relation_in_limit": [
+        2,
+        -1
+      ],
+      "limit_vector": [
+        1,
+        2
+      ],
+      "finite_basis_nonzero": true
+    },
+    {
+      "m": 16,
+      "k": "46340",
+      "basis_coefficient_det": "34755/32768",
+      "fixed_relation_in_limit": [
+        2,
+        -1
+      ],
+      "limit_vector": [
+        1,
+        2
+      ],
+      "finite_basis_nonzero": true
+    },
+    {
+      "m": 32,
+      "k": "3037000499",
+      "basis_coefficient_det": "9111001497/8589934592",
+      "fixed_relation_in_limit": [
+        2,
+        -1
+      ],
+      "limit_vector": [
+        1,
+        2
+      ],
+      "finite_basis_nonzero": true
+    },
+    {
+      "m": 64,
+      "k": "13043817825332782212",
+      "basis_coefficient_det": "9782863368999586659/9223372036854775808",
+      "fixed_relation_in_limit": [
+        2,
+        -1
+      ],
+      "limit_vector": [
+        1,
+        2
+      ],
+      "finite_basis_nonzero": true
+    },
+    {
+      "m": 128,
+      "k": "240615969168004511545033772477625056927",
+      "basis_coefficient_det": "721847907504013534635101317432875170781/680564733841876926926749214863536422912",
+      "fixed_relation_in_limit": [
+        2,
+        -1
+      ],
+      "limit_vector": [
+        1,
+        2
+      ],
+      "finite_basis_nonzero": true
+    }
+  ]
+}

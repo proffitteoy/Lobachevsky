@@ -1,0 +1,26 @@
+{
+  "date": "2026-09-24",
+  "main_conjecture_proved": false,
+  "N12_proved": false,
+  "remote_repository_modified": false,
+  "analytic_results": [
+    "rational odd-to-even descent",
+    "exact all-degree normality for positive scalar kernels at every denominator",
+    "explicit algebraic approximations and rational error bounds",
+    "positive Chebyshev supremum extremality",
+    "positive-moment exponential optimality",
+    "all-fixed-N continuous real slopes"
+  ],
+  "missing": "An infinite family of full-rank integer frames with certified minor-weighted errors tending to zero.",
+  "finite_target_certificates": 57,
+  "finite_auxiliary_factorizations_checked": 35,
+  "natural_even_parity_controls": 7,
+  "finite_height_exclusion_conservative": {
+    "5": "10^97",
+    "8": "10^97",
+    "12": "10^97",
+    "15": "10^47",
+    "16": "10^47"
+  },
+  "evidence": "Proofs supplied in Chinese report; not externally peer reviewed; finite checks are not asymptotic proofs."
+}

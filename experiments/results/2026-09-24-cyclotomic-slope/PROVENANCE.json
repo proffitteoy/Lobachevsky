@@ -1,0 +1,15 @@
+{
+  "input_archive": "cyclotomic_arithmetic_2026-09-24.zip",
+  "input_sha256": "b07cd48de584ba0d99d1c14aabd17fd19d64ee6a49557cce63b3861176d7c239",
+  "inherited_helpers": [
+    "reference/global_cyclotomic.py",
+    "cancellation_refinement.py",
+    "subdivision_bound.py"
+  ],
+  "new_programs": [
+    "shared_factor.py",
+    "power_two_certificate.py",
+    "slope_profiles.py",
+    "verify_slope_package.py"
+  ]
+}

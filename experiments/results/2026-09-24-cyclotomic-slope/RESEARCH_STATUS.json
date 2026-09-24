@@ -1,0 +1,25 @@
+{
+  "date": "2026-09-24",
+  "Milnor_B_proved": false,
+  "N12_proved": false,
+  "old_local_factor_fixed_slack_absolute_integral_route": "excluded for N>=7 by a uniform lower bound on the final criterion for every full-rank integer target matrix",
+  "shared_factor_all_order_normality": "proved for N=2^k (k>=3), s=1, every m>=0",
+  "shared_factor_N12_normality": "proved eventually, s=1",
+  "continuous_error_slopes": "proved for shared-factor power-of-two denominators; one zero rate and r-1 rates log(2)",
+  "missing": "all-order full-rank integer frames meeting the height/error budget; complete all-N extension",
+  "proof_status": "self-contained mathematical derivations, not externally peer-reviewed",
+  "remote_repository_modified": false,
+  "finite_tests": {
+    "exact_models": 19,
+    "Bernstein_certificates": 15,
+    "power_two_certificates": 10,
+    "local_basis_diagnostics": 12,
+    "exact_integer_matrix_examples": 75
+  },
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5"
+  }
+}

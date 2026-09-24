@@ -1,0 +1,327 @@
+{
+  "status": "All listed exact checks passed; numerical checks are diagnostics only.",
+  "main_conjecture_proved": false,
+  "exact_models": [
+    {
+      "file": "N12_m1_s1.json",
+      "N": 12,
+      "m": 1,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 7
+    },
+    {
+      "file": "N12_m2_s1.json",
+      "N": 12,
+      "m": 2,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 11
+    },
+    {
+      "file": "N12_m4_s1.json",
+      "N": 12,
+      "m": 4,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 19
+    },
+    {
+      "file": "N15_m1_s1.json",
+      "N": 15,
+      "m": 1,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 13
+    },
+    {
+      "file": "N15_m2_s1.json",
+      "N": 15,
+      "m": 2,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 21
+    },
+    {
+      "file": "N15_m4_s1.json",
+      "N": 15,
+      "m": 4,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 37
+    },
+    {
+      "file": "N16_m16_s1.json",
+      "N": 16,
+      "m": 16,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 133
+    },
+    {
+      "file": "N16_m1_s1.json",
+      "N": 16,
+      "m": 1,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 13
+    },
+    {
+      "file": "N16_m2_s1.json",
+      "N": 16,
+      "m": 2,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 21
+    },
+    {
+      "file": "N16_m4_s1.json",
+      "N": 16,
+      "m": 4,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 37
+    },
+    {
+      "file": "N16_m8_s1.json",
+      "N": 16,
+      "m": 8,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 69
+    },
+    {
+      "file": "N5_m1_s1.json",
+      "N": 5,
+      "m": 1,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 7
+    },
+    {
+      "file": "N5_m2_s1.json",
+      "N": 5,
+      "m": 2,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 11
+    },
+    {
+      "file": "N5_m4_s1.json",
+      "N": 5,
+      "m": 4,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 19
+    },
+    {
+      "file": "N8_m16_s1.json",
+      "N": 8,
+      "m": 16,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 67
+    },
+    {
+      "file": "N8_m1_s1.json",
+      "N": 8,
+      "m": 1,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 7
+    },
+    {
+      "file": "N8_m2_s1.json",
+      "N": 8,
+      "m": 2,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 11
+    },
+    {
+      "file": "N8_m4_s1.json",
+      "N": 8,
+      "m": 4,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 19
+    },
+    {
+      "file": "N8_m8_s1.json",
+      "N": 8,
+      "m": 8,
+      "exact_solve_and_nonzero_determinant": true,
+      "common_factor": true,
+      "integer_endpoints": true,
+      "Taylor_vanishing_order": 35
+    }
+  ],
+  "Bernstein_bounds": [
+    {
+      "N": 5,
+      "m": 1,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 5,
+      "m": 2,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 5,
+      "m": 4,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 8,
+      "m": 1,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 8,
+      "m": 2,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 8,
+      "m": 4,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 12,
+      "m": 1,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 12,
+      "m": 2,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 12,
+      "m": 4,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 15,
+      "m": 1,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 15,
+      "m": 2,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 15,
+      "m": 4,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 16,
+      "m": 1,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 16,
+      "m": 2,
+      "rational_Bernstein_certificate_recomputed": true
+    },
+    {
+      "N": 16,
+      "m": 4,
+      "rational_Bernstein_certificate_recomputed": true
+    }
+  ],
+  "power_of_two_certificates": [
+    {
+      "N": 8,
+      "m": 1,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.30596700661975910124217612902282833795950013624252762300901264081597620735616779134716338458582321731396588302"
+    },
+    {
+      "N": 8,
+      "m": 2,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.30962967453361039343726974988059798228896555592916666852563820118837786521167352109194138367432439092361400858"
+    },
+    {
+      "N": 8,
+      "m": 4,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.31449756886785134112749405635765285320456507745259884045714256452807774771914606257177613365597443321215952316"
+    },
+    {
+      "N": 8,
+      "m": 8,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.32012863368984982597051735048077838422114967737614556055159417931813047464926158869108048801365194304627801152"
+    },
+    {
+      "N": 8,
+      "m": 16,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.32590587328534995495989584334468407664704331370026723832382331010195716193131112623717383279428009475103522314"
+    },
+    {
+      "N": 16,
+      "m": 1,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.24898251723114476798019573076808605717012618447786482784145226651729449795761507612633061664448447675712921776"
+    },
+    {
+      "N": 16,
+      "m": 2,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.26341371228175407200655311019426013267053131995531902577065505371193092248537522413744481559714631407750499229"
+    },
+    {
+      "N": 16,
+      "m": 4,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.28017585238766735289551162197478736097039748997304801835492325202357862877740209202659791065361772995539488164"
+    },
+    {
+      "N": 16,
+      "m": 8,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.29577972907721753155913240193720009267694068830430928683697274789982085253589986509000851622442152798688531894"
+    },
+    {
+      "N": 16,
+      "m": 16,
+      "beta_equals_independent_finite_sum_exact": true,
+      "rational_certificate_recomputed": true,
+      "maximum_basis_error_to_bound_ratio_diagnostic": "0.30717626132063308985374981636492807701290206377488752550272100499311006120045381239490688518763654274966114805"
+    }
+  ],
+  "numerical_dps": 110
+}

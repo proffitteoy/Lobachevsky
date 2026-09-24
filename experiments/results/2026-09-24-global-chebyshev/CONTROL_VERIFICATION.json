@@ -1,0 +1,77 @@
+{
+  "status": "all seven finite controls independently re-read and verified",
+  "target_relation": "11*f_1_plus(1)+13*f_5_plus(1)=0",
+  "not_a_counterexample_to_Milnor_B": true,
+  "records": [
+    {
+      "d": 1,
+      "independent_prefix_sum": true,
+      "root_interval": true,
+      "exact_error_bound": true,
+      "finite_algebraic_basis": true,
+      "exact_integer_certificate": true,
+      "Xi_display": 5.777102466903745,
+      "excluded_relation_height": "0"
+    },
+    {
+      "d": 3,
+      "independent_prefix_sum": true,
+      "root_interval": true,
+      "exact_error_bound": true,
+      "finite_algebraic_basis": true,
+      "exact_integer_certificate": true,
+      "Xi_display": 0.22357643103553057,
+      "excluded_relation_height": "7"
+    },
+    {
+      "d": 7,
+      "independent_prefix_sum": true,
+      "root_interval": true,
+      "exact_error_bound": true,
+      "finite_algebraic_basis": true,
+      "exact_integer_certificate": true,
+      "Xi_display": 0.13714589542514646,
+      "excluded_relation_height": "12"
+    },
+    {
+      "d": 15,
+      "independent_prefix_sum": true,
+      "root_interval": true,
+      "exact_error_bound": true,
+      "finite_algebraic_basis": true,
+      "exact_integer_certificate": true,
+      "Xi_display": 0.13707783895296774,
+      "excluded_relation_height": "12"
+    },
+    {
+      "d": 31,
+      "independent_prefix_sum": true,
+      "root_interval": true,
+      "exact_error_bound": true,
+      "finite_algebraic_basis": true,
+      "exact_integer_certificate": true,
+      "Xi_display": 0.13707783890401887,
+      "excluded_relation_height": "12"
+    },
+    {
+      "d": 63,
+      "independent_prefix_sum": true,
+      "root_interval": true,
+      "exact_error_bound": true,
+      "finite_algebraic_basis": true,
+      "exact_integer_certificate": true,
+      "Xi_display": 0.13707783890401887,
+      "excluded_relation_height": "12"
+    },
+    {
+      "d": 127,
+      "independent_prefix_sum": true,
+      "root_interval": true,
+      "exact_error_bound": true,
+      "finite_algebraic_basis": true,
+      "exact_integer_certificate": true,
+      "Xi_display": 0.13707783890401887,
+      "excluded_relation_height": "12"
+    }
+  ]
+}
