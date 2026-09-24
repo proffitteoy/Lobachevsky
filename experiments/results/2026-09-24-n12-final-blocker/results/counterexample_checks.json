@@ -1,0 +1,109 @@
+{
+  "checks": [
+    {
+      "m": 1,
+      "d": 2,
+      "g": "3",
+      "projection": [
+        -2,
+        1
+      ],
+      "order_exactly_m": true,
+      "residual_leading_coefficient": "-1",
+      "evaluated_form_identically_zero": true,
+      "Cauchy_bound_symbolic": "10*(2-sqrt(3))**m"
+    },
+    {
+      "m": 2,
+      "d": 3,
+      "g": "18",
+      "projection": [
+        -2,
+        1
+      ],
+      "order_exactly_m": true,
+      "residual_leading_coefficient": "-1",
+      "evaluated_form_identically_zero": true,
+      "Cauchy_bound_symbolic": "10*(2-sqrt(3))**m"
+    },
+    {
+      "m": 4,
+      "d": 5,
+      "g": "972",
+      "projection": [
+        -2,
+        1
+      ],
+      "order_exactly_m": true,
+      "residual_leading_coefficient": "-3",
+      "evaluated_form_identically_zero": true,
+      "Cauchy_bound_symbolic": "10*(2-sqrt(3))**m"
+    },
+    {
+      "m": 8,
+      "d": 9,
+      "g": "5511240",
+      "projection": [
+        -2,
+        1
+      ],
+      "order_exactly_m": true,
+      "residual_leading_coefficient": "-105",
+      "evaluated_form_identically_zero": true,
+      "Cauchy_bound_symbolic": "10*(2-sqrt(3))**m"
+    },
+    {
+      "m": 16,
+      "d": 17,
+      "g": "31024632759120",
+      "projection": [
+        -2,
+        1
+      ],
+      "order_exactly_m": true,
+      "residual_leading_coefficient": "-45045",
+      "evaluated_form_identically_zero": true,
+      "Cauchy_bound_symbolic": "10*(2-sqrt(3))**m"
+    },
+    {
+      "m": 32,
+      "d": 33,
+      "g": "267582698853775482897237117600",
+      "projection": [
+        -2,
+        1
+      ],
+      "order_exactly_m": true,
+      "residual_leading_coefficient": "-4512611027925",
+      "evaluated_form_identically_zero": true,
+      "Cauchy_bound_symbolic": "10*(2-sqrt(3))**m"
+    },
+    {
+      "m": 64,
+      "d": 65,
+      "g": "4059530671211503860087083837963700085282370982880275009600",
+      "projection": [
+        -2,
+        1
+      ],
+      "order_exactly_m": true,
+      "residual_leading_coefficient": "-18472920064106597929865025",
+      "evaluated_form_identically_zero": true,
+      "Cauchy_bound_symbolic": "10*(2-sqrt(3))**m"
+    },
+    {
+      "m": 128,
+      "d": 129,
+      "g": "157443249118960350075812336668998107936186920821954140189404266302162062170747050702303938588525002701606774070192000",
+      "projection": [
+        -2,
+        1
+      ],
+      "order_exactly_m": true,
+      "residual_leading_coefficient": "-104326219460917277964091790659689347988584942875383375",
+      "evaluated_form_identically_zero": true,
+      "Cauchy_bound_symbolic": "10*(2-sqrt(3))**m"
+    }
+  ],
+  "all_order_proof": "companion Markdown note"
+}

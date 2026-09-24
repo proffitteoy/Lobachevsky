@@ -1,0 +1,2 @@
+PASS: explicit analytic constants; two independent Taylor generators; 10 saved projected forms; five unimodular pairs.
+STATUS: no all-order real-nonvanishing proof and no N12 irrationality proof.

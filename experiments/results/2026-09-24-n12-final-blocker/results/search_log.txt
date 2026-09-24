@@ -1,0 +1,24 @@
+{"d": 40, "m": 40, "weight_R": 0.9, "kernel_rows_found": 79, "seconds": 66.705, "lll": "rows 119 cols 159 bits 757 steps 237029 swaps 118756"} [(-7.058814976669028, -11.099491514806886), (-5.379327675253132, -10.907008625848057)]
+Traceback (most recent call last):
+  File "/mnt/data/N12_final_blocker_2026-09-24/scripts/typei_fast.py", line 65, in <module>
+    for ds,ms in [x.split(':') for x in a.cases.split(',')]:solve(int(ds),int(ms),a.weight)
+                                                            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/N12_final_blocker_2026-09-24/scripts/typei_fast.py", line 37, in solve
+    ker,diag=reduce_rows(rows,wei,10**max(30,3*d))
+             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/N12_final_blocker_2026-09-24/scripts/typei_fast.py", line 18, in reduce_rows
+    p=subprocess.run([str(ROOT/'scripts/lll_gmp')],input=inp,text=True,capture_output=True,timeout=180)
+  File "/usr/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2129, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['/mnt/data/N12_final_blocker_2026-09-24/scripts/lll_gmp']' timed out after 180 seconds

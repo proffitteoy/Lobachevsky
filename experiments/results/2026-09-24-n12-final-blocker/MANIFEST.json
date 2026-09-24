@@ -1,0 +1,135 @@
+{
+  "date": "2026-09-24",
+  "base_commit": "f96e160fb88f95b5d63d1aa8bbaf8fe86e15c968",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "theory_status": {
+    "weak_all_order_bound_proved_in_note": true,
+    "explicit_counterexample_proved_in_note": true,
+    "N12_irrationality_proved": false,
+    "two_independent_target_directions_all_order_decay_proved": false
+  },
+  "finite_status": {
+    "original_lattice_new_certified_pairs": 1,
+    "one_auxiliary_certified_pairs": 5,
+    "one_auxiliary_certified_forms": 10,
+    "counterexample_finite_checks": 8,
+    "d48_search": "180-second process timeout; no candidate"
+  },
+  "input_archives": [
+    {
+      "name": "N12_joint_attack_2026-09-23.zip",
+      "sha256": "924b32f47a97c7e64098f6db00529d6410070b08a04f6ba28d94d58bd0d98a17"
+    },
+    {
+      "name": "N12_BLOCKER_A_2026-09-23.zip",
+      "sha256": "14660ddfb4b90432b3ce4575bbcdfa6e4e03ab90b6c9c8bb3009831a962f364a"
+    },
+    {
+      "name": "N12_TYPE_I_RESTORED_2026-09-23.zip",
+      "sha256": "b667a2ac8b93a1a632150273b43da911123546a3fab0e835c65250880a6bc373"
+    }
+  ],
+  "files": [
+    {
+      "path": "N12_FINAL_BLOCKER_2026-09-24.md",
+      "bytes": 12837,
+      "sha256": "d3b2e7171e017e72f9f63b58741336ed873b38063eb532e7460375dbeb2b6b71"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1315,
+      "sha256": "11da86e02b20fc6f66454b6d2daffcff3a8a7a5a7bf4d21a2b62b6351e3c28d4"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 13,
+      "sha256": "c9c67be82cf1ebf2c447cc222024516d3915306e09454d62eacd457f4c3e53ce"
+    },
+    {
+      "path": "results/counterexample_checks.json",
+      "bytes": 2663,
+      "sha256": "8d1179a942222927ad9cf1b2879f917cd5dab732e7f98182dcfb421f86339db0"
+    },
+    {
+      "path": "results/independent_verification_log.txt",
+      "bytes": 196,
+      "sha256": "1a8812a4ff03ddde4ee74109947f6d7d7ee608a38de68c94301d436b51da24d4"
+    },
+    {
+      "path": "results/lattice_certificate_log.txt",
+      "bytes": 301,
+      "sha256": "16a68a05875a6f35e13386b956b8a5dffe5a2250f30a600e665fc105a04a4158"
+    },
+    {
+      "path": "results/projected_log.txt",
+      "bytes": 2099,
+      "sha256": "25b88c7e3a97d44ef7994abe37267f86cc8eed810537d5812a5ea8fc06a4a092"
+    },
+    {
+      "path": "results/projected_typei_certificates.json",
+      "bytes": 292049,
+      "sha256": "6d12a73c8f2d41d0aa26458c6414f326d70b805852bf64f1d7a2bc64aa826e58"
+    },
+    {
+      "path": "results/restored_exact_certificates.json",
+      "bytes": 31410,
+      "sha256": "c7d1ddb49f2d2065568b1c298d355ba8cc26f15744c0e03cb2a2c04962aed2c8"
+    },
+    {
+      "path": "results/search_log.txt",
+      "bytes": 1825,
+      "sha256": "dc98ed4f2c88649fcdb159fd7a4f61cef9575abafd72154c2e540492bec9fb78"
+    },
+    {
+      "path": "results/typei_d40_m40_r0p9.json",
+      "bytes": 6735,
+      "sha256": "4a406d424643fe5a09dca742506435865956b7c7da564d7f6296167c7ad884a1"
+    },
+    {
+      "path": "scripts/attack_a.py",
+      "bytes": 5566,
+      "sha256": "37bc2894db8ad214523a0681acca344a88ddb79d8978a290bcd4f823d4333941"
+    },
+    {
+      "path": "scripts/certify_restored.py",
+      "bytes": 7552,
+      "sha256": "b1c485a2bef6009e878bc3a52c5a61f81ce61900c2b3d8e6a83ea200f7d1cefd"
+    },
+    {
+      "path": "scripts/direct_type_i.py",
+      "bytes": 5619,
+      "sha256": "a46ca9fbe93b8129e25536a9cac370889a7d32c979edb28204e1c0c2bab78739"
+    },
+    {
+      "path": "scripts/lll_gmp.cpp",
+      "bytes": 2032,
+      "sha256": "45255360619368f4a4c021e9dd0db2f5f0439fc9072aecbdc7ed0346eaabf4bb"
+    },
+    {
+      "path": "scripts/projected_typei.py",
+      "bytes": 4678,
+      "sha256": "f1f7abcad44a43ac67acd3024e12a1acff5dfcaacbe025ce018c0b35c5651c4c"
+    },
+    {
+      "path": "scripts/shared_parameter.py",
+      "bytes": 4847,
+      "sha256": "6e7233145540ea6b89f85259e30cb9b0343edee3b3965566ee4da69bf5417111"
+    },
+    {
+      "path": "scripts/typei_fast.py",
+      "bytes": 3445,
+      "sha256": "7ea8ea7ea66885b8c873a263f02be30f37761dabca0fc61bdbb2a7ea4336ba25"
+    },
+    {
+      "path": "scripts/verify_counterexample.py",
+      "bytes": 1686,
+      "sha256": "603dd169140b9edcf86f9e46913073b836bb106e98d7449628955f670dba2a54"
+    },
+    {
+      "path": "scripts/verify_delivery.py",
+      "bytes": 3062,
+      "sha256": "338abe027b06796392f324266b4cf8c61a143718ea0d668d24dfb061ee760096"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # 后续数值实验
 
+2026-09-24 最后阻塞成果包已落盘：[原报告、脚本和证书](results/2026-09-24-n12-final-blocker/README.md)；状态及剩余证明义务见[最新整理](../docs/N12_FINAL_BLOCKER_RESULTS_2026-09-24.md)。本机只读运行了包内 verify_delivery.py，已保存十个有限形式的精确断言通过；未独立审完全阶证明，也未重跑格搜索。
+
 2026-09-23 A–D 之后的联合 Type-I 成果包已落盘：[原报告与可复现材料](results/2026-09-23-n12-joint/README.md)；数学状态及最后阻塞见[联合攻关整理](../docs/N12_JOINT_ATTACK_FINAL_BLOCKER_2026-09-23.md)。d≤24 有完整辅助向量，d=32 只有恢复摘要、没有完整辅助向量；本次整合未重跑搜索。
 
 2026-09-23 A–D 四线成果包已分别落盘：[A](results/2026-09-23-n12-A/README.md)、[B](results/2026-09-23-n12-B/README.md)、[C](results/2026-09-23-n12-C/README.md)、[D](results/2026-09-23-n12-D/README.md)。独立正文与包内正文一致，清单哈希已核对；数学结论和下一阶段阻塞点见[四线汇总](../docs/N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md)。本次未重跑完整实验。
