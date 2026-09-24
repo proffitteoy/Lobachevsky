@@ -1,0 +1,18 @@
+{'family': 'direct_taylor', 'n1': 4, 'n2': 4, 'log_budget_over_n1': 8.242903424782003, 'log_max_actual_over_n1': 4.16752690841352, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 8, 'n2': 8, 'log_budget_over_n1': 9.339960040985337, 'log_max_actual_over_n1': 4.6672605783549, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 16, 'n2': 16, 'log_budget_over_n1': 11.521051455063365, 'log_max_actual_over_n1': 5.7593865880936495, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 32, 'n2': 32, 'log_budget_over_n1': 11.945695073776244, 'log_max_actual_over_n1': 5.989635048571019, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 64, 'n2': 64, 'log_budget_over_n1': 12.645731224557323, 'log_max_actual_over_n1': 6.320202616529467, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 7, 'n2': 4, 'log_budget_over_n1': 7.056457988133061, 'log_max_actual_over_n1': 3.5854385593549467, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 14, 'n2': 8, 'log_budget_over_n1': 8.647534449150525, 'log_max_actual_over_n1': 4.337977933466377, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 28, 'n2': 16, 'log_budget_over_n1': 10.11243075252942, 'log_max_actual_over_n1': 5.06339835834139, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 56, 'n2': 32, 'log_budget_over_n1': 10.943327967584935, 'log_max_actual_over_n1': 5.4676777068604805, 'passes_C_tag': True}
+{'family': 'direct_taylor', 'n1': 112, 'n2': 64, 'log_budget_over_n1': 10.843588311749945, 'log_max_actual_over_n1': 5.424318182906373, 'passes_C_tag': True}
+{'family': 'scalar_pade_derivative', 'n1': 2, 'n2': 2, 'log_budget_over_n1': 31.14343951272926, 'log_max_actual_over_n1': 15.773500730549252, 'passes_C_tag': True}
+{'family': 'scalar_pade_derivative', 'n1': 3, 'n2': 3, 'log_budget_over_n1': 63.35159023491757, 'log_max_actual_over_n1': 31.84369210659074, 'passes_C_tag': True}
+{'family': 'scalar_pade_derivative', 'n1': 4, 'n2': 4, 'log_budget_over_n1': 88.5826373437808, 'log_max_actual_over_n1': 44.31819731520813, 'passes_C_tag': True}
+{'family': 'scalar_pade_derivative', 'n1': 6, 'n2': 6, 'log_budget_over_n1': 112.70641797674202, 'log_max_actual_over_n1': 56.47530883943487, 'passes_C_tag': True}
+{'family': 'scalar_pade_derivative', 'n1': 8, 'n2': 8, 'log_budget_over_n1': 167.26576660876702, 'log_max_actual_over_n1': 83.70843940822819, 'passes_C_tag': True}
+{'family': 'scalar_pade_derivative', 'n1': 10, 'n2': 10, 'log_budget_over_n1': 197.3553027812748, 'log_max_actual_over_n1': 98.67865452688692, 'passes_C_tag': True}
+{'family': 'scalar_pade_derivative', 'n1': 12, 'n2': 12, 'log_budget_over_n1': 241.0536676025668, 'log_max_actual_over_n1': 120.5603712294167, 'passes_C_tag': True}
+Exact congruence and determinant checks completed. Real-size columns are numerical diagnostics.

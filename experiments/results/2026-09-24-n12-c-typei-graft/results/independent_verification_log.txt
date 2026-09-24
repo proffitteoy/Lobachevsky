@@ -1,0 +1,4 @@
+PASS: 17 independently regenerated target intervals; 34 primitive targets.
+PASS: all unit-projection identities and determinants are exact.
+PASS: every saved real linear form has absolute value strictly greater than 1.
+This is a finite-certificate verification, not a proof of N=12.

@@ -1,0 +1,18 @@
+direct_taylor 4 4 exact intervals: both |L|>1, norm budget>1
+direct_taylor 8 8 exact intervals: both |L|>1, norm budget>1
+direct_taylor 16 16 exact intervals: both |L|>1, norm budget>1
+direct_taylor 32 32 exact intervals: both |L|>1, norm budget>1
+direct_taylor 64 64 exact intervals: both |L|>1, norm budget>1
+direct_taylor 7 4 exact intervals: both |L|>1, norm budget>1
+direct_taylor 14 8 exact intervals: both |L|>1, norm budget>1
+direct_taylor 28 16 exact intervals: both |L|>1, norm budget>1
+direct_taylor 56 32 exact intervals: both |L|>1, norm budget>1
+direct_taylor 112 64 exact intervals: both |L|>1, norm budget>1
+scalar_pade_derivative 2 2 exact intervals: both |L|>1, norm budget>1
+scalar_pade_derivative 3 3 exact intervals: both |L|>1, norm budget>1
+scalar_pade_derivative 4 4 exact intervals: both |L|>1, norm budget>1
+scalar_pade_derivative 6 6 exact intervals: both |L|>1, norm budget>1
+scalar_pade_derivative 8 8 exact intervals: both |L|>1, norm budget>1
+scalar_pade_derivative 10 10 exact intervals: both |L|>1, norm budget>1
+scalar_pade_derivative 12 12 exact intervals: both |L|>1, norm budget>1
+17 pairs / 34 primitive forms certified with exact rational intervals.

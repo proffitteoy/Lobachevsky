@@ -1,5 +1,7 @@
 # 后续数值实验
 
+2026-09-24 C–Type-I 嫁接成果包已落盘：[原报告与有限证书](results/2026-09-24-n12-c-typei-graft/README.md)；全阶局部结论、34 个有限失败候选与剩余实数端阻塞见[最新整理](../docs/N12_C_TYPEI_GRAFT_RESULTS_2026-09-24.md)。本机只读运行包内 verify_delivery.py 通过；没有重跑全量指数扫描或独立审完全阶证明。
+
 2026-09-24 最后阻塞成果包已落盘：[原报告、脚本和证书](results/2026-09-24-n12-final-blocker/README.md)；状态及剩余证明义务见[最新整理](../docs/N12_FINAL_BLOCKER_RESULTS_2026-09-24.md)。本机只读运行了包内 verify_delivery.py，已保存十个有限形式的精确断言通过；未独立审完全阶证明，也未重跑格搜索。
 
 2026-09-23 A–D 之后的联合 Type-I 成果包已落盘：[原报告与可复现材料](results/2026-09-23-n12-joint/README.md)；数学状态及最后阻塞见[联合攻关整理](../docs/N12_JOINT_ATTACK_FINAL_BLOCKER_2026-09-23.md)。d≤24 有完整辅助向量，d=32 只有恢复摘要、没有完整辅助向量；本次整合未重跑搜索。
