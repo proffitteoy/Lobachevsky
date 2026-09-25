@@ -72,3 +72,10 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-25 核心攻坚报告的引文边界
 
 [主报告](../history/submissions/2026-09-25/RESULTS_ZH.md)引用 NIST DLMF §18.5(i)、18.5.1 的 Chebyshev 表示与 §25.15 的 Dirichlet $L$ 函数标准背景；这些是提交者报告的来源说明，本仓库本轮未独立打开并审读网页。半周期导子公式、四项例外、素数阶 Frobenius 同余及最终代数基结论均为该报告自身推导，不能归为 DLMF 已证明的 Lobachevsky 猜想结论。暂不把这些网页加入仅存已核实 PDF 的 `manifest.json`。
+
+## 2026-09-25 特殊分母技术报告的引文范围
+
+[新增报告](../history/submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)列出 CDT、mixed-motive、Habiro、Iwasawa、Siegel lemma 与一篇 Catalan 无理性预印本等来源。这里保留它们作为**提交稿所述来源和待核对线索**；本次只核对原件、包清单与有限验证器，没有逐篇获取并审读外部论文。报告对预印本某个中间恒等式的反例不等于对其主结论的最终审查，更不能当成一般 $N$ 猜想的证明或反证。
+## 2026-09-25 调节子审计的来源边界
+
+[审计原稿](<../history/submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)报告读到 Neumann–Yang §4、Goncharov 的相关猜想陈述以及 Calegari–Garoufalidis–Zagier 的指定定理与证明；本仓库此轮没有重新取得并逐页核对这些 PDF。该原稿明确表示 Ramakrishnan 1989 §7.1.2 和 Milnor 1983 原文未完整取得。文献接点只按提交稿的阅读范围引用，不能升级为本仓库独立核实的主猜想收尾定理。

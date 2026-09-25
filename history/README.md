@@ -1,6 +1,6 @@
 # 历史研究库
 
-这里保存阶段性整理和用户提交原件；**当前证明链以[单篇论证稿](../docs/N12_PROOF_WITH_GAP.md)为准**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。`docs/` 仍保留问题、约化及当前入口；可复现原包提取物留在 `experiments/results/`，不改其清单受控内容。
+这里保存阶段性整理和用户提交原件；**一般 $N$ 的当前证明链以[主猜想单篇论证稿](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)为准；特殊分母有[独立专题](../docs/N12_PROOF_WITH_GAP.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。`docs/` 仍保留问题、约化及当前入口；可复现原包提取物留在 `experiments/results/`，不改其清单受控内容。
 
 ## 阶段索引
 
@@ -20,6 +20,8 @@
 | 2026-09-24 一般分母正滤波 | [原报告](submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/global_chebyshev_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-global-chebyshev/README.md) | 全 $N$ 有理接入、每阶正规、Chebyshev 正核与有限高度证书；无限满秩整数方向仍未证。 |
 | 2026-09-24 角色调节子算术 | [原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/regulator_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-regulator-arithmetic/README.md) | 显式奇循环单位、模幂检测和实渐近；指定实 regulator 非零仍未证。 |
 | 2026-09-25 核心攻坚两轮 | [主报告](submissions/2026-09-25/RESULTS_ZH.md)、[续审可阅读版](submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)、[v2 原 ZIP](submissions/2026-09-25/Lobachevsky_core_attack_2026-09-25_v2.zip)、[证书包](../experiments/results/2026-09-25-core-attack/README.md) | 整数行平衡、半周期代数基与素数阶同余；全处高度和实关系仍未解决。 |
+| 2026-09-25 调节子审计与修复 | [审计原稿](<submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)、[审计 ZIP](submissions/2026-09-25/Lobachevsky_regulator_audit_2026-09-25.zip)、[修复原稿](submissions/2026-09-25/REPORT_ZH.md)、[修复 ZIP](submissions/2026-09-25/Lobachevsky_regulator_repair_2026-09-25.zip) | 一般 $N$ 的实调节子到固定幂下降仍未打通；两包有限验证另见实验区。 |
+| 2026-09-25 特殊分母技术攻坚 | [独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)、[原 ZIP](submissions/2026-09-25/Lobachevsky_20260925_attempt.zip)、[提取包](../experiments/results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md) | 以特殊分母为主的分模逼近、分母理想、Catalan 滤波与 germ 方法测试；没有给出一般 $N$ 的完成引理。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -82,3 +84,10 @@
 - v2 包：`07682c0fcedc472e9ffd849f1f05005b89cd2349048d701ef1384b05bb46df2c`。
 
 首包 11 项、v2 包 13 项清单受控内容与包内哈希、大小一致；两包重合文件仅 README 字节不同。v2 内保留首包的 `MANIFEST.json` 作为旧版清单，新增 `MANIFEST_V2.json` 才是 v2 全包清单。主报告独立原件与两包内正文逐字节相同。有限验证在独立副本运行，未改归档证书；新的全阶代数结论尚未完成独立逐式审稿，主猜想仍未证明。
+
+## 2026-09-25 特殊分母技术包的原件与边界
+
+[独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)和[原 ZIP](submissions/2026-09-25/Lobachevsky_20260925_attempt.zip)按原字节保留。SHA-256 依次为 c5d3939e48257839e50d488453106e877b9646e1d94ad8265c074c6db0247b0c、96dd3d95aa97ba4fd11cd046deaa42c19e559098a1354193ef5f25b447429249。独立原稿与 ZIP 内 REPORT_ZH.md 相同；包内 13 项清单匹配。该报告自述主要处理一个特殊分母，项目只把可确切泛化的部分接到[一般主证明](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)，其余保留为特例和方法审查。有限验证不证明主猜想。
+## 2026-09-25 调节子两轮原件
+
+[审计原稿](<submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)、[审计 ZIP](submissions/2026-09-25/Lobachevsky_regulator_audit_2026-09-25.zip)、[修复原稿](submissions/2026-09-25/REPORT_ZH.md)与[修复 ZIP](submissions/2026-09-25/Lobachevsky_regulator_repair_2026-09-25.zip)的 SHA-256 依次为 aa68f43e8fae12af7c67d1cf7200299994cc4d14ad1dad689131a73e939cf342、4bda88699b3295d0c1512f247770beb2e3110b637187fcab959691062bf37cff、f44cfc67e0ca7a4404514a1a4b38fa4ee5ae9c8fda04892a6c53d609fdd961c3、b6b1c2b2882cf0da376e05f2cc58ea2f486323bb1e8f329f04940432d1884105。审计包无清单，不写成清单校验通过；修复包清单在独立副本核对。两轮属于一般 $N$ 调节子路线的审计与方法筛选，不能归类为特殊分母证明。

@@ -1,4 +1,7 @@
 # 后续数值实验
+2026-09-25 [特殊分母技术包](results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md)：原 ZIP 的 13 项 SHA-256 清单匹配，独立原稿与包内正文一致；在独立副本运行 verify_math.py 返回 140 个精确分母理想实例及有限核验通过。此包主要检验特殊分母的方法成本，不能当作一般 $N$ 主猜想证明；[数学主入口](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)另列无限阶缺口。
+
+2026-09-25 [调节子审计包](results/2026-09-25-regulator-audit/)与[修复包](results/2026-09-25-regulator-repair/)分别保留两轮原始材料。审计 ZIP 只有 3 项、没有清单；修复 ZIP 17 项清单已核对，三份验证器在独立副本通过。它们检验的是实关系到局部固定幂下降的候选桥梁，未证明该桥梁。
 
 2026-09-25 [核心攻坚证书包](results/2026-09-25-core-attack/README.md)：两版原 ZIP 的 CRC 与各自 SHA-256 清单均通过，v2 的 13 项清单受控文件保持原字节；v2 沿用首包主报告与证书，仅增加续审、更新 README。独立副本在 Python 3.10.11、SymPy 1.14.0 运行三份验证器，通过 15 个有理格模型、15 个 Frobenius 实例、3 个已知关系对照、19 个有限半周期基、4 个例外角色和 13 个相关极限对照。重算 JSON 的数据与原包完全一致，字节差异仅为 Windows CRLF 换行。全阶定理仍属提交稿，证明缺口见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
 

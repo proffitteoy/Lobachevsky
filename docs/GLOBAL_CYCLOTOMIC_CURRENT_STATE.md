@@ -1,6 +1,6 @@
-# 一般 $N$ 的圆分路线：当前证明链与缺口
+# 一般 $N$ 的圆分路线：阶段状态与证据
 
-更新：2026-09-25。**Milnor 猜想 B 的一般 $N$ 情形尚未证明，$N=12$ 也未因此解决。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原稿和原 ZIP 按原字节归档；证书包见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
+更新：2026-09-25。连续的数学论证请先读[主猜想 B 单篇证明稿](MAIN_CONJECTURE_PROOF_WITH_GAP.md)。本页保存各阶段状态与证据边界。**Milnor 猜想 B 的一般 $N$ 情形尚未证明。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原稿和原 ZIP 按原字节归档；证书包见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
 
 ## 目标与已给出的结构
 
