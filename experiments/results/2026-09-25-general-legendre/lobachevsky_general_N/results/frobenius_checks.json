@@ -1,0 +1,236 @@
+[
+  {
+    "M": 6,
+    "r": 1,
+    "family": "chebyshev",
+    "p": 7,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 6,
+    "r": 1,
+    "family": "legendre",
+    "p": 7,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 8,
+    "r": 2,
+    "family": "chebyshev",
+    "p": 7,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 8,
+    "r": 2,
+    "family": "legendre",
+    "p": 7,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 10,
+    "r": 2,
+    "family": "chebyshev",
+    "p": 11,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 10,
+    "r": 2,
+    "family": "legendre",
+    "p": 11,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 14,
+    "r": 3,
+    "family": "chebyshev",
+    "p": 11,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 14,
+    "r": 3,
+    "family": "legendre",
+    "p": 11,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 16,
+    "r": 4,
+    "family": "chebyshev",
+    "p": 11,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 16,
+    "r": 4,
+    "family": "legendre",
+    "p": 11,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 18,
+    "r": 3,
+    "family": "chebyshev",
+    "p": 13,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 18,
+    "r": 3,
+    "family": "legendre",
+    "p": 13,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 20,
+    "r": 4,
+    "family": "chebyshev",
+    "p": 13,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 20,
+    "r": 4,
+    "family": "legendre",
+    "p": 13,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 22,
+    "r": 5,
+    "family": "chebyshev",
+    "p": 17,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 22,
+    "r": 5,
+    "family": "legendre",
+    "p": 17,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 24,
+    "r": 4,
+    "family": "chebyshev",
+    "p": 17,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 24,
+    "r": 4,
+    "family": "legendre",
+    "p": 17,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 26,
+    "r": 6,
+    "family": "chebyshev",
+    "p": 17,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 26,
+    "r": 6,
+    "family": "legendre",
+    "p": 17,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 28,
+    "r": 6,
+    "family": "chebyshev",
+    "p": 17,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 28,
+    "r": 6,
+    "family": "legendre",
+    "p": 17,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 30,
+    "r": 4,
+    "family": "chebyshev",
+    "p": 19,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 30,
+    "r": 4,
+    "family": "legendre",
+    "p": 19,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 32,
+    "r": 8,
+    "family": "chebyshev",
+    "p": 19,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  },
+  {
+    "M": 32,
+    "r": 8,
+    "family": "legendre",
+    "p": 19,
+    "A_mod_p": 2,
+    "basis_det_nonzero": true,
+    "all_coordinate_congruences": true
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "M": 6,
+    "r": 1,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 8,
+    "r": 2,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 10,
+    "r": 2,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 14,
+    "r": 3,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 16,
+    "r": 4,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 18,
+    "r": 3,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 20,
+    "r": 4,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 22,
+    "r": 5,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 24,
+    "r": 4,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 26,
+    "r": 6,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 28,
+    "r": 6,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 30,
+    "r": 4,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "M": 32,
+    "r": 8,
+    "through_degree": 12,
+    "all_F_G_Y_and_H_equations": true
+  },
+  {
+    "universal_rational_pullback_identities": true
+  }
+]

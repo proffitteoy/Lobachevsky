@@ -79,3 +79,6 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-25 调节子审计的来源边界
 
 [审计原稿](<../history/submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)报告读到 Neumann–Yang §4、Goncharov 的相关猜想陈述以及 Calegari–Garoufalidis–Zagier 的指定定理与证明；本仓库此轮没有重新取得并逐页核对这些 PDF。该原稿明确表示 Ramakrishnan 1989 §7.1.2 和 Milnor 1983 原文未完整取得。文献接点只按提交稿的阅读范围引用，不能升级为本仓库独立核实的主猜想收尾定理。
+## 2026-09-25 一般分母两轮的引文边界
+
+[Legendre 原稿](../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)报告核对了 CDT 算术 holonomy 两篇工作、DLMF 的 Legendre 公式，以及 Habiro、Iwasawa 预印本中的指定定理和条件；[公因子原稿](../history/submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)报告使用 DLMF 的素数定理背景，并检查 Fischler–Zudilin 2010 的有条件线性无关判据。这些阅读范围属于提交稿；本次整合核对了原稿与包的字节、有限验证器和本地证明接法，没有逐篇独立复审外部论文。Fischler–Zudilin 判据并不会自动产生所需公因子，CDT 的当前标准分母证书亦没有正余量；两者都不能列为已完成的主猜想定理。故不把这些新条目未经核验加入只记录已核实来源的清单。

@@ -1,0 +1,45 @@
+{
+  "date": "2026-09-25",
+  "status": "Milnor B and the required after-summation growth remain unproved",
+  "input_repository": "proffitteoy/Lobachevsky",
+  "input_commit": "57a56067316ded020aadd0248b66e4bd3bc8c0ca",
+  "read_repository_file": "docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md",
+  "read_file_blob_sha": "ba9f3105ef9728ca05b8cdd082519b5d503a9fc4",
+  "conversation_inputs": [
+    {
+      "name": "REPORT_ZH.md",
+      "sha256": "1257048a989765cf5fe9f8e720370ac164c43b30b85e3d0f2027c165d9f213c7",
+      "bytes": 29280
+    },
+    {
+      "name": "Lobachevsky_general_N_20260925.zip",
+      "sha256": "04694017a940e64a8d06165db4e5b613ec9b91aa9e164a5ab5855c2309f87066",
+      "bytes": 298477
+    }
+  ],
+  "new_claims": [
+    "Fixed-q sharp termwise gcd prime intervals and linear slope",
+    "Bounded ideal/scalar termwise gcd discrepancy",
+    "Positive remaining cost for this termwise certificate",
+    "Exact after-summation local Smith formulas"
+  ],
+  "not_proved": [
+    "Global sufficient after-summation gcd growth",
+    "Milnor B",
+    "An upper bound o(n) on extra cancellation"
+  ],
+  "sources": [
+    {
+      "title": "NIST DLMF 27.2",
+      "url": "https://dlmf.nist.gov/27.2",
+      "used": "Prime number theorem only"
+    },
+    {
+      "title": "Fischler-Zudilin 2010",
+      "url": "https://www.imo.universite-paris-saclay.fr/~fischler/linearindep.pdf",
+      "used": "Theorem 1 and Corollary 1, printed pages 740-741, applicability review"
+    }
+  ],
+  "remote_writes": false,
+  "code_origin": "cyclotomic.py adapted from the previous conversation artifact; gcd proofs and verification added in this turn"
+}

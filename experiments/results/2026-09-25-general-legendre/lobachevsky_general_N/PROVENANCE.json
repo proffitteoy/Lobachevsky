@@ -1,0 +1,53 @@
+{
+  "date": "2026-09-25",
+  "scope": "General N Milnor B / Lobachevsky values; no special denominator is used as the primary target.",
+  "repository": "https://github.com/proffitteoy/Lobachevsky",
+  "input_commit": "57a56067316ded020aadd0248b66e4bd3bc8c0ca",
+  "remote_repository_modified": false,
+  "target_theorem_proved": false,
+  "proof_status": "Self-contained derivations supplied for the new construction and explicitly limited tests of methods; not externally refereed.",
+  "existing_inputs": [
+    "rational odd-to-even reduction",
+    "regularity for arbitrary nonnegative polynomial kernels",
+    "half-period algebraic basis"
+  ],
+  "new_derivations": [
+    "Chebyshev meromorphic-pole obstruction to direct pole-removal argument",
+    "general positive Legendre replacement and exact moment/error formulas",
+    "Legendre Frobenius congruence",
+    "explicit differential system of rank at most 2h",
+    "local branch cancellation and explicit all-embedding coverings",
+    "failure of the stated standard holonomy denominator certificate",
+    "Smith formula for denominator ideal norms in arbitrary degree"
+  ],
+  "unproved": [
+    "general N integer minimum escape",
+    "old-family all-place height budget",
+    "new-family all-place height budget",
+    "marked regulator descent from a single complex relation"
+  ],
+  "arithmetic": "Exact Python Fraction and SymPy integer matrices. Floating logarithms appear only as display/diagnostic fields.",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "external_sources": [
+    {
+      "id": "2408.15403",
+      "checked": "Theorems 2.5.1, 6.0.2; Remarks 6.0.12, 8.2.42; relevant PDF pages rendered"
+    },
+    {
+      "id": "2510.04156v1",
+      "checked": "Section 2, especially Theorems 2.1 and 2.6"
+    },
+    {
+      "id": "DLMF 18.5 / 18.12 / 18.15",
+      "checked": "Jacobi specialization, Legendre generating function and interior asymptotics"
+    },
+    {
+      "id": "2412.04241v2",
+      "checked": "Theorem 2, root-of-unity free generator paragraph, Proposition 1.5 and related modules"
+    },
+    {
+      "id": "2608.29587v1",
+      "checked": "Theorem 1.1, Corollary 1.2, Section 5.3 and Mellin appendix"
+    }
+  ]
+}

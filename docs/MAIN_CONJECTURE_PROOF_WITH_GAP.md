@@ -58,6 +58,28 @@ $$
 
 奇分母再经 $T_N$ 传递。以有理根隔离把代数向量包成 $c_{N,d}\in\mathbb Q^r$、$\varepsilon_{N,d}\in\mathbb Q_{>0}$，仍有 $\|\xi_N-c_{N,d}\|_\infty\le\varepsilon_{N,d}=O_N((3+2\sqrt2)^{-d})$。这些数只由有限代数运算选出；未使用未知实周期来挑选近似。核次数是 $d$，而辅助多项式总次数约为 $hd$，后续整性预算必须计入后者。
 
+### 同一主线中的 Legendre 替换
+
+[一般分母 Legendre 报告 §3](../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)在不改动目标周期和有理系数域的前提下，另取
+
+$$
+R_d^L(u)=\frac{1+P_d(1-2u)}2,\qquad
+A_d^L=\frac{1+P_d(3)}2,\qquad
+w^L_{0,d}=1,\quad
+w^L_{j,d}=\frac12\binom dj\binom{d+j}j\ (j\ge1).
+\tag{5}
+$$
+
+这里 $P_d$ 是 Legendre 多项式。中央二项式的偶性证明所有 $w^L_{j,d}$ 为非负整数，且 $0\le R_d^L\le1$。令 $s_{a,j}=\sum_{k=1}^{hj+r}u_{ak}/k^2$，取 $b^L_{a,d}=(A_d^L)^{-1}\sum_{j=0}^dw^L_{j,d}s_{a,j}$。因此 (3) 的每阶正规性同样适用，端点仍是原来指定的整数目标。报告从尾积分给出完全有理的误差证书
+
+$$
+|\xi_{M,a}-b^L_{a,d}|
+\le\frac{M^2}{16A_d^L}J_d^L(r+1),\qquad
+J_d^L(v)=\sum_{j=0}^d\frac{(-1)^jw^L_{j,d}}{(hj+v)^2}>0.
+\tag{6}
+$$
+
+$A_d^L\asymp\rho^d/\sqrt d$，故这一证书的量级为 $\sqrt d\,\rho^{-d}$。它保留了指数率，却比前述 Chebyshev 证书多出 $\sqrt d$，后文的范数预算必须保留这个因子。报告 §3.3 还证明充分大好素数阶的同型 Frobenius 同余和固定整数方向的局部赋值 $-2$；它们保证有限代数近似非退化，不保证真实实周期没有关系。
 ## 4. 从逼近到真正足够的整数判据
 
 对满秩整数矩阵 $Q$ 的各行 $q_i$，记 $C_{r-2}(Q)$ 为最大 $(r-2)$ 阶子式绝对值（$C_0=1$），$\Delta_{r-1}(Q)$ 为全部 $(r-1)$ 阶子式的正 gcd。用严格误差包络定义
@@ -67,10 +89,10 @@ E_d(q)=|q\cdot c_{N,d}|+\varepsilon_{N,d}\|q\|_1,
 \qquad
 \Xi_d(Q)=\frac{C_{r-2}(Q)}{\Delta_{r-1}(Q)}
 \max_i E_d(q_i).
-\tag{5}
+\tag{7}
 $$
 
-**完成判据。** 若对这个固定 $N$，沿同一无限递增阶数构造满秩 $Q_d\in M_r(\mathbb Z)$，使 $\Xi_d(Q_d)\to0$，则 $\xi_N$ 的坐标在 $\mathbb Q$ 上线性无关。证明见[一般圆分报告 §4](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)和[整数行平衡报告 §1](../history/submissions/2026-09-25/RESULTS_ZH.md)：假定固定整数关系 $z\cdot\xi_N=0$，用 $z$ 替换 $Q_d$ 的合适一行；替换后的非零整数行列式至少为 $\Delta_{r-1}(Q_d)$，而沿 $Q_d\xi_N$ 一列展开后由 $(r-2)$ 阶子式和 (5) 控制，迫使 $\xi_N=0$，与其正坐标矛盾。这里要求误差在**同一个**满秩矩阵的所有行上共同趋零。
+**完成判据。** 若对这个固定 $N$，沿同一无限递增阶数构造满秩 $Q_d\in M_r(\mathbb Z)$，使 $\Xi_d(Q_d)\to0$，则 $\xi_N$ 的坐标在 $\mathbb Q$ 上线性无关。证明见[一般圆分报告 §4](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)和[整数行平衡报告 §1](../history/submissions/2026-09-25/RESULTS_ZH.md)：假定固定整数关系 $z\cdot\xi_N=0$，用 $z$ 替换 $Q_d$ 的合适一行；替换后的非零整数行列式至少为 $\Delta_{r-1}(Q_d)$，而沿 $Q_d\xi_N$ 一列展开后由 $(r-2)$ 阶子式和 (7) 控制，迫使 $\xi_N=0$，与其正坐标矛盾。这里要求误差在**同一个**满秩矩阵的所有行上共同趋零。
 
 [整数行平衡报告 §2](../history/submissions/2026-09-25/RESULTS_ZH.md)进一步给出一个精确算法。设
 
@@ -78,7 +100,7 @@ $$
 \mathcal G_d=I_r+\varepsilon_{N,d}^{-2}c_{N,d}c_{N,d}^{T},
 \qquad
 m_d=\min_{0\ne q\in\mathbb Z^r}q^T\mathcal G_dq.
-\tag{6}
+\tag{8}
 $$
 
 有理 Gram LLL 与二的幂行缩放构造满秩 $Q_d$，并证明
@@ -87,48 +109,142 @@ $$
 \Xi_d(Q_d)\le K_r
 \frac{\sqrt{\varepsilon_{N,d}^2+\|c_{N,d}\|_2^2}}{\sqrt{m_d}},
 \qquad K_r=2^{r+r(r-1)/4}\sqrt{r+1}.
-\tag{7}
+\tag{9}
 $$
 
-因此，一条独立证明的 $m_d\to\infty$ 就会经 (7)、(5) 完成这个固定 $N$；对每个 $N$ 都证明后才得到主猜想 B。
+因此，一条独立证明的 $m_d\to\infty$ 就会经 (9)、(7) 完成这个固定 $N$；对每个 $N$ 都证明后才得到主猜想 B。
 
 ## 5. 唯一不能用等价式偷换的步骤
 
-对 (6) 的**指定**序列有
+对 (8) 的**指定**序列有
 
 $$
 m_d\longrightarrow\infty
 \quad\Longleftrightarrow\quad
 q\cdot\xi_N\ne0\quad
 \text{对每个 }0\ne q\in\mathbb Z^r.
-\tag{8}
+\tag{10}
 $$
 
-一个方向：若存在固定关系 $q\cdot\xi_N=0$，由误差包络可知 $q^T\mathcal G_dq$ 一致有界。反方向：若 $m_d$ 在无穷子列有界，由 $\mathcal G_d\succeq I_r$，最短向量只能来自一个有限整数集；取固定重复向量，令 $d\to\infty$ 即得到关系。所以 (8) 是**精确定位缺口**，不能作为逃逸证明。
+一个方向：若存在固定关系 $q\cdot\xi_N=0$，由误差包络可知 $q^T\mathcal G_dq$ 一致有界。反方向：若 $m_d$ 在无穷子列有界，由 $\mathcal G_d\succeq I_r$，最短向量只能来自一个有限整数集；取固定重复向量，令 $d\to\infty$ 即得到关系。所以 (10) 是**精确定位缺口**，不能作为逃逸证明。
 
-目前主线需要的新引理是：对每个固定 $N$，利用其特有的算术结构，在不预设 $\mathbb Q$ 线性无关的前提下证明 (6) 的 $m_d\to\infty$；或者直接给出满足 (5) 的无限矩阵族。素数阶代数逼近构成基、局部赋值、连续实斜率、有限高度排除，都尚未给出这一步。旧固定余量局部因子加逐点取模证书对 $N\ge7$ 还受[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)的全阶禁阻，不能拿它宣称判据已经趋零。
+目前主线需要的新引理是：对每个固定 $N$，利用其特有的算术结构，在不预设 $\mathbb Q$ 线性无关的前提下证明 (8) 的 $m_d\to\infty$；或者直接给出满足 (7) 的无限矩阵族。素数阶代数逼近构成基、局部赋值、连续实斜率、有限高度排除，都尚未给出这一步。旧固定余量局部因子加逐点取模证书对 $N\ge7$ 还受[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)的全阶禁阻，不能拿它宣称判据已经趋零。
 
 ## 6. 可替代的全处算术收尾
 
-[整数行平衡报告 §3](../history/submissions/2026-09-25/RESULTS_ZH.md)给出半周期有限代数和的有理基、充分大好素数阶的 Frobenius 同余，并对每个固定非零整数方向证明相应局部赋值。它们保证有限代数逼近不会在这些阶上退化，但一个非零代数数仍可在指定实嵌入指数趋零。
+[整数行平衡报告 §3](../history/submissions/2026-09-25/RESULTS_ZH.md)给出半周期有限代数和的有理基、充分大好素数阶的 Frobenius 同余，并对每个固定非零整数方向证明相应局部赋值。它们保证有限代数逼近不会在这些阶上退化，但非零代数数仍可在指定实嵌入指数趋零。
 
-若反设某个固定 $q\cdot\xi_N=0$，令 $\beta_p=q\cdot T_N b_{M,p}$（偶分母时 $T_N=I$），需同时控制所有有限处。以分母理想 $\mathfrak d(\beta_p)$ 定义 $H_{\mathrm{fin}}(\beta_p)=\log N\mathfrak d(\beta_p)$。在当前实嵌入有 $|\beta_p|=O_q(\rho^{-p})$、其他共轭有界的条件下，非零主分式理想的范数给出
+先对前述 Chebyshev 族说明范数法。若反设固定 $q\cdot\xi_N=0$，令 $\beta_p=q\cdot T_Nb_{M,p}$（偶分母时 $T_N=I$）。以分母理想 $\mathfrak d(\beta_p)$ 定义 $H_{\mathrm{fin}}(\beta_p)=\log N\mathfrak d(\beta_p)$。在指定嵌入有 $|\beta_p|=O_q(\rho^{-p})$，其余嵌入有界；充分大好素数阶有 $\beta_p\ne0$。因此
 
 $$
-1\le N\mathfrak d(\beta_p)\,|N_{K/\mathbb Q}(\beta_p)|
-\le C_{N,q}\exp(H_{\mathrm{fin}}(\beta_p)-p\log\rho),
-\qquad \rho=3+2\sqrt2.
-\tag{9}
+1\le N\mathfrak d(\beta_p)|N_{K/\mathbb Q}(\beta_p)|
+\le C_{N,q}\exp(H_{\mathrm{fin}}(\beta_p)-p\log\rho).
+\tag{11}
 $$
 
-故沿无限好素数子列证明 $p\log\rho-H_{\mathrm{fin}}(\beta_p)\to+\infty$ 是另一条充分收尾。一个素数处的赋值只控制高度的一部分；它不等于 (9) 的全处分母预算。[审计原稿](<../history/submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)讨论了这一差别；其二次数域精确公式只适用于相应特例，不能未经证明直接移植到所有 $K$。
+沿无限好素数子列证明 $p\log\rho-H_{\mathrm{fin}}(\beta_p)\to+\infty$，才足以得到矛盾。这是充分完成方式，不是已经证明的高度界。[先前审计](<../history/submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)已指出一个素数处的赋值只控制高度的一部分。
 
-## 7. 调节子路线与新提交包在主证明中的位置
+### 实际分母理想如何精确计算
+
+[Legendre 报告 §6](../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)把原来的二次域公式推广到任意次数数域。若 $K$ 次数为 $r$，$\beta=v/D\ne0$，$v\in\mathcal O_K$、$D>0$，乘以 $v$ 的整基矩阵有 Smith 不变量 $s_1,\ldots,s_r$，则
+
+$$
+N\mathfrak d(\beta)
+=\prod_{i=1}^r\frac{D}{\gcd(D,s_i)},\qquad
+H_{\mathrm{fin}}(\beta)
+=\sum_{i=1}^r\log\frac{D}{\gcd(D,s_i)}.
+\tag{12}
+$$
+
+证明只需考察映射 $\mathcal O_K\to\mathcal O_K/D\mathcal O_K,\ x\mapsto vx$：其核为分母理想，Smith 变换在模 $D$ 后仍可逆。式 (12) 不要求 $D$ 最简，也不以粗共同分母冒充真实分母。它是每阶精确公式，**不自动给出随阶数增长的有利上界**。
+
+### Legendre 族的明确成本和未证增益
+
+对固定偶分母 $M$ 与固定非零整数方向 $q$，令 $T_n=hn+r$、$\mathscr L_n=\operatorname{lcm}(1,\ldots,T_n)$，并记
+
+$$
+B_n(q)=\sum_{j=0}^nw^L_{j,n}
+ \sum_{k=1}^{hj+r}\frac{U_q(k)}{k^2},\quad
+U_q(k)=\sum_{a\in I_M}q_au_{ak},\quad
+\beta_n(q)=\frac{B_n(q)}{A_n^L},\quad
+D_n=A_n^L\mathscr L_n^2.
+\tag{13}
+$$
+
+奇分母先做固定的有理变换，再清除其固定分母。设 $X_n=D_n\beta_n\in\mathcal O_K$、$\mathfrak g_n=(D_n,X_n)$、$C_n=\log N\mathfrak g_n$。式 (12) 化为精确恒等式
+
+$$
+H_{\mathrm{fin}}(\beta_n)=r\log D_n-C_n.
+\tag{14}
+$$
+
+由于 Legendre 误差有 $\sqrt p$ 因子，假定关系下的范数反证要求沿无限好素数子列证明
+
+$$
+p\log\rho-H_{\mathrm{fin}}(\beta_p)-\tfrac12\log p\longrightarrow+\infty.
+\tag{15}
+$$
+
+由 $\log A_p^L=p\log\rho-\tfrac12\log p+O(1)$，这等价于同一子列上的**充分算术条件**
+
+$$
+C_p-\bigl((r-1)\log A_p^L+2r\log\mathscr L_p\bigr)
+\longrightarrow+\infty.
+\tag{16}
+$$
+
+它不是主猜想的必要条件，也未由本轮证明。
+
+[后续公因子报告 §§2–4](../history/submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)先对固定方向精确处理可见的逐项公因子。令 $m(q)=\min\{k\ge1:U_q(k)\ne0\}$。Vandermonde 行列式保证 $1\le m(q)\le r\le h/2$。先合并圆分坐标、删掉 $U_q(k)=0$ 的项，再对仍保留的双重和逐项取标量 gcd $G_{n,q}$。提交稿证明
+
+$$
+\log G_{n,q}=\kappa_{h,m}n+o_{M,q}(n),\qquad
+\kappa_{h,m}=2h(1-1/m)+\frac{m}{h-m}.
+\tag{17}
+$$
+
+它还允许逐项代数公因子，记所得理想范数对数为 $C_n^{\mathrm{term}}$，并证明 $C_n^{\mathrm{term}}=r\log G_{n,q}+O_{M,q}(1)$。这里计入了方向自身的初始 Fourier 消去。由素数定理，逐项证书在 (16) 的目标前仍留下正线性成本
+
+$$
+\bigl((r-1)\log\rho+r\lambda_{h,m}\bigr)n+o(n),
+\qquad
+\lambda_{h,m}=2h-\kappa_{h,m}
+=\frac{2h}{m}-\frac{m}{h-m}\ge3.
+\tag{18}
+$$
+
+这是**当前固定双重和表示及逐项抽因子证书的限制**，不是对真实 $H_{\mathrm{fin}}$ 的下界。完整求和还能出现额外约消 $R_n=C_n-C_n^{\mathrm{term}}\ge0$；真实分母的收尾条件正是
+
+$$
+R_p-\bigl((r-1)\log A_p^L
++2r\log\mathscr L_p-C_p^{\mathrm{term}}\bigr)
+\longrightarrow+\infty.
+\tag{19}
+$$
+
+第二轮没有证明 (19)，也没有证明 $R_p=o(p)$。[该报告 §6](../history/submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)把求和后的约消写成尾权重和，并给出大素数模平方及全部有限素数层的 Smith 局部公式。它们使每个固定阶的 $R_n$ 可以精确检验，仍不能把 93 份有限记录外推为 (19)。
+## 7. Legendre 解析分支与 holonomy 的成本边界
+
+[Legendre 报告 §4](../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)把未归一化的母函数写成 $\mathcal B_q^L(z)=\xi_q\mathcal A_L(z)-\mathcal E_q^L(z)$，其中
+
+$$
+\mathcal A_L(z)=\frac1{2(1-z)}
++\frac1{2\sqrt{1-6z+z^2}},\qquad
+\alpha=3-2\sqrt2=\rho^{-1},
+\tag{20}
+$$
+
+且 $\mathcal E_q^L$ 在单位圆盘全纯。因此，在指定延拓分支上，$\xi_q=0$ 当且仅当 $\mathcal B_q^L$ 在 $z=\alpha$ 全纯；非零时平方根分支真正存在。报告还给出至多 $2h$ 维的显式有理微分闭包和全部实嵌入的解析覆盖。这把一个真实关系翻译成可核对的分支消失条件，但“若关系则消失”仍不是“关系不可能”的证明。
+
+[同报告 §5](../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)对现有覆盖算出解析预算 $C_r=\log4-\frac{r-1}{2r}\log\rho$。按当前 $(h,h)$ 型最小公倍数标准证书给目标函数计费时，即使其他辅助函数的分母成本全设为零，费用下界仍为 $\tau_{\mathrm{std}}\ge7/4>\log4\ge C_r$。所以**这一指定 holonomy 证书**无法给出正余量。该不等式没有证明真实最小分母也如此昂贵；式 (12) 与求和后约消正是可能降低实际费用的入口。
+## 8. 调节子路线与此前特例包在主证明中的位置
 
 [角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)的全部嵌入 regulator 非退化与模 $p$ 幂类满维，仍未给出固定实评价单射。要接上主猜想，须独立证明一个指定实周期关系迫使标准根单位首项在无限好素数上的固定幂下降。[审计](<../history/submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)及[修复](../history/submissions/2026-09-25/REPORT_ZH.md)检验了若干直接接法，未给出这条桥梁。其固定阶修正、模 $p$ 共振与全阶发散是方法范围内的结论，不能写成主猜想的否定。
 
-[2026-09-25 新提交报告](../history/submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)主要以一个特殊分母的两个周期为对象。它的分模逼近、二次数域分母公式、Catalan 正滤波下界和 Pochhammer germ 检验，可用于测试一般方法的成本及错误推理；报告没有给出对每个 $N$ 的 (5)、(8) 或 (9) 所需新引理。报告中的通用形式母函数恒等式也尚未附带可用于主猜想的全嵌入 holonomy 不等式。因此这包材料作为**特例方法审查**留在历史与实验区，不改变一般 $N$ 主线的完成状态。外部文献条目按[文献目录](../literature/README.md)的核验范围使用。
+[2026-09-25 新提交报告](../history/submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)主要以一个特殊分母的两个周期为对象。它的分模逼近、二次数域分母公式、Catalan 正滤波下界和 Pochhammer germ 检验，可用于测试一般方法的成本及错误推理；报告没有给出对每个 $N$ 的整数判据、最小值逃逸或全处高度所需新引理。报告中的通用形式母函数恒等式也尚未附带可用于主猜想的全嵌入 holonomy 不等式。因此这包材料作为**特例方法审查**留在历史与实验区，不改变一般 $N$ 主线的完成状态。外部文献条目按[文献目录](../literature/README.md)的核验范围使用。
 
-## 8. 证明停点
+## 9. 证明停点
 
-式 (1)—(7) 组成了可连续阅读的条件性证明：若对每个 $N$ 完成第 5 节的无限阶算术引理，主猜想 B 即成立；第 6、7 节给出不同但同样未证的收尾接口。**当前尚缺一条不循环的、对指定实评价有效的无限阶定理。** 历史提交稿和有限证书的位置见[历史索引](../history/README.md)与[实验索引](../experiments/README.md)。特殊分母的独立论证保留在[专题稿](N12_PROOF_WITH_GAP.md)，不再充当主猜想的默认入口。
+式 (1)—(10) 给出一般 $N$ 的条件性满维整数证明：对每个 $N$ 独立证明指定整数第一最小值逃逸，或直接使 (7) 的满秩判据沿同一无限子列趋零，才可得主猜想 B。Legendre 替换还提供了另一组每阶正规的逼近；它的范数路线须证明 (15)，等价于当前族中尚未建立的求和后额外约消 (19)。Holonomy 的现有标准分母证书被第 7 节的明确预算挡住，调节子法仍缺单个实关系到固定幂下降的桥梁。
+
+**目前没有上述任何一条不循环的无限阶收尾定理。** 两轮一般分母报告给出的全阶推导仍是提交稿；ZIP 清单、有限精确验证和文献定位不等于独立审完整个证明。原稿、脚本与历史边界见[历史索引](../history/README.md)、[实验索引](../experiments/README.md)和[文献目录](../literature/README.md)。特殊分母的[独立专题稿](N12_PROOF_WITH_GAP.md)不替代对所有 $N$ 的证明。

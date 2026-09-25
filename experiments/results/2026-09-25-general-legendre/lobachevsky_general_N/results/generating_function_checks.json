@@ -1,0 +1,134 @@
+[
+  {
+    "family": "chebyshev",
+    "j": 0,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 1,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 2,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 3,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 4,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 5,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 6,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 7,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 8,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 9,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "chebyshev",
+    "j": 10,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 0,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 1,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 2,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 3,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 4,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 5,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 6,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 7,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 8,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 9,
+    "through_degree": 10,
+    "exact": true
+  },
+  {
+    "family": "legendre",
+    "j": 10,
+    "through_degree": 10,
+    "exact": true
+  }
+]

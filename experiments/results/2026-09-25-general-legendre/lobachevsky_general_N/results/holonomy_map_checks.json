@@ -1,0 +1,123 @@
+{
+  "universal_map_identities": true,
+  "explicit_maps_budget": [
+    {
+      "M": 6,
+      "h": 3,
+      "r": 1,
+      "cyclic_system_rank_upper_bound": 6,
+      "Archimedean_budget_limit": 1.3862943611198906,
+      "optimistic_cost_with_standard_heavy_row": "11/6",
+      "difference_upper_bound": -0.4470389722134427
+    },
+    {
+      "M": 8,
+      "h": 4,
+      "r": 2,
+      "cyclic_system_rank_upper_bound": 8,
+      "Archimedean_budget_limit": 0.945607567610119,
+      "optimistic_cost_with_standard_heavy_row": "15/8",
+      "difference_upper_bound": -0.929392432389881
+    },
+    {
+      "M": 10,
+      "h": 5,
+      "r": 2,
+      "cyclic_system_rank_upper_bound": 10,
+      "Archimedean_budget_limit": 0.945607567610119,
+      "optimistic_cost_with_standard_heavy_row": "19/10",
+      "difference_upper_bound": -0.9543924323898809
+    },
+    {
+      "M": 14,
+      "h": 7,
+      "r": 3,
+      "cyclic_system_rank_upper_bound": 14,
+      "Archimedean_budget_limit": 0.7987119697735285,
+      "optimistic_cost_with_standard_heavy_row": "27/14",
+      "difference_upper_bound": -1.1298594587979
+    },
+    {
+      "M": 16,
+      "h": 8,
+      "r": 4,
+      "cyclic_system_rank_upper_bound": 16,
+      "Archimedean_budget_limit": 0.7252641708552333,
+      "optimistic_cost_with_standard_heavy_row": "31/16",
+      "difference_upper_bound": -1.2122358291447668
+    },
+    {
+      "M": 18,
+      "h": 9,
+      "r": 3,
+      "cyclic_system_rank_upper_bound": 18,
+      "Archimedean_budget_limit": 0.7987119697735285,
+      "optimistic_cost_with_standard_heavy_row": "35/18",
+      "difference_upper_bound": -1.1457324746709159
+    },
+    {
+      "M": 20,
+      "h": 10,
+      "r": 4,
+      "cyclic_system_rank_upper_bound": 20,
+      "Archimedean_budget_limit": 0.7252641708552333,
+      "optimistic_cost_with_standard_heavy_row": "39/20",
+      "difference_upper_bound": -1.2247358291447665
+    },
+    {
+      "M": 22,
+      "h": 11,
+      "r": 5,
+      "cyclic_system_rank_upper_bound": 22,
+      "Archimedean_budget_limit": 0.6811954915042562,
+      "optimistic_cost_with_standard_heavy_row": "43/22",
+      "difference_upper_bound": -1.2733499630411984
+    },
+    {
+      "M": 24,
+      "h": 12,
+      "r": 4,
+      "cyclic_system_rank_upper_bound": 24,
+      "Archimedean_budget_limit": 0.7252641708552333,
+      "optimistic_cost_with_standard_heavy_row": "47/24",
+      "difference_upper_bound": -1.2330691624780998
+    },
+    {
+      "M": 26,
+      "h": 13,
+      "r": 6,
+      "cyclic_system_rank_upper_bound": 26,
+      "Archimedean_budget_limit": 0.6518163719369381,
+      "optimistic_cost_with_standard_heavy_row": "51/26",
+      "difference_upper_bound": -1.3097220896015234
+    },
+    {
+      "M": 28,
+      "h": 14,
+      "r": 6,
+      "cyclic_system_rank_upper_bound": 28,
+      "Archimedean_budget_limit": 0.6518163719369381,
+      "optimistic_cost_with_standard_heavy_row": "55/28",
+      "difference_upper_bound": -1.312469342348776
+    },
+    {
+      "M": 30,
+      "h": 15,
+      "r": 4,
+      "cyclic_system_rank_upper_bound": 30,
+      "Archimedean_budget_limit": 0.7252641708552333,
+      "optimistic_cost_with_standard_heavy_row": "59/30",
+      "difference_upper_bound": -1.2414024958114331
+    },
+    {
+      "M": 32,
+      "h": 16,
+      "r": 8,
+      "cyclic_system_rank_upper_bound": 32,
+      "Archimedean_budget_limit": 0.6150924724777904,
+      "optimistic_cost_with_standard_heavy_row": "63/32",
+      "difference_upper_bound": -1.3536575275222096
+    }
+  ],
+  "scope": "Failure of the stated standard denominator certificate with the stated maps; not an intrinsic lower bound on optimal arithmetic costs."
+}

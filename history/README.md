@@ -22,6 +22,8 @@
 | 2026-09-25 核心攻坚两轮 | [主报告](submissions/2026-09-25/RESULTS_ZH.md)、[续审可阅读版](submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)、[v2 原 ZIP](submissions/2026-09-25/Lobachevsky_core_attack_2026-09-25_v2.zip)、[证书包](../experiments/results/2026-09-25-core-attack/README.md) | 整数行平衡、半周期代数基与素数阶同余；全处高度和实关系仍未解决。 |
 | 2026-09-25 调节子审计与修复 | [审计原稿](<submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)、[审计 ZIP](submissions/2026-09-25/Lobachevsky_regulator_audit_2026-09-25.zip)、[修复原稿](submissions/2026-09-25/REPORT_ZH.md)、[修复 ZIP](submissions/2026-09-25/Lobachevsky_regulator_repair_2026-09-25.zip) | 一般 $N$ 的实调节子到固定幂下降仍未打通；两包有限验证另见实验区。 |
 | 2026-09-25 特殊分母技术攻坚 | [独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)、[原 ZIP](submissions/2026-09-25/Lobachevsky_20260925_attempt.zip)、[提取包](../experiments/results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md) | 以特殊分母为主的分模逼近、分母理想、Catalan 滤波与 germ 方法测试；没有给出一般 $N$ 的完成引理。 |
+| 2026-09-25 一般分母 Legendre 替换 | [独立原稿](submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)、[原 ZIP](submissions/2026-09-25/Lobachevsky_general_N_20260925.zip)、[证书包](../experiments/results/2026-09-25-general-legendre/lobachevsky_general_N/README.md) | 全 $N$ 新正核、微分闭包、解析覆盖、任意次数 Smith 公式；标准 holonomy 分母预算失败，真实高度收尾未证。 |
+| 2026-09-25 一般分母公因子续稿 | [独立原稿](submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)、[原 ZIP](submissions/2026-09-25/Lobachevsky_general_N_GCD_20260925.zip)、[证书包](../experiments/results/2026-09-25-general-gcd/lobachevsky_gcd_completion/README.md) | 固定方向的逐项公因子精确斜率与求和后局部 Smith 公式；关键的无限阶额外约消增长未证。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -91,3 +93,8 @@
 ## 2026-09-25 调节子两轮原件
 
 [审计原稿](<submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)、[审计 ZIP](submissions/2026-09-25/Lobachevsky_regulator_audit_2026-09-25.zip)、[修复原稿](submissions/2026-09-25/REPORT_ZH.md)与[修复 ZIP](submissions/2026-09-25/Lobachevsky_regulator_repair_2026-09-25.zip)的 SHA-256 依次为 aa68f43e8fae12af7c67d1cf7200299994cc4d14ad1dad689131a73e939cf342、4bda88699b3295d0c1512f247770beb2e3110b637187fcab959691062bf37cff、f44cfc67e0ca7a4404514a1a4b38fa4ee5ae9c8fda04892a6c53d609fdd961c3、b6b1c2b2882cf0da376e05f2cc58ea2f486323bb1e8f329f04940432d1884105。审计包无清单，不写成清单校验通过；修复包清单在独立副本核对。两轮属于一般 $N$ 调节子路线的审计与方法筛选，不能归类为特殊分母证明。
+## 2026-09-25 一般分母两轮原件
+
+[Legendre 独立原稿](submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)与[原 ZIP](submissions/2026-09-25/Lobachevsky_general_N_20260925.zip)的 SHA-256 依次为 1257048a989765cf5fe9f8e720370ac164c43b30b85e3d0f2027c165d9f213c7、04694017a940e64a8d06165db4e5b613ec9b91aa9e164a5ab5855c2309f87066。ZIP 的 16 项清单受控文件匹配，独立原稿与包内正文一致。
+
+[公因子独立原稿](submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)与[原 ZIP](submissions/2026-09-25/Lobachevsky_general_N_GCD_20260925.zip)的 SHA-256 依次为 f1d2c778c38e2762902afc40ba21ab2a1f462af4117388547bc2b79ab2878177、0971d36893d7d2f02ba7249be6108226c98ec7ae659a401ac40d2baea6f7eb84。ZIP 的 11 项清单受控文件匹配，独立原稿与包内正文一致。两包验证器均只在独立副本运行；清单、有限脚本和提交稿全阶推导分别提供不同范围的证据。两轮都归入一般 $N$ 主猜想路线，不并入特殊分母专题。

@@ -1,0 +1,25 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sympy": "1.14.0",
+  "elapsed_seconds": 8.806884050369263,
+  "M_values": [
+    6,
+    8,
+    10,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32
+  ],
+  "gf_checks": 22,
+  "frobenius_families": 26,
+  "height_records": 288,
+  "rho_log": 1.762747174039086,
+  "status": "ALL EXACT CHECKS PASS; no conjectural relation used or proved"
+}
