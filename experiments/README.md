@@ -1,5 +1,7 @@
 # 后续数值实验
 
+2026-09-25 [核心攻坚证书包](results/2026-09-25-core-attack/README.md)：两版原 ZIP 的 CRC 与各自 SHA-256 清单均通过，v2 的 13 项清单受控文件保持原字节；v2 沿用首包主报告与证书，仅增加续审、更新 README。独立副本在 Python 3.10.11、SymPy 1.14.0 运行三份验证器，通过 15 个有理格模型、15 个 Frobenius 实例、3 个已知关系对照、19 个有限半周期基、4 个例外角色和 13 个相关极限对照。重算 JSON 的数据与原包完全一致，字节差异仅为 Windows CRLF 换行。全阶定理仍属提交稿，证明缺口见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
+
 2026-09-24 [角色调节子算术包](results/2026-09-24-regulator-arithmetic/README.md)：原 ZIP 的 11 项清单 SHA-256 匹配；独立副本运行验证器通过 15 组有限素数检测、42 行分裂素数数据、35 个奇表示对照与 5 组余切秩检查。85 位渐近数值仅作诊断。主猜想的实单射步骤仍未证明，见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
 
 2026-09-24 新增[误差斜率包](results/2026-09-24-cyclotomic-slope/README.md)与[一般分母正滤波包](results/2026-09-24-global-chebyshev/README.md)。原 ZIP 清单分别 39 项、73 项匹配；独立副本复核斜率包 19 个模型、15 份 Bernstein 证书、10 份二幂证书，以及正滤波包 57 个模型和 7 组偶部分对照。全阶证明见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)及两份原报告；有限复核不证明 Milnor B。

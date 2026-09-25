@@ -1,0 +1,26 @@
+{
+  "status": "partial_theoretical_progress_not_a_proof_of_Milnor_B",
+  "source_commit": "7f00f053dfdefff2f03525beea8c0658703ab7c3",
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "proved_in_report": [
+    "finite_order_dyadic_balancing_bound",
+    "half_period_algebraic_basis_all_even_M",
+    "Chebyshev_Frobenius_congruence_prime_degrees",
+    "algebraic_basis_all_sufficiently_large_prime_degrees",
+    "fixed_direction_valuation_minus_two_at_good_primes"
+  ],
+  "unproved": [
+    "escape_of_integer_minimum_for_specified_real_period_vector",
+    "a_sufficient_global_arithmetic_height_budget",
+    "Milnor_B"
+  ],
+  "verification": {
+    "rational_lattice_models": 15,
+    "Frobenius_instances": 15,
+    "half_period_basis_instances": 19,
+    "exceptional_character_sums": 4,
+    "dependent_limit_lattice_controls": 3,
+    "same_Frobenius_dependent_limit_controls": 13
+  }
+}

@@ -1,6 +1,6 @@
 # 历史研究库
 
-这里保存阶段性整理和用户提交原件；**当前结论以[研究全貌](../docs/N12_CURRENT_STATE.md)为准**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。`docs/` 仍保留问题、约化及当前入口；可复现原包提取物留在 `experiments/results/`，不改其清单受控内容。
+这里保存阶段性整理和用户提交原件；**当前证明链以[单篇论证稿](../docs/N12_PROOF_WITH_GAP.md)为准**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。`docs/` 仍保留问题、约化及当前入口；可复现原包提取物留在 `experiments/results/`，不改其清单受控内容。
 
 ## 阶段索引
 
@@ -19,6 +19,7 @@
 | 2026-09-24 误差斜率 | [原报告](submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/cyclotomic_slope_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-cyclotomic-slope/README.md) | 对 $N\ge7$ 的旧固定余量逐点取模证书给出禁阻；共同因子与二幂分母的连续斜率仍缺整数方向。 |
 | 2026-09-24 一般分母正滤波 | [原报告](submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/global_chebyshev_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-global-chebyshev/README.md) | 全 $N$ 有理接入、每阶正规、Chebyshev 正核与有限高度证书；无限满秩整数方向仍未证。 |
 | 2026-09-24 角色调节子算术 | [原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/regulator_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-regulator-arithmetic/README.md) | 显式奇循环单位、模幂检测和实渐近；指定实 regulator 非零仍未证。 |
+| 2026-09-25 核心攻坚两轮 | [主报告](submissions/2026-09-25/RESULTS_ZH.md)、[续审可阅读版](submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)、[v2 原 ZIP](submissions/2026-09-25/Lobachevsky_core_attack_2026-09-25_v2.zip)、[证书包](../experiments/results/2026-09-25-core-attack/README.md) | 整数行平衡、半周期代数基与素数阶同余；全处高度和实关系仍未解决。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -71,3 +72,13 @@
 ## 角色调节子提交完整性
 
 [原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)的 SHA-256 为 8bee1dbe50c51c25104d48783e29ea9b790af19d45f86cf2c39405f5b8a207bc；[原 ZIP](submissions/2026-09-24/regulator_arithmetic_2026-09-24.zip)的 SHA-256 为 f70d8d457f4053f42094cbe7cc5c24f9ee7da668b367ed8d703df81f898f26f9。独立正文与 ZIP 内正文一致；包内 11 项清单匹配，有限验证在独立副本运行。
+
+## 2026-09-25 两轮核心攻坚原件
+
+[主报告](submissions/2026-09-25/RESULTS_ZH.md)、[首包](submissions/2026-09-25/Lobachevsky_core_attack_2026-09-25.zip)、[v2 包](submissions/2026-09-25/Lobachevsky_core_attack_2026-09-25_v2.zip)均按原字节保留；续审原稿位于[清单受控包](../experiments/results/2026-09-25-core-attack/FOLLOWUP_BLOCKER_AUDIT_ZH.md)，[可阅读副本](submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)只用 Markdown skill 转换数学分隔符。三件根目录原件的 SHA-256 依次为：
+
+- 主报告：`456e501b75d723f4c5cb7b1c50e86295bd01476fbc672a7d20931b0320cd9df2`。
+- 首包：`13de664c90197574e168db8b79e87afc78215713780017b3b46e1c5f9533a6ff`。
+- v2 包：`07682c0fcedc472e9ffd849f1f05005b89cd2349048d701ef1384b05bb46df2c`。
+
+首包 11 项、v2 包 13 项清单受控内容与包内哈希、大小一致；两包重合文件仅 README 字节不同。v2 内保留首包的 `MANIFEST.json` 作为旧版清单，新增 `MANIFEST_V2.json` 才是 v2 全包清单。主报告独立原件与两包内正文逐字节相同。有限验证在独立副本运行，未改归档证书；新的全阶代数结论尚未完成独立逐式审稿，主猜想仍未证明。

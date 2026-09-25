@@ -1,0 +1,57 @@
+[
+  {
+    "path": "ANCHOR_VERIFICATION.json",
+    "bytes": 3125,
+    "sha256": "a5e50901fd1b165459826adf7db2eab93df9411906d7fde82c662111c8beac0f"
+  },
+  {
+    "path": "BOUNDARY_CONTROL.json",
+    "bytes": 9988,
+    "sha256": "c14358aac2ec9502b50209894aca2689ef5a25500cdd79c70121b6869d115cca"
+  },
+  {
+    "path": "README.md",
+    "bytes": 1078,
+    "sha256": "617bfbd18fbf7c72ff2b49ba3f95c592e206ca9dc8af45c5a54c8193fb17b82f"
+  },
+  {
+    "path": "RESULTS_ZH.md",
+    "bytes": 21725,
+    "sha256": "456e501b75d723f4c5cb7b1c50e86295bd01476fbc672a7d20931b0320cd9df2"
+  },
+  {
+    "path": "SUMMARY.json",
+    "bytes": 878,
+    "sha256": "0ed392c7b10b6a61f4f8bf8f06a7aac10b0242618e8ab18efd09ed0d699b2607"
+  },
+  {
+    "path": "VERIFICATION.json",
+    "bytes": 179136,
+    "sha256": "6491fdd24030efe85044e948e60bc86a3a0d7d00c6761f7a17613d6e38f7e945"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 14,
+    "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+  },
+  {
+    "path": "run.log",
+    "bytes": 1132,
+    "sha256": "55bfb3eab4fd6a315819ecca9e7e84c3f0c88d550c22ac0e79724fd00197b711"
+  },
+  {
+    "path": "verify_anchor.py",
+    "bytes": 1341,
+    "sha256": "cdda54668b5657159e7a624ea45a419553a54b5193e848bc7175debb8a386894"
+  },
+  {
+    "path": "verify_boundary.py",
+    "bytes": 1947,
+    "sha256": "cebd27d5d526a447b2e1c8814e755f5ef7d2d4a3251fd260c4c0bf1cc2c1175b"
+  },
+  {
+    "path": "verify_core.py",
+    "bytes": 13147,
+    "sha256": "ffd552c484cf2e6735cf9401e26dc61d7dbc124e7fde091f9f796281fabc437c"
+  }
+]

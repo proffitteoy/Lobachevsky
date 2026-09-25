@@ -1,6 +1,6 @@
 # 一般 $N$ 的圆分路线：当前证明链与缺口
 
-更新：2026-09-24。**Milnor 猜想 B 的一般 $N$ 情形尚未证明，$N=12$ 也未因此解决。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原稿和原 ZIP 按原字节归档；证书包见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
+更新：2026-09-25。**Milnor 猜想 B 的一般 $N$ 情形尚未证明，$N=12$ 也未因此解决。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原稿和原 ZIP 按原字节归档；证书包见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
 
 ## 目标与已给出的结构
 
@@ -108,6 +108,29 @@ $$
 $$
 
 该正滤波报告在 $d=255$ 的有限证书对 $N=5,8,12$ 分别排除所有高度至 $10^{97}$ 的非零整数关系，对 $N=15,16$ 排除至 $10^{47}$；这不是任意高度的证明。特别是 $N=12$ 仍未解决。
+
+## 2026-09-25 两轮核心攻坚：整数行平衡与素数阶代数非退化
+
+[主报告](../history/submissions/2026-09-25/RESULTS_ZH.md)给出两组新的全阶推导，[续审](../history/submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)检查收尾缺口。以下“报告证明”仍指提交者证明稿；本仓库复核了有限实例，尚未独立逐式审完全阶论证。
+
+对有理近似 $c_d$ 与严格误差 $\varepsilon_d$，报告选有理 Gram 度量 $\mathcal G_d=I+\varepsilon_d^{-2}c_dc_d^T$，以精确 LLL 基和二的幂行平衡构造满秩整数矩阵 $Q_d$。其 $(r-1)$ 阶子式 gcd 有显式公式，并把外幂、行长和 gcd 合并成
+
+$$
+\Xi_d(Q_d)\le K_r\frac{\sqrt{\varepsilon_d^2+\|c_d\|_2^2}}{\sqrt{m_d}},
+\qquad m_d=\min_{0\ne q\in\mathbb Z^r}q^T\mathcal G_dq.
+$$
+
+因此无需另猜这三个矩阵成本的独立渐近；但 $m_d\to\infty$ 与指定实目标本身的有理线性无关等价，报告没有给出独立的逃逸证明。这一构造是更具体的条件性完成接口，不能把等价性当作闭合。
+
+报告还证明：对每个偶分母 $M\ge4$，半周期有限代数和 $S_{M,a}=\sum_{k=1}^{M/2}u_{ak}/k^2$ 构成实圆分域的 $\mathbb Q$-基；对当前 Chebyshev 近似 $b_{a,p}$，所有充分大的好素数次数 $p$ 满足
+
+$$
+2p^2b_{a,p}\equiv u_p\sigma_p(S_{M,a})\pmod{p},
+$$
+
+从而这些**有限代数近似**也构成有理基。每个固定非零整数方向在充分大的好素数处有局部赋值 $-2$。这里的 $S_{M,a}$ 是有限代数和，不是 $N=12$ 专题的无限特殊值 $S_1,S_2$。本轮结果排除了逼近族在所有大素数阶退化的可能，仍未排除非零代数数指数趋向零。
+
+续审把未证步骤定位为指定实极限的整数最小值逃逸，或足以与 $\rho^{-p}$ 实误差矛盾的全处算术高度控制。若用清分母因子 $D_p(q)$ 的范数法，必须实际证明 $D_p(q)^r\rho^{-p}\to0$（或足以让相应常数上界最终小于 1）；仅知 $p$ 处精确赋值不控制其他有限处。主报告给出保留同型 Frobenius 同余、有限代数满维与指数逼近却有有理相关实极限的精确对照，故这些共有性质不足以收尾。
 
 ## 并行的角色与调节子算术路线
 

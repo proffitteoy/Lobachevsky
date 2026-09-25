@@ -1,0 +1,58 @@
+{
+  "source_commit": "7f00f053dfdefff2f03525beea8c0658703ab7c3",
+  "status": "partial_progress_not_a_proof_of_Milnor_B",
+  "files": {
+    "ANCHOR_VERIFICATION.json": {
+      "sha256": "a5e50901fd1b165459826adf7db2eab93df9411906d7fde82c662111c8beac0f",
+      "size": 3125
+    },
+    "BOUNDARY_CONTROL.json": {
+      "sha256": "c14358aac2ec9502b50209894aca2689ef5a25500cdd79c70121b6869d115cca",
+      "size": 9988
+    },
+    "FOLLOWUP_BLOCKER_AUDIT_ZH.md": {
+      "sha256": "ae5fe3018debb8d8ecf72efbdfe4667a997143a4622fdd34f9715d452128fd90",
+      "size": 5883
+    },
+    "MANIFEST.json": {
+      "sha256": "b521d2606c5762d36bdb5e079870bc99fa5ab6d035af23728bf42f524598c8bb",
+      "size": 1546
+    },
+    "README.md": {
+      "sha256": "bf6fe6831a72b3064498b178bf52f09ed9e32c26f949422bcc426aa2d5064696",
+      "size": 1317
+    },
+    "RESULTS_ZH.md": {
+      "sha256": "456e501b75d723f4c5cb7b1c50e86295bd01476fbc672a7d20931b0320cd9df2",
+      "size": 21725
+    },
+    "SUMMARY.json": {
+      "sha256": "0ed392c7b10b6a61f4f8bf8f06a7aac10b0242618e8ab18efd09ed0d699b2607",
+      "size": 878
+    },
+    "VERIFICATION.json": {
+      "sha256": "6491fdd24030efe85044e948e60bc86a3a0d7d00c6761f7a17613d6e38f7e945",
+      "size": 179136
+    },
+    "requirements.txt": {
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "size": 14
+    },
+    "run.log": {
+      "sha256": "55bfb3eab4fd6a315819ecca9e7e84c3f0c88d550c22ac0e79724fd00197b711",
+      "size": 1132
+    },
+    "verify_anchor.py": {
+      "sha256": "cdda54668b5657159e7a624ea45a419553a54b5193e848bc7175debb8a386894",
+      "size": 1341
+    },
+    "verify_boundary.py": {
+      "sha256": "cebd27d5d526a447b2e1c8814e755f5ef7d2d4a3251fd260c4c0bf1cc2c1175b",
+      "size": 1947
+    },
+    "verify_core.py": {
+      "sha256": "ffd552c484cf2e6735cf9401e26dc61d7dbc124e7fde091f9f796281fabc437c",
+      "size": 13147
+    }
+  }
+}

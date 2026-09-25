@@ -68,3 +68,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-24 角色调节子报告的外部定理
 
 [提交报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)引用 F. Calegari、S. Garoufalidis、D. Zagier, Bloch groups, algebraic K-theory, units, and Nahm’s conjecture, arXiv:1712.04887v3, Theorem 1.2 与公式 (7)–(8)，用于模 $p$ regulator 的单射性和根单位专门化。该阅读与适用范围是提交稿的陈述；本仓库本轮未独立取得并审读论文全文。因此暂列为待核查引文，不加入仅记录已核实来源的 manifest.json 与 references.bib。有限域检测器的本机复核也不替代对所引一般定理的审稿。
+
+## 2026-09-25 核心攻坚报告的引文边界
+
+[主报告](../history/submissions/2026-09-25/RESULTS_ZH.md)引用 NIST DLMF §18.5(i)、18.5.1 的 Chebyshev 表示与 §25.15 的 Dirichlet $L$ 函数标准背景；这些是提交者报告的来源说明，本仓库本轮未独立打开并审读网页。半周期导子公式、四项例外、素数阶 Frobenius 同余及最终代数基结论均为该报告自身推导，不能归为 DLMF 已证明的 Lobachevsky 猜想结论。暂不把这些网页加入仅存已核实 PDF 的 `manifest.json`。
