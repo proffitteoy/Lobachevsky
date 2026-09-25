@@ -19,8 +19,8 @@
 
 ## 核心攻坚两轮之后的正滤波验收点
 
-[主报告](../history/submissions/2026-09-25/RESULTS_ZH.md)已给出精确整数行平衡及素数阶有限代数非退化的证明稿；[续审](../history/submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)确认它们未闭合实关系。下一步需对指定 Chebyshev 族证明有理 Gram 第一最小值 $m_d\to\infty$，且证明不能以目标有理无关为前提；或对每个假定关系方向，在无限好素数阶建立足够小的全局清分母成本，使 $D_p(q)^r\rho^{-p}\to0$；也可直接给出与实误差矛盾的真实数值下界。需同时写明所有有限处、实嵌入和依赖 $q$ 的量词。局部 $p$ 赋值、有限代数满维及扩大 LLL 搜索不满足这一验收点。
+[主报告](../history/submissions/2026-09-25/RESULTS_ZH.md)已给出精确整数行平衡及素数阶有限代数非退化的证明稿；[续审](../history/submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)确认它们未闭合实关系。下一步需对指定 Chebyshev 族证明有理 Gram 第一最小值 $m_d\to\infty$，且证明不能以目标有理无关为前提；或对每个假定关系方向，在无限好素数阶证明分母理想的净预算 $p\log\rho-H_{\mathrm{fin}}(q\cdot b_p)\to+\infty$。共同整数分母的 $D_p(q)^r\rho^{-p}\to0$ 是较粗的充分版本；也可直接给出与实误差矛盾的真实数值下界。需同时写明所有有限处、实嵌入和依赖 $q$ 的量词。局部 $p$ 赋值、有限代数满维及扩大 LLL 搜索不满足这一验收点。
 
 ## 角色调节子路线的下一步
 
-以[原报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)中的固定 $q$、标准代表 $V_p(q)$ 为对象，寻找能把一个实嵌入的有界渐近与模 $p$ 非幂类联系起来的全嵌入高度或有限处定理。须明确控制数域次数随 $p$ 增长的影响，以及只在标准代表上成立的额外条件。模 $p$ 满维、总 regulator 非退化和关系核的 Galois 稳定性均不能作为免费的闭合步骤；最后一个性质在该空间中与猜想等价。
+以[审计稿](<../history/submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)和[修复稿](../history/submissions/2026-09-25/REPORT_ZH.md)所界定的固定 $q$ 为对象，寻找从单个实周期消失到标准根单位首项**固定幂下降**的独立定理，再接模 $p$ 调节子单射性。直接奇乘积缺所需模性；固定阶反修正没有统一的 $M\sim p$ 余项，全阶规范反修正阶乘发散，整指数及归一化 Kubert 修正在临界阶有模 $p$ 共振或分母。标准单位 $V_p(q)$ 的高度反而有线性下界，不能假设实关系自动使其高度变小。

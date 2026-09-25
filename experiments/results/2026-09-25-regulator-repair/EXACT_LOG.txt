@@ -1,0 +1,4 @@
+ALL EXACT CHECKS PASS; FINITE REGRESSIONS ONLY
+orders: 64 vanishing moments: 2016 prime/order cases: 6280 detectors: 10
+inverse-character checks: 450
+full-rank detector matrices: [2, 2, 2, 2, 2, 2, 4, 4, 4, 4]

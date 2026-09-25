@@ -1,0 +1,8 @@
+FLOATING DIAGNOSTICS FINISHED
+filtered expansions: 18 growth comparisons: 5 root constants: 15
+largest root-constant identity discrepancy: 6.2084204e-86
+{'k': 3, 'coefficient_over_nearest_pole_prediction': {'real': '1.0170740842602649658700600367328372', 'imag': '0.0'}}
+{'k': 5, 'coefficient_over_nearest_pole_prediction': {'real': '1.0009940870883784425173240792593121', 'imag': '0.0'}}
+{'k': 10, 'coefficient_over_nearest_pole_prediction': {'real': '1.0000009539619815316583115453634382', 'imag': '0.0'}}
+{'k': 20, 'coefficient_over_nearest_pole_prediction': {'real': '1.0000000000009094947840263883784986', 'imag': '0.0'}}
+{'k': 40, 'coefficient_over_nearest_pole_prediction': {'real': '1.0000000000000000000000008271806126', 'imag': '0.0'}}

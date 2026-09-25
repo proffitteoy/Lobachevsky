@@ -1,0 +1,52 @@
+{
+  "date": "2026-09-25",
+  "external_results_used": [
+    {
+      "id": "CGZ",
+      "title": "Bloch groups, algebraic K-theory, units, and Nahm’s conjecture",
+      "url": "https://arxiv.org/pdf/1712.04887v3",
+      "checked": "Theorem 1.2; formulas (6)-(8); Corollary 7.2; Theorem 7.5 and its proof",
+      "use": "Mod-p regulator injectivity and identification with cyclic units; not a real regulator injectivity theorem"
+    },
+    {
+      "id": "NY",
+      "title": "Rationality problems for K-theory and Chern-Simons invariants of hyperbolic 3-manifolds",
+      "url": "https://arxiv.org/pdf/math/9712225",
+      "checked": "Section 4, PDF pages 9-10",
+      "use": "Rational Bloch basis of primitive half-period root symbols; distinction between full and single-embedding regulators"
+    }
+  ],
+  "context_only_not_used_to_prove_new_results": [
+    {
+      "id": "GSWZ",
+      "url": "https://arxiv.org/html/2412.04241v2",
+      "checked": "Introduction; modules indexed by K3; local regulator and gluing discussion in sections 3.1-3.2; modularity discussion in 4.7",
+      "limitation": "Not a complete independent proof audit; membership or untwisting of this construction not established"
+    },
+    {
+      "id": "Fang-Chen",
+      "url": "https://arxiv.org/html/2608.29587v1",
+      "checked": "Introduction Theorem 1.1, Corollary 1.2, Theorem 1.3, local and complex parameter conventions",
+      "limitation": "Preprint; entire proof not independently audited; local p-adic regulator is not the complex regulator"
+    },
+    {
+      "id": "repository",
+      "url": "https://github.com/proffitteoy/Lobachevsky",
+      "checked": "docs/research-main-direction-action.md",
+      "file_sha": "5d5f5007cebb491ae4684b32f7f05297b2b87e4f",
+      "limitation": "Read only; no repository writes"
+    },
+    {
+      "id": "previous_report",
+      "name": "RESEARCH_NOTE_ZH.md",
+      "date": "2026-09-25",
+      "limitation": "Prior generated research audit; not an independent mathematical authority"
+    }
+  ],
+  "not_obtained_in_full": [
+    "Ramakrishnan 1989 original",
+    "Milnor 1983 original"
+  ],
+  "proof_status": "Milnor B, N=12, and the target all-place height bound remain unproved by this package",
+  "priority": "No claim of novelty or literature priority for the auxiliary results"
+}

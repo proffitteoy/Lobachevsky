@@ -1,0 +1,86 @@
+{
+  "package": "Lobachevsky_regulator_repair_2026-09-25",
+  "status": "Auxiliary construction and obstruction proofs; not Milnor B",
+  "files": [
+    {
+      "path": "DIAGNOSTICS.json",
+      "bytes": 8276,
+      "sha256": "564e2c6520fcf8d157cbfbd7769051740137031fc4cbb9799d952b5ae59d8d0d"
+    },
+    {
+      "path": "DIAGNOSTIC_LOG.txt",
+      "bytes": 746,
+      "sha256": "e1b5d118c4846d3b16be40f632e25e0cef7e7267f346cf49af511d91e954c54d"
+    },
+    {
+      "path": "EXACT_LOG.txt",
+      "bytes": 210,
+      "sha256": "5d2f280be990eabb2a9cce5e615fb07fd341227f2f7ac0b1a9e2e57be6c8cf53"
+    },
+    {
+      "path": "EXACT_RESULTS.json",
+      "bytes": 10281,
+      "sha256": "47b4b735ed29f2f107e75058e0f972baaa721d8792feae443310ab89f240bb6e"
+    },
+    {
+      "path": "KUBERT_LOG.txt",
+      "bytes": 385,
+      "sha256": "c140860a2884a05010036eeca260b4ccc89dbfe209284060d114b94b6411c3fe"
+    },
+    {
+      "path": "KUBERT_RESULTS.json",
+      "bytes": 719,
+      "sha256": "74377c717ad13bff6553b745539f579f19d3fcd224648987d5127daf4a1cdf7f"
+    },
+    {
+      "path": "POLYNOMIAL_EXAMPLE.json",
+      "bytes": 720,
+      "sha256": "ab8991d7275bf8e0b5627fd8c437a3dca97bdfca8a92fcd04100ccca177763e0"
+    },
+    {
+      "path": "POLYNOMIAL_LOG.txt",
+      "bytes": 365,
+      "sha256": "11273a698dcf8204465c68c242c8ccc373379cee2f8a9c1ae1a103fd89249721"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1551,
+      "sha256": "e1fee205e5185b0de572f33acf28a8bcaa28f17fef86dcfb2c9b9cd676f0589b"
+    },
+    {
+      "path": "REPORT_ZH.md",
+      "bytes": 23629,
+      "sha256": "f44cfc67e0ca7a4404514a1a4b38fa4ee5ae9c8fda04892a6c53d609fdd961c3"
+    },
+    {
+      "path": "SOURCE_NOTES.json",
+      "bytes": 2307,
+      "sha256": "61ae3858928a18b953dc9d6d69161ca0553ddb144c6c4233d5e13ee2c24585c9"
+    },
+    {
+      "path": "diagnostics.py",
+      "bytes": 3708,
+      "sha256": "04b38d648ec53d659d5bd430599c812cf056e644f8a081b749869d984cd328aa"
+    },
+    {
+      "path": "polynomial_repair.py",
+      "bytes": 1984,
+      "sha256": "04b3c652a172712b426f64e9b6620e5d577662254b6e56055d6acaf42f33d198"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 28,
+      "sha256": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
+    },
+    {
+      "path": "verify_exact.py",
+      "bytes": 6011,
+      "sha256": "27c67e76d2900a86081151abf7c1c21a82edf20fefed4b5c5c31d9ab7bf6605a"
+    },
+    {
+      "path": "verify_kubert.py",
+      "bytes": 1869,
+      "sha256": "96ca43e33e098f160f11e9b059d2cdcdb5d66556a5a90f0b8604a6d89d6e48b0"
+    }
+  ]
+}

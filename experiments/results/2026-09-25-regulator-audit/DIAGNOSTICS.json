@@ -1,0 +1,269 @@
+{
+  "status": "Numerical diagnostics only; proofs are in RESEARCH_NOTE_ZH.md.",
+  "odd_product": [
+    {
+      "N": 5,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.1,
+      "error_abs": 2.5220411560399753e-06,
+      "error_over_t3": 0.002522041156039975,
+      "cotangent_form": 1.0514622242382672
+    },
+    {
+      "N": 5,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.05,
+      "error_abs": 3.1479074753034547e-07,
+      "error_over_t3": 0.0025183259802427633,
+      "cotangent_form": 1.0514622242382672
+    },
+    {
+      "N": 5,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.025,
+      "error_abs": 3.9334385224226026e-08,
+      "error_over_t3": 0.0025174006543504652,
+      "cotangent_form": 1.0514622242382672
+    },
+    {
+      "N": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.1,
+      "error_abs": 1.1164682048144664e-05,
+      "error_over_t3": 0.01116468204814466,
+      "cotangent_form": 2.0
+    },
+    {
+      "N": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.05,
+      "error_abs": 1.390547398531436e-06,
+      "error_over_t3": 0.011124379188251484,
+      "cotangent_form": 2.0
+    },
+    {
+      "N": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.025,
+      "error_abs": 1.7366280390031935e-07,
+      "error_over_t3": 0.011114419449620435,
+      "cotangent_form": 2.0
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.1,
+      "error_abs": 3.890490400888444e-05,
+      "error_over_t3": 0.03890490400888443,
+      "cotangent_form": 3.4641016151377544
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.05,
+      "error_abs": 4.823940480324848e-06,
+      "error_over_t3": 0.03859152384259878,
+      "cotangent_form": 3.4641016151377544
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "t": 0.025,
+      "error_abs": 6.018009943318733e-07,
+      "error_over_t3": 0.03851526363723989,
+      "cotangent_form": 3.4641016151377544
+    },
+    {
+      "N": 15,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "t": 0.1,
+      "error_abs": 6.740107849392829e-05,
+      "error_over_t3": 0.06740107849392828,
+      "cotangent_form": 2.458593335574238
+    },
+    {
+      "N": 15,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "t": 0.05,
+      "error_abs": 8.306619878120647e-06,
+      "error_over_t3": 0.06645295902496516,
+      "cotangent_form": 2.458593335574238
+    },
+    {
+      "N": 15,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "t": 0.025,
+      "error_abs": 1.034785221711021e-06,
+      "error_over_t3": 0.06622625418950533,
+      "cotangent_form": 2.458593335574238
+    },
+    {
+      "N": 16,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "t": 0.1,
+      "error_abs": 9.01456704213259e-05,
+      "error_over_t3": 0.09014567042132587,
+      "cotangent_form": 3.530733729460359
+    },
+    {
+      "N": 16,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "t": 0.05,
+      "error_abs": 1.1098720327678765e-05,
+      "error_over_t3": 0.0887897626214301,
+      "cotangent_form": 3.530733729460359
+    },
+    {
+      "N": 16,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "t": 0.025,
+      "error_abs": 1.3823035491270994e-06,
+      "error_over_t3": 0.08846742714413433,
+      "cotangent_form": 3.530733729460359
+    }
+  ],
+  "N12_unit_height": [
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 13,
+      "archimedean_height": 283.45333497102837,
+      "height_part_over_p": 21.804102690079105,
+      "max_log_embedding": 1501.9493237948186,
+      "mean_log_embedding": -3.789561257387201e-14
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 37,
+      "archimedean_height": 1287.2035377439875,
+      "height_part_over_p": 34.789284803891555,
+      "max_log_embedding": 11185.392825541703,
+      "mean_log_embedding": -1.5158245029548803e-13
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 61,
+      "archimedean_height": 2491.6100908921126,
+      "height_part_over_p": 40.84606706380512,
+      "max_log_embedding": 29801.090197654274,
+      "mean_log_embedding": -2.2737367544323206e-13
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 109,
+      "archimedean_height": 4988.477618215513,
+      "height_part_over_p": 45.7658497083992,
+      "max_log_embedding": 93828.88778216098,
+      "mean_log_embedding": -3.3684988954552896e-13
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 157,
+      "archimedean_height": 8268.236089455517,
+      "height_part_over_p": 52.66392413665934,
+      "max_log_embedding": 193585.19862198495,
+      "mean_log_embedding": -6.063298011819521e-13
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 241,
+      "archimedean_height": 13875.832794267793,
+      "height_part_over_p": 57.576069685758476,
+      "max_log_embedding": 454130.46945219627,
+      "mean_log_embedding": -4.850638409455617e-13
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 337,
+      "archimedean_height": 22349.525833412994,
+      "height_part_over_p": 66.31906775493471,
+      "max_log_embedding": 885878.4034120839,
+      "mean_log_embedding": -1.039422516311918e-12
+    }
+  ],
+  "height_note": "For N=12 the displayed V_p are units, so the archimedean height part is the full logarithmic Weil height (up to numerical rounding)."
+}
