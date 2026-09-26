@@ -1,3 +1,5 @@
+2026-09-26 新版两路线：[原稿、代码和数据](results/2026-09-26-two-routes/README.md)，[数学阅读版](../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)。17 个 ZIP 条目通过路径、CRC、大小和全项 SHA-256 检查，独立报告与包内报告逐字节一致。隔离副本运行精确验证器通过 258425 项断言，代数分支结果与归档 JSON 相同；数值验证器通过，归档比较仅见计时及最大约 $1.4\times10^{-13}$ 的浮点误差差别。本机 NumPy 2.4.6 与原清单的 2.3.5 不同，故不声称数值 JSON 逐字节一致。验证器会写入 results，复算须先复制解包目录。所有检查只验证有限实现及数据，不审定全阶证明。
+
 2026-09-26 两轮复算：[一般偶分母 Rodrigues 解包材料](results/2026-09-26-rodrigues/README.md)与[$M=8$ 旧核局部材料](results/2026-09-26-m8-local/README.md)。两 ZIP 全项哈希、大小、CRC 和报告字节一致；在隔离副本运行 M=8 验证器通过 120086 项断言，Rodrigues 精确验证器通过 3361 项断言，高精度嵌入检查与渐近诊断的 JSON 与归档语义一致（计时、环境和排版字节不要求相同）。运行验证脚本需要先解包；清单受控文件保留原字节，ZIP 只登记历史 SHA-256，不作为复算入口。两包脚本会写回各自的 JSON 结果，复算时应先复制对应解包目录到独立临时目录，再运行 M=8 的 `py -3.12 verify.py --max-n 101`，以及 Rodrigues 的 `py -3.12 verify_exact.py`、`py -3.12 check_numerics.py`、`py -3.12 probe_asymptotics.py`；不要在清单受控目录直接运行。有限验证不证明无限阶分母极限。
 
 # 后续数值实验

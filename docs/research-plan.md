@@ -7,3 +7,5 @@
 此前的[特殊分母技术报告](../history/submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)仅用来检查方法的成本与适用范围，不改变本计划的全称量词。$N=12$ 的独立推导保留在[专题稿](N12_PROOF_WITH_GAP.md)；它不是一般分母路线的验收门槛。
 [Legendre 报告](../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)的平方根分支与显式微分系统是解析接口；现用标准 holonomy 分母证书已算出负预算，不是主猜想证明。[公因子续稿](../history/submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)的逐项 gcd 定理限定于当前双重和表示；真实分母仍可能在求和后继续约消。其验收量写在[主证明 §6](MAIN_CONJECTURE_PROOF_WITH_GAP.md)。
 2026-09-26 的[Rodrigues 新核](MAIN_CONJECTURE_PROOF_WITH_GAP.md)把同阶解析指数提高到 $\log8$，但验收仍须在假定关系后证明真实分母理想净量 $\mathcal N_m(q)$ 沿同一无限子列趋零。[M=8 旧核局部报告](../experiments/results/2026-09-26-m8-local/REPORT_ZH.md)给出公共因子增长的必要条件；它不替代一般分母验收，也不适用于新核的权重。
+
+[2026-09-26 两路线续稿](../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)修正了把 Mellin 单矩分母当成 CDT 完整基成本、把旧二次根式解析覆盖搬到新核上的过强判断。下一步仅接受可接到[主证明 §9—11](MAIN_CONJECTURE_PROOF_WITH_GAP.md)的完整周期证明：或者在关系假设下控制真实分母理想，使 $\mathcal N_m(q)\to0$；或者给出满足 CDT 全部条件的完整 holonomy 输入。120 阶合法变换的有理倍率及导数已经算出，但还缺新增整性定理。

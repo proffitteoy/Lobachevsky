@@ -1,0 +1,66 @@
+{
+  "README.md": {
+    "bytes": 2277,
+    "sha256": "ac06480b78d5a15a13244d6a6c94d476a6cf5287bb0159d94d9624caded627d4"
+  },
+  "REPORT_ZH.md": {
+    "bytes": 27762,
+    "sha256": "685e8afa022888f655a627842f2c25d362861324ce4bd3246e0bbad3be5aa96e"
+  },
+  "algebraic_geometry.py": {
+    "bytes": 3157,
+    "sha256": "4fb9218997461b81bf02d0f8213b0aaa8d0571871797892930838ab61356e19c"
+  },
+  "denominator_rates.py": {
+    "bytes": 4635,
+    "sha256": "648082edc205bed102093137d65533f7f643b7d0ab3bac0f4b8401416fc2baad"
+  },
+  "exact_run.log": {
+    "bytes": 717,
+    "sha256": "5cc59bbf2334b7c851339c788749f199306ade4d46f5674b450acbc8e89cf799"
+  },
+  "geometry_run.log": {
+    "bytes": 833,
+    "sha256": "ab84e5fcab5bb2cf3681134b3b295a22d7d241424b8d4c806d5224d217ba455a"
+  },
+  "numeric_run.log": {
+    "bytes": 588,
+    "sha256": "3cb16aa78130c1dcf36080024f2faad11002a8f5f9bd24941d8cafdeb68399e5"
+  },
+  "requirements.txt": {
+    "bytes": 55,
+    "sha256": "d0ee268ef6adadc73bd3b6649f63c8c9561402a4c6a2b6c89c732aaa8dc243ae"
+  },
+  "results/algebraic_geometry.json": {
+    "bytes": 832,
+    "sha256": "709b2c2a459f23d581c17a1a79cf210cc8e929f3ee80c2bb8b4d4ca5f3d10472"
+  },
+  "results/environment.json": {
+    "bytes": 203,
+    "sha256": "593de44d5030272b3befa6ac5247c396d7f80a0e566037824425a96097f8ff04"
+  },
+  "results/exact_checks.json": {
+    "bytes": 15015,
+    "sha256": "f1264b99588eeeeae3a4e02a20ab835512bf3b3b3421e5fdde6912db70d2a739"
+  },
+  "results/input_provenance.json": {
+    "bytes": 294,
+    "sha256": "1991ff8a82da2a94e99580114ddd6adee852590ca0efdfd405b6ba4d8a4b8163"
+  },
+  "results/numerical_checks.json": {
+    "bytes": 3980,
+    "sha256": "341c1accef17290c9674752a8444b486ddb15ec8c26abfbc316c43af125495dc"
+  },
+  "rhin_viola.py": {
+    "bytes": 4551,
+    "sha256": "cef8bbe495d5dfcdf0d1b8eb3f3481692ab871caa781a20b0fa738aad2496a9b"
+  },
+  "verify_exact.py": {
+    "bytes": 5784,
+    "sha256": "214b7ef874a3dc7c17f3935558aec27c9f919db4ddad595441eb01f9cb4a18d7"
+  },
+  "verify_numerics.py": {
+    "bytes": 6507,
+    "sha256": "9eac2430167949b6ef97f19c0bf1f0e8650c4d20b34f954a8e9d3cd97019dc46"
+  }
+}

@@ -164,3 +164,7 @@ $$
 [M=8 局部报告](../experiments/results/2026-09-26-m8-local/REPORT_ZH.md)精确拆开旧 Legendre 权重的分子坐标、LCM 与归一化层。任何可能的关系方向在其记号中必须取 $m(q)=1$；旧族指定范数收尾若成功，必须有方向无关的 $c_n/\mathscr L_n^2\to\infty$。报告没有证明关系推出此增长，也未证明它不可能。该结论只约束旧族，不归入 $N=12$ 专题。
 
 [完整和 Rodrigues 报告](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)对一般偶分母给出有符号核、每阶正规及同核次数 $d$ 下的 $8^{-d}$ 解析误差；奇分母沿已有有理约化接入。其全处范数法仍须在假定实关系后证明完整分母理想检验量 $\mathcal N_m(q)\to0$。两轮证明依赖和缺口已写在[单篇主证明](MAIN_CONJECTURE_PROOF_WITH_GAP.md)；有限复算只认证脚本和指定输入。
+
+## 2026-09-26 Rodrigues 两路线续稿
+
+[续稿阅读版](../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)在一般偶分母上区分有理 Mellin 矩 $V$、完整积分 $J$ 与残差所需的 $T=-\partial_sJ$。对自然全参数族，它证明前缀最小共同分母斜率仍为 $4h$、$8h$；单项斜率较小不能直接成为 CDT 的加权矩阵类型。完整残差的母函数在 $\mathbb C\setminus(-\infty,-256/27]$ 全纯，而归一化系数母函数具有 35 次、亏格 6 的代数覆盖，故旧 Legendre 二次拉回的解析预算不可复用。合法的 $120$ 阶 Thomae 提升、四种有理倍率及其导数仍缺把完整和变成净算术收益的整性定理。数学衔接和最终缺口以[单篇主证明 §9—11](MAIN_CONJECTURE_PROOF_WITH_GAP.md)为准；有限代码复算见[实验索引](../experiments/README.md)。

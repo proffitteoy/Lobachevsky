@@ -1,0 +1,6 @@
+{
+  "input_report": "/mnt/data/lobachevsky_whole_sum/REPORT_ZH.md",
+  "sha256": "4e74e69ce97fd2acb2fefdd0d7c0f24eb5685a88612233bd8a26ae3b41a168be",
+  "repository": "proffitteoy/Lobachevsky",
+  "uses": "Rodrigues kernel, original full residual and common period normalization; no remote write"
+}

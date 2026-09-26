@@ -1,0 +1,664 @@
+{
+  "status": "passed",
+  "elapsed_seconds": 13.933160066604614,
+  "assertions": {
+    "finite_moment_identity": 462,
+    "moment_recurrence": 462,
+    "primitive_kernel": 462,
+    "derivative_slope_closed": 12,
+    "uniform_lcm_upper_value": 15,
+    "uniform_lcm_upper_derivative": 15,
+    "prefix_witness_range": 6675,
+    "prefix_witness_value": 6675,
+    "prefix_witness_derivative": 6675,
+    "prefix_event_nonnegative": 2248,
+    "group_order": 1,
+    "gamma_normalization_orbits": 1,
+    "rational_group_count": 348,
+    "four_rational_quotients": 348,
+    "endpoint_identity": 24,
+    "gamma_value_lcm": 117000,
+    "gamma_jet_lcm": 117000,
+    "critical_points": 1,
+    "critical_values": 1
+  },
+  "total_assertions": 258425,
+  "coefficient_rates": [
+    {
+      "h": 2,
+      "rational_K": "8",
+      "value_den_slope": "2.846854181044656171700824234046377815519",
+      "derivative_den_slope": "10.24934057847523340115212126089783543066",
+      "prefix_value_slope": "8",
+      "prefix_derivative_slope": "16",
+      "at_m_500": {
+        "value": 2.885664873120902,
+        "derivative": 10.24593294624978,
+        "prefix_value": 7.977477859357009,
+        "prefix_derivative": 15.958174594538889
+      }
+    },
+    {
+      "h": 3,
+      "rational_K": "21/2",
+      "value_den_slope": "3.989289169215718560766202479269968872802",
+      "derivative_den_slope": "12.74934057847523340115212126089783543066",
+      "prefix_value_slope": "36/5",
+      "prefix_derivative_slope": "81/5",
+      "at_m_500": {
+        "value": 3.985461431502693,
+        "derivative": 12.72167218927646,
+        "prefix_value": 7.1314307768089655,
+        "prefix_derivative": 16.127503040712906
+      }
+    },
+    {
+      "h": 4,
+      "rational_K": "14",
+      "value_den_slope": "6.358283046330751209148461575581602241782",
+      "derivative_den_slope": "16.24934057847523340115212126089783543066",
+      "prefix_value_slope": "96/11",
+      "prefix_derivative_slope": "640/33",
+      "at_m_500": {
+        "value": 6.413485131735222,
+        "derivative": 16.30296709502371,
+        "prefix_value": 8.75015783133875,
+        "prefix_derivative": 19.40498561759617
+      }
+    },
+    {
+      "h": 5,
+      "rational_K": "205/16",
+      "value_den_slope": "5.442460959582732787003295624723992645692",
+      "derivative_den_slope": "15.06184057847523340115212126089783543066",
+      "prefix_value_slope": "475/56",
+      "prefix_derivative_slope": "3175/168",
+      "at_m_500": {
+        "value": 5.45234308772524,
+        "derivative": 15.161942187010606,
+        "prefix_value": 8.532413286883754,
+        "prefix_derivative": 18.992846611283653
+      }
+    },
+    {
+      "h": 6,
+      "rational_K": "99/5",
+      "value_den_slope": "9.399507632591878284868596161939425444725",
+      "derivative_den_slope": "22.04934057847523340115212126089783543066",
+      "prefix_value_slope": "216/17",
+      "prefix_derivative_slope": "2304/85",
+      "at_m_500": {
+        "value": 9.4390341154511,
+        "derivative": 22.05997059412434,
+        "prefix_value": 12.62798613669107,
+        "prefix_derivative": 26.974806333634238
+      }
+    },
+    {
+      "h": 7,
+      "rational_K": "259/18",
+      "value_den_slope": "6.230188758404100223920645244583945045885",
+      "derivative_den_slope": "16.63822946736412229004101014978672431955",
+      "prefix_value_slope": "17353/1881",
+      "prefix_derivative_slope": "388591/18810",
+      "at_m_500": {
+        "value": 6.204709491279298,
+        "derivative": 16.669904615368612,
+        "prefix_value": 9.186932518478576,
+        "prefix_derivative": 20.643845314387562
+      }
+    },
+    {
+      "h": 8,
+      "rational_K": "158/9",
+      "value_den_slope": "7.923842994841251927568258386080476248118",
+      "derivative_den_slope": "19.80489613403078895670767681645339098622",
+      "prefix_value_slope": "440/39",
+      "prefix_derivative_slope": "33704/1365",
+      "at_m_500": {
+        "value": 7.970882816950734,
+        "derivative": 19.89060537430431,
+        "prefix_value": 11.303789202732629,
+        "prefix_derivative": 24.674934108346008
+      }
+    },
+    {
+      "h": 9,
+      "rational_K": "1221/70",
+      "value_den_slope": "7.957104355336564584696755640046990030652",
+      "derivative_den_slope": "19.6921977213323762582949784037549782878",
+      "prefix_value_slope": "597/50",
+      "prefix_derivative_slope": "17673/700",
+      "at_m_500": {
+        "value": 8.005168347796111,
+        "derivative": 19.76672376842728,
+        "prefix_value": 11.986018785264644,
+        "prefix_derivative": 25.309431559990617
+      }
+    },
+    {
+      "h": 10,
+      "rational_K": "1435/66",
+      "value_den_slope": "10.19911522035277248131719503012905625919",
+      "derivative_den_slope": "23.9917648208994758253945455033220778549",
+      "prefix_value_slope": "710/51",
+      "prefix_derivative_slope": "31910/1071",
+      "at_m_500": {
+        "value": 10.232637588292365,
+        "derivative": 24.065666180389567,
+        "prefix_value": 13.926437439329735,
+        "prefix_derivative": 29.812707797789383
+      }
+    },
+    {
+      "h": 12,
+      "rational_K": "1503/65",
+      "value_den_slope": "10.74734156582437573283466881115735456608",
+      "derivative_den_slope": "25.37241750155215647807519818397475850758",
+      "prefix_value_slope": "1428/95",
+      "prefix_derivative_slope": "235812/7315",
+      "at_m_500": {
+        "value": 10.785912927086471,
+        "derivative": 25.471596968937476,
+        "prefix_value": 15.027662669931892,
+        "prefix_derivative": 32.21725544391735
+      }
+    },
+    {
+      "h": 15,
+      "rational_K": "43935/1904",
+      "value_den_slope": "10.87687112871355950536882500727314617724",
+      "derivative_den_slope": "25.324445620492040123841196891149936271",
+      "prefix_value_slope": "70335/4592",
+      "prefix_derivative_slope": "10587015/328328",
+      "at_m_500": {
+        "value": 10.844562541790937,
+        "derivative": 25.35991437629447,
+        "prefix_value": 15.360353018045823,
+        "prefix_derivative": 32.286399495998175
+      }
+    },
+    {
+      "h": 16,
+      "rational_K": "1515092/69615",
+      "value_den_slope": "10.0811923759135259110803468423692032168",
+      "derivative_den_slope": "24.01321330705384433270422928359409342104",
+      "prefix_value_slope": "2792/189",
+      "prefix_derivative_slope": "4182008/135135",
+      "at_m_500": {
+        "value": 10.13577572055915,
+        "derivative": 24.084745119282754,
+        "prefix_value": 14.733733486792053,
+        "prefix_derivative": 30.91795637549337
+      }
+    }
+  ],
+  "full_parameter_prefix": [
+    {
+      "h": 2,
+      "N": 96,
+      "value_log_prefix_over_N": 7.967519794934284,
+      "derivative_log_prefix_over_N": 15.951804568123087,
+      "limits": [
+        8,
+        16
+      ]
+    },
+    {
+      "h": 3,
+      "N": 96,
+      "value_log_prefix_over_N": 11.956529808285048,
+      "derivative_log_prefix_over_N": 23.94194074909343,
+      "limits": [
+        12,
+        24
+      ]
+    },
+    {
+      "h": 4,
+      "N": 96,
+      "value_log_prefix_over_N": 15.878441960414252,
+      "derivative_log_prefix_over_N": 31.756883920828503,
+      "limits": [
+        16,
+        32
+      ]
+    },
+    {
+      "h": 5,
+      "N": 96,
+      "value_log_prefix_over_N": 19.84905444761123,
+      "derivative_log_prefix_over_N": 39.767396102239026,
+      "limits": [
+        20,
+        40
+      ]
+    },
+    {
+      "h": 6,
+      "N": 96,
+      "value_log_prefix_over_N": 23.96409746300472,
+      "derivative_log_prefix_over_N": 47.99718176271725,
+      "limits": [
+        24,
+        48
+      ]
+    },
+    {
+      "h": 7,
+      "N": 96,
+      "value_log_prefix_over_N": 27.892562280030432,
+      "derivative_log_prefix_over_N": 55.884857458916805,
+      "limits": [
+        28,
+        56
+      ]
+    },
+    {
+      "h": 8,
+      "N": 96,
+      "value_log_prefix_over_N": 31.904134705783434,
+      "derivative_log_prefix_over_N": 63.901176201191134,
+      "limits": [
+        32,
+        64
+      ]
+    },
+    {
+      "h": 9,
+      "N": 96,
+      "value_log_prefix_over_N": 35.72797760906152,
+      "derivative_log_prefix_over_N": 71.55600815058888,
+      "limits": [
+        36,
+        72
+      ]
+    },
+    {
+      "h": 10,
+      "N": 96,
+      "value_log_prefix_over_N": 39.904147198025846,
+      "derivative_log_prefix_over_N": 79.92755509125085,
+      "limits": [
+        40,
+        80
+      ]
+    },
+    {
+      "h": 11,
+      "N": 96,
+      "value_log_prefix_over_N": 43.97515713048869,
+      "derivative_log_prefix_over_N": 88.05963303188916,
+      "limits": [
+        44,
+        88
+      ]
+    },
+    {
+      "h": 12,
+      "N": 96,
+      "value_log_prefix_over_N": 47.80519025102422,
+      "derivative_log_prefix_over_N": 95.74211158451625,
+      "limits": [
+        48,
+        96
+      ]
+    },
+    {
+      "h": 13,
+      "N": 96,
+      "value_log_prefix_over_N": 51.938645225108274,
+      "derivative_log_prefix_over_N": 103.99485712944049,
+      "limits": [
+        52,
+        104
+      ]
+    },
+    {
+      "h": 14,
+      "N": 96,
+      "value_log_prefix_over_N": 55.564796435097726,
+      "derivative_log_prefix_over_N": 111.3297629195829,
+      "limits": [
+        56,
+        112
+      ]
+    },
+    {
+      "h": 15,
+      "N": 96,
+      "value_log_prefix_over_N": 59.789313038433384,
+      "derivative_log_prefix_over_N": 119.7800715023454,
+      "limits": [
+        60,
+        120
+      ]
+    },
+    {
+      "h": 16,
+      "N": 96,
+      "value_log_prefix_over_N": 63.86956294948585,
+      "derivative_log_prefix_over_N": 127.8835104700078,
+      "limits": [
+        64,
+        128
+      ]
+    }
+  ],
+  "rational_orbits": [
+    {
+      "m": 1,
+      "k": 0,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "24/11",
+          "dR": "-96/121"
+        },
+        {
+          "R": "128/35",
+          "dR": "-11264/3675"
+        },
+        {
+          "R": "1024/385",
+          "dR": "-1421312/444675"
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "k": 1,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "16/11",
+          "dR": "-64/121"
+        },
+        {
+          "R": "16/15",
+          "dR": "-64/225"
+        },
+        {
+          "R": "128/55",
+          "dR": "-13312/9075"
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "k": 2,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "8/5",
+          "dR": "-32/75"
+        },
+        {
+          "R": "8/5",
+          "dR": "-32/75"
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "k": 3,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1",
+          "dR": "0"
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "k": 0,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1024/1881",
+          "dR": "-4173824/10614483"
+        },
+        {
+          "R": "1024/3565",
+          "dR": "-6238208/38127675"
+        },
+        {
+          "R": "4194304/1341153",
+          "dR": "-109009927405568/26980370541135"
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "k": 1,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "640/171",
+          "dR": "-117760/87723"
+        },
+        {
+          "R": "4096/713",
+          "dR": "-24952832/7625535"
+        },
+        {
+          "R": "524288/121923",
+          "dR": "-890079543296/222978268935"
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "k": 2,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "256/171",
+          "dR": "-47104/87723"
+        },
+        {
+          "R": "768/713",
+          "dR": "-165888/508369"
+        },
+        {
+          "R": "163840/40641",
+          "dR": "-39649280000/14865217929"
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "k": 3,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "16/9",
+          "dR": "-64/243"
+        },
+        {
+          "R": "1920/713",
+          "dR": "-414720/508369"
+        },
+        {
+          "R": "20480/6417",
+          "dR": "-177848320/123533667"
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "k": 4,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "40/27",
+          "dR": "-160/729"
+        },
+        {
+          "R": "40/31",
+          "dR": "-160/961"
+        },
+        {
+          "R": "640/279",
+          "dR": "-148480/233523"
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "k": 5,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "48/31",
+          "dR": "-192/961"
+        },
+        {
+          "R": "48/31",
+          "dR": "-192/961"
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "k": 6,
+      "s": "3/4",
+      "ratios": [
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1",
+          "dR": "0"
+        },
+        {
+          "R": "1",
+          "dR": "0"
+        }
+      ]
+    }
+  ],
+  "gamma_prefix": [
+    {
+      "h": 2,
+      "N": 20,
+      "joint_log_prefix_over_N": 15.188648658843173,
+      "limit": 16
+    },
+    {
+      "h": 3,
+      "N": 20,
+      "joint_log_prefix_over_N": 23.395003801157138,
+      "limit": 24
+    },
+    {
+      "h": 4,
+      "N": 20,
+      "joint_log_prefix_over_N": 31.66589036218707,
+      "limit": 32
+    },
+    {
+      "h": 5,
+      "N": 20,
+      "joint_log_prefix_over_N": 39.26559584065571,
+      "limit": 40
+    },
+    {
+      "h": 6,
+      "N": 20,
+      "joint_log_prefix_over_N": 48.09164692436109,
+      "limit": 48
+    },
+    {
+      "h": 7,
+      "N": 20,
+      "joint_log_prefix_over_N": 54.28386834321751,
+      "limit": 56
+    },
+    {
+      "h": 8,
+      "N": 20,
+      "joint_log_prefix_over_N": 62.780431552332914,
+      "limit": 64
+    },
+    {
+      "h": 9,
+      "N": 20,
+      "joint_log_prefix_over_N": 71.25122825609412,
+      "limit": 72
+    },
+    {
+      "h": 10,
+      "N": 20,
+      "joint_log_prefix_over_N": 79.00798661436859,
+      "limit": 80
+    }
+  ],
+  "limitations": [
+    "All asymptotic statements use proofs in REPORT_ZH.md, not finite tests.",
+    "Minimal scalar common-denominator slopes are not CDT denominator-type matrices.",
+    "No Milnor B proof and no bound forcing the complete norm certificate to zero."
+  ]
+}

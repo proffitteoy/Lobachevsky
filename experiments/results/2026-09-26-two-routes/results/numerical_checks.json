@@ -1,0 +1,167 @@
+{
+  "status": "passed",
+  "reference_dps": 50,
+  "Euler_integral_arithmetic": "IEEE double precision",
+  "elapsed_seconds": 0.29985547065734863,
+  "quadrature_warnings": [],
+  "complete_residual_lift": [
+    {
+      "n": 1,
+      "L": 1,
+      "s": "1/3",
+      "J_50_digit_reference": "0.21526727602918419994344810449833849820216808773502",
+      "T_50_digit_reference": "0.49420289626132311600827258372663108048721712952863",
+      "relative_J_error": 3.732422399456098e-12,
+      "relative_T_error": 6.085073822011741e-12
+    },
+    {
+      "n": 3,
+      "L": 1,
+      "s": "3/4",
+      "J_50_digit_reference": "0.009712228514633072916406629281584673019841404232111",
+      "T_50_digit_reference": "0.057918621426561372701947826733152580463356874766554",
+      "relative_J_error": 8.319760947681165e-13,
+      "relative_T_error": 6.565269969629034e-13
+    },
+    {
+      "n": 3,
+      "L": 1,
+      "s": "5/4",
+      "J_50_digit_reference": "-0.0020189750392882216726935259309188947434732452281674",
+      "T_50_digit_reference": "0.0041548228804879708516742601363532082027976006019757",
+      "relative_J_error": 1.3330642631059284e-12,
+      "relative_T_error": 3.796930878719021e-12
+    },
+    {
+      "n": 6,
+      "L": 2,
+      "s": "2/3",
+      "J_50_digit_reference": "0.00072670997851275870663699577519478975024893330767476",
+      "T_50_digit_reference": "0.0045327389861743650543240695239138327622113866125409",
+      "relative_J_error": 1.5978596153425304e-13,
+      "relative_T_error": 8.517205838593314e-13
+    }
+  ],
+  "normalization_GF_residue_checks": [
+    {
+      "z": 1e-06,
+      "root_residue_sum_real": 1.0001290400952243,
+      "root_residue_sum_imag": 0.0,
+      "finite_coefficient_sum": 1.0001290400952243,
+      "absolute_error": 0.0
+    },
+    {
+      "z": 1e-05,
+      "root_residue_sum_real": 1.0012940223724618,
+      "root_residue_sum_imag": 0.0,
+      "finite_coefficient_sum": 1.0012940223724618,
+      "absolute_error": 0.0
+    },
+    {
+      "z": 0.0001,
+      "root_residue_sum_real": 1.0133155838978103,
+      "root_residue_sum_imag": 0.0,
+      "finite_coefficient_sum": 1.0133155838978103,
+      "absolute_error": 0.0
+    }
+  ],
+  "Euler_H_normalization_error": 0.0,
+  "gamma_jet_identities": [
+    {
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "R": "1",
+      "Rprime": "0",
+      "absolute_error": 0.0,
+      "jet_absolute_error": 0.0
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        4,
+        7,
+        2,
+        9,
+        6,
+        3,
+        8,
+        5
+      ],
+      "R": "1024/385",
+      "Rprime": "-1421312/444675",
+      "absolute_error": 2.5187074648158614e-12,
+      "jet_absolute_error": 7.508015043011795e-12
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0,
+        3,
+        9,
+        5,
+        7,
+        6,
+        8,
+        4
+      ],
+      "R": "24/11",
+      "Rprime": "-96/121",
+      "absolute_error": 1.0580425424677742e-13,
+      "jet_absolute_error": 1.2997908305223405e-11
+    },
+    {
+      "permutation": [
+        3,
+        1,
+        0,
+        2,
+        5,
+        9,
+        4,
+        8,
+        6,
+        7
+      ],
+      "R": "128/35",
+      "Rprime": "-11264/3675",
+      "absolute_error": 1.0871858968641845e-13,
+      "jet_absolute_error": 3.0878077872387166e-13
+    }
+  ],
+  "invalid_direct_Thomae_difference": "0.51727941145667163527590184745934410613589926497258",
+  "Stieltjes_identity": [
+    {
+      "s": "1/3",
+      "u": "1/4",
+      "absolute_error": 0.0
+    },
+    {
+      "s": "1/3",
+      "u": "2/3",
+      "absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "s": "3/4",
+      "u": "1/4",
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "s": "3/4",
+      "u": "2/3",
+      "absolute_error": 0.0
+    }
+  ],
+  "note": "Numerical checks corroborate analytic identities; exact rational jet tests are separate."
+}

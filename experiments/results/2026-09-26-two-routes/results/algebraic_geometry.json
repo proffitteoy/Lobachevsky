@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "rational_map": "u**3/((u + 1)**4*(u + 2)**3)",
+  "derivative": "-2*u**2*(u - 1)*(2*u + 3)/((u + 1)**5*(u + 2)**4)",
+  "critical_values": [
+    "1/432",
+    "-432"
+  ],
+  "root_cover_degree": 7,
+  "root_monodromy": "S7",
+  "explicit_generated_group_order": 5040,
+  "normalization_GF_degree": 35,
+  "normalization_GF_genus": 6,
+  "subset_cycles_at_zero_and_infinity": [
+    1,
+    4,
+    6,
+    12,
+    12
+  ],
+  "subset_cycles_at_each_simple_critical_value": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "branch_after_one_positive_critical_loop_ramification_at_zero": 12,
+  "note": "The old double-Blaschke covering is insufficient. No holonomy capacity is claimed."
+}

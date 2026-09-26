@@ -85,3 +85,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-26 两轮报告的来源边界
 
 [M=8 局部报告](../experiments/results/2026-09-26-m8-local/REPORT_ZH.md)引用 DLMF 18.5.7 的 Legendre 展开；[Rodrigues 报告](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)引用 DLMF §§18.5、18.9 的 Jacobi/Rodrigues 公式和 §5.11 的 Gamma 比值渐近。本轮核对提交文本、包清单和有限验证器，未独立逐页审读 DLMF，也未审定文献优先权；这些引用保留为提交稿来源，不升级为已经外部核实的主猜想定理。
+
+## 2026-09-26 两路线续稿的引文边界
+
+[提交稿阅读版](../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)引用 Calegari–Dimitrov–Tang arXiv:2510.04156v1 §2 的 arithmetic holonomy 条件、Krattenthaler–Zudilin arXiv:1802.08856v2 §3 的 Thomae 群，以及 DLMF 的素数定理、Gamma 渐近和超几何变量变换。报告给出其使用的二次提升的直接积分推导。本轮复核了提交包、有限代码和主证明接法，没有独立审读上述外部论文全文；不把提交者对文献适用性的判断升级为已核实的主猜想定理，也不据此更新仅存已核实来源的清单。
