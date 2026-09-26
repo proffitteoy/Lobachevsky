@@ -1,3 +1,5 @@
+2026-09-26 两轮复算：[一般偶分母 Rodrigues 解包材料](results/2026-09-26-rodrigues/README.md)与[$M=8$ 旧核局部材料](results/2026-09-26-m8-local/README.md)。两 ZIP 全项哈希、大小、CRC 和报告字节一致；在隔离副本运行 M=8 验证器通过 120086 项断言，Rodrigues 精确验证器通过 3361 项断言，高精度嵌入检查与渐近诊断的 JSON 与归档语义一致（计时、环境和排版字节不要求相同）。运行验证脚本需要先解包；清单受控文件保留原字节，ZIP 只登记历史 SHA-256，不作为复算入口。两包脚本会写回各自的 JSON 结果，复算时应先复制对应解包目录到独立临时目录，再运行 M=8 的 `py -3.12 verify.py --max-n 101`，以及 Rodrigues 的 `py -3.12 verify_exact.py`、`py -3.12 check_numerics.py`、`py -3.12 probe_asymptotics.py`；不要在清单受控目录直接运行。有限验证不证明无限阶分母极限。
+
 # 后续数值实验
 2026-09-25 [一般分母 Legendre 包](results/2026-09-25-general-legendre/lobachevsky_general_N/README.md)：原 ZIP 的 16 项 SHA-256 清单匹配，独立正文与包内一致。两份验证器在独立副本以 Python 3.12、SymPy 1.14 通过：22 项母函数系数、26 组 Frobenius/有限基、288 条实际分母记录、24 项 Smith 枚举、65 份有理误差证书及 3 项解析映射检查。它们不证明全阶定理或主猜想。
 

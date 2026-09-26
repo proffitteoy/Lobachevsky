@@ -1,6 +1,6 @@
 # 历史研究库
 
-这里保存阶段性整理和用户提交原件；**一般 $N$ 的当前证明链以[主猜想单篇论证稿](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)为准；特殊分母有[独立专题](../docs/N12_PROOF_WITH_GAP.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。`docs/` 仍保留问题、约化及当前入口；可复现原包提取物留在 `experiments/results/`，不改其清单受控内容。
+这里保存阶段性整理和用户提交正文；**一般 $N$ 的当前证明链以[主猜想单篇论证稿](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)为准；特殊分母有[独立专题](../docs/N12_PROOF_WITH_GAP.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。`docs/` 仍保留问题、约化及当前入口；可复算的解包材料留在 `experiments/results/`，不改清单受控内容。原 ZIP 经逐项覆盖审计后退役，其 SHA-256 记在下方。
 
 ## 阶段索引
 
@@ -10,20 +10,23 @@
 | A–D 四线 | [A](docs/N12_BREAKTHROUGH_A_INTEGER_FORM.md)、[B](docs/N12_BREAKTHROUGH_B_DENOMINATOR_CANCELLATION.md)、[C](docs/N12_BREAKTHROUGH_C_NONVANISHING.md)、[D](docs/N12_BREAKTHROUGH_D_HOLONOMY.md)、[汇总](docs/N12_RESULTS_AND_NEXT_BLOCKERS_2026-09-23.md) | 各线有全阶推导和局部结果，但适用族不同，整数化后衰减未闭合。 |
 | 联合 Type-I | [联合攻关](docs/N12_JOINT_ATTACK_FINAL_BLOCKER_2026-09-23.md)、[最后阻塞](docs/N12_FINAL_BLOCKER_RESULTS_2026-09-24.md) | 整数目标预设与单方向弱趋零；实际形式可能为零，双方向仅有有限证书。 |
 | C–Type-I 嫁接 | [结果](docs/N12_C_TYPEI_GRAFT_RESULTS_2026-09-24.md) | 同一新族两方向联合非零；实数端清分母预算未趋零。 |
-| 2026-09-24 矩阵算术 | [原报告](submissions/2026-09-24/N12_MATRIX_ARITHMETIC_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_matrix_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-matrix-arithmetic/README.md) | 满投影、gcd 约消、二维度量和统一比较的证明稿；第二方向没有无限阶上界。 |
-| 2026-09-24 完成性尝试 | [原报告](submissions/2026-09-24/N12_COMPLETION_ATTEMPT_2026-09-24.md)、[ZIP](submissions/2026-09-24/N12_completion_attempt_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-completion-attempt/README.md) | 稀疏子列等价判据、递推试探、定理适用性检查与 $10^{60}$ 有限高度证书；仍无无理性证明。 |
-| 2026-09-24 Route 2 结构 | [原报告](submissions/2026-09-24/N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24.md)、[排版阅读版](submissions/2026-09-24/N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24_READABLE.md)、[ZIP](submissions/2026-09-24/N12_route2_structural_results_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-route2-structural/README.md) | 原度量卷积／Schur 结构、秩一极限、全尾部固定双方向上界；整数最小值逃逸未证。 |
-| 2026-09-24 无逆矩阵续推 | [原报告](submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24.md)、[排版阅读版](submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24_READABLE.md)、[ZIP](submissions/2026-09-24/N12_inverse_free_recurrence_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-n12-inverse-free-recurrence/README.md) | 一致等价单调 Gram、40 维系数状态、823 维线性系统；无理性仍未证明。 |
-| 2026-09-24 一般 N 圆分路线 | [原报告](submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/global_cyclotomic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-global-cyclotomic/README.md) | 全 $N$ 结构、满维判据及 Padé 原型；当时无限正规性和判据量趋零未证。 |
-| 2026-09-24 圆分算术续稿 | [原报告](submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[ZIP](submissions/2026-09-24/cyclotomic_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-cyclotomic-arithmetic/README.md) | 固定正余量最终正规性、算术下降与合并余项；净判据量趋零仍未证。 |
-| 2026-09-24 误差斜率 | [原报告](submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/cyclotomic_slope_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-cyclotomic-slope/README.md) | 对 $N\ge7$ 的旧固定余量逐点取模证书给出禁阻；共同因子与二幂分母的连续斜率仍缺整数方向。 |
-| 2026-09-24 一般分母正滤波 | [原报告](submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/global_chebyshev_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-global-chebyshev/README.md) | 全 $N$ 有理接入、每阶正规、Chebyshev 正核与有限高度证书；无限满秩整数方向仍未证。 |
-| 2026-09-24 角色调节子算术 | [原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)、[ZIP](submissions/2026-09-24/regulator_arithmetic_2026-09-24.zip)、[证书包](../experiments/results/2026-09-24-regulator-arithmetic/README.md) | 显式奇循环单位、模幂检测和实渐近；指定实 regulator 非零仍未证。 |
-| 2026-09-25 核心攻坚两轮 | [主报告](submissions/2026-09-25/RESULTS_ZH.md)、[续审可阅读版](submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)、[v2 原 ZIP](submissions/2026-09-25/Lobachevsky_core_attack_2026-09-25_v2.zip)、[证书包](../experiments/results/2026-09-25-core-attack/README.md) | 整数行平衡、半周期代数基与素数阶同余；全处高度和实关系仍未解决。 |
-| 2026-09-25 调节子审计与修复 | [审计原稿](<submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)、[审计 ZIP](submissions/2026-09-25/Lobachevsky_regulator_audit_2026-09-25.zip)、[修复原稿](submissions/2026-09-25/REPORT_ZH.md)、[修复 ZIP](submissions/2026-09-25/Lobachevsky_regulator_repair_2026-09-25.zip) | 一般 $N$ 的实调节子到固定幂下降仍未打通；两包有限验证另见实验区。 |
-| 2026-09-25 特殊分母技术攻坚 | [独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)、[原 ZIP](submissions/2026-09-25/Lobachevsky_20260925_attempt.zip)、[提取包](../experiments/results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md) | 以特殊分母为主的分模逼近、分母理想、Catalan 滤波与 germ 方法测试；没有给出一般 $N$ 的完成引理。 |
-| 2026-09-25 一般分母 Legendre 替换 | [独立原稿](submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)、[原 ZIP](submissions/2026-09-25/Lobachevsky_general_N_20260925.zip)、[证书包](../experiments/results/2026-09-25-general-legendre/lobachevsky_general_N/README.md) | 全 $N$ 新正核、微分闭包、解析覆盖、任意次数 Smith 公式；标准 holonomy 分母预算失败，真实高度收尾未证。 |
-| 2026-09-25 一般分母公因子续稿 | [独立原稿](submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)、[原 ZIP](submissions/2026-09-25/Lobachevsky_general_N_GCD_20260925.zip)、[证书包](../experiments/results/2026-09-25-general-gcd/lobachevsky_gcd_completion/README.md) | 固定方向的逐项公因子精确斜率与求和后局部 Smith 公式；关键的无限阶额外约消增长未证。 |
+| 2026-09-24 矩阵算术 | [原报告](submissions/2026-09-24/N12_MATRIX_ARITHMETIC_2026-09-24.md)、[证书包](../experiments/results/2026-09-24-n12-matrix-arithmetic/README.md) | 满投影、gcd 约消、二维度量和统一比较的证明稿；第二方向没有无限阶上界。 |
+| 2026-09-24 完成性尝试 | [原报告](submissions/2026-09-24/N12_COMPLETION_ATTEMPT_2026-09-24.md)、[证书包](../experiments/results/2026-09-24-n12-completion-attempt/README.md) | 稀疏子列等价判据、递推试探、定理适用性检查与 $10^{60}$ 有限高度证书；仍无无理性证明。 |
+| 2026-09-24 Route 2 结构 | [原报告](submissions/2026-09-24/N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24.md)、[排版阅读版](submissions/2026-09-24/N12_ROUTE2_STRUCTURAL_RESULTS_2026-09-24_READABLE.md)、[证书包](../experiments/results/2026-09-24-n12-route2-structural/README.md) | 原度量卷积／Schur 结构、秩一极限、全尾部固定双方向上界；整数最小值逃逸未证。 |
+| 2026-09-24 无逆矩阵续推 | [原报告](submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24.md)、[排版阅读版](submissions/2026-09-24/N12_INVERSE_FREE_RECURRENCE_2026-09-24_READABLE.md)、[证书包](../experiments/results/2026-09-24-n12-inverse-free-recurrence/README.md) | 一致等价单调 Gram、40 维系数状态、823 维线性系统；无理性仍未证明。 |
+| 2026-09-24 一般 N 圆分路线 | [原报告](submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[证书包](../experiments/results/2026-09-24-global-cyclotomic/README.md) | 全 $N$ 结构、满维判据及 Padé 原型；当时无限正规性和判据量趋零未证。 |
+| 2026-09-24 圆分算术续稿 | [原报告](submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[证书包](../experiments/results/2026-09-24-cyclotomic-arithmetic/README.md) | 固定正余量最终正规性、算术下降与合并余项；净判据量趋零仍未证。 |
+| 2026-09-24 误差斜率 | [原报告](submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[证书包](../experiments/results/2026-09-24-cyclotomic-slope/README.md) | 对 $N\ge7$ 的旧固定余量逐点取模证书给出禁阻；共同因子与二幂分母的连续斜率仍缺整数方向。 |
+| 2026-09-24 一般分母正滤波 | [原报告](submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)、[证书包](../experiments/results/2026-09-24-global-chebyshev/README.md) | 全 $N$ 有理接入、每阶正规、Chebyshev 正核与有限高度证书；无限满秩整数方向仍未证。 |
+| 2026-09-24 角色调节子算术 | [原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)、[证书包](../experiments/results/2026-09-24-regulator-arithmetic/README.md) | 显式奇循环单位、模幂检测和实渐近；指定实 regulator 非零仍未证。 |
+| 2026-09-25 核心攻坚两轮 | [主报告](submissions/2026-09-25/RESULTS_ZH.md)、[续审可阅读版](submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)、[证书包](../experiments/results/2026-09-25-core-attack/README.md) | 整数行平衡、半周期代数基与素数阶同余；全处高度和实关系仍未解决。 |
+| 2026-09-25 调节子审计与修复 | [审计原稿](<submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)、[修复原稿](submissions/2026-09-25/REPORT_ZH.md) | 一般 $N$ 的实调节子到固定幂下降仍未打通；两包有限验证另见实验区。 |
+| 2026-09-25 特殊分母技术攻坚 | [独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)、[提取包](../experiments/results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md) | 以特殊分母为主的分模逼近、分母理想、Catalan 滤波与 germ 方法测试；没有给出一般 $N$ 的完成引理。 |
+| 2026-09-25 一般分母 Legendre 替换 | [独立原稿](submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)、[证书包](../experiments/results/2026-09-25-general-legendre/lobachevsky_general_N/README.md) | 全 $N$ 新正核、微分闭包、解析覆盖、任意次数 Smith 公式；标准 holonomy 分母预算失败，真实高度收尾未证。 |
+| 2026-09-25 一般分母公因子续稿 | [独立原稿](submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)、[证书包](../experiments/results/2026-09-25-general-gcd/lobachevsky_gcd_completion/README.md) | 固定方向的逐项公因子精确斜率与求和后局部 Smith 公式；关键的无限阶额外约消增长未证。 |
+
+| 2026-09-26 $M=8$ 旧核局部审计 | [报告及复算材料](../experiments/results/2026-09-26-m8-local/REPORT_ZH.md)、[验证器](../experiments/results/2026-09-26-m8-local/verify.py) | 旧 Legendre 范数收尾需方向无关的公共因子；实关系尚未推出该增长，不是一般分母证明。 |
+| 2026-09-26 一般偶分母 Rodrigues | [报告及复算材料](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)、[验证器](../experiments/results/2026-09-26-rodrigues/verify_exact.py) | 完整和有符号核、每阶正规与 $8^{-d}$ 解析误差；真实分母理想净极限未证。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -60,7 +63,7 @@
 
 ## 圆分算术与正规性续稿
 
-[原报告](submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)与[原 ZIP](submissions/2026-09-24/cyclotomic_arithmetic_2026-09-24.zip)的 SHA-256 分别为 e8092aa3485e48f33484de6a780c1deeae1b0465e03eff1f1e39c7732603cb03、b07cd48de584ba0d99d1c14aabd17fd19d64ee6a49557cce63b3861176d7c239。独立正文与 ZIP 内正文相同；63 项清单匹配。[干净证书包](../experiments/results/2026-09-24-cyclotomic-arithmetic/README.md)保留原内容，验证在独立副本运行。提交稿证明固定正余量最终正规性，但主猜想及 $N=12$ 未闭合。
+[原报告](submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)与`cyclotomic_arithmetic_2026-09-24.zip`的 SHA-256 分别为 e8092aa3485e48f33484de6a780c1deeae1b0465e03eff1f1e39c7732603cb03、b07cd48de584ba0d99d1c14aabd17fd19d64ee6a49557cce63b3861176d7c239。独立正文与 ZIP 内正文相同；63 项清单匹配。[干净证书包](../experiments/results/2026-09-24-cyclotomic-arithmetic/README.md)保留原内容，验证在独立副本运行。提交稿证明固定正余量最终正规性，但主猜想及 $N=12$ 未闭合。
 
 ## 后两轮原件完整性
 
@@ -75,11 +78,11 @@
 
 ## 角色调节子提交完整性
 
-[原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)的 SHA-256 为 8bee1dbe50c51c25104d48783e29ea9b790af19d45f86cf2c39405f5b8a207bc；[原 ZIP](submissions/2026-09-24/regulator_arithmetic_2026-09-24.zip)的 SHA-256 为 f70d8d457f4053f42094cbe7cc5c24f9ee7da668b367ed8d703df81f898f26f9。独立正文与 ZIP 内正文一致；包内 11 项清单匹配，有限验证在独立副本运行。
+[原报告](submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)的 SHA-256 为 8bee1dbe50c51c25104d48783e29ea9b790af19d45f86cf2c39405f5b8a207bc；`regulator_arithmetic_2026-09-24.zip`的 SHA-256 为 f70d8d457f4053f42094cbe7cc5c24f9ee7da668b367ed8d703df81f898f26f9。独立正文与 ZIP 内正文一致；包内 11 项清单匹配，有限验证在独立副本运行。
 
 ## 2026-09-25 两轮核心攻坚原件
 
-[主报告](submissions/2026-09-25/RESULTS_ZH.md)、[首包](submissions/2026-09-25/Lobachevsky_core_attack_2026-09-25.zip)、[v2 包](submissions/2026-09-25/Lobachevsky_core_attack_2026-09-25_v2.zip)均按原字节保留；续审原稿位于[清单受控包](../experiments/results/2026-09-25-core-attack/FOLLOWUP_BLOCKER_AUDIT_ZH.md)，[可阅读副本](submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)只用 Markdown skill 转换数学分隔符。三件根目录原件的 SHA-256 依次为：
+[主报告](submissions/2026-09-25/RESULTS_ZH.md)、`Lobachevsky_core_attack_2026-09-25.zip`、`Lobachevsky_core_attack_2026-09-25_v2.zip`的原始 SHA-256 仍登记于下，解包字节保留；续审原稿位于[清单受控包](../experiments/results/2026-09-25-core-attack/FOLLOWUP_BLOCKER_AUDIT_ZH.md)，[可阅读副本](submissions/2026-09-25/FOLLOWUP_BLOCKER_AUDIT_ZH_READABLE.md)只用 Markdown skill 转换数学分隔符。三件原始文件的 SHA-256 依次为：
 
 - 主报告：`456e501b75d723f4c5cb7b1c50e86295bd01476fbc672a7d20931b0320cd9df2`。
 - 首包：`13de664c90197574e168db8b79e87afc78215713780017b3b46e1c5f9533a6ff`。
@@ -89,12 +92,39 @@
 
 ## 2026-09-25 特殊分母技术包的原件与边界
 
-[独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)和[原 ZIP](submissions/2026-09-25/Lobachevsky_20260925_attempt.zip)按原字节保留。SHA-256 依次为 c5d3939e48257839e50d488453106e877b9646e1d94ad8265c074c6db0247b0c、96dd3d95aa97ba4fd11cd046deaa42c19e559098a1354193ef5f25b447429249。独立原稿与 ZIP 内 REPORT_ZH.md 相同；包内 13 项清单匹配。该报告自述主要处理一个特殊分母，项目只把可确切泛化的部分接到[一般主证明](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)，其余保留为特例和方法审查。有限验证不证明主猜想。
+[独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)和`Lobachevsky_20260925_attempt.zip`的原始 SHA-256 已登记，解包字节保留。SHA-256 依次为 c5d3939e48257839e50d488453106e877b9646e1d94ad8265c074c6db0247b0c、96dd3d95aa97ba4fd11cd046deaa42c19e559098a1354193ef5f25b447429249。独立原稿与 ZIP 内 REPORT_ZH.md 相同；包内 13 项清单匹配。该报告自述主要处理一个特殊分母，项目只把可确切泛化的部分接到[一般主证明](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)，其余保留为特例和方法审查。有限验证不证明主猜想。
+
 ## 2026-09-25 调节子两轮原件
 
-[审计原稿](<submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)、[审计 ZIP](submissions/2026-09-25/Lobachevsky_regulator_audit_2026-09-25.zip)、[修复原稿](submissions/2026-09-25/REPORT_ZH.md)与[修复 ZIP](submissions/2026-09-25/Lobachevsky_regulator_repair_2026-09-25.zip)的 SHA-256 依次为 aa68f43e8fae12af7c67d1cf7200299994cc4d14ad1dad689131a73e939cf342、4bda88699b3295d0c1512f247770beb2e3110b637187fcab959691062bf37cff、f44cfc67e0ca7a4404514a1a4b38fa4ee5ae9c8fda04892a6c53d609fdd961c3、b6b1c2b2882cf0da376e05f2cc58ea2f486323bb1e8f329f04940432d1884105。审计包无清单，不写成清单校验通过；修复包清单在独立副本核对。两轮属于一般 $N$ 调节子路线的审计与方法筛选，不能归类为特殊分母证明。
+[审计原稿](<submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)、`Lobachevsky_regulator_audit_2026-09-25.zip`、[修复原稿](submissions/2026-09-25/REPORT_ZH.md)与`Lobachevsky_regulator_repair_2026-09-25.zip`的 SHA-256 依次为 aa68f43e8fae12af7c67d1cf7200299994cc4d14ad1dad689131a73e939cf342、4bda88699b3295d0c1512f247770beb2e3110b637187fcab959691062bf37cff、f44cfc67e0ca7a4404514a1a4b38fa4ee5ae9c8fda04892a6c53d609fdd961c3、b6b1c2b2882cf0da376e05f2cc58ea2f486323bb1e8f329f04940432d1884105。审计包无清单，不写成清单校验通过；修复包清单在独立副本核对。两轮属于一般 $N$ 调节子路线的审计与方法筛选，不能归类为特殊分母证明。
+
 ## 2026-09-25 一般分母两轮原件
 
-[Legendre 独立原稿](submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)与[原 ZIP](submissions/2026-09-25/Lobachevsky_general_N_20260925.zip)的 SHA-256 依次为 1257048a989765cf5fe9f8e720370ac164c43b30b85e3d0f2027c165d9f213c7、04694017a940e64a8d06165db4e5b613ec9b91aa9e164a5ab5855c2309f87066。ZIP 的 16 项清单受控文件匹配，独立原稿与包内正文一致。
+[Legendre 独立原稿](submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)与`Lobachevsky_general_N_20260925.zip`的 SHA-256 依次为 1257048a989765cf5fe9f8e720370ac164c43b30b85e3d0f2027c165d9f213c7、04694017a940e64a8d06165db4e5b613ec9b91aa9e164a5ab5855c2309f87066。ZIP 的 16 项清单受控文件匹配，独立原稿与包内正文一致。
 
-[公因子独立原稿](submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)与[原 ZIP](submissions/2026-09-25/Lobachevsky_general_N_GCD_20260925.zip)的 SHA-256 依次为 f1d2c778c38e2762902afc40ba21ab2a1f462af4117388547bc2b79ab2878177、0971d36893d7d2f02ba7249be6108226c98ec7ae659a401ac40d2baea6f7eb84。ZIP 的 11 项清单受控文件匹配，独立原稿与包内正文一致。两包验证器均只在独立副本运行；清单、有限脚本和提交稿全阶推导分别提供不同范围的证据。两轮都归入一般 $N$ 主猜想路线，不并入特殊分母专题。
+[公因子独立原稿](submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)与`Lobachevsky_general_N_GCD_20260925.zip`的 SHA-256 依次为 f1d2c778c38e2762902afc40ba21ab2a1f462af4117388547bc2b79ab2878177、0971d36893d7d2f02ba7249be6108226c98ec7ae659a401ac40d2baea6f7eb84。ZIP 的 11 项清单受控文件匹配，独立原稿与包内正文一致。两包验证器均只在独立副本运行；清单、有限脚本和提交稿全阶推导分别提供不同范围的证据。两轮都归入一般 $N$ 主猜想路线，不并入特殊分母专题。
+
+## 压缩容器退役记录（2026-09-26）
+
+ZIP 本身只封装文件，不能替代脚本复算。退役前逐项核对了 18 包的 CRC，并按 SHA-256 确认每个条目在实验或历史区仍有相同字节；核心攻坚首包唯一未提取的 README 另存为 [README_V1.md](../experiments/results/2026-09-25-core-attack/README_V1.md)。两份新包还核对了包内清单的大小和哈希、独立报告字节，并在隔离副本复算。以下哈希记录原 ZIP 来源，不表示继续保存容器。
+
+| 原 ZIP 文件名 | SHA-256 | 条目数 | 解包材料 |
+|---|---|---:|---|
+| `cyclotomic_arithmetic_2026-09-24.zip` | `b07cd48de584ba0d99d1c14aabd17fd19d64ee6a49557cce63b3861176d7c239` | 64 | [目录](../experiments/results/2026-09-24-cyclotomic-arithmetic/README.md) |
+| `cyclotomic_slope_2026-09-24.zip` | `e9160166ea560d6b32cb7d44c492959ee97ca74670a1ac88f986ec912de199a1` | 40 | [目录](../experiments/results/2026-09-24-cyclotomic-slope/README.md) |
+| `global_chebyshev_2026-09-24.zip` | `718ef148f48986a317dc6abb2b5d4d10b9cfa412dd435b62423bc0b3a2c95ae2` | 74 | [目录](../experiments/results/2026-09-24-global-chebyshev/README.md) |
+| `global_cyclotomic_2026-09-24.zip` | `c620521fb797f9275254be80261a8243380f23b77703ca4eba9d43106f019bc1` | 34 | [目录](../experiments/results/2026-09-24-global-cyclotomic/README.md) |
+| `Lobachevsky_20260925_attempt.zip` | `96dd3d95aa97ba4fd11cd046deaa42c19e559098a1354193ef5f25b447429249` | 13 | [目录](../experiments/results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md) |
+| `Lobachevsky_core_attack_2026-09-25.zip` | `13de664c90197574e168db8b79e87afc78215713780017b3b46e1c5f9533a6ff` | 12 | [目录](../experiments/results/2026-09-25-core-attack/README.md) |
+| `Lobachevsky_core_attack_2026-09-25_v2.zip` | `07682c0fcedc472e9ffd849f1f05005b89cd2349048d701ef1384b05bb46df2c` | 14 | [目录](../experiments/results/2026-09-25-core-attack/README.md) |
+| `Lobachevsky_general_N_20260925.zip` | `04694017a940e64a8d06165db4e5b613ec9b91aa9e164a5ab5855c2309f87066` | 17 | [目录](../experiments/results/2026-09-25-general-legendre/lobachevsky_general_N/README.md) |
+| `Lobachevsky_general_N_GCD_20260925.zip` | `0971d36893d7d2f02ba7249be6108226c98ec7ae659a401ac40d2baea6f7eb84` | 12 | [目录](../experiments/results/2026-09-25-general-gcd/lobachevsky_gcd_completion/README.md) |
+| `Lobachevsky_M8_local_attack_20260926.zip` | `db4c0fdf04531db9de473950fabc20090097cf9f2d71bd218cd9ae61fedaffc7` | 6 | [目录](../experiments/results/2026-09-26-m8-local/README.md) |
+| `Lobachevsky_regulator_audit_2026-09-25.zip` | `4bda88699b3295d0c1512f247770beb2e3110b637187fcab959691062bf37cff` | 3 | [目录](../experiments/results/2026-09-25-regulator-audit/RESEARCH_NOTE_ZH.md) |
+| `Lobachevsky_regulator_repair_2026-09-25.zip` | `b6b1c2b2882cf0da376e05f2cc58ea2f486323bb1e8f329f04940432d1884105` | 17 | [目录](../experiments/results/2026-09-25-regulator-repair/README.md) |
+| `Lobachevsky_whole_sum_Rodrigues_20260926.zip` | `bed3ab999b740852cb6932774688d83d55717db848f8ca87a51dd4f7746bbcc8` | 12 | [目录](../experiments/results/2026-09-26-rodrigues/README.md) |
+| `N12_completion_attempt_2026-09-24.zip` | `7e5fba12600ef2228f2bd168e311691d14043b21a025624c1bf4938acc7b4bc2` | 14 | [目录](../experiments/results/2026-09-24-n12-completion-attempt/README.md) |
+| `N12_inverse_free_recurrence_2026-09-24.zip` | `fae7704a6ffb2d30111e314b66814a8ee53847ba5965bfae4db26defc4981310` | 19 | [目录](../experiments/results/2026-09-24-n12-inverse-free-recurrence/README.md) |
+| `N12_matrix_arithmetic_2026-09-24.zip` | `9c5cf0b33fa151559abccade77477b70c4bc78a34b8682fe886d42cbcc01f05b` | 39 | [目录](../experiments/results/2026-09-24-n12-matrix-arithmetic/README.md) |
+| `N12_route2_structural_results_2026-09-24.zip` | `7eaf3f93ee610dd75dd04f4e021a0a870e2f0f5c614c96d0b6e053b89bdeedd4` | 26 | [目录](../experiments/results/2026-09-24-n12-route2-structural/README.md) |
+| `regulator_arithmetic_2026-09-24.zip` | `f70d8d457f4053f42094cbe7cc5c24f9ee7da668b367ed8d703df81f898f26f9` | 12 | [目录](../experiments/results/2026-09-24-regulator-arithmetic/README.md) |

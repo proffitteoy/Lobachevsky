@@ -1,0 +1,46 @@
+{
+  "README.md": {
+    "bytes": 1073,
+    "sha256": "2ea3133f858bf561e7c86ed4e452a300bc73d836b81ea52379bee0562510afba"
+  },
+  "REPORT_ZH.md": {
+    "bytes": 16482,
+    "sha256": "4e74e69ce97fd2acb2fefdd0d7c0f24eb5685a88612233bd8a26ae3b41a168be"
+  },
+  "asymptotics.json": {
+    "bytes": 8810,
+    "sha256": "3a8e07aba442e8cd92ae5e8ad61b9525bd1a36d1eb20ebb52b5b08fba2351d5f"
+  },
+  "check_numerics.py": {
+    "bytes": 3002,
+    "sha256": "778353252ee9a8c4fbf24cc6d554e8d1cb2110b685a378b0b19610c60cd6268f"
+  },
+  "denominator_verification.json": {
+    "bytes": 779,
+    "sha256": "3e7c55526fbd384a6ea26686c0c6bb4a966df58231bcdbacc713efbf5fb1c175"
+  },
+  "exact_verification.json": {
+    "bytes": 148,
+    "sha256": "4d62e12c68bb3e31de776f233f87d2cb0e7b03ad4aa59d4ebc7eaf9f67af6e89"
+  },
+  "numerical_checks.json": {
+    "bytes": 30666,
+    "sha256": "4e57de03084bef1dd4f154d98a75a906a12a0d4cb2609f5f678bc3522ba9fa26"
+  },
+  "probe_asymptotics.py": {
+    "bytes": 1342,
+    "sha256": "7e6fc24e93a5061a28610bc8551e84ac26dfa30152b944f00f1f2a986d2e39da"
+  },
+  "requirements.txt": {
+    "bytes": 30,
+    "sha256": "7ff64bdd4b74bab29d84b97b77c3b4f8135599d8ae890f0895add173fae44fbe"
+  },
+  "verify_exact.py": {
+    "bytes": 3451,
+    "sha256": "a7b3bf906cc718c589b33ebb6620f41fd12254314fbf0963aea59c7cfae3e563"
+  },
+  "whole_sum.py": {
+    "bytes": 6817,
+    "sha256": "4bd7915ef88b51eced7cd0737d9c279be181ffa26b1383d8dab9da13d00eb879"
+  }
+}

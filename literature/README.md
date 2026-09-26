@@ -82,3 +82,6 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-25 一般分母两轮的引文边界
 
 [Legendre 原稿](../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)报告核对了 CDT 算术 holonomy 两篇工作、DLMF 的 Legendre 公式，以及 Habiro、Iwasawa 预印本中的指定定理和条件；[公因子原稿](../history/submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)报告使用 DLMF 的素数定理背景，并检查 Fischler–Zudilin 2010 的有条件线性无关判据。这些阅读范围属于提交稿；本次整合核对了原稿与包的字节、有限验证器和本地证明接法，没有逐篇独立复审外部论文。Fischler–Zudilin 判据并不会自动产生所需公因子，CDT 的当前标准分母证书亦没有正余量；两者都不能列为已完成的主猜想定理。故不把这些新条目未经核验加入只记录已核实来源的清单。
+## 2026-09-26 两轮报告的来源边界
+
+[M=8 局部报告](../experiments/results/2026-09-26-m8-local/REPORT_ZH.md)引用 DLMF 18.5.7 的 Legendre 展开；[Rodrigues 报告](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)引用 DLMF §§18.5、18.9 的 Jacobi/Rodrigues 公式和 §5.11 的 Gamma 比值渐近。本轮核对提交文本、包清单和有限验证器，未独立逐页审读 DLMF，也未审定文献优先权；这些引用保留为提交稿来源，不升级为已经外部核实的主猜想定理。

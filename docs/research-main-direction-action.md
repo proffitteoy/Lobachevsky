@@ -1,6 +1,6 @@
 # 主猜想 B：下一步可验收的证明义务
 
-更新：2026-09-25。证明对象是每个 $N\ge3$ 的 $\varphi(N)/2$ 个指定 Lobachevsky 值的有理线性无关性。完整依赖链及记号见[单篇主证明稿](MAIN_CONJECTURE_PROOF_WITH_GAP.md)；早期的 $N=12$ 行动计划保留在[历史快照](../history/docs/research-main-direction-action.md)。
+更新：2026-09-26。证明对象是每个 $N\ge3$ 的 $\varphi(N)/2$ 个指定 Lobachevsky 值的有理线性无关性。完整依赖链及记号见[单篇主证明稿](MAIN_CONJECTURE_PROOF_WITH_GAP.md)；早期的 $N=12$ 行动计划保留在[历史快照](../history/docs/research-main-direction-action.md)。
 
 ## 正滤波整数路线
 
@@ -28,3 +28,6 @@ $$
 若选 holonomy 法，当前 Legendre 微分闭包及解析覆盖的标准分母成本 $\tau_{\mathrm{std}}\ge7/4$ 超过可用解析预算 $C_r\le\log4$；需证明更低的真实分母成本、构造另一算术基或更强解析映射，而不能只引用已消失的平方根分支。若选调节子法，仍须证明指定一个实周期关系使标准根单位首项在无限好素数上固定幂下降，再与模幂检测相接。
 
 较早的特殊分母技术包仍单独归档在[历史区](../history/README.md)；它不决定一般 $N$ 的验收顺序。
+## 2026-09-26 新核的可验收义务
+
+[完整和 Rodrigues 构造](MAIN_CONJECTURE_PROOF_WITH_GAP.md)对一般偶分母给出同核次数 $8^{-d}$ 误差及全阶非零首项。若采用它的范数反证，必须在假定某固定非零整数关系后，独立证明主证明式 (26) 的**完整分母理想净量** $\mathcal N_m(q)\to0$ 沿同一无限子列成立。每阶 Smith 计算和有限数值表不能代替这个极限。旧 Legendre 族另须克服 $M=8$ 局部报告给出的公共因子必要成本；该特例成本不能移作新核的定理。

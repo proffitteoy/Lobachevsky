@@ -1,0 +1,62 @@
+[
+  {
+    "M": 4,
+    "rank": 1,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 6,
+    "rank": 1,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 8,
+    "rank": 2,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 10,
+    "rank": 2,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 12,
+    "rank": 2,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 14,
+    "rank": 3,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 16,
+    "rank": 4,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 18,
+    "rank": 3,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 20,
+    "rank": 4,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 24,
+    "rank": 4,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 30,
+    "rank": 4,
+    "hnf_smith_agree": true
+  },
+  {
+    "M": 32,
+    "rank": 8,
+    "hnf_smith_agree": true
+  }
+]

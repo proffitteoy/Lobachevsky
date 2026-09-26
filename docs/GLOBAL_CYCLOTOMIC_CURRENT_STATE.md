@@ -1,6 +1,6 @@
 # 一般 $N$ 的圆分路线：阶段状态与证据
 
-更新：2026-09-25。连续的数学论证请先读[主猜想 B 单篇证明稿](MAIN_CONJECTURE_PROOF_WITH_GAP.md)。本页保存各阶段状态与证据边界。**Milnor 猜想 B 的一般 $N$ 情形尚未证明。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原稿和原 ZIP 按原字节归档；证书包见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
+更新：2026-09-26。连续的数学论证请先读[主猜想 B 单篇证明稿](MAIN_CONJECTURE_PROOF_WITH_GAP.md)。本页保存各阶段状态与证据边界。**Milnor 猜想 B 的一般 $N$ 情形尚未证明。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原 ZIP 的历史 SHA-256 已登记；可运行的解包代码、数据及清单见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
 
 ## 目标与已给出的结构
 
@@ -158,3 +158,9 @@ $$
 ## 后续成果的验收顺序
 
 以 Chebyshev 与 Legendre 两族显式代数向量和每阶正规性为一般 $N$ 的解析入口，证明同一无限子列中整数目标矩阵的误差、本原外幂高度与子式 gcd 的净量趋零；或对 Legendre 族证明求和后实际公因子的净增长达到主证明式 (19)。还可研究更精细的整性、共同因子或完整积分振荡消去。旧固定余量逐点取模证书对 $N\ge7$ 已有禁阻，不再列作可直接闭合的候选。并行的角色调节子路线需对固定整数关系的标准单位代表建立实数处与有限处的新增约束，不能从模幂满维直接推断实 regulator 单射。有限模型、连续谱、模素数检测和高度排除均不能代替无限量词。
+
+## 2026-09-26：完整和新核与旧核的特例成本
+
+[M=8 局部报告](../experiments/results/2026-09-26-m8-local/REPORT_ZH.md)精确拆开旧 Legendre 权重的分子坐标、LCM 与归一化层。任何可能的关系方向在其记号中必须取 $m(q)=1$；旧族指定范数收尾若成功，必须有方向无关的 $c_n/\mathscr L_n^2\to\infty$。报告没有证明关系推出此增长，也未证明它不可能。该结论只约束旧族，不归入 $N=12$ 专题。
+
+[完整和 Rodrigues 报告](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)对一般偶分母给出有符号核、每阶正规及同核次数 $d$ 下的 $8^{-d}$ 解析误差；奇分母沿已有有理约化接入。其全处范数法仍须在假定实关系后证明完整分母理想检验量 $\mathcal N_m(q)\to0$。两轮证明依赖和缺口已写在[单篇主证明](MAIN_CONJECTURE_PROOF_WITH_GAP.md)；有限复算只认证脚本和指定输入。

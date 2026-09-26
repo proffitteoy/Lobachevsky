@@ -1,0 +1,32 @@
+{
+  "status": "finite exact checks passed; no proof of Milnor B or limiting common-content growth",
+  "max_n": 101,
+  "total_checks": 120086,
+  "elapsed_seconds": 0.812512829999946,
+  "check_counts": {
+    "periodic_decomposition": 1190,
+    "smith_vs_maximal_minors": 2430,
+    "A_legendre_formula": 101,
+    "common_content_divisibility": 101,
+    "positive_coordinates": 101,
+    "independent_fraction_reconstruction_P": 16,
+    "independent_fraction_reconstruction_Q": 16,
+    "reference_term_correction_at_most_two": 101,
+    "universal_content_in_reference_gcd": 101,
+    "full_gcd_independent_lattice": 707,
+    "term_gcd_independent_lattice": 707,
+    "budget_exact_decomposition": 707,
+    "scaled_common_content_bound": 505,
+    "denominator_lower_bound": 505,
+    "direct_reference_transfer_bound": 505,
+    "local_components_from_global_P": 3924,
+    "local_components_from_global_Q": 3924,
+    "local_reduced_vs_original_sum": 27468,
+    "full_mod_square_direction_independence": 19607,
+    "inert_gain_direction_independence": 10347,
+    "legendre_recurrence_integrality": 100,
+    "split_residual_at_most_one_branch": 9260,
+    "factorial_weight_mod_ell": 36600,
+    "antisymmetric_single_tail": 1063
+  }
+}
