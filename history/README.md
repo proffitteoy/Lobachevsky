@@ -27,6 +27,7 @@
 | 2026-09-26 $M=8$ 旧核局部审计 | [报告及复算材料](../experiments/results/2026-09-26-m8-local/REPORT_ZH.md)、[验证器](../experiments/results/2026-09-26-m8-local/verify.py) | 旧 Legendre 范数收尾需方向无关的公共因子；实关系尚未推出该增长，不是一般分母证明。 |
 | 2026-09-26 一般偶分母 Rodrigues | [报告及复算材料](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)、[验证器](../experiments/results/2026-09-26-rodrigues/verify_exact.py) | 完整和有符号核、每阶正规与 $8^{-d}$ 解析误差；真实分母理想净极限未证。 |
 | 2026-09-26 Rodrigues 两路线续稿 | [阅读版](submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)、[原稿及复算材料](../experiments/results/2026-09-26-two-routes/README.md) | 单矩及全参数分母、完整残差解析域、35 次代数覆盖和合法 120 阶变换；完整范数或 CDT 收尾仍缺。 |
+| 2026-09-27 移动素数平方约消 | [原报告及复算材料](../experiments/results/2026-09-27-prime-square-attack/REPORT_ZH.md) | 一般偶分母完整理想局部下界与平方约消必要权重；$M=8$ 的 48.0139614580% 门槛仍非最终证明。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -104,9 +105,9 @@
 
 [公因子独立原稿](submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)与`Lobachevsky_general_N_GCD_20260925.zip`的 SHA-256 依次为 f1d2c778c38e2762902afc40ba21ab2a1f462af4117388547bc2b79ab2878177、0971d36893d7d2f02ba7249be6108226c98ec7ae659a401ac40d2baea6f7eb84。ZIP 的 11 项清单受控文件匹配，独立原稿与包内正文一致。两包验证器均只在独立副本运行；清单、有限脚本和提交稿全阶推导分别提供不同范围的证据。两轮都归入一般 $N$ 主猜想路线，不并入特殊分母专题。
 
-## 压缩容器退役记录（2026-09-26）
+## 压缩容器退役记录（截至 2026-09-27）
 
-ZIP 本身只封装文件，不能替代脚本复算。退役前逐项核对了 19 包的 CRC，并按 SHA-256 确认每个条目在实验或历史区仍有相同字节；核心攻坚首包唯一未提取的 README 另存为 [README_V1.md](../experiments/results/2026-09-25-core-attack/README_V1.md)。2026-09-26 的三份新包还核对了包内清单的大小和哈希、独立报告字节，并在隔离副本复算。以下哈希记录原 ZIP 来源，不表示继续保存容器。
+ZIP 本身只封装文件，不能替代脚本复算。截至本轮逐项核对了 20 包的 CRC，并按 SHA-256 确认每个条目在实验或历史区仍有相同字节；核心攻坚首包唯一未提取的 README 另存为 [README_V1.md](../experiments/results/2026-09-25-core-attack/README_V1.md)。2026-09-26 的三份包及本轮新包均核对了报告原字节与逐项哈希，并在隔离副本复算。本轮包使用 computation_record.json 记录 9 项内容的大小与哈希，没有 MANIFEST.json。以下哈希记录原 ZIP 来源，不表示继续保存容器。
 
 | 原 ZIP 文件名 | SHA-256 | 条目数 | 解包材料 |
 |---|---|---:|---|
@@ -123,6 +124,7 @@ ZIP 本身只封装文件，不能替代脚本复算。退役前逐项核对了 
 | `Lobachevsky_regulator_audit_2026-09-25.zip` | `4bda88699b3295d0c1512f247770beb2e3110b637187fcab959691062bf37cff` | 3 | [目录](../experiments/results/2026-09-25-regulator-audit/RESEARCH_NOTE_ZH.md) |
 | `Lobachevsky_regulator_repair_2026-09-25.zip` | `b6b1c2b2882cf0da376e05f2cc58ea2f486323bb1e8f329f04940432d1884105` | 17 | [目录](../experiments/results/2026-09-25-regulator-repair/README.md) |
 | `Lobachevsky_whole_sum_Rodrigues_20260926.zip` | `bed3ab999b740852cb6932774688d83d55717db848f8ca87a51dd4f7746bbcc8` | 12 | [目录](../experiments/results/2026-09-26-rodrigues/README.md) |
+| `lobachevsky_prime_square_attack_20260927.zip` | `210e65e6332571af7f3bbc3152518cd0b0544289c711ec54141f410f244c3d25` | 10 | [目录](../experiments/results/2026-09-27-prime-square-attack/README.md) |
 | `Lobachevsky_two_routes_20260926.zip` | `7d4e429f9ba1163b743b9092c2992a525c54856c9a14c331e6b93106ef8e7d19` | 17 | [目录](../experiments/results/2026-09-26-two-routes/README.md) |
 | `N12_completion_attempt_2026-09-24.zip` | `7e5fba12600ef2228f2bd168e311691d14043b21a025624c1bf4938acc7b4bc2` | 14 | [目录](../experiments/results/2026-09-24-n12-completion-attempt/README.md) |
 | `N12_inverse_free_recurrence_2026-09-24.zip` | `fae7704a6ffb2d30111e314b66814a8ee53847ba5965bfae4db26defc4981310` | 19 | [目录](../experiments/results/2026-09-24-n12-inverse-free-recurrence/README.md) |
@@ -133,3 +135,7 @@ ZIP 本身只封装文件，不能替代脚本复算。退役前逐项核对了 
 ## 2026-09-26 两路线新增原件
 
 原独立报告与包内正文 SHA-256 同为 685e8afa022888f655a627842f2c25d362861324ce4bd3246e0bbad3be5aa96e。包的 16 个清单受控文件及 CRC 已核对；原报告保存在[解包目录](../experiments/results/2026-09-26-two-routes/REPORT_ZH.md)。[阅读版](submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)只在三处 TeX 矩阵换行之后加空格，以消除 Markdown 分隔符误判，未改数学内容。有限验证在隔离副本运行；两路线都没有完成一般分母主猜想。
+
+## 2026-09-27 移动素数平方提交
+
+[原报告](../experiments/results/2026-09-27-prime-square-attack/REPORT_ZH.md)与独立提交的 SHA-256 均为 828c60db49e738b39a9ff3ebde9423a9dbae4fd26a5ee4bf2f955588c51b4b44。压缩包的 10 个条目经 CRC 核对，计算记录中的 9 项逐字节哈希及大小匹配；原内容以解包目录保留，容器退役。三个验证器在隔离副本重跑，剔除运行时间和 Python 版本后结果语义一致。提交稿中的全阶推导未因此成为独立审定证明，BLOCKER 的无限阶分母估计仍未建立。

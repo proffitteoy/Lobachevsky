@@ -1,0 +1,62 @@
+{
+  "date": "2026-09-27",
+  "repository_base": "faf80bad29c1e562d82efe8538a56dee4087c427",
+  "repository_writes": false,
+  "user_notes_writes": false,
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "completed_runs": [
+    "verify_prime_square.py --max-m 1024",
+    "verify_general_field.py",
+    "verify_growing_tail.py"
+  ],
+  "evidence_limits": [
+    "No proof of Milnor B.",
+    "No proof that square cancellations are sparse on every infinite subsequence.",
+    "M=8 finite positive-budget certificate requires that no interval prime divides s=q1+q3.",
+    "General k0=1 percentage table applies only if U_q(1) != 0.",
+    "All-order arguments are mathematical derivations in the report, not inferred from assertion counts."
+  ],
+  "discarded_attempts": [
+    "An exploratory modulo-p scan to m=2000 timed out; no claim in the report uses this incomplete scan.",
+    "An unsupported streaming-exec call did not execute; the finalized scripts ran synchronously."
+  ],
+  "artifacts": {
+    "REPORT_ZH.md": {
+      "bytes": 16254,
+      "sha256": "828c60db49e738b39a9ff3ebde9423a9dbae4fd26a5ee4bf2f955588c51b4b44"
+    },
+    "README.md": {
+      "bytes": 1658,
+      "sha256": "38af4c076e7d9390749a02cb37a7a89dc86b51fa468958a90f9f09eb755c0a68"
+    },
+    "requirements.txt": {
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+    },
+    "verify_prime_square.py": {
+      "bytes": 5121,
+      "sha256": "b642a66b14ba7f8881b38c7607d0efdb00541e55bc2d099f6bd9ce9e28b6b63d"
+    },
+    "verify_general_field.py": {
+      "bytes": 3717,
+      "sha256": "4298fbcf1c71a55ff1833ef68e0d2b7c3f2b3209a1dd5bfe82120ded6d96f767"
+    },
+    "verify_growing_tail.py": {
+      "bytes": 1450,
+      "sha256": "4714b53f26cc224848f1ed9eae38d5d9eb42d7c614e42e88cd7a38b1f21bc05b"
+    },
+    "prime_square_results.json": {
+      "bytes": 16575,
+      "sha256": "19ae11b63c01046b5e9c28867dafcff42b868383928a66f58cac855bec798d4d"
+    },
+    "general_field_results.json": {
+      "bytes": 81868,
+      "sha256": "d8b68a2fcea7e702b92a4465e15f0693a2485b15e841a9a3e3413d5a727b47c6"
+    },
+    "growing_tail_results.json": {
+      "bytes": 129926,
+      "sha256": "554a38f887fad55dcfba79e47479e95e2a69e8f5a01572e0c269e76418744a43"
+    }
+  }
+}

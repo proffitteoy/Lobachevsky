@@ -1,0 +1,869 @@
+{
+  "scope": {
+    "M": 8,
+    "max_m": 1024,
+    "prime_interval": "8m+1 < p <= 16m+2"
+  },
+  "pairs": 470388,
+  "p_divides_tail": 79,
+  "p_squared_divides_tail": 0,
+  "checks": {
+    "binomial_coefficients": 7573,
+    "whole_coordinate_congruences": 640,
+    "ideal_norm_checks": 1650,
+    "exact_positive_budget_certificates": 1024
+  },
+  "diagnostics": [
+    {
+      "m": 1,
+      "pairs": 3,
+      "theta_over_m": 7.796057974316123,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 31.184231897264493,
+      "exponent_diagnostic": 22.86646573054515,
+      "log_exact_budget_lower_over_m": 22.214228922230642
+    },
+    {
+      "m": 2,
+      "pairs": 4,
+      "theta_over_m": 6.440608114783606,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 25.762432459134423,
+      "exponent_diagnostic": 17.44466629241508,
+      "log_exact_budget_lower_over_m": 16.891972801218905
+    },
+    {
+      "m": 3,
+      "pairs": 6,
+      "theta_over_m": 7.245706910407924,
+      "E1_over_m": 1.253733371897854,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 26.475360897835987,
+      "exponent_diagnostic": 18.157594731116646,
+      "log_exact_budget_lower_over_m": 17.69585919364373
+    },
+    {
+      "m": 4,
+      "pairs": 7,
+      "theta_over_m": 6.7736352295958255,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 27.094540918383302,
+      "exponent_diagnostic": 18.776774751663957,
+      "log_exact_budget_lower_over_m": 18.379675663525916
+    },
+    {
+      "m": 5,
+      "pairs": 9,
+      "theta_over_m": 7.379466145816492,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 29.51786458326597,
+      "exponent_diagnostic": 21.200098416546624,
+      "log_exact_budget_lower_over_m": 20.850485130386595
+    },
+    {
+      "m": 8,
+      "pairs": 13,
+      "theta_over_m": 7.349383609126587,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 29.397534436506348,
+      "exponent_diagnostic": 21.079768269787003,
+      "log_exact_budget_lower_over_m": 20.81866466321133
+    },
+    {
+      "m": 16,
+      "pairs": 24,
+      "theta_over_m": 7.859627789656077,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 31.43851115862431,
+      "exponent_diagnostic": 23.120744991904964,
+      "log_exact_budget_lower_over_m": 22.958325635470473
+    },
+    {
+      "m": 32,
+      "pairs": 42,
+      "theta_over_m": 7.7918576931515755,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 31.167430772606302,
+      "exponent_diagnostic": 22.849664605886957,
+      "log_exact_budget_lower_over_m": 22.752367348364835
+    },
+    {
+      "m": 64,
+      "pairs": 75,
+      "theta_over_m": 7.764535689917249,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 31.058142759668996,
+      "exponent_diagnostic": 22.74037659294965,
+      "log_exact_budget_lower_over_m": 22.68364492908042
+    },
+    {
+      "m": 128,
+      "pairs": 137,
+      "theta_over_m": 7.824761049427792,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 31.29904419771117,
+      "exponent_diagnostic": 22.981278030991824,
+      "log_exact_budget_lower_over_m": 22.94886076945394
+    },
+    {
+      "m": 256,
+      "pairs": 255,
+      "theta_over_m": 7.976170801692105,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 31.90468320676842,
+      "exponent_diagnostic": 23.58691704004908,
+      "log_exact_budget_lower_over_m": 23.56868020380069
+    },
+    {
+      "m": 512,
+      "pairs": 464,
+      "theta_over_m": 7.884242023509078,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 31.53696809403631,
+      "exponent_diagnostic": 23.219201927316966,
+      "log_exact_budget_lower_over_m": 23.20906878219556
+    },
+    {
+      "m": 1024,
+      "pairs": 872,
+      "theta_over_m": 7.998973816631078,
+      "E1_over_m": 0.0,
+      "E2_over_m": 0.0,
+      "H_lower_over_m": 31.99589526652431,
+      "exponent_diagnostic": 23.67812909980497,
+      "log_exact_budget_lower_over_m": 23.672555007482487
+    }
+  ],
+  "exceptional_pairs": [
+    {
+      "m": 3,
+      "p": 43,
+      "J": 8,
+      "d": 1,
+      "valuation": 1,
+      "A_mod_p": 9,
+      "tail_mod_p2": 946
+    },
+    {
+      "m": 17,
+      "p": 251,
+      "J": 46,
+      "d": 5,
+      "valuation": 1,
+      "A_mod_p": 221,
+      "tail_mod_p2": 57981
+    },
+    {
+      "m": 48,
+      "p": 683,
+      "J": 123,
+      "d": 21,
+      "valuation": 1,
+      "A_mod_p": 133,
+      "tail_mod_p2": 186459
+    },
+    {
+      "m": 60,
+      "p": 809,
+      "J": 142,
+      "d": 38,
+      "valuation": 1,
+      "A_mod_p": 714,
+      "tail_mod_p2": 216812
+    },
+    {
+      "m": 71,
+      "p": 829,
+      "J": 136,
+      "d": 77,
+      "valuation": 1,
+      "A_mod_p": 751,
+      "tail_mod_p2": 252845
+    },
+    {
+      "m": 80,
+      "p": 953,
+      "J": 158,
+      "d": 82,
+      "valuation": 1,
+      "A_mod_p": 709,
+      "tail_mod_p2": 52415
+    },
+    {
+      "m": 115,
+      "p": 1459,
+      "J": 250,
+      "d": 95,
+      "valuation": 1,
+      "A_mod_p": 881,
+      "tail_mod_p2": 1091332
+    },
+    {
+      "m": 115,
+      "p": 1471,
+      "J": 253,
+      "d": 92,
+      "valuation": 1,
+      "A_mod_p": 1030,
+      "tail_mod_p2": 30891
+    },
+    {
+      "m": 121,
+      "p": 1087,
+      "J": 151,
+      "d": 212,
+      "valuation": 1,
+      "A_mod_p": 975,
+      "tail_mod_p2": 182616
+    },
+    {
+      "m": 123,
+      "p": 1129,
+      "J": 159,
+      "d": 210,
+      "valuation": 1,
+      "A_mod_p": 943,
+      "tail_mod_p2": 322894
+    },
+    {
+      "m": 160,
+      "p": 1531,
+      "J": 223,
+      "d": 257,
+      "valuation": 1,
+      "A_mod_p": 1224,
+      "tail_mod_p2": 1644294
+    },
+    {
+      "m": 165,
+      "p": 1861,
+      "J": 300,
+      "d": 195,
+      "valuation": 1,
+      "A_mod_p": 1498,
+      "tail_mod_p2": 2514211
+    },
+    {
+      "m": 210,
+      "p": 3169,
+      "J": 582,
+      "d": 48,
+      "valuation": 1,
+      "A_mod_p": 28,
+      "tail_mod_p2": 1888724
+    },
+    {
+      "m": 223,
+      "p": 3259,
+      "J": 592,
+      "d": 77,
+      "valuation": 1,
+      "A_mod_p": 357,
+      "tail_mod_p2": 9878029
+    },
+    {
+      "m": 247,
+      "p": 3701,
+      "J": 678,
+      "d": 63,
+      "valuation": 1,
+      "A_mod_p": 2900,
+      "tail_mod_p2": 6139959
+    },
+    {
+      "m": 255,
+      "p": 2693,
+      "J": 418,
+      "d": 347,
+      "valuation": 1,
+      "A_mod_p": 1639,
+      "tail_mod_p2": 2932677
+    },
+    {
+      "m": 268,
+      "p": 2153,
+      "J": 270,
+      "d": 534,
+      "valuation": 1,
+      "A_mod_p": 978,
+      "tail_mod_p2": 174393
+    },
+    {
+      "m": 275,
+      "p": 3767,
+      "J": 667,
+      "d": 158,
+      "valuation": 1,
+      "A_mod_p": 3214,
+      "tail_mod_p2": 12547877
+    },
+    {
+      "m": 278,
+      "p": 2269,
+      "J": 289,
+      "d": 545,
+      "valuation": 1,
+      "A_mod_p": 1241,
+      "tail_mod_p2": 2416485
+    },
+    {
+      "m": 285,
+      "p": 3221,
+      "J": 520,
+      "d": 335,
+      "valuation": 1,
+      "A_mod_p": 2596,
+      "tail_mod_p2": 4879815
+    },
+    {
+      "m": 288,
+      "p": 3229,
+      "J": 519,
+      "d": 345,
+      "valuation": 1,
+      "A_mod_p": 1573,
+      "tail_mod_p2": 7035991
+    },
+    {
+      "m": 307,
+      "p": 2833,
+      "J": 401,
+      "d": 520,
+      "valuation": 1,
+      "A_mod_p": 2178,
+      "tail_mod_p2": 6666049
+    },
+    {
+      "m": 323,
+      "p": 3769,
+      "J": 619,
+      "d": 350,
+      "valuation": 1,
+      "A_mod_p": 2475,
+      "tail_mod_p2": 7914900
+    },
+    {
+      "m": 371,
+      "p": 5009,
+      "J": 881,
+      "d": 232,
+      "valuation": 1,
+      "A_mod_p": 3079,
+      "tail_mod_p2": 24028173
+    },
+    {
+      "m": 373,
+      "p": 4793,
+      "J": 825,
+      "d": 294,
+      "valuation": 1,
+      "A_mod_p": 3327,
+      "tail_mod_p2": 21525363
+    },
+    {
+      "m": 376,
+      "p": 3049,
+      "J": 386,
+      "d": 742,
+      "valuation": 1,
+      "A_mod_p": 1063,
+      "tail_mod_p2": 7631647
+    },
+    {
+      "m": 410,
+      "p": 3889,
+      "J": 562,
+      "d": 668,
+      "valuation": 1,
+      "A_mod_p": 2979,
+      "tail_mod_p2": 7120759
+    },
+    {
+      "m": 416,
+      "p": 4483,
+      "J": 705,
+      "d": 543,
+      "valuation": 1,
+      "A_mod_p": 317,
+      "tail_mod_p2": 3891244
+    },
+    {
+      "m": 419,
+      "p": 4591,
+      "J": 729,
+      "d": 528,
+      "valuation": 1,
+      "A_mod_p": 3728,
+      "tail_mod_p2": 10550118
+    },
+    {
+      "m": 436,
+      "p": 4111,
+      "J": 592,
+      "d": 716,
+      "valuation": 1,
+      "A_mod_p": 933,
+      "tail_mod_p2": 1623845
+    },
+    {
+      "m": 451,
+      "p": 3643,
+      "J": 460,
+      "d": 893,
+      "valuation": 1,
+      "A_mod_p": 1436,
+      "tail_mod_p2": 2018222
+    },
+    {
+      "m": 467,
+      "p": 7349,
+      "J": 1370,
+      "d": 31,
+      "valuation": 1,
+      "A_mod_p": 2203,
+      "tail_mod_p2": 25177674
+    },
+    {
+      "m": 478,
+      "p": 6037,
+      "J": 1031,
+      "d": 403,
+      "valuation": 1,
+      "A_mod_p": 334,
+      "tail_mod_p2": 13625509
+    },
+    {
+      "m": 480,
+      "p": 4583,
+      "J": 666,
+      "d": 774,
+      "valuation": 1,
+      "A_mod_p": 2077,
+      "tail_mod_p2": 9390567
+    },
+    {
+      "m": 480,
+      "p": 7621,
+      "J": 1425,
+      "d": 15,
+      "valuation": 1,
+      "A_mod_p": 6723,
+      "tail_mod_p2": 6546439
+    },
+    {
+      "m": 517,
+      "p": 7883,
+      "J": 1454,
+      "d": 97,
+      "valuation": 1,
+      "A_mod_p": 2207,
+      "tail_mod_p2": 31532000
+    },
+    {
+      "m": 526,
+      "p": 4793,
+      "J": 672,
+      "d": 906,
+      "valuation": 1,
+      "A_mod_p": 813,
+      "tail_mod_p2": 20341492
+    },
+    {
+      "m": 527,
+      "p": 6133,
+      "J": 1006,
+      "d": 575,
+      "valuation": 1,
+      "A_mod_p": 2960,
+      "tail_mod_p2": 8561668
+    },
+    {
+      "m": 568,
+      "p": 9001,
+      "J": 1682,
+      "d": 22,
+      "valuation": 1,
+      "A_mod_p": 4320,
+      "tail_mod_p2": 7191799
+    },
+    {
+      "m": 598,
+      "p": 7723,
+      "J": 1333,
+      "d": 461,
+      "valuation": 1,
+      "A_mod_p": 4841,
+      "tail_mod_p2": 13584757
+    },
+    {
+      "m": 608,
+      "p": 8923,
+      "J": 1623,
+      "d": 201,
+      "valuation": 1,
+      "A_mod_p": 4769,
+      "tail_mod_p2": 41991638
+    },
+    {
+      "m": 620,
+      "p": 5443,
+      "J": 741,
+      "d": 1119,
+      "valuation": 1,
+      "A_mod_p": 4583,
+      "tail_mod_p2": 2933777
+    },
+    {
+      "m": 623,
+      "p": 6263,
+      "J": 943,
+      "d": 926,
+      "valuation": 1,
+      "A_mod_p": 5335,
+      "tail_mod_p2": 35260690
+    },
+    {
+      "m": 624,
+      "p": 6359,
+      "J": 966,
+      "d": 906,
+      "valuation": 1,
+      "A_mod_p": 165,
+      "tail_mod_p2": 34828243
+    },
+    {
+      "m": 640,
+      "p": 6737,
+      "J": 1044,
+      "d": 876,
+      "valuation": 1,
+      "A_mod_p": 4099,
+      "tail_mod_p2": 27412853
+    },
+    {
+      "m": 659,
+      "p": 6977,
+      "J": 1085,
+      "d": 892,
+      "valuation": 1,
+      "A_mod_p": 3871,
+      "tail_mod_p2": 16758754
+    },
+    {
+      "m": 665,
+      "p": 9679,
+      "J": 1755,
+      "d": 240,
+      "valuation": 1,
+      "A_mod_p": 5872,
+      "tail_mod_p2": 18748223
+    },
+    {
+      "m": 681,
+      "p": 7109,
+      "J": 1096,
+      "d": 947,
+      "valuation": 1,
+      "A_mod_p": 4064,
+      "tail_mod_p2": 44182435
+    },
+    {
+      "m": 683,
+      "p": 8923,
+      "J": 1548,
+      "d": 501,
+      "valuation": 1,
+      "A_mod_p": 5954,
+      "tail_mod_p2": 48407275
+    },
+    {
+      "m": 692,
+      "p": 7013,
+      "J": 1061,
+      "d": 1015,
+      "valuation": 1,
+      "A_mod_p": 2016,
+      "tail_mod_p2": 15120028
+    },
+    {
+      "m": 708,
+      "p": 7253,
+      "J": 1105,
+      "d": 1019,
+      "valuation": 1,
+      "A_mod_p": 624,
+      "tail_mod_p2": 15709998
+    },
+    {
+      "m": 712,
+      "p": 6961,
+      "J": 1028,
+      "d": 1108,
+      "valuation": 1,
+      "A_mod_p": 2588,
+      "tail_mod_p2": 36204161
+    },
+    {
+      "m": 746,
+      "p": 8123,
+      "J": 1285,
+      "d": 953,
+      "valuation": 1,
+      "A_mod_p": 6624,
+      "tail_mod_p2": 65820669
+    },
+    {
+      "m": 750,
+      "p": 8761,
+      "J": 1440,
+      "d": 810,
+      "valuation": 1,
+      "A_mod_p": 3620,
+      "tail_mod_p2": 43445799
+    },
+    {
+      "m": 757,
+      "p": 9601,
+      "J": 1643,
+      "d": 628,
+      "valuation": 1,
+      "A_mod_p": 6645,
+      "tail_mod_p2": 86725833
+    },
+    {
+      "m": 758,
+      "p": 6961,
+      "J": 982,
+      "d": 1292,
+      "valuation": 1,
+      "A_mod_p": 1717,
+      "tail_mod_p2": 3257748
+    },
+    {
+      "m": 763,
+      "p": 8089,
+      "J": 1259,
+      "d": 1030,
+      "valuation": 1,
+      "A_mod_p": 6193,
+      "tail_mod_p2": 323560
+    },
+    {
+      "m": 767,
+      "p": 6547,
+      "J": 870,
+      "d": 1431,
+      "valuation": 1,
+      "A_mod_p": 4362,
+      "tail_mod_p2": 29468047
+    },
+    {
+      "m": 782,
+      "p": 6553,
+      "J": 856,
+      "d": 1490,
+      "valuation": 1,
+      "A_mod_p": 34,
+      "tail_mod_p2": 33747950
+    },
+    {
+      "m": 790,
+      "p": 6451,
+      "J": 823,
+      "d": 1547,
+      "valuation": 1,
+      "A_mod_p": 2388,
+      "tail_mod_p2": 38905981
+    },
+    {
+      "m": 790,
+      "p": 8807,
+      "J": 1412,
+      "d": 958,
+      "valuation": 1,
+      "A_mod_p": 7968,
+      "tail_mod_p2": 5108060
+    },
+    {
+      "m": 795,
+      "p": 9157,
+      "J": 1494,
+      "d": 891,
+      "valuation": 1,
+      "A_mod_p": 1679,
+      "tail_mod_p2": 4120650
+    },
+    {
+      "m": 795,
+      "p": 10993,
+      "J": 1953,
+      "d": 432,
+      "valuation": 1,
+      "A_mod_p": 69,
+      "tail_mod_p2": 7991911
+    },
+    {
+      "m": 808,
+      "p": 10061,
+      "J": 1707,
+      "d": 717,
+      "valuation": 1,
+      "A_mod_p": 9960,
+      "tail_mod_p2": 71926089
+    },
+    {
+      "m": 819,
+      "p": 8161,
+      "J": 1221,
+      "d": 1236,
+      "valuation": 1,
+      "A_mod_p": 5370,
+      "tail_mod_p2": 7703984
+    },
+    {
+      "m": 838,
+      "p": 12823,
+      "J": 2368,
+      "d": 146,
+      "valuation": 1,
+      "A_mod_p": 2802,
+      "tail_mod_p2": 84542039
+    },
+    {
+      "m": 860,
+      "p": 9173,
+      "J": 1433,
+      "d": 1147,
+      "valuation": 1,
+      "A_mod_p": 4555,
+      "tail_mod_p2": 75585520
+    },
+    {
+      "m": 879,
+      "p": 8147,
+      "J": 1158,
+      "d": 1479,
+      "valuation": 1,
+      "A_mod_p": 5481,
+      "tail_mod_p2": 26241487
+    },
+    {
+      "m": 880,
+      "p": 11113,
+      "J": 1898,
+      "d": 742,
+      "valuation": 1,
+      "A_mod_p": 7907,
+      "tail_mod_p2": 8056925
+    },
+    {
+      "m": 882,
+      "p": 8971,
+      "J": 1361,
+      "d": 1285,
+      "valuation": 1,
+      "A_mod_p": 1472,
+      "tail_mod_p2": 36467115
+    },
+    {
+      "m": 893,
+      "p": 10589,
+      "J": 1754,
+      "d": 925,
+      "valuation": 1,
+      "A_mod_p": 9571,
+      "tail_mod_p2": 85590887
+    },
+    {
+      "m": 914,
+      "p": 8123,
+      "J": 1117,
+      "d": 1625,
+      "valuation": 1,
+      "A_mod_p": 3949,
+      "tail_mod_p2": 6766459
+    },
+    {
+      "m": 918,
+      "p": 8297,
+      "J": 1156,
+      "d": 1598,
+      "valuation": 1,
+      "A_mod_p": 4828,
+      "tail_mod_p2": 56046235
+    },
+    {
+      "m": 947,
+      "p": 15053,
+      "J": 2816,
+      "d": 25,
+      "valuation": 1,
+      "A_mod_p": 10380,
+      "tail_mod_p2": 135160887
+    },
+    {
+      "m": 949,
+      "p": 12109,
+      "J": 2078,
+      "d": 769,
+      "valuation": 1,
+      "A_mod_p": 4093,
+      "tail_mod_p2": 93687333
+    },
+    {
+      "m": 953,
+      "p": 7789,
+      "J": 994,
+      "d": 1865,
+      "valuation": 1,
+      "A_mod_p": 1858,
+      "tail_mod_p2": 52155144
+    },
+    {
+      "m": 960,
+      "p": 11681,
+      "J": 1960,
+      "d": 920,
+      "valuation": 1,
+      "A_mod_p": 5671,
+      "tail_mod_p2": 99230095
+    },
+    {
+      "m": 966,
+      "p": 8647,
+      "J": 1196,
+      "d": 1702,
+      "valuation": 1,
+      "A_mod_p": 151,
+      "tail_mod_p2": 43503057
+    },
+    {
+      "m": 1017,
+      "p": 10847,
+      "J": 1695,
+      "d": 1356,
+      "valuation": 1,
+      "A_mod_p": 9075,
+      "tail_mod_p2": 7202408
+    }
+  ],
+  "constants": {
+    "log4096": 8.317766166719343,
+    "square_mass_threshold_per_m": 3.8411169166403285,
+    "square_mass_fraction_threshold": 0.48013961458004106
+  },
+  "python": "3.13.5",
+  "seconds": 7.071027994155884,
+  "limits": "Finite exact verification; no infinite-subsequence sparsity claim. Exact budget certificate applies when no prime in the interval divides s=q1+q3 (e.g. q=(2,1), or 0<abs(s)<=8m+1)."
+}

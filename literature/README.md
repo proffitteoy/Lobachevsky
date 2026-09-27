@@ -89,3 +89,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-26 两路线续稿的引文边界
 
 [提交稿阅读版](../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)引用 Calegari–Dimitrov–Tang arXiv:2510.04156v1 §2 的 arithmetic holonomy 条件、Krattenthaler–Zudilin arXiv:1802.08856v2 §3 的 Thomae 群，以及 DLMF 的素数定理、Gamma 渐近和超几何变量变换。报告给出其使用的二次提升的直接积分推导。本轮复核了提交包、有限代码和主证明接法，没有独立审读上述外部论文全文；不把提交者对文献适用性的判断升级为已核实的主猜想定理，也不据此更新仅存已核实来源的清单。
+
+## 2026-09-27 移动素数平方报告的来源边界
+
+[新提交稿](../experiments/results/2026-09-27-prime-square-attack/REPORT_ZH.md)使用固定比例素数区间的标准素数定理，并将 DLMF §27.12 列为出处；另提到 Eskandari 的 Catalan 常数逼近预印本 arXiv:2609.26354v1，作为“变换时同时核算整性成本”的相关例子。报告未把该预印本的结论用于 Lobachevsky 线性无关性。本轮核对了提交材料、有限代码和仓库内引用关系，未独立审读该预印本全文；不把它登记为已核实的主猜想定理。
