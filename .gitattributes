@@ -1,0 +1,3 @@
+# Preserve saved artifact bytes and their SHA-256 records, including CRLF endings.
+/experiments/results/2026-09-26-final-arithmetic-attack/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/experiments/results/2026-09-27-kummer-tail-attack/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

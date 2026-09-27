@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-09-27T09:06:31.752687+00:00",
+  "task": {
+    "file": "task.md",
+    "sha256": "7b05a6003451198fc9bbc76074dcb732a3531267b582dd0acee2d4542ecf95c9",
+    "object": "Fixed Rodrigues complete-sum local valuations and fixed-tail congruences",
+    "deliverables": [
+      "Chinese proof report",
+      "Exact valuation data m=1..128",
+      "Local lemma checks"
+    ]
+  },
+  "mathematical_context": {
+    "assumptions": [
+      "m>=1; n=3m; L=m; q fixed",
+      "Note vault read-only; original proof and previous results preserved"
+    ],
+    "domain": "Z, Q, real cyclotomic integer rings and modular rings",
+    "precision": {
+      "mode": "exact",
+      "working_digits": null,
+      "target_tolerance": "Exact assertions; floating logarithms are display-only diagnostics"
+    }
+  },
+  "implementation_discovery": {
+    "mathematica": {
+      "candidate_implementations": [],
+      "existence_evidence": "No alternate CAS required for the frozen Python-native extension route.",
+      "local_availability": "unknown",
+      "availability_evidence": "Cached 2026-09-22 inventory reported no executable; not live-probed or selected."
+    },
+    "sagemath": {
+      "candidate_implementations": [],
+      "existence_evidence": "No alternate CAS required for the frozen Python-native extension route.",
+      "local_availability": "unknown",
+      "availability_evidence": "Cached 2026-09-22 inventory reported no executable; not live-probed or selected."
+    },
+    "python": {
+      "candidate_implementations": [
+        "math.comb, fractions.Fraction, exact integer modular arithmetic",
+        "SymPy Smith form; frozen whole_sum.py"
+      ],
+      "existence_evidence": "Inspected existing source, copied with matching SHA-256.",
+      "local_availability": "available",
+      "availability_evidence": "Live Python 3.12.0rc3 integer, Fraction and Smith smoke checks and subsequent completed runs."
+    }
+  },
+  "decision": {
+    "selected_backend": "python",
+    "backend_version": "Python 3.12.0rc3; SymPy 1.14.0",
+    "selection_reason": "Frozen implementation extension in Python, as requested; no replacement research framework.",
+    "fallback_reason": "not-required: chosen exact route passed live verification."
+  },
+  "execution": {
+    "status": "complete",
+    "interface": "Local Python via PowerShell",
+    "command_or_input": "In a fresh copy of code and source: py -3.12 -B kummer_tail.py; py -3.12 -B tail_lemmas.py",
+    "code_artifact": "kummer_tail.py",
+    "primary_elapsed_seconds": 126.54025030000048,
+    "calibration": "Three-prime slices with data construction at m=4,64,128 took 0.0024,0.0180,0.0688 seconds.",
+    "repairs": [
+      "Failed shell quoting calibration corrected with stdin.",
+      "Unnecessary large-order expansion in first auxiliary checker interrupted and replaced by short rational formula.",
+      "Final fixed-tail range d<=6 with deterministic trial-division primality checks.",
+      "Link checker updated to ignore mathematical coefficient-extraction notation; no report link change needed."
+    ]
+  },
+  "artifacts": [
+    {
+      "role": "code",
+      "path": "kummer_tail.py",
+      "sha256": "cd73332ea8873ce6a579d75851a16b698c479c2f0b6cfda6ddc3801b9460fba0"
+    },
+    {
+      "role": "code",
+      "path": "tail_lemmas.py",
+      "sha256": "0baadd38acd8e95beb9afbcc358d1d0d54f18d6ad5e7864671636d886d9af687"
+    },
+    {
+      "role": "code",
+      "path": "source/whole_sum.py",
+      "sha256": "4bd7915ef88b51eced7cd0737d9c279be181ffa26b1383d8dab9da13d00eb879"
+    },
+    {
+      "role": "result",
+      "path": "results.json",
+      "sha256": "91c14a9f5a8d005d1c2e85c53dedf77af9cc2b58f35e3101b5f83cbce5435855"
+    },
+    {
+      "role": "result",
+      "path": "orders.jsonl",
+      "sha256": "06bb9fb66f38e6122b3d42ed5ab39e67fbe06e818dee80dfab7843184e26d5cd"
+    },
+    {
+      "role": "result",
+      "path": "lemma_checks.json",
+      "sha256": "0fbed0d1109dd2edb88887263c6739f1d69a92f87ad8dd46a92c778039c1dfb5"
+    },
+    {
+      "role": "report",
+      "path": "REPORT_ZH.md",
+      "sha256": "ebac29e4369be39191133c1fa0f9e01824d25fce2a5750d317465b8bb25e1b18"
+    },
+    {
+      "role": "task",
+      "path": "task.md",
+      "sha256": "7b05a6003451198fc9bbc76074dcb732a3531267b582dd0acee2d4542ecf95c9"
+    }
+  ],
+  "result": {
+    "status": "complete",
+    "summary": "Local all-order proofs are in the report; 293646 exact finite assertions passed. Main conjecture and infinite-subsequence full norm estimate remain unresolved.",
+    "result_artifact": "results.json"
+  },
+  "verification": {
+    "methods": [
+      "Legendre floors versus exact valuations for 21670 (m,p) pairs",
+      "Local layer and minimum-residue criteria",
+      "12 complete-sum comparisons and 60 minors versus Smith comparisons",
+      "2-adic and fixed-tail formulas including derivative lifts",
+      "Fixed-tail prime factors verified by deterministic trial division",
+      "General cyclotomic local congruences at M=4,6,8,10,12,14,18,20 and m=1,2,3",
+      "Report math-format, syntax, source hashes, full order coverage and local links"
+    ],
+    "evidence_level": "bounded-check",
+    "residual_or_error": "Arithmetic assertions exact; floating logarithms not used in proofs.",
+    "limitations": [
+      "Finite execution is not an infinite growth proof.",
+      "Written all-order arguments are not formal machine verification.",
+      "No control uniform in growing tail length; no infinite-subsequence net norm decay.",
+      "Primes dividing A above the cutoff not individually factored; scalar gcd computations include them.",
+      "No user note edits."
+    ]
+  },
+  "repository_integration": {
+    "date": "2026-09-27",
+    "reason": "User requested research results be Git-trackable and pushable.",
+    "source_directory": ".local/2026-09-27-kummer-tail-attack",
+    "destination_directory": "experiments/results/2026-09-27-kummer-tail-attack",
+    "scope": "Report location wording and links updated; original code and computed result bytes preserved; report hash refreshed."
+  }
+}

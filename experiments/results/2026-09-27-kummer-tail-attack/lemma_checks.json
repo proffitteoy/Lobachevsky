@@ -1,0 +1,290 @@
+{
+  "status": "passed",
+  "assertions": {
+    "fixed-tail constant positivity": 14,
+    "constant numerator factorization": 14,
+    "fixed-strip prime factors by deterministic trial division": 30,
+    "all admissible fixed-tail exceptions": 3,
+    "A odd": 128,
+    "coordinate 2-adic theorem": 128,
+    "content 2-adic theorem": 128,
+    "all-order direction ideal formula at 2": 1024,
+    "alternate A binomial formula": 8,
+    "first moment parity": 8,
+    "odd-prime tail offset": 75,
+    "variable-tail constant positivity diagnostic": 75,
+    "admissible local denominators": 75,
+    "tail constant modulo p": 75,
+    "tail derivative lift modulo p squared": 75,
+    "general integral full numerator": 24,
+    "general cyclotomic local layer identity": 1032
+  },
+  "assertion_total": 2916,
+  "fixed_strips": [
+    {
+      "d": 0,
+      "eps": -1,
+      "C": "1",
+      "C_derivative": "0",
+      "numerator_factors": {},
+      "exceptions": []
+    },
+    {
+      "d": 0,
+      "eps": 1,
+      "C": "1",
+      "C_derivative": "0",
+      "numerator_factors": {},
+      "exceptions": []
+    },
+    {
+      "d": 1,
+      "eps": -1,
+      "C": "43/28",
+      "C_derivative": "12/7",
+      "numerator_factors": {
+        "43": 1
+      },
+      "exceptions": [
+        {
+          "m": 3,
+          "p": 43,
+          "vp_tail": 1
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "eps": 1,
+      "C": "37/28",
+      "C_derivative": "12/7",
+      "numerator_factors": {
+        "37": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 2,
+      "eps": -1,
+      "C": "22165/10528",
+      "C_derivative": "5955/2209",
+      "numerator_factors": {
+        "5": 1,
+        "11": 1,
+        "13": 1,
+        "31": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 2,
+      "eps": 1,
+      "C": "631/352",
+      "C_derivative": "1951/847",
+      "numerator_factors": {
+        "631": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 3,
+      "eps": -1,
+      "C": "3828871/1321600",
+      "C_derivative": "1361375777/365505000",
+      "numerator_factors": {
+        "37": 1,
+        "103483": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 3,
+      "eps": 1,
+      "C": "2023009/819840",
+      "C_derivative": "444712337/140653800",
+      "numerator_factors": {
+        "2023009": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 4,
+      "eps": -1,
+      "C": "12143422721/3040335872",
+      "C_derivative": "155239311490493/30224311440288",
+      "numerator_factors": {
+        "12143422721": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 4,
+      "eps": 1,
+      "C": "6019136143/1769678848",
+      "C_derivative": "14916077570501/3413351031776",
+      "numerator_factors": {
+        "61": 1,
+        "4591": 1,
+        "21493": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 5,
+      "eps": -1,
+      "C": "620721488227/112675594240",
+      "C_derivative": "4805833112175052561/678028310862425600",
+      "numerator_factors": {
+        "251": 1,
+        "6229": 1,
+        "397013": 1
+      },
+      "exceptions": [
+        {
+          "m": 17,
+          "p": 251,
+          "vp_tail": 1
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "eps": 1,
+      "C": "31866732395/6793715712",
+      "C_derivative": "59182628434368307/9809376056363520",
+      "numerator_factors": {
+        "5": 1,
+        "181": 1,
+        "1109": 1,
+        "31751": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 6,
+      "eps": -1,
+      "C": "2359048044605013/310419448987648",
+      "C_derivative": "963066338868847517610253/98460300625864095959040",
+      "numerator_factors": {
+        "3": 2,
+        "17": 1,
+        "15418614670621": 1
+      },
+      "exceptions": []
+    },
+    {
+      "d": 6,
+      "eps": 1,
+      "C": "5477087074171999/846502744227840",
+      "C_derivative": "1219303632181873341516443/146436738147448929331200",
+      "numerator_factors": {
+        "11": 1,
+        "13": 1,
+        "37": 1,
+        "839": 1,
+        "3347": 1,
+        "368633": 1
+      },
+      "exceptions": [
+        {
+          "m": 23041,
+          "p": 368633,
+          "vp_tail": 1
+        }
+      ]
+    }
+  ],
+  "exception_lifts": [
+    {
+      "m": 3,
+      "p": 43,
+      "d": 1,
+      "eps": -1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 1591,
+      "vp_tail": 1
+    },
+    {
+      "m": 17,
+      "p": 251,
+      "d": 5,
+      "eps": -1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 20833,
+      "vp_tail": 1
+    },
+    {
+      "m": 48,
+      "p": 683,
+      "d": 21,
+      "eps": -1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 434388,
+      "vp_tail": 1
+    },
+    {
+      "m": 60,
+      "p": 809,
+      "d": 38,
+      "eps": 1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 584098,
+      "vp_tail": 1
+    },
+    {
+      "m": 71,
+      "p": 829,
+      "d": 77,
+      "eps": 1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 617605,
+      "vp_tail": 1
+    },
+    {
+      "m": 80,
+      "p": 953,
+      "d": 82,
+      "eps": 1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 651852,
+      "vp_tail": 1
+    },
+    {
+      "m": 115,
+      "p": 1459,
+      "d": 95,
+      "eps": -1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 426028,
+      "vp_tail": 1
+    },
+    {
+      "m": 115,
+      "p": 1471,
+      "d": 92,
+      "eps": -1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 58840,
+      "vp_tail": 1
+    },
+    {
+      "m": 121,
+      "p": 1087,
+      "d": 212,
+      "eps": -1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 776118,
+      "vp_tail": 1
+    },
+    {
+      "m": 123,
+      "p": 1129,
+      "d": 210,
+      "eps": 1,
+      "C_mod_p": 0,
+      "lift_mod_p2": 1145935,
+      "vp_tail": 1
+    }
+  ],
+  "scope": "Exact finite checks accompany the separate all-order proofs in REPORT_ZH.md."
+}

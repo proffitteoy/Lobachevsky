@@ -1,0 +1,5 @@
+{
+  "exact_assertions": 3361,
+  "status": "passed",
+  "scope": "finite implementation checks; the all-order statements are proved in REPORT_ZH.md"
+}
