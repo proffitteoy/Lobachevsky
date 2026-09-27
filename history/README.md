@@ -1,6 +1,6 @@
 # 历史研究库
 
-这里保存阶段性整理和用户提交正文；**一般 $N$ 的当前证明链以[主猜想单篇论证稿](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)为准；特殊分母有[独立专题](../docs/N12_PROOF_WITH_GAP.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。`docs/` 仍保留问题、约化及当前入口；可复算的解包材料留在 `experiments/results/`，不改清单受控内容。原 ZIP 经逐项覆盖审计后退役，其 SHA-256 记在下方。
+这里保存阶段性整理和用户提交正文；**一般 $N$ 的当前证明链以[proof/MAIN.md](../proof/MAIN.md)为准；特殊分母有[独立专题](../docs/N12_PROOF_WITH_GAP.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。分类导航见 [archive/](../archive/README.md)；`docs/` 保留问题、特例与兼容入口；可复算的解包材料留在 `experiments/results/`，不改清单受控内容。原 ZIP 经逐项覆盖审计后退役，其 SHA-256 记在下方。
 
 ## 阶段索引
 
@@ -92,7 +92,7 @@
 
 ## 2026-09-25 特殊分母技术包的原件与边界
 
-[独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)和`Lobachevsky_20260925_attempt.zip`的原始 SHA-256 已登记，解包字节保留。SHA-256 依次为 c5d3939e48257839e50d488453106e877b9646e1d94ad8265c074c6db0247b0c、96dd3d95aa97ba4fd11cd046deaa42c19e559098a1354193ef5f25b447429249。独立原稿与 ZIP 内 REPORT_ZH.md 相同；包内 13 项清单匹配。该报告自述主要处理一个特殊分母，项目只把可确切泛化的部分接到[一般主证明](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)，其余保留为特例和方法审查。有限验证不证明主猜想。
+[独立原稿](submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)和`Lobachevsky_20260925_attempt.zip`的原始 SHA-256 已登记，解包字节保留。SHA-256 依次为 c5d3939e48257839e50d488453106e877b9646e1d94ad8265c074c6db0247b0c、96dd3d95aa97ba4fd11cd046deaa42c19e559098a1354193ef5f25b447429249。独立原稿与 ZIP 内 REPORT_ZH.md 相同；包内 13 项清单匹配。该报告自述主要处理一个特殊分母，项目当时只把可确切泛化的部分接到[旧主稿](../archive/submissions/2026-09-26-main-proof-018.md)，其余保留为特例和方法审查。有限验证不证明主猜想。
 
 ## 2026-09-25 调节子两轮原件
 

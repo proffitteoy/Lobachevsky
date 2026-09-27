@@ -1,0 +1,17 @@
+# Regulator 路线与特例方法审查
+
+角色：保存有价值的替代路线与失败接法，供重新研究；不参与当前 [MAIN](../../proof/MAIN.md) 的依赖链。
+
+## 已得结构与缺桥
+
+[角色调节子报告](../../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)给出全部嵌入 regulator 的非退化、标准奇循环单位及模 $p$ 幂类满维。这些结论没有给出指定一个实评价的单射性。
+
+要由该路线证明主猜想，仍须独立建立：指定实嵌入中的周期关系，迫使标准根单位首项在无限好素数上发生固定幂下降，随后才能接上模幂检测。[审计](<../../history/submissions/2026-09-25/RESEARCH_NOTE_ZH(1).md>)与[修复报告](../../history/submissions/2026-09-25/REPORT_ZH.md)检验了若干直接接法，未建立这条桥梁。
+
+固定阶修正、模 $p$ 共振与相应全阶发散属于特定方法的结论。它们既不能代替实关系到有限处的桥梁，也不能写成对主猜想的否定。
+
+## 特殊分母技术包
+
+[特殊分母技术报告](../../history/submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)主要研究一个分母的两个周期。分模逼近、二次数域分母公式、Catalan 正滤波下界和 Pochhammer germ 检验可用于检验方法成本；它没有提供一般分母的无限阶收尾。通用形式母函数恒等式也尚未附带所需的全嵌入 holonomy 输入。
+
+该包和 [$N=12$ 专题](../../archive/n12/README.md)保留各自范围。历史正文及式号见[旧主稿 §10](../../archive/submissions/2026-09-26-main-proof-018.md)，有限验证范围见[实验索引](../../experiments/README.md)。

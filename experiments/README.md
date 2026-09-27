@@ -6,7 +6,7 @@
 2026-09-25 [一般分母 Legendre 包](results/2026-09-25-general-legendre/lobachevsky_general_N/README.md)：原 ZIP 的 16 项 SHA-256 清单匹配，独立正文与包内一致。两份验证器在独立副本以 Python 3.12、SymPy 1.14 通过：22 项母函数系数、26 组 Frobenius/有限基、288 条实际分母记录、24 项 Smith 枚举、65 份有理误差证书及 3 项解析映射检查。它们不证明全阶定理或主猜想。
 
 2026-09-25 [一般分母公因子包](results/2026-09-25-general-gcd/lobachevsky_gcd_completion/README.md)：原 ZIP 的 11 项清单匹配，独立正文与包内一致。独立副本验证器通过 93 份全局记录、3985 项大素数模平方检查与 1689 项含归一化素数的全层局部检查。所测整数方向并非假定的真实周期关系；有限记录不建立求和后约消的无限阶指数下界。
-2026-09-25 [特殊分母技术包](results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md)：原 ZIP 的 13 项 SHA-256 清单匹配，独立原稿与包内正文一致；在独立副本运行 verify_math.py 返回 140 个精确分母理想实例及有限核验通过。此包主要检验特殊分母的方法成本，不能当作一般 $N$ 主猜想证明；[数学主入口](../docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md)另列无限阶缺口。
+2026-09-25 [特殊分母技术包](results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md)：原 ZIP 的 13 项 SHA-256 清单匹配，独立原稿与包内正文一致；在独立副本运行 verify_math.py 返回 140 个精确分母理想实例及有限核验通过。此包主要检验特殊分母的方法成本，不能当作一般 $N$ 主猜想证明；[数学主入口](../proof/MAIN.md)另列无限阶缺口。
 
 2026-09-25 [调节子审计包](results/2026-09-25-regulator-audit/)与[修复包](results/2026-09-25-regulator-repair/)分别保留两轮原始材料。审计 ZIP 只有 3 项、没有清单；修复 ZIP 17 项清单已核对，三份验证器在独立副本通过。它们检验的是实关系到局部固定幂下降的候选桥梁，未证明该桥梁。
 

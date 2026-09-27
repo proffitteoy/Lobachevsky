@@ -1,0 +1,62 @@
+# 唯一主线缺口：完整分母理想的净量趋零
+
+更新：2026-09-27。**状态：未证。** 本页是 [MAIN](MAIN.md) 第 5 节命题 B 的唯一维护位置。路线探索记录在 [research/status.md](../research/status.md)，不向本页追加候选方法日志。
+
+## 固定对象
+
+固定偶数 $M\ge4$，令 $h=M/2$、$r=\varphi(M)/2$、$K=\mathbb Q(\zeta_M+\zeta_M^{-1})$，并固定由 $\zeta_M=e^{2\pi i/M}$ 确定的实嵌入。记号 $I_M,u_k,U_q,s_j$ 与 [MAIN](MAIN.md) 一致。
+
+对固定 $0\ne q\in\mathbb Z^r$ 记 $Q=\|q\|_1$，采用同一个完整和
+
+$$
+A_m=\sum_{j=0}^{3m}\binom{3m}{j}\binom{4m+j}{3m},\qquad
+b_m(q)=\frac1{A_m}\sum_{j=0}^{3m}
+\binom{3m}{j}\binom{4m+j}{3m}s_{m+j}(q).
+$$
+
+$\Delta_{M,m}$ 固定为[引理 3 的显式有理证书](lemmas/03-rodrigues-family.md#rational-certificate)，而非仅用一个未定常数的 $O$ 记号代替。$\mathfrak d(b)$ 是[引理 5](lemmas/05-denominator-ideal.md)定义的完整代数数的真实分母理想。
+
+## 待证命题 B
+
+对每个上述 $M$ 及每个固定非零整数向量 $q$，若
+
+$$
+\xi_q=\sum_{a\in I_M}q_a\frac{2\Lambda(\pi a/M)}{\sin(2\pi/M)}=0,
+$$
+
+则存在严格递增的正整数序列 $m_j\to\infty$，使
+
+$$
+\mathcal N_{m_j}(q)=
+N\mathfrak d(b_{m_j}(q))\,Q^r\Delta_{M,m_j}
+\bigl(M/2+\Delta_{M,m_j}\bigr)^{r-1}\longrightarrow0.
+\tag{B}
+$$
+
+量词顺序是先固定 $M$，再固定 $q$，在关系假设下寻找子列。子列允许依赖 $M,q$；不要求不同方向或分母共用子列。对一个方向，误差、非零性和全部有限处的估计必须作用于同一子列、同一个 $b_m(q)$。$q$ 不得随 $m$ 改变。现有非零首项已保证关系假设下充分大 $m$ 的 $b_m(q)\ne0$。
+
+## 可以核对的等价预算
+
+令 $H_{\mathrm{fin},m}(q)=\log N\mathfrak d(b_m(q))$。由于 $M,q$ 固定且 $\Delta_{M,m}\to0$，沿同一子列有
+
+$$
+\log\mathcal N_m(q)=H_{\mathrm{fin},m}(q)+\log\Delta_{M,m}
++r\log Q+(r-1)\log(M/2+\Delta_{M,m}).
+$$
+
+因此 (B) 等价于 $H_{\mathrm{fin},m_j}(q)+\log\Delta_{M,m_j}\to-\infty$。例如，由现有误差上界，下列条件足以推出 (B)：
+
+$$
+H_{\mathrm{fin},m_j}(q)-m_j\log4096
+-\frac{r+1}{h}\log m_j+\log\log m_j\longrightarrow-\infty.
+$$
+
+最后一式只是便于比较的充分条件；不能将误差的上界擅自写成精确渐近等价。真正验收对象始终是 (B)。
+
+## 完成标准与当前边界
+
+必须给出不预设主猜想的无限阶证明，覆盖每个固定偶分母与每个可能的关系方向，并控制完整求和后的分母理想。若使用每阶 Smith 公式，须进一步证明其不变量随阶数的估计足以给出 (B)。常数可以依赖固定的 $M,q$。
+
+现有材料提供每阶精确计算、完整余项的非零首项和衰减证书，但未提供上述无限阶分母估计。有限表格、有限高度排除、辅助系统正规性或单个素数处的赋值，都没有完成该命题。一般猜想的证明状态因而保持为未证。
+
+命题 B 是当前选定构造的条件性收尾任务；把它集中在这里，不表示其他研究路线已经被否定。来源为 [Rodrigues 报告式 (19)—(22)](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)。

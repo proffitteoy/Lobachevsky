@@ -1,6 +1,8 @@
 # 一般 $N$ 的圆分路线：阶段状态与证据
 
-更新：2026-09-26。连续的数学论证请先读[主猜想 B 单篇证明稿](MAIN_CONJECTURE_PROOF_WITH_GAP.md)。本页保存各阶段状态与证据边界。**Milnor 猜想 B 的一般 $N$ 情形尚未证明。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原 ZIP 的历史 SHA-256 已登记；可运行的解包代码、数据及清单见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
+> 阅读角色（2026-09-27）：本页保留截至 #018 的阶段日志及当时的路线判断。当前状态见 [research/status.md](../research/status.md)，唯一主线及缺口见 [MAIN](../proof/MAIN.md) 与 [BLOCKER](../proof/BLOCKER.md)。下文带旧章节和式号的引用均指历史快照。
+
+更新：2026-09-26。连续的数学论证请先读[主猜想 B 连续证明](../proof/MAIN.md)。本页保存各阶段状态与证据边界。**Milnor 猜想 B 的一般 $N$ 情形尚未证明。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原 ZIP 的历史 SHA-256 已登记；可运行的解包代码、数据及清单见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
 
 ## 目标与已给出的结构
 
@@ -148,7 +150,7 @@ $$
 
 [第一轮原稿](../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)以全部偶分母为对象，奇分母由已有的有理可逆变换接入。正 Legendre 核保留每阶正规、整数权重和充分大好素数阶的局部非退化；其误差证书为 $O_M(\sqrt d\,\rho^{-d})$。报告给出至多 $2h$ 维的显式微分闭包、目标关系与平方根分支消失的等价接口、全部实嵌入的延拓覆盖，以及任意次数数域的分母理想 Smith 公式。当前标准 holonomy 分母证书满足 $\tau_{\mathrm{std}}\ge7/4>C_r$，因此这一明确证书不能直接闭合；它不是对所有更优分母或其他构造的禁阻。
 
-[第二轮原稿](../history/submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)以固定一般偶分母和固定非零整数方向分析同一 Legendre 族。令 $m(q)$ 是首个非零 Fourier 代数项，逐项标量公因子的对数斜率在提交稿中精确为 $2h(1-1/m)+m/(h-m)$；即使允许当前双重和每项的代数公因子，余下分母成本仍是正线性的。这个结论不下界真实最小分母。求和后额外约消已写成全部有限处的 Smith 局部公式，但其足以击败误差的无限阶增长仍未证明。两轮实际接入的条件性证明和符号见[单篇主证明 §§3、6–9](MAIN_CONJECTURE_PROOF_WITH_GAP.md)。有限验证范围见[实验索引](../experiments/README.md)。
+[第二轮原稿](../history/submissions/2026-09-25/GENERAL_N_GCD_REPORT_ZH.md)以固定一般偶分母和固定非零整数方向分析同一 Legendre 族。令 $m(q)$ 是首个非零 Fourier 代数项，逐项标量公因子的对数斜率在提交稿中精确为 $2h(1-1/m)+m/(h-m)$；即使允许当前双重和每项的代数公因子，余下分母成本仍是正线性的。这个结论不下界真实最小分母。求和后额外约消已写成全部有限处的 Smith 局部公式，但其足以击败误差的无限阶增长仍未证明。两轮实际接入的条件性证明和符号见[#018 旧主稿 §§3、6–9](../archive/submissions/2026-09-26-main-proof-018.md)。有限验证范围见[实验索引](../experiments/README.md)。
 ## 本地核验范围与 N=12 的关系
 
 第一轮原 ZIP 清单的 33 个文件全部通过 SHA-256；独立 Markdown 与包内正文一致。原稿经 markdown-math-format 检查通过：23 组行间公式、207 组行内公式。验证器在独立暂存副本以 Python 3.12、SymPy 1.14.0、mpmath 1.3.0 运行通过，覆盖 $N=5,8,12,15,16$ 各四个有限图样，共 20 份有限证书，以及报告列出的有限形式模块、截断秩和 LLL 选择复核。90 位数值只作诊断。续稿原 ZIP 的 63 项大小与 SHA-256 全部匹配；独立正文与包内正文相同，原稿经 markdown-math-format 检查通过（27 组行间公式）。35 份有限模型在独立副本运行验证器，返回 ALL 35 PASS。后两轮原 ZIP 清单分别 39 项、73 项匹配，独立正文与包内正文一致。斜率包在独立副本通过 19 个模型、15 份 Bernstein 证书、10 份二幂证书及 12 组局部基和 75 组子式诊断；正滤波包通过 57 个模型与 7 组偶部分对照。角色调节子包原 ZIP 的 11 项 SHA-256 匹配，独立报告与包内正文逐字节一致；独立副本验证了 15 组有限域检测、42 行分裂素数、132 个单位残数、264 次逆特征恒等式、35 个奇表示对照和 5 组余切代数秩。85 位实渐近数据只是数值诊断。有限验证不等于全阶定理的独立逐式审稿，外部论文也未逐一审读。
@@ -157,14 +159,14 @@ $$
 
 ## 后续成果的验收顺序
 
-以 Chebyshev 与 Legendre 两族显式代数向量和每阶正规性为一般 $N$ 的解析入口，证明同一无限子列中整数目标矩阵的误差、本原外幂高度与子式 gcd 的净量趋零；或对 Legendre 族证明求和后实际公因子的净增长达到主证明式 (19)。还可研究更精细的整性、共同因子或完整积分振荡消去。旧固定余量逐点取模证书对 $N\ge7$ 已有禁阻，不再列作可直接闭合的候选。并行的角色调节子路线需对固定整数关系的标准单位代表建立实数处与有限处的新增约束，不能从模幂满维直接推断实 regulator 单射。有限模型、连续谱、模素数检测和高度排除均不能代替无限量词。
+以 Chebyshev 与 Legendre 两族显式代数向量和每阶正规性为一般 $N$ 的解析入口，证明同一无限子列中整数目标矩阵的误差、本原外幂高度与子式 gcd 的净量趋零；或对 Legendre 族证明求和后实际公因子的净增长达到#018 旧主稿式 (19)。还可研究更精细的整性、共同因子或完整积分振荡消去。旧固定余量逐点取模证书对 $N\ge7$ 已有禁阻，不再列作可直接闭合的候选。并行的角色调节子路线需对固定整数关系的标准单位代表建立实数处与有限处的新增约束，不能从模幂满维直接推断实 regulator 单射。有限模型、连续谱、模素数检测和高度排除均不能代替无限量词。
 
 ## 2026-09-26：完整和新核与旧核的特例成本
 
 [M=8 局部报告](../experiments/results/2026-09-26-m8-local/REPORT_ZH.md)精确拆开旧 Legendre 权重的分子坐标、LCM 与归一化层。任何可能的关系方向在其记号中必须取 $m(q)=1$；旧族指定范数收尾若成功，必须有方向无关的 $c_n/\mathscr L_n^2\to\infty$。报告没有证明关系推出此增长，也未证明它不可能。该结论只约束旧族，不归入 $N=12$ 专题。
 
-[完整和 Rodrigues 报告](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)对一般偶分母给出有符号核、每阶正规及同核次数 $d$ 下的 $8^{-d}$ 解析误差；奇分母沿已有有理约化接入。其全处范数法仍须在假定实关系后证明完整分母理想检验量 $\mathcal N_m(q)\to0$。两轮证明依赖和缺口已写在[单篇主证明](MAIN_CONJECTURE_PROOF_WITH_GAP.md)；有限复算只认证脚本和指定输入。
+[完整和 Rodrigues 报告](../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)对一般偶分母给出有符号核、每阶正规及同核次数 $d$ 下的 $8^{-d}$ 解析误差；奇分母沿已有有理约化接入。其全处范数法仍须在假定实关系后证明完整分母理想检验量 $\mathcal N_m(q)\to0$。两轮证明依赖和缺口已写在[#018 旧主稿](../archive/submissions/2026-09-26-main-proof-018.md)；有限复算只认证脚本和指定输入。
 
 ## 2026-09-26 Rodrigues 两路线续稿
 
-[续稿阅读版](../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)在一般偶分母上区分有理 Mellin 矩 $V$、完整积分 $J$ 与残差所需的 $T=-\partial_sJ$。对自然全参数族，它证明前缀最小共同分母斜率仍为 $4h$、$8h$；单项斜率较小不能直接成为 CDT 的加权矩阵类型。完整残差的母函数在 $\mathbb C\setminus(-\infty,-256/27]$ 全纯，而归一化系数母函数具有 35 次、亏格 6 的代数覆盖，故旧 Legendre 二次拉回的解析预算不可复用。合法的 $120$ 阶 Thomae 提升、四种有理倍率及其导数仍缺把完整和变成净算术收益的整性定理。数学衔接和最终缺口以[单篇主证明 §9—11](MAIN_CONJECTURE_PROOF_WITH_GAP.md)为准；有限代码复算见[实验索引](../experiments/README.md)。
+[续稿阅读版](../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)在一般偶分母上区分有理 Mellin 矩 $V$、完整积分 $J$ 与残差所需的 $T=-\partial_sJ$。对自然全参数族，它证明前缀最小共同分母斜率仍为 $4h$、$8h$；单项斜率较小不能直接成为 CDT 的加权矩阵类型。完整残差的母函数在 $\mathbb C\setminus(-\infty,-256/27]$ 全纯，而归一化系数母函数具有 35 次、亏格 6 的代数覆盖，故旧 Legendre 二次拉回的解析预算不可复用。合法的 $120$ 阶 Thomae 提升、四种有理倍率及其导数仍缺把完整和变成净算术收益的整性定理。数学衔接和最终缺口以[#018 旧主稿 §9—11](../archive/submissions/2026-09-26-main-proof-018.md)为准；有限代码复算见[实验索引](../experiments/README.md)。
