@@ -1,0 +1,221 @@
+{
+  "baseline_commit": "8f9f8b8845f56a56a9a90637a4733d02c60d0490",
+  "counts": {
+    "parameter_cases": 640,
+    "prime_cases": 24348,
+    "tail_square_assertions": 24348,
+    "full_residue_cases": 160,
+    "full_residue_denominator_checks": 2368
+  },
+  "euler_terms": 2176,
+  "rows": [
+    {
+      "T": 66,
+      "logA": 22.39754357730813,
+      "log_denominator_norm": 276.1539339368101,
+      "log_error_certificate": -37.19695940301608,
+      "log_criterion": 242.54049347224645,
+      "criterion_gt_one": true,
+      "family": "Rodrigues_3m_m",
+      "comparison_m": 4,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 5.599385894327033,
+      "height_per_m": 69.03848348420253,
+      "error_decay_per_m": 9.29923985075402,
+      "log_criterion_per_m": 60.63512336806161
+    },
+    {
+      "T": 66,
+      "logA": 86.80672117946418,
+      "log_denominator_norm": 287.6393018898648,
+      "log_error_certificate": -8.81554911836065,
+      "log_criterion": 282.4073088111254,
+      "criterion_gt_one": true,
+      "family": "cutoff_matched_corrected",
+      "comparison_m": 4,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 21.701680294866044,
+      "height_per_m": 71.9098254724662,
+      "error_decay_per_m": 2.2038872795901625,
+      "log_criterion_per_m": 70.60182720278135,
+      "removed_interval_lower": 34,
+      "removed_interval_upper": 66,
+      "removed_prime_count": 7,
+      "all_interval_primes_absent_from_denominator": true,
+      "log_delta_over_A": -60.807162782000304
+    },
+    {
+      "T": 130,
+      "logA": 46.32899703677885,
+      "log_denominator_norm": 571.4872350832303,
+      "log_error_certificate": -70.92990967145306,
+      "log_criterion": 504.14084435024415,
+      "criterion_gt_one": true,
+      "family": "Rodrigues_3m_m",
+      "comparison_m": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 5.791124629597356,
+      "height_per_m": 71.43590438540379,
+      "error_decay_per_m": 8.866238708931633,
+      "log_criterion_per_m": 63.01760554378052
+    },
+    {
+      "T": 130,
+      "logA": 174.91447348850843,
+      "log_denominator_norm": 581.2895764535207,
+      "log_error_certificate": -10.208737876095256,
+      "log_criterion": 574.6643667275785,
+      "criterion_gt_one": true,
+      "family": "cutoff_matched_corrected",
+      "comparison_m": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 21.864309186063554,
+      "height_per_m": 72.66119705669009,
+      "error_decay_per_m": 1.276092234511907,
+      "log_criterion_per_m": 71.8330458409473,
+      "removed_interval_lower": 66,
+      "removed_interval_upper": 130,
+      "removed_prime_count": 13,
+      "all_interval_primes_absent_from_denominator": true,
+      "log_delta_over_A": -117.47212122071926
+    },
+    {
+      "T": 258,
+      "logA": 94.53199470416922,
+      "log_denominator_norm": 1192.7368567505057,
+      "log_error_certificate": -137.93594205316185,
+      "log_criterion": 1058.3844336358015,
+      "criterion_gt_one": true,
+      "family": "Rodrigues_3m_m",
+      "comparison_m": 16,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 5.908249669010576,
+      "height_per_m": 74.5460535469066,
+      "error_decay_per_m": 8.620996378322616,
+      "log_criterion_per_m": 66.1490271022376
+    },
+    {
+      "T": 258,
+      "logA": 351.7530538974195,
+      "log_denominator_norm": 1190.5707946589957,
+      "log_error_certificate": -11.69190405833433,
+      "log_criterion": 1182.4624116294217,
+      "criterion_gt_one": true,
+      "family": "cutoff_matched_corrected",
+      "comparison_m": 16,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 21.984565868588717,
+      "height_per_m": 74.41067466618723,
+      "error_decay_per_m": 0.7307440036458956,
+      "log_criterion_per_m": 73.90390072683886,
+      "removed_interval_lower": 130,
+      "removed_interval_upper": 258,
+      "removed_prime_count": 24,
+      "all_interval_primes_absent_from_denominator": true,
+      "log_delta_over_A": -228.7611848240848
+    },
+    {
+      "T": 514,
+      "logA": 191.2813147367629,
+      "log_denominator_norm": 2413.7520818679554,
+      "log_error_certificate": -271.4847385574394,
+      "log_criterion": 2145.8508622489753,
+      "criterion_gt_one": true,
+      "family": "Rodrigues_3m_m",
+      "comparison_m": 32,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 5.977541085523841,
+      "height_per_m": 75.42975255837361,
+      "error_decay_per_m": 8.483898079919982,
+      "log_criterion_per_m": 67.05783944528048
+    },
+    {
+      "T": 514,
+      "logA": 706.0872920508823,
+      "log_denominator_norm": 2410.130058312227,
+      "log_error_certificate": -13.314085482539667,
+      "log_criterion": 2400.3994921809135,
+      "criterion_gt_one": true,
+      "family": "cutoff_matched_corrected",
+      "comparison_m": 32,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 22.065227876590072,
+      "height_per_m": 75.3165643222571,
+      "error_decay_per_m": 0.4160651713293646,
+      "log_criterion_per_m": 75.01248413065355,
+      "removed_interval_lower": 258,
+      "removed_interval_upper": 514,
+      "removed_prime_count": 42,
+      "all_interval_primes_absent_from_denominator": true,
+      "log_delta_over_A": -457.15954639633935
+    },
+    {
+      "T": 1026,
+      "logA": 385.1249022951731,
+      "log_denominator_norm": 4817.218177416256,
+      "log_error_certificate": -538.118310466878,
+      "log_criterion": 4282.683385887831,
+      "criterion_gt_one": true,
+      "family": "Rodrigues_3m_m",
+      "comparison_m": 64,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 6.01757659836208,
+      "height_per_m": 75.269034022129,
+      "error_decay_per_m": 8.40809860104497,
+      "log_criterion_per_m": 66.91692790449736
+    },
+    {
+      "T": 1026,
+      "logA": 1415.4306120259043,
+      "log_denominator_norm": 4863.2887548630515,
+      "log_error_certificate": -15.193368495689356,
+      "log_criterion": 4851.678905368848,
+      "criterion_gt_one": true,
+      "family": "cutoff_matched_corrected",
+      "comparison_m": 64,
+      "q": [
+        1,
+        -2
+      ],
+      "logA_per_m": 22.116103312904755,
+      "height_per_m": 75.98888679473518,
+      "error_decay_per_m": 0.23739638274514618,
+      "log_criterion_per_m": 75.80748289638825,
+      "removed_interval_lower": 514,
+      "removed_interval_upper": 1026,
+      "removed_prime_count": 75,
+      "all_interval_primes_absent_from_denominator": true,
+      "log_delta_over_A": -918.9687272661903
+    }
+  ],
+  "elapsed_seconds": 2.0988314151763916,
+  "test_direction_note": "q=(1,-2) is a fixed mixed-sign diagnostic, not an asserted relation.",
+  "scope": "Local cancellation proved in accompanying note; finite tests do not establish conjecture or infinite-order net decay."
+}

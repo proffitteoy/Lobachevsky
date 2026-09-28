@@ -1,3 +1,7 @@
+2026-09-28 [幂次与 Banach 投影续稿](results/2026-09-28-powers-projection/RESULTS_ZH.md)：8 个 ZIP 条目 CRC、字节及 7 项 SHA-256 清单已核对，独立报告与包内正文相同。Python 3.12 隔离副本重跑 `verify.py`、`extra_checks.py`、`nonzero_check.py`，三个 JSON 与冻结结果语义一致。有限范围包括原权重 464 组参数、局部投影 464 组参数、45 组泛函范数比较、15 组全截断投影和 45 组非零性检查；细节以原报告 §7 为准。脚本会改写同目录 JSON，复算先复制解包目录。全截断分母上界与非零性并未给出净范数趋零；[合并路线](../research/routes/cutoff-projection.md)说明两轮关系。
+
+2026-09-27 [截断匹配平方权重](results/2026-09-27-cutoff-matched/README_ZH.md)：3 个 ZIP 条目的 CRC、字节及独立报告一致。Python 3.12 隔离副本重跑 `verify_cutoff.py`；除耗时外，结果与冻结 JSON 语义一致。范围为 640 组参数、24,348 个移动素数、2,368 个完整剩余类分母检查，以及 10 项真实理想范数与有理误差比较。新族在指定移动区间的整性是提交稿全阶推导；有限计算不能证明完整净预算或主猜想。复算先复制目录，脚本另写 `recomputed_results.json`。
+
 2026-09-27 [移动素数平方约消报告](results/2026-09-27-prime-square-attack/REPORT_ZH.md)：10 个 ZIP 条目及计算记录中的 9 项大小、SHA-256 与 CRC 已核对，独立正文和包内正文逐字节一致。Python 3.12、SymPy 1.14 的隔离副本重跑三个脚本：$M=8$ 的 470388 对 $(m,p)$、一般偶分母 126 组配置、增长尾长 256 组检查均通过；剔除运行时间和 Python 版本字段后，三个 JSON 与保存结果语义一致。原报告使用 Python 3.13.5，本机没有该版本。复算须先复制整个解包目录，脚本会覆盖旁边的 JSON。有限样本没有证明平方约消在每条无限子列上稀疏；数学结论与精确未证目标见 [Rodrigues 局部算术](../research/routes/rodrigues-arithmetic.md)。
 
 2026-09-27 [Kummer 与完整尾和](results/2026-09-27-kummer-tail-attack/REPORT_ZH.md)：报告、代码、逐阶完整数据及计算记录已纳入 Git。给出 $M=8$ 全阶 2 进分母公式、大素数模平方尾和判据和固定尾长的有限例外定理；两组程序共通过 293646 项有限精确断言，主范围为 $1\le m\le128$。新增局部引理尚不能控制无限子列的完整范数预算。复现先复制目录，依次运行 `py -3.12 -B kummer_tail.py`、`py -3.12 -B tail_lemmas.py`；主程序以排他方式创建 `orders.jsonl`，应在仅含代码和 `source/` 的新副本中运行。研究入口见 [Rodrigues 局部算术](../research/routes/rodrigues-arithmetic.md)。

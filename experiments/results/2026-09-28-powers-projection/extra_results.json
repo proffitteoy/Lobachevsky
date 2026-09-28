@@ -1,0 +1,624 @@
+{
+  "power_rows": [
+    {
+      "M": 14,
+      "d": 16,
+      "kappa": 2,
+      "T": 227,
+      "last_weight_fraction": 0.9993337589951687,
+      "logA_per_d": 19.298204781767883,
+      "operator_error_lower": 6.749945581349212e-05,
+      "operator_error_upper": 6.749945581349212e-05
+    },
+    {
+      "M": 14,
+      "d": 16,
+      "kappa": 3,
+      "T": 227,
+      "last_weight_fraction": 0.9999956977617775,
+      "logA_per_d": 28.9472449606321,
+      "operator_error_lower": 6.75918052202707e-05,
+      "operator_error_upper": 6.75918052202707e-05
+    },
+    {
+      "M": 14,
+      "d": 16,
+      "kappa": 4,
+      "T": 227,
+      "last_weight_fraction": 0.9999999722313652,
+      "logA_per_d": 38.596326257391055,
+      "operator_error_lower": 6.759240168896947e-05,
+      "operator_error_upper": 6.759240168896947e-05
+    },
+    {
+      "M": 14,
+      "d": 32,
+      "kappa": 2,
+      "T": 451,
+      "last_weight_fraction": 0.9983851601703612,
+      "logA_per_d": 19.33238445939675,
+      "operator_error_lower": 1.7110925931559687e-05,
+      "operator_error_upper": 1.7110925931559687e-05
+    },
+    {
+      "M": 14,
+      "d": 32,
+      "kappa": 3,
+      "T": 451,
+      "last_weight_fraction": 0.9999885114942493,
+      "logA_per_d": 28.99850129131195,
+      "operator_error_lower": 1.7166813601853245e-05,
+      "operator_error_upper": 1.7166813601853245e-05
+    },
+    {
+      "M": 14,
+      "d": 32,
+      "kappa": 4,
+      "T": 451,
+      "last_weight_fraction": 0.9999999183469493,
+      "logA_per_d": 38.6646679122771,
+      "operator_error_lower": 1.7167211463461627e-05,
+      "operator_error_upper": 1.7167211463461627e-05
+    },
+    {
+      "M": 14,
+      "d": 64,
+      "kappa": 2,
+      "T": 899,
+      "last_weight_fraction": 0.9964518869250827,
+      "logA_per_d": 19.359668174090043,
+      "operator_error_lower": 4.294771972513966e-06,
+      "operator_error_upper": 4.294771972513966e-06
+    },
+    {
+      "M": 14,
+      "d": 64,
+      "kappa": 3,
+      "T": 899,
+      "last_weight_fraction": 0.9999735030498715,
+      "logA_per_d": 29.039419368376716,
+      "operator_error_lower": 4.325429411668559e-06,
+      "operator_error_upper": 4.325429411668559e-06
+    },
+    {
+      "M": 14,
+      "d": 64,
+      "kappa": 4,
+      "T": 899,
+      "last_weight_fraction": 0.9999998025107614,
+      "logA_per_d": 38.71922527556095,
+      "operator_error_lower": 4.325658725610324e-06,
+      "operator_error_upper": 4.325658725610324e-06
+    },
+    {
+      "M": 18,
+      "d": 16,
+      "kappa": 2,
+      "T": 291,
+      "last_weight_fraction": 0.9999609586979349,
+      "logA_per_d": 24.82839072539114,
+      "operator_error_lower": 5.2928850009782035e-05,
+      "operator_error_upper": 5.2928850009782035e-05
+    },
+    {
+      "M": 18,
+      "d": 16,
+      "kappa": 3,
+      "T": 291,
+      "last_weight_fraction": 0.9999999390118491,
+      "logA_per_d": 37.24258243170495,
+      "operator_error_lower": 5.293311016046609e-05,
+      "operator_error_upper": 5.293311016046609e-05
+    },
+    {
+      "M": 18,
+      "d": 16,
+      "kappa": 4,
+      "T": 291,
+      "last_weight_fraction": 0.9999999999047304,
+      "logA_per_d": 49.656776570530205,
+      "operator_error_lower": 5.293311681550653e-05,
+      "operator_error_upper": 5.293311681550653e-05
+    },
+    {
+      "M": 18,
+      "d": 32,
+      "kappa": 2,
+      "T": 579,
+      "last_weight_fraction": 0.9999021440066668,
+      "logA_per_d": 24.86985209105349,
+      "operator_error_lower": 1.3395736699811331e-05,
+      "operator_error_upper": 1.3395736699811331e-05
+    },
+    {
+      "M": 18,
+      "d": 32,
+      "kappa": 3,
+      "T": 579,
+      "last_weight_fraction": 0.9999998288618311,
+      "logA_per_d": 37.30477355470417,
+      "operator_error_lower": 1.3398395859965385e-05,
+      "operator_error_upper": 1.3398395859965385e-05
+    },
+    {
+      "M": 18,
+      "d": 32,
+      "kappa": 4,
+      "T": 579,
+      "last_weight_fraction": 0.999999999700719,
+      "logA_per_d": 49.739698065817485,
+      "operator_error_lower": 1.3398400510681213e-05,
+      "operator_error_upper": 1.3398400510681213e-05
+    },
+    {
+      "M": 18,
+      "d": 64,
+      "kappa": 2,
+      "T": 1155,
+      "last_weight_fraction": 0.9997813053393244,
+      "logA_per_d": 24.900914829835973,
+      "operator_error_lower": 3.3687430301006835e-06,
+      "operator_error_upper": 3.3687430301006835e-06
+    },
+    {
+      "M": 18,
+      "d": 64,
+      "kappa": 3,
+      "T": 1155,
+      "last_weight_fraction": 0.9999995956579155,
+      "logA_per_d": 37.35136712485514,
+      "operator_error_lower": 3.370225861258639e-06,
+      "operator_error_upper": 3.370225861258639e-06
+    },
+    {
+      "M": 18,
+      "d": 64,
+      "kappa": 4,
+      "T": 1155,
+      "last_weight_fraction": 0.9999999992525099,
+      "logA_per_d": 49.80182282472806,
+      "operator_error_lower": 3.3702286031086185e-06,
+      "operator_error_upper": 3.3702286031086185e-06
+    },
+    {
+      "M": 22,
+      "d": 16,
+      "kappa": 2,
+      "T": 357,
+      "last_weight_fraction": 0.9999979823470222,
+      "logA_per_d": 30.531658462559818,
+      "operator_error_lower": 4.301329332161515e-05,
+      "operator_error_upper": 4.301329332161515e-05
+    },
+    {
+      "M": 22,
+      "d": 16,
+      "kappa": 3,
+      "T": 357,
+      "last_weight_fraction": 0.999999999283509,
+      "logA_per_d": 45.79748750472935,
+      "operator_error_lower": 4.301347242530866e-05,
+      "operator_error_upper": 4.301347242530866e-05
+    },
+    {
+      "M": 22,
+      "d": 16,
+      "kappa": 4,
+      "T": 357,
+      "last_weight_fraction": 0.9999999999997455,
+      "logA_per_d": 61.06331667291278,
+      "operator_error_lower": 4.30134724889104e-05,
+      "operator_error_upper": 4.30134724889104e-05
+    },
+    {
+      "M": 22,
+      "d": 32,
+      "kappa": 2,
+      "T": 709,
+      "last_weight_fraction": 0.999994434580161,
+      "logA_per_d": 30.494729769183266,
+      "operator_error_lower": 1.0924475365878626e-05,
+      "operator_error_upper": 1.0924475365878626e-05
+    },
+    {
+      "M": 22,
+      "d": 32,
+      "kappa": 3,
+      "T": 709,
+      "last_weight_fraction": 0.9999999976790044,
+      "logA_per_d": 45.742094392967644,
+      "operator_error_lower": 1.0924598843879867e-05,
+      "operator_error_upper": 1.0924598843879867e-05
+    },
+    {
+      "M": 22,
+      "d": 32,
+      "kappa": 4,
+      "T": 709,
+      "last_weight_fraction": 0.9999999999990321,
+      "logA_per_d": 60.98945919052685,
+      "operator_error_lower": 1.0924598895375076e-05,
+      "operator_error_upper": 1.0924598895375076e-05
+    },
+    {
+      "M": 22,
+      "d": 64,
+      "kappa": 2,
+      "T": 1413,
+      "last_weight_fraction": 0.9999869580530456,
+      "logA_per_d": 30.48610715603267,
+      "operator_error_lower": 2.752621152277797e-06,
+      "operator_error_upper": 2.752621152277797e-06
+    },
+    {
+      "M": 22,
+      "d": 64,
+      "kappa": 3,
+      "T": 1413,
+      "last_weight_fraction": 0.9999999941125308,
+      "logA_per_d": 45.729160428468376,
+      "operator_error_lower": 2.7526934855157146e-06,
+      "operator_error_upper": 2.7526934855157146e-06
+    },
+    {
+      "M": 22,
+      "d": 64,
+      "kappa": 4,
+      "T": 1413,
+      "last_weight_fraction": 0.9999999999973422,
+      "logA_per_d": 60.97221390450188,
+      "operator_error_lower": 2.7526935181689707e-06,
+      "operator_error_upper": 2.7526935181689707e-06
+    },
+    {
+      "M": 30,
+      "d": 16,
+      "kappa": 2,
+      "T": 484,
+      "last_weight_fraction": 0.9999999926287672,
+      "logA_per_d": 41.518673756393945,
+      "operator_error_lower": 3.193489133294379e-05,
+      "operator_error_upper": 3.193489133294379e-05
+    },
+    {
+      "M": 30,
+      "d": 16,
+      "kappa": 3,
+      "T": 484,
+      "last_weight_fraction": 0.9999999999998418,
+      "logA_per_d": 62.278010633899875,
+      "operator_error_lower": 3.1934891819006396e-05,
+      "operator_error_upper": 3.1934891819006396e-05
+    },
+    {
+      "M": 30,
+      "d": 16,
+      "kappa": 4,
+      "T": 484,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 83.03734751186649,
+      "operator_error_lower": 3.1934891819016824e-05,
+      "operator_error_upper": 3.1934891819016824e-05
+    },
+    {
+      "M": 30,
+      "d": 32,
+      "kappa": 2,
+      "T": 964,
+      "last_weight_fraction": 0.9999999789517849,
+      "logA_per_d": 41.53274972238097,
+      "operator_error_lower": 8.061282956664533e-06,
+      "operator_error_upper": 8.061282956664533e-06
+    },
+    {
+      "M": 30,
+      "d": 32,
+      "kappa": 3,
+      "T": 964,
+      "last_weight_fraction": 0.9999999999994602,
+      "logA_per_d": 62.299124582584824,
+      "operator_error_lower": 8.061283301409609e-06,
+      "operator_error_upper": 8.061283301409609e-06
+    },
+    {
+      "M": 30,
+      "d": 32,
+      "kappa": 4,
+      "T": 964,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 83.06549944344641,
+      "operator_error_lower": 8.06128330141845e-06,
+      "operator_error_upper": 8.06128330141845e-06
+    },
+    {
+      "M": 30,
+      "d": 64,
+      "kappa": 2,
+      "T": 1924,
+      "last_weight_fraction": 0.9999999498578689,
+      "logA_per_d": 41.55012554592973,
+      "operator_error_lower": 2.024940044951073e-06,
+      "operator_error_upper": 2.024940044951073e-06
+    },
+    {
+      "M": 30,
+      "d": 64,
+      "kappa": 3,
+      "T": 1924,
+      "last_weight_fraction": 0.9999999999985965,
+      "logA_per_d": 62.325188317719416,
+      "operator_error_lower": 2.0249402496164008e-06,
+      "operator_error_upper": 2.0249402496164008e-06
+    },
+    {
+      "M": 30,
+      "d": 64,
+      "kappa": 4,
+      "T": 1924,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 83.10025109029252,
+      "operator_error_lower": 2.0249402496221297e-06,
+      "operator_error_upper": 2.0249402496221297e-06
+    },
+    {
+      "M": 42,
+      "d": 16,
+      "kappa": 2,
+      "T": 678,
+      "last_weight_fraction": 0.999999999998693,
+      "logA_per_d": 58.3051930991073,
+      "operator_error_lower": 2.2797209614196747e-05,
+      "operator_error_upper": 2.2797209614196747e-05
+    },
+    {
+      "M": 42,
+      "d": 16,
+      "kappa": 3,
+      "T": 678,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 87.45778964866082,
+      "operator_error_lower": 2.279720961425827e-05,
+      "operator_error_upper": 2.279720961425827e-05
+    },
+    {
+      "M": 42,
+      "d": 16,
+      "kappa": 4,
+      "T": 678,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 116.61038619821444,
+      "operator_error_lower": 2.279720961425827e-05,
+      "operator_error_upper": 2.279720961425827e-05
+    },
+    {
+      "M": 42,
+      "d": 32,
+      "kappa": 2,
+      "T": 1350,
+      "last_weight_fraction": 0.9999999999956126,
+      "logA_per_d": 58.244091486058316,
+      "operator_error_lower": 5.7563551309118735e-06,
+      "operator_error_upper": 5.7563551309118735e-06
+    },
+    {
+      "M": 42,
+      "d": 32,
+      "kappa": 3,
+      "T": 1350,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 87.36613722908727,
+      "operator_error_lower": 5.756355130963188e-06,
+      "operator_error_upper": 5.756355130963188e-06
+    },
+    {
+      "M": 42,
+      "d": 32,
+      "kappa": 4,
+      "T": 1350,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 116.48818297211636,
+      "operator_error_lower": 5.756355130963188e-06,
+      "operator_error_upper": 5.756355130963188e-06
+    },
+    {
+      "M": 42,
+      "d": 64,
+      "kappa": 2,
+      "T": 2694,
+      "last_weight_fraction": 0.9999999999886834,
+      "logA_per_d": 58.22364218931553,
+      "operator_error_lower": 1.4461712380810923e-06,
+      "operator_error_upper": 1.4461712380810923e-06
+    },
+    {
+      "M": 42,
+      "d": 64,
+      "kappa": 3,
+      "T": 2694,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 87.33546328397301,
+      "operator_error_lower": 1.446171238114082e-06,
+      "operator_error_upper": 1.446171238114082e-06
+    },
+    {
+      "M": 42,
+      "d": 64,
+      "kappa": 4,
+      "T": 2694,
+      "last_weight_fraction": 1.0,
+      "logA_per_d": 116.4472843786307,
+      "operator_error_lower": 1.446171238114082e-06,
+      "operator_error_upper": 1.446171238114082e-06
+    }
+  ],
+  "certified_strict_error_increases": 30,
+  "full_projection_rows": [
+    {
+      "M": 14,
+      "m": 64,
+      "kappa": 2,
+      "T": 1795,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 4.670470055240699,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 14,
+      "m": 64,
+      "kappa": 3,
+      "T": 1795,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 3.8943465431325563,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 14,
+      "m": 64,
+      "kappa": 4,
+      "T": 1795,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 3.131327935949031,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 18,
+      "m": 64,
+      "kappa": 2,
+      "T": 2307,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 4.2309840158755065,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 18,
+      "m": 64,
+      "kappa": 3,
+      "T": 2307,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 3.236624064690133,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 18,
+      "m": 64,
+      "kappa": 4,
+      "T": 2307,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 2.2353889926638146,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 22,
+      "m": 64,
+      "kappa": 2,
+      "T": 2821,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 3.768341462813126,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 22,
+      "m": 64,
+      "kappa": 3,
+      "T": 2821,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 2.54840928490124,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 22,
+      "m": 64,
+      "kappa": 4,
+      "T": 2821,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 1.3177039691897647,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 30,
+      "m": 64,
+      "kappa": 2,
+      "T": 3844,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 2.880865335602138,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 30,
+      "m": 64,
+      "kappa": 3,
+      "T": 3844,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 1.2230429851983047,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 30,
+      "m": 64,
+      "kappa": 4,
+      "T": 3844,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 0.14248599879465473,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 42,
+      "m": 64,
+      "kappa": 2,
+      "T": 5382,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 1.515500925943087,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 42,
+      "m": 64,
+      "kappa": 3,
+      "T": 5382,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 0.13173064606414187,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    },
+    {
+      "M": 42,
+      "m": 64,
+      "kappa": 4,
+      "T": 5382,
+      "logA_per_m": 6.01757659836208,
+      "certified_error_decay_per_m": 0.09837365013677868,
+      "all_residue_denominators_divide_A": true,
+      "nonnegative_weights": false,
+      "note": "The A^r denominator-norm bound is an upper bound; no actual ideal norm or nonzero conclusion is inferred."
+    }
+  ],
+  "euler_terms": 192,
+  "evidence": "Power-family errors enclose the exact operator norm over all h-antiperiodic real sequences of unit sup norm. This is a larger space than the cyclotomic sine subspace. Full-projection errors are upper bounds, not exact errors or lower bounds."
+}

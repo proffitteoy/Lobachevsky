@@ -1,0 +1,456 @@
+{
+  "cases": 45,
+  "rows": [
+    {
+      "M": 14,
+      "m": 8,
+      "kappa": 2,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 14,
+      "m": 8,
+      "kappa": 3,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 14,
+      "m": 8,
+      "kappa": 4,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 14,
+      "m": 16,
+      "kappa": 2,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 14,
+      "m": 16,
+      "kappa": 3,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 14,
+      "m": 16,
+      "kappa": 4,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 14,
+      "m": 64,
+      "kappa": 2,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 14,
+      "m": 64,
+      "kappa": 3,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 14,
+      "m": 64,
+      "kappa": 4,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 8,
+      "kappa": 2,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 8,
+      "kappa": 3,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 8,
+      "kappa": 4,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 16,
+      "kappa": 2,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 16,
+      "kappa": 3,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 16,
+      "kappa": 4,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 64,
+      "kappa": 2,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 64,
+      "kappa": 3,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 18,
+      "m": 64,
+      "kappa": 4,
+      "rank": 3,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 8,
+      "kappa": 2,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 8,
+      "kappa": 3,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 8,
+      "kappa": 4,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 16,
+      "kappa": 2,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 16,
+      "kappa": 3,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 16,
+      "kappa": 4,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 64,
+      "kappa": 2,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 64,
+      "kappa": 3,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 22,
+      "m": 64,
+      "kappa": 4,
+      "rank": 5,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 8,
+      "kappa": 2,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 8,
+      "kappa": 3,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 8,
+      "kappa": 4,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 16,
+      "kappa": 2,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 16,
+      "kappa": 3,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 16,
+      "kappa": 4,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 64,
+      "kappa": 2,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 64,
+      "kappa": 3,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 30,
+      "m": 64,
+      "kappa": 4,
+      "rank": 4,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 8,
+      "kappa": 2,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 8,
+      "kappa": 3,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 8,
+      "kappa": 4,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 16,
+      "kappa": 2,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 16,
+      "kappa": 3,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 16,
+      "kappa": 4,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 64,
+      "kappa": 2,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 64,
+      "kappa": 3,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    },
+    {
+      "M": 42,
+      "m": 64,
+      "kappa": 4,
+      "rank": 6,
+      "chosen_shift": 0,
+      "nonzero_determinant": true,
+      "numerator_coordinate_integrality": true,
+      "denominator_bound_unchanged": true
+    }
+  ],
+  "scope": "Existence of a shift among 0,...,r follows in all orders from the monic determinant polynomial, not from the finite checks. This supplies nonzero approximants, not period independence."
+}
