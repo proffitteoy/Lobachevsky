@@ -43,4 +43,6 @@ $$
 
 ## 4. 证据与复算范围
 
+2026-09-28 的[笔记工具适用性核查](supnorm-vault-tools.md)给出实际正弦子空间上的精确对偶范数公式；在 $M=8$，误差系数 $c$ 的受限范数为 $|c_1+c_3|+|c_2|$。并据此列出联合算术投影的完整误差目标，保留归一化及非零性修复成本。本次是推导与检索，未运行新的优化实验，未取得无限阶预算。
+
 第一轮 [验证器及冻结结果](../../experiments/results/2026-09-27-cutoff-matched/verify_cutoff.py)覆盖 640 组参数、24,348 个移动素数、2,368 个完整剩余类分母检查，以及 10 项同截断比较。第二轮的 [主验证器](../../experiments/results/2026-09-28-powers-projection/verify.py)、[额外检查](../../experiments/results/2026-09-28-powers-projection/extra_checks.py)和[非零性检查](../../experiments/results/2026-09-28-powers-projection/nonzero_check.py)分别覆盖幂次与局部投影、全截断投影、数域矩阵。四个脚本均在 Python 3.12 的隔离副本复算；第一轮剔除耗时字段后、第二轮三个 JSON 直接比较，均与冻结结果一致。脚本通过只核查这些有限范围；全阶命题依赖提交稿的数学推导，尚非独立审定的主猜想证明。
