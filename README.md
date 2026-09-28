@@ -2,7 +2,7 @@
 
 **一般分母的主猜想 B 尚未证明。** 唯一主证明阅读入口是 **[proof/MAIN.md](proof/MAIN.md)**：有理约化 → Rodrigues 完整代数和 → 非零整数范数判据 → 最后一个待证算术命题。完整量词和证明停点只维护在 **[proof/BLOCKER.md](proof/BLOCKER.md)**；五份[引理](proof/lemmas/01-rational-reduction.md)提供计算细节与来源。
 
-原始命题与归一化见[用户原稿](猜想命题.md)和[问题说明](docs/problem.md)。[研究状态与路线索引](research/status.md)组织候选方法、成本审计及失败接法；这些内容不再写入 MAIN。[阶段日志](docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)保留各轮结果和证据边界。
+原始命题与归一化见[用户原稿](猜想命题.md)和[问题说明](docs/problem.md)。[主猜想方法总览](research/methods-overview.md)比较实际尝试的构造、所得结果和各自的下一步验收式；[研究状态与路线索引](research/status.md)提供简短状态。候选方法、成本审计及失败接法不写入 MAIN。[阶段日志](docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)保留各轮结果和证据边界。
 
 [归档导航](archive/README.md)按 [$N=12$](archive/n12/README.md)、[提交和阶段稿](archive/submissions/README.md)、[实验](archive/experiments/README.md)分类。原件仍存于既有路径，清单受控材料保持不变；[#018 旧主稿](archive/submissions/2026-09-26-main-proof-018.md)只作历史溯源。旧 `docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md` 和 `docs/research-status.md` 保留兼容入口。
 

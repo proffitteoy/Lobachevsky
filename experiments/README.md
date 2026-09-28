@@ -1,3 +1,5 @@
+2026-09-28 [群谱与整基联合投影](results/2026-09-28-joint-projection/lobachevsky_README_20260928.md)：6 个 ZIP 条目 CRC 与解包字节、独立报告与包内报告逐字节一致。原报告另有[数学排版阅读版](../history/submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md)。Python 3.12、SymPy 1.14、mpmath 1.3 的隔离副本运行两脚本：48 个奇字符谱 JSON 与冻结结果一致；144 组投影主 JSON 的共同字段全部一致，冻结文件多 144 个当前脚本不输出的诊断字段。100 位小数仅作数值诊断；144 组净范数证书全大于 1。脚本会覆盖同目录结果，复算先复制整个解包目录。数学关系与未证极限见[候选路线](../research/routes/cutoff-projection.md)。
+
 2026-09-28 [幂次与 Banach 投影续稿](results/2026-09-28-powers-projection/RESULTS_ZH.md)：8 个 ZIP 条目 CRC、字节及 7 项 SHA-256 清单已核对，独立报告与包内正文相同。Python 3.12 隔离副本重跑 `verify.py`、`extra_checks.py`、`nonzero_check.py`，三个 JSON 与冻结结果语义一致。有限范围包括原权重 464 组参数、局部投影 464 组参数、45 组泛函范数比较、15 组全截断投影和 45 组非零性检查；细节以原报告 §7 为准。脚本会改写同目录 JSON，复算先复制解包目录。全截断分母上界与非零性并未给出净范数趋零；[合并路线](../research/routes/cutoff-projection.md)说明两轮关系。
 
 2026-09-27 [截断匹配平方权重](results/2026-09-27-cutoff-matched/README_ZH.md)：3 个 ZIP 条目的 CRC、字节及独立报告一致。Python 3.12 隔离副本重跑 `verify_cutoff.py`；除耗时外，结果与冻结 JSON 语义一致。范围为 640 组参数、24,348 个移动素数、2,368 个完整剩余类分母检查，以及 10 项真实理想范数与有理误差比较。新族在指定移动区间的整性是提交稿全阶推导；有限计算不能证明完整净预算或主猜想。复算先复制目录，脚本另写 `recomputed_results.json`。

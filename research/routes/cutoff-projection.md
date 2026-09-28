@@ -1,6 +1,6 @@
-# 截断匹配与算术投影：两轮候选权重
+# 截断匹配与算术投影：候选构造的三轮推进
 
-更新：2026-09-28。此页把 [2026-09-27 截断匹配报告](../../experiments/results/2026-09-27-cutoff-matched/README_ZH.md)与 [2026-09-28 幂次及投影续稿](../../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md)接成一条可读的研究路线。**Milnor 猜想 B 未证明。** 当前主证明仍使用 [MAIN](../../proof/MAIN.md) 中固定的 $n=3m,L=m$ Rodrigues 权重；其唯一待证命题仍是 [BLOCKER](../../proof/BLOCKER.md)。下述新权重及投影均不能直接代入旧误差证书。
+更新：2026-09-28。此页把 [截断匹配](../../experiments/results/2026-09-27-cutoff-matched/README_ZH.md)、[幂次及逐块投影](../../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md)与[整基联合投影阅读版](../../history/submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md)接成一条可读的研究路线。**Milnor 猜想 B 未证明。** 当前主证明仍使用 [MAIN](../../proof/MAIN.md) 中固定的 $n=3m,L=m$ Rodrigues 权重；其唯一待证命题仍是 [BLOCKER](../../proof/BLOCKER.md)。候选构造的误差、分母和非零性必须各自重新核算。
 
 ## 1. 第一次改造：预置移动素数的平方整除
 
@@ -41,8 +41,34 @@ $$
 
 由当前**上界**在指定关系假设下得到的净范数预算只有 $O_{M,q,\kappa}(m^{\kappa h}(A'_m)^{r-1})$，并不趋零。这不是实际净量的下界，也没有否定投影路线；它准确标出尚需的收益：更强的误差、比 $(A'_m)^r$ 明显更小的真实分母理想，或可合法使用的额外小嵌入。Banach 空间中可逆的 Dirichlet 平滑算子只保证**整条乘法轨道**的统一下界，不排除指定坐标 $k=1$ 为零，不能据此推出有理线性无关。
 
-## 4. 证据与复算范围
+## 4. 第三次改造：整基联合投影与群谱非零性
+
+最新提交以旧 Rodrigues 有限和为**输入**，但改造其输出，得到另一族 $\widetilde b_m(q)$。先在实圆分域整基 $(u_1,\ldots,u_r)$ 中展开 $D_m b_m^{\rm old}(e_1)$，再用整数向量 $z_m$ 联合逼近其有理坐标 $x_m$；随后用共轭公式为所有方向生成代数整数分子 $\beta_m(q)$，置 $\widetilde b_m(q)=\beta_m(q)/D_m$。$D_m$ 可独立于旧归一化整数 $A_m$ 选择。原有限和内的截断分母因此不会直接进入新族的分母证书，但舍入产生新的解析误差。
+
+报告在全部共轭上保留抵消的二次目标为
+
+$$
+\rho_m^2=\min_{z\in\mathbb Z^r}(z-x_m)^TG(z-x_m),
+\qquad
+G_{jk}=\frac{c_M(j-k)-c_M(j+k)}4.
+$$
+
+$G$ 是完全有理且正定的 Gram 矩阵。条件期望舍入给出 $\rho_m^2\le\operatorname{tr}(G)/4$，因此固定 $M$ 时 $\rho_m=O_M(1)$；有限参数还使用了精确最近格点搜索。新族的全嵌入误差证书为 $\varepsilon_m=\Delta_{M,m}+\rho_m/(D_m\sin(2\pi/M))$。这是对旧有限和的**联合整基投影**，与第 2—3 节的尾权重逐块舍入不同。
+
+群谱推导给出周期矩阵 $H=(F(ab))_{a,b\in I_M}$ 的下界 $\sigma_{\min}(H)\ge\pi^2/(30M)$。若有限代数逼近族在所有共轭对应的周期值上一致收敛，其周期矩阵最终可逆，故新族充分大阶数对所有非零有理方向同时非零，无需再添加上一轮的有限秩扰动。**这个结论只对代数逼近使用数域自同构；它不排除目标实周期矩阵第一行的有理关系。**
+
+取 $D_m=2^{\max(1,\lfloor6m/r\rfloor)}$，已有误差证书给出 $D_m^r\Delta_{M,m}\to0$。但投影误差仍为 $O_M(1/D_m)$。记 $g_m(q)=N(D_m\mathcal O_K+\beta_m(q)\mathcal O_K)$，则真实分母理想范数为 $D_m^r/g_m(q)$。在固定假定关系 $q$ 下，**新族的一个充分收尾目标**是沿同一无限子列证明
+
+$$
+\frac{D_m^{r-1}\rho_m}{g_m(q)}\longrightarrow0.
+$$
+
+报告未证明这个极限：目前只有 $\rho_m=O_M(1)$，也没有 $g_m(q)$ 的所需无限阶增长。这是**新族**的缺口，不能写成旧 [BLOCKER](../../proof/BLOCKER.md) 已被改写或解决。144 组有限测试中，20 组的二次目标优于逐坐标舍入，但全部净范数证书仍大于 1。低阶有 11 组矩阵未满秩，与最终非零性定理的“充分大”量词相容。
+
+## 5. 证据与复算范围
 
 2026-09-28 的[笔记工具适用性核查](supnorm-vault-tools.md)给出实际正弦子空间上的精确对偶范数公式；在 $M=8$，误差系数 $c$ 的受限范数为 $|c_1+c_3|+|c_2|$。并据此列出联合算术投影的完整误差目标，保留归一化及非零性修复成本。本次是推导与检索，未运行新的优化实验，未取得无限阶预算。
 
 第一轮 [验证器及冻结结果](../../experiments/results/2026-09-27-cutoff-matched/verify_cutoff.py)覆盖 640 组参数、24,348 个移动素数、2,368 个完整剩余类分母检查，以及 10 项同截断比较。第二轮的 [主验证器](../../experiments/results/2026-09-28-powers-projection/verify.py)、[额外检查](../../experiments/results/2026-09-28-powers-projection/extra_checks.py)和[非零性检查](../../experiments/results/2026-09-28-powers-projection/nonzero_check.py)分别覆盖幂次与局部投影、全截断投影、数域矩阵。四个脚本均在 Python 3.12 的隔离副本复算；第一轮剔除耗时字段后、第二轮三个 JSON 直接比较，均与冻结结果一致。脚本通过只核查这些有限范围；全阶命题依赖提交稿的数学推导，尚非独立审定的主猜想证明。
+
+第三轮的[原报告、两个脚本和冻结结果](../../experiments/results/2026-09-28-joint-projection/lobachevsky_README_20260928.md)经 ZIP 条目 CRC 与逐字节核对。Python 3.12、SymPy 1.14、mpmath 1.3 的隔离副本重跑了 144 组投影测试和 48 个奇字符谱核对。谱 JSON 与冻结结果一致；主 JSON 的共同字段全部一致，冻结文件另有当前脚本未输出的 144 个 `log10_reduced_score_diagnostic` 显示字段。100 位谱残差仅作有限归一化检查，不能审定群谱推导或无限阶极限。

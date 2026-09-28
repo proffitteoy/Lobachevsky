@@ -30,6 +30,7 @@
 | 2026-09-27 移动素数平方约消 | [原报告及复算材料](../experiments/results/2026-09-27-prime-square-attack/REPORT_ZH.md) | 一般偶分母完整理想局部下界与平方约消必要权重；$M=8$ 的 48.0139614580% 门槛仍非最终证明。 |
 | 2026-09-27 截断匹配平方权重 | [原报告及复算材料](../experiments/results/2026-09-27-cutoff-matched/README_ZH.md) | 新族在指定移动素数区间处处整；误差证书变慢，同截断有限净判据未过关。 |
 | 2026-09-28 幂次与 Banach 投影 | [原报告及复算材料](../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md) | 升幂集中、局部及全截断投影、有限秩非零性；完整净范数衰减未证。 |
+| 2026-09-28 群谱与整基联合投影 | [原报告及复算材料](../experiments/results/2026-09-28-joint-projection/lobachevsky_derivation_20260928.md)、[排版阅读版](submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md) | 新族充分大阶非零性、独立二次幂分母及有理 Gram；投影距离与真实约消的联合无限极限未证。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -109,7 +110,7 @@
 
 ## 压缩容器退役记录（截至 2026-09-28）
 
-ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 22 包逐项核对 CRC 与解包字节；此前 20 包的核验范围及核心攻坚首包的 [README_V1.md](../experiments/results/2026-09-25-core-attack/README_V1.md) 保持原记录。本轮第一包无独立清单，第二包的 `SHA256.json` 核对 7 项；两包独立报告均与包内正文逐字节一致，四个验证器在隔离副本复算。以下哈希记录原 ZIP 来源，不表示继续保存容器。
+ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 23 包逐项核对 CRC 与解包字节；此前 22 包的核验范围及核心攻坚首包的 [README_V1.md](../experiments/results/2026-09-25-core-attack/README_V1.md) 保持原记录。本轮新包无独立哈希清单，6 个条目与解包材料逐字节一致，独立报告与包内原稿相同；两个验证器在隔离副本复算。以下哈希记录原 ZIP 来源，不表示继续保存容器。
 
 | 原 ZIP 文件名 | SHA-256 | 条目数 | 解包材料 |
 |---|---|---:|---|
@@ -129,6 +130,7 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 22 包逐
 | `Lobachevsky_regulator_repair_2026-09-25.zip` | `b6b1c2b2882cf0da376e05f2cc58ea2f486323bb1e8f329f04940432d1884105` | 17 | [目录](../experiments/results/2026-09-25-regulator-repair/README.md) |
 | `Lobachevsky_whole_sum_Rodrigues_20260926.zip` | `bed3ab999b740852cb6932774688d83d55717db848f8ca87a51dd4f7746bbcc8` | 12 | [目录](../experiments/results/2026-09-26-rodrigues/README.md) |
 | `lobachevsky_prime_square_attack_20260927.zip` | `210e65e6332571af7f3bbc3152518cd0b0544289c711ec54141f410f244c3d25` | 10 | [目录](../experiments/results/2026-09-27-prime-square-attack/README.md) |
+| `lobachevsky_joint_projection_20260928.zip` | `6e4eeff2d6588937e91fac0ee355882fd8c0fb7cefc2bbeeb1425c9e668b516d` | 6 | [目录](../experiments/results/2026-09-28-joint-projection/lobachevsky_README_20260928.md) |
 | `Lobachevsky_two_routes_20260926.zip` | `7d4e429f9ba1163b743b9092c2992a525c54856c9a14c331e6b93106ef8e7d19` | 17 | [目录](../experiments/results/2026-09-26-two-routes/README.md) |
 | `N12_completion_attempt_2026-09-24.zip` | `7e5fba12600ef2228f2bd168e311691d14043b21a025624c1bf4938acc7b4bc2` | 14 | [目录](../experiments/results/2026-09-24-n12-completion-attempt/README.md) |
 | `N12_inverse_free_recurrence_2026-09-24.zip` | `fae7704a6ffb2d30111e314b66814a8ee53847ba5965bfae4db26defc4981310` | 19 | [目录](../experiments/results/2026-09-24-n12-inverse-free-recurrence/README.md) |
@@ -147,3 +149,7 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 22 包逐
 ## 2026-09-27/28 两轮候选权重提交
 
 [截断匹配原报告](../experiments/results/2026-09-27-cutoff-matched/README_ZH.md) SHA-256 为 `e4f65f2fe50cb662f18898620b2a9540d67730fedba48130d530a898e20ac69e`；[幂次及投影原报告](../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md) SHA-256 为 `effff87226a370d9e7084d0db011cb72af77e047bb345c10f39b87edbd0713bc`。两份根目录独立报告与各自包内原件相同。首轮只证明新族在指定移动区间的整性；续轮给出投影的分母与非零性证书，均未打通主猜想的净范数收尾。数学关系及有限验证边界集中在[候选路线](../research/routes/cutoff-projection.md)。
+
+## 2026-09-28 群谱与整基联合投影提交
+
+[原报告](../experiments/results/2026-09-28-joint-projection/lobachevsky_derivation_20260928.md)与根目录独立提交的 SHA-256 同为 `3fcd649ca0f35b972ab84d2293efeca7efeeb381a1d9f9d3f425e8b5a37f2fbb`。[阅读版](submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md)仅将 17 行同行 `$$` 拆为独立分隔符，数学与文字内容逐行核对未变。原 ZIP 的 6 个条目 CRC、字节已核对；谱验证器 48 项与冻结 JSON 一致，主验证器 144 组的共同字段一致，冻结文件另保留当前脚本未输出的 144 个显示字段。该有限复算不审定群谱与投影的全阶推导；新族的联合无限阶极限及原 BLOCKER 均未证明。
