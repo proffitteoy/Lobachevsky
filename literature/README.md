@@ -97,3 +97,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-28 群谱与联合投影报告的来源边界
 
 [新原稿](../experiments/results/2026-09-28-joint-projection/lobachevsky_derivation_20260928.md)引用 DLMF §§27.4、27.10 的 Euler 乘积和周期函数背景，并列 Yamagata–Yamagishi 2016 的实圆分域整数环论文；还借用了用户三份笔记中的有效子空间、字符正交和 Abel 分部求和思想。本轮核对了原稿、脚本及有限计算，未独立逐页审读论文，也未以笔记或数值谱残差代替报告中群谱与整基论证的审定。这些出处只记为提交稿来源，不升级为已核实的主猜想证明。
+
+## 2026-09-28 五路线报告的来源边界
+
+[五路线原报告 §13](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)列 Sun 的 Catalan 预印本 arXiv:2609.04176v1、Wachs 的勘误说明 arXiv:2609.22339v1，以及 Lai–Li、David–Hirata-Kohno–Kawashima、Calegari–Dimitrov–Tang、Calegari–Garoufalidis–Zagier 的指定版本和定理。报告明确不采用有争议的 Catalan 无理性结论，也不把变模数维数下界、holonomy 条件或模幂单射直接套成固定分母点值无关性。本轮只核对提交稿、清单与本地有限复算，未独立重新审读六篇外部论文；故这些报告引文不追加到仅含已核实来源的 `manifest.json` 和 `references.bib`。

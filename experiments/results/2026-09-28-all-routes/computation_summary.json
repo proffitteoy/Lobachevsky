@@ -1,0 +1,69 @@
+{
+  "date": "2026-09-28",
+  "repository": "proffitteoy/Lobachevsky",
+  "revision": "e696d46d57f115ff1943dc9d47fc43c606733f5d",
+  "main_conjecture_proved": false,
+  "original_rodrigues_blocker_proved": false,
+  "remote_repository_modified": false,
+  "exact_norm_certificates": 903,
+  "certificates_below_one": 0,
+  "construction_metrics": [
+    {
+      "construction": "有理函数／beta 滤波",
+      "filename": "beta_results.json",
+      "count": 294,
+      "passed": 0,
+      "minimum_log_net": 10.057409634808385
+    },
+    {
+      "construction": "有权尾项 Hankel",
+      "filename": "hankel_results.json",
+      "count": 69,
+      "passed": 0,
+      "minimum_log_net": 37.6429258083123
+    },
+    {
+      "construction": "有权有限差分",
+      "filename": "difference_results.json",
+      "count": 180,
+      "passed": 0,
+      "minimum_log_net": 86.9717156377567
+    },
+    {
+      "construction": "同时边界 Padé",
+      "filename": "pade_results.json",
+      "count": 36,
+      "passed": 0,
+      "minimum_log_net": 48.570406177039736
+    },
+    {
+      "construction": "秩一原子 Hankel 与差分",
+      "filename": "atomic_hankel_results.json",
+      "count": 264,
+      "passed": 0,
+      "minimum_log_net": 28.514229425376623
+    },
+    {
+      "construction": "同次数整数核",
+      "filename": "integer_kernel_results.json",
+      "count": 60,
+      "passed": 0,
+      "minimum_log_net": 163.29980400318047
+    }
+  ],
+  "prime_layer_cases": 522,
+  "number_field_congruences": 49344,
+  "rational_coordinate_congruences": 153408,
+  "pade_normality_systems": 12,
+  "pade_numeric_diagnostics": 64,
+  "true_hankel_numeric_diagnostics": 45,
+  "atomic_numeric_diagnostics": 48,
+  "equal_degree_kernel_pairs": 30,
+  "improved_full_net_bounds": 13,
+  "versions": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "interpretation": "All-order auxiliary proofs are in REPORT_ZH.md. Finite upper bounds >=1 do not prove impossibility, nor identify actual relation directions."
+}

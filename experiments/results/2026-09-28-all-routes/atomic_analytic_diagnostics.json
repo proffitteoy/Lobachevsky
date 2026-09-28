@@ -1,0 +1,630 @@
+{
+  "scope": "100-decimal diagnostics, not a proof; the true moment determinant and algebraic fake-tail determinant are kept distinct.",
+  "total": 48,
+  "rows": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.00000029128063944986730399901603302",
+      "algebraic_atom_det_over_bound": "0.000284913249625550502855207602919"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 3,
+      "true_measure_det_over_bound": "0.00000000991704059062711815209005833045",
+      "algebraic_atom_det_over_bound": "0.0000276260404610403642299215764396"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.00000134027932616102112299086494693",
+      "algebraic_atom_det_over_bound": "0.000287293278663040529784332091245"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 3,
+      "true_measure_det_over_bound": "0.0000000508052338676499466209445275075",
+      "algebraic_atom_det_over_bound": "0.000030428921698053030681859417547"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.0000000484026239934395582986335374762",
+      "algebraic_atom_det_over_bound": "0.0000271859601001531865565881414708"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 3,
+      "true_measure_det_over_bound": "0.0000000484026239934395582986335374762",
+      "algebraic_atom_det_over_bound": "0.0000271859601001531865565881414708"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.00000021656476759684189244726912538",
+      "algebraic_atom_det_over_bound": "0.0000268509262921162423732939115837"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 3,
+      "true_measure_det_over_bound": "0.00000021656476759684189244726912538",
+      "algebraic_atom_det_over_bound": "0.0000268509262921162423732939115837"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.000000102196216026807652776919508199",
+      "algebraic_atom_det_over_bound": "0.000129083684943142246985976448208"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 3,
+      "true_measure_det_over_bound": "0.000000102196216026807652776919508199",
+      "algebraic_atom_det_over_bound": "0.000129083684943142246985976448208"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.000000478977512417493642358635611837",
+      "algebraic_atom_det_over_bound": "0.000132010173888430537859801842812"
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 3,
+      "true_measure_det_over_bound": "0.000000478977512417493642358635611837",
+      "algebraic_atom_det_over_bound": "0.000132010173888430537859801842812"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.000000122873019970383569701433368602",
+      "algebraic_atom_det_over_bound": "0.000153493787205620695270737392764"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 5,
+      "true_measure_det_over_bound": "7.43146693252644516007114094967e-10",
+      "algebraic_atom_det_over_bound": "0.00000484639859843897836133980033351"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.000000568086438741136584560252836398",
+      "algebraic_atom_det_over_bound": "0.000155324962542563110991944416278"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 5,
+      "true_measure_det_over_bound": "0.00000000387645787186802195304708231524",
+      "algebraic_atom_det_over_bound": "0.00000541441968757819846680023941792"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.0000000261210294501201855194972801765",
+      "algebraic_atom_det_over_bound": "0.0000208060607301203298260169768393"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 5,
+      "true_measure_det_over_bound": "0.0000000261210294501201855194972801765",
+      "algebraic_atom_det_over_bound": "0.0000208060607301203298260169768393"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.000000119365091203594392723083270133",
+      "algebraic_atom_det_over_bound": "0.0000208729177371916876372652098524"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 5,
+      "true_measure_det_over_bound": "0.000000119365091203594392723083270133",
+      "algebraic_atom_det_over_bound": "0.0000208729177371916876372652098524"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.0000000356870538816979215892229611719",
+      "algebraic_atom_det_over_bound": "0.0000583640321719095069900216197093"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 5,
+      "true_measure_det_over_bound": "0.0000000356870538816979215892229611719",
+      "algebraic_atom_det_over_bound": "0.0000583640321719095069900216197093"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.000000166616357102907910533566689223",
+      "algebraic_atom_det_over_bound": "0.0000594967733778789670921071179956"
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 5,
+      "true_measure_det_over_bound": "0.000000166616357102907910533566689223",
+      "algebraic_atom_det_over_bound": "0.0000594967733778789670921071179956"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.0000000189836683347522898782997343413",
+      "algebraic_atom_det_over_bound": "0.0000360403449725082353173416759399"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 7,
+      "true_measure_det_over_bound": "1.33387132269256004698284678679e-11",
+      "algebraic_atom_det_over_bound": "0.00000034697319733962556827200284251"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 11,
+      "true_measure_det_over_bound": "3.8472790788077959995402120918e-12",
+      "algebraic_atom_det_over_bound": "0.000000145937984191159896081084753531"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 13,
+      "true_measure_det_over_bound": "2.92814450206722458123090145467e-12",
+      "algebraic_atom_det_over_bound": "0.000000120238725206491174517929052706"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.0000000880442798179092640857250640549",
+      "algebraic_atom_det_over_bound": "0.0000365553182025387111511292977578"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 7,
+      "true_measure_det_over_bound": "7.017475379564227612051848394e-11",
+      "algebraic_atom_det_over_bound": "0.000000390243145988818922586245324106"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 11,
+      "true_measure_det_over_bound": "2.02807649091126579217571834577e-11",
+      "algebraic_atom_det_over_bound": "0.000000164393887739763407541104796335"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 13,
+      "true_measure_det_over_bound": "1.54401489470406254180316988028e-11",
+      "algebraic_atom_det_over_bound": "0.00000013547599151764905369122994399"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.00000000361731207429611012602837922589",
+      "algebraic_atom_det_over_bound": "0.0000060579604670125175817474126175"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 7,
+      "true_measure_det_over_bound": "6.54819874776632508847295192777e-12",
+      "algebraic_atom_det_over_bound": "0.000000192692803022665031287646310945"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 11,
+      "true_measure_det_over_bound": "2.09961442770000655559722970921e-12",
+      "algebraic_atom_det_over_bound": "0.0000000817683194299944622301703853109"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 13,
+      "true_measure_det_over_bound": "0.00000000118048620241537983927770423051",
+      "algebraic_atom_det_over_bound": "0.00000106870150006988440814026629564"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.0000000164232585063858996673392803241",
+      "algebraic_atom_det_over_bound": "0.00000604932074632133642394076736275"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 7,
+      "true_measure_det_over_bound": "3.44696180183800515430767495872e-11",
+      "algebraic_atom_det_over_bound": "0.000000216819870952422047600291646013"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 11,
+      "true_measure_det_over_bound": "1.10690837171490545706344550187e-11",
+      "algebraic_atom_det_over_bound": "0.000000092115968958836875639574807583"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 13,
+      "true_measure_det_over_bound": "0.00000000545495417839848305510977294261",
+      "algebraic_atom_det_over_bound": "0.00000108103394274180217576809665487"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.00000000171471803391117382219482901221",
+      "algebraic_atom_det_over_bound": "0.000011710362478168583139477924719"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 7,
+      "true_measure_det_over_bound": "5.73518500173083064269539258176e-11",
+      "algebraic_atom_det_over_bound": "0.00000012393752681976025259812069604"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 11,
+      "true_measure_det_over_bound": "7.51679532325380057497765518522e-11",
+      "algebraic_atom_det_over_bound": "0.0000000426105830731983575971222434728"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "balanced_degree_6B",
+      "embedding": 13,
+      "true_measure_det_over_bound": "2.22100959555286933394446821206e-10",
+      "algebraic_atom_det_over_bound": "0.000000633839899703726375175954247437"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 1,
+      "true_measure_det_over_bound": "0.00000000814382593122978288083138199153",
+      "algebraic_atom_det_over_bound": "0.0000120931258887881258162325839021"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 7,
+      "true_measure_det_over_bound": "2.67811487234557237962987283861e-10",
+      "algebraic_atom_det_over_bound": "0.000000126353200795358557241104757597"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 11,
+      "true_measure_det_over_bound": "3.43023500071626736903300761186e-10",
+      "algebraic_atom_det_over_bound": "0.0000000427074049884253655760262773084"
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": 2,
+      "mode": "squared_cubic_degree_6B",
+      "embedding": 13,
+      "true_measure_det_over_bound": "0.00000000100286613317055379002847135967",
+      "algebraic_atom_det_over_bound": "0.000000630447529849516042540123533717"
+    }
+  ]
+}

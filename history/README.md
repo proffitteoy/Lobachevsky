@@ -31,6 +31,7 @@
 | 2026-09-27 截断匹配平方权重 | [原报告及复算材料](../experiments/results/2026-09-27-cutoff-matched/README_ZH.md) | 新族在指定移动素数区间处处整；误差证书变慢，同截断有限净判据未过关。 |
 | 2026-09-28 幂次与 Banach 投影 | [原报告及复算材料](../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md) | 升幂集中、局部及全截断投影、有限秩非零性；完整净范数衰减未证。 |
 | 2026-09-28 群谱与整基联合投影 | [原报告及复算材料](../experiments/results/2026-09-28-joint-projection/lobachevsky_derivation_20260928.md)、[排版阅读版](submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md) | 新族充分大阶非零性、独立二次幂分母及有理 Gram；投影距离与真实约消的联合无限极限未证。 |
+| 2026-09-28 五路线与秩一原子 | [原报告及复算材料](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)、[方法整理](../research/routes/combined-tail-hankel.md) | 组合尾项满秩、单原子共轭界、同时边界 Padé 正规性；新子式完整分母理想的无限阶估计未证。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -126,6 +127,7 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 23 包逐
 | `Lobachevsky_general_N_GCD_20260925.zip` | `0971d36893d7d2f02ba7249be6108226c98ec7ae659a401ac40d2baea6f7eb84` | 12 | [目录](../experiments/results/2026-09-25-general-gcd/lobachevsky_gcd_completion/README.md) |
 | `Lobachevsky_M8_local_attack_20260926.zip` | `db4c0fdf04531db9de473950fabc20090097cf9f2d71bd218cd9ae61fedaffc7` | 6 | [目录](../experiments/results/2026-09-26-m8-local/README.md) |
 | `Lobachevsky_powers_Banach_projection_20260928.zip` | `16d3e6188a8f4c572925a794b883e7180762ffa924c6f473762319b57424d8e2` | 8 | [目录](../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md) |
+| `Lobachevsky_all_routes_20260928.zip` | `e071b4adedc42e09d674b9154356ec015d6efe9ab330f8d4eac324c4f4138eb2` | 22 | [目录](../experiments/results/2026-09-28-all-routes/README_ZH.md) |
 | `Lobachevsky_regulator_audit_2026-09-25.zip` | `4bda88699b3295d0c1512f247770beb2e3110b637187fcab959691062bf37cff` | 3 | [目录](../experiments/results/2026-09-25-regulator-audit/RESEARCH_NOTE_ZH.md) |
 | `Lobachevsky_regulator_repair_2026-09-25.zip` | `b6b1c2b2882cf0da376e05f2cc58ea2f486323bb1e8f329f04940432d1884105` | 17 | [目录](../experiments/results/2026-09-25-regulator-repair/README.md) |
 | `Lobachevsky_whole_sum_Rodrigues_20260926.zip` | `bed3ab999b740852cb6932774688d83d55717db848f8ca87a51dd4f7746bbcc8` | 12 | [目录](../experiments/results/2026-09-26-rodrigues/README.md) |
@@ -153,3 +155,7 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 23 包逐
 ## 2026-09-28 群谱与整基联合投影提交
 
 [原报告](../experiments/results/2026-09-28-joint-projection/lobachevsky_derivation_20260928.md)与根目录独立提交的 SHA-256 同为 `3fcd649ca0f35b972ab84d2293efeca7efeeb381a1d9f9d3f425e8b5a37f2fbb`。[阅读版](submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md)仅将 17 行同行 `$$` 拆为独立分隔符，数学与文字内容逐行核对未变。原 ZIP 的 6 个条目 CRC、字节已核对；谱验证器 48 项与冻结 JSON 一致，主验证器 144 组的共同字段一致，冻结文件另保留当前脚本未输出的 144 个显示字段。该有限复算不审定群谱与投影的全阶推导；新族的联合无限阶极限及原 BLOCKER 均未证明。
+
+## 2026-09-28 五路线与秩一原子提交
+
+`Lobachevsky_all_routes_20260928.zip` 的 SHA-256 为 `e071b4adedc42e09d674b9154356ec015d6efe9ab330f8d4eac324c4f4138eb2`；22 个条目经路径、CRC、大小和包内 `SHA256.json` 逐项核对。[包内原报告](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)与根目录 `REPORT_ZH(7).md` 逐字节相同，SHA-256 为 `5535045e8f50db37378d156e5740683e85efc46b401ff80cc797a5035e9b36c0`。全部原件、脚本和冻结结果已解包保存，两个重复根目录输入随容器退役。六个验证器在隔离副本以 Python 3.12、SymPy 1.14.0、mpmath 1.3.0 重跑；11 个结果 JSON 排除运行时间等环境字段后与冻结数据相同。903 个有限净证书均不小于 1；全阶辅助推导及其缺失的完整理想极限见[新路线](../research/routes/combined-tail-hankel.md)，原主线 BLOCKER 不变。
