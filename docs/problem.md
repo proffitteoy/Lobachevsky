@@ -1,6 +1,6 @@
 # 问题、记号与出处
 
-核查日期：2026-09-22。原始文件为 [猜想命题.md](../猜想命题.md)，本页补充出处和研究边界。
+核查日期：2026-09-22；形式关系证明入口复核：2026-09-30。原始文件为 [猜想命题.md](../猜想命题.md)，本页补充出处和研究边界。
 
 ## 1. 定义与归一化
 
@@ -64,7 +64,7 @@ $$
 \dim_{\mathbb Q}V_N=|I_N|=\frac{\varphi(N)}2.
 $$
 
-Milnor 在原文明确称 A 与 B 为“completely equivalent”的表述，并指出 $N\mid M$ 时 $V_N\subseteq V_M$。本轮核对了原文陈述，尚未在仓库内写出 A/B 等价和包含关系的完整证明。
+Milnor 在原文明确称 A 与 B 为“completely equivalent”的表述，并指出 $N\mid M$ 时 $V_N\subseteq V_M$。[历史稿 §§1–2](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md) 已给出有限及全局奇二阶分布模的完整证明；[独立复核与精确约化算法](../experiments/results/2026-09-30-distribution-audit/REPORT_ZH.md) 补齐 A/B 等价及包含关系的直接推论，并核对了跨分母单射性。这里得到的是形式关系层的结构与等价表述，不是猜想 A 或 B 的证明。
 
 来源：第 7 章 §7.1，印刷页 **159**，下载的分章 PDF **第 5 页**。该页还记录了 Milnor 对小分母、小整数系数的计算搜索；未发现额外关系只是数值证据。
 

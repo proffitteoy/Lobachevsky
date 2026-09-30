@@ -1,0 +1,9 @@
+{
+  "method": "exact rational polynomial remainders modulo cyclotomic polynomial",
+  "arbitrary_multiple_pairs": 42,
+  "frequency_checks": 3596,
+  "double_scale_complete_sum_checks": 10,
+  "multi_scale_complete_sum_checks": 4,
+  "result": "all passed",
+  "scope": "finite verification of formulas (11), (15), and (17); does not prove arithmetic asymptotics"
+}

@@ -1,0 +1,8 @@
+{
+  "method": "exact rational cyclotomic polynomial remainders; no floating point",
+  "pairs_N_s": 40,
+  "frequency_checks": 1854,
+  "l1_norm_checks": 40,
+  "result": "all checks passed",
+  "scope": "finite code check of exact all-parameter identity in SMOOTH_LIFT_OBSTRUCTION_ZH.md"
+}

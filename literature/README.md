@@ -119,3 +119,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-30 原解析证书审定使用的标准公式
 
 [解析报告](../experiments/results/2026-09-30-analytic-certificate/REPORT_ZH.md)引用 NIST DLMF [§5.11](https://dlmf.nist.gov/5.11) 的 Stirling 展开及 [§5.12](https://dlmf.nist.gov/5.12) 的 Beta 积分。报告给出新渐近式的独立推导；标准公式引用不代表完整主猜想已有外部证明。
+
+## 全素数与Frobenius审定的阅读范围
+
+[Frobenius报告](../experiments/results/2026-09-30-frobenius-denominators/REPORT_ZH.md)及代数行基补篇核对 NIST DLMF §27.12 的素数定理/算术级数素数定理，并核对 CDT arXiv:2510.04156v1 §2.1 Theorem2.1及§2.2的分母输入、独立性与亚纯条件。没有声称完整复审CDT证明，也没有据此宣布得到点值无关性。报告内列出原始来源链接与实际阅读边界。

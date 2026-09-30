@@ -164,6 +164,28 @@ $$
 
 分母成本精确阻止了整数范数矛盾。这个反例针对一般桥接准则，既不是 Lobachevsky 值的反例，也没有否定实际 Rodrigues 权重的特殊定量潜力。继续使用自动机须提供变动素数、变动精度及同一阶数的成本估计。
 
+## 全素数分拆与最小系数域下降
+
+[全局算术审查](../../experiments/results/2026-09-30-global-arithmetic-audit/REPORT_ZH.md)在同一个完整和上取 $B_m=A_mb_m$，把 $(B_m)$ 写成互素整理想的商 $\mathfrak a_m\mathfrak d_m^{-1}$，并定义 $C_m=N(\mathfrak a_m+A_m\mathcal O_K)$。逐素理想计算给出
+
+$$
+H_K(b_m)=H_K(B_m)+r\log A_m-\log C_m.
+$$
+
+若 $V=DB_m\in\mathcal O_K$，则 $C_m=N(DA_m,V)/N(D,V)$，可由两次整基 HNF 求得，无需分解 $A_m$；它包括全部分歧分支及 $p>T$ 的归一化素因子。归一化成本 $r\log A_m-\log C_m$ 非负，不能以有理范数 gcd 替代。
+
+对全部 $\sqrt T<p\le T$、$p\nmid M$，$B_m$ 的局部分母只需完整求和后的模 $p^2$ Smith 资料。其余 LCM 小素数成本为 $O_M(\sqrt T\log T)=o(m)$，得到 $H_K(b_m)=L_m+r\log A_m-\log C_m+S_m$，其中 $L_m$ 是全部上述移动素数成本、$0\le S_m=o(m)$。这仍未估计 $L_m-\log C_m$ 的所需无限阶增长。由 [引理 6 的误差首项](../../proof/lemmas/06-sharp-rodrigues-certificate.md)，原判据成功子列必要地满足
+
+$$
+\liminf_m\frac{\log C_m-H_K(B_m)}m\ge r\log432-\log4096.
+$$
+
+因此 $r\ge2$ 时，哪怕截断 LCM 成本全部消去，归一化仍要求指数大的完整分子理想约消。这个必要条件不是主缺口的完成，也没有证明 $C_m$ 次指数。
+
+另取任一非零 $c=U_q(k_0)$，令 $F_q=\mathbb Q(U_q(k)/c:1\le k\le M)$。则 $b_m/c\in F_q$，且对 $d=[K:F_q]$ 有 $H_K(b_m)=dH_{F_q}(b_m/c)+O_{M,q}(1)$。指定实关系会使同一 $F_q$ 嵌入之上全部 $d$ 个 $K$ 嵌入趋零，但有限处成本也同比放大；不能把这些重复小嵌入视为免费收益。证明没有对超越周期施加 Galois 自同构。
+
+120 个有限配置的 3578 项精确断言通过；另 138 项只核对稳定子恒等式，不构成最小子域的完整识别。独立数学交叉审查见同目录。以上全阶恒等式均未证明 BLOCKER。
+
 ## 距离收尾仍差什么
 
 完整分子—归一化及素数幂相消已有有限算法。现在还需证明这些局部指数在同一无限子列上的统一总成本估计。标量归一化的模素数零集合不足以替代这一总量定理，也不能从若干固定素数推出全部移动素数的统一高度。

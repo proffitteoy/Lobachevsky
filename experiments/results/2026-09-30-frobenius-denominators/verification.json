@@ -1,0 +1,921 @@
+{
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "exact_cases": 49,
+  "results": [
+    {
+      "M": 4,
+      "q": [
+        1
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 1.9233795177181034,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 4,
+      "q": [
+        1
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 1.9233795177181034,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 6,
+      "q": [
+        1
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9182512682827362,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 6,
+      "q": [
+        1
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9182512682827362,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 1.928924695162583,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 1.928924695162583,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 8,
+      "q": [
+        -1,
+        1
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 0.9406539916958756,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 1.9235692499310422,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 1.9235692499310422,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 12,
+      "q": [
+        -1,
+        1
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 0.9387694631253735,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 14,
+      "q": [
+        1,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        7
+      ],
+      "X": 250,
+      "prime_checks": 6980,
+      "log_D_over_X": 1.9310611974445755,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 14,
+      "q": [
+        1,
+        -2,
+        3
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        7,
+        29
+      ],
+      "X": 250,
+      "prime_checks": 6758,
+      "log_D_over_X": 1.9310611974445755,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 1.9344698726070626,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 1.9316972838848228,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 16,
+      "q": [
+        0,
+        -1,
+        1,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 0.9461991691403552,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 16,
+      "q": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2
+      ],
+      "X": 250,
+      "prime_checks": 7224,
+      "log_D_over_X": 0.9461991691403552,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 18,
+      "q": [
+        1,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.927040166592081,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 18,
+      "q": [
+        1,
+        -2,
+        3
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9226457174374085,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 18,
+      "q": [
+        1,
+        -1,
+        1
+      ],
+      "k0": 3,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 0.6490945669662679,
+      "asymptotic_slope": 0.6666666666666666
+    },
+    {
+      "M": 20,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 20,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 20,
+      "q": [
+        0,
+        -1,
+        1,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 0.9352985464643345,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 20,
+      "q": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 0.9352985464643345,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 24,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 24,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9594231711072208,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 24,
+      "q": [
+        0,
+        -1,
+        1,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 0.9739250563627531,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 24,
+      "q": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 0.9739250563627531,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6730,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6730,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 36,
+      "q": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 36,
+      "q": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3,
+        19
+      ],
+      "X": 250,
+      "prime_checks": 6744,
+      "log_D_over_X": 1.956650582384981,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 36,
+      "q": [
+        -1,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 0.9783195055174254,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 36,
+      "q": [
+        -1,
+        -1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 0.9783195055174254,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 40,
+      "q": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 40,
+      "q": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        5,
+        281
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 1.9594231711072208,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 40,
+      "q": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 0.9739250563627531,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 40,
+      "q": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6978,
+      "log_D_over_X": 0.9739250563627531,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 42,
+      "q": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3,
+        7
+      ],
+      "X": 250,
+      "prime_checks": 6732,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 42,
+      "q": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3,
+        7,
+        463
+      ],
+      "X": 250,
+      "prime_checks": 6732,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 48,
+      "q": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 48,
+      "q": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6730,
+      "log_D_over_X": 1.956650582384981,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 48,
+      "q": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 0.9739250563627531,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 48,
+      "q": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3
+      ],
+      "X": 250,
+      "prime_checks": 6976,
+      "log_D_over_X": 0.9739250563627531,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 60,
+      "q": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6730,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 60,
+      "q": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8
+      ],
+      "k0": 1,
+      "bad_primes": [
+        2,
+        3,
+        5,
+        1979
+      ],
+      "X": 250,
+      "prime_checks": 6730,
+      "log_D_over_X": 1.9621957598294606,
+      "asymptotic_slope": 2.0
+    },
+    {
+      "M": 60,
+      "q": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6730,
+      "log_D_over_X": 0.9739250563627531,
+      "asymptotic_slope": 1.0
+    },
+    {
+      "M": 60,
+      "q": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "k0": 2,
+      "bad_primes": [
+        2,
+        3,
+        5
+      ],
+      "X": 250,
+      "prime_checks": 6730,
+      "log_D_over_X": 0.9739250563627531,
+      "asymptotic_slope": 1.0
+    }
+  ]
+}

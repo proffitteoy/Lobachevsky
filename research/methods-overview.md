@@ -82,3 +82,7 @@ $A_m=\operatorname{CT}[x^{-3}(1+x)^4(x+2)^3]^m$。固定素数后的 Cartier 状
 提交时先选一个[开放接口](../docs/research-main-direction-action.md)，写清同一全局对象、固定系数域和关系假设；证明新增估计覆盖的无限量词与全部有限处。若仍沿用已经排除的证书，须指出哪项假设或成本机制发生改变。数值样本、正规性、局部秩和等价改写可作为证据，但验收以完整净量为准。
 
 [实验索引](../experiments/README.md)保存有限复算边界；[历史页](../history/README.md)保存原报告、来源和哈希。历史中的具体实例用于复核，不承担一般目标的量词。
+
+## 补充：基变换与分母提升的准确算术边界
+
+[完整算术分拆](routes/rodrigues-arithmetic.md)、[Frobenius剖面](routes/frobenius-denominators.md)、[规范分母提升](routes/smooth-conductor-lift.md)分别固定原完整和、原始系数列与多尺度新族，三者的分母不可互换。原始行基可以合法重新分配算术成本，规范倍数提升可拉回原系数域；两者都还缺关系依赖解析收益与完整净预算。参见各报告中的完整量词和精确回归边界。
