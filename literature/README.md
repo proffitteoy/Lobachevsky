@@ -123,3 +123,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 全素数与Frobenius审定的阅读范围
 
 [Frobenius报告](../experiments/results/2026-09-30-frobenius-denominators/REPORT_ZH.md)及代数行基补篇核对 NIST DLMF §27.12 的素数定理/算术级数素数定理，并核对 CDT arXiv:2510.04156v1 §2.1 Theorem2.1及§2.2的分母输入、独立性与亚纯条件。没有声称完整复审CDT证明，也没有据此宣布得到点值无关性。报告内列出原始来源链接与实际阅读边界。
+
+## 2026-09-30 结构性周期审查
+
+[统一入口](../research/routes/structural-period-bridge.md)及各篇来源节记录CGZ有限Kummer单射、Zhang精确模异常、DG全部嵌入实现、KRS2026符号/动机同构、de Jeu函数关系常数残项、BPS/Gao–Klingler变分边界、Vlasenko–Zwegers非模反例及Boyd类Mahler正周期约束。均区分定理结论与不能移植的假设；具体版本、页码与核对范围以各报告为准，没有将单个数值调节子单射写成已有定理。

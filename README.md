@@ -9,3 +9,5 @@
 问题定义与出处见[问题说明](docs/problem.md)，用户原稿见[猜想命题](猜想命题.md)。[历史导航](archive/README.md)、[提交来源记录](history/README.md)和[实验索引](experiments/README.md)保留原稿、可复算代码与冻结结果；[文献目录](literature/README.md)标明审读边界。项目约定见 [AGENT.md](AGENT.md)。
 
 2026-09-30 追加：[原解析证书的正首项与准确预算](proof/lemmas/06-sharp-rodrigues-certificate.md)已独立核验；完整分母理想的无限阶估计仍未证明。
+
+当前研究重点：[一般关系的结构性后果与跨实现桥梁](research/routes/structural-period-bridge.md)。已建立关系依赖的量子径向必要条件，并精确排除若干不成立的桥接；主猜想及最终跨实现步骤仍未证明。
