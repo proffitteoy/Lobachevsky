@@ -256,3 +256,12 @@ David–Hirata-Kohno–Kawashima：[arXiv:2010.09167v2](https://arxiv.org/html/2
 本次没有把新文献摘要当成证明：Hermite 分母按有限 cardinal 总阶、全根单位网格及整系数取余直接证明；[DLMF §4.6](https://dlmf.nist.gov/4.6)仅提供二项式展开背景，[§27.12](https://dlmf.nist.gov/27.12)用于 LCM 对数主项。Kummer 进位的逐素数账本、无 p 次根 Cartier 规范及完整边界和均由各稿逐式核对。
 
 CDT 已列主文的整数行输入、积分 τ♯ 和任意矩阵 τ♭♭ 用于[能量基线](../research/structural-period/EISENSTEIN_ENERGY_BASELINE_REVIEW_ZH.md)与[全参数积分比较](../research/structural-period/EISENSTEIN_LOG_INTEGRATION_REVIEW_ZH.md)；没有将低分母行数量或容量正下界单独宣布为完整反证。[M-step 范围纠正](../research/structural-period/RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md#11-追加独立纠正m-step-不保留关系检测)撤回原关系检测解释，保留积分和纯解析非零结论。无源 PDF 复制。
+
+## 半周期核、p-ordering 与固定次数 Angelesco 接口（2026-09-30）
+
+- Grinberg–Petrov，[1909.01965v5](https://arxiv.org/pdf/1909.01965v5)，v5日期2026-06-13：核 ultra triple 的负距离/任意权范围与 Theorems4.1–4.2。应用另有 residue-tree 直接证明；不把 envelope 最优性称为真实求和 gcd
+- Neuschel–Van Assche，[1509.04542v2](https://arxiv.org/pdf/1509.04542v2)，v2日期2016-01-07、所读PDF内部日期2018-08-15：仅核 pp.1–2 的 Jacobi–Piñeiro 背景。重复平方参数不满足普通 AT 参数差前提，半周期核使用自足有限 Euler 变换
+- Van Assche–Coussement，[math/0103131v1](https://arxiv.org/pdf/math/0103131v1)，2001-03-21，核 §2 印刷第5页 Theorem1；Kozhan–Vaktnäs，[2503.15122v1](https://arxiv.org/pdf/2503.15122v1)，2025-03-19，核 Definition3.2、Theorem3.3 与 Proposition4.6/Corollary4.7。这里只借正测度零点机制，真实渐近由固定维 moment/Vandermonde 与逐区间 Laplace 直接证明
+- [DLMF 25.16.3](https://dlmf.nist.gov/25.16.E3)用于完整 prime-power 求和的 ψ(x)=x+o(x)。[预算审定](../research/structural-period/RESIDUAL_ODD_BUDGET_REVIEW_ZH.md)已重跑纯有理常数证书，不以有限 prime/minor 表推渐近
+
+[显式cocycle审定](../research/structural-period/EISENSTEIN_EXPLICIT_COCYCLE_REVIEW_ZH.md)以完整 Mellin 推导为依据，未完成的 Sczech/Stevens 规范对照不作为论据。源 PDF 只链接。

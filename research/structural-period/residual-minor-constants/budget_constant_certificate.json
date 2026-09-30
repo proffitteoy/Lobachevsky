@@ -1,0 +1,12 @@
+{
+  "rho": "1/20",
+  "strict_lower_bound": "807367309/4000000000",
+  "strict_upper_bound": "10092091363/50000000000",
+  "decimal_interval": [
+    "0.20184182725",
+    "0.20184182726"
+  ],
+  "greater_than_one_fifth": true,
+  "method": "400-term atanh log series with exact rational tail bounds",
+  "scope": "L(rho) is a rigorous LOWER bound on the corrected displayed budget coefficient, not its full value and not a lower bound on the true minimum denominator."
+}

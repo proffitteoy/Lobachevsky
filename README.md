@@ -43,3 +43,5 @@
 2026-09-30 新输入：[完整几何素数层、实际薄群模板与真实残余 minor 主项](research/routes/structural-period-bridge.md#19-完整几何素数层真实薄群模板与残余-minor-主项)已独立审定。真实求和后分母信息、正模板导数与完整 determinant 相对误差均取得进展；它们尚未闭合同一辅助数的所有地方净量，主猜想仍未证。
 
 2026-09-30 范围纠正与补充：[普通 M-step 已恒等杀掉目标 period；本原系数格和实际预算边界](research/routes/structural-period-bridge.md#20-m-step-范围纠正本原系数格与真实预算边界)。其非零 minor 不再被解释为关系检测器。Catalan 已审 Selberg 定理保留；主猜想和完整净量仍未证。
+
+2026-09-30 新结果：[真实半周期主项、本原条件性非零与剩余成本](research/routes/structural-period-bridge.md#21-真半周期主项本原条件性非零与同一对象的剩余成本)。普通 M-step 的消去纠正保留，新半周期已通过独立审定；所有嵌入与真实分母的净量尚未闭合。

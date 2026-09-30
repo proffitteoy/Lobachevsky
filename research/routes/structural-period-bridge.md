@@ -221,3 +221,15 @@ $$
 [Cartier 下一层](../structural-period/GEOMETRIC_CARTIER_NEXT_REDUCTION_ZH.md)给完整边界和的 exact-differential 消去及 M=8 的明确赋值子列；[素数窗口](../structural-period/GEOMETRIC_PRIME_WINDOW_BOUND_ZH.md)给真实单层窗口、删除重复 L_t 的有效上界；[简单极点归一化](../structural-period/GEOMETRIC_SIMPLE_POLE_NORMALIZATION_ZH.md)按真实共同系数恢复全素数 gcd。[高极点无限反例](../structural-period/GEOMETRIC_HIGH_POLE_WEIGHT_TWO_OBSTRUCTION_ZH.md)则否定对全部 n,t 的归一化统一 weight-two 格：原 A 仅一层，除 b 后产生三层。每 n 只标记一个 p 的 O(logn) 损失不能反证渐近预算。
 
 [整数行能量基线](../structural-period/EISENSTEIN_ENERGY_BASELINE_ZH.md)证明 E≥uS，不能只靠 τ 变小；[显式树模板](../structural-period/EISENSTEIN_EXPLICIT_TREE_TEMPLATE_ZH.md)提供合法实际下界；[对数积分比较](../structural-period/EISENSTEIN_LOG_INTEGRATION_COMPARISON_ZH.md)证明显示 n⁻¹ 抽取证书对全部参数不改善原 harmonic-layer 成本。这些边界均只涉及已写系统和证书，未排除其它真实输入。
+
+## 21. 真半周期主项、本原条件性非零与同一对象的剩余成本
+
+[真实半周期接口](../structural-period/ANTIPERIODIC_RESIDUAL_INTERFACE_ZH.md)及[审定](../structural-period/ANTIPERIODIC_RESIDUAL_REVIEW_ZH.md)已补上普通 M-step 失去的目标系数：连续 period 系数矩阵严格满秩，真实 residual 在 N=C_MB、S≤B/20 的共同增长下有 Selberg 主项及 O_(M,q)(B^(4d)(1+logB)2^(−6B)) 完整算子误差。旧[M-step 恒等消去纠正](../structural-period/RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)保留；新对象不同。其它嵌入严格为 σ(B)=R_σ−Aξ_σ，未消 period 与整数消去器的二次规模成本仍须计入。
+
+[全 odd 预算](../structural-period/RESIDUAL_ODD_BUDGET_ZH.md)及[同 p 全层优化](../structural-period/RESIDUAL_ALL_LEVEL_GCD_ZH.md)证明原粗 tail 信息下，即使恢复 V(J)、exact Pascal 与跨层相容性，显示证书仍有 >0.20184B² 的正余量。这不是实际最小分母下界；真实 tail 额外赋值和最终求和消去仍开放。
+
+[直接截断 log](../structural-period/PRIMITIVE_TRUNCATED_LOG_DENOMINATOR_ZH.md)把同一唯一 Hermite P_n 系数清分母降为2·lcm(M,2)·L_(2n)，配合完整分层得到更小积分证书。[angular 首层](../structural-period/PRIMITIVE_ANGULAR_TOP_ZH.md)和[条件性最终非零](../structural-period/PRIMITIVE_CONDITIONAL_NONVANISHING_ZH.md)已闭合：指定嵌入假设非零方向 ξ_q=0 时，t=0 代数辅助数最终非零。此条件性结论不扩张到全部高极点。
+
+[Angelesco 实分析](../structural-period/PRIMITIVE_ANGELESCO_ANALYSIS_ZH.md)给同一权重固定次数余因子的真实系数率和精确 moment 接口。M≥1024 时失败的是显示的无抵消绝对值证书，不是实际 Norm 下界；signed primitive 衰减、真实理想和全部嵌入净量仍未闭合。
+
+[显式 Eisenstein cocycle](../structural-period/EISENSTEIN_EXPLICIT_COCYCLE_ZH.md)及[审定](../structural-period/EISENSTEIN_EXPLICIT_COCYCLE_REVIEW_ZH.md)给单一 dilogarithm coboundary、固定域有限代数和及固定整数格；未找到所需 escape 元素，未完成全部地方/能量预算。

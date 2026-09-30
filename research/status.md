@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想及完整范数净量仍未证明。** [真实半周期 residual](structural-period/ANTIPERIODIC_RESIDUAL_INTERFACE_ZH.md)现已保留原 period、证明系数矩阵满秩及共同增长的 Selberg 主项；普通[M-step 恒等消去的纠正](structural-period/RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)继续有效。其它嵌入的 ξ_σ 与整数化成本未消失。[同一 primitive 权重](structural-period/PRIMITIVE_TRUNCATED_LOG_DENOMINATOR_ZH.md)取得更强格，且 t=0 在指定嵌入假定非零关系下已[最终非零](structural-period/PRIMITIVE_CONDITIONAL_NONVANISHING_ZH.md)；准确剩余是 signed 实衰减与真实分母全嵌入净量，不再笼统列关系方向非零未证。[粗 tail 的全层显示预算](structural-period/RESIDUAL_ALL_LEVEL_GCD_ZH.md)失败及[大 M 的绝对值证书边界](structural-period/PRIMITIVE_ANGELESCO_ANALYSIS_ZH.md)均不等于真实最小理想或实际 Norm 的下界。Eisenstein 仍缺有效 escape/全部地方能量；原主线 BLOCKER 保留。以下历史保留。
+
+## 历史接口摘要：M-step 纠正与本原网格阶段（2026-09-30）
+
 **主猜想仍未证明。必须纠正普通 M-step 的解释：** [高差分恒等消去原 period](structural-period/RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)，所以其非零 residual minor 无条件代数，不能检测原关系；Catalan 交错尾 Selberg 定理不受影响，真正半周期/phase-step 接口另研。[本原权重系数格](structural-period/PRIMITIVE_GRID_DENOMINATOR_ZH.md)已去掉粗判别式成本并保持同一权重，但积分分母、正化及全实预算仍开放。[素数窗口](structural-period/GEOMETRIC_PRIME_WINDOW_BOUND_ZH.md)和[简单极点归一化](structural-period/GEOMETRIC_SIMPLE_POLE_NORMALIZATION_ZH.md)给有效改良；[高极点反例](structural-period/GEOMETRIC_HIGH_POLE_WEIGHT_TWO_OBSTRUCTION_ZH.md)否定全参数归一化 weight-two 统一格，未否定渐近路线。实际薄群模板仍须能量与全部地方；原完整范数净量及主线 BLOCKER 均未闭合。以下历史保留。
 
 ## 历史接口摘要：完整素数层与 Selberg 主项阶段（2026-09-30）
