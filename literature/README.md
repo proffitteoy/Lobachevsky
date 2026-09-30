@@ -274,3 +274,14 @@ CDT 已列主文的整数行输入、积分 τ♯ 和任意矩阵 τ♭♭ 用�
 - [DLMF 18.5.2](https://dlmf.nist.gov/18.5.E2)用于Chebyshev U的规范；resultant符号由定义直接核算。峰点的扩域不是原圆分域的免费替代
 
 [完整dyadic矩阵审定](../research/structural-period/RESIDUAL_MATRIX_DYADIC_SMITH_REVIEW_ZH.md)明确区分真实termwise公内容、最后2部和未控odd求和消去。[signed有效审定](../research/structural-period/PRIMITIVE_SIGNED_EFFECTIVE_REVIEW_ZH.md)把一般holonomic工具限定为当前原始族的具体应用，没有宣称新的一般闭包定理。所有源PDF只链接。
+
+## Dixon–Anderson、具体解最小化与有限域适用边界（2026-09-30）
+
+- Rains，[Transformations of elliptic hypergeometric integrals](https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n1-p03-p.pdf)，Annals 171 (2010)，印刷175页Theorem2.1及176页determinant说明。当前原moment积分满足实际参数/交错域条件，并独立复核残数Jacobian；Anderson 1991仅记录出版来源，不声称逐页读取未获取原文
+- Bostan–Rivoal–Salvy，[2209.01827v3](https://arxiv.org/abs/2209.01827v3)，v3标注2023-07-18，稿内日期2023-07-19，首次2022-09-05。核具体解minimization、Algorithm1、Theorem2.2及有效界；不是将任意factorization当成所选解的最小算子
+- Beukers–Heckman，[Inventiones 95 (1989)](https://math.uchicago.edu/~drinfeld/Hypergeometric_motives/Beukers-Heckman.pdf)，印刷331页Propositions3.2–3.3、332页Levelt Theorem3.5，用于通用目标函数模块。函数不可约不推出原数值period独立
+- Greene [1987原文](https://www.d.umn.edu/~jgreene/papers/Hypergeometric_Trans.pdf) Theorems4.35、4.37，Evans–Greene [2009原文](https://www.d.umn.edu/~jgreene/papers/Evaluations_Hiroshima.pdf) Theorem1.4，Adolphson–Sperber [1601.05127v1](https://arxiv.org/abs/1601.05127v1) Theorem2.3、Proposition2.11，以及Varchenko [2010.11275v2](https://arxiv.org/abs/2010.11275v2) Theorem7.2、Corollary7.7，均核准确对象及适用条件。普通factorial和不能直接当字符超几何，generic非零和完整解基可逆也不保证特定Hankel compression非零
+- Mattarei–Tauraso，[1012.1308v6](https://arxiv.org/abs/1012.1308v6)，首次2010-12-06、v6修订2011-09-22，正式发表J. Number Theory 133 (2013), 131–157；核v6引言式(2)、§§5–6的完整p−1截断与有限polylog机制；当前M4的p/4端点和含额外binomial，尚无合法直接移植
+- [DLMF25.15](https://dlmf.nist.gov/25.15) 的有限Hurwitz表达、Euler因子、functional equation与L(1)非消失用于dyadic中性满射；这不是非临界L(2)独立性。CDT全共轭账本继续按已列作者稿Remark8.2.42的数域规范
+
+所有新结论均附对应独立审稿。源PDF只给原文链接；显示证书、真实最小理想、同一关系运输和目标/误差的不同非零条件分别保留。

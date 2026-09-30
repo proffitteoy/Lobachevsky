@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想、原主线BLOCKER及完整范数净量仍未证明。** 同一 primitive W^nS_n 现有[完整两层算法](structural-period/PRIMITIVE_LARGE_PRIME_PROFILE_ZH.md)、[kernel子集真实第二份密度](structural-period/PRIMITIVE_KERNEL_SECTOR_DENSITY_ZH.md)及[外侧第一层判据](structural-period/PRIMITIVE_OUTER_FIRST_LAYER_ZH.md)，可与本族signed率讨论；nonkernel、第一份完整密度与净量仍开放。旧 H_L^(2n) 的第一层结论仍属另一族。[Dixon–Anderson与Ore目标模块](structural-period/PRIMITIVE_UNIVERSAL_TARGET_MODULE_ZH.md)给具体原域分离检验，须同时核目标系数存活和误差最终非零；固定滤波的显示证书障碍不等于真实Norm下界。[dyadic曲面账本](structural-period/EISENSTEIN_DYADIC_SURFACE_LEDGER_ZH.md)仅约束明示单一relation运输协议及现有分母证书，不能共轭未知period关系。[Catalan odd边缘unit](structural-period/RESIDUAL_ODD_EDGE_UNIT_ZH.md)不覆盖同步增长的全部窗口。M-step纠正、真实半周期其它嵌入ξ_σ及t=0条件性最终非零均继续有效。以下历史保留。
+
+## 历史接口摘要：signed率与完整dyadic矩阵阶段（2026-09-30）
+
 **主猜想、原主线BLOCKER及完整范数净量仍未证明。** [primitive W^nS_n 的真实signed率](structural-period/PRIMITIVE_SIGNED_SADDLES_ZH.md)现有有效有限jet判零和[全方向旗标](structural-period/PRIMITIVE_SIGNED_DIRECTION_FLAGS_ZH.md)，按实际s_n齐次化；t=0原关系下条件性最终非零保留。它不能直接配上属于另一族 H_L^(2n) 的[raw大素数profile/第二层密度](structural-period/GEOMETRIC_LARGE_PRIME_PROFILE_ZH.md)，primitive的小素数还须计S_n系数。[Catalan完整dyadic矩阵](structural-period/RESIDUAL_MATRIX_DYADIC_SMITH_ZH.md)已控制同一固定minor的全部2部，odd求和后消去仍开放；G₂已严格识别为已知无理的2-adic值，不等于实G。[Eisenstein mixed与zero-cusp修复](structural-period/EISENSTEIN_ZERO_CUSP_NEUTRAL_REPAIR_ZH.md)给实际解析分支，尚无完整容量/能量预算。真实半周期接口仍须保留其它嵌入的ξ_σ；普通M-step的period消去纠正继续有效。以下历史保留。
 
 ## 历史接口摘要：真半周期与本原条件性非零阶段（2026-09-30）
