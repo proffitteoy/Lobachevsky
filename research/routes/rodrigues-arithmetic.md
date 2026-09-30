@@ -42,9 +42,35 @@ $\mathcal C_p(\sum c_kx^k)=\sum c_{pk}x^k$
 
 五个已生成的固定素数自动机保存全部状态、转移与输出，共140个可达状态及1,102个转移；605次直接整数对拍通过。有限检查检验实现，全阶结论来自递推与支撑闭合证明。
 
+## 完整分子与归一化的任意精度算法
+
+[算法整合稿 §6](../../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)已将同一个完整和写成统一局部输入。固定素数 $p$，令 $e=\lfloor\log_pT\rfloor$、$a=v_p(A_m)$、$c=2e+a$，并取
+
+$$
+B_{p,m}=p^{2e}A_mb_m\in\mathcal O_K\otimes\mathbb Z_p,\qquad
+W_k=\sum_{j:h(m+j)+r\ge k}\binom{3m}{j}\binom{4m+j}{3m}.
+$$
+
+对任意精度 $\ell$，完整分子满足
+
+$$
+B_{p,m}\equiv\sum_{k=1}^{T}U_q(k)W_k\,
+p^{2(e-v_p(k))}\bigl(k/p^{v_p(k)}\bigr)^{-2}\pmod{p^\ell}.
+$$
+
+逆元只对 $p$ 单位求取。权重递推分开跟踪赋值及单位部分，$A_m$ 的赋值用逐倍精度恢复；$A_m>0$ 保证终止。在实圆分整基中，令分子乘法矩阵的 $p$-Smith 赋值为 $s_i$，则
+
+$$
+v_pN\mathfrak d(b_m)=\sum_{i=1}^r\bigl(c-\min(c,s_i)\bigr).
+$$
+
+因此模 $p^c$ 已足够精确恢复局部分母成本，包括分裂与分歧分支、完整求和约消及归一化重叠。多层消元须对完整 Schur 余块逐层除以 $p$；精度封顶的零剩余类只说明赋值至少达到精度。[引理 5](../../proof/lemmas/05-denominator-ideal.md)给出其与主证明一般 Smith 公式的关系。
+
+程序接口为 [algorithms.py](../../experiments/results/2026-09-30-arithmetic-integration/algorithms.py) 的 `rodrigues_local(C,q,m,p)` 与 `smith_profile(A,p,precision)`。全局支持包含所有 $p\le T$ 及 $A_m$ 的全部素因子，后者可大于 $T$。算法对每个有限阶有效；它尚未给出随 $m$ 改变的有界状态自动机。
+
 ## 距离收尾仍差什么
 
-下一层需同时编码完整分子—归一化因子对、素数幂相消、圆分整基坐标与固定方向依赖。标量归一化的模素数零集合不足以得到完整分母理想，也不能从若干固定素数推出移动素数的统一高度。
+完整分子—归一化及素数幂相消已有有限算法。现在还需证明这些局部指数在同一无限子列上的统一总成本估计。标量归一化的模素数零集合不足以替代这一总量定理，也不能从若干固定素数推出全部移动素数的统一高度。
 
 增长尾段平方约消权重、归一化重叠以外的层及全部其他有限处仍须共同计入。有限对拍、固定尾段定理与必要密度式未证明 BLOCKER；也未排除该构造所有可能无限子列。
 

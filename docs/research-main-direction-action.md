@@ -19,7 +19,7 @@ N\mathfrak d(b_m(q))\,Q^r\Delta_{M,m}
 (M/2+\Delta_{M,m})^{r-1}\longrightarrow0.
 $$
 
-这就是 [BLOCKER 的命题 B](../proof/BLOCKER.md)。有限 Smith 公式已有；缺的是完整求和的无限阶算术估计。归一化因子的自动机可作为工具输入，但还需完整分子与素数幂相消，并统一计入所有移动素数处的成本。
+这就是 [BLOCKER 的命题 B](../proof/BLOCKER.md)。新增 `rodrigues_local(C,q,m,p)` 已用完整分子与多层 Smith 精确恢复 $v_pN\mathfrak d(b_m)$，包括归一化重叠。全局支持为所有 $p\le4hm+r$ 及所有 $p\mid A_m$。具体输入和局部公式见 [Rodrigues 算术](../research/routes/rodrigues-arithmetic.md)。缺的是这些精确局部成本随阶数增长的统一总量估计；此有限算法尚未成为有界状态自动机。
 
 ## 全局归一化 Hankel
 
@@ -78,7 +78,34 @@ $$
 
 需要 $W_{n,m}-G_{n,m}\to-\infty$。共同三次衰减已包含在无条件成本中；固定 $m=O(n)$ 时显式差额仅为二次尺度。
 
-**可直接提供的新输入。** 周期无关多项式块的全阶整因子公式；归一化新素数的完整控制；合法 Cauchy 张量展开中共同约消的无限阶估计。必须支付除以 $\Delta$ 带来的全部成本，有限改善因子不能外推。
+**现有成本计算。** 对共同分式理想 $I=\Gamma\mathcal O_L+\Delta\mathcal O_L$，有精确恒等式
+$N\mathfrak d_L(\Gamma/\Delta)/|N\Delta|=1/NI$。清分母后可用横拼整基乘法矩阵的 HNF 指数直接求值。它保留全部归一化成本，不能用有理范数 gcd 代替。
+
+### 原数域 Bézout 新族的专用输入
+
+新增 [Bézout 构造](../research/routes/mellin-constructions.md)固定 $K$ 中的 $R/D,Z,\lambda$，其中 $Z\equiv\lambda\pmod D$ 且 $ZG_q$ 在所有实嵌入为正。滤波后仍只保留原周期 $\lambda36^m\xi_q$。新矩阵、$\Gamma,\Delta$ 和 $\mathcal B,\mathcal C$ 全部使用该族自己的定义，直接验收
+
+$$
+\frac{\mathcal B\mathcal C^{r-1}}{N(\Gamma\mathcal O_K+\Delta\mathcal O_K)}\longrightarrow0.
+$$
+
+同一局部清分母规模 $p^\ell$ 下，内部 $n^2$ 阶块的有理整基 Smith 赋值最小 $r\max(0,n^2-2n-1)$ 项之和 $L_p$ 已给成本上界 $v_p(1/NI)\le r\ell(n+1)^2-L_p$。首极点层有一维 Hankel 分解，较高层须保留完整 Schur 耦合。
+
+**需要的新估计。** 内部较小 Smith 因子的全阶分布，联合全部小素数、分歧素数及移动素数求和；同时支付 $Z,\lambda$ 的嵌入高度。共同衰减、内部行列式总赋值或有限正保留量都不能独立验收。
+
+### 可直接调用的有限算法
+
+实现与完整证明来源为 [algorithms.py](../experiments/results/2026-09-30-arithmetic-integration/algorithms.py)及[原报告](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)。$C$ 为提供真正整基的实圆分域对象。
+
+| 函数 | 输入 | 精确输出及边界 |
+|---|---|---|
+| `bezout_regularizer(C,q)` | 固定域与非零整数方向 | 原域整系数正则化、周期同余及正性证书 |
+| `make_mellin(C,q,n,m)` | 固定方向及辅助阶数 | 新矩阵、内部块和本族有理解析证书 |
+| `joint_cost(C,gamma,delta)` | 同域两个非零代数数 | 共同分式理想成本 $1/NI$，覆盖所有有限处 |
+| `smith_profile(A,p,precision)` | 整数矩阵、素数及精度 | 精度封顶的完整 Smith 赋值，零剩余类不是精确零 |
+| `high_prime_blocks(C,cs,n,p)` | 整权重系数及合格首极点素数 | 首层 Hankel 块；不独立提升到更高层 |
+| `retained_smith_lower(profile,r,t,s)` | 统一清分母后的内部正则表示 | 可保留的小因子下界，须计入清分母成本 |
+| `rodrigues_local(C,q,m,p)` | 原完整和的固定方向、阶数和素数 | 真实局部分母范数指数；无限预算仍待证 |
 
 ## 整基联合投影
 

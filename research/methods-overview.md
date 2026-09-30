@@ -14,13 +14,13 @@
 
 | 构造 | 已提供的数学输出 | 待交付的内容 |
 |---|---|---|
-| [固定 Rodrigues](../proof/MAIN.md) | 完整余项、显式证书、关系下最终非零、真实分母理想公式 | BLOCKER 的净量沿同一无限子列趋零 |
+| [固定 Rodrigues](../proof/MAIN.md) | 完整余项、最终非零、整基多层 Smith 和完整局部分母恢复算法 | 全部有限处的总成本使 BLOCKER 净量沿同一无限子列趋零 |
 | [带边框 Hankel](routes/combined-tail-hankel.md) | 符号变化满秩、秩一共轭项、单列归一化、全处两层 Smith 上界 | 归一化后的完整成本进入线性关系差额窗口 |
 | [显式合流矩](routes/mellin-constructions.md) | 无需逐阶求逆的整系数族、全阶矩消去、误差与统一非零 | 真实完整求和额外约消，或突破当前一致范数证书的余项 |
-| [二维 Mellin 边界块](routes/mellin-constructions.md) | 确定性非零主行列式、低秩周期块、周期无关块及归一化净证书 | 追踪周期无关块的整因子、求逆新素数及完整差额 |
+| [二维 Mellin 边界块](routes/mellin-constructions.md) | 原域周期保持正则化、共同理想成本、内部因子保留界和首层 Hankel 分解 | 较小 Smith 因子的全阶分布、正则化高度与全部有限处共同扣账 |
 | [整基联合投影](routes/cutoff-projection.md) | 固定维有理 Gram、独立分母及辅助逼近最终非零 | 同一子列上投影距离与真实理想公因子的联合增长估计 |
 
-各行的具体输入、输出公式和验收量在[推进接口](../docs/research-main-direction-action.md)。以下说明五轮材料如何改变当前判断。
+各行的具体输入、输出公式、程序函数和验收量在[推进接口](../docs/research-main-direction-action.md)。以下综合此前五轮与新增算法整合轮的进展。
 
 ## Hankel：公共衰减与关系优势分开记账
 
@@ -54,10 +54,16 @@ $$
 
 Pascal 换基保持同一行列式及真实分母不变；Borchardt 必须逐个合法 Cauchy 展开项使用。逐处选最好子式、只删归一化分母或直接套混合核公式都不能产生可验收的净量。
 
+新增算法整合轮建立了对全部固定目标方向有效的原域 Bézout 新族。约分密度为 $R/D$ 后，构造 $Z=RS\equiv\lambda\pmod D$，其中所有嵌入的 $S$ 都正；滤波后唯一目标周期只乘以 $\lambda36^m$。这解决了扩域及周期保持问题，代价是需要支付显式正则化高度。新族使用自己的矩阵和解析界。
+
+归一化成本现在可精确写为共同分式理想的倒范数：$N\mathfrak d(\Gamma/\Delta)/|N\Delta|=1/N(\Gamma,\Delta)$。内部 Smith 的较小因子给共同整理想保留下界；首极点层拆成一维 Hankel 块，较高层保留完整 Schur 耦合。剩余问题已具体到这些保留因子的全阶分布、全部有限处和高度的联合估计。恒等式与算法本身没有改善净预算，23个新族有限证书仍全部大于1。
+
 ## 原 Rodrigues 自动机与其他接法的边界
 
 原归一化因子有常数项表示
-$A_m=\operatorname{CT}[x^{-3}(1+x)^4(x+2)^3]^m$。固定素数后的 Cartier 状态递推有闭合支撑，给全阶模素数自动机；模二恒为一。此项属于原 Rodrigues，但只处理标量归一化因子。完整分子、素数幂相消和移动素数的统一权重仍未编码。
+$A_m=\operatorname{CT}[x^{-3}(1+x)^4(x+2)^3]^m$。固定素数后的 Cartier 状态递推有闭合支撑，给全阶模素数自动机；模二恒为一。此项只处理标量归一化因子。
+
+新增 `rodrigues_local` 已从完整尾权重计算分子—归一化的素数幂约消，并用整基多层 Smith 精确恢复局部分母指数。每阶算法覆盖全部有限处支持，包括大于截断长度的归一化素因子。它尚未构造成有界状态自动机，也未提供移动素数的无限阶统一总成本定理。主证明的条件性链和最终缺口保持一致，新增算法已接到[分母理想引理](../proof/lemmas/05-denominator-ideal.md)。
 
 无限阶续推也排除了一个精确限定的固定有限种子 Laurent 接法，并给自然镜像/周期加权指数级数的显式坏系数和分母增长。这些结果限制所定义的辅助表达式，不能转写成原 BLOCKER 的下界。[holonomy](routes/holonomy.md)、[超几何](routes/hypergeometric.md)、[regulator](routes/regulator.md)、[Legendre](routes/legendre.md)、[Chebyshev](routes/chebyshev.md)及[整数矩阵](routes/integer-matrices.md)保留已有结果和各自缺桥。
 
@@ -65,4 +71,4 @@ $A_m=\operatorname{CT}[x^{-3}(1+x)^4(x+2)^3]^m$。固定素数后的 Cartier 状
 
 提交时先选一个[开放接口](../docs/research-main-direction-action.md)，写清同一全局对象、固定系数域和关系假设；证明新增估计覆盖的无限量词与全部有限处。若仍沿用已经排除的证书，须指出哪项假设或成本机制发生改变。数值样本、正规性、局部秩和等价改写可作为证据，但验收以完整净量为准。
 
-[实验索引](../experiments/README.md)保存五轮有限复算边界；[历史页](../history/README.md)保存原报告、来源和哈希。历史中的具体实例用于复核，不承担一般目标的量词。
+[实验索引](../experiments/README.md)保存六轮有限复算边界；[历史页](../history/README.md)保存原报告、来源和哈希。历史中的具体实例用于复核，不承担一般目标的量词。

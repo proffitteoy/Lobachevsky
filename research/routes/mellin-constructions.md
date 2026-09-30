@@ -63,7 +63,7 @@ $$
 
 每个 $k$ 只有 $r$ 个独立有理条件。直接解压缩矩阵已经有限尝试，尚无兼顾低高度、边界非零和正净预算的全阶显式族。该入口需要可控的整数结构，以及超越上述已失败证书的算术或余项机制。
 
-## 二维族：把目标周期留在低秩边界块
+## 旧二维族：把目标周期留在低秩边界块
 
 令 $G_q(t)=P_q(t)/(1+t^h)$。选择固定的代数正则化多项式 $Z_q$，使 $Z_q(t^h)G_q(t)\ge0$；必要时取固定有限扩域 $L$，并清成 $\mathcal O_L$ 系数。令 $d_L=[L:\mathbb Q]$、$p_0(x)=x^2(1-x)^2(1-2x)^2$、$F_m=Z_qp_0^m$。
 
@@ -87,7 +87,7 @@ $$
 
 Pascal 换基保持行列式及其真实分母不变。Borchardt 恒等式须对合法展开后的 primitive Cauchy 项逐项使用，不能直接用于混合平方倒数核。归一化 $\Gamma/\Delta$ 是另一个代数数，须重新计入 $\Delta$ 分子带来的全部新素因子。
 
-## 二维族的可验收接口
+## 旧二维族的可验收接口
 
 原稿 §6 固定同一矩阵的有理上界 $\mathcal B_{n,m}$（关系嵌入）与 $\mathcal C_{n,m}$（保留周期的各嵌入）。归一化族的完整净证书为
 
@@ -115,6 +115,86 @@ a_0=1, a_1=3, a_{n+1}=6a_n-a_{n-1}.
 $$
 
 固定 $m=O(n)$ 时差额为 $O(n^2)$。后续必须在同一子列上控制**归一化完整成本减去这个差额**。现有有限归一化改善没有提供该无限阶估计；常规逐项 LCM 预算亦不足。周期无关块的可识别整因子、归一化新素数以及所有移动素数层是可直接接入的算术对象。
+
+## 新二维族：原域正则化与共同理想成本
+
+[算法整合稿 §2—5](../../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)补齐一个对所有固定目标方向有效的新族。它直接在原域 $K$ 中构造正密度，并保持唯一目标周期。旧族的构造、误差及证书仍按上节使用；以下解析界属于新族。
+
+### 正则化为何保持同一周期
+
+将 $G_q$ 约分为 $R/D$，取首一分母，令 $s_q$ 为 $q$ 中非零坐标数。不同方向的二次极点互异，故 $\deg D=2s_q$、$\deg R\le2s_q-2$ 且 $D\mid1+t^h$。扩展 Euclid 给 $RS_0+DT_0=1$。清分母得 $S_1=\lambda S_0$，再取足够大的显式整数 $c$，令
+
+$$
+S=S_1+cD,\qquad Z=RS,\qquad
+Z\equiv\lambda\pmod D,\qquad
+\sigma S(t)\ge1\quad(0\le t\le1).
+$$
+
+这里 $\lambda>0$，$S,Z\in\mathcal O_K[t]$，所有实嵌入中的 $D$ 都严格正。因此 $ZG_q=R^2S/D$ 为正密度，$\deg Z\le4s_q-2$。同时，首一除法给 $ZG_q=\lambda G_q+H$，其中 $H$ 整系数。进一步取 $F_m(t)=Z(t)p_0(t^h)^m$；模 $D$ 时 $t^h=-1$、$p_0(-1)=36$，故
+
+$$
+F_mG_q=\lambda36^mG_q+H_m,\qquad H_m\in\mathcal O_K[t].
+$$
+
+只有原周期的系数被乘以 $\lambda36^m$，其余部分是有限代数矩。无需扩域，但 $Z$、$\lambda$ 的高度必须支付。所有嵌入的正密度使内部块 $\Delta$ 无条件非零；完整主行列式 $\Gamma$ 仍在指定关系假设下由 Gram 正定性保证非零。
+
+### 新族自己的完整证书
+
+令 $N=(n+1)^2$、$s=2n+1$，以 $Z_*$ 为全部嵌入系数高度的有理上界，定义
+
+$$
+c_m=MQZ_*108^{-m},\qquad e_m=MQ\lambda36^m a_n^4,\qquad
+f_n=\frac{\lceil\sqrt{N^N}\rceil}{2^{4n^2(n+1)}}.
+$$
+
+Chebyshev 换基和秩至多 $s$ 的周期残差展开给新族有理证书
+
+$$
+\mathcal B=f_nc_m^N,\qquad
+\mathcal C=f_n\sum_{j=0}^{s}\binom Nj c_m^{N-j}e_m^j.
+$$
+
+关系嵌入用 $\mathcal B$，全部嵌入用 $\mathcal C$。同一族的差额为
+$G=\log\sum_{j=0}^{s}\binom Nj((\lambda/Z_*)3888^ma_n^4)^j$；它与旧族的差额公式有高度比因子的区别。
+
+对非零 $\Gamma,\Delta$，定义共同分式理想 $I=\Gamma\mathcal O_K+\Delta\mathcal O_K$。每个素理想处的恒等式 $\max(0,b-a)-b=-\min(a,b)$ 给
+
+$$
+\frac{N\mathfrak d(\Gamma/\Delta)}{|N_{K/\mathbb Q}\Delta|}
+=\frac1{NI},\qquad
+\mathcal Q=\frac{\mathcal B\mathcal C^{r-1}}{NI}.
+$$
+
+这将归一化的完整成本写成共同理想，便于精确 HNF 计算。若 $D_0$ 同时清掉两者的整基分母，横拼乘法矩阵的 HNF 指数为 $g=N(D_0\Gamma,D_0\Delta)$，成本就是 $D_0^r/g$。有理范数的 gcd 无法识别不同素理想分支，不能替代 $I$。恒等改写本身没有带来额外收益。
+
+### 哪些内部因子能够保留下来
+
+在某个局部 DVR 中将同一个完整矩阵清成整矩阵，内部 $t=n^2$ 阶块的 Smith 赋值为 $\alpha_1\le\cdots\le\alpha_t$。沿 $s$ 阶边界展开，每项含至少 $t-s$ 阶内部子式，因而
+
+$$
+v(\det\widehat A)\ge\sum_{j=1}^{\max(0,t-s)}\alpha_j.
+$$
+
+所以共同理想可保留的是内部**较小**的 $t-s$ 个因子；内部行列式的总赋值不能直接充当收益。在整基有理正则表示中，取最小 $r\max(0,t-s)$ 个截断 $p$-Smith 赋值之和 $L_p$，得到统一下界。若同一矩阵用 $p^\ell$ 清分母，则
+
+$$
+v_p(1/NI)\le r\ell N-L_p.
+$$
+
+这仍需对全部素数求和并和解析证书比较。精度截断给下界；其增长分布尚未证明。
+
+### 首极点层为何可以拆成 Hankel 块
+
+内部块权重为整系数多项式 $W(t)=(t^M-1)^2F_m(t)R(t)/D(t)=\sum_{a=0}^{d}w_at^a$。若 $T=d+1+2M(n-1)$ 且 $2p>T$、$p>2M(n-1)$，则
+
+$$
+p^2D^{\mathrm{int}}_{ij,kl}\equiv
+w_{p-1-M(i+k)}\,1_{i+k=j+l}\pmod p.
+$$
+
+按指标差分组得到大小 $n,n-1,\ldots,1$ 的一维 Hankel 块，非零指标差的块出现两次。这使首层普通消元操作数由 $O(r^3n^6)$ 降到 $O(r^3n^4)$；没有墙钟性能结论。模 $p^2$ 及以上须回到完整 Schur 余块，跨块耦合不能丢失。
+
+直接计算接口见 [algorithms.py](../../experiments/results/2026-09-30-arithmetic-integration/algorithms.py)：`bezout_regularizer`、`make_mellin`、`joint_cost`、`high_prime_blocks`、`retained_smith_lower`。验收目标始终是同一无限子列上 $\mathcal Q\to0$，或 $-\log NI+r\log\mathcal C-G\to-\infty$。现有23个有限证书均未过关；新的全阶输入应控制保留因子分布、全部有限处及正则化高度。
 
 ## 其他已审计的迁移接口
 

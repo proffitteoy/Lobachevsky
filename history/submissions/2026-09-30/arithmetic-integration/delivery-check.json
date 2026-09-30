@@ -1,0 +1,20 @@
+{
+  "baseline": "b698cfa1cf68de0f7ae27d200df00d46eaccab00",
+  "remote_branch": "research/bezout-joint-smith-20260930",
+  "remote_new_commit": false,
+  "remote_new_PR": false,
+  "git_apply_check": true,
+  "applied_files_byte_identical": [
+    "experiments/results/2026-09-30-arithmetic-integration/algorithms.py",
+    "experiments/results/2026-09-30-arithmetic-integration/verify.py",
+    "experiments/results/2026-09-30-arithmetic-integration/README.md",
+    "experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md",
+    "experiments/results/2026-09-30-arithmetic-integration/results.json",
+    "experiments/results/2026-09-30-arithmetic-integration/MANIFEST.sha256",
+    "research/routes/arithmetic-integration.md",
+    "research/status.md"
+  ],
+  "full_rows_hashes_verified": true,
+  "source_manifest_verified": true,
+  "patch_sha256": "c478ba6becf542a2867911360b9964835d03cc995a96d70050e04cee617b62be"
+}

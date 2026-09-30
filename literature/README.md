@@ -107,3 +107,6 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 [跨领域稿的来源页](../experiments/results/2026-09-30-crossfield/SOURCES.md)登记 Stanford Smith–McMillan 讲义、Higham 的 Schur 补文章、Daubechies–Saab 的误差整形、Rowland–Yassawi 与 Rampersad–Shallit 的自动机，以及 switched-system 背景。[二维 Mellin 原稿 §10](../experiments/results/2026-09-30-pascal-mellin/REPORT_ZH.md)登记 Brown arXiv:2604.20741v1、Krattenthaler 的 Borchardt 公式与 DLMF 素数渐近；[无限阶续推稿 §11](../experiments/results/2026-09-30-infinite-continuation/REPORT_ZH.md)登记 Kuijlaars 多重正交、Delaygue arXiv:1108.4352v1 的镜像整性判据、Laurent/Hankel–Somos、容量方法及 Uvarov 型压缩。
 
 各提交稿列明其实际阅读范围。本次整合核对文本、来源关系、构造接口及有限代码，未重新取得并独立审读这些外部全文；不把它们追加到仅登记本仓库已核实来源的 manifest.json 与 references.bib。特别是 Delaygue 定理的条件仍按提交稿转述，稿内另给的坏系数推导应与外部定理适用性分开评估。Brown 的有理无理性判据没有直接提供目标周期的数域下降，Borchardt 只用于合法 primitive Cauchy 展开项，固定素数自动机也没有提供全部移动素数的统一高度。
+## 2026-09-30 算法整合轮的引用边界
+
+[算法整合原稿 §9](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)只把 SymPy normalforms 官方文档、Rowland–Yassawi arXiv:1310.8635v2 和 Straub arXiv:2205.09902 的摘要/书目页作为工具背景。没有借这些引用断言完整 Rodrigues 分子的自动性。本轮核对本地来源、直接代数推导接法及有限实现，未重新审读两篇全文；没有新增外部定理作为主证明依赖，因此已核实来源清单和引用库保持原样。

@@ -33,6 +33,7 @@
 | 2026-09-28 群谱与整基联合投影 | [原报告及复算材料](../experiments/results/2026-09-28-joint-projection/lobachevsky_derivation_20260928.md)、[排版阅读版](submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md) | 新族充分大阶非零性、独立二次幂分母及有理 Gram；投影距离与真实约消的联合无限极限未证。 |
 | 2026-09-28 五路线与秩一原子 | [原报告及复算材料](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)、[方法整理](../research/routes/combined-tail-hankel.md) | 组合尾项满秩、单原子共轭界、同时边界 Padé 正规性；新子式完整分母理想的无限阶估计未证。 |
 | 2026-09-30 五轮一般主猜想续推 | [统一方法](../research/methods-overview.md)、[开放接口](../docs/research-main-direction-action.md)、[复算范围](../experiments/README.md) | 线性关系差额、合法全局归一化、合流矩全阶证书障碍、二维周期边界与固定素数自动机；完整净量仍未闭合。 |
+| 2026-09-30 算法整合续推 | [原报告](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)、[二维构造](../research/routes/mellin-constructions.md)、[原完整和算术](../research/routes/rodrigues-arithmetic.md) | 原域 Bézout 正则化、共同理想、内部 Smith 保留界、首层 Hankel 化和完整分子局部恢复；两族的无限总预算均未完成。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -186,3 +187,18 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 23 包逐
 前四轮13个验证器在隔离副本运行通过，核心JSON、CSV及五个自动机证书排除运行时间和环境字段后一致；第五轮标准库构造器的18个有限实例通过。范围与解释见[实验索引](../experiments/README.md)。这些复算不独立审定全阶证明，主猜想和原BLOCKER仍未证明。
 
 当前阅读页按一般目标重整：具体实例仍可从原稿与历史找回；新的数学接口直接暴露全局对象、完整成本和待交付的无限量词。没有把已失败的证书结构写成猜想被否定。
+
+## 2026-09-30 算法整合轮：来源、选择与复算
+
+报告固定读取 `b698cfa1cf68de0f7ae27d200df00d46eaccab00`（#026）。[原交付说明](submissions/2026-09-30/arithmetic-integration/README_DELIVERY.md)和[交付检查自述](submissions/2026-09-30/arithmetic-integration/delivery-check.json)保留原字节；其中远端分支和补丁应用状态属于提交者记录，本轮没有重新核验这些远端状态。
+
+| 输入及保留结果 | SHA-256 |
+|---|---|
+| `Lobachevsky_算法整合研究包_20260930.zip` | `65f2d465af706568872af60365f32cdd6f6b5cfb3f7c725f11694f5c6b5ab81f` |
+| 独立报告与[包内原报告](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md) | `9b465d0fd04fc90c917c1aa0708a1480299a5f3d3933582c17bed0d13c1a0e09` |
+| [完整整数结果](../experiments/results/2026-09-30-arithmetic-integration/full-exact-results.json) | `367de220547d4a736cc77170c32ad8e2385553c422bb457b2a1e0e7d072e2cb2` |
+| 原补丁 `changes.patch`，重复表示退役 | `c478ba6becf542a2867911360b9964835d03cc995a96d70050e04cee617b62be` |
+
+14个ZIP文件全部核对安全路径及CRC。保留实验目录中6个必要文件（报告、代码、摘要、清单、说明），另保留完整整数结果和2个交付来源文件。两份既有依赖与相邻 Mellin 目录逐字节相同，直接复用；补丁及其候选状态页、路线页的信息已融入现有 MAIN、引理、状态、方法和接口，未建立重复阅读入口。实验目录5项清单及源码哈希逐项匹配。完整核验后删除根目录重复ZIP和独立报告。
+
+Python 3.12.0rc3、SymPy 1.14.0在隔离副本完成本轮全部精确回归。完整结果仅Python版本字段不同；摘要另有Windows源码路径分隔符差异，统一后所有字段相同。三个完整记录数组哈希相同，23个新族净证书均未小于1；其余范围见[实验索引](../experiments/README.md)。全阶结构命题来自报告内证明，有限复算未审定全部证明。新增局部恢复接入分母理想引理，原主线BLOCKER仍未完成。
