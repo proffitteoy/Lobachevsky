@@ -196,6 +196,10 @@ $$
 
 直接计算接口见 [algorithms.py](../../experiments/results/2026-09-30-arithmetic-integration/algorithms.py)：`bezout_regularizer`、`make_mellin`、`joint_cost`、`high_prime_blocks`、`retained_smith_lower`。验收目标始终是同一无限子列上 $\mathcal Q\to0$，或 $-\log NI+r\log\mathcal C-G\to-\infty$。现有23个有限证书均未过关；新的全阶输入应控制保留因子分布、全部有限处及正则化高度。
 
+### 正基线不能当作真实成本下界
+
+[素数幂续稿 §0](../../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md)明确撤回此前聊天中由正三次基线推断路线失败的说法。局部式 $v_p(1/NI)\le r\ell N-L_p$ 中，清分母正基线还须减去共同理想收益；只对正基线求和不能给真实成本下界。共同分式理想在其他有限处可以有正赋值，成本相应为负。一个素数窗口的正贡献不足以排除完整净证书趋零。原稿作为历史保留，当前路线继续开放。
+
 ## 其他已审计的迁移接口
 
 无限阶续推稿还证明：原始尾项递推在无限多个移动素数处有不可消去的极项，故不能用固定有限局部化中的有限种子 Laurent 表示覆盖整个序列；自然镜像对数伴随及指定周期加权指数级数也有显式坏系数和公分母增长下界。这些结论只限制报告定义的接法。它们没有证明个别子式、子列或不同递推无法额外约消，更没有给出原 BLOCKER 的分母下界。

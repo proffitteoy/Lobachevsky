@@ -55,3 +55,13 @@ v_pN\mathfrak d(b_m)=\sum_{i=1}^r\max(0,c-\nu_i)
 $$
 
 这只需模 $p^c$ 的乘法矩阵，$c=0$ 时成本为零。完整分子的尾权重公式及多层消元见[算术路线](../../research/routes/rodrigues-arithmetic.md)。实现同时计入归一化素因子，包括大于 $T$ 的素数；按所有 $p\le T$ 及所有 $p\mid A_m$ 复原全局范数。此局部恢复公式是 (D1) 的具体计算形式，最后的无限阶估计仍未建立。
+
+## 指定素数幂轨道的精确局部指数
+
+[素数幂续稿 §§3—5](../../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md)固定 $k$ 与奇素数 $p>4hk+r$，对 $m=kp^s$ 给出扭转完整整分子的稳定模幂展开。其首层为截断没有 $+r$ 的有限代数数 $C_k^{(0)}(q)$，该族的每个基阶有理矩阵非退化。若该首层在所有 $p$ 分支为单位，(D1) 精确给
+
+$$
+v_pN\mathfrak d(b_{kp^s})=r(2s+v_pA_{kp^s}).
+$$
+
+当 $k=1$ 时，除一个明确的有限坏素数集外，所有 $s\ge1$ 有 $v_pN\mathfrak d(b_{p^s})=2rs$。量词、坏集及稳定公式见[算术正文](../../research/routes/rodrigues-arithmetic.md)。此等式只涉及一个素数；其对数级成本不能直接决定阶数级的完整净预算。

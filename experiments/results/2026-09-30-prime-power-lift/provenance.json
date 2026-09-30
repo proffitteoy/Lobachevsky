@@ -1,0 +1,15 @@
+{
+  "remote_baseline": "a23fc19f394bbc4e5aa7d2fe87485c8bdda9fa2f",
+  "remote_writes": false,
+  "source_artifacts": [
+    {
+      "name": "Lobachevsky_证明闭合核查_20260930.zip",
+      "sha256": "fdfb5d69ce8ea9b6601ddafa6cb8707a87b1e58253213b09b83f1e0877297a84"
+    }
+  ],
+  "preserved_dependencies": {
+    "2026-09-30-arithmetic-integration/algorithms.py": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+    "2026-09-30-pascal-mellin/core.py": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+    "2026-09-30-pascal-mellin/verify_mellin.py": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a"
+  }
+}

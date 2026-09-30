@@ -1,0 +1,12 @@
+{
+  "CLOSURE_REVIEW_ZH.md": "a398da7cb2b7126ae35252aa29dc443c53e0bdde5fac006a7d2ec80553f291b2",
+  "README.md": "faa57ac0cc928dae55ecdf5baded85ca2fd679a1c340642bf1177f9819e9c5e2",
+  "bridge_countermodel.json": "8f39e393f2f0b00ada0e76be0543c9484142969a90379ddd0948269c02500762",
+  "check_bridge_countermodel.py": "1272f1ef45a98c16c2485e0fc24bf097b1c70fa5b090acca75bfb35961b1ad17",
+  "check_main_budget.py": "4b000a7dc81d96128532a0f0b8b0ced7d5bda36e08bb48f68246bc3ace8ad76a",
+  "dependencies/2026-09-30-arithmetic-integration/algorithms.py": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+  "dependencies/2026-09-30-pascal-mellin/core.py": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+  "dependencies/2026-09-30-pascal-mellin/verify_mellin.py": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+  "main_budget.json": "e3bb6d8f0a795e7b31b7811a80817fe07388e034d9ea7ff9585eb10329a6ed39",
+  "requirements.txt": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
+}

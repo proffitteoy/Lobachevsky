@@ -1,0 +1,13 @@
+{
+  "all_result_fields_equal_except": [
+    "elapsed_seconds"
+  ],
+  "comparison_passed": true,
+  "elapsed_seconds": {
+    "original": 4.934237576000214,
+    "reproduced": 4.919451405000018
+  },
+  "independent_zip_extraction": true,
+  "remote_writes": false,
+  "new_global_net_certificates_tested": 0
+}

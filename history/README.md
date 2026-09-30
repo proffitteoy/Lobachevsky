@@ -34,6 +34,8 @@
 | 2026-09-28 五路线与秩一原子 | [原报告及复算材料](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)、[方法整理](../research/routes/combined-tail-hankel.md) | 组合尾项满秩、单原子共轭界、同时边界 Padé 正规性；新子式完整分母理想的无限阶估计未证。 |
 | 2026-09-30 五轮一般主猜想续推 | [统一方法](../research/methods-overview.md)、[开放接口](../docs/research-main-direction-action.md)、[复算范围](../experiments/README.md) | 线性关系差额、合法全局归一化、合流矩全阶证书障碍、二维周期边界与固定素数自动机；完整净量仍未闭合。 |
 | 2026-09-30 算法整合续推 | [原报告](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)、[二维构造](../research/routes/mellin-constructions.md)、[原完整和算术](../research/routes/rodrigues-arithmetic.md) | 原域 Bézout 正则化、共同理想、内部 Smith 保留界、首层 Hankel 化和完整分子局部恢复；两族的无限总预算均未完成。 |
+| 2026-09-30 证明闭合核查 | [原报告](../experiments/results/2026-09-30-closure-review/CLOSURE_REVIEW_ZH.md)、[当前边界](../proof/BLOCKER.md) | 自动性桥接的一般反例；30个原主判据未过关。反例不否定主猜想，条件性约化不度量证明距离。 |
+| 2026-09-30 素数幂提升与局部极点 | [原报告](../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md)、[统一算术正文](../research/routes/rodrigues-arithmetic.md) | 指定轨道增长精度、首层全基阶非退化、精确局部分母及固定平移限制；其余有限处的总预算仍未建立。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -202,3 +204,20 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 23 包逐
 14个ZIP文件全部核对安全路径及CRC。保留实验目录中6个必要文件（报告、代码、摘要、清单、说明），另保留完整整数结果和2个交付来源文件。两份既有依赖与相邻 Mellin 目录逐字节相同，直接复用；补丁及其候选状态页、路线页的信息已融入现有 MAIN、引理、状态、方法和接口，未建立重复阅读入口。实验目录5项清单及源码哈希逐项匹配。完整核验后删除根目录重复ZIP和独立报告。
 
 Python 3.12.0rc3、SymPy 1.14.0在隔离副本完成本轮全部精确回归。完整结果仅Python版本字段不同；摘要另有Windows源码路径分隔符差异，统一后所有字段相同。三个完整记录数组哈希相同，23个新族净证书均未小于1；其余范围见[实验索引](../experiments/README.md)。全阶结构命题来自报告内证明，有限复算未审定全部证明。新增局部恢复接入分母理想引理，原主线BLOCKER仍未完成。
+
+## 2026-09-30 素数幂与闭合核查两轮
+
+两份报告均声明读取 #027：`a23fc19f394bbc4e5aa7d2fe87485c8bdda9fa2f`。素数幂包的来源JSON引用闭合核查包，其SHA-256与本次收到的实际容器一致；该依赖说明核查先于后续提升。远端读取与未写入状态按提交者记录保留，本轮没有重新核验远端。
+
+| 输入 | SHA-256 |
+|---|---|
+| 素数幂ZIP | `bbfc6afc085d25efdc1d27657c5de5878618e6ee3813733ba962afc61a7f8bb1` |
+| 独立素数幂报告与[保留原报告](../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md) | `34a6d6f52b20d15d9dd744dde5d1483b9003fe2ab12b0ec46ff93c7f406749c2` |
+| 闭合核查ZIP | `fdfb5d69ce8ea9b6601ddafa6cb8707a87b1e58253213b09b83f1e0877297a84` |
+| 独立闭合报告与[保留原报告](../experiments/results/2026-09-30-closure-review/CLOSURE_REVIEW_ZH.md) | `a398da7cb2b7126ae35252aa29dc443c53e0bdde5fac006a7d2ec80553f291b2` |
+
+两个容器共23个文件经安全路径、CRC及清单覆盖核对。分别保留9个和8个新增文件；各包的3份相同依赖直接复用既有算术/Mellin源码，原清单的依赖路径由[复算布局](../experiments/README.md)明确映射。17个保留文件与原容器逐字节一致，独立报告也相同；核验后删除根目录4份重复输入。
+
+三份验证器在隔离组装目录完整运行通过，三份结果JSON排除Python版本与运行时间后所有字段与冻结结果相同。环境为Python 3.12.0rc3、SymPy 1.14.0、mpmath 1.3.0。来源JSON中的“独立解压复算”是提交者自述；本轮只声明自己实际执行的复算范围，不据此声称独立同行审定。
+
+当前正文维护两项重要边界：自动性等通用性质不能单独桥接点值无关性；正成本基线或指定素数处等式不能变成全局失败下界。增长精度与精确局部分母仍是有效的新工具，原完整净量的无限估计继续开放。历史原稿不静默修订，纠正与后续接口在MAIN、BLOCKER、算术正文和方法总览统一记录。

@@ -21,6 +21,30 @@ $$
 
 这就是 [BLOCKER 的命题 B](../proof/BLOCKER.md)。新增 `rodrigues_local(C,q,m,p)` 已用完整分子与多层 Smith 精确恢复 $v_pN\mathfrak d(b_m)$，包括归一化重叠。全局支持为所有 $p\le4hm+r$ 及所有 $p\mid A_m$。具体输入和局部公式见 [Rodrigues 算术](../research/routes/rodrigues-arithmetic.md)。缺的是这些精确局部成本随阶数增长的统一总量估计；此有限算法尚未成为有界状态自动机。
 
+### 素数幂子列的具体剩余接口
+
+最新[局部定理](../research/routes/rodrigues-arithmetic.md)允许固定一个避开明确有限坏集的奇素数 $p>4h+r$。对 $m_s=p^s$，已有 $v_pN\mathfrak d(b_{m_s})=2rs$。设 $e_\ell(m)=v_\ell N\mathfrak d(b_m)$，真正需要的其余成本为
+
+$$
+H_{\ne p}(m_s)=\sum_{\substack{\ell\ \mathrm{prime}\\\ell\ne p}}e_\ell(m_s)\log\ell.
+$$
+
+在每个固定可能关系方向下，证明同一轨道（或其无限子列）上的完整验收量趋零。一个可核对的充分输入是存在 $\varepsilon>0$，使充分大子列阶数满足
+
+$$
+H_{\ne p}(m_s)\le(\log4096-\varepsilon)m_s.
+$$
+
+因为该 $p$ 的成本只有 $2r\log m_s$，R8 的误差上界即给净量趋零。此估计仍未证明；必须覆盖全部其他素数、归一化支持和同一固定方向，不能把不同素数各自的轨道合并计账。
+
+`stable_jet(C,q,k,p,alpha)` 对 $p>4hk+r$ 返回所有 $s\ge\alpha$ 共用的扭转完整分子剩余类；`leading_coefficient(C,q,k)` 返回截断不含 $+r$ 的 $C_k^{(0)}$；`first_tail_lift(k,p,J)` 返回实际尾和模 $p^2$ 的完整修正。实现见 [lift.py](../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/lift.py)。增长精度信息已建立，全部其余有限处预算尚未建立。
+
+### 闭合验收与不成立的一般桥接
+
+[闭合核查](../experiments/results/2026-09-30-closure-review/CLOSURE_REVIEW_ZH.md)的代数反例说明：全嵌入指数逼近、每阶非零、Galois 矩阵可逆和全部固定精度联合自动性不能直接验收。新贡献须证明实际权重在变动素数和变动精度下的定量成本。
+
+若不用趋零子列，也可对每个固定假定关系证明存在某阶满足 $b_m(q)\ne0$ 且严格 $\mathcal N_m(q)<1$。这仍是覆盖全部固定对象的证明任务，不能由有限方向扫描替代。原 BLOCKER 的量词和净量定义保持原式。
+
 ## 全局归一化 Hankel
 
 **输入。** [Hankel 路线](../research/routes/combined-tail-hankel.md)中固定的非零子式 $\gamma_B$、全局正有理缩放 $\alpha_B$、$\delta_B=\alpha_B\gamma_B$，以及同一子式的有理界 $\mathscr A_B,\mathscr C_B$。已有非零选择、边框列恒等式、单列分母整性和原始矩阵的完整两层 Smith 上界。

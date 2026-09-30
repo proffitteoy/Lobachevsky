@@ -110,3 +110,8 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-30 算法整合轮的引用边界
 
 [算法整合原稿 §9](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)只把 SymPy normalforms 官方文档、Rowland–Yassawi arXiv:1310.8635v2 和 Straub arXiv:2205.09902 的摘要/书目页作为工具背景。没有借这些引用断言完整 Rodrigues 分子的自动性。本轮核对本地来源、直接代数推导接法及有限实现，未重新审读两篇全文；没有新增外部定理作为主证明依赖，因此已核实来源清单和引用库保持原样。
+## 2026-09-30 素数幂与闭合核查的引用边界
+
+[素数幂原稿 §9](../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md)记录提交者核对DLMF §25.15(i)（25.15.1、25.15.2、25.15.6）及§27.8、27.8.6，正文展开所需的有限字符矩阵、诱导字符与Euler乘积尾界推导。[闭合核查 §4](../experiments/results/2026-09-30-closure-review/CLOSURE_REVIEW_ZH.md)记录读取CDT arXiv:2510.04156v1 HTML §2.1、Theorem 2.1及相关说明，未补齐目标所需输入和正预算。
+
+本地整合检查两份正文的逻辑边界及有限实现，没有重新审读这些外部全文，不把提交者查阅范围升级为本地独立文献核验。Rowland–Yassawi仍是背景，未提供本对象的全局高度界。既有已核实来源清单与引用库保持原样。
