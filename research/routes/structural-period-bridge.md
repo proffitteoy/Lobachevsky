@@ -173,3 +173,13 @@ $$
 [多对数收缩报告](../structural-period/POLYLOGARITHM_CONTRACTION_ZH.md)及[审定](../structural-period/POLYLOGARITHM_CONTRACTION_REVIEW_ZH.md)另给DHK判据、高度、伴生Li₁关系与独占有限支持的全参数检验。实Möbius收缩存在，但“小模”并未消去高度和log伴生项；预Bloch符号层保留−[t]。
 
 [有限theta数值附录](../structural-period/checks/finite-theta-qa/QA_REPORT_ZH.md)只核固定点符号和归一化，不替代证明。**本轮新主题是整双解唯一性与谱网格不可整插值；没有获得算术下降或主猜想证明。**
+
+## 16. 后裔行列式有限乘积与共同单位小点独立
+
+[完整后裔行列式](../structural-period/QUANTUM_DETERMINANT_SELBERG_ZH.md)及[独立审定](../structural-period/QUANTUM_DETERMINANT_SELBERG_REVIEW_ZH.md)通过真实收敛Andréief积分、精确Φ/Γ规范与van de Bult dual-rank0定理，得到全部D×D后裔矩形detY的有限指数/sine乘积。文献level为A+C=2κ，hook轮廓、两侧B域、完整c相位及n残数Jacobian逐项核准。Imτ>0时det非零；P=2根点的零阶为k floor((k/2+r)/2)。这是全部后裔的det约束，不是每个矩阵元或单根CRT周期的代数评价。
+
+[单点CM域VZ扩展](../structural-period/CM_DILOGARITHM_EXTENSION_ZH.md)及[严审](../structural-period/CM_DILOGARITHM_EXTENSION_REVIEW_ZH.md)补足复扇区真实平移盒同伦、非零慢主项、log快余项及全共轭范数。满足指定dominant pair全正单位假设时，充分大单位幂的小点获得F上线性独立的1、log、log²、Li₂四数。原文K余项遗漏项已修复并保留版本记录；此单点结论本身不推出多点联合独立。
+
+进一步的[多log共同Hermite–Padé系统](../structural-period/MULTILOG_HERMITE_PADE_ZH.md)及[独立审定](../structural-period/MULTILOG_HERMITE_PADE_REVIEW_ZH.md)给一般r的weight≤2圆分alphabet函数独立、共同type-I构造、Fischler导数行满秩、divided-derivative整分母与完整关系行列式范数预算。在固定CM域和指定全正单位下，充分大共同单位幂倒数处获得联合q=r(r+7)/2数的F线性独立；两个目标根对应r=3、q=15。这是具体系统的小点联合独立，未宣称一般G函数small-point理论的文献首创。
+
+**两类正向结果均未完成原目标下降。** det有限乘积不消去单个过滤period的ℓ-Kummer类；小点联合列表不包含原固定log(1−ζ)、π²和Li₂(ζ)的period系数。原Rodrigues w整数格、联合根单位径向次数下降及主猜想仍未证明。

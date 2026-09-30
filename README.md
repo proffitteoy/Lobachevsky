@@ -33,3 +33,5 @@
 2026-09-30 有限连接：[真实积分的D项显式模双theta配对](research/structural-period/FINITE_QUANTUM_THETA_PAIRING_ZH.md)已审定，整数μ有固定圆分q系数和固定Puiseux整数T格，每项满足双系统。根单位联合径向次数下降仍开放，主猜想未证。
 
 2026-09-30 解析边界：[整μ双解唯一性及谱网格不可整插值](research/structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md)已审定。局部全阶投影虽保持双网格递推，无法保留原连续双系统的μ整性；[根单位联合边界](research/structural-period/QUANTUM_ROOT_UNITY_PAIRING_ZH.md)仍只给整体交叉连接，尚无新算术下降或主猜想证明。
+
+2026-09-30 两项正向结果：[全部后裔det有限乘积与小点联合独立](research/routes/structural-period-bridge.md#16-后裔行列式有限乘积与共同单位小点独立)已分别严审。它们不等价于单目标period下降，也未证明原主猜想。

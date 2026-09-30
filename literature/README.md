@@ -215,3 +215,12 @@ Ramis–Sauloy–Zhang，*Local analytic classification of q-difference equation
 Garoufalidis–Zagier正式论文Lemma2.1的Pochhammer渐近另按有限分组重算，Theorem3.1的正定Nahm主导定理未移植到本双边和。[联合根单位边界审定](../research/structural-period/QUANTUM_ROOT_UNITY_PAIRING_REVIEW_ZH.md)区分外部首常数与尚未完成的全块渐近。
 
 David–Hirata-Kohno–Kawashima：[arXiv:2010.09167v2](https://arxiv.org/html/2010.09167v2)，已核Theorem1、Remark1与定量判据；Zsigmondy 1892：[原文扫描](https://zenodo.org/records/2131326)，核印刷p283及真实例外。[收缩及高度审定](../research/structural-period/POLYLOGARITHM_CONTRACTION_REVIEW_ZH.md)保留Li₁/log伴生项、预Bloch的−[t]与独占素理想支持，未得到一般关系转换。
+
+## Hyperbolic行列式与共同小点Padé（2026-09-30）
+
+- F. J. van de Bult，*Hyperbolic Hypergeometric Functions*，2007博士论文：[原文](https://pure.uva.nl/ws/files/4364984/53985_vdbult_tekst.pdf)。已核§5.1/5.2规范、Definitions5.3.14–17、5.5.2、Theorem5.5.11末式及m=0说明，并渲染PDF181页/正文180页确认平方外1/2。文献level t=2κ，非κ；实际hook及B域另逐项核准。[应用与审定](../research/structural-period/QUANTUM_DETERMINANT_SELBERG_REVIEW_ZH.md)
+- Carlo Viola、Wadim Zudilin，*Linear independence of dilogarithmic values*，MPIM2014-26原稿，正式J. Reine Angew. Math.736（2018），193–223：[原文](https://archive.mpim-bonn.mpg.de/1914/1/preprint_2014_26.pdf)。核Lemma2.6、Lemma3.3、Proposition3.1及相关轮廓；原文只给特定有理实参数独立性。[单点CM扩展及独立同伦/范数证明](../research/structural-period/CM_DILOGARITHM_EXTENSION_REVIEW_ZH.md)为本项目适用推导
+- Stéphane Fischler，*Shidlovsky’s multiplicity estimate and irrationality of zeta values*，Journal of the Australian Mathematical Society105（2018），145–172，online2018-06-18：[正式论文](https://www.imo.universite-paris-saclay.fr/~stephane.fischler/caract.pdf)。实际核正文147–148页Theorems1.1–1.2；此处使用普通点数值导数行满秩，未假设每个对角Padé指标normal
+- Fischler–Rivoal，*Linear independence of values of G-functions*：[作者稿](https://rivoal.perso.math.cnrs.fr/articles/gfndio.pdf)，所读PDF内部日期2018-02-25。第3页用于核查既有Chudnovsky小点/高度背景；该页所引1984/1985原文没有冒称已全文阅读。[共同Padé适用推导及限定](../research/structural-period/MULTILOG_HERMITE_PADE_ZH.md)不宣称small-point方向首创
+
+源PDF只链接；新稿均有独立审定。完整det评价与小点联合独立仍不控制原固定period系数或单根Kummer下降。

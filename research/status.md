@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想仍未证明。** 新已审结果有两类：[全部后裔detY的精确有限乘积](structural-period/QUANTUM_DETERMINANT_SELBERG_ZH.md)，以及[共同单位小点的多log联合独立](structural-period/MULTILOG_HERMITE_PADE_ZH.md)（固定CM域、单位根alphabet及指定全正单位；两个目标根给联合15数）。前者约束整个后裔矩形，后者只处理代数Taylor系数的小点列表；两者均不等于单目标period下降，不包含原固定log/π²/圆分period的独立性。原Rodrigues w格、根单位联合径向次数下降及主线BLOCKER仍开放。以下历史阶段记录保留。
+
+## 历史接口摘要：整双解唯一性阶段（2026-09-30）
+
 **主猜想仍未证明。** [整μ双解唯一性与谱网格不可整插值](structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md)已[独立审定](structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_REVIEW_ZH.md)：全部flat twists的截面计算及Atiyah椭圆丛分类表明，在已核准Gaussian轮廓域，原I张成整双解空间，其descendant矩形满秩。此前合法的rank-one局部谱网格不能整μ插值；直接有限descendant整延拓有非零q缺陷。[联合根单位边界](structural-period/QUANTUM_ROOT_UNITY_PAIRING_ZH.md)仅闭合整体交叉连接和外部Pochhammer首项，未完成全块联合渐近。固定系数域扩大后旧ℓ-Kummer类仍非零；[多对数收缩检验](structural-period/POLYLOGARITHM_CONTRACTION_ZH.md)也未把原关系送入已证独立性定理。算术下降与主线BLOCKER仍开放。以下保留历史阶段结果及其当时边界。
 
 ## 历史接口摘要：显式有限theta配对阶段（2026-09-30）
