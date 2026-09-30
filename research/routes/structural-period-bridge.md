@@ -233,3 +233,13 @@ $$
 [Angelesco 实分析](../structural-period/PRIMITIVE_ANGELESCO_ANALYSIS_ZH.md)给同一权重固定次数余因子的真实系数率和精确 moment 接口。M≥1024 时失败的是显示的无抵消绝对值证书，不是实际 Norm 下界；signed primitive 衰减、真实理想和全部嵌入净量仍未闭合。
 
 [显式 Eisenstein cocycle](../structural-period/EISENSTEIN_EXPLICIT_COCYCLE_ZH.md)及[审定](../structural-period/EISENSTEIN_EXPLICIT_COCYCLE_REVIEW_ZH.md)给单一 dilogarithm coboundary、固定域有限代数和及固定整数格；未找到所需 escape 元素，未完成全部地方/能量预算。
+
+## 22. Signed率的有限判定、完整dyadic矩阵与两类几何对象
+
+[primitive signed主稿](../structural-period/PRIMITIVE_SIGNED_SADDLES_ZH.md)经[相位](../structural-period/PRIMITIVE_SIGNED_PHASE_REVIEW_ZH.md)和[有效性](../structural-period/PRIMITIVE_SIGNED_EFFECTIVE_REVIEW_ZH.md)审定，把同一实际次数齐次化的 W^nS_n 积分写成有限正相位群。代数Morse/Dirichlet germ、紧支撑holonomic消去及最低shift多项式给全阶消失的有限精确jet判据；[全有理方向率旗标](../structural-period/PRIMITIVE_SIGNED_DIRECTION_FLAGS_ZH.md)及[审定](../structural-period/PRIMITIVE_SIGNED_DIRECTION_FLAGS_REVIEW_ZH.md)据此分类真实指数与有限幂损失。固定s模型全n恒零与原实际s_n族仅最终恒零必须区分，不能从序列映射推出单次period单射。原关系下t=0的条件性非零已另审，但实际率与同一理想净量仍须合账。
+
+[Chebyshev代价](../structural-period/PRIMITIVE_CHEBYSHEV_TRADEOFF_ZH.md)和[峰高resultant](../structural-period/PRIMITIVE_CRITICAL_RESULTANT_ZH.md)给全参数峰高分裂、degree-saving角权最终变号与精确峰乘积；不把临界点扩域当原圆分域。另一边，[专用binomial归一化格](../structural-period/GEOMETRIC_BINOMIAL_SPECIFIC_NORMALIZATION_ZH.md)、[完整大素数profile](../structural-period/GEOMETRIC_LARGE_PRIME_PROFILE_ZH.md)及[第二层密度](../structural-period/GEOMETRIC_SECOND_LAYER_DENSITY_ZH.md)作用于原 H_L^(2n) 正幂族的raw辅助数。两族不能直接拼成完整norm证书；primitive 的p≤2n profile还须同步计入 S_n 系数。
+
+Catalan固定residual方面，[真实termwise gcd](../structural-period/RESIDUAL_TRUE_TERMWISE_GCD_ZH.md)排除只剥各项公内容的方案；[求和后dyadic内容](../structural-period/RESIDUAL_SUM_DYADIC_ZH.md)、[G₂识别](../structural-period/RESIDUAL_G2_IDENTIFICATION_ZH.md)和[完整矩阵](../structural-period/RESIDUAL_MATRIX_DYADIC_SMITH_ZH.md)进一步核准同一2-adic对象及全矩阵条件数。在固定假想有理G=a/q下，最终 v₂(q^SdetR)=SN+C_S+Sκ；剥完整2部、保留odd真实termwise gcd后仍留正的二次预算。odd primes最终求和消去尚未被控制，已知G₂无理性不传递为实Catalan无理性。
+
+Eisenstein方面，[有理cocycle下降](../structural-period/EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)把原有理方向送入固定Qπ²格；[mixed rank2](../structural-period/EISENSTEIN_MIXED_NEUTRAL_RANK_ZH.md)和[曲面](../structural-period/EISENSTEIN_MIXED_STABILIZER_SURFACE_ZH.md)给真实scalar symmetry及特定annulus，新增level与共同分母率未免费改善。[Euclidean blind递推](../structural-period/EISENSTEIN_EUCLIDEAN_BLIND_REDUCTION_ZH.md)只判原forcing指定族；[heavy zero-cusp修复](../structural-period/EISENSTEIN_ZERO_CUSP_NEUTRAL_REPAIR_ZH.md)保留mixedγ和原η，消除π²极点后给两个实际有限Puiseux正则分支。尚未给达到所需门槛的容量、全部cusps及能量；不包含未审的一般zero-cusp通式。

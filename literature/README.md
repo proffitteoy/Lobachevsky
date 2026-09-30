@@ -265,3 +265,12 @@ CDT 已列主文的整数行输入、积分 τ♯ 和任意矩阵 τ♭♭ 用�
 - [DLMF 25.16.3](https://dlmf.nist.gov/25.16.E3)用于完整 prime-power 求和的 ψ(x)=x+o(x)。[预算审定](../research/structural-period/RESIDUAL_ODD_BUDGET_REVIEW_ZH.md)已重跑纯有理常数证书，不以有限 prime/minor 表推渐近
 
 [显式cocycle审定](../research/structural-period/EISENSTEIN_EXPLICIT_COCYCLE_REVIEW_ZH.md)以完整 Mellin 推导为依据，未完成的 Sczech/Stevens 规范对照不作为论据。源 PDF 只链接。
+
+## 有效period判零与同对象2-adic识别（2026-09-30）
+
+- Oaku，[Algorithms for integrals of holonomic functions over domains defined by polynomial inequalities](https://arxiv.org/abs/1108.4853v2)，v2日期2011-10-29，核印刷p15 Theorem1、p18 Algorithm4及[作者勘误](https://www.lab.twcu.ac.jp/oaku/JSC2013errata.pdf)。实际signed实现用平方代换变成紧支撑光滑代数积分，直接Alg4；没有省掉proper support，也没有使用未修正Alg8。Chyzak [2011讲义](https://www.numdam.org/item/10.5802/ccirm.14.pdf) pp.23–24与Lairez [1404.5069v3](https://arxiv.org/abs/1404.5069v3) pp.1–2只作有效闭包背景，不替代当前相位/π/有限jet证明
+- Beukers，[Irrationality of some p-adic L-values](https://webspace.science.uu.nl/~beuke106/padicL.pdf)，作者稿2007-01-23：核引言Θ、R定义，Cor4.5，Prop5.1，Theorem7.2、Cor7.3与Appendix。PDF p7半差公式漏1/2、p9证明末行ζ符号与定义不一致，已逐式重建并核正。只有经过同一Tate disk唯一性证明后，才把已知ζ₂(2)无理性用于本文Euler G₂
+- 已列Calegari–Dimitrov–Tang ICM稿本轮另核§5 (5.9)–(5.11)：实连接有额外π²项，2-adic连接不同。不会将2-adic无理性搬成实Catalan结论
+- [DLMF 18.5.2](https://dlmf.nist.gov/18.5.E2)用于Chebyshev U的规范；resultant符号由定义直接核算。峰点的扩域不是原圆分域的免费替代
+
+[完整dyadic矩阵审定](../research/structural-period/RESIDUAL_MATRIX_DYADIC_SMITH_REVIEW_ZH.md)明确区分真实termwise公内容、最后2部和未控odd求和消去。[signed有效审定](../research/structural-period/PRIMITIVE_SIGNED_EFFECTIVE_REVIEW_ZH.md)把一般holonomic工具限定为当前原始族的具体应用，没有宣称新的一般闭包定理。所有源PDF只链接。

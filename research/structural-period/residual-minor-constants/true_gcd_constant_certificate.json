@@ -1,0 +1,9 @@
+{
+  "strict_interval": [
+    "0.20010895929",
+    "0.20010895932"
+  ],
+  "greater_than_0_2001": true,
+  "expression": "L(1/20)-log(2)/400",
+  "method": "reviewed rational L enclosure plus 100-term rational atanh log(2) enclosure"
+}

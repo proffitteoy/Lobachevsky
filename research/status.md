@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想、原主线BLOCKER及完整范数净量仍未证明。** [primitive W^nS_n 的真实signed率](structural-period/PRIMITIVE_SIGNED_SADDLES_ZH.md)现有有效有限jet判零和[全方向旗标](structural-period/PRIMITIVE_SIGNED_DIRECTION_FLAGS_ZH.md)，按实际s_n齐次化；t=0原关系下条件性最终非零保留。它不能直接配上属于另一族 H_L^(2n) 的[raw大素数profile/第二层密度](structural-period/GEOMETRIC_LARGE_PRIME_PROFILE_ZH.md)，primitive的小素数还须计S_n系数。[Catalan完整dyadic矩阵](structural-period/RESIDUAL_MATRIX_DYADIC_SMITH_ZH.md)已控制同一固定minor的全部2部，odd求和后消去仍开放；G₂已严格识别为已知无理的2-adic值，不等于实G。[Eisenstein mixed与zero-cusp修复](structural-period/EISENSTEIN_ZERO_CUSP_NEUTRAL_REPAIR_ZH.md)给实际解析分支，尚无完整容量/能量预算。真实半周期接口仍须保留其它嵌入的ξ_σ；普通M-step的period消去纠正继续有效。以下历史保留。
+
+## 历史接口摘要：真半周期与本原条件性非零阶段（2026-09-30）
+
 **主猜想及完整范数净量仍未证明。** [真实半周期 residual](structural-period/ANTIPERIODIC_RESIDUAL_INTERFACE_ZH.md)现已保留原 period、证明系数矩阵满秩及共同增长的 Selberg 主项；普通[M-step 恒等消去的纠正](structural-period/RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)继续有效。其它嵌入的 ξ_σ 与整数化成本未消失。[同一 primitive 权重](structural-period/PRIMITIVE_TRUNCATED_LOG_DENOMINATOR_ZH.md)取得更强格，且 t=0 在指定嵌入假定非零关系下已[最终非零](structural-period/PRIMITIVE_CONDITIONAL_NONVANISHING_ZH.md)；准确剩余是 signed 实衰减与真实分母全嵌入净量，不再笼统列关系方向非零未证。[粗 tail 的全层显示预算](structural-period/RESIDUAL_ALL_LEVEL_GCD_ZH.md)失败及[大 M 的绝对值证书边界](structural-period/PRIMITIVE_ANGELESCO_ANALYSIS_ZH.md)均不等于真实最小理想或实际 Norm 的下界。Eisenstein 仍缺有效 escape/全部地方能量；原主线 BLOCKER 保留。以下历史保留。
 
 ## 历史接口摘要：M-step 纠正与本原网格阶段（2026-09-30）

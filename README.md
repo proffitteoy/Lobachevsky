@@ -45,3 +45,5 @@
 2026-09-30 范围纠正与补充：[普通 M-step 已恒等杀掉目标 period；本原系数格和实际预算边界](research/routes/structural-period-bridge.md#20-m-step-范围纠正本原系数格与真实预算边界)。其非零 minor 不再被解释为关系检测器。Catalan 已审 Selberg 定理保留；主猜想和完整净量仍未证。
 
 2026-09-30 新结果：[真实半周期主项、本原条件性非零与剩余成本](research/routes/structural-period-bridge.md#21-真半周期主项本原条件性非零与同一对象的剩余成本)。普通 M-step 的消去纠正保留，新半周期已通过独立审定；所有嵌入与真实分母的净量尚未闭合。
+
+2026-09-30 结构进展：[signed真实率的有限判定、完整dyadic矩阵及不同几何对象的范围](research/routes/structural-period-bridge.md#22-signed率的有限判定完整dyadic矩阵与两类几何对象)。这些有效分类、精确赋值和真实解析修复尚未给同一对象的全范数负净指数，主猜想仍未证。

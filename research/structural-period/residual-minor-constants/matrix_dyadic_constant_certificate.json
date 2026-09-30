@@ -1,0 +1,10 @@
+{
+  "expression": "L(1/20)-log(2)/10",
+  "strict_interval": [
+    "0.13252710919",
+    "0.13252710921"
+  ],
+  "greater_than_0_1325": true,
+  "method": "reviewed rational L interval plus 100-term rational atanh log(2) enclosure",
+  "scope": "real main term minus complete determinant 2-adic valuation and all odd true termwise gcd; odd post-sum cancellation remains uncontrolled"
+}

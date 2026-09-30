@@ -1,0 +1,62 @@
+[
+  {
+    "offset": 0,
+    "determinant": "2/(25*(200*z + 3)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 1,
+    "determinant": "-3/(25*(200*z + 23)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 2,
+    "determinant": "-239/(5*(200*z + 43)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 3,
+    "determinant": "-23/(5*(200*z + 63)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 4,
+    "determinant": "87/(5*(200*z + 83)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 5,
+    "determinant": "98/(25*(200*z + 103)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 6,
+    "determinant": "707/(25*(200*z + 123)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 7,
+    "determinant": "-27/(25*(200*z + 143)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 8,
+    "determinant": "9/(25*(200*z + 163)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  },
+  {
+    "offset": 9,
+    "determinant": "-7/(25*(200*z + 183)**3)",
+    "eventual_integer_zeros": [],
+    "finite_exception_zeros": []
+  }
+]
