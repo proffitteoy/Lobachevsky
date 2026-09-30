@@ -2,7 +2,11 @@
 
 ## 最新接口摘要（2026-09-30）
 
-**主猜想仍未证明。** [正几何族完整 q 和的素数层](structural-period/GEOMETRIC_COMPLETE_SUM_ARITHMETIC_ZH.md)已得到求和后的真实首层等式与导子过滤，仍缺小素数、固定坏处及全实嵌入净量。[实际薄群模板](structural-period/EISENSTEIN_THIN_STABILIZER_TEMPLATE_ZH.md)已构造 φ_J 并证明 |φ_J′(0)|>1，配有更细共同分母与真实积分链；全部地方和能量条件仍未完成。[真实固定残余 minor](structural-period/RESIDUAL_MINOR_SELBERG_ZH.md)已证明 Catalan 参数范围内的全参数 Selberg 主项与指数小相对误差，完整全 odd 预算仍开放。三项结果各自成立，尚未合成同一辅助数的全范数净量反证；原 Rodrigues w 格及主线 BLOCKER 仍开放。以下历史保留。
+**主猜想仍未证明。必须纠正普通 M-step 的解释：** [高差分恒等消去原 period](structural-period/RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)，所以其非零 residual minor 无条件代数，不能检测原关系；Catalan 交错尾 Selberg 定理不受影响，真正半周期/phase-step 接口另研。[本原权重系数格](structural-period/PRIMITIVE_GRID_DENOMINATOR_ZH.md)已去掉粗判别式成本并保持同一权重，但积分分母、正化及全实预算仍开放。[素数窗口](structural-period/GEOMETRIC_PRIME_WINDOW_BOUND_ZH.md)和[简单极点归一化](structural-period/GEOMETRIC_SIMPLE_POLE_NORMALIZATION_ZH.md)给有效改良；[高极点反例](structural-period/GEOMETRIC_HIGH_POLE_WEIGHT_TWO_OBSTRUCTION_ZH.md)否定全参数归一化 weight-two 统一格，未否定渐近路线。实际薄群模板仍须能量与全部地方；原完整范数净量及主线 BLOCKER 均未闭合。以下历史保留。
+
+## 历史接口摘要：完整素数层与 Selberg 主项阶段（2026-09-30）
+
+**主猜想仍未证明。** [正几何族完整 q 和的素数层](structural-period/GEOMETRIC_COMPLETE_SUM_ARITHMETIC_ZH.md)已得到求和后的真实首层等式与导子过滤，仍缺小素数、固定坏处及全实嵌入净量。[实际薄群模板](structural-period/EISENSTEIN_THIN_STABILIZER_TEMPLATE_ZH.md)已构造 φ_J 并证明 |φ_J′(0)|>1，配有更细共同分母与真实积分链；全部地方和能量条件仍未完成。[真实固定残余 minor](structural-period/RESIDUAL_MINOR_SELBERG_ZH.md)已证明 Catalan 参数范围内的全参数 Selberg 主项与指数小相对误差，完整全 odd 预算仍开放。全 M 的普通 M-step 残余块虽有非零主项，却已恒等消去原 period，所有 entries 无条件代数，不能检测原关系；见[精确纠正](structural-period/RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)。三项结果各自成立，尚未合成同一辅助数的全范数净量反证；原 Rodrigues w 格及主线 BLOCKER 仍开放。以下历史保留。
 
 ## 历史接口摘要：几何非零与完整量子 Smith 阶段（2026-09-30）
 

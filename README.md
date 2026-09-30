@@ -41,3 +41,5 @@
 2026-09-30 新结果：[几何任意固定关系方向最终非零、完整量子 Smith 与低分母辅助](research/routes/structural-period-bridge.md#18-几何关系方向非零量子根点-smith-与低分母辅助)已审定。新增非零性不替代同一辅助数的全嵌入真实分母净量；主猜想仍未证。
 
 2026-09-30 新输入：[完整几何素数层、实际薄群模板与真实残余 minor 主项](research/routes/structural-period-bridge.md#19-完整几何素数层真实薄群模板与残余-minor-主项)已独立审定。真实求和后分母信息、正模板导数与完整 determinant 相对误差均取得进展；它们尚未闭合同一辅助数的所有地方净量，主猜想仍未证。
+
+2026-09-30 范围纠正与补充：[普通 M-step 已恒等杀掉目标 period；本原系数格和实际预算边界](research/routes/structural-period-bridge.md#20-m-step-范围纠正本原系数格与真实预算边界)。其非零 minor 不再被解释为关系检测器。Catalan 已审 Selberg 定理保留；主猜想和完整净量仍未证。

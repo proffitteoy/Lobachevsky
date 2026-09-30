@@ -208,6 +208,16 @@ $$
 
 [逐素数 profile](../structural-period/EISENSTEIN_PRIME_DENOMINATOR_PROFILE_ZH.md)区分逐系数 exact 与前 N 项共同分母，给 harmonic 层和方向相关速率 1/m₀；[真实积分链](../structural-period/EISENSTEIN_INTEGRATED_PROFILE_ZH.md)给实际独立行与显示证书的 τ♯。[薄 stabilizer 模板](../structural-period/EISENSTEIN_THIN_STABILIZER_TEMPLATE_ZH.md)只填合法 cusp，构造实际 φ_J 且 log|φ_J′(0)|≥θsinhθ>0，不是仅给可达性未知的上界。见[完整审定](../structural-period/EISENSTEIN_PROFILE_TEMPLATE_REVIEW_ZH.md)。仍须同一证书的能量、全部地方与独立行数；不能把正导数单独当成 CDT 反证。
 
-[真实残余 minor](../structural-period/RESIDUAL_MINOR_SELBERG_ZH.md)及[审定](../structural-period/RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md)对 Catalan 尾的固定 A₀、B≥20、1≤S≤B/20，证明带精确符号的 Selberg 主项及完整算子相对误差 ‖U‖≤5B²(2logB+4)e^(−4B/5)<1/400。全 M 的同一 period 尾和另有固定消去器、N→∞ 的连续 minor 非零结论，不能代入 B 同增。完整全 odd 预算仍未闭合，不能宣布 Catalan 无理性。
+[真实残余 minor](../structural-period/RESIDUAL_MINOR_SELBERG_ZH.md)及[审定](../structural-period/RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md)对 Catalan 尾的固定 A₀、B≥20、1≤S≤B/20，证明带精确符号的 Selberg 主项及完整算子相对误差 ‖U‖≤5B²(2logB+4)e^(−4B/5)<1/400。全 M 的普通 M-step 尾和另有固定消去器、N→∞ 的连续 minor 非零结论，不能代入 B 同增；但该算子已恒等消去原 period，entries 无条件代数，不能检测原关系，见[范围纠正](../structural-period/RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)。完整全 odd 预算仍未闭合，不能宣布 Catalan 无理性。
 
 [量子 parity 连接](../structural-period/QUANTUM_ROOT_PARITY_CONNECTION_ZH.md)和[审定](../structural-period/QUANTUM_ROOT_PARITY_CONNECTION_REVIEW_ZH.md)给固定域可逆二分量矩阵，并准确识别原目标坐标与旧过滤积分。它未改变旧 Kummer 次数，也未给单 entry 下降。
+
+## 20. M-step 范围纠正、本原系数格与真实预算边界
+
+必须先保留[普通 M-step 的 period 恒等消去纠正](../structural-period/RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)：其高差分将原 period 系数变成次数 D−1 多项式的零差分，残余 entries 无条件代数。积分和非零主项仍正确，但不能检测原关系。Catalan 交错尾的 Selberg 定理不受影响；真正 antiperiod/phase-step 另研。
+
+[本原 Hermite 安全格](../structural-period/PRIMITIVE_HERMITE_ARITHMETIC_ZH.md)及[审定](../structural-period/PRIMITIVE_HERMITE_ARITHMETIC_REVIEW_ZH.md)给全共轭线性指数高度与显式正化成本；[完整根网格](../structural-period/PRIMITIVE_GRID_DENOMINATOR_ZH.md)及[审定](../structural-period/PRIMITIVE_GRID_DENOMINATOR_REVIEW_ZH.md)对同一最终权重去掉粗判别式成本。仍保留积分 L_(d+2)²、高极点顶点因子、正化 K_n/k 误差及全部实预算，未得到净量反证。
+
+[Cartier 下一层](../structural-period/GEOMETRIC_CARTIER_NEXT_REDUCTION_ZH.md)给完整边界和的 exact-differential 消去及 M=8 的明确赋值子列；[素数窗口](../structural-period/GEOMETRIC_PRIME_WINDOW_BOUND_ZH.md)给真实单层窗口、删除重复 L_t 的有效上界；[简单极点归一化](../structural-period/GEOMETRIC_SIMPLE_POLE_NORMALIZATION_ZH.md)按真实共同系数恢复全素数 gcd。[高极点无限反例](../structural-period/GEOMETRIC_HIGH_POLE_WEIGHT_TWO_OBSTRUCTION_ZH.md)则否定对全部 n,t 的归一化统一 weight-two 格：原 A 仅一层，除 b 后产生三层。每 n 只标记一个 p 的 O(logn) 损失不能反证渐近预算。
+
+[整数行能量基线](../structural-period/EISENSTEIN_ENERGY_BASELINE_ZH.md)证明 E≥uS，不能只靠 τ 变小；[显式树模板](../structural-period/EISENSTEIN_EXPLICIT_TREE_TEMPLATE_ZH.md)提供合法实际下界；[对数积分比较](../structural-period/EISENSTEIN_LOG_INTEGRATION_COMPARISON_ZH.md)证明显示 n⁻¹ 抽取证书对全部参数不改善原 harmonic-layer 成本。这些边界均只涉及已写系统和证书，未排除其它真实输入。

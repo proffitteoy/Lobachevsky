@@ -1,0 +1,364 @@
+[
+  {
+    "M": 3,
+    "n": 1,
+    "f": "X**2 - 1",
+    "R": 2,
+    "Delta": 4,
+    "V": 9,
+    "degree_Q": 6,
+    "actual_coefficient_denominator": 12,
+    "actual_factorization": {
+      "2": 2,
+      "3": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 3,
+    "n": 2,
+    "f": "X**2 - 1",
+    "R": 2,
+    "Delta": 4,
+    "V": 9,
+    "degree_Q": 12,
+    "actual_coefficient_denominator": 72,
+    "actual_factorization": {
+      "2": 3,
+      "3": 2
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 3,
+    "n": 3,
+    "f": "X**2 - 1",
+    "R": 2,
+    "Delta": 4,
+    "V": 9,
+    "degree_Q": 18,
+    "actual_coefficient_denominator": 360,
+    "actual_factorization": {
+      "2": 3,
+      "3": 2,
+      "5": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 4,
+    "n": 1,
+    "f": "X",
+    "R": 1,
+    "Delta": 1,
+    "V": 4,
+    "degree_Q": 4,
+    "actual_coefficient_denominator": 8,
+    "actual_factorization": {
+      "2": 3
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 4,
+    "n": 2,
+    "f": "X",
+    "R": 1,
+    "Delta": 1,
+    "V": 4,
+    "degree_Q": 8,
+    "actual_coefficient_denominator": 48,
+    "actual_factorization": {
+      "2": 4,
+      "3": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 4,
+    "n": 3,
+    "f": "X",
+    "R": 1,
+    "Delta": 1,
+    "V": 4,
+    "degree_Q": 12,
+    "actual_coefficient_denominator": 240,
+    "actual_factorization": {
+      "2": 4,
+      "3": 1,
+      "5": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 5,
+    "n": 1,
+    "f": "X**4 - 3*X**2 + 1",
+    "R": 4,
+    "Delta": 400,
+    "V": 25,
+    "degree_Q": 10,
+    "actual_coefficient_denominator": 20,
+    "actual_factorization": {
+      "2": 2,
+      "5": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 5,
+    "n": 2,
+    "f": "X**4 - 3*X**2 + 1",
+    "R": 4,
+    "Delta": 400,
+    "V": 25,
+    "degree_Q": 20,
+    "actual_coefficient_denominator": 120,
+    "actual_factorization": {
+      "2": 3,
+      "3": 1,
+      "5": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 5,
+    "n": 3,
+    "f": "X**4 - 3*X**2 + 1",
+    "R": 4,
+    "Delta": 400,
+    "V": 25,
+    "degree_Q": 30,
+    "actual_coefficient_denominator": 600,
+    "actual_factorization": {
+      "2": 3,
+      "3": 1,
+      "5": 2
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 0,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 8,
+    "n": 1,
+    "f": "X**2 - 2",
+    "R": 2,
+    "Delta": 8,
+    "V": 4,
+    "degree_Q": 8,
+    "actual_coefficient_denominator": 16,
+    "actual_factorization": {
+      "2": 4
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 2,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 8,
+    "n": 2,
+    "f": "X**2 - 2",
+    "R": 2,
+    "Delta": 8,
+    "V": 4,
+    "degree_Q": 14,
+    "actual_coefficient_denominator": 48,
+    "actual_factorization": {
+      "2": 4,
+      "3": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 2,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 8,
+    "n": 3,
+    "f": "X**2 - 2",
+    "R": 2,
+    "Delta": 8,
+    "V": 4,
+    "degree_Q": 20,
+    "actual_coefficient_denominator": 480,
+    "actual_factorization": {
+      "2": 5,
+      "3": 1,
+      "5": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 2,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 12,
+    "n": 1,
+    "f": "X**2 - 3",
+    "R": 2,
+    "Delta": 12,
+    "V": 1,
+    "degree_Q": 8,
+    "actual_coefficient_denominator": 12,
+    "actual_factorization": {
+      "2": 2,
+      "3": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 2,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 12,
+    "n": 2,
+    "f": "X**2 - 3",
+    "R": 2,
+    "Delta": 12,
+    "V": 1,
+    "degree_Q": 14,
+    "actual_coefficient_denominator": 72,
+    "actual_factorization": {
+      "2": 3,
+      "3": 2
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 2,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 12,
+    "n": 3,
+    "f": "X**2 - 3",
+    "R": 2,
+    "Delta": 12,
+    "V": 1,
+    "degree_Q": 20,
+    "actual_coefficient_denominator": 360,
+    "actual_factorization": {
+      "2": 3,
+      "3": 2,
+      "5": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 2,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 16,
+    "n": 1,
+    "f": "X**4 - 4*X**2 + 2",
+    "R": 4,
+    "Delta": 2048,
+    "V": 4,
+    "degree_Q": 14,
+    "actual_coefficient_denominator": 16,
+    "actual_factorization": {
+      "2": 4
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 4,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 16,
+    "n": 2,
+    "f": "X**4 - 4*X**2 + 2",
+    "R": 4,
+    "Delta": 2048,
+    "V": 4,
+    "degree_Q": 24,
+    "actual_coefficient_denominator": 96,
+    "actual_factorization": {
+      "2": 5,
+      "3": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 4,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 16,
+    "n": 3,
+    "f": "X**4 - 4*X**2 + 2",
+    "R": 4,
+    "Delta": 2048,
+    "V": 4,
+    "degree_Q": 34,
+    "actual_coefficient_denominator": 960,
+    "actual_factorization": {
+      "2": 6,
+      "3": 1,
+      "5": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 4,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 24,
+    "n": 1,
+    "f": "X**4 - 4*X**2 + 1",
+    "R": 4,
+    "Delta": 2304,
+    "V": 1,
+    "degree_Q": 14,
+    "actual_coefficient_denominator": 24,
+    "actual_factorization": {
+      "2": 3,
+      "3": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 4,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 24,
+    "n": 2,
+    "f": "X**4 - 4*X**2 + 1",
+    "R": 4,
+    "Delta": 2304,
+    "V": 1,
+    "degree_Q": 24,
+    "actual_coefficient_denominator": 144,
+    "actual_factorization": {
+      "2": 4,
+      "3": 2
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 4,
+    "grid_denominator_divisibility": true
+  },
+  {
+    "M": 24,
+    "n": 3,
+    "f": "X**4 - 4*X**2 + 1",
+    "R": 4,
+    "Delta": 2304,
+    "V": 1,
+    "degree_Q": 34,
+    "actual_coefficient_denominator": 720,
+    "actual_factorization": {
+      "2": 4,
+      "3": 2,
+      "5": 1
+    },
+    "proved_denominator_divisibility": true,
+    "S_degree": 4,
+    "grid_denominator_divisibility": true
+  }
+]

@@ -250,3 +250,9 @@ David–Hirata-Kohno–Kawashima：[arXiv:2010.09167v2](https://arxiv.org/html/2
 - [DLMF §§14.7、14.10](https://dlmf.nist.gov/14.7)核 Ferrers Q 的实支、Legendre 卷积余项和导数递推。CDT 主文另核 §8 (8.0.2) 的任意矩阵 τ♭♭ 与 §6 的积分 τ♯，不把两者与旧单调列证书混用
 
 [完整素数层审定](../research/structural-period/GEOMETRIC_COMPLETE_SUM_ARITHMETIC_REVIEW_ZH.md)、[profile/模板审定](../research/structural-period/EISENSTEIN_PROFILE_TEMPLATE_REVIEW_ZH.md)和[残余块审定](../research/structural-period/RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md)分别保留小素数/全实处、真实能量/全部地方、完整全 odd 预算的缺口。源 PDF 只链接；固定常数的严格有理脚本只认证相应常数，不承担主猜想证明。
+
+## 本原插值、Cartier 与模板预算的追加核查（2026-09-30）
+
+本次没有把新文献摘要当成证明：Hermite 分母按有限 cardinal 总阶、全根单位网格及整系数取余直接证明；[DLMF §4.6](https://dlmf.nist.gov/4.6)仅提供二项式展开背景，[§27.12](https://dlmf.nist.gov/27.12)用于 LCM 对数主项。Kummer 进位的逐素数账本、无 p 次根 Cartier 规范及完整边界和均由各稿逐式核对。
+
+CDT 已列主文的整数行输入、积分 τ♯ 和任意矩阵 τ♭♭ 用于[能量基线](../research/structural-period/EISENSTEIN_ENERGY_BASELINE_REVIEW_ZH.md)与[全参数积分比较](../research/structural-period/EISENSTEIN_LOG_INTEGRATION_REVIEW_ZH.md)；没有将低分母行数量或容量正下界单独宣布为完整反证。[M-step 范围纠正](../research/structural-period/RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md#11-追加独立纠正m-step-不保留关系检测)撤回原关系检测解释，保留积分和纯解析非零结论。无源 PDF 复制。

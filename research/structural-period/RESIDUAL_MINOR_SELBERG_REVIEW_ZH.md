@@ -104,3 +104,10 @@ P_{B,q} 的度数确为 2Bd_q，伴随每一因子 (E+h+r/M) 变成 −E−1+h+r
 已读回最终正文：RESIDUAL_MINOR_SELBERG_ZH.md SHA256 为 deb3cdafbf77e350cd3f0124ee6df53d133f04e4f4249bee45136ca474ed17bb。正文已明确完整 primitive scalar，并标明 §§2–9 审定范围；Catalan 共同增长与全 M 固定消去器极限没有混合。完整审定通过，正文及本审稿冻结，后续研究应另稿记录。
 
 最终排版复核：(7.5) 的 odd 限定已修复字符串转义损坏，数学不变。再次读回正文最终 SHA256：9461ff4753b4c41db81f8bca1bbff93bd758aad2404259169fba69b7c414a7e0。全文控制字符检查通过；以上完整裁决维持，按此版本冻结。
+
+
+## 11. 追加独立纠正：M-step 不保留关系检测
+
+重新独立核对正文 §9 后确认：原 period 系数为 Σ_(i=0)^N(−1)^i binom(N,i)P_(B,q)(i)/(i+j+β)。因为消去器含 h=j、r=m₀ 对应的二重因子，商是次数 D−1 多项式；N≥D 时该和恒为零。全部 entries 因而无条件代数。
+
+原审定关于 §9 的积分、分数极点消去及固定维 Gamma/Gram 非零渐近维持；原“同一 period 方向接口”的关系检测解释撤回。非零代数 minor 不再携带 ξ_q，不能仅假设 ξ_q=0 后据此获得新的反证。已审 Catalan 交错尾不满足同一消去条件，不受影响。详见[正文 §11](RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)。
