@@ -13,3 +13,5 @@
 真实解析周期的新入口：[一变量目标主导](CONVERGENT_STATE_INTEGRAL_ZH.md)、[独立审稿](QUANTUM_INTEGRAL_REVIEW_ZH.md)。平衡接口见[有限部](BALANCED_NAHM_BOUNDARY_ZH.md)、[带权整格](BALANCED_NAHM_LATTICE_ZH.md)、[真实平衡积分](BALANCED_STATE_INTEGRALS_ZH.md)。来源见[descendant审查](DESCENDANT_PROJECTOR_LITERATURE_ZH.md)与[量子积分文献](QUANTUM_INTEGRAL_LITERATURE_ZH.md)。所有结论保留参数、方向、系数域及剩余算术限制。
 
 算术连接续稿：[有理点评价](RATIONAL_INTEGRAL_EVALUATION_ZH.md)、[过滤周期非零与条件代数性](FILTERED_QUANTUM_CYCLES_ZH.md)、[过滤算术审稿](FILTERED_CYCLE_REVIEW_ZH.md)、[精确Kummer类](FILTERED_KUMMER_CLASS_ZH.md)、[算术曲率](ARITHMETIC_CURVATURE_ZH.md)、[后两项独立审稿](CURVATURE_KUMMER_REVIEW_ZH.md)。新对象保留增长Kummer次数，尚未产生原关系的矛盾。
+
+模双续稿：[实际双递推与归一化](MODULAR_DOUBLE_NORMALIZATION_ZH.md)、[自对偶完成与ℓ≡−1层](MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)、[共同零参数基准](MODULAR_DOUBLE_COMMON_BASE_ZH.md)、[分版本独立审定](MODULAR_DOUBLE_REVIEW_ZH.md)。共同基准稿引用已有ℓ≡1 Kummer定理；新增仅是该基准归一化仍不降低次数。固定系数格、有限T轨道与一个已知基准均未完成全局算术下降。

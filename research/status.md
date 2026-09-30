@@ -77,3 +77,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 [有理点评价](structural-period/RATIONAL_INTEGRAL_EVALUATION_ZH.md)、固定过滤、[无限素数列非零性](structural-period/FILTERED_QUANTUM_CYCLES_ZH.md)已经对同一对象成立；P=2把原关系转成同一非零过滤乘积的条件代数性。半高斯赋值与√ℓ分母精确抵消，相对范数只留下固定底数及相对单位。
 
 [精确Kummer识别](structural-period/FILTERED_KUMMER_CLASS_ZH.md)表明固定L后扩域次数仍恰为ℓ，不能从已证条件得到自动固定次数下降。[曲率审查](structural-period/ARITHMETIC_CURVATURE_ZH.md)证明临界点曲率不记录所需的归一化标量，排除了直接套曲率判据的接法。以上均已独立审定；一般猜想仍未证明。后续转到积分后双递推和模双连接的实际归一化输入，研究继续进行。
+
+## 双递推及共同基准的审定结果（2026-09-30）
+
+[原真实积分的双递推](structural-period/MODULAR_DOUBLE_NORMALIZATION_ZH.md)已证明无边界源，具有固定Laurent系数稳定格；[自对偶完成](structural-period/MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)已有真实主导、固定descendant表达、ℓ≡−1层非零过滤及关系下精确增长次数。
+
+[共同零参数实现与非零基准](structural-period/MODULAR_DOUBLE_COMMON_BASE_ZH.md)说明所有原方向确属同一积分模，但有限层仍有多个独立谱列。原ℓ≡1的Kummer次数ℓ是上一轮已有结论；本轮新增仅证明除以新构造的共同基准后次数仍不降。三稿均经[独立审定](structural-period/MODULAR_DOUBLE_REVIEW_ZH.md)。实际全局连接的算术约束及主猜想仍未证明。

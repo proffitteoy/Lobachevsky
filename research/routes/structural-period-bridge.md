@@ -97,3 +97,15 @@ $$
 [算术曲率的实际测试](../structural-period/ARITHMETIC_CURVATURE_ZH.md)也已完成：泛变量曲率非平凡，去Gaussian后泛群为全环面；临界轨道上的曲率却无条件为1，允许任意归一化标量。因此点曲率不能控制实际量子值的Kummer标量，不能直接调用Di Vizio–Hardouin推出下降。
 
 当前继续检验积分后的双descendant系统与模双连接能否真正约束这个归一化；已有的有限处结论不等于新增下降。主猜想仍未证明。[过滤算术审稿](../structural-period/FILTERED_CYCLE_REVIEW_ZH.md)同时保留所有局部与全局结论的准确范围。
+
+## 9. 双递推、对称完成与共同基准的实际测试
+
+[模双归一化](../structural-period/MODULAR_DOUBLE_NORMALIZATION_ZH.md)对原真实积分建立了无边界源的两套descendant递推：清分母后条带极点全部可去，固定阶Ore算子的首尾系数均为Laurent单位。原P=2过滤对象是这一系统的固定有限线性泛函。系数稳定格并不等于周期初值的整数格；τ↔1/τ也不等于SL₂(Z)的S变换。
+
+[对称完成补篇](../structural-period/MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)进一步证明收敛自对偶周期的正实小参数主导与非零，并通过完整变量变换将它精确写成原模的固定descendant组合。在ℓ≡−1 mod2M层，新对称过滤周期亦非零；关系假设下其固定幂后的Kummer扩域次数仍恰为ℓ。有限torsion特征给出真正的有限T置换与明确S连接，但S系数仍含实际Φ归一化，未得到固定算术环中的连接。
+
+[共同零参数基准](../structural-period/MODULAR_DOUBLE_COMMON_BASE_ZH.md)把全部原圆分方向置于同一个真实积分模；k=2M时还能给出可计算非零的−1过滤基准J_*。有限有理层中构造出的M−1个独立谱列，表明一个已知基准仅固定一个观测，不绑定其它谱归一化。此处不声称任意谱参数都可同时来自全局Φ积分。
+
+**结果去重：** 原P=2、ℓ≡1 mod2M过滤乘积的精确Kummer类及次数ℓ，是[上一轮已证定理](../structural-period/FILTERED_KUMMER_CLASS_ZH.md)，并非本轮重新建立的成果。共同基准稿§5的新结论仅是：对固定整数C，除以J_*^C后，固定B=48M²次幂的扩域次数仍为ℓ。这个具体归一化没有降低次数；不构成关系反证，也不排除尚未建立的全局算术连接。
+
+以上三稿已由[独立审定](../structural-period/MODULAR_DOUBLE_REVIEW_ZH.md)分版本核验。一般Milnor猜想与所需固定次数下降仍未证明。

@@ -154,3 +154,11 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 - Di Vizio–Hardouin, *On Grothendieck conjecture on p-curvatures for q-difference equations*：实际读作者2011-12-28稿，arXiv首稿为2012-05-08。Theorem3.1、Theorem4.5、Corollary4.10及§5的不同q情形输入分别核查。[本报告](../research/structural-period/ARITHMETIC_CURVATURE_ZH.md)只应用函数域圆分曲率版本，不把点曲率、数的赋值或一条无限素数列当充分平凡性判据
 
 新评价的非零性、条件代数性、S整性、相对范数与精确扩域次数已有两份独立审稿；它们未证明固定下降或主猜想。
+
+## 模双、全纯cocycle与实际归一化（2026-09-30）
+
+- Ni An、Stavros Garoufalidis、Shana Yunsheng Li，*Algebraic aspects of holomorphic quantum modular forms*：arXiv首稿2024-03-05、v2于2024-07-12修订；正式发表2024-08-05，Research in the Mathematical Sciences 11, 54，DOI 10.1007/s40687-024-00464-9。实际审读正式版§§1–5及Appendix A。Theorems1–4针对指定pretzel积分的分解、六阶递推、配对及cocycle；Theorem5为形式驻相。§5总引言与§5.2保留渐近比较及Habiro型算术，不是任意整charges积分的统一下降定理
+- Garoufalidis–Wheeler，*Modular q-holonomic modules*，arXiv:2203.17029v1，2022-03-31。实际读取Definition1.1与Theorem1.2，pp.3–5；指定亚纯延拓定义不包含固定数域取值，推广到群的相应版本还要求Ω_T=I
+- CGZ arXiv:1712.04887v3的Theorem1.2、式(7)–(8)及§2.2再次用于对称完成的ℓ≡−1层；本原根的ℓ次根此时为逆根，必须追踪循环重排和lift修正。原ℓ≡1的精确Kummer定理已在上一轮审定，本轮不重复登记为新增
+
+[主报告](../research/structural-period/MODULAR_DOUBLE_NORMALIZATION_ZH.md)、[对称完成](../research/structural-period/MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)、[共同基准](../research/structural-period/MODULAR_DOUBLE_COMMON_BASE_ZH.md)及[审定记录](../research/structural-period/MODULAR_DOUBLE_REVIEW_ZH.md)区分文献定理、本地全参数证明和未完成的全局算术连接。
