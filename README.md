@@ -29,3 +29,5 @@
 同一接口的[实际不规则扇区](research/structural-period/QUANTUM_IRREGULAR_SECTOR_ZH.md)已证明原积分在指定复参数后裔方向有正规化候选遗漏的非零增长分量；尚未判定原N=0特化值。
 
 2026-09-30 实际连接：[带显式F₀权重的双边Jackson连续平均](research/structural-period/QUANTUM_BILATERAL_JACKSON_ZH.md)已审定。固定anchor有整系数双边块；原积分的连续平均尚未转成有限算术连接，主猜想仍未证。
+
+2026-09-30 有限连接：[真实积分的D项显式模双theta配对](research/structural-period/FINITE_QUANTUM_THETA_PAIRING_ZH.md)已审定，整数μ有固定圆分q系数和固定Puiseux整数T格，每项满足双系统。根单位联合径向次数下降仍开放，主猜想未证。

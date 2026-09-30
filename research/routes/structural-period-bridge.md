@@ -151,3 +151,13 @@ $$
 固定根单位anchor去character后的双边块具有整系数h级数，但原I保留真实有限区间连续平均和F₀权重。Poisson公式的单anchor是所有整数对偶移位I(μ+l)的正常收敛加权和，不能自动抽出l=0。现有多项式过滤对单anchor只乘一个标量；有限节点不能作为整个解析周期函数空间的零模投影，这一通用限制仍不排除特定积分族的特殊递推连接。
 
 固定anchor一般存在显式非零对偶缺陷，只有经真实连续平均的消源才恢复完整双系统。因而**固定anchor整系数格不是原I整数格，连续平均尚未算术化**。未完成有限D基的已评价连接矩阵、有限算术系数表达、根单位边界的统一次数下降，也未证明主猜想。
+
+## 14. 显式D项模双有限theta配对
+
+[有限theta配对](../structural-period/FINITE_QUANTUM_THETA_PAIRING_ZH.md)把原真实Jackson连续平均精确化为I_b(μ)=−ib Σ_i B_i(q,L)·B̃_i(T,Z)，共D=A+n²−1项。q侧周期化的n²类候选简单极点中一类公共可去，明确theta商消去其余n²−1类；D维theta空间用固定有理anchors的Lagrange公式插值。对偶CT已展开为真正绝对收敛的Euler/theta级数，不再保留未知周期系数。
+
+[divisor与插值核查](../structural-period/FINITE_QUANTUM_THETA_INTERPOLATION_ZH.md)及[收敛与算术格审定](../structural-period/FINITE_QUANTUM_THETA_ARITHMETIC_REVIEW_ZH.md)证明：固定整数μ时，q块在Z[ζ_Na][[q^(1/2)]]，对偶块在Z((T^(1/N₀)))，N_a=2D(D+1)、N₀=N_a²。每阶有限、负幂有限，无新增有理素数分母；这同时是真实局部收敛展开。generic μ需避开Abel共振，共振只能对整个有限和作可去延拓，不能逐块代入零分母。
+
+[逐项双系统](../structural-period/FINITE_QUANTUM_THETA_DUAL_SYSTEM_ZH.md)及[独立审定](../structural-period/FINITE_QUANTUM_THETA_DUAL_REVIEW_ZH.md)直接证明每个显示乘积满足完整约化双齐次系统。修复固定anchor原有对偶缺陷的是有权theta配对，而非裸采样；D个解是否独立或构成指定常数域上的全基并未证明。
+
+**尚未控制q、T联合趋根单位时的径向抵消或代数次数下降。** D和N₀固定不等于特殊值次数有界；模双有限配对格不是原Rodrigues的w整数格，也不是主猜想证明。

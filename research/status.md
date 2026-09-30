@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想仍未证明。** [真实连续平均现已化为D项显式q×T收敛配对](structural-period/FINITE_QUANTUM_THETA_PAIRING_ZH.md)。固定整数μ时，q块具有固定圆分整数系数，对偶T块具有固定Puiseux整数Laurent格；[每个配对项都满足完整双系统](structural-period/FINITE_QUANTUM_THETA_DUAL_SYSTEM_ZH.md)。尚未证明联合根单位径向抵消受控或次数下降，也未得到原Rodrigues的w整数格；主线BLOCKER仍开放。以下保留历史阶段结果及其当时边界。
+
+## 历史接口摘要：连续Jackson平均阶段（2026-09-30）
+
 **主猜想仍未证明。** 最新已审实际连接是[带显式F₀权重的双边Jackson连续平均](structural-period/QUANTUM_BILATERAL_JACKSON_ZH.md)，其[审定](structural-period/QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md)覆盖§§1–9。固定anchor去character后的整系数双边块不等于原I整数格；连续平均尚未评价为有限算术连接系数。完整双系统归一化、根单位边界下降及主线BLOCKER仍开放。以下历史记录保留其当时的结果与边界。
 
 更新：2026-09-30。目标为一般有理角的 Milnor 猜想 B。此前材料与新增素数幂、闭合核查两轮均已接入[人类可读的方法总览](methods-overview.md)和[数学推进接口](../docs/research-main-direction-action.md)。**主猜想仍未证明。**

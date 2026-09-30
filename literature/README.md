@@ -199,3 +199,9 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 - Dreyfus arXiv:1401.4564v3 的§1.2、§2.1 Theorem2.1、Lemma2.2、Corollary2.3已进一步核读。一般可逆亚纯基构造不评价本指定连续平均的有限基坐标；2014版本日期与所存PDF内部2018-07-11日期保持区别
 
 [实际应用与显式F₀权重](../research/structural-period/QUANTUM_BILATERAL_JACKSON_ZH.md)以及[独立审定](../research/structural-period/QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md)严格区分固定anchor整系数、连续平均和原周期算术格。源PDF只链接。
+
+## 有限theta配对与离散周期配对（2026-09-30）
+
+Tarasov，*Bilinear Identity for q-Hypergeometric Integrals*，arXiv:q-alg/9709001：[已读v3原文](https://arxiv.org/pdf/q-alg/9709001)，页眉1998-08-28、正文日期1997-08-19。实际核查§2 generic条件(2.1)、Propositions2.3–2.4、Theorem2.9及引言的离散de Rham/椭圆周期配对说明。文献的非退化结论不能直接代入本例重复或零参数；当前[有限配对](../research/structural-period/FINITE_QUANTUM_THETA_PAIRING_ZH.md)通过显式divisor、Lagrange插值及真实CT配对独立构造，不借用未经验证的退化特例。
+
+[两项数学核查及逐项系统审定](../research/structural-period/FINITE_QUANTUM_THETA_DUAL_REVIEW_ZH.md)给出版本记录。系数格是模双局部收敛格，未提供根单位特殊值的次数界。

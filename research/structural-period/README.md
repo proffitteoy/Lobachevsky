@@ -25,3 +25,5 @@ q级数接口：[实际块与残数障碍](QUANTUM_QSERIES_BLOCKS_ZH.md)、[thet
 新增解析输入：[真实积分的非零不规则扇区](QUANTUM_IRREGULAR_SECTOR_ZH.md)与[独立审定](QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)。极限顺序为先固定充分小η，再N→∞；N=0值与物理算术归一化仍开放。
 
 实际连续连接：[双边Jackson解、显式权重平均及Poisson展开](QUANTUM_BILATERAL_JACKSON_ZH.md)、[§§1–9独立审定](QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md)。固定anchor整系数不含character和F₀权重，也没有消去原积分的连续平均；不能登记为原I整数格或平均已算术化。
+
+有限连接：[D项显式q×T theta配对](FINITE_QUANTUM_THETA_PAIRING_ZH.md)、[divisor与Lagrange插值](FINITE_QUANTUM_THETA_INTERPOLATION_ZH.md)、[收敛及整数系数格审定](FINITE_QUANTUM_THETA_ARITHMETIC_REVIEW_ZH.md)、[逐项双系统](FINITE_QUANTUM_THETA_DUAL_SYSTEM_ZH.md)及[审定](FINITE_QUANTUM_THETA_DUAL_REVIEW_ZH.md)。联合根单位径向次数下降、原Rodrigues w格及主猜想仍未完成。
