@@ -115,3 +115,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 [素数幂原稿 §9](../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md)记录提交者核对DLMF §25.15(i)（25.15.1、25.15.2、25.15.6）及§27.8、27.8.6，正文展开所需的有限字符矩阵、诱导字符与Euler乘积尾界推导。[闭合核查 §4](../experiments/results/2026-09-30-closure-review/CLOSURE_REVIEW_ZH.md)记录读取CDT arXiv:2510.04156v1 HTML §2.1、Theorem 2.1及相关说明，未补齐目标所需输入和正预算。
 
 本地整合检查两份正文的逻辑边界及有限实现，没有重新审读这些外部全文，不把提交者查阅范围升级为本地独立文献核验。Rowland–Yassawi仍是背景，未提供本对象的全局高度界。既有已核实来源清单与引用库保持原样。
+
+## 2026-09-30 原解析证书审定使用的标准公式
+
+[解析报告](../experiments/results/2026-09-30-analytic-certificate/REPORT_ZH.md)引用 NIST DLMF [§5.11](https://dlmf.nist.gov/5.11) 的 Stirling 展开及 [§5.12](https://dlmf.nist.gov/5.12) 的 Beta 积分。报告给出新渐近式的独立推导；标准公式引用不代表完整主猜想已有外部证明。

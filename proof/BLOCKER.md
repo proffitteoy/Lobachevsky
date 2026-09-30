@@ -1,6 +1,6 @@
 # 唯一主线缺口：完整分母理想的净量趋零
 
-更新：2026-09-27。**状态：未证。** 本页是 [MAIN](MAIN.md) 第 5 节命题 B 的唯一维护位置。路线探索记录在 [research/status.md](../research/status.md)，不向本页追加候选方法日志。
+更新：2026-09-30。**状态：未证。** 本页是 [MAIN](MAIN.md) 第 5 节命题 B 的唯一维护位置。路线探索记录在 [research/status.md](../research/status.md)，不向本页追加候选方法日志。
 
 ## 固定对象
 
@@ -44,14 +44,20 @@ $$
 +r\log Q+(r-1)\log(M/2+\Delta_{M,m}).
 $$
 
-因此 (B) 等价于 $H_{\mathrm{fin},m_j}(q)+\log\Delta_{M,m_j}\to-\infty$。例如，由现有误差上界，下列条件足以推出 (B)：
+因此 (B) 等价于 $H_{\mathrm{fin},m_j}(q)+\log\Delta_{M,m_j}\to-\infty$。新增[引理 6](lemmas/06-sharp-rodrigues-certificate.md)证明了同一个固定证书的正首项
+
+$$
+\Delta_{M,m}\sim c_Mm^{-s_{\rm cert}}\log m\,4096^{-m},\qquad c_M>0,
+$$
+
+其中 $s_{\rm cert}=(r+1)/h$ 对所有偶数 $M\ge6$ 成立；$M=4$ 时 $s_{\rm cert}=3/2$。所以 (B) 也**等价于**沿同一子列
 
 $$
 H_{\mathrm{fin},m_j}(q)-m_j\log4096
--\frac{r+1}{h}\log m_j+\log\log m_j\longrightarrow-\infty.
+-s_{\rm cert}\log m_j+\log\log m_j\longrightarrow-\infty.
 $$
 
-最后一式只是便于比较的充分条件；不能将误差的上界擅自写成精确渐近等价。真正验收对象始终是 (B)。
+此前仅凭误差的单边上界，这种表达只能作为充分条件；此次充要性来自原固定 $\Delta$ 的已证正首项，并非从 $O$ 记号逆推。该等价改写没有提供 $H_{\mathrm{fin},m}(q)$ 的上界。真正验收对象仍是 (B)，完整分母理想的无限阶估计仍未建立。
 
 ## 完成标准与当前边界
 
@@ -64,3 +70,4 @@ $$
 [闭合核查](../experiments/results/2026-09-30-closure-review/CLOSURE_REVIEW_ZH.md)说明：在 MAIN 已有引理下，目标猜想成立会使本命题前提无实例，本命题成立又推出目标；这种条件性约化不表示缺口已经变小。对每个固定假定关系，在确证辅助数非零的某阶得到严格净量小于1，也可完成对应反证，但这仍须覆盖全部固定对象，有限方向扫描不够。
 
 新增[素数幂局部结果](../research/routes/rodrigues-arithmetic.md)控制指定轨道上的一个素数处，局部成本是对数尺度；它既未给其余有限处上界，也未排除本命题所有子列。固定精度自动性的一般桥接已被显式反例否定，实际构造的特殊无限阶预算仍开放。
+
