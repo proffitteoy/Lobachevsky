@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想仍未证明。** [全M Eisenstein连接](structural-period/EISENSTEIN_HOLONOMY_ZH.md)已给真实cusp取消、G函数输入及有限覆盖非分裂，但尚无全方向CDT严格预算；模板/迹反检均保留具体范围。[量子minor](structural-period/QUANTUM_CONNECTION_MINORS_ZH.md)把未定连接落到低rank真实周期及Schur插入，不能由det零阶推根点rank或CRT旗标。[G函数连接](structural-period/GFUNCTION_PERIOD_CONNECTION_ZH.md)明确全共轭分母/半径门槛，纯dilation和任意大半径表示不替代该算术不等式。既有全部后裔det有限乘积与共同单位小点联合独立仍成立；单目标period下降、原Rodrigues w格和主线BLOCKER仍开放。以下历史保留。
+
+## 历史接口摘要：行列式与共同小点阶段（2026-09-30）
+
 **主猜想仍未证明。** 新已审结果有两类：[全部后裔detY的精确有限乘积](structural-period/QUANTUM_DETERMINANT_SELBERG_ZH.md)，以及[共同单位小点的多log联合独立](structural-period/MULTILOG_HERMITE_PADE_ZH.md)（固定CM域、单位根alphabet及指定全正单位；两个目标根给联合15数）。前者约束整个后裔矩形，后者只处理代数Taylor系数的小点列表；两者均不等于单目标period下降，不包含原固定log/π²/圆分period的独立性。原Rodrigues w格、根单位联合径向次数下降及主线BLOCKER仍开放。以下历史阶段记录保留。
 
 ## 历史接口摘要：整双解唯一性阶段（2026-09-30）

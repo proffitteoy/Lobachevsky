@@ -224,3 +224,12 @@ David–Hirata-Kohno–Kawashima：[arXiv:2010.09167v2](https://arxiv.org/html/2
 - Fischler–Rivoal，*Linear independence of values of G-functions*：[作者稿](https://rivoal.perso.math.cnrs.fr/articles/gfndio.pdf)，所读PDF内部日期2018-02-25。第3页用于核查既有Chudnovsky小点/高度背景；该页所引1984/1985原文没有冒称已全文阅读。[共同Padé适用推导及限定](../research/structural-period/MULTILOG_HERMITE_PADE_ZH.md)不宣称small-point方向首创
 
 源PDF只链接；新稿均有独立审定。完整det评价与小点联合独立仍不控制原固定period系数或单根Kummer下降。
+
+## Eisenstein holonomy与G函数period连接（2026-09-30）
+
+- Calegari–Dimitrov–Tang，*Arithmetic Holonomy Bounds and Effective Diophantine Approximation*：正式2026 ICM Proceedings vol.3，356–376，SIAM，2026-07，DOI10.1137/25m1806776。[正式记录](https://authors.library.caltech.edu/records/meecf-0zp15)已核Theorems2.1、2.6及Remarks2.5、2.8；2025-10-05预印本另记，不混用定理编号。2024 χ₋₃主文另核§2、§11–12的特定14函数输入，不冒称其已覆盖全M
+- Berndt–Straub [secant Dirichlet/Eichler原文](https://arxiv.org/pdf/1406.2273)，核§§4–6及Example6.4；Brown [multiple modular values原文](https://arxiv.org/abs/1407.5167)用于标准代数周期归一化，全模群范围不直接替代任意级别定理；Garrett [Deligne特殊值讲义](https://www-users.cse.umn.edu/~garrett/m/mfms/notes_2015-16/07a_Deligne_conjectures.pdf)用于gamma/parity检验。theta、lambda、Legendre规范参见DLMF §§20.7、23.15、19.2
+- Fischler–Rivoal，*On the values of G-functions*，Comment. Math. Helv.89(2)（2014），313–341，DOI10.4171/CMH/321：[作者全文](https://rivoal.perso.math.cnrs.fr/articles/gvalues.pdf)，已核Theorems1–3、6–7、§4.4、§7.2 Proposition3；连接常数属于值环和任意大半径表示不提供统一全共轭分母预算
+- Fischler–Rivoal，*Values of globally bounded G-functions*，Proc. AMS147(6)（2019），2321–2330，DOI10.1090/proc/14402：[正式期刊稿](https://www.imo.universite-paris-saclay.fr/~stephane.fischler/GB.pdf)，已核2322–2323页Theorems1–3。同层边界绝对收敛不等于同层任意大半径，不能漏掉这一开放范围
+
+[Eisenstein总审定](../research/structural-period/EISENSTEIN_HOLONOMY_REVIEW_ZH.md)保留实际模板像域限制与优化分母；[G函数连接审定](../research/structural-period/GFUNCTION_PERIOD_CONNECTION_REVIEW_ZH.md)明确apparent-singularity反例不能反驳ordinary-point定理。源PDF只链接。

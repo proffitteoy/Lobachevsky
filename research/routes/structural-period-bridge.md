@@ -183,3 +183,13 @@ $$
 进一步的[多log共同Hermite–Padé系统](../structural-period/MULTILOG_HERMITE_PADE_ZH.md)及[独立审定](../structural-period/MULTILOG_HERMITE_PADE_REVIEW_ZH.md)给一般r的weight≤2圆分alphabet函数独立、共同type-I构造、Fischler导数行满秩、divided-derivative整分母与完整关系行列式范数预算。在固定CM域和指定全正单位下，充分大共同单位幂倒数处获得联合q=r(r+7)/2数的F线性独立；两个目标根对应r=3、q=15。这是具体系统的小点联合独立，未宣称一般G函数small-point理论的文献首创。
 
 **两类正向结果均未完成原目标下降。** det有限乘积不消去单个过滤period的ℓ-Kummer类；小点联合列表不包含原固定log(1−ζ)、π²和Li₂(ζ)的period系数。原Rodrigues w整数格、联合根单位径向次数下降及主猜想仍未证明。
+
+## 17. Eisenstein连接、外幂周期与G函数算术门槛
+
+[全M Eisenstein接口](../structural-period/EISENSTEIN_HOLONOMY_ZH.md)、[直接模形式输入](../structural-period/EISENSTEIN_MODULAR_INPUT_ZH.md)与[总审定](../structural-period/EISENSTEIN_HOLONOMY_REVIEW_ZH.md)给权三格点式、全cusp Bernoulli常数、含原Bloch–Wigner值的精确S连接，以及lambda坐标中的G函数、优化LCM²格和rank3最小性。有限覆盖不能分裂该具体扩张；指定cusp去log后仍有Puiseux分支，不能称普通Taylor半径已扩大。
+
+[多叶模板](../structural-period/EISENSTEIN_MULTILEAF_TEMPLATE_ZH.md)给真实覆盖与半条带圆盘参数化，但容量预算失败。加强界25π/32<e仅适用于明确全局省去两个底面坐标的ψ；一条坏延拓分支不能推出所有模板都省去该点。额外低分母行或不同像域仍须另核。[局部迹与广义投影](../structural-period/EISENSTEIN_TRACE_PROJECTION_ZH.md)确能去分歧，却把目标period和log带回原Taylor标架；不是所有投影方法的否定。
+
+[连续minor转换](../structural-period/QUANTUM_CONNECTION_MINORS_ZH.md)及[审定](../structural-period/QUANTUM_CONNECTION_MINORS_REVIEW_ZH.md)将s阶minor化为dual rank D−s的真实hyperbolic周期，D−1阶留下rank1积分；一般cofactor还带Schur插入。完整det零阶只给Smith指数总和，不确定根点rank、CRT旗标或单目标连接。
+
+[G函数period连接](../structural-period/GFUNCTION_PERIOD_CONNECTION_ZH.md)及[审定](../structural-period/GFUNCTION_PERIOD_CONNECTION_REVIEW_ZH.md)给规范上三角fundamental matrix、共同dilation的精确Padé等价，以及全共轭充分门槛2logR>dlogC+(d−2)logH。FR连接表示未提供这项预算；大半径零值反例在1有apparent singularity，不能反驳带ordinary-point前提的定理。代数关系系数必须纳入F并计固定清分母。所有这些接口仍未证明主猜想。

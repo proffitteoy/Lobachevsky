@@ -35,3 +35,5 @@
 2026-09-30 解析边界：[整μ双解唯一性及谱网格不可整插值](research/structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md)已审定。局部全阶投影虽保持双网格递推，无法保留原连续双系统的μ整性；[根单位联合边界](research/structural-period/QUANTUM_ROOT_UNITY_PAIRING_ZH.md)仍只给整体交叉连接，尚无新算术下降或主猜想证明。
 
 2026-09-30 两项正向结果：[全部后裔det有限乘积与小点联合独立](research/routes/structural-period-bridge.md#16-后裔行列式有限乘积与共同单位小点独立)已分别严审。它们不等价于单目标period下降，也未证明原主猜想。
+
+2026-09-30 新接口：[Eisenstein连接、外幂周期与G函数算术门槛](research/routes/structural-period-bridge.md#17-eisenstein连接外幂周期与g函数算术门槛)已审定。精确连接及受限反检没有完成单目标period下降；主猜想仍未证。
