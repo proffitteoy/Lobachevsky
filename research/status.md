@@ -71,3 +71,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 [新量子积分](structural-period/CONVERGENT_STATE_INTEGRAL_ZH.md)通过不同斜率构造规避平衡单因子的退化尾。对所有上半圆本原根，实b→0⁺、指定实际轮廓的目标主导和非零性已经严格证明并独立复核；这不是只给形式鞍点或局部展开。其统一余项与非驻相尾界有直接证明和一手文献交叉验证。
 
 新积分尚未被放入原w整数格，多根比值的算术性质也未解决。当前继续处理有理b²评价、有限残数过滤与实际周期的对应；一般Milnor猜想仍未证明。[平衡状态积分](structural-period/BALANCED_STATE_INTEGRALS_ZH.md)及[带权格](structural-period/BALANCED_NAHM_LATTICE_ZH.md)保存另一路的真实端点源和可验证接口，不把非齐次源或消失权重当成已经闭合的运输。
+
+## 真实过滤周期的算术连接与明确停点（2026-09-30）
+
+[有理点评价](structural-period/RATIONAL_INTEGRAL_EVALUATION_ZH.md)、固定过滤、[无限素数列非零性](structural-period/FILTERED_QUANTUM_CYCLES_ZH.md)已经对同一对象成立；P=2把原关系转成同一非零过滤乘积的条件代数性。半高斯赋值与√ℓ分母精确抵消，相对范数只留下固定底数及相对单位。
+
+[精确Kummer识别](structural-period/FILTERED_KUMMER_CLASS_ZH.md)表明固定L后扩域次数仍恰为ℓ，不能从已证条件得到自动固定次数下降。[曲率审查](structural-period/ARITHMETIC_CURVATURE_ZH.md)证明临界点曲率不记录所需的归一化标量，排除了直接套曲率判据的接法。以上均已独立审定；一般猜想仍未证明。后续转到积分后双递推和模双连接的实际归一化输入，研究继续进行。

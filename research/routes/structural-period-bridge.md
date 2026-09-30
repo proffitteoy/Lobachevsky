@@ -78,3 +78,22 @@ CGZ 在 Nahm 和中的下降依赖独立的模性。对这里的实际反对称�
 [平衡一变量边界](../structural-period/BALANCED_NAHM_BOUNDARY_ZH.md)另将圆分符号接到FW排除的A=B族。有限部的显式非齐次源、生成变量Ore不可分解和[带权整格](../structural-period/BALANCED_NAHM_LATTICE_ZH.md)已证明；权重在根单位消失，不能当可逆运输。[真实平衡状态积分](../structural-period/BALANCED_STATE_INTEGRALS_ZH.md)则直接证明负descendant收敛、端点源D及D/τ、连续参数亚纯延拓和端点局部非零Watson周期。有限action端点须纳入新的连接问题，不能由改变有限部消去。
 
 [descendant来源审查](../structural-period/DESCENDANT_PROJECTOR_LITERATURE_ZH.md)与[量子积分文献](../structural-period/QUANTUM_INTEGRAL_LITERATURE_ZH.md)区分已证单因子定理、多斜率本地直接证明、宽扇区Borel结论及原变量/对偶变量的格。下一步正在对同一新积分推有理b²的精确评价与过滤后周期；尚未取得由原关系导致的矛盾。
+
+## 8. 同一非零量子周期的算术评价及精确Kummer次数
+
+[有理点评价](../structural-period/RATIONAL_INTEGRAL_EVALUATION_ZH.md)将同一多斜率积分化为倾斜条带上的有限残数。合周期多项式G与P,Q无关；正确处理额外量子极点和generic轮廓后，固定Hermite多项式可以选定单根或圆分轨道。P=1时目标是−x，统一因子为Φ_M(−X)；P=2时目标才直接为x。两种对象不能混拼。
+
+[非零性及条件算术性](../structural-period/FILTERED_QUANTUM_CYCLES_ZH.md)证明循环和的半高斯精确赋值，并通过P=2两轨道分解在同一个真实过滤积分J上完成非零证明。对充分大素数ℓ≡1 mod2M，原关系使Pℓ=∏J_a(√(2/ℓ))^{c_a}为非零代数数，且Pℓ^{48M²ℓ}属于Eℓ=Q(ζ_{2Mℓ})。循环和的赋值与Gaussian分母√ℓ恰相消，没有产生所需的额外算术收益。局部量子乘积的固定S-unit、过滤比的固定S-integer及相对范数已经精确算出；含负指数的过滤乘积不能误称固定S-unit。
+
+进一步的[精确Kummer类](../structural-period/FILTERED_KUMMER_CLASS_ZH.md)已经识别：令L=48M²、β=k∑c_a[x_a]，则在关系假设下
+
+$$
+[(P_\ell^L)^\ell]=R_\eta(\beta)^{-L},\qquad
+[E_\ell(P_\ell^L):E_\ell]=\ell
+$$
+
+对所有充分大上述素数成立。CGZ归一化、固定次幂、整数循环乘积移位、系数域和非挠性均已[独立核验](../structural-period/CURVATURE_KUMMER_REVIEW_ZH.md)。所以新对象虽已兼有实际解析周期、固定过滤与非零性，仍保留同一个非零Bloch类的增长Kummer扩张；条件代数性和范数公式并未造成矛盾。
+
+[算术曲率的实际测试](../structural-period/ARITHMETIC_CURVATURE_ZH.md)也已完成：泛变量曲率非平凡，去Gaussian后泛群为全环面；临界轨道上的曲率却无条件为1，允许任意归一化标量。因此点曲率不能控制实际量子值的Kummer标量，不能直接调用Di Vizio–Hardouin推出下降。
+
+当前继续检验积分后的双descendant系统与模双连接能否真正约束这个归一化；已有的有限处结论不等于新增下降。主猜想仍未证明。[过滤算术审稿](../structural-period/FILTERED_CYCLE_REVIEW_ZH.md)同时保留所有局部与全局结论的准确范围。

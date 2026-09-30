@@ -146,3 +146,11 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 - [平衡状态积分](../research/structural-period/BALANCED_STATE_INTEGRALS_ZH.md)从产品定义独立核验Φ反演，记录所读旧副本的文面不一致，并直接证明收敛、真实端点源、连续参数极点及局部端点周期；未据此宣称完整FW定理已经推广
 
 本轮已证实际周期非零性，不等于原w整数格或原猜想无关性已经证明。新增文献与推导均通过[独立核查](../research/structural-period/QUANTUM_INTEGRAL_REVIEW_ZH.md)。
+
+## 有理量子评价、Kummer类与曲率（2026-09-30）
+
+- Garoufalidis–Kashaev, *Evaluation of state integrals at rational points*：首次预印本2014-11-22；本轮核读作者2015-05-28稿§2.1 Lemmas2.1–2.3及Theorem1.9，另核正式版CNTP9(3),549–582(2015)元数据。倾斜轮廓、固定过滤与精确轨道和为[本地推导](../research/structural-period/RATIONAL_INTEGRAL_EVALUATION_ZH.md)
+- CGZ arXiv:1712.04887v3的Theorem1.2、式(7)–(8)、Lemma2.4和Proposition2.5已再次逐项核对。总符号系数不一定零，必须单独处理Cη(1)；普遍Kummer域不能冒称为Eℓ。[新识别](../research/structural-period/FILTERED_KUMMER_CLASS_ZH.md)明确固定F和增长Eℓ
+- Di Vizio–Hardouin, *On Grothendieck conjecture on p-curvatures for q-difference equations*：实际读作者2011-12-28稿，arXiv首稿为2012-05-08。Theorem3.1、Theorem4.5、Corollary4.10及§5的不同q情形输入分别核查。[本报告](../research/structural-period/ARITHMETIC_CURVATURE_ZH.md)只应用函数域圆分曲率版本，不把点曲率、数的赋值或一条无限素数列当充分平凡性判据
+
+新评价的非零性、条件代数性、S整性、相对范数与精确扩域次数已有两份独立审稿；它们未证明固定下降或主猜想。
