@@ -1,0 +1,14 @@
+{
+  "method": "rational atanh series with explicit remainder, 400 terms; positive exponential series, 61 terms",
+  "checks": {
+    "log_4_3": true,
+    "log_39": true,
+    "entropy_1_20": true,
+    "log_d": true,
+    "log_20_lt_3": true,
+    "exp_16_gt_8000000": true,
+    "eta_lt_minus_4_5": true
+  },
+  "eta_upper": "-16134331/20000000",
+  "scope": "fixed constants only, not a finite parameter scan or evidence for irrationality"
+}

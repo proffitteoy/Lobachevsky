@@ -201,3 +201,13 @@ $$
 [量子根点 Smith](../structural-period/QUANTUM_ROOT_SMITH_FLAGS_ZH.md)及[审定](../structural-period/QUANTUM_ROOT_SMITH_FLAGS_REVIEW_ZH.md)在固定整数 μ、ℓ>D、ℓ≡1 mod2M 下建立真实满秩负 r 基准与 Ore presentation。非零 Smith 指数为 k−s+1,k−s+3,…,k+s−1，实际秩 D−s；regular 为单 Jordan 链并得到准确旗标，目标块保持可逆。此结果不把基准周期的单个 entry 变成固定域数，也未完成算术下降。
 
 [低分母辅助构造](../structural-period/EISENSTEIN_LOW_DENOMINATOR_AUXILIARIES_ZH.md)、[真实秩](../structural-period/EISENSTEIN_AUXILIARY_RANK_ZH.md)和[审定](../structural-period/EISENSTEIN_LOW_AUXILIARIES_REVIEW_ZH.md)给普通 Taylor 惯性固定域上的整数基与 5/9、3/4、8/9 证书。H 的全分支 log 阻止其享用目标填点；纯对数族显示的平坦矩阵被 Kraus–Roth 全 r,k 比较否定。更优分母 profile、积分 τ♯ 及其它模板未被排除；旧受限双省点结论没有升级为全模板不可能性。
+
+## 19. 完整几何素数层、真实薄群模板与残余 minor 主项
+
+[完整几何代数和](../structural-period/GEOMETRIC_COMPLETE_SUM_ARITHMETIC_ZH.md)及[审定](../structural-period/GEOMETRIC_COMPLETE_SUM_ARITHMETIC_REVIEW_ZH.md)识别任意固定关系方向 q 求和后的 p⁻² 首层、Frobenius 首系数和全部 prefix kernels 的导子分类，也给 carry 区域完整 p⁻¹ 残余公式。它处理同一个真实完整和；小素数、固定坏素数、下一层消去和所有实嵌入的净量仍开放。
+
+[逐素数 profile](../structural-period/EISENSTEIN_PRIME_DENOMINATOR_PROFILE_ZH.md)区分逐系数 exact 与前 N 项共同分母，给 harmonic 层和方向相关速率 1/m₀；[真实积分链](../structural-period/EISENSTEIN_INTEGRATED_PROFILE_ZH.md)给实际独立行与显示证书的 τ♯。[薄 stabilizer 模板](../structural-period/EISENSTEIN_THIN_STABILIZER_TEMPLATE_ZH.md)只填合法 cusp，构造实际 φ_J 且 log|φ_J′(0)|≥θsinhθ>0，不是仅给可达性未知的上界。见[完整审定](../structural-period/EISENSTEIN_PROFILE_TEMPLATE_REVIEW_ZH.md)。仍须同一证书的能量、全部地方与独立行数；不能把正导数单独当成 CDT 反证。
+
+[真实残余 minor](../structural-period/RESIDUAL_MINOR_SELBERG_ZH.md)及[审定](../structural-period/RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md)对 Catalan 尾的固定 A₀、B≥20、1≤S≤B/20，证明带精确符号的 Selberg 主项及完整算子相对误差 ‖U‖≤5B²(2logB+4)e^(−4B/5)<1/400。全 M 的同一 period 尾和另有固定消去器、N→∞ 的连续 minor 非零结论，不能代入 B 同增。完整全 odd 预算仍未闭合，不能宣布 Catalan 无理性。
+
+[量子 parity 连接](../structural-period/QUANTUM_ROOT_PARITY_CONNECTION_ZH.md)和[审定](../structural-period/QUANTUM_ROOT_PARITY_CONNECTION_REVIEW_ZH.md)给固定域可逆二分量矩阵，并准确识别原目标坐标与旧过滤积分。它未改变旧 Kummer 次数，也未给单 entry 下降。

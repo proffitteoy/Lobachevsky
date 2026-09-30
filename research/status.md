@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想仍未证明。** [正几何族完整 q 和的素数层](structural-period/GEOMETRIC_COMPLETE_SUM_ARITHMETIC_ZH.md)已得到求和后的真实首层等式与导子过滤，仍缺小素数、固定坏处及全实嵌入净量。[实际薄群模板](structural-period/EISENSTEIN_THIN_STABILIZER_TEMPLATE_ZH.md)已构造 φ_J 并证明 |φ_J′(0)|>1，配有更细共同分母与真实积分链；全部地方和能量条件仍未完成。[真实固定残余 minor](structural-period/RESIDUAL_MINOR_SELBERG_ZH.md)已证明 Catalan 参数范围内的全参数 Selberg 主项与指数小相对误差，完整全 odd 预算仍开放。三项结果各自成立，尚未合成同一辅助数的全范数净量反证；原 Rodrigues w 格及主线 BLOCKER 仍开放。以下历史保留。
+
+## 历史接口摘要：几何非零与完整量子 Smith 阶段（2026-09-30）
+
 **主猜想仍未证明。** [新几何正高极点族](structural-period/CYCLOTOMIC_GEOMETRY_NONVANISHING_PRIMITIVE_ZH.md)已证明每个固定比例 κ∈[0,2]、任意固定非零整数方向 q 的关系余项最终非零；同一辅助数在所有嵌入与真实分母理想上的净量仍未证明。本原投影及正化不自动继承该族率排序。[量子根点 Smith](structural-period/QUANTUM_ROOT_SMITH_FLAGS_ZH.md)已完整确定实际秩、指数与 regular 旗标，目标块保持可逆；单个连接 entry 的次数下降仍未证明。[低分母辅助](structural-period/EISENSTEIN_LOW_DENOMINATOR_AUXILIARIES_ZH.md)给真实整数行及具体证书的限制，未排除改良证书或其它模板。原 Rodrigues w 格、主线 BLOCKER 与主猜想仍开放。以下历史保留。
 
 ## 历史接口摘要：Eisenstein连接与外幂周期阶段（2026-09-30）

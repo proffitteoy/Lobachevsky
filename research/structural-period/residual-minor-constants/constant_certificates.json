@@ -1,0 +1,45 @@
+{
+  "log_certificates": [
+    {
+      "expression": "log(4/3)",
+      "strict_upper_bound": "287683/1000000",
+      "proved": true,
+      "series_terms": 400,
+      "tail_formula": "2*z^(801)/(801*(1-z^2)); reciprocal for x<1"
+    },
+    {
+      "expression": "log(39)",
+      "strict_upper_bound": "1831781/500000",
+      "proved": true,
+      "series_terms": 400,
+      "tail_formula": "2*z^(801)/(801*(1-z^2)); reciprocal for x<1"
+    },
+    {
+      "expression": "log(20)",
+      "strict_upper_bound": "2995733/1000000",
+      "proved": true,
+      "series_terms": 400,
+      "tail_formula": "2*z^(801)/(801*(1-z^2)); reciprocal for x<1"
+    },
+    {
+      "expression": "log(20/19)",
+      "strict_upper_bound": "25647/500000",
+      "proved": true,
+      "series_terms": 400,
+      "tail_formula": "2*z^(801)/(801*(1-z^2)); reciprocal for x<1"
+    },
+    {
+      "expression": "log(43/250)",
+      "strict_upper_bound": "-88013/50000",
+      "proved": true,
+      "series_terms": 400,
+      "tail_formula": "2*z^(801)/(801*(1-z^2)); reciprocal for x<1"
+    }
+  ],
+  "sqrt_lower_bound": "sqrt(2)>707/500",
+  "d_upper_bound": "d<43/250",
+  "eta_strict_upper_bound": "-402177/500000",
+  "eta_less_than_minus_four_fifths": true,
+  "epsilon_at_20_less_than_one_over_400": true,
+  "epsilon_decreasing_for_B_ge_20": "d(log epsilon)/dB = 2/B + 2/(B*(2logB+4)) - 4/5 < 0"
+}

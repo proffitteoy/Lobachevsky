@@ -241,3 +241,12 @@ David–Hirata-Kohno–Kawashima：[arXiv:2010.09167v2](https://arxiv.org/html/2
 - [Kraus–Roth，1405.0383v1](https://arxiv.org/abs/1405.0383)，首稿2014-05-02：核 Theorems1.1–1.2、Remark1.8 及第5页最优欧氏导数 Γ 公式，应用中的全 r,k 比较见[独立审定](../research/structural-period/EISENSTEIN_LOW_AUXILIARIES_REVIEW_ZH.md)。CDT 2024 v2 的矩阵式(2.5.2)–(2.5.3)及同余模函数有界分母的[UDC 作者稿](https://www.math.toronto.edu/dimitrov/UDC.pdf)§4.2、§7.1另核；显示的平坦矩阵限制不等于最优 τ♯ 结论
 
 [几何完整审定](../research/structural-period/CYCLOTOMIC_GEOMETRY_REVIEW_ZH.md)确认正高极点族的任意固定方向最终非零，保留 primitive/正化不继承率排序及真实分母净量未证的边界。源 PDF 未复制。
+
+## 完整素数层、薄群模板与 Selberg 残余块（2026-09-30）
+
+- Krattenthaler–Rivoal，[Multivariate p-adic formal congruences and integrality of Taylor coefficients of mirror maps](https://rivoal.perso.math.cnrs.fr/articles/mirrormult.pdf)，arXiv:0804.3049v3，核 §1.1 Theorem1；Delaygue，[Arithmetic properties of Apéry-like numbers](https://arxiv.org/pdf/1310.4131v2)，所读 v2 日期2015-11-18，核 §1、Theorems1–2。其整值及全阶同余前提未被当前 p⁻² 矩自动满足；本研究首层由直接计算证明
+- Hempel–Smith，[Uniformisation of the twice-punctured disc — problems of confluence](https://doi.org/10.1017/S0004972700003294)，Bull. Austral. Math. Soc.39（1989），369–387。已核印刷 p370 式(1.4)的 proximity 参数及容量倒数规范；在线日期2009不混作发表年份，小 puncture 渐近不套到大 J
+- Bertola–Gekhtman–Szmigielski，[Cauchy Biorthogonal Polynomials](https://arxiv.org/pdf/0904.2602v1)，v1 日期2009-04-16，核 pp.6–9 Theorem2.1 的 kernel determinant 方法。真实残余块另由直接 Andréief/Gram 算子证明，未假设交错项全正
+- [DLMF §§14.7、14.10](https://dlmf.nist.gov/14.7)核 Ferrers Q 的实支、Legendre 卷积余项和导数递推。CDT 主文另核 §8 (8.0.2) 的任意矩阵 τ♭♭ 与 §6 的积分 τ♯，不把两者与旧单调列证书混用
+
+[完整素数层审定](../research/structural-period/GEOMETRIC_COMPLETE_SUM_ARITHMETIC_REVIEW_ZH.md)、[profile/模板审定](../research/structural-period/EISENSTEIN_PROFILE_TEMPLATE_REVIEW_ZH.md)和[残余块审定](../research/structural-period/RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md)分别保留小素数/全实处、真实能量/全部地方、完整全 odd 预算的缺口。源 PDF 只链接；固定常数的严格有理脚本只认证相应常数，不承担主猜想证明。
