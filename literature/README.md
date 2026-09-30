@@ -233,3 +233,11 @@ David–Hirata-Kohno–Kawashima：[arXiv:2010.09167v2](https://arxiv.org/html/2
 - Fischler–Rivoal，*Values of globally bounded G-functions*，Proc. AMS147(6)（2019），2321–2330，DOI10.1090/proc/14402：[正式期刊稿](https://www.imo.universite-paris-saclay.fr/~stephane.fischler/GB.pdf)，已核2322–2323页Theorems1–3。同层边界绝对收敛不等于同层任意大半径，不能漏掉这一开放范围
 
 [Eisenstein总审定](../research/structural-period/EISENSTEIN_HOLONOMY_REVIEW_ZH.md)保留实际模板像域限制与优化分母；[G函数连接审定](../research/structural-period/GFUNCTION_PERIOD_CONNECTION_REVIEW_ZH.md)明确apparent-singularity反例不能反驳ordinary-point定理。源PDF只链接。
+
+## 几何线性形式与低分母辅助（2026-09-30）
+
+- [Sun，2609.04176v1](https://arxiv.org/pdf/2609.04176v1)，2026-09-03；[Wachs，2609.22339v1](https://arxiv.org/pdf/2609.22339v1)，2026-09-16：现已审读这两个指定版本。全参数 dyadic 账本可重建，Sun 所需余子式实估计未补足；不能采用其标题中的无理性宣称。此前“未独立审读”的记录保留为历史
+- [Eskandari–Murty–Nemoto，2510.20648v3](https://arxiv.org/pdf/2510.20648v3)，指定修订2026-08-29：已审读小 motive、period–log 分解及线性形式生成机制，未将其转述为 Catalan 无理性或一般 M 独立性证明。版本指纹见[来源记录](../research/structural-period/cyclotomic-geometry-qa/SOURCES.md)
+- [Kraus–Roth，1405.0383v1](https://arxiv.org/abs/1405.0383)，首稿2014-05-02：核 Theorems1.1–1.2、Remark1.8 及第5页最优欧氏导数 Γ 公式，应用中的全 r,k 比较见[独立审定](../research/structural-period/EISENSTEIN_LOW_AUXILIARIES_REVIEW_ZH.md)。CDT 2024 v2 的矩阵式(2.5.2)–(2.5.3)及同余模函数有界分母的[UDC 作者稿](https://www.math.toronto.edu/dimitrov/UDC.pdf)§4.2、§7.1另核；显示的平坦矩阵限制不等于最优 τ♯ 结论
+
+[几何完整审定](../research/structural-period/CYCLOTOMIC_GEOMETRY_REVIEW_ZH.md)确认正高极点族的任意固定方向最终非零，保留 primitive/正化不继承率排序及真实分母净量未证的边界。源 PDF 未复制。

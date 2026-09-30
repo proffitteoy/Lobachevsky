@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想仍未证明。** [新几何正高极点族](structural-period/CYCLOTOMIC_GEOMETRY_NONVANISHING_PRIMITIVE_ZH.md)已证明每个固定比例 κ∈[0,2]、任意固定非零整数方向 q 的关系余项最终非零；同一辅助数在所有嵌入与真实分母理想上的净量仍未证明。本原投影及正化不自动继承该族率排序。[量子根点 Smith](structural-period/QUANTUM_ROOT_SMITH_FLAGS_ZH.md)已完整确定实际秩、指数与 regular 旗标，目标块保持可逆；单个连接 entry 的次数下降仍未证明。[低分母辅助](structural-period/EISENSTEIN_LOW_DENOMINATOR_AUXILIARIES_ZH.md)给真实整数行及具体证书的限制，未排除改良证书或其它模板。原 Rodrigues w 格、主线 BLOCKER 与主猜想仍开放。以下历史保留。
+
+## 历史接口摘要：Eisenstein连接与外幂周期阶段（2026-09-30）
+
 **主猜想仍未证明。** [全M Eisenstein连接](structural-period/EISENSTEIN_HOLONOMY_ZH.md)已给真实cusp取消、G函数输入及有限覆盖非分裂，但尚无全方向CDT严格预算；模板/迹反检均保留具体范围。[量子minor](structural-period/QUANTUM_CONNECTION_MINORS_ZH.md)把未定连接落到低rank真实周期及Schur插入，不能由det零阶推根点rank或CRT旗标。[G函数连接](structural-period/GFUNCTION_PERIOD_CONNECTION_ZH.md)明确全共轭分母/半径门槛，纯dilation和任意大半径表示不替代该算术不等式。既有全部后裔det有限乘积与共同单位小点联合独立仍成立；单目标period下降、原Rodrigues w格和主线BLOCKER仍开放。以下历史保留。
 
 ## 历史接口摘要：行列式与共同小点阶段（2026-09-30）

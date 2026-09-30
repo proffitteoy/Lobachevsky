@@ -193,3 +193,11 @@ $$
 [连续minor转换](../structural-period/QUANTUM_CONNECTION_MINORS_ZH.md)及[审定](../structural-period/QUANTUM_CONNECTION_MINORS_REVIEW_ZH.md)将s阶minor化为dual rank D−s的真实hyperbolic周期，D−1阶留下rank1积分；一般cofactor还带Schur插入。完整det零阶只给Smith指数总和，不确定根点rank、CRT旗标或单目标连接。
 
 [G函数period连接](../structural-period/GFUNCTION_PERIOD_CONNECTION_ZH.md)及[审定](../structural-period/GFUNCTION_PERIOD_CONNECTION_REVIEW_ZH.md)给规范上三角fundamental matrix、共同dilation的精确Padé等价，以及全共轭充分门槛2logR>dlogC+(d−2)logH。FR连接表示未提供这项预算；大半径零值反例在1有apparent singularity，不能反驳带ordinary-point前提的定理。代数关系系数必须纳入F并计固定清分母。所有这些接口仍未证明主猜想。
+
+## 18. 几何关系方向非零、量子根点 Smith 与低分母辅助
+
+[全圆分几何线性形式](../structural-period/CYCLOTOMIC_GEOMETRIC_FORMS_ZH.md)与[非零/本原补充](../structural-period/CYCLOTOMIC_GEOMETRY_NONVANISHING_PRIMITIVE_ZH.md)已给统一矩格、非径向共同 period 系数和完整有限处分母上界。较低频率正高极点族在每个固定 κ∈[0,2] 上有严格角指数率排序，故任意固定非零整数方向 q 的关系余项对全部充分大 n 非零。原假定关系仅在指定嵌入消去；其它嵌入的 period 主项与同一辅助数的真实分母净量仍待证明。[本原投影与 Hermite 权重](../structural-period/CYCLOTOMIC_GEOMETRY_NONVANISHING_PRIMITIVE_ZH.md)、[正化](../structural-period/CYCLOTOMIC_GEOMETRY_POSITIVIZATION_ZH.md)给代数接口和实际成本，但不自动继承该特定正幂族的率排序。见[完整审定](../structural-period/CYCLOTOMIC_GEOMETRY_REVIEW_ZH.md)。
+
+[量子根点 Smith](../structural-period/QUANTUM_ROOT_SMITH_FLAGS_ZH.md)及[审定](../structural-period/QUANTUM_ROOT_SMITH_FLAGS_REVIEW_ZH.md)在固定整数 μ、ℓ>D、ℓ≡1 mod2M 下建立真实满秩负 r 基准与 Ore presentation。非零 Smith 指数为 k−s+1,k−s+3,…,k+s−1，实际秩 D−s；regular 为单 Jordan 链并得到准确旗标，目标块保持可逆。此结果不把基准周期的单个 entry 变成固定域数，也未完成算术下降。
+
+[低分母辅助构造](../structural-period/EISENSTEIN_LOW_DENOMINATOR_AUXILIARIES_ZH.md)、[真实秩](../structural-period/EISENSTEIN_AUXILIARY_RANK_ZH.md)和[审定](../structural-period/EISENSTEIN_LOW_AUXILIARIES_REVIEW_ZH.md)给普通 Taylor 惯性固定域上的整数基与 5/9、3/4、8/9 证书。H 的全分支 log 阻止其享用目标填点；纯对数族显示的平坦矩阵被 Kraus–Roth 全 r,k 比较否定。更优分母 profile、积分 τ♯ 及其它模板未被排除；旧受限双省点结论没有升级为全模板不可能性。
