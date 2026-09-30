@@ -1,0 +1,2 @@
+mpmath 1.3.0 dps 90 M 4 t 0.17 coefficient cutoff 100 m range 5..15
+max weighted recurrence residual: 1.198509147e-94

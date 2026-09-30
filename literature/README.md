@@ -138,3 +138,11 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 - 理想drums论文arXiv:2602.22389v1本轮审读全文6页，并核查公式图像；新增[五项归约与形变审查](../research/structural-period/DRUM_DEFORMATION_ZH.md)。Yadush的2026讲座只找到摘要，具体恒等式未核验
 
 本轮没有新增有限扫描；参考文献定理与本地一般构造分别标明，全部核心计算已有独立复核。
+
+## 真实量子周期与平衡端点（2026-09-30）
+
+- [descendant审读记录](../research/structural-period/DESCENDANT_PROJECTOR_LITERATURE_ZH.md)：Wheeler 2023博士论文、Garoufalidis–Zagier SIGMA 2024，以及Fantini–Wheeler arXiv:2410.20973的精确递推/已证与猜想范围；首次上传、作者副本和不同内部日期分别标明
+- [量子积分来源](../research/structural-period/QUANTUM_INTEGRAL_LITERATURE_ZH.md)：GK20 arXiv:2008.12465v2的Theorems1.1–1.3、Corollary1.4给全实轴一致量子余项；直接核推另给L1导数控制，支撑本地实际目标主导证明。GK2013/2017、Fantini–Fenyes2025、Andersen2020的现成定理输入也已核查，不能跨越不同斜率和量子依赖振幅假设
+- [平衡状态积分](../research/structural-period/BALANCED_STATE_INTEGRALS_ZH.md)从产品定义独立核验Φ反演，记录所读旧副本的文面不一致，并直接证明收敛、真实端点源、连续参数极点及局部端点周期；未据此宣称完整FW定理已经推广
+
+本轮已证实际周期非零性，不等于原w整数格或原猜想无关性已经证明。新增文献与推导均通过[独立核查](../research/structural-period/QUANTUM_INTEGRAL_REVIEW_ZH.md)。

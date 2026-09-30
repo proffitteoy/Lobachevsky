@@ -9,3 +9,5 @@
 新增正面构造：[正定 Nahm 实现](POSITIVE_NAHM_REALIZATION_ZH.md)与[独立复核](NAHM_REALIZATION_REVIEW_ZH.md)。[扇区选择](NAHM_SECTOR_SELECTION_ZH.md)区分已经证明的局部公式和仍在研究的全阶算术投影。
 
 旁线：[Habiro 完备化](HABIRO_COMPLETION_SCOPE_ZH.md)、[E-算子](E_OPERATOR_SCOPE_ZH.md)、[E-算子来源](E_OPERATOR_SOURCES.md)、[有限 Mahler](FINITE_MAHLER_OBSTRUCTION_ZH.md)、[鼓形形变](DRUM_DEFORMATION_ZH.md)、[旁线独立审稿](NEW_ROUTES_REVIEW_ZH.md)。主猜想仍未证明。
+
+真实解析周期的新入口：[一变量目标主导](CONVERGENT_STATE_INTEGRAL_ZH.md)、[独立审稿](QUANTUM_INTEGRAL_REVIEW_ZH.md)。平衡接口见[有限部](BALANCED_NAHM_BOUNDARY_ZH.md)、[带权整格](BALANCED_NAHM_LATTICE_ZH.md)、[真实平衡积分](BALANCED_STATE_INTEGRALS_ZH.md)。来源见[descendant审查](DESCENDANT_PROJECTOR_LITERATURE_ZH.md)与[量子积分文献](QUANTUM_INTEGRAL_LITERATURE_ZH.md)。所有结论保留参数、方向、系数域及剩余算术限制。

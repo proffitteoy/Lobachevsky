@@ -68,3 +68,13 @@ CGZ 在 Nahm 和中的下降依赖独立的模性。对这里的实际反对称�
 [ E-算子与 rapid-decay 审查](../structural-period/E_OPERATOR_SCOPE_ZH.md)建立全分母显式 Borel–Laplace 翻译，核对 2026 新周期框架并保留原点端点限制；衰减超平面的有理交集仍与原问题等价。[有限 Mahler 障碍](../structural-period/FINITE_MAHLER_OBSTRUCTION_ZH.md)排除包含原函数的有限线性差分闭包。[新鼓形族](../structural-period/DRUM_DEFORMATION_ZH.md)给五项归约、逐根边界和实高度非恒定的全参数证明。这些旁线已[交叉审定](../structural-period/NEW_ROUTES_REVIEW_ZH.md)，没有形成原周期关系的矛盾。
 
 下一步实际对象为正定构造的 q-差分/descendant 模及其目标扇区：需要保留指定 Bloch 方向、取得非零且全阶隔离的解析对象，并独立控制其算术求值。一般猜想仍未证明。
+
+## 7. 一变量真实周期：已经证明的目标主导与仍缺的算术运输
+
+[不同斜率量子积分](../structural-period/CONVERGENT_STATE_INTEGRAL_ZH.md)给每个上半圆本原根一个实际一变量周期。整数参数使两个量子dilog参数在目标点精确重合，目标不仅是经典非退化驻点，也是完整被积函数的驻点。避极点斜轮廓上两端Gaussian收敛；沿水平线的相位虚部有唯一严格全局峰。结合全水平带统一量子余项、合法轮廓变形与非驻相尾估计，已经证明实b→0⁺时目标实际主导且积分非零，首系数为1/√(iS″(T))。
+
+这是不同于正定Nahm和的新解析对象，在上述限定下真正完成了目标选择，不能泛称所有扇区或所有原Nahm和都已选中目标。其作用量是kLi₂(x)加显式π²Q项；多根的正负整数幂可编码原关系，但商的原w整数格未建立。全Borel连接及根单位算术下降仍开放。[独立审稿](../structural-period/QUANTUM_INTEGRAL_REVIEW_ZH.md)核验全部关键步骤。
+
+[平衡一变量边界](../structural-period/BALANCED_NAHM_BOUNDARY_ZH.md)另将圆分符号接到FW排除的A=B族。有限部的显式非齐次源、生成变量Ore不可分解和[带权整格](../structural-period/BALANCED_NAHM_LATTICE_ZH.md)已证明；权重在根单位消失，不能当可逆运输。[真实平衡状态积分](../structural-period/BALANCED_STATE_INTEGRALS_ZH.md)则直接证明负descendant收敛、端点源D及D/τ、连续参数亚纯延拓和端点局部非零Watson周期。有限action端点须纳入新的连接问题，不能由改变有限部消去。
+
+[descendant来源审查](../structural-period/DESCENDANT_PROJECTOR_LITERATURE_ZH.md)与[量子积分文献](../structural-period/QUANTUM_INTEGRAL_LITERATURE_ZH.md)区分已证单因子定理、多斜率本地直接证明、宽扇区Borel结论及原变量/对偶变量的格。下一步正在对同一新积分推有理b²的精确评价与过滤后周期；尚未取得由原关系导致的矛盾。

@@ -65,3 +65,9 @@
 指定复解与真实正实主鞍点不同。[扇区记录](structural-period/NAHM_SECTOR_SELECTION_ZH.md)明确整数对数修正、假定关系下的 π²Q 临界值，以及该扇区在当前参数下的指数小性质。全阶非零算术投影与实际径向选择尚未建立；这仍不足以证明主猜想。相关 q-差分文献和构造继续研究，未回到有限扫描或误差优化。
 
 Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[结构入口](routes/structural-period-bridge.md#6-正定-nahm-实现与真正的扇区选择接口)，已证构造、来源转述和未完成步骤分别标明。
+
+## 一变量真实目标主导已经建立（2026-09-30）
+
+[新量子积分](structural-period/CONVERGENT_STATE_INTEGRAL_ZH.md)通过不同斜率构造规避平衡单因子的退化尾。对所有上半圆本原根，实b→0⁺、指定实际轮廓的目标主导和非零性已经严格证明并独立复核；这不是只给形式鞍点或局部展开。其统一余项与非驻相尾界有直接证明和一手文献交叉验证。
+
+新积分尚未被放入原w整数格，多根比值的算术性质也未解决。当前继续处理有理b²评价、有限残数过滤与实际周期的对应；一般Milnor猜想仍未证明。[平衡状态积分](structural-period/BALANCED_STATE_INTEGRALS_ZH.md)及[带权格](structural-period/BALANCED_NAHM_LATTICE_ZH.md)保存另一路的真实端点源和可验证接口，不把非齐次源或消失权重当成已经闭合的运输。
