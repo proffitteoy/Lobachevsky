@@ -127,3 +127,5 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-30 结构性周期审查
 
 [统一入口](../research/routes/structural-period-bridge.md)及各篇来源节记录CGZ有限Kummer单射、Zhang精确模异常、DG全部嵌入实现、KRS2026符号/动机同构、de Jeu函数关系常数残项、BPS/Gao–Klingler变分边界、Vlasenko–Zwegers非模反例及Boyd类Mahler正周期约束。均区分定理结论与不能移植的假设；具体版本、页码与核对范围以各报告为准，没有将单个数值调节子单射写成已有定理。
+
+进一步核查：[几何来源与表示体积](../research/structural-period/GEOMETRIC_DOMINATION_ZH.md)、[Campbell–Zakharevich 2024剪拼结构](../research/structural-period/SCISSORS_2024_SCOPE_ZH.md)、[Hurwitz/Barnes与Gamma刚性边界](../research/structural-period/BARNES_PERIOD_RIGIDITY_ZH.md)。来源节分别列明实际所读预印本版本、正式发表时间与未审全文的摘要项，不将对象同构或函数级结果转写为单个特殊值单射。
