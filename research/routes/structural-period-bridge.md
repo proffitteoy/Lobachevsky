@@ -56,3 +56,15 @@ CGZ 在 Nahm 和中的下降依赖独立的模性。对这里的实际反对称�
 [Barnes/Hurwitz翻译](../structural-period/BARNES_PERIOD_RIGIDITY_ZH.md)完全保留Q关系，得到所有分母通用的整数指数正实乘积及准确的L′(−1,χ)系数下降条件。它仅是原目标的等价表达。所核查的普通Gamma、函数方程、微分代数和正特征结果没有给出需要的特殊值刚性；不能把单字符非消失搬到混合方向。
 
 两条新线均已独立复核，没有找到从同一个指定周期关系推出矛盾的新算术机制，主猜想保持未证。
+
+## 6. 正定 Nahm 实现与真正的扇区选择接口
+
+[一般正定构造](../structural-period/POSITIVE_NAHM_REALIZATION_ZH.md)已经解决一个正面接口：对每个偶分母和每个整数关系方向，构造对称整、偶对角、正定矩阵及其非退化复 Nahm 解，符号和在有理 Bloch 群中等于目标类。加入互补符号对并以显式整数参数修复正定性，保留精确乘法方程；相应 Nahm 和确实在单位圆盘收敛且有非负整数系数。整群的固定挠差明确保留。
+
+[扇区与投影](../structural-period/NAHM_SECTOR_SELECTION_ZH.md)给指定主值表达式的完全公式，并用整数对数修正得到合法局部驻点扇区。假定原关系使其临界值属于 π²Q；显式安全参数使它沿实径向成为指数小扇区。完整收敛和由另一个正实鞍点主导。指定复解的存在与局部展开不等于它在真实径向过程中有非零贡献，更不等于一个基域可控的径向常数。有限 descendant 取值为零只消首项的反例、以及交换对称投影把整个和杀为零的精确例子，说明全阶算术投影仍是独立待建步骤。
+
+[Habiro 适用性](../structural-period/HABIRO_COMPLETION_SCOPE_ZH.md)核对数域 Habiro 的 K₃ 扭曲模块允许增长的根式扩域；普通环的求值下降不能移植。原始截断非 Cauchy 的障碍不排除新 Nahm 实现。[独立复核](../structural-period/NAHM_REALIZATION_REVIEW_ZH.md)检查矩阵、显式参数、判别式、分支以及原文记号边界；没有据文面疑点宣布新下降定理。
+
+[ E-算子与 rapid-decay 审查](../structural-period/E_OPERATOR_SCOPE_ZH.md)建立全分母显式 Borel–Laplace 翻译，核对 2026 新周期框架并保留原点端点限制；衰减超平面的有理交集仍与原问题等价。[有限 Mahler 障碍](../structural-period/FINITE_MAHLER_OBSTRUCTION_ZH.md)排除包含原函数的有限线性差分闭包。[新鼓形族](../structural-period/DRUM_DEFORMATION_ZH.md)给五项归约、逐根边界和实高度非恒定的全参数证明。这些旁线已[交叉审定](../structural-period/NEW_ROUTES_REVIEW_ZH.md)，没有形成原周期关系的矛盾。
+
+下一步实际对象为正定构造的 q-差分/descendant 模及其目标扇区：需要保留指定 Bloch 方向、取得非零且全阶隔离的解析对象，并独立控制其算术求值。一般猜想仍未证明。

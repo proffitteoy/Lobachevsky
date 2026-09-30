@@ -129,3 +129,12 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 [统一入口](../research/routes/structural-period-bridge.md)及各篇来源节记录CGZ有限Kummer单射、Zhang精确模异常、DG全部嵌入实现、KRS2026符号/动机同构、de Jeu函数关系常数残项、BPS/Gao–Klingler变分边界、Vlasenko–Zwegers非模反例及Boyd类Mahler正周期约束。均区分定理结论与不能移植的假设；具体版本、页码与核对范围以各报告为准，没有将单个数值调节子单射写成已有定理。
 
 进一步核查：[几何来源与表示体积](../research/structural-period/GEOMETRIC_DOMINATION_ZH.md)、[Campbell–Zakharevich 2024剪拼结构](../research/structural-period/SCISSORS_2024_SCOPE_ZH.md)、[Hurwitz/Barnes与Gamma刚性边界](../research/structural-period/BARNES_PERIOD_RIGIDITY_ZH.md)。来源节分别列明实际所读预印本版本、正式发表时间与未审全文的摘要项，不将对象同构或函数级结果转写为单个特殊值单射。
+
+## 正定 Nahm 构造与新周期文献续读（2026-09-30）
+
+- Garoufalidis–Scholze–Wheeler–Zagier, *The Habiro ring of a number field*, arXiv:2412.04241v2（2025-08-27）：核对 Definition1.4、Proposition1.5、Theorem5、式(31)、(36)、(40)–(42)、(115)–(123)及Remark3.11。扭曲模块及Gaussian扩域不能省略；Corollary1.10的记号/正规化疑点留在[适用性报告](../research/structural-period/HABIRO_COMPLETION_SCOPE_ZH.md)，不据此声称普通基域下降
+- Garoufalidis–Zagier, *Asymptotics of Nahm sums at roots of unity*, arXiv:1812.07690v1，Ramanujan J.55 (2021)：核对Theorem3.1的正定、根阶及唯一正实解输入，不能替换成任意复解。新矩阵构造和参数界在[构造稿](../research/structural-period/POSITIVE_NAHM_REALIZATION_ZH.md)直接证明
+- Huber–Wüstholz、Sertöz–Ouaknine–Worrell、Fischler–Rivoal、Snodgrass以及Bell–Coons–Rowland七份一手文献的版本和实际阅读范围见[专门来源表](../research/structural-period/E_OPERATOR_SOURCES.md)。2026 rapid-decay框架的整个上同调有理结构不提供单个周期单射，原点端点问题明确保留
+- 理想drums论文arXiv:2602.22389v1本轮审读全文6页，并核查公式图像；新增[五项归约与形变审查](../research/structural-period/DRUM_DEFORMATION_ZH.md)。Yadush的2026讲座只找到摘要，具体恒等式未核验
+
+本轮没有新增有限扫描；参考文献定理与本地一般构造分别标明，全部核心计算已有独立复核。
