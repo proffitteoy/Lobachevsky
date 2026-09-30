@@ -89,3 +89,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 [同一核的q级数块](structural-period/QUANTUM_QSERIES_BLOCKS_ZH.md)已有真实单侧收敛与整性，也明确证明自然双晶格残数级数中的负Gaussian发散。[theta正规化](structural-period/THETA_REGULARIZATION_ZH.md)通过完整T格、1/C归一化和实际Borel续延，修复出收敛亚纯块及固定S Taylor格，已[独立审定](structural-period/THETA_REGULARIZATION_REVIEW_ZH.md)。
 
 固定S格仅属所选正规化候选，原I_b=R_λ及连接系数的算术性仍未证明；辅助z的q-Gevrey不可混作原b→0渐近。没有得到原周期整数格、次数下降或主猜想证明。
+
+## 文献新机制与参数族连接的审定边界（2026-09-30）
+
+[CM转移与单符号](structural-period/CM_BLOCH_TRANSFER_ZH.md)、[Morita粗商与矩阵规范](structural-period/FINITE_REGULATOR_MORITA_ZH.md)已经[独立核验](structural-period/CM_MORITA_REVIEW_ZH.md)。Huang仅相关证明步骤尚不能采用，未判主定理假；Morita校对只针对作者稿，未逐页比对AMS正式版。
+
+[有限刚性反射测试](structural-period/FINITE_QUANTUM_RIGIDITY_ZH.md)否定当前具体轨道经所列标量/相位修复满足必要方程，未否定一切有限刚性构造。[theta连接报告](structural-period/QUANTUM_THETA_CONNECTION_ZH.md)及[审定](structural-period/QUANTUM_THETA_CONNECTION_REVIEW_ZH.md)证明固定方向候选与原积分的μ族不恒相等，并给额外极点主部；这不意味着原指定m的单点不等。原周期的绝对连接、算术下降及主猜想仍未证明。

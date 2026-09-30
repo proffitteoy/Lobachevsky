@@ -17,3 +17,5 @@
 模双续稿：[实际双递推与归一化](MODULAR_DOUBLE_NORMALIZATION_ZH.md)、[自对偶完成与ℓ≡−1层](MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)、[共同零参数基准](MODULAR_DOUBLE_COMMON_BASE_ZH.md)、[分版本独立审定](MODULAR_DOUBLE_REVIEW_ZH.md)。共同基准稿引用已有ℓ≡1 Kummer定理；新增仅是该基准归一化仍不降低次数。固定系数格、有限T轨道与一个已知基准均未完成全局算术下降。
 
 q级数接口：[实际块与残数障碍](QUANTUM_QSERIES_BLOCKS_ZH.md)、[theta/q-Borel正规化](THETA_REGULARIZATION_ZH.md)、[独立审稿](THETA_REGULARIZATION_REVIEW_ZH.md)。固定S Taylor格仅属于正规化候选，原I_b=R_λ未证；辅助z渐近与原b→0严格区分。
+
+进一步的独立测试：[CM二次转移](CM_BLOCH_TRANSFER_ZH.md)、[Morita粗商](FINITE_REGULATOR_MORITA_ZH.md)、[两稿审定](CM_MORITA_REVIEW_ZH.md)、[有限量子刚性反射](FINITE_QUANTUM_RIGIDITY_ZH.md)、[原积分的参数族连接](QUANTUM_THETA_CONNECTION_ZH.md)、[连接审定](QUANTUM_THETA_CONNECTION_REVIEW_ZH.md)。具体反射失败不等于所有方法失败；参数族不恒相等不等于指定m单点不等。

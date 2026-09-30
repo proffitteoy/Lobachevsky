@@ -21,3 +21,5 @@
 2026-09-30 模双续推：[真实双递推、自对偶完成与共同基准](research/routes/structural-period-bridge.md#9-双递推对称完成与共同基准的实际测试)已独立审定。共同基准归一化仍保留既有的增长Kummer次数；实际算术连接和主猜想仍未证明。
 
 2026-09-30 q级数续推：[实际块及theta正规化](research/routes/structural-period-bridge.md#10-实际q级数块与theta正规化的明确连接缺口)已审定。得到收敛正规化候选及其固定S Taylor格，但尚未证明它等于原指定积分，主猜想保持未证。
+
+2026-09-30 新机制核验：[CM转移、有限刚性及参数族连接](research/routes/structural-period-bridge.md#11-cm转移有限刚性与实际连接的三项独立测试)已分别审定。相关限制均保留对象与版本范围；没有获得指定周期关系的最终矛盾。

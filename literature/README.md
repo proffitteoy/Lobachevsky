@@ -170,3 +170,14 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 - Garoufalidis–Kashaev arXiv:1304.2705v1的§1.1、§2.1和Theorem1.1再次核读；[本核的实际残数](../research/structural-period/QUANTUM_QSERIES_BLOCKS_ZH.md)显示标准双晶格普通求和的具体失败，不将该文主族的收敛分解移植到本核
 
 [独立审稿](../research/structural-period/THETA_REGULARIZATION_REVIEW_ZH.md)确认正规化候选的固定S Taylor格，同时保留I_b=R_λ未证、辅助z的q-Gevrey不能替代原b→0比较的限制。
+
+## CM转移、Morita作者稿、有限刚性与连接（2026-09-30）
+
+- Huang arXiv:2507.05792：v1首发2025-07-08、稿面07-09；v2于2025-09-01修订、稿面09-03并改题。已核两版及v2 pp12–15、23–28；相关全群自由作用、ordinary顶维体积配对步骤尚未核准，不据此宣判主定理错误。[CM报告与原文](../research/structural-period/CM_BLOCH_TRANSFER_ZH.md)
+- Bolbachan arXiv:2010.06575v1：2020-10-13提交、稿面2019-09；实际读Definitions1.2.2–1.2.3、Theorem1.2.4及证明，始终使用Q系数resolution。Rudenko的限制—转移相容性另按Theorem1.2、Corollary1.3核读
+- Gangl–Kontsevich，*A finite regulator map for the Bloch group*：已读作者官网12页稿并核第6页图像；作者稿与AMS正式章未逐页比对，元数据日期不替代数学版本号。粗商与CGZ细商严格区别。[作者稿限定与矩阵核查](../research/structural-period/FINITE_REGULATOR_MORITA_ZH.md)
+- Hutchinson arXiv:2104.14413v4：引言及Theorem3.1核准R_ζ=c_ζ²；这不是有限调节子与单个Archimedean坐标的核比较
+- Radchenko–Wheeler arXiv:2609.21892v2：首发2026-09-18、v2修订09-29、PDF内部09-30；实际审读§§1、3.1–3.2、4.1–4.3、5.1–5.5。[本向量反射测试](../research/structural-period/FINITE_QUANTUM_RIGIDITY_ZH.md)保留原点、metric、有限Fourier及非线性方程前提。Gun–Kandhil arXiv:2212.00376v1 §2/Theorem11作为cot半系独立性的交叉出处
+- Garoufalidis–Wheeler作者下载稿的§2.3 Lemmas2.1–2.3、§3.3、§5.8 Theorem1.10另行核读；首页“35 May 2022”不能用作出版日期。Meikle–Olde Daalhuis arXiv:2510.24485v3（页眉2026-02-20、正文02-23）§1、§3 Theorem3.1用于比较求和框架，不预设本核有Cauchy–Heine表示。[实际连接检验](../research/structural-period/QUANTUM_THETA_CONNECTION_ZH.md)直接证明方向差和额外极点，未把辅助求和自动认作原积分
+
+本轮只链接来源，不附源PDF。两份CM/Morita报告与参数族连接均有独立审定；族级反证和文献适用性限制不是原Milnor猜想证明。

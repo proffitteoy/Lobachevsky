@@ -119,3 +119,15 @@ $$
 **该固定S格只属于所选正规化候选。** 原指定倾斜积分I_b=R_λ尚未证明；辅助方向λ、新theta极点和剩余连接轮廓都需要全局标定。辅助变量z→0的q-Gevrey渐近不能当作原b→0的Borel/周期比较。写Δ_λ=I_b−R_λ只是定义差值，没有计算连接，也没有得到原周期整数格或固定次数Kummer下降。
 
 上述两稿已由[独立审定](../structural-period/THETA_REGULARIZATION_REVIEW_ZH.md)逐项核准。一般Milnor猜想仍未证明；本轮没有纳入尚在推导的连接公式。
+
+## 11. CM转移、有限刚性与实际连接的三项独立测试
+
+[CM二次转移](../structural-period/CM_BLOCH_TRANSFER_ZH.md)实际执行Bolbachan的Q系数resolution：圆分二次扩张中N[u]=[u²]/2，非基域裸符号的零像由乘法关系校正补回，不能误读为Bloch范数零。CM单符号代表与单符号范数严格不同；在假定指定调节子为零后，若能在CM扩域中压成有理倍单符号，则原类为零，但现有文献没有提供该压缩。Huang相关商空间、ordinary同调与体积配对的证明步骤尚未核准；这不是宣称其主定理为假。
+
+[Morita矩阵核查](../structural-period/FINITE_REGULATOR_MORITA_ZH.md)明确K_N×/[k_N×(K_N×)^N]比CGZ目标更粗，迹的N次幂在该商内消失。展示块的行列式、非Hermitian性及归一化尺度已直接核算。常数校对只适用于指定作者官网稿，未与AMS正式版逐页比对，不能称正式版有误。[两稿独立审定](../structural-period/CM_MORITA_REVIEW_ZH.md)保留了这些限定。
+
+[有限量子刚性测试](../structural-period/FINITE_QUANTUM_RIGIDITY_ZH.md)核查Radchenko–Wheeler的非齐次有限方程，并证明当前P=2轨道及任意非零有理关系方向的同步乘积有非零反射缺陷。共同标量和单位模相位无法修复；保留公共量子标量的固定次数代数线性gauge也与既有Kummer次数不相容。固定trace cusp运输的正确二次首项为正，精确共轭中整数index运输因子相消。反测试只限制这些具体向量和变换，不否定所有有限刚性方法。
+
+[原积分连接报告](../structural-period/QUANTUM_THETA_CONNECTION_ZH.md)给原线性参数μ的整性及Fourier–Schwartz边界，显式算出正规化方向差与Borel Stokes残数。固定λ的R_λ在合法复b域中具有非零k阶额外μ极点，故与原I_b(μ)作为自然参数族不恒相等，连接缺项已有非零主部。[审定](../structural-period/QUANTUM_THETA_CONNECTION_REVIEW_ZH.md)明确：**族级不等不是原指定正整数m点不等**；未证明该点的Δ_λ必非零，也未排除参数相关方向或多方向补偿。
+
+这些测试没有给出Milnor关系矛盾。尚需保持原对象与全部规范的绝对连接或真正新算术约束；未将尚在推导的其他连接/约化系统纳入本轮结论。
