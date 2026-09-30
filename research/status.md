@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-09-30）
 
+**主猜想仍未证明。** [整μ双解唯一性与谱网格不可整插值](structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md)已[独立审定](structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_REVIEW_ZH.md)：全部flat twists的截面计算及Atiyah椭圆丛分类表明，在已核准Gaussian轮廓域，原I张成整双解空间，其descendant矩形满秩。此前合法的rank-one局部谱网格不能整μ插值；直接有限descendant整延拓有非零q缺陷。[联合根单位边界](structural-period/QUANTUM_ROOT_UNITY_PAIRING_ZH.md)仅闭合整体交叉连接和外部Pochhammer首项，未完成全块联合渐近。固定系数域扩大后旧ℓ-Kummer类仍非零；[多对数收缩检验](structural-period/POLYLOGARITHM_CONTRACTION_ZH.md)也未把原关系送入已证独立性定理。算术下降与主线BLOCKER仍开放。以下保留历史阶段结果及其当时边界。
+
+## 历史接口摘要：显式有限theta配对阶段（2026-09-30）
+
 **主猜想仍未证明。** [真实连续平均现已化为D项显式q×T收敛配对](structural-period/FINITE_QUANTUM_THETA_PAIRING_ZH.md)。固定整数μ时，q块具有固定圆分整数系数，对偶T块具有固定Puiseux整数Laurent格；[每个配对项都满足完整双系统](structural-period/FINITE_QUANTUM_THETA_DUAL_SYSTEM_ZH.md)。尚未证明联合根单位径向抵消受控或次数下降，也未得到原Rodrigues的w整数格；主线BLOCKER仍开放。以下保留历史阶段结果及其当时边界。
 
 ## 历史接口摘要：连续Jackson平均阶段（2026-09-30）

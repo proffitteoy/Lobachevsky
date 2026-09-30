@@ -205,3 +205,13 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 Tarasov，*Bilinear Identity for q-Hypergeometric Integrals*，arXiv:q-alg/9709001：[已读v3原文](https://arxiv.org/pdf/q-alg/9709001)，页眉1998-08-28、正文日期1997-08-19。实际核查§2 generic条件(2.1)、Propositions2.3–2.4、Theorem2.9及引言的离散de Rham/椭圆周期配对说明。文献的非退化结论不能直接代入本例重复或零参数；当前[有限配对](../research/structural-period/FINITE_QUANTUM_THETA_PAIRING_ZH.md)通过显式divisor、Lagrange插值及真实CT配对独立构造，不借用未经验证的退化特例。
 
 [两项数学核查及逐项系统审定](../research/structural-period/FINITE_QUANTUM_THETA_DUAL_REVIEW_ZH.md)给出版本记录。系数格是模双局部收敛格，未提供根单位特殊值的次数界。
+
+## 椭圆丛分类与局部投影边界（2026-09-30）
+
+Atiyah，*Vector Bundles over an Elliptic Curve*，Proc. London Math. Soc. (3)7 (1957), 414–452：[原文](https://math.berkeley.edu/~nadler/atiyah.classification.pdf)。已核Lemma15、Theorem5、Theorem7及Corollary、Lemma22；用于[整双解唯一性](../research/structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md)前，独立计算了全部flat twists的截面及正负次数。不能仅由有理差分模块简单性推断解析丛简单性。
+
+Ramis–Sauloy–Zhang，*Local analytic classification of q-difference equations*，Astérisque355 (2013)：[原文](https://arxiv.org/pdf/0903.0853)，已核§2.2.3.1–2.2.3.2和Theorem2.2.4。形式规范直和与解析滤过不同；[局部投影报告](../research/structural-period/QUANTUM_LOCAL_PROJECTORS_ZH.md)保留了求和方向、螺旋极点及非整数斜率分歧的边界。
+
+Garoufalidis–Zagier正式论文Lemma2.1的Pochhammer渐近另按有限分组重算，Theorem3.1的正定Nahm主导定理未移植到本双边和。[联合根单位边界审定](../research/structural-period/QUANTUM_ROOT_UNITY_PAIRING_REVIEW_ZH.md)区分外部首常数与尚未完成的全块渐近。
+
+David–Hirata-Kohno–Kawashima：[arXiv:2010.09167v2](https://arxiv.org/html/2010.09167v2)，已核Theorem1、Remark1与定量判据；Zsigmondy 1892：[原文扫描](https://zenodo.org/records/2131326)，核印刷p283及真实例外。[收缩及高度审定](../research/structural-period/POLYLOGARITHM_CONTRACTION_REVIEW_ZH.md)保留Li₁/log伴生项、预Bloch的−[t]与独占素理想支持，未得到一般关系转换。

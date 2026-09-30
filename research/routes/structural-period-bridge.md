@@ -161,3 +161,15 @@ $$
 [逐项双系统](../structural-period/FINITE_QUANTUM_THETA_DUAL_SYSTEM_ZH.md)及[独立审定](../structural-period/FINITE_QUANTUM_THETA_DUAL_REVIEW_ZH.md)直接证明每个显示乘积满足完整约化双齐次系统。修复固定anchor原有对偶缺陷的是有权theta配对，而非裸采样；D个解是否独立或构成指定常数域上的全基并未证明。
 
 **尚未控制q、T联合趋根单位时的径向抵消或代数次数下降。** D和N₀固定不等于特殊值次数有界；模双有限配对格不是原Rodrigues的w整数格，也不是主猜想证明。
+
+## 15. 整双解唯一性与局部谱网格的整插值障碍
+
+[根单位联合边界](../structural-period/QUANTUM_ROOT_UNITY_PAIRING_ZH.md)及[审定](../structural-period/QUANTUM_ROOT_UNITY_PAIRING_REVIEW_ZH.md)核清同一P=2过滤、参数lift、两侧Pochhammer奇异指数与循环首常数。整体边界依赖原积分全纯性和旧精确有理点评价，是交叉连接；剩余双边和及对偶CT的逐块联合渐近仍未完成。扩大固定anchor/Puiseux系数域不消去旧的精确ℓ-Kummer类。
+
+[局部全阶谱投影](../structural-period/QUANTUM_LOCAL_PROJECTORS_ZH.md)及[审定](../structural-period/QUANTUM_LOCAL_PROJECTORS_REVIEW_ZH.md)给固定companion平凡化中的rank-one Hensel谱支、固定S递归与精确双网格运输，根点首坐标恢复原CRT过滤。全局有理连接相容投影被简单性排除，但局部网格构造本身合法；谱支并非离开闭轨后仍规范无关。
+
+[整μ双解的椭圆丛证明](../structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md)及[完整审定](../structural-period/QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_REVIEW_ZH.md)计算所有flat twists，包括共振情形，得到两个rank D、degree1不可分解丛。Atiyah分类及End分解使整双解空间至多一维；在全部已核准Gaussian轮廓域，Fourier注入性证明原I非零，故它张成该空间，其descendant矩形处处满秩。rank-one投影网格因矩形秩矛盾无法整μ插值。直接有限descendant整延拓虽然保留dual方程，却有明确非零q缺陷。审定中修正了detY与向量化丛determinant的混淆，现公式保留两个负号。
+
+[多对数收缩报告](../structural-period/POLYLOGARITHM_CONTRACTION_ZH.md)及[审定](../structural-period/POLYLOGARITHM_CONTRACTION_REVIEW_ZH.md)另给DHK判据、高度、伴生Li₁关系与独占有限支持的全参数检验。实Möbius收缩存在，但“小模”并未消去高度和log伴生项；预Bloch符号层保留−[t]。
+
+[有限theta数值附录](../structural-period/checks/finite-theta-qa/QA_REPORT_ZH.md)只核固定点符号和归一化，不替代证明。**本轮新主题是整双解唯一性与谱网格不可整插值；没有获得算术下降或主猜想证明。**

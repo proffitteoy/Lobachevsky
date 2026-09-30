@@ -27,3 +27,5 @@ q级数接口：[实际块与残数障碍](QUANTUM_QSERIES_BLOCKS_ZH.md)、[thet
 实际连续连接：[双边Jackson解、显式权重平均及Poisson展开](QUANTUM_BILATERAL_JACKSON_ZH.md)、[§§1–9独立审定](QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md)。固定anchor整系数不含character和F₀权重，也没有消去原积分的连续平均；不能登记为原I整数格或平均已算术化。
 
 有限连接：[D项显式q×T theta配对](FINITE_QUANTUM_THETA_PAIRING_ZH.md)、[divisor与Lagrange插值](FINITE_QUANTUM_THETA_INTERPOLATION_ZH.md)、[收敛及整数系数格审定](FINITE_QUANTUM_THETA_ARITHMETIC_REVIEW_ZH.md)、[逐项双系统](FINITE_QUANTUM_THETA_DUAL_SYSTEM_ZH.md)及[审定](FINITE_QUANTUM_THETA_DUAL_REVIEW_ZH.md)。联合根单位径向次数下降、原Rodrigues w格及主猜想仍未完成。
+
+最新解析检验：[整双解唯一性与不可整插值](QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md)及[审定](QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_REVIEW_ZH.md)，与[局部谱投影](QUANTUM_LOCAL_PROJECTORS_ZH.md)及[审定](QUANTUM_LOCAL_PROJECTORS_REVIEW_ZH.md)对照。边界接口：[根单位联合配对](QUANTUM_ROOT_UNITY_PAIRING_ZH.md)及[审定](QUANTUM_ROOT_UNITY_PAIRING_REVIEW_ZH.md)。独立方案：[多对数收缩](POLYLOGARITHM_CONTRACTION_ZH.md)及[审定](POLYLOGARITHM_CONTRACTION_REVIEW_ZH.md)。[固定点数值QA](checks/finite-theta-qa/QA_REPORT_ZH.md)仅为验证附录。没有新算术下降，主猜想未证。
