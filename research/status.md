@@ -83,3 +83,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 [原真实积分的双递推](structural-period/MODULAR_DOUBLE_NORMALIZATION_ZH.md)已证明无边界源，具有固定Laurent系数稳定格；[自对偶完成](structural-period/MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)已有真实主导、固定descendant表达、ℓ≡−1层非零过滤及关系下精确增长次数。
 
 [共同零参数实现与非零基准](structural-period/MODULAR_DOUBLE_COMMON_BASE_ZH.md)说明所有原方向确属同一积分模，但有限层仍有多个独立谱列。原ℓ≡1的Kummer次数ℓ是上一轮已有结论；本轮新增仅证明除以新构造的共同基准后次数仍不降。三稿均经[独立审定](structural-period/MODULAR_DOUBLE_REVIEW_ZH.md)。实际全局连接的算术约束及主猜想仍未证明。
+
+## q级数块与正规化候选的审定范围（2026-09-30）
+
+[同一核的q级数块](structural-period/QUANTUM_QSERIES_BLOCKS_ZH.md)已有真实单侧收敛与整性，也明确证明自然双晶格残数级数中的负Gaussian发散。[theta正规化](structural-period/THETA_REGULARIZATION_ZH.md)通过完整T格、1/C归一化和实际Borel续延，修复出收敛亚纯块及固定S Taylor格，已[独立审定](structural-period/THETA_REGULARIZATION_REVIEW_ZH.md)。
+
+固定S格仅属所选正规化候选，原I_b=R_λ及连接系数的算术性仍未证明；辅助z的q-Gevrey不可混作原b→0渐近。没有得到原周期整数格、次数下降或主猜想证明。

@@ -162,3 +162,11 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 - CGZ arXiv:1712.04887v3的Theorem1.2、式(7)–(8)及§2.2再次用于对称完成的ℓ≡−1层；本原根的ℓ次根此时为逆根，必须追踪循环重排和lift修正。原ℓ≡1的精确Kummer定理已在上一轮审定，本轮不重复登记为新增
 
 [主报告](../research/structural-period/MODULAR_DOUBLE_NORMALIZATION_ZH.md)、[对称完成](../research/structural-period/MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)、[共同基准](../research/structural-period/MODULAR_DOUBLE_COMMON_BASE_ZH.md)及[审定记录](../research/structural-period/MODULAR_DOUBLE_REVIEW_ZH.md)区分文献定理、本地全参数证明和未完成的全局算术连接。
+
+## q-Borel求和及原积分连接的边界（2026-09-30）
+
+- Thomas Dreyfus，*Building meromorphic solutions of q-difference equations using a Borel-Laplace summation*：arXiv:1401.4564首稿2014-01-18、v3修订2014-09-22；审读下载件内部日期2018-07-11单独记录，不能代替预印本修订日期。正式发表IMRN 2015(15),6562–6587，DOI 10.1093/imrn/rnu137；出版元数据与提交历史已核对[arXiv记录](https://arxiv.org/abs/1401.4564)。实际审读Definition1.1、Lemmas1.3–1.6、Theorem1.10、Proposition1.14
+- 本地[正规化推导](../research/structural-period/THETA_REGULARIZATION_ZH.md)取大底数Q=T⁻¹、μ=1/C、K=1，直接证明所需续延及螺旋增长界，明确完整T采样与1/C。文献保证的是同一辅助差分方程的亚纯求和解，不自动识别原指定轮廓积分
+- Garoufalidis–Kashaev arXiv:1304.2705v1的§1.1、§2.1和Theorem1.1再次核读；[本核的实际残数](../research/structural-period/QUANTUM_QSERIES_BLOCKS_ZH.md)显示标准双晶格普通求和的具体失败，不将该文主族的收敛分解移植到本核
+
+[独立审稿](../research/structural-period/THETA_REGULARIZATION_REVIEW_ZH.md)确认正规化候选的固定S Taylor格，同时保留I_b=R_λ未证、辅助z的q-Gevrey不能替代原b→0比较的限制。

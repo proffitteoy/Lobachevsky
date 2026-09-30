@@ -15,3 +15,5 @@
 算术连接续稿：[有理点评价](RATIONAL_INTEGRAL_EVALUATION_ZH.md)、[过滤周期非零与条件代数性](FILTERED_QUANTUM_CYCLES_ZH.md)、[过滤算术审稿](FILTERED_CYCLE_REVIEW_ZH.md)、[精确Kummer类](FILTERED_KUMMER_CLASS_ZH.md)、[算术曲率](ARITHMETIC_CURVATURE_ZH.md)、[后两项独立审稿](CURVATURE_KUMMER_REVIEW_ZH.md)。新对象保留增长Kummer次数，尚未产生原关系的矛盾。
 
 模双续稿：[实际双递推与归一化](MODULAR_DOUBLE_NORMALIZATION_ZH.md)、[自对偶完成与ℓ≡−1层](MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)、[共同零参数基准](MODULAR_DOUBLE_COMMON_BASE_ZH.md)、[分版本独立审定](MODULAR_DOUBLE_REVIEW_ZH.md)。共同基准稿引用已有ℓ≡1 Kummer定理；新增仅是该基准归一化仍不降低次数。固定系数格、有限T轨道与一个已知基准均未完成全局算术下降。
+
+q级数接口：[实际块与残数障碍](QUANTUM_QSERIES_BLOCKS_ZH.md)、[theta/q-Borel正规化](THETA_REGULARIZATION_ZH.md)、[独立审稿](THETA_REGULARIZATION_REVIEW_ZH.md)。固定S Taylor格仅属于正规化候选，原I_b=R_λ未证；辅助z渐近与原b→0严格区分。

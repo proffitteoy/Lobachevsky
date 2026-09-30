@@ -109,3 +109,13 @@ $$
 **结果去重：** 原P=2、ℓ≡1 mod2M过滤乘积的精确Kummer类及次数ℓ，是[上一轮已证定理](../structural-period/FILTERED_KUMMER_CLASS_ZH.md)，并非本轮重新建立的成果。共同基准稿§5的新结论仅是：对固定整数C，除以J_*^C后，固定B=48M²次幂的扩域次数仍为ℓ。这个具体归一化没有降低次数；不构成关系反证，也不排除尚未建立的全局算术连接。
 
 以上三稿已由[独立审定](../structural-period/MODULAR_DOUBLE_REVIEW_ZH.md)分版本核验。一般Milnor猜想与所需固定次数下降仍未证明。
+
+## 10. 实际q级数块与theta正规化的明确连接缺口
+
+[实际q级数块](../structural-period/QUANTUM_QSERIES_BLOCKS_ZH.md)从同一量子核直接得到收敛的单侧ib轨道块及整系数条件。原上方双晶格极点经分母抵消后精确为k阶；另一方向的真实残数具有非零负Gaussian首项，下方未消去简单极点列也同样不趋零。因此标准GK型普通双晶格残数求和在这些具体步骤失败，不能直接删除剩余连接轮廓；这不排除所有重组或正规化。
+
+[theta正规化](../structural-period/THETA_REGULARIZATION_ZH.md)给出具体q-Borel亚纯续延、螺旋增长界、完整T采样格及必要的1/C因子，构造真正收敛且满足辅助差分方程的亚纯块。固定代数单位根λ≠±1时，正规化块B^{[λ]}(1,0)及有限阶规范导数具有固定S Taylor系数格。
+
+**该固定S格只属于所选正规化候选。** 原指定倾斜积分I_b=R_λ尚未证明；辅助方向λ、新theta极点和剩余连接轮廓都需要全局标定。辅助变量z→0的q-Gevrey渐近不能当作原b→0的Borel/周期比较。写Δ_λ=I_b−R_λ只是定义差值，没有计算连接，也没有得到原周期整数格或固定次数Kummer下降。
+
+上述两稿已由[独立审定](../structural-period/THETA_REGULARIZATION_REVIEW_ZH.md)逐项核准。一般Milnor猜想仍未证明；本轮没有纳入尚在推导的连接公式。
