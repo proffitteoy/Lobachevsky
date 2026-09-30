@@ -23,3 +23,5 @@ q级数接口：[实际块与残数障碍](QUANTUM_QSERIES_BLOCKS_ZH.md)、[thet
 连续系统与代数模块：[Mittag–Leffler连接边界](QUANTUM_MITTAG_LEFFLER_CONNECTION_ZH.md)、[降一阶Ore系统](QUANTUM_REDUCED_ORE_SYSTEM_ZH.md)、[两稿审定](QUANTUM_MITTAG_LEFFLER_REVIEW_ZH.md)、[不可约性与最小阶](REDUCED_QUANTUM_MODULE_ZH.md)、[模块审定](REDUCED_QUANTUM_MODULE_REVIEW_ZH.md)。这些结果建立函数层面的有理最小阶，未完成物理归一化或主猜想。
 
 新增解析输入：[真实积分的非零不规则扇区](QUANTUM_IRREGULAR_SECTOR_ZH.md)与[独立审定](QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)。极限顺序为先固定充分小η，再N→∞；N=0值与物理算术归一化仍开放。
+
+实际连续连接：[双边Jackson解、显式权重平均及Poisson展开](QUANTUM_BILATERAL_JACKSON_ZH.md)、[§§1–9独立审定](QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md)。固定anchor整系数不含character和F₀权重，也没有消去原积分的连续平均；不能登记为原I整数格或平均已算术化。

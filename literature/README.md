@@ -191,3 +191,11 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 [应用及系数域限定](../research/structural-period/REDUCED_QUANTUM_MODULE_ZH.md)与[独立审定](../research/structural-period/REDUCED_QUANTUM_MODULE_REVIEW_ZH.md)分别记录源文和本地推导。只链接源PDF，不复制文件；有理最小阶不等于特化值的算术次数。
 
 [实际不规则扇区及审定](../research/structural-period/QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)是对原积分的直接轮廓、反射与双尾估计，新增非零投影不依赖把一般Newton理论误作指定解的投影定理。先固定小η再令后裔N趋无穷；不作未证联合极限或原特化值推断。
+
+## 双边Jackson连接的文献边界（2026-09-30）
+
+- Takeshi Morita，*A Connection Formula for the q-Confluent Hypergeometric Function*，SIGMA9（2013），050，13页，正式发表2013-07-26：[原文](https://sigma-journal.com/2013/050/sigma13-050.pdf)。已核方程(1)、两端基、Zhang公式(2)及新连接定理。其二阶2φ₀/2φ₁对象不等于本D阶双端不规则方程；q周期theta系数也不自动为算术常数
+- Jinghong Lin、Yiming Ma、Xiaomeng Xu，*Explicit evaluation of the q-Stokes matrices for certain confluent hypergeometric q-difference equations*，arXiv:2412.02281v1，2024-12-03：[原文](https://arxiv.org/html/2412.02281v1)。已核Theorems1.1–1.2与方程(5)，分母参数非零假设不允许直接代入本C个零参数
+- Dreyfus arXiv:1401.4564v3 的§1.2、§2.1 Theorem2.1、Lemma2.2、Corollary2.3已进一步核读。一般可逆亚纯基构造不评价本指定连续平均的有限基坐标；2014版本日期与所存PDF内部2018-07-11日期保持区别
+
+[实际应用与显式F₀权重](../research/structural-period/QUANTUM_BILATERAL_JACKSON_ZH.md)以及[独立审定](../research/structural-period/QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md)严格区分固定anchor整系数、连续平均和原周期算术格。源PDF只链接。

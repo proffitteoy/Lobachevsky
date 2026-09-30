@@ -27,3 +27,5 @@
 2026-09-30 递推接口：[完整双递推、ML边界与有理最小阶](research/routes/structural-period-bridge.md#12-完整双递推ml修正与有理最小阶)已审定。原非零积分的有理q差分最小阶已确定；物理连接与特化值算术问题仍开放。
 
 同一接口的[实际不规则扇区](research/structural-period/QUANTUM_IRREGULAR_SECTOR_ZH.md)已证明原积分在指定复参数后裔方向有正规化候选遗漏的非零增长分量；尚未判定原N=0特化值。
+
+2026-09-30 实际连接：[带显式F₀权重的双边Jackson连续平均](research/structural-period/QUANTUM_BILATERAL_JACKSON_ZH.md)已审定。固定anchor有整系数双边块；原积分的连续平均尚未转成有限算术连接，主猜想仍未证。

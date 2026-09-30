@@ -143,3 +143,11 @@ $$
 **最小阶仅是参数函数的有理差分命题**，不是特定量子值的代数次数或算术独立性。D>k及有理不可约性也不能证明指定原I不在局部正规族。尚未给出完整不规则连接、物理归一化、根单位层下降或Milnor猜想证明。
 
 [实际不规则扇区](../structural-period/QUANTUM_IRREGULAR_SECTOR_ZH.md)及[独立审定](../structural-period/QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)进一步从完整积分证明：先固定充分小η>0、τ=iη，再沿μ=m₀+Nτ令N→∞，原I有非零q^(−N²/(2C))尺度，周期Gaussian卷积的C个余类幅度均非零；固定方向R_λ仅有正规增长。故沿充分大N的实际后裔序列Δ_λ/I→1。这不是仅凭Newton秩数判断投影；也不表示C个独立模态连接系数全非零。N=0原值、正实b边界、全阶连接及算术归一化仍未判定，不能作为原猜想反证。
+
+## 13. 原积分的双边Jackson连续平均
+
+[双边Jackson报告](../structural-period/QUANTUM_BILATERAL_JACKSON_ZH.md)及[独立审定](../structural-period/QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md)给出正常收敛的双边q解、精确ψ/φ参数，并从实际被积核逐项采样得到原I的精确连接：I_b(μ)=b⁻¹∫₀^η F₀(t_s)Y_{c_s}(L)ds。F₀是明确Gaussian与双Pochhammer乘积；character按固定log L覆盖解释，测度中无额外1/η。
+
+固定根单位anchor去character后的双边块具有整系数h级数，但原I保留真实有限区间连续平均和F₀权重。Poisson公式的单anchor是所有整数对偶移位I(μ+l)的正常收敛加权和，不能自动抽出l=0。现有多项式过滤对单anchor只乘一个标量；有限节点不能作为整个解析周期函数空间的零模投影，这一通用限制仍不排除特定积分族的特殊递推连接。
+
+固定anchor一般存在显式非零对偶缺陷，只有经真实连续平均的消源才恢复完整双系统。因而**固定anchor整系数格不是原I整数格，连续平均尚未算术化**。未完成有限D基的已评价连接矩阵、有限算术系数表达、根单位边界的统一次数下降，也未证明主猜想。
