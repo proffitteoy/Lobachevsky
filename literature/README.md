@@ -181,3 +181,13 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 - Garoufalidis–Wheeler作者下载稿的§2.3 Lemmas2.1–2.3、§3.3、§5.8 Theorem1.10另行核读；首页“35 May 2022”不能用作出版日期。Meikle–Olde Daalhuis arXiv:2510.24485v3（页眉2026-02-20、正文02-23）§1、§3 Theorem3.1用于比较求和框架，不预设本核有Cauchy–Heine表示。[实际连接检验](../research/structural-period/QUANTUM_THETA_CONNECTION_ZH.md)直接证明方向差和额外极点，未把辅助求和自动认作原积分
 
 本轮只链接来源，不附源PDF。两份CM/Morita报告与参数族连接均有独立审定；族级反证和文献适用性限制不是原Milnor猜想证明。
+
+## 量子环面简单性与约化模块（2026-09-30）
+
+- Claude Sabbah，*Systèmes holonomes d’équations aux q-différences*：[作者24页原稿](https://perso.pages.math.cnrs.fr/users/claude.sabbah/articles/eqdfbis.pdf)，已核§3.2.1–3.2.2（PDF第21页）。作者书目列Lisbonne 1990会议论文集、de Gruyter 1992、125–147；Roques参考文献列1993，此处以作者原稿与章节定位，不将年份差异视作两个定理。真正采用的是量子环面简单性及明确的局部化证明
+- Julien Roques，*Generalized basic hypergeometric equations*，Invent. Math.184（2011），499–528：[作者稿](https://math.univ-lyon1.fr/~roques/GqHE.pdf)§5.1 Propositions7–8及Sabbah引用。其等长度非零参数、两端regular singular的整体对象不直接覆盖当前合流算子
+- Julien Roques，*On classical irregular q-difference equations*：[作者20页稿](https://math.univ-lyon1.fr/~roques/CIqDE.pdf)§4.2、§7.1 Theorems25–26。其显式GL结论有额外条件，当前报告没有据此断言GL_D；出版元数据未另行核定
+
+[应用及系数域限定](../research/structural-period/REDUCED_QUANTUM_MODULE_ZH.md)与[独立审定](../research/structural-period/REDUCED_QUANTUM_MODULE_REVIEW_ZH.md)分别记录源文和本地推导。只链接源PDF，不复制文件；有理最小阶不等于特化值的算术次数。
+
+[实际不规则扇区及审定](../research/structural-period/QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)是对原积分的直接轮廓、反射与双尾估计，新增非零投影不依赖把一般Newton理论误作指定解的投影定理。先固定小η再令后裔N趋无穷；不作未证联合极限或原特化值推断。

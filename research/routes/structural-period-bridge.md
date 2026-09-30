@@ -131,3 +131,15 @@ $$
 [原积分连接报告](../structural-period/QUANTUM_THETA_CONNECTION_ZH.md)给原线性参数μ的整性及Fourier–Schwartz边界，显式算出正规化方向差与Borel Stokes残数。固定λ的R_λ在合法复b域中具有非零k阶额外μ极点，故与原I_b(μ)作为自然参数族不恒相等，连接缺项已有非零主部。[审定](../structural-period/QUANTUM_THETA_CONNECTION_REVIEW_ZH.md)明确：**族级不等不是原指定正整数m点不等**；未证明该点的Δ_λ必非零，也未排除参数相关方向或多方向补偿。
 
 这些测试没有给出Milnor关系矛盾。尚需保持原对象与全部规范的绝对连接或真正新算术约束；未将尚在推导的其他连接/约化系统纳入本轮结论。
+
+## 12. 完整双递推、ML修正与有理最小阶
+
+[Mittag–Leffler连接边界](../structural-period/QUANTUM_MITTAG_LEFFLER_CONNECTION_ZH.md)直接证明原I与正规化R都满足连续μ的完整双齐次递推；R本身没有递推缺陷源。显式主部的ML消元给整函数和相容带源系统，并由原左端Gaussian得到真实非零幅度边界。逆Fourier时必须保留移位穿极点的残数源及端线；尚未证明逆传播稳定性、全局唯一性或闭式Mordell连接。
+
+[降一阶Ore系统](../structural-period/QUANTUM_REDUCED_ORE_SYSTEM_ZH.md)通过k阶权重直接消去真实条带极点，证明I与R被约化算子湮灭，不能只从完整算子形式约因子。[独立审定](../structural-period/QUANTUM_MITTAG_LEFFLER_REVIEW_ZH.md)核准两稿的轮廓域及有限截断边界条件。
+
+[约化量子模块](../structural-period/REDUCED_QUANTUM_MODULE_ZH.md)使用Sabbah量子环面简单性，交换变量后明确局部化，证明0<|q|<1时P_red在C(L)的Ore环不可约。结合原I的直接湮灭与Gaussian非零，其有理系数最小q差分阶恰为D=A+n²−1。两端Newton多边形、零端k维正规基及形式不规则首项也已核准；[独立审定](../structural-period/REDUCED_QUANTUM_MODULE_REVIEW_ZH.md)要求区分无新常数PV实现与实际q周期常数域。
+
+**最小阶仅是参数函数的有理差分命题**，不是特定量子值的代数次数或算术独立性。D>k及有理不可约性也不能证明指定原I不在局部正规族。尚未给出完整不规则连接、物理归一化、根单位层下降或Milnor猜想证明。
+
+[实际不规则扇区](../structural-period/QUANTUM_IRREGULAR_SECTOR_ZH.md)及[独立审定](../structural-period/QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)进一步从完整积分证明：先固定充分小η>0、τ=iη，再沿μ=m₀+Nτ令N→∞，原I有非零q^(−N²/(2C))尺度，周期Gaussian卷积的C个余类幅度均非零；固定方向R_λ仅有正规增长。故沿充分大N的实际后裔序列Δ_λ/I→1。这不是仅凭Newton秩数判断投影；也不表示C个独立模态连接系数全非零。N=0原值、正实b边界、全阶连接及算术归一化仍未判定，不能作为原猜想反证。

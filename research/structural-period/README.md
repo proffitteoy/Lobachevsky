@@ -19,3 +19,7 @@
 q级数接口：[实际块与残数障碍](QUANTUM_QSERIES_BLOCKS_ZH.md)、[theta/q-Borel正规化](THETA_REGULARIZATION_ZH.md)、[独立审稿](THETA_REGULARIZATION_REVIEW_ZH.md)。固定S Taylor格仅属于正规化候选，原I_b=R_λ未证；辅助z渐近与原b→0严格区分。
 
 进一步的独立测试：[CM二次转移](CM_BLOCH_TRANSFER_ZH.md)、[Morita粗商](FINITE_REGULATOR_MORITA_ZH.md)、[两稿审定](CM_MORITA_REVIEW_ZH.md)、[有限量子刚性反射](FINITE_QUANTUM_RIGIDITY_ZH.md)、[原积分的参数族连接](QUANTUM_THETA_CONNECTION_ZH.md)、[连接审定](QUANTUM_THETA_CONNECTION_REVIEW_ZH.md)。具体反射失败不等于所有方法失败；参数族不恒相等不等于指定m单点不等。
+
+连续系统与代数模块：[Mittag–Leffler连接边界](QUANTUM_MITTAG_LEFFLER_CONNECTION_ZH.md)、[降一阶Ore系统](QUANTUM_REDUCED_ORE_SYSTEM_ZH.md)、[两稿审定](QUANTUM_MITTAG_LEFFLER_REVIEW_ZH.md)、[不可约性与最小阶](REDUCED_QUANTUM_MODULE_ZH.md)、[模块审定](REDUCED_QUANTUM_MODULE_REVIEW_ZH.md)。这些结果建立函数层面的有理最小阶，未完成物理归一化或主猜想。
+
+新增解析输入：[真实积分的非零不规则扇区](QUANTUM_IRREGULAR_SECTOR_ZH.md)与[独立审定](QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)。极限顺序为先固定充分小η，再N→∞；N=0值与物理算术归一化仍开放。

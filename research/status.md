@@ -95,3 +95,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 [CM转移与单符号](structural-period/CM_BLOCH_TRANSFER_ZH.md)、[Morita粗商与矩阵规范](structural-period/FINITE_REGULATOR_MORITA_ZH.md)已经[独立核验](structural-period/CM_MORITA_REVIEW_ZH.md)。Huang仅相关证明步骤尚不能采用，未判主定理假；Morita校对只针对作者稿，未逐页比对AMS正式版。
 
 [有限刚性反射测试](structural-period/FINITE_QUANTUM_RIGIDITY_ZH.md)否定当前具体轨道经所列标量/相位修复满足必要方程，未否定一切有限刚性构造。[theta连接报告](structural-period/QUANTUM_THETA_CONNECTION_ZH.md)及[审定](structural-period/QUANTUM_THETA_CONNECTION_REVIEW_ZH.md)证明固定方向候选与原积分的μ族不恒相等，并给额外极点主部；这不意味着原指定m的单点不等。原周期的绝对连接、算术下降及主猜想仍未证明。
+
+## 双递推与有理最小阶的审定结果（2026-09-30）
+
+[ML连接边界](structural-period/QUANTUM_MITTAG_LEFFLER_CONNECTION_ZH.md)、[直接降阶](structural-period/QUANTUM_REDUCED_ORE_SYSTEM_ZH.md)及[审定](structural-period/QUANTUM_MITTAG_LEFFLER_REVIEW_ZH.md)证明I/R满足约化双齐次系统，给全部主部、相容ML源与原积分非零Gaussian幅度。[约化模块](structural-period/REDUCED_QUANTUM_MODULE_ZH.md)及[审定](structural-period/REDUCED_QUANTUM_MODULE_REVIEW_ZH.md)给Sabbah判据下不可约性，故原非零I的C(L)有理最小阶为A+n²−1。此为函数命题；物理连接归一化、特化值算术下降与主猜想仍未证。PV常数域与全局q周期常数域严格区分。
+
+[实际不规则扇区](structural-period/QUANTUM_IRREGULAR_SECTOR_ZH.md)已获[独立审定](structural-period/QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)：固定充分小η后N→∞，原I沿μ=m₀+Nτ有非零q^(−N²/(2C))分量，而R_λ只有正规增长。此结果确定实际缺失分量；未判定N=0指定原值，未证明主猜想。

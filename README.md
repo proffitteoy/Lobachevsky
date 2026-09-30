@@ -23,3 +23,7 @@
 2026-09-30 q级数续推：[实际块及theta正规化](research/routes/structural-period-bridge.md#10-实际q级数块与theta正规化的明确连接缺口)已审定。得到收敛正规化候选及其固定S Taylor格，但尚未证明它等于原指定积分，主猜想保持未证。
 
 2026-09-30 新机制核验：[CM转移、有限刚性及参数族连接](research/routes/structural-period-bridge.md#11-cm转移有限刚性与实际连接的三项独立测试)已分别审定。相关限制均保留对象与版本范围；没有获得指定周期关系的最终矛盾。
+
+2026-09-30 递推接口：[完整双递推、ML边界与有理最小阶](research/routes/structural-period-bridge.md#12-完整双递推ml修正与有理最小阶)已审定。原非零积分的有理q差分最小阶已确定；物理连接与特化值算术问题仍开放。
+
+同一接口的[实际不规则扇区](research/structural-period/QUANTUM_IRREGULAR_SECTOR_ZH.md)已证明原积分在指定复参数后裔方向有正规化候选遗漏的非零增长分量；尚未判定原N=0特化值。
