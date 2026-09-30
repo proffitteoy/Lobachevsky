@@ -1,0 +1,23 @@
+{
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "cases": 8,
+  "q_status": "test vectors only, no relation assumed",
+  "log_432_times_2": 12.136851176488221,
+  "5_log_12": 12.424533248940001,
+  "arithmetic": "exact Fraction; decimal logs are diagnostics",
+  "date": "2026-09-30",
+  "repository_commit": "f69af396ea53c66467f48f1902ad3dbff0cf91de",
+  "automata_primes": [
+    2,
+    3,
+    5,
+    7,
+    11
+  ],
+  "automata_states": 140,
+  "automata_transitions": 1102,
+  "automata_direct_checks": 605,
+  "automata_scope": "A_m mod p; not complete numerator, prime powers or denominator ideals",
+  "remote_repository_modified": false
+}

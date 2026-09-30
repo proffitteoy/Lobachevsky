@@ -32,6 +32,7 @@
 | 2026-09-28 幂次与 Banach 投影 | [原报告及复算材料](../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md) | 升幂集中、局部及全截断投影、有限秩非零性；完整净范数衰减未证。 |
 | 2026-09-28 群谱与整基联合投影 | [原报告及复算材料](../experiments/results/2026-09-28-joint-projection/lobachevsky_derivation_20260928.md)、[排版阅读版](submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md) | 新族充分大阶非零性、独立二次幂分母及有理 Gram；投影距离与真实约消的联合无限极限未证。 |
 | 2026-09-28 五路线与秩一原子 | [原报告及复算材料](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)、[方法整理](../research/routes/combined-tail-hankel.md) | 组合尾项满秩、单原子共轭界、同时边界 Padé 正规性；新子式完整分母理想的无限阶估计未证。 |
+| 2026-09-30 五轮一般主猜想续推 | [统一方法](../research/methods-overview.md)、[开放接口](../docs/research-main-direction-action.md)、[复算范围](../experiments/README.md) | 线性关系差额、合法全局归一化、合流矩全阶证书障碍、二维周期边界与固定素数自动机；完整净量仍未闭合。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -159,3 +160,29 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 23 包逐
 ## 2026-09-28 五路线与秩一原子提交
 
 `Lobachevsky_all_routes_20260928.zip` 的 SHA-256 为 `e071b4adedc42e09d674b9154356ec015d6efe9ab330f8d4eac324c4f4138eb2`；22 个条目经路径、CRC、大小和包内 `SHA256.json` 逐项核对。[包内原报告](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)与根目录 `REPORT_ZH(7).md` 逐字节相同，SHA-256 为 `5535045e8f50db37378d156e5740683e85efc46b401ff80cc797a5035e9b36c0`。全部原件、脚本和冻结结果已解包保存，两个重复根目录输入随容器退役。六个验证器在隔离副本以 Python 3.12、SymPy 1.14.0、mpmath 1.3.0 重跑；11 个结果 JSON 排除运行时间等环境字段后与冻结数据相同。903 个有限净证书均不小于 1；全阶辅助推导及其缺失的完整理想极限见[新路线](../research/routes/combined-tail-hankel.md)，原主线 BLOCKER 不变。
+
+## 2026-09-30 五轮提交与容器退役
+
+前四份报告明确读取基线为 #025 的 f69af396ea53c66467f48f1902ad3dbff0cf91de；无限阶续推稿引用动态 main，未给出自身读取的提交 SHA。本次保持此来源差别，不能替第五稿补造版本。它与前一合流族的本原多项式关系另在本地18个选定实例中核对，并在可读路线中给出共同因子的代数关系。
+
+| 接收容器 | ZIP SHA-256 | 文件数 | 原字节保留目录 |
+|---|---|---:|---|
+| Lobachevsky_Crossfield_2026-09-30.zip | 880423015a1c6bd5a7566332d2b07e5037d9369acdefa09ed73690985a820560 | 16 | [跨领域](../experiments/results/2026-09-30-crossfield/README.md) |
+| lobachevsky_new_routes_2026-09-30.zip | f48927f97d2dc97f49211435c91675fee9dce1ea287f3c3bd8097c8616d69f42 | 13 | [合流矩](../experiments/results/2026-09-30-confluent-mellin/README.md) |
+| Lobachevsky_20260930_border_smith.zip | 273830b146dd863e720e770c4abd8e5e03cb572c4c2ef743247c6645c2f98559 | 9 | [带边框](../experiments/results/2026-09-30-border-smith/README.md) |
+| Lobachevsky_Pascal_Mellin_20260930.zip | f21c18faf70b1bae6ecad77bfcd1e28b7ff3c3b25ca0d58b0f25289f02bac108 | 19 | [二维 Mellin](../experiments/results/2026-09-30-pascal-mellin/README.md) |
+| Lobachevsky_Infinite_Continuation_2026-09-30.zip | 9e456f45b2a32f940dac30a818c2f8dc30177377ef7910746b2314a2cb91b527 | 4 | [无限阶续推](../experiments/results/2026-09-30-infinite-continuation/README.md) |
+
+| 根目录独立报告 | 与包内 REPORT_ZH.md 相同的 SHA-256 |
+|---|---|
+| REPORT_ZH(8).md | b39269fe67d3acc5e23c6a0125d1de0d0d70a7efe04f01fdb09f284afc6d7128 |
+| REPORT_ZH(9).md | e67732b36f0383ba537fc6ec3f7ef4392309a291a570c24f77fd9f131248d95d |
+| REPORT_ZH(10).md | ad4c95eee3c47eaf55e98c9f0085ecc4116276be4d712ed3653469021a947f7e |
+| REPORT_ZH(20260930-011434).md | 8f6cf99adc38ca3fbfee02a32765b4e869565bc9755e253562750104c99ec1d7 |
+| REPORT_ZH(20260930-012521).md | 96a9a5e50ee8e5c9304073fee0a637d68eb2ada94ba847bf9de1c4073ff181dc |
+
+61个文件的CRC、路径及清单覆盖核对通过。原稿、必要代码与全部冻结结果保留；根目录五个容器与五份重复报告在完整核验后退役。合流矩原稿的数学分隔符阅读副本在 [CONFLUENT_MELLIN_READABLE.md](submissions/2026-09-30/CONFLUENT_MELLIN_READABLE.md)，仅规范化26对分隔符，数学内容不变。
+
+前四轮13个验证器在隔离副本运行通过，核心JSON、CSV及五个自动机证书排除运行时间和环境字段后一致；第五轮标准库构造器的18个有限实例通过。范围与解释见[实验索引](../experiments/README.md)。这些复算不独立审定全阶证明，主猜想和原BLOCKER仍未证明。
+
+当前阅读页按一般目标重整：具体实例仍可从原稿与历史找回；新的数学接口直接暴露全局对象、完整成本和待交付的无限量词。没有把已失败的证书结构写成猜想被否定。

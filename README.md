@@ -1,11 +1,9 @@
 # Milnor 猜想：Lobachevsky 函数有理点值
 
-**一般分母的主猜想 B 尚未证明。** 唯一主证明阅读入口是 **[proof/MAIN.md](proof/MAIN.md)**：有理约化 → Rodrigues 完整代数和 → 非零整数范数判据 → 最后一个待证算术命题。完整量词和证明停点只维护在 **[proof/BLOCKER.md](proof/BLOCKER.md)**；五份[引理](proof/lemmas/01-rational-reduction.md)提供计算细节与来源。
+**一般有理角的主猜想 B 尚未证明。** 人类可读的连续证明在 [proof/MAIN.md](proof/MAIN.md)：有理约化 → 固定 Rodrigues 完整代数和 → 非零整数范数判据 → 待证的完整分母理想估计。准确量词和最后缺口集中在 [proof/BLOCKER.md](proof/BLOCKER.md)。
 
-原始命题与归一化见[用户原稿](猜想命题.md)和[问题说明](docs/problem.md)。[主猜想方法总览](research/methods-overview.md)比较实际尝试的构造、所得结果和各自的下一步验收式；[研究状态与路线索引](research/status.md)提供简短状态。候选方法、成本审计及失败接法不写入 MAIN。[阶段日志](docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)保留各轮结果和证据边界。
+[当前进度与方法总览](research/methods-overview.md)说明已有结论、证书障碍和可继续推进的对象；[数学推进接口](docs/research-main-direction-action.md)直接列出每个构造的固定输入、已有输出、待交付估计及验收条件。[简短状态](research/status.md)同步维护证明状态。
 
-2026-09-28 新一轮的[组合尾项、秩一原子与 Padé 路线](research/routes/combined-tail-hankel.md)已纳入方法总览；其完整报告、代码和冻结数据在[实验目录](experiments/results/2026-09-28-all-routes/README_ZH.md)。新 Hankel 子式仍缺无限阶完整分母理想估计。
+2026-09-30 的五轮材料已统一接入：Hankel 的线性关系差额与合法归一化、合流矩的显式整数族和全阶证书障碍、二维 Mellin 的低秩周期边界块，以及原 Rodrigues 归一化因子的自动机。各构造仍缺自己的无限阶净预算。
 
-[归档导航](archive/README.md)按 [$N=12$](archive/n12/README.md)、[提交和阶段稿](archive/submissions/README.md)、[实验](archive/experiments/README.md)分类。原件仍存于既有路径，清单受控材料保持不变；[#018 旧主稿](archive/submissions/2026-09-26-main-proof-018.md)只作历史溯源。旧 `docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md` 和 `docs/research-status.md` 保留兼容入口。
-
-[文献目录](literature/README.md)区分已核实来源和报告引文。有限证书、每阶正规性及数值搜索不构成无限阶算术收尾的证明。项目规则见 [AGENT.md](AGENT.md)。
+问题定义与出处见[问题说明](docs/problem.md)，用户原稿见[猜想命题](猜想命题.md)。[历史导航](archive/README.md)、[提交来源记录](history/README.md)和[实验索引](experiments/README.md)保留原稿、可复算代码与冻结结果；[文献目录](literature/README.md)标明审读边界。项目约定见 [AGENT.md](AGENT.md)。

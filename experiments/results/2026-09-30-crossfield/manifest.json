@@ -1,0 +1,62 @@
+{
+  "README.md": {
+    "bytes": 794,
+    "sha256": "dce61e0f432efff2bca7805bed7ae62ad8a743541d2d54d08b43260de0090ec5"
+  },
+  "REPORT_ZH.md": {
+    "bytes": 16198,
+    "sha256": "b39269fe67d3acc5e23c6a0125d1de0d0d70a7efe04f01fdb09f284afc6d7128"
+  },
+  "SOURCES.md": {
+    "bytes": 3701,
+    "sha256": "f89ebc7429c86f803cd97eb332fea817c76e17bf4a3e70e7c75f354ad37b9b40"
+  },
+  "automata_summary.csv": {
+    "bytes": 285,
+    "sha256": "ff37332acc78c891a1b1d7330ac83432469338b07c9424c290271a54fbf31d1a"
+  },
+  "exact_probe.csv": {
+    "bytes": 1668,
+    "sha256": "4ed3cbfcddc5c62801c27a9a593539839d8fb5ec380b7a31a2d15f7f214147c1"
+  },
+  "metadata.json": {
+    "bytes": 632,
+    "sha256": "aa743f587b35c7c80a856752f61382077590e3254e9d72a135b208ee563dbf8e"
+  },
+  "normalizer_mod_11.json": {
+    "bytes": 13083,
+    "sha256": "44ac775db39bdf1240d35142c49be1d06f6212b19de625675e58f80d3fe7e068"
+  },
+  "normalizer_mod_2.json": {
+    "bytes": 717,
+    "sha256": "b28de8a67e27ef0d331f16b5235008667b99ef517c09d7abc1b2bd4bc465f45f"
+  },
+  "normalizer_mod_3.json": {
+    "bytes": 1929,
+    "sha256": "0ce2ef340383c88322485b6c815ce4722bc87d6ce6a0d5c1931755dbba3fe6a8"
+  },
+  "normalizer_mod_5.json": {
+    "bytes": 3998,
+    "sha256": "54cb16aa555a91d0b5a8da5e457304d0119724c4a986efe4f8561a88d1d574a4"
+  },
+  "normalizer_mod_7.json": {
+    "bytes": 6567,
+    "sha256": "f6c38526111cae62430cded2eca04b21875bc1b138abb50a709d7a571972f815"
+  },
+  "probe.py": {
+    "bytes": 6518,
+    "sha256": "7d35860ec2edcd9e991cc551276033972b3d8825b359e3b2d7485d64e504ea21"
+  },
+  "probe_run.jsonl": {
+    "bytes": 4055,
+    "sha256": "da9c6e3c8c6f5fd70971bd5a94af9409b8956ba6b29e6ebee32a0d6f7e17d084"
+  },
+  "requirements.txt": {
+    "bytes": 14,
+    "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+  },
+  "rodrigues_automata.py": {
+    "bytes": 3965,
+    "sha256": "810a93a63d5a446b15aca93d80a6f8b9bf9b508e0f84bf3c7c8384f0903b8be2"
+  }
+}

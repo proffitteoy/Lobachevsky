@@ -1,0 +1,74 @@
+{
+  "README.md": {
+    "sha256": "cdd4d34ce6470904d024c720cd67d906eb7d7b91d3c2fbb671930f5f5d5604b7",
+    "bytes": 3862
+  },
+  "REPORT_ZH.md": {
+    "sha256": "8f6cf99adc38ca3fbfee02a32765b4e869565bc9755e253562750104c99ec1d7",
+    "bytes": 26324
+  },
+  "analytic_results.json": {
+    "sha256": "8c7f57868751a9a09203243256eaecd4a88e11d84bc61736df3ba52d27ec3279",
+    "bytes": 15365
+  },
+  "block_polynomial_results.json": {
+    "sha256": "763cc31e3e11a75d890975f2570679cb680890a6f13bb1cb36af4f12456af3b7",
+    "bytes": 3994
+  },
+  "computation_summary.json": {
+    "sha256": "9004df7c83c721083eaf870902a6984a37e82d799c5e1e75fbb71c4bfa04b489",
+    "bytes": 2567
+  },
+  "core.py": {
+    "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+    "bytes": 9215
+  },
+  "extension_results.json": {
+    "sha256": "19baa904ad4d34c48dd580e858e007cff94d7cca63e2851b48f26b3a911257cc",
+    "bytes": 116406
+  },
+  "mellin_results.json": {
+    "sha256": "ee601f5264cc790120a948aeace55e81ea48240975154e4a9710add8a25bd818",
+    "bytes": 200829
+  },
+  "pascal_results.json": {
+    "sha256": "08b6849cb1f535f3db0efe294d48cc77dd93ca6e3f0fe08529c6b0d56cf32dc2",
+    "bytes": 728641
+  },
+  "reproduction_check.json": {
+    "sha256": "f3fb8c383ed98bfce16aaf4c10417a3c18c9ba6069d4600e66ceb9e4fc126e8e",
+    "bytes": 1572
+  },
+  "requirements.txt": {
+    "sha256": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94",
+    "bytes": 28
+  },
+  "schur_results.json": {
+    "sha256": "46f0b87c62c602c95b0ceb7972cbccbe1b89996224c0f1255c3840d89e174bc4",
+    "bytes": 332542
+  },
+  "verify_analytic.py": {
+    "sha256": "fb1f19e70d21306e211fd7fac3f78396cc2b1c05965910faf1187a87d23453d1",
+    "bytes": 4119
+  },
+  "verify_block_polynomial.py": {
+    "sha256": "13b0d074a8aa63667acd0094e22ff987077725b79b7a7876e2e5f131209ca4f3",
+    "bytes": 2554
+  },
+  "verify_extensions.py": {
+    "sha256": "c31985cbbe22882774301b328e99c5b2d74557fe7410d558d07f5cdeee00b6f2",
+    "bytes": 1800
+  },
+  "verify_mellin.py": {
+    "sha256": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+    "bytes": 5016
+  },
+  "verify_pascal.py": {
+    "sha256": "1add597f1c425dc881c8fe896df5a7d1014e1e266cf09fe6c0bfa90ef2c7e67f",
+    "bytes": 6347
+  },
+  "verify_schur.py": {
+    "sha256": "5429cafb0aaa763697ee4e40f7861a11d9493558cdaa4f2c5c4ede640d313496",
+    "bytes": 1867
+  }
+}

@@ -8,6 +8,7 @@ __pycache__/
 !.env.example
 *.aux
 *.log
+!experiments/results/2026-09-30-confluent-mellin/mellin_run.log
 *.out
 *.toc
 *.synctex.gz

@@ -1,0 +1,91 @@
+{
+  "date": "2026-09-30",
+  "repository_baseline": "f69af396ea53c66467f48f1902ad3dbff0cf91de",
+  "proof_status": {
+    "main_conjecture": "not proved in this work",
+    "original_Rodrigues_BLOCKER": "not proved in this work",
+    "new_Mellin_infinite_arithmetic_bound": "not proved in this work",
+    "remote_repository_modified": false
+  },
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "main_net_certificates": {
+    "Hankel": 108,
+    "maximal_minor_square_sum": 18,
+    "Mellin": 45,
+    "normalized_Mellin": 45,
+    "total_configurations": 216,
+    "below_one": 0,
+    "counting_caveat": "Configurations may coincide as algebraic numbers and are not independent statistical samples."
+  },
+  "exact_checks": {
+    "pascal_entries": 1458,
+    "nonzero_maximal_minors": 72,
+    "Borchardt_primitive_terms": 266,
+    "phase_matched_moments": 3280,
+    "regularizer_directions": 360,
+    "sign_changing_directions": 74,
+    "regularizer_sign_checks": 6840,
+    "polynomial_block_cases": 15,
+    "polynomial_block_entries": 672
+  },
+  "normalization": {
+    "cases": 45,
+    "improved": 32,
+    "below_one": 0
+  },
+  "analytic_diagnostics": {
+    "decimal_precision": 130,
+    "integrals": 72,
+    "determinants": 24,
+    "is_proof": false
+  },
+  "reproduction": {
+    "result_files": 6,
+    "all_equal_ignoring_runtime_fields": true
+  },
+  "representative_q_1_minus_2_n_4_m_0": [
+    {
+      "M": 8,
+      "n": 4,
+      "m": 0,
+      "q": [
+        1,
+        -2
+      ],
+      "old_log_net": 5318.028045033373,
+      "new_log_net": 4871.641260752768,
+      "ratio_new_over_old": "1/72999049881955123498258745691204661198291656115976958889267080286388402675338838184094604981077942396458276953177510516971019275542007007972042581115555427012031914789764239201325987075945660416",
+      "simplified_ratio": "2^-644"
+    },
+    {
+      "M": 10,
+      "n": 4,
+      "m": 0,
+      "q": [
+        1,
+        -2
+      ],
+      "old_log_net": 6750.281887934772,
+      "new_log_net": 6283.5448933288835,
+      "ratio_new_over_old": "1/50269117084648719903700704819059462584066206847994363546742262959995957808350370370151402332542279191318359772826950435974839486570749121564748951798875785751071799956068986148238764144480228424072265625",
+      "simplified_ratio": "5^-290"
+    },
+    {
+      "M": 12,
+      "n": 4,
+      "m": 0,
+      "q": [
+        1,
+        -2
+      ],
+      "old_log_net": 8648.8893040527,
+      "new_log_net": 8648.8893040527,
+      "ratio_new_over_old": "1",
+      "simplified_ratio": "1"
+    }
+  ]
+}

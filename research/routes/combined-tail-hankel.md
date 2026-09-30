@@ -37,7 +37,30 @@ $$
 \le\log N\mathfrak d(\gamma_B(q))-r\log432\,B^2+O_{M,q}(B\log B).
 $$
 
-**尚缺的充分条件**是：对每个固定的可能关系方向 $q$，在同一无限子列 $B_j$ 上证明 $\limsup_j B_j^{-2}\log N\mathfrak d(\gamma_{B_j}(q))<r\log432$；精确目标是该子式的完整净量 $\mathcal N_{B_j}^{\rm cubic}(q)\to0$。终端移动素数的局部公式只给某一段素数的赋值上界，未控制中间尺度、高次幂、$p\mid2h$ 及滤波后的完整理想公因子。这个门槛只属于新 Hankel 族，不能替代原 BLOCKER 的估计。
+最初的充分条件是：在每个固定可能关系方向上，沿同一无限子列证明真实分母的二次增长率严格低于 $r\log432$。**2026-09-30 的两份预算审计修正了继续研究的重点**：所有嵌入无条件也满足保留原子的 $\mathscr C_B$ 上界，所以任意实际非零子式已有 $N\mathfrak d(\gamma_B)\mathscr C_B^r\ge1$。不能期待仅凭方向非零得到上述严格二次节省。精确条件性净量仍有效，但真正的关系差额应按下节维护。
+
+## 共同成本、带边框归一化与线性差额
+
+[跨领域报告 §§3–5](../../experiments/results/2026-09-30-crossfield/REPORT_ZH.md)与[带边框报告 §§3–5](../../experiments/results/2026-09-30-border-smith/REPORT_ZH.md)针对同一个非零子式给出
+
+$$
+W_B=\log N\mathfrak d(\gamma_B)+r\log\mathscr C_B\ge0,
+\qquad G_B=\log\frac{\mathscr C_B}{\mathscr A_B}
+=\log\left(1+\frac{(1-1/B)^{B-1}}{256}12^{5B}\right).
+$$
+
+于是 $\log\mathcal N_B=W_B-G_B$，且 $G_B=B\log248832-\log256-1+O(B^{-1})$。共同二次衰减不是关系假设独有的收益；当前证书提供的是线性差额窗口。
+
+相邻列相加的整可逆变换把全部累积尾和留在单个边框列，其余列来自显式有限极点的 $R_q$。将后者的余子式向量在整基坐标中清分母、本原化，得到一个全局正有理缩放 $\alpha_B$ 与非零 $\delta_B=\alpha_B\gamma_B$。此时 $L_{T_B}^2\delta_B\in\mathcal O_K$，分母对数有线性上界，但 $\alpha_B$ 的全部嵌入成本必须保留：
+
+$$
+\widetilde W_B=\log N\mathfrak d(\delta_B)+r\log\alpha_B+r\log\mathscr C_B\ge0,
+\qquad\log\widetilde{\mathcal N}_B=\widetilde W_B-G_B.
+$$
+
+这就是归一化族的开放接口。只降低分母而不控制缩放因子，不能收尾。不同素数处分别选择最好子式也不能免费拼成同一全局代数数；合法结合还需非零性、结合系数高度与全部嵌入控制。
+
+对未归一化整数滤波子式，带边框报告把完整分母上界拆为小素数及分歧素数的 $O_M(B^{3/2}\log B)$ 项，加非分歧大素数的两层 Smith 权重和。两层指 $p^2H_B$ 的整基正则表示中赋值为零及至多一的不变量个数 $\rho_0,\rho_1$，局部成本上界为 $\rho_0+\rho_1$。仅看模 $p$ 秩会漏掉第二层。该全处上界已经明确，但尚无足够强的随阶关系条件估计；小素数项也不能在**线性**窗口中未经细化直接丢弃。
 
 ## 有理函数与同时 Padé 的另一停点
 
@@ -47,4 +70,4 @@ $$
 
 ## 复算与后续选择
 
-[冻结报告、六个验证器和结果](../../experiments/results/2026-09-28-all-routes/README_ZH.md)覆盖 $M=8,10,12,16,30$ 的测试方向。903 个有限净证书没有一个小于 1；522 个素数层检查、49,344 个数域元素同余通过。测试方向不是已知关系；复算并不审定以上全阶证明。下一步优先针对**同一个非零 Hankel 子式**建立全部有限处的二次阶上界，同时记录原 Rodrigues 与 Padé 族各自的独立高度任务，避免混用它们的误差和分母。
+[冻结报告、六个验证器和结果](../../experiments/results/2026-09-28-all-routes/README_ZH.md)保存最初构造的有限测试。新增带边框轮次完成 60 个模型、1,478 个大素数层及 75 个 Smith 算法对照；跨领域轮次完成 8 个完整算术模型。有限净证书均未小于 1，测试方向也不是已知关系。下一步需要控制**同一个全局归一化对象的完整成本与关系差额之差**。显式合流矩、其证书层面的全阶障碍，以及二维低秩周期块统一见 [Mellin 路线](mellin-constructions.md)；具体验收式集中在[推进接口](../../docs/research-main-direction-action.md)。

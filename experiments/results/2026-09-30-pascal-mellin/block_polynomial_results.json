@@ -1,0 +1,218 @@
+{
+  "cases": 15,
+  "exact_entry_checks": 672,
+  "rows": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 1,
+      "m": 0,
+      "checked_entries": 4,
+      "mixed_weight_degree": 14,
+      "internal_weight_degree": 22,
+      "interior_dimension": 1,
+      "all_equal": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 1,
+      "m": 1,
+      "checked_entries": 4,
+      "mixed_weight_degree": 38,
+      "internal_weight_degree": 46,
+      "interior_dimension": 1,
+      "all_equal": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 2,
+      "m": 0,
+      "checked_entries": 36,
+      "mixed_weight_degree": 14,
+      "internal_weight_degree": 22,
+      "interior_dimension": 4,
+      "all_equal": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 2,
+      "m": 2,
+      "checked_entries": 36,
+      "mixed_weight_degree": 62,
+      "internal_weight_degree": 70,
+      "interior_dimension": 4,
+      "all_equal": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "m": 0,
+      "checked_entries": 144,
+      "mixed_weight_degree": 14,
+      "internal_weight_degree": 22,
+      "interior_dimension": 9,
+      "all_equal": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 1,
+      "m": 0,
+      "checked_entries": 4,
+      "mixed_weight_degree": 18,
+      "internal_weight_degree": 28,
+      "interior_dimension": 1,
+      "all_equal": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 1,
+      "m": 1,
+      "checked_entries": 4,
+      "mixed_weight_degree": 48,
+      "internal_weight_degree": 58,
+      "interior_dimension": 1,
+      "all_equal": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 2,
+      "m": 0,
+      "checked_entries": 36,
+      "mixed_weight_degree": 18,
+      "internal_weight_degree": 28,
+      "interior_dimension": 4,
+      "all_equal": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 2,
+      "m": 2,
+      "checked_entries": 36,
+      "mixed_weight_degree": 78,
+      "internal_weight_degree": 88,
+      "interior_dimension": 4,
+      "all_equal": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "m": 0,
+      "checked_entries": 144,
+      "mixed_weight_degree": 18,
+      "internal_weight_degree": 28,
+      "interior_dimension": 9,
+      "all_equal": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 1,
+      "m": 0,
+      "checked_entries": 4,
+      "mixed_weight_degree": 22,
+      "internal_weight_degree": 34,
+      "interior_dimension": 1,
+      "all_equal": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 1,
+      "m": 1,
+      "checked_entries": 4,
+      "mixed_weight_degree": 58,
+      "internal_weight_degree": 70,
+      "interior_dimension": 1,
+      "all_equal": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 2,
+      "m": 0,
+      "checked_entries": 36,
+      "mixed_weight_degree": 22,
+      "internal_weight_degree": 34,
+      "interior_dimension": 4,
+      "all_equal": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 2,
+      "m": 2,
+      "checked_entries": 36,
+      "mixed_weight_degree": 94,
+      "internal_weight_degree": 106,
+      "interior_dimension": 4,
+      "all_equal": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "m": 0,
+      "checked_entries": 144,
+      "mixed_weight_degree": 22,
+      "internal_weight_degree": 34,
+      "interior_dimension": 9,
+      "all_equal": true
+    }
+  ],
+  "limits": "Exact polynomial identities support the report; no asymptotic denominator estimate is inferred.",
+  "seconds": 1.9737030059998233
+}

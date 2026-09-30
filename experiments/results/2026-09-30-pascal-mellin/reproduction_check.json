@@ -1,0 +1,53 @@
+{
+  "date": "2026-09-30",
+  "environment": "Python 3.13.5, SymPy 1.14.0, mpmath 1.3.0",
+  "method": "Copy only source files to a separate directory; rerun all six verifier programs with their full recorded scopes. Compare parsed JSON after removal of top-level runtime/version display fields.",
+  "checks": [
+    {
+      "file": "pascal_results.json",
+      "semantic_equality": true,
+      "ignored_top_level_fields": [
+        "seconds",
+        "python"
+      ]
+    },
+    {
+      "file": "mellin_results.json",
+      "semantic_equality": true,
+      "ignored_top_level_fields": [
+        "seconds",
+        "python"
+      ]
+    },
+    {
+      "file": "extension_results.json",
+      "semantic_equality": true,
+      "ignored_top_level_fields": [
+        "seconds"
+      ]
+    },
+    {
+      "file": "analytic_results.json",
+      "semantic_equality": true,
+      "ignored_top_level_fields": [
+        "seconds"
+      ]
+    },
+    {
+      "file": "schur_results.json",
+      "semantic_equality": true,
+      "ignored_top_level_fields": [
+        "seconds"
+      ]
+    },
+    {
+      "file": "block_polynomial_results.json",
+      "semantic_equality": true,
+      "ignored_top_level_fields": [
+        "seconds"
+      ]
+    }
+  ],
+  "result": "All six frozen result files reproduce exactly, including numerical diagnostic strings in the same environment.",
+  "limits": "This checks reproducibility, not independent validation of every mathematical argument. One combined shell run timed out during the final verifier; that verifier was rerun separately to completion."
+}

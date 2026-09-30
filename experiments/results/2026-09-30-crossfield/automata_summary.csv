@@ -1,0 +1,6 @@
+p,reachable_states,transitions,finite_check_n_min,finite_check_n_max,finite_checks_pass,transition_closure_pass,all_outputs_one
+2,4,8,0,120,True,True,True
+3,13,39,0,120,True,True,False
+5,25,125,0,120,True,True,False
+7,37,259,0,120,True,True,False
+11,61,671,0,120,True,True,False

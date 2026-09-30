@@ -1,35 +1,31 @@
-# 研究状态与路线索引
+# 当前研究状态
 
-更新：2026-09-28。主线数学材料基线为 `88538df`（#018，2026-09-26）。新增组合尾项、秩一原子 Hankel、整数核、同时边界 Padé 与五路线适配材料；新子式有全嵌入预算，但其完整分母理想的无限阶增长仍未控制。**Milnor 猜想 B 仍未证明。** [各方法的可读总览](methods-overview.md)列出各构造自己的验收式。
+更新：2026-09-30。目标为一般有理角的 Milnor 猜想 B。五轮新材料均已接入[人类可读的方法总览](methods-overview.md)和[数学推进接口](../docs/research-main-direction-action.md)。**主猜想仍未证明。**
 
-## 当前主线
+## 已完成的条件性证明链
 
-唯一连续证明入口是 [proof/MAIN.md](../proof/MAIN.md)。它选择有理约化、Rodrigues 完整代数和及整数范数反证；唯一待证命题集中在 [proof/BLOCKER.md](../proof/BLOCKER.md)。已提供的全阶推导包括完整余项、有理误差证书和关系假设下最终非零性。缺少的是完整分母理想净量沿无限子列趋零的独立证明。
+[MAIN](../proof/MAIN.md)给出有理约化、固定 Rodrigues 完整代数和、所有实嵌入的误差、关系假设下最终非零性，以及非零整数理想范数反证。唯一主线待证命题仍是 [BLOCKER](../proof/BLOCKER.md) 中：每个固定可能关系方向的完整分母理想净量沿同一无限子列趋零。
 
-此处“全阶推导”指既有提交稿的数学论证；本机有限验证、清单检查与独立审定全阶证明是不同的证据范围。实验范围见[实验索引](../experiments/README.md)。[旧 Rodrigues 局部算术](routes/rodrigues-arithmetic.md)给出移动素数平方约消的必要门槛；[三轮候选构造](routes/cutoff-projection.md)通过改权重、逐块投影和整基联合投影改变整性与误差成本。最后一轮以旧有限和为输入、另造新逼近族；其充分收尾条件不等同于原 BLOCKER 的数量估计，两者均未证明。
+全阶推导、有限实现复算和独立审定证明分别记录。此次整合没有得到满足 BLOCKER 的全阶算术估计。
 
-对新上确界范数表述的[笔记工具核查](routes/supnorm-vault-tools.md)已给出正弦子空间的受限对偶范数及联合投影目标；可用于下一步收紧误差证书，尚无新的优化计算或无限阶增长估计。笔记库保持只读。
+## 新材料改变了哪些判断
 
-## 探索路线
-
-下列页面保存方法、已得结论、适用范围和各自停止位置；它们不是 MAIN 的平行分支。局部方法失败不等于猜想被否定。
-
-| 页面 | 已有内容 | 尚未完成或已知限制 |
+| 对象 | 现在已有的输出 | 剩余接口 |
 |---|---|---|
-| [Chebyshev](routes/chebyshev.md) | 正核、每阶正规、严格误差 | 固定旧证书受限；全处分母预算未闭合 |
-| [整数矩阵与 Gram](routes/integer-matrices.md) | 满秩整数判据、行平衡上界 | 最小值逃逸与目标等价，尚无独立逃逸证明 |
-| [Legendre](routes/legendre.md) | 正核、Smith 公式、逐项 gcd 斜率、$M=8$ 必要条件 | 求和后额外约消的无限阶增长未证 |
-| [Rodrigues 局部算术](routes/rodrigues-arithmetic.md) | 新权重必要预算、方向算子、2 进公式、移动素数平方约消门槛与固定及缓增尾段 | 正比例增长尾段的平方约消权重及完整分母理想净预算未控制 |
-| [截断匹配与算术投影](routes/cutoff-projection.md) | 新权重消去移动素数分母；逐块与整基联合投影；群谱给新族充分大阶非零性 | 新族投影距离与真实理想公因子的无限阶联合估计未证 |
-| [组合尾项、秩一原子与 Padé](routes/combined-tail-hankel.md) | 符号变化和全阶满秩；原子共轭界；同时边界 Padé 正规性 | 新 Hankel 子式与 Padé 族各自的完整理想增长仍未证 |
-| [Holonomy](routes/holonomy.md) | 旧二次分支、新 Rodrigues 解析域和 35 次覆盖；Mellin 分母 | 旧标准预算不足；新完整 CDT 输入未建成 |
-| [超几何](routes/hypergeometric.md) | 完整积分的合法 120 阶变换及导数成本 | 缺少作用于完整周期的新整性定理 |
-| [Regulator](routes/regulator.md) | 全嵌入与模幂检测 | 缺少指定实关系到固定幂下降的桥梁 |
+| [原 Rodrigues 算术](routes/rodrigues-arithmetic.md) | 完整有限和与局部同余；归一化因子的常数项表示和模固定素数自动机 | 将完整分子、归一化及素数幂相消统一成主线净量估计 |
+| [Hankel 与带边框归一化](routes/combined-tail-hankel.md) | 非零子式、完整两层 Smith 上界、单列分母归一化；关系差额只有线性阶 | 估计同一全局归一化对象的完整成本减去关系差额 |
+| [一维合流矩](routes/mellin-constructions.md) | 显式整数多项式、全阶矩消去、误差、完整分母上界、最终统一非零 | 完整求和的额外理想约消、更强真实余项或不同辅助对象 |
+| [二维 Mellin](routes/mellin-constructions.md) | 正则化主行列式、低秩周期边界块、周期无关块、多项式/Cauchy 张量表示及全嵌入界 | 对归一化净证书建立同一无限子列的算术估计 |
+| [整基联合投影](routes/cutoff-projection.md) | 群谱非零性、固定维有理 Gram 与独立分母 | 联合控制投影距离及真实理想公因子 |
 
-## 历史与维护
+一维合流矩的当前 LCM 加一致逼近证书已经有全阶发散证明；该障碍还覆盖代数系数、系数理想约消和最优一致逼近下的同类证书。Hankel 的公共二次衰减也不能被当作无条件关系收益。后续验收应直接使用接口中的完整净量。
 
-- [阶段记录](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)保留各轮结论与证据边界，只承担研究日志功能。
-- [归档导航](../archive/README.md)按 $N=12$、提交材料和实验组织旧成果；[旧主稿快照](../archive/submissions/2026-09-26-main-proof-018.md)保留 #018 的章节和公式编号。
-- [行动与验收](../docs/research-main-direction-action.md)说明如何提交能接入当前缺口的证明；[研究计划](../docs/research-plan.md)规定材料的归属。
+## 其他可复用路线
 
-后续实验和候选方法先进入对应路线页面。只有依赖、系数域和无限量词均核对后，才能修改 MAIN 所用引理；只有命题 B 得到不循环的证明，才能移除其未证标记。更换主线必须明确说明替换的构造与判据，并同步更新 MAIN、BLOCKER 和本页，不能悄悄叠加第二条证明链。
+[Legendre](routes/legendre.md)、[Chebyshev](routes/chebyshev.md)、[整数矩阵与 Gram](routes/integer-matrices.md)、[holonomy](routes/holonomy.md)、[超几何](routes/hypergeometric.md)和[regulator](routes/regulator.md)保留各自的结构结果与停点。固定有限种子 Laurent 和自然镜像接法的无限阶限制见 [Mellin 路线](routes/mellin-constructions.md)；这些局部方法限制没有决定主猜想的真假。
+
+## 证据与维护
+
+五轮原稿和复算边界集中在[实验索引](../experiments/README.md)，来源、哈希与容器退役记录集中在[历史页](../history/README.md)。当前证明与方法页面按一般目标维护，具体有限实例留在原始证据中。
+
+新贡献先核对固定对象、系数域、依赖与无限量词，再更新对应接口。足以完成另一条构造时，应给出整条依赖链并同步更新唯一主证明、缺口和本页。

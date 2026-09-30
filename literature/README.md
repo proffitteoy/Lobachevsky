@@ -101,3 +101,9 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 ## 2026-09-28 五路线报告的来源边界
 
 [五路线原报告 §13](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)列 Sun 的 Catalan 预印本 arXiv:2609.04176v1、Wachs 的勘误说明 arXiv:2609.22339v1，以及 Lai–Li、David–Hirata-Kohno–Kawashima、Calegari–Dimitrov–Tang、Calegari–Garoufalidis–Zagier 的指定版本和定理。报告明确不采用有争议的 Catalan 无理性结论，也不把变模数维数下界、holonomy 条件或模幂单射直接套成固定分母点值无关性。本轮只核对提交稿、清单与本地有限复算，未独立重新审读六篇外部论文；故这些报告引文不追加到仅含已核实来源的 `manifest.json` 和 `references.bib`。
+
+## 2026-09-30 五轮的来源与审读边界
+
+[跨领域稿的来源页](../experiments/results/2026-09-30-crossfield/SOURCES.md)登记 Stanford Smith–McMillan 讲义、Higham 的 Schur 补文章、Daubechies–Saab 的误差整形、Rowland–Yassawi 与 Rampersad–Shallit 的自动机，以及 switched-system 背景。[二维 Mellin 原稿 §10](../experiments/results/2026-09-30-pascal-mellin/REPORT_ZH.md)登记 Brown arXiv:2604.20741v1、Krattenthaler 的 Borchardt 公式与 DLMF 素数渐近；[无限阶续推稿 §11](../experiments/results/2026-09-30-infinite-continuation/REPORT_ZH.md)登记 Kuijlaars 多重正交、Delaygue arXiv:1108.4352v1 的镜像整性判据、Laurent/Hankel–Somos、容量方法及 Uvarov 型压缩。
+
+各提交稿列明其实际阅读范围。本次整合核对文本、来源关系、构造接口及有限代码，未重新取得并独立审读这些外部全文；不把它们追加到仅登记本仓库已核实来源的 manifest.json 与 references.bib。特别是 Delaygue 定理的条件仍按提交稿转述，稿内另给的坏系数推导应与外部定理适用性分开评估。Brown 的有理无理性判据没有直接提供目标周期的数域下降，Borchardt 只用于合法 primitive Cauchy 展开项，固定素数自动机也没有提供全部移动素数的统一高度。
