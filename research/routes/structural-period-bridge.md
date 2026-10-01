@@ -353,3 +353,9 @@ Brown仍是同一full-grid R,V高极点族、原q及原K。[CT联合域和最大
 一般主猜想仍未证明。Dense五辅助现在有真正full-E transfer、零启动实Plücker大素数unit及实际fundamental matrix的全prime线性content/entry界，但尚无获胜的同q scalar isolation。Euler把完整low-log条件分离为有理行和唯一剩余period行，并证明prime axis-affine的全word forcing非消去；没有新固定环。Brown已得含corner的完整D² Schur衰减、full Φ(xy)明确period closure及bilinear tensor-Hilbert接口，但实际cofactor module费用仍未知。
 
 [综合接口](../structural-period/ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)区分full-E与angular、large-prime unit与global height、坐标gauge与实际函数、特定all-word排除与全方法、D²衰减与actual cofactor费用。
+
+## R36 实际Frobenius与条件carry接口（2026-10-01）
+
+一般主猜想仍未证明。Dense给出原q实际Frobenius top layer，并在整段moving primes上对p-integral period-one rows证明真实分母下界；higher multiplicity仅获stationary-action与指定证书比较。Euler排除特定shared-five diagonal及独立双参数B A^r B，另明确nonreal修复的field/normalization门槛。Brown确定D=p的实际combined module、全q resolvent非零及条件near-prime carry递归，但unit-minor坏素数与完整同D预算仍未知。
+
+[完整范围](../structural-period/ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)保留integral rows、固定D prime-band、actual coefficient field和named certificate限制。

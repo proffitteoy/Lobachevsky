@@ -215,3 +215,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 一般主猜想仍未证明。Dense五辅助现在有真正full-E transfer、零启动实Plücker大素数unit及实际fundamental matrix的全prime线性content/entry界，但尚无获胜的同q scalar isolation。Euler把完整low-log条件分离为有理行和唯一剩余period行，并证明prime axis-affine的全word forcing非消去；没有新固定环。Brown已得含corner的完整D² Schur衰减、full Φ(xy)明确period closure及bilinear tensor-Hilbert接口，但实际cofactor module费用仍未知。
 
 [准确对象、脚本与开放算术目标](structural-period/ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。
+
+## R36 当前结论（2026-10-01）
+
+一般主猜想仍未证明。Dense给出原q实际Frobenius top layer，并在整段moving primes上对p-integral period-one rows证明真实分母下界；higher multiplicity仅获stationary-action与指定证书比较。Euler排除特定shared-five diagonal及独立双参数B A^r B，另明确nonreal修复的field/normalization门槛。Brown确定D=p的实际combined module、全q resolvent非零及条件near-prime carry递归，但unit-minor坏素数与完整同D预算仍未知。
+
+[准确量词、字段与unit-minor条件](structural-period/ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。

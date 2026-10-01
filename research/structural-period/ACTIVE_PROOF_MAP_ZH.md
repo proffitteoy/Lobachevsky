@@ -332,3 +332,41 @@
 但safe cross-LCM上界即使删除P费用仍不能给负预算；这是命名充分证书限制，不是实际denominator下界或新family不可能。必须控制actual Λ中U_q/A_E的共同相消。D²解析衰减、period closure、integer complement都没有闭合该算术预算；未审组合Frobenius/resolvent后续不纳入本轮。
 
 [精确来源与阅读版记录](R35_SOURCE_PROVENANCE.json)保存十对审定稿及三份原字节可运行脚本。MAIN/BLOCKER及历史正文保持不变；一般主猜想未证明。
+
+## 15. R36：实际Frobenius层、字段门槛与条件carry递归
+
+一般主猜想仍未证明。Dense给出原q实际Frobenius top layer，并在整段moving primes上对p-integral period-one rows证明真实分母下界；higher multiplicity仅获stationary-action与指定证书比较。Euler排除特定shared-five diagonal及独立双参数B A^r B，另明确nonreal修复的field/normalization门槛。Brown确定D=p的实际combined module、全q resolvent非零及条件near-prime carry递归，但unit-minor坏素数与完整同D预算仍未知。
+
+### Dense：真实原q residue及integral-row边界
+
+[完整Frobenius remainder](BISECTOR_DENSE_FROBENIUS_REMAINDER_ZH.md)在N=pn+r、5r<p、5n<p、p∤M下保留所有harmonic/polynomial tails及实投影ν_p因子。moving double-pole top layer与period向量对齐，故pair minors发生top-layer相消；这不表示每个remainder少一个p分母。
+
+对固定原非零q，可选固定n使代数F_n(q)非零。排除固定坏素数后，在N/(n+1/5)<p≤N/n上，任何在全部𝔭|p均integral、保持period为1的row，都有同一个原q Frobenius residue，实际scalar remainder在每个𝔭|p的valuation恰为−2。因此整段满足integrality时得到对所有充分大N的线性denominator-norm下界及条件下真实非零。允许moving coefficient poles的rows不在结论内；其height与更低层相消仍须计算。primitive除g在此window为unit，不能改掉forced ratio。
+
+Besser的Coleman单位根p²整性只给p-adic remainder与代数D之间的同余，不给D本身p²整性；已核对regulator文献不提供指定实period零向p-adic零的免费运输。
+
+[Higher multiplicity检查](BISECTOR_HIGHER_MULTIPLICITY_FEASIBILITY_ZH.md)保持原Li₂目标，证明exact leading phase及一致小角stationary-action展开；先固定偶m再令N趋∞，随后比较m。局部候选gain仅O(mθ^(2/3))，现成L²及粗cofactor clearing随m的费用不利。全m实际fundamental determinant仍是候选，未证明全contour、支配saddle或signed非相消；这不是实际误差渐近或actual-denominator不可能性。
+
+### Euler：特定word排除与实际系数域
+
+[Shared-five diagonal](EULER_SHARED_FIVE_DIAGONAL_FORCING_OBSTRUCTION_ZH.md)对最终明确的origin-invariant输入，以√5地方约化、Sym²及primitive-axis支撑分离排除所列diagonal word。原5M₀ conductor需5∤M₀、M₀≥3且M₀≠3；辅助因子可任意但必须保留实际X_old不变性及M₀ primitive-axis因子。它不排除其他words、M₀=3或任意ambient输入。
+
+[独立Euler两参数](EULER_INDEPENDENT_EULER_ONE_ORIGIN_BLOCK_OBSTRUCTION_ZH.md)直接从完整blocks推导必要F1/F2；在prime odd faithful (+1,−1)模块，对任意非零origin-fixed输入、任意整数r及0<β,γ<1，B A^r B不可能同时通过这两行。包含axis/affine任意complex组合。该结论只需必要条件，不冒充一般双参数完整low-log iff；多origin blocks、不同外侧B powers仍未被排除。
+
+[Noncomplementary字段门槛](EULER_NONCOMPLEMENTARY_PARAMETER_FIELD_REPAIR_GATE_ZH.md)指出complex rows通常无共同real phase；但real correction仍有norm splitting。对rational参数，若实际torsion-array系数域K与parameter field E交于totally real field，则沿共同域下降仍排除affine取消非零axis forcing。这里K必须含原normalization的实际arrays；除去一个algebraic scalar后的较小Taylor field不能直接代入。
+
+真正可能越过该门槛需nonreal correction和非totally-real交域，或受控真实扩域；这些只是必要门槛。Kernel Taylor系数rational不使所有monodromy rows real，也不免除新增scalar扩域、全部embeddings、bad-prime与analytic domains的账本。仍无新fixed loop或预算收益。
+
+### Brown：actual quotient与unit-minor条件
+
+[Combined module](BROWN_BIVARIATE_COMBINED_MODULE_FROBENIUS_ZH.md)明确Λ/Λ₀的真实quotient map。D=p且满足全部cutoff/unit条件时，F-weighted Frobenius algebra给Z integral及p²S=−τ_p(q)P_k modp；τ在全部branches非零才得Λ_p=p⁻²O_p^k。不能由integer polynomial coordinates或full Hilbert inverse自动删除cross denominators。
+
+[Resolvent非零](BROWN_CYCLOTOMIC_RESOLVENT_NONZERO_ZH.md)用base4 primitive divisor和每个coordinate的唯一pole，证明R_q(1/4)对所有固定非零rational q非零。于是D=p的τ条件仅排除固定有限素数。作用Galois的是代数resolvent，绝不是未知数值period关系。此diagonal成本只有O(DlogD)，本身不抵消D²解析收益，也不能冒充同一固定D的正密度prime-band下界。
+
+[Saturated carry lattice](BROWN_TENSOR_HILBERT_CARRY_LATTICE_ZH.md)在p²>2D、p>2h+2等假设下给ordinary Hilbert的完整Smith及真实next layer，tensor multiplicities为ρ²、2ρt、t²。加权F(xy)保留所有carry/boundary entries；其O(D)边界与period complement同阶，不能从unweighted rank直接推weighted inverse或Λ的费用。加权denominator再含p的情形也没有被丢弃。
+
+[Near-prime递归](BROWN_BIVARIATE_NEAR_PRIME_CARRY_RECURSION_ZH.md)取D=p+e、2e+d<p、2MK₀<p，在实际J_e(F(y/2))与C_e(F)两个determinants为p-units时，经完整三层integral消元得到Smith exponents −2、−1、0及同一combined top residue。实正性只保证某些实矩阵非退化，不保证这两个moving minors为p-units；其失败素数不能当作固定有限坏集删除。
+
+[Weighted minors与look-ahead](BROWN_WEIGHTED_MINORS_CARTIER_AND_LOOKAHEAD_ZH.md)保留Christoffel normalization的binomial p-denominator correction及实际Cartier endpoint B_p(x)B_p(y)。在明确endpoint slack下，一元principal unit indices的gap≤d+1，J_e corank≤d；look-ahead改变e，不使原固定e自动unit，也不能移植到二维C_e。至多d个missing residue pivots在length-p local algebra上仍可占O(D)方向，未证明原forcing横截或正比例Schur节省。不能把generic Hasse–Witt非零当成本例所有moving primes的ordinary性。
+
+以上十对稿件的[审定来源与阅读版指纹](R36_SOURCE_PROVENANCE.json)同时保存补充QA指纹；正文一般证明自足，有限QA不替代理论。后续orthogonal-boundary、paired-embedding研究不纳入本轮。完整同q净范数预算及一般主猜想仍未证明。

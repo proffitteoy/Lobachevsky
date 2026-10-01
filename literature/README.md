@@ -381,3 +381,13 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - Dense的full E/Q/B transfer由实际rational-function/Abel边界证明，不能只引用angular hypergeometric表示。三份exact SymPy脚本及其相互import均已发布，有限核验与all-N推导的角色分别记录
 - Euler的Fricke/distribution、Bernoulli原模块与target gauge沿用已列原Eichler来源和已审实际规范；本轮all-word axis-affine正交为直接group-ring证明，不借未验证表示论分类
 - Brown的arcsine/Schur主率、exact Li₁/Li₂ closure及tensor-Hilbert complementary-minor恒等式均在正文及配套独立审读展开；它们不提供未证明的actual cofactor-module upper。既有参考条目不重复登记
+
+## R36 一手文献与适用范围（2026-10-01）
+
+- Besser，[Finite and p-adic polylogarithms](https://arxiv.org/pdf/math/0006051)，2000-06-07 v1，Proposition2.1、Corollary2.2已核对：Coleman/finite polylog的整性及单位根residue，不运输指定complex period零
+- Besser–Buckingham–de Jeu–Roblot，[On the p-adic Beilinson conjecture for number fields](https://arxiv.org/pdf/0707.3682v2)，首稿2007-07-25，v2为2007-11-19；Proposition4.17、Remark4.18的Abelian regulator结果不免除本项目comparison缺口
+- Glasby–Lübeck–Niemeyer–Praeger，[Primitive prime divisors and the n-th cyclotomic polynomial](https://arxiv.org/pdf/1504.02598v4)，首稿2015-04-10，v4为2016-10-09；Lemmas5(c)、7(b)用于base4、M≥3的primitive prime。全原q resolvent非零另由正文unique-pole证明
+- Krattenthaler，[Hankel determinants of linear combinations of moments of orthogonal polynomials, II](https://arxiv.org/pdf/2101.04225v5)，首稿2021-01-11，v5为2021-09-10，期刊2023；Theorem1沿用既有bib条目。所有monic/binomial finite-place corrections单列，不能将characteristic-zero公式直接当作modp unit theorem
+- Adolphson–Sperber，[A generalization of the Hasse-Witt matrix of a hypersurface](https://arxiv.org/pdf/1701.04509)，2017-01-17 v1；其特定hypersurface矩阵的generic invertibility并未识别本项目endpoint Cartier矩阵，也不保证固定specialization全部moving primes非零
+
+本轮只发布研究阅读稿与来源记录，不复制一手PDF。探索性higher-m phase、实际field下降和carry消元均依配套审读的严格量词引用；没有通过文献名称替代未完成的算术估计。

@@ -1,0 +1,329 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "c0a160ac28231651ef4434c7c0651829ba9e1000",
+  "base_tree": "7ccd3389b18a7ca007a286ab6a591f56605a8b35",
+  "scope": "Ten source-bound reviewed pairs only; integral-row and prime-band conditions, coefficient-field normalization, named-certificate limits retained. Conjecture unproved. Supplementary QA only; general proofs self-contained.",
+  "files": [
+    {
+      "path": "BISECTOR_DENSE_FROBENIUS_REMAINDER_ZH.md",
+      "reviewed_source_sha256": "4ab56637477ad1f606b7933198b9ebeda8fb6ff411ac3c580644e900c7703dc0",
+      "reading_copy_sha256": "91f50d5290e6a8838d7fa35d61b7e7d467c0128c687ea729781edfc675a4b0ac",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "状态：供独立审查。",
+          "after": "状态：已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_FROBENIUS_REMAINDER_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_FROBENIUS_REMAINDER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "1ddc613b9c000ab8f556ba4b8d02018eba179a4ae95d8670df4f5332086e6775",
+      "reading_copy_sha256": "b5a90b4593385e2199cefe9812a3ed1adc071ff1444087aba2ca9142154b1192",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_HIGHER_MULTIPLICITY_FEASIBILITY_ZH.md",
+      "reviewed_source_sha256": "e2ebceca84adce362055af97f98de784f7ece0cd3b0e6f476e8032c6fe47fadc",
+      "reading_copy_sha256": "6c05a3c2b5398ca71adaa86b8c8fe1cb5812db8acd5404cb1e87e1a5083b7577",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_HIGHER_MULTIPLICITY_FEASIBILITY_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_HIGHER_MULTIPLICITY_FEASIBILITY_REVIEW_ZH.md",
+      "reviewed_source_sha256": "05b895b208906028a6176d961a1d00b8670f4a1b02fd9f77af421a4217bc6f88",
+      "reading_copy_sha256": "b74ee241e1ad6f522ac176d1a5a3054d94f05312b4df228e4a08b073d1e9ff01",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "本审查在 R35 冻结范围之外。",
+          "after": ""
+        },
+        {
+          "before": "`audit_higher_multiplicity.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SHARED_FIVE_DIAGONAL_FORCING_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "a0da3d4891314d8797ebca5f27df44a6a81d57418b1efa239b6a1f2a3b05d6a3",
+      "reading_copy_sha256": "96d4739d0ec5ed3e21ccbd61d007e3b3b07f73a6b1bc65cc9477470daece37b8",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_SHARED_FIVE_DIAGONAL_FORCING_OBSTRUCTION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SHARED_FIVE_DIAGONAL_FORCING_OBSTRUCTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "95bee18f4adfc3c84ad73db62df8b97da0016e1f1a42331395c5257c1601551d",
+      "reading_copy_sha256": "d9d57595ea3f69a83c7a5f231215495700ca4a9413e4a45d04e7472889eca480",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_INDEPENDENT_EULER_ONE_ORIGIN_BLOCK_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "a41d1a5f137e56881c6923bdfa140ca08bf1511045cf8e93fca8c7ecf81aa4e8",
+      "reading_copy_sha256": "229dc3a59a1966f6b704464fc72b75af151508bd1f1713eb8873589000211cde",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_INDEPENDENT_EULER_ONE_ORIGIN_BLOCK_OBSTRUCTION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_INDEPENDENT_EULER_ONE_ORIGIN_BLOCK_OBSTRUCTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "47f922c12af0927387f1f0e77a3b2bafce42471eaca18d13809ef551ae1d7828",
+      "reading_copy_sha256": "c149a107c8ea249cc6fec57229bbe35f5a60f6c731b23c02b20700865fbd06f8",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_NONCOMPLEMENTARY_PARAMETER_FIELD_REPAIR_GATE_ZH.md",
+      "reviewed_source_sha256": "58622c28c228e07b52e30728f5c84ce55ae23a713cf3888ef7c95a60ed77aca4",
+      "reading_copy_sha256": "1340f8dff6d88cc094e337604893a8fc025c47982f672f99ed3a0f880eb929b4",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_NONCOMPLEMENTARY_PARAMETER_FIELD_REPAIR_GATE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_NONCOMPLEMENTARY_PARAMETER_FIELD_REPAIR_GATE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "697b44d7bb89a5ea555fb3619f3d7fa509f0c22f92b4c4dd18ebe1f4a3700567",
+      "reading_copy_sha256": "a63819f40748865b972b82d0e0c50a5406bd5bbefd0e3321a82e4e187ffcf322",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_BIVARIATE_COMBINED_MODULE_FROBENIUS_ZH.md",
+      "reviewed_source_sha256": "9d80703427ebb43b30ce4f123959059845bbb3db0c62eae2f1a468b968041e77",
+      "reading_copy_sha256": "305bd3beccc5a4661d941ef485273cc525b3368bce4c5a4900c85e451f99ffb7",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BIVARIATE_COMBINED_MODULE_FROBENIUS_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_COMBINED_MODULE_FROBENIUS_REVIEW_ZH.md",
+      "reviewed_source_sha256": "dfeb9eee4651f674e72e20bc9c280c9e9298f4b39b94fbb49e419f430d682fad",
+      "reading_copy_sha256": "9d0da594c5c293f8606cd92e20311d3e9a26fef0c0819af2c62c4caf9cedda75",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿不属 R34 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_combined_frobenius.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_CYCLOTOMIC_RESOLVENT_NONZERO_ZH.md",
+      "reviewed_source_sha256": "37d69d4812a072ec60b5ac2952422ab7ec0ace2ecfa793390abe6f3a0db6fe0b",
+      "reading_copy_sha256": "ec781d077b348ca69d1c1e01597dd3986b9cd9a68f60577668d491206dc49d0f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_CYCLOTOMIC_RESOLVENT_NONZERO_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_CYCLOTOMIC_RESOLVENT_NONZERO_REVIEW_ZH.md",
+      "reviewed_source_sha256": "55bceee2d1a214f60aab803a592ca64d75a9554821280d0d13cd289ba3ddebf1",
+      "reading_copy_sha256": "5c9b19795920929269044c6740a795701a45c901d6870203652d64d80bd2f29f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿不属 R34 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_combined_frobenius.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_TENSOR_HILBERT_CARRY_LATTICE_ZH.md",
+      "reviewed_source_sha256": "62d223420a3267726ac57609a48417695fa808fe3a821d027cfcb5f2263ff8af",
+      "reading_copy_sha256": "422f4023e1df4549f8f0942dbda4cc4814afc873999d56db15a378178ce25366",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_TENSOR_HILBERT_CARRY_LATTICE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_TENSOR_HILBERT_CARRY_LATTICE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "08a3c6177ef4d8682f3c8ae7c0efe2a1fd5eef19cabb2c75450da0a47a95c10b",
+      "reading_copy_sha256": "a3a48a1ecb9a38ace2c2861bae6a0b85c6f890675316c06c520645b855e39a3e",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿不属 R35 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_tensor_hilbert_carry.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_NEAR_PRIME_CARRY_RECURSION_ZH.md",
+      "reviewed_source_sha256": "ac33b4a61e794fd6ae3a3ae8c62305bafaf6e52fe33cd49ee4a947b73f27b291",
+      "reading_copy_sha256": "8e9203d6c79f4921ef671fcb6af61b6527310644f58b1cfab789366bcf86a4d2",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BIVARIATE_NEAR_PRIME_CARRY_RECURSION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_NEAR_PRIME_CARRY_RECURSION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "cc0f17a2e4faf21743509ca2c7f91a906f36d82617845ea06dd46972049b33d3",
+      "reading_copy_sha256": "a0604b8187fd994021d53b7dd7b3f74096023db6af3fb66d8365553a735422c0",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "不属于 R35 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_near_prime_carry.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_WEIGHTED_MINORS_CARTIER_AND_LOOKAHEAD_ZH.md",
+      "reviewed_source_sha256": "74f5c27a0d72df9b16f8cb3155a6bba8adf442fad1eb4afae8013db2671691c3",
+      "reading_copy_sha256": "7fdaf133ed814c74e6ca2ee2603c0ae7dfd79af13dcd37e0602b246534221206",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_WEIGHTED_MINORS_CARTIER_AND_LOOKAHEAD_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_WEIGHTED_MINORS_CARTIER_AND_LOOKAHEAD_REVIEW_ZH.md",
+      "reviewed_source_sha256": "593ee9108093bafdb54147791fe813c36a564e0f49c511e1672664282fd52029",
+      "reading_copy_sha256": "d519c848513e6d05f1021f56d46ae60171491dc827469810ef2bc1e50f812f71",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "本审查不属于 R35 冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_weighted_lookahead.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    }
+  ],
+  "additional_review_evidence_sha256": {
+    "bisector-hermite-family/audit_higher_multiplicity.py": "7812a80027b722743f106e56d89c3be5d24829a666f004d3cde9e07d101b78e3",
+    "brown-period-stack-content/audit_combined_frobenius.py": "2efc51c8e95cbe8bf83241a17eac25573cd9eb64a4476adf42c0d515246b12bb",
+    "brown-period-stack-content/audit_tensor_hilbert_carry.py": "f1395c8992ffe472555509a6cc01a9174a256c3017aa8b537215452f3f17f904",
+    "brown-period-stack-content/audit_near_prime_carry.py": "c4edfb300e0835375c3833c4f35d3974ba765ef1c926f565059c65056d492043",
+    "brown-period-stack-content/audit_weighted_lookahead.py": "82286ba03bf5e23d8e9e7435e6b3a7396d24a115cd2058cdaa478484f5502e32",
+    "bisector-hermite-family/check_dense_frobenius_remainder.py": "64603da6cde1f2e922c824fa7fca4466716ad9473f8d5d7f25cffefe041384b9"
+  },
+  "required_runnable_scripts": [],
+  "supplementary_QA_policy": "All new claims have source-bound written proofs. QA scripts are supplementary finite checks, not indispensable proof certificates; fingerprinted without publishing or claiming a fresh execution.",
+  "freeze_evidence": "Final source-bound PASS reviews, explicit author/reviewer frozen declarations, and fresh exact source/review byte hashes; later work excluded."
+}

@@ -77,3 +77,5 @@
 2026-10-01：[R34 dense完整递推及block独立、同conductor neutral与新Hilbert/双积分空间](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。一般主猜想仍未证明，真实cofactor/gcd及完整范数预算尚未闭合。
 
 2026-10-01：[R35 完整五状态、单period剩余行、prime forcing非消去与双变量Hilbert接口](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。一般主猜想仍未证明；同q scalar isolation和完整actual cofactor预算尚未获胜。
+
+2026-10-01：[R36 原q Frobenius分母、Euler字段门槛与条件carry递归](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)。一般主猜想仍未证明；尚无新fixed loop或完整预算胜利。
