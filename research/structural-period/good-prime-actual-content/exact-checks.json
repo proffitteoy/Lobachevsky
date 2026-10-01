@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "counts": {
+    "actual_entries": 960,
+    "quotient_valuations": 12000,
+    "residue_tail_valuations": 12000,
+    "actual_entry_valuations": 12000,
+    "determinant_valuations": 2400,
+    "unimodular_determinant_equalities": 192,
+    "global_integrality": 192,
+    "binomial_lcm_divisibilities": 3320,
+    "exact_newton_quotient_values": 224,
+    "square_input_integer_values": 224
+  },
+  "examples": [
+    {
+      "M": 6,
+      "N": 1,
+      "h": 3,
+      "d": 0,
+      "actual_determinant": [
+        "-5108751729327730404712683379144747601398624740750745283139279549/2373648069254366349588168025",
+        "0"
+      ],
+      "rational_good_content": "1/113295007899753638223188908150126019561265435546875",
+      "conductor_clearing": "134217728",
+      "globally_integral_result": [
+        "-32727974363904522538155485117391926046197625228894459490507132503856019238382151474872320000000",
+        "0"
+      ]
+    },
+    {
+      "M": 6,
+      "N": 1,
+      "h": 3,
+      "d": 2,
+      "actual_determinant": [
+        "-147555433051754996897737356912684336939125174688192152174975699497013267776512/94945922770174653983526721",
+        "0"
+      ],
+      "rational_good_content": "1/1770234498433650597237326689845719055644772430419921875",
+      "conductor_clearing": "32768",
+      "globally_integral_result": [
+        "-90148731555145774632542376832425908513694543778028041375456450340474807089701259048472291490816000000000000000",
+        "0"
+      ]
+    }
+  ],
+  "scope": "Finite implementation QA; the proof covers all M, original integer q, and parameters.",
+  "not_claimed": [
+    "optimal content",
+    "negative global budget",
+    "analytic capacity estimate",
+    "all-coefficient content is necessary"
+  ]
+}

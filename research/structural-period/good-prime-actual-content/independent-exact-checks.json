@@ -1,0 +1,358 @@
+{
+  "status": "passed",
+  "counts": {
+    "actual_entry_local_bounds": 36351,
+    "complete_partial_fraction_identities": 2090,
+    "determinant_local_bounds": 6427,
+    "exact_actual_determinant_scalings": 76,
+    "full_rank_period_determinants": 418,
+    "general_derivative_newton_certificates": 627,
+    "general_division_identities": 627,
+    "general_quotient_newton_certificates": 627,
+    "global_integrality_power_basis": 418,
+    "good_prime_two_determinant_bounds": 165,
+    "pole_actual_local_bounds": 36351,
+    "polynomial_actual_local_bounds": 36351,
+    "residue_denominator_identities": 8664,
+    "square_derivative_newton_certificates": 2090,
+    "square_quotient_newton_certificates": 2090,
+    "unimodular_determinant_equalities": 418
+  },
+  "directions": [
+    {
+      "M": 3,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 4,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 5,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 5,
+      "q": {
+        "1": 1,
+        "2": -2
+      }
+    },
+    {
+      "M": 6,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 7,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 7,
+      "q": {
+        "1": 1,
+        "3": -2
+      }
+    },
+    {
+      "M": 7,
+      "q": {
+        "1": -1,
+        "2": 1,
+        "3": 1
+      }
+    },
+    {
+      "M": 8,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 8,
+      "q": {
+        "1": 1,
+        "3": -2
+      }
+    },
+    {
+      "M": 9,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 9,
+      "q": {
+        "1": 1,
+        "4": -2
+      }
+    },
+    {
+      "M": 9,
+      "q": {
+        "1": -1,
+        "2": 1,
+        "4": 2
+      }
+    },
+    {
+      "M": 10,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 10,
+      "q": {
+        "1": 1,
+        "3": -2
+      }
+    },
+    {
+      "M": 12,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 12,
+      "q": {
+        "1": 1,
+        "5": -2
+      }
+    },
+    {
+      "M": 15,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 15,
+      "q": {
+        "1": 1,
+        "7": -2
+      }
+    },
+    {
+      "M": 15,
+      "q": {
+        "1": -1,
+        "2": 1,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "M": 16,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 16,
+      "q": {
+        "1": 1,
+        "7": -2
+      }
+    },
+    {
+      "M": 16,
+      "q": {
+        "1": -1,
+        "3": 1,
+        "5": -2,
+        "7": 1
+      }
+    },
+    {
+      "M": 18,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 18,
+      "q": {
+        "1": 1,
+        "7": -2
+      }
+    },
+    {
+      "M": 18,
+      "q": {
+        "1": -1,
+        "5": -2,
+        "7": 1
+      }
+    },
+    {
+      "M": 20,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 20,
+      "q": {
+        "1": 1,
+        "9": -2
+      }
+    },
+    {
+      "M": 20,
+      "q": {
+        "1": -1,
+        "3": 1,
+        "7": 1,
+        "9": 2
+      }
+    },
+    {
+      "M": 21,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 21,
+      "q": {
+        "1": 1,
+        "10": -2
+      }
+    },
+    {
+      "M": 21,
+      "q": {
+        "1": -1,
+        "2": 1,
+        "4": 2,
+        "5": -2,
+        "8": 1,
+        "10": -2
+      }
+    },
+    {
+      "M": 24,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 24,
+      "q": {
+        "1": 1,
+        "11": -2
+      }
+    },
+    {
+      "M": 24,
+      "q": {
+        "1": -1,
+        "5": -2,
+        "7": 1,
+        "11": -1
+      }
+    },
+    {
+      "M": 30,
+      "q": {
+        "1": 1
+      }
+    },
+    {
+      "M": 30,
+      "q": {
+        "1": 1,
+        "13": -2
+      }
+    },
+    {
+      "M": 30,
+      "q": {
+        "1": -1,
+        "7": 1,
+        "11": -1,
+        "13": 1
+      }
+    }
+  ],
+  "parameters": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      1,
+      3,
+      0
+    ],
+    [
+      1,
+      4,
+      3
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      3,
+      3,
+      1
+    ]
+  ],
+  "maxima": {
+    "M": 30,
+    "T": 180,
+    "polynomial_degree": 23
+  },
+  "method": "Independent Fraction and cyclotomic integral power basis; exact Newton coefficient tests, long division versus reverse Laurent division, full principal parts, all finite-place clearing.",
+  "limitations": [
+    "Finite exact QA is not a proof of all parameters.",
+    "Power-basis coefficient valuations certify the stated integer lower bounds at every place; no individual ramified valuation is asserted.",
+    "No numerical real periods, no p-adic identification of a real zero, no analytic rate or negative budget proved."
+  ]
+}

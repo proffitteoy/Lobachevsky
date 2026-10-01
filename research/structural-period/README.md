@@ -367,3 +367,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### Mixed conductor 的实际常数归约
 
 [支撑分类与 lower-conductor 常数分解](mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md)及[独立审稿](mixed-conductor-pole-core/INDEPENDENT_MIXED_CONDUCTOR_CORE_REVIEW_ZH.md)精确处理 conductor-prime 的零邻域与剩余核。对固定 mixed M，保守的 N/h>1/2 充分区域使这些 conductor primes 的实际 A 最终全整；该选参对其余费用的影响必须继续计入。good primes、全部实嵌入及总体净预算尚未由本稿解决，未证明原猜想。
+
+
+### Good primes 的实际内容与全局账目
+
+[平方节点换基与完整预算](good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md)、[独立审稿](good-prime-actual-content/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md)直接为实际常数行列式建立 good-prime factorial 内容界，精确支付 Newton 商与 simple-pole 余项费用。结合 conductor 结果，h² log h 尺度可以匹配；全部实嵌入的归一化行列式主率及 h² 常数净额仍须证明。其余嵌入保留 full-rank period correction，不能由原单点零关系一并消去。未证明负预算或原猜想。

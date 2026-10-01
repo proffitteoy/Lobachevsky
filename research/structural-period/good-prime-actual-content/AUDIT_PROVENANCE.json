@@ -1,0 +1,139 @@
+{
+  "date": "2026-10-01",
+  "verdict": "PASS within source scope; no source correction required",
+  "inherited_repository_reference": {
+    "commit": "d5b0877bccc2f4c27335ce2d60d7e4f4774ecc67",
+    "source": "Parent task supplied verified upstream context; not independently fetched or claimed current by this audit"
+  },
+  "scope": "Actual A(0) good-prime content, integer-valued quotient and derivative, residue denominators, p=2, unimodular basis, exact global norm ledger and all-embedding qualifications.",
+  "files": [
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "bound_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b",
+      "matches_author_manifest": true
+    },
+    {
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "role": "bound_input",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e",
+      "matches_author_manifest": true
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md",
+      "role": "bound_input",
+      "bytes": 7777,
+      "sha256": "aaa29b5789b4fe967af8305772dfe51710687fd7d6562f03f784bca23915a75e",
+      "matches_author_manifest": true
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md",
+      "role": "bound_input",
+      "bytes": 15280,
+      "sha256": "f3cc4b17cdec3ed7ffaf2ed8f315656787a4d3ff853f5bd19f538eb072f233bb",
+      "matches_author_manifest": true
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/INDEPENDENT_MIXED_CONDUCTOR_CORE_REVIEW_ZH.md",
+      "role": "bound_input",
+      "bytes": 15047,
+      "sha256": "cf84c5448b2314981319131ec3f6c97dde4249b6b8a4b50c18047889818746b1",
+      "matches_author_manifest": true
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "role": "bound_input",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb",
+      "matches_author_manifest": true
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/check_actual_square_basis_content.py",
+      "role": "bound_input",
+      "bytes": 11184,
+      "sha256": "2fd957524804ae8a91f2e536a16ab5829d3dff88e9889e4462266982c7f155c2",
+      "matches_author_manifest": true
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/exact-checks.json",
+      "role": "bound_input",
+      "bytes": 1754,
+      "sha256": "b1d4fff855173f5608f34954cc9cb01e2a2edf1e2c403b0adf511b62432dd7cd",
+      "matches_author_manifest": true
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 3529,
+      "sha256": "52dc74ac8eefe504676f4e2315fe833da539a6513714b03973404778384588cd"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md",
+      "role": "independent_audit_output",
+      "bytes": 14318,
+      "sha256": "7cd922105755fb37152cf8066fe486aca75722c434cf2e5d47d62f90d1eab679"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/check_good_content_independent.py",
+      "role": "independent_audit_output",
+      "bytes": 13616,
+      "sha256": "c9c0a2a94fb4f8bb010caa03fb7ed7b8b9bafb9088f0b7abee997b7a7e508697"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/independent-exact-checks.json",
+      "role": "independent_audit_output",
+      "bytes": 4931,
+      "sha256": "91827dcb43f4ba3988af3db3b2b57a13e53a6692c49c8fce30f7a6d9f162a5c8"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/author-qa-rerun.json",
+      "role": "independent_audit_output",
+      "bytes": 1754,
+      "sha256": "b1d4fff855173f5608f34954cc9cb01e2a2edf1e2c403b0adf511b62432dd7cd"
+    }
+  ],
+  "verification": {
+    "all_author_manifest_entries_match": true,
+    "author_rerun_byte_identical": true,
+    "independent_qa": "passed",
+    "counts": {
+      "actual_entry_local_bounds": 36351,
+      "complete_partial_fraction_identities": 2090,
+      "determinant_local_bounds": 6427,
+      "exact_actual_determinant_scalings": 76,
+      "full_rank_period_determinants": 418,
+      "general_derivative_newton_certificates": 627,
+      "general_division_identities": 627,
+      "general_quotient_newton_certificates": 627,
+      "global_integrality_power_basis": 418,
+      "good_prime_two_determinant_bounds": 165,
+      "pole_actual_local_bounds": 36351,
+      "polynomial_actual_local_bounds": 36351,
+      "residue_denominator_identities": 8664,
+      "square_derivative_newton_certificates": 2090,
+      "square_quotient_newton_certificates": 2090,
+      "unimodular_determinant_equalities": 418
+    },
+    "commands": [
+      "PYTHONDONTWRITEBYTECODE=1 python ../lobachevsky-good-prime-actual-content/check_actual_square_basis_content.py",
+      "PYTHONDONTWRITEBYTECODE=1 python check_good_content_independent.py"
+    ]
+  },
+  "independence": {
+    "author_implementation_imported": false,
+    "third_party_math_code": false,
+    "remote_writes": false,
+    "bound_input_files_modified": false,
+    "method": "Independent complete cyclotomic power basis, Newton-coefficient integer-valued certificates, reverse-series versus long-division algorithms, exact principal-part reconstruction and determinant formulas"
+  },
+  "logical_limits": [
+    "No inference from finite QA to a general theorem",
+    "No claim of optimal or always-positive content",
+    "No polynomial Gauss necessity requirement for the original zero relation",
+    "No identification of real and p-adic period constants",
+    "Original real zero relation used only at designated embedding for nonzero determinant",
+    "No analytic h-squared upper rate or negative global budget established"
+  ]
+}

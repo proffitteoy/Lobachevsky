@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-01",
+  "status": "author proof and original standard-library QA complete; awaiting independent review",
+  "scope": "Direct actual-constant square-node determinant content at good primes, paid quotient/pole costs, and exact global norm ledger. No remote writes or frozen-input changes.",
+  "files": [
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md",
+      "role": "frozen_input",
+      "bytes": 7777,
+      "sha256": "aaa29b5789b4fe967af8305772dfe51710687fd7d6562f03f784bca23915a75e"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15280,
+      "sha256": "f3cc4b17cdec3ed7ffaf2ed8f315656787a4d3ff853f5bd19f538eb072f233bb"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/INDEPENDENT_MIXED_CONDUCTOR_CORE_REVIEW_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15047,
+      "sha256": "cf84c5448b2314981319131ec3f6c97dde4249b6b8a4b50c18047889818746b1"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "role": "new_local_output",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/check_actual_square_basis_content.py",
+      "role": "new_local_output",
+      "bytes": 11184,
+      "sha256": "2fd957524804ae8a91f2e536a16ab5829d3dff88e9889e4462266982c7f155c2"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/exact-checks.json",
+      "role": "new_local_output",
+      "bytes": 1754,
+      "sha256": "b1d4fff855173f5608f34954cc9cb01e2a2edf1e2c403b0adf511b62432dd7cd"
+    }
+  ],
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python check_actual_square_basis_content.py",
+    "result": "passed",
+    "counts": {
+      "actual_entries": 960,
+      "quotient_valuations": 12000,
+      "residue_tail_valuations": 12000,
+      "actual_entry_valuations": 12000,
+      "determinant_valuations": 2400,
+      "unimodular_determinant_equalities": 192,
+      "global_integrality": 192,
+      "binomial_lcm_divisibilities": 3320,
+      "exact_newton_quotient_values": 224,
+      "square_input_integer_values": 224
+    },
+    "method": "Original Fraction and explicit Q(sqrt(3)) arithmetic; no numerical real periods or third-party code."
+  },
+  "logical_qualifications": [
+    "The content certificate is sufficient, not necessary for the original zero-relation goal.",
+    "The rational content factor may have negative valuations.",
+    "Every polynomial-quotient and simple-pole cost is included before determinant content is claimed.",
+    "Only the distinguished real embedding uses the hypothetical real zero; other full-rank period terms remain.",
+    "The exact arithmetic ledger does not supply the remaining analytic h-squared rates or a negative net budget."
+  ]
+}
