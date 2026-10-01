@@ -1,0 +1,310 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "961ce488178a560e10417a008a56a218904a55ba",
+  "scope": "37 reviewed reports, reviews, and audits; mathematical statements unchanged in reading copies",
+  "files": [
+    {
+      "path": "PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_ZH.md",
+      "reviewed_source_sha256": "1b8d7f85c4c3b839ff275f2bfbe299527adc9293e5105ed241a84fd197631a21",
+      "reading_copy_sha256": "b86872fa34d39caac68f27082a1c80e868f2f29058820277664f5c9109de8679",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_REVIEW_ZH.md",
+      "reviewed_source_sha256": "d390e5be175b0340271e74c1d66b348acdc1c68c8dd8dca53edf163e6eff910a",
+      "reading_copy_sha256": "a2a5328b40c8083c640cc7cd3b36d0b8706f6d0b61cc576508ed6a1391e5fb65",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_ZH.md",
+      "reviewed_source_sha256": "5fb8176003e68797718c143d7f731795af5c34700aaf846a8f11d261bd2fc183",
+      "reading_copy_sha256": "5d60b12d7b5eb99e52b00efc5c6312cd516c1beabb1d2a6101dc4703e5116425",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "82fa1943a784f83aecc4af188dcc9668e2bfcb2202a8e081b07ae6710c99f34f",
+      "reading_copy_sha256": "b06d31a46cc585f9ef31b506ef04375621c4fb22505efb19fde9402ae676efb1",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_M8_PROJECTIVE_EXCLUSION_ZH.md",
+      "reviewed_source_sha256": "7394abeee61059a43a116137e8a759b05f4ff8a3f4fc3e645daac0f0f71d7d35",
+      "reading_copy_sha256": "3c2a8c9af72adc9b0a7867353927c671bdd0d41998e1a02963634d1fae3d47d9",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_M8_PROJECTIVE_EXCLUSION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "b30056101ffc57a98d6f8e4c49fa303fe5933e0890793371ae1af88b1ad0bfb0",
+      "reading_copy_sha256": "511cedd0e5d90f714b8df8b1cc9e868edb02fd69d2519d2b216d292deaf95524",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_ZH.md",
+      "reviewed_source_sha256": "d4f22f5d47462ad981549252939ef51b32035a122781adc9d4ebc2f33bc0428e",
+      "reading_copy_sha256": "eede888e6653550eccecd213c654e86eb190f1497996c4d992c49fba2e3af878",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_REVIEW_ZH.md",
+      "reviewed_source_sha256": "ffc3dc21e82be9bdc8598fbf765789af02f7dc0c1a8c0e71dde1d3a9d01f36f7",
+      "reading_copy_sha256": "599c3d9cf8fb2531e4709093854f1b876c7681bcd44985920df7b0da286a0d21",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_PROJECTIVE_SEPARATION_ZH.md",
+      "reviewed_source_sha256": "309810ec93b5d5d5096dd1ddd721b750f0a781e403fb68cacd2ce20c42fdd7fe",
+      "reading_copy_sha256": "7f97cd336500318e2681c751a53c2aaad1c3c00609e5e68bfe013e36282871b4",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留",
+        "非数学状态、来源呈现或已完成审读表述整理"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_PROJECTIVE_SEPARATION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "183cdf27392bc19aea53505982c03c0580293438d61e00c8b3e2d756b6eb2e00",
+      "reading_copy_sha256": "b5b0e295e7fb8fac7cb9f38a8d28002dea682b031dd99ffe7f331a428c4fb2ca",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_MULTIANGLE_TENSOR_EXT_ZH.md",
+      "reviewed_source_sha256": "3eaea33d2016133450c2aec226eb9bb203938640dc141c14d08a3f8d201aea3a",
+      "reading_copy_sha256": "acdc8992806c33b7f8b7dafe5996405d673e42d5db9c3b419535213048e967ae",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留",
+        "非数学状态、来源呈现或已完成审读表述整理"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_MULTIANGLE_TENSOR_EXT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "325b91f02a1097c25933ec90ad64ce308672e4c6e2567ef37581608d721fb068",
+      "reading_copy_sha256": "c2fd70bcbe218a2aeb3059b580605c9249c849e300edebe40f2e49bfc2478cc1",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "EULER_POLARIZED_EXCEPTION_EXCLUSION_ZH.md",
+      "reviewed_source_sha256": "dff586299c78b480681bea1091269e2ca67ff80d5d720483cf2bf4819b850ea4",
+      "reading_copy_sha256": "ea02c6edc4b6c1ef3b515d669a2fa94b0ded659e7ab56424fec8a9eb78cd261e",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留",
+        "非数学状态、来源呈现或已完成审读表述整理"
+      ]
+    },
+    {
+      "path": "EULER_POLARIZED_EXCEPTION_EXCLUSION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "249355c4981ccb908580e8ec059b608635925683d56ab34390f12a2b4b88f2e0",
+      "reading_copy_sha256": "ad694c43f93b504ba6bd4a6a79be4d189037aa19c85fe81ed9424fb206f9e5bd",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_FULL_NORM_AND_CONTENT_ZH.md",
+      "reviewed_source_sha256": "0a64166cdd92d6c9b79a70080b3bc806f1775bbb3342f9fc1ca41009ad5f8e0b",
+      "reading_copy_sha256": "807844fa87b0fce310dd21a989b86f0d119b9c09d590e1e69f4fa8befdd6e624",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_FULL_NORM_AND_CONTENT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "3d5902524c0cd7afb0e9ead1a1ecb12a7e6179a1c2ac8983a58cd0fce0d9773d",
+      "reading_copy_sha256": "4e8be7708693d8dedd7beb36081107452a43038a1682b29454fcfe8995cd4280",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_BALANCED_MINOR_CAPACITY_ZH.md",
+      "reviewed_source_sha256": "67d46cd7086fd0fccb841972f1cc65a16b568b408e1e50bdf0ded65fff204ee7",
+      "reading_copy_sha256": "e3baad1f77432499833d583632b962dd32bcb0006f11a451a2f5cd6c2b6e8794",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_BALANCED_MINOR_CAPACITY_REVIEW_ZH.md",
+      "reviewed_source_sha256": "950a771dd416f0f39011758a3e7dfa1857d9af68136a43fcc5d2fb14f0ea09fa",
+      "reading_copy_sha256": "868d521fff2747c377e124be4bd93df0cc78fc339965d76ce33506384a108868",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_NONCIRCULAR_DISTORTION_ZH.md",
+      "reviewed_source_sha256": "64f58c3bac5fb9e5c517558244a3768c253eab535ddbc88b31bed1bed281925c",
+      "reading_copy_sha256": "783ae00376513117fda6d04b5de692831773df9df6b83c886ad0128b78e74e51",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_NONCIRCULAR_DISTORTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "cf1ab278b92195ea38773b2564857f68c17a6cf1ca9ba66fd60d730da652f595",
+      "reading_copy_sha256": "fec77520178f1a91667a2b89b281e21a3a96876f600c319af0bb5367ea28c35b",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_ZH.md",
+      "reviewed_source_sha256": "055cf88e6c017023fc409d02d0df97f4ad58f82c906b95a0bd8e772677deeb0b",
+      "reading_copy_sha256": "159d3bea6d68cf3ffce266724ff94bc98e1af15d00963ae9418b2cdbc3634c96",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "f7310fc548b3d537a4bffd8fa873c87eb7971b1b37fc3b5d9d42db775b7d43a3",
+      "reading_copy_sha256": "8825daa4ccf673e3da3a11abe29c92064412d0a70ddd3109e4a38dc238f18030",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_FIBER_GRID_LOCALIZATION_ZH.md",
+      "reviewed_source_sha256": "cac01e1646c2f9c2e7d9b0310c9aa6f7b86acf76b0b022828f2c810a6552af99",
+      "reading_copy_sha256": "520a2083428946115a04c948b3a1eae5d1cee6c7802ab9fd7ced5bc33423b3c6",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_FIBER_GRID_LOCALIZATION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "92306bbfec03eacac98f2a57cc687a8cc379eb563cbe3906b1ae15059da7a979",
+      "reading_copy_sha256": "f7dd11e399feea9ff74817dec9117d99f7e2d51b973bcd7ee626451ef6ce531c",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CT_ROW_CLEARING_AUDIT_ZH.md",
+      "reviewed_source_sha256": "cb7479bf714fc77f4a3d3d9cb614213b702ec8b9a3e75a39a9e2664cd1286551",
+      "reading_copy_sha256": "3090c98764fcdc6bc189e363efef02bb9cea3ac3c330b097cac2536ed76f87c5",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_OUTER_CARRY_STACK_WINDOW_ZH.md",
+      "reviewed_source_sha256": "e8d8476854474b0339044d6567e28af8d411bf0d7dab6b92a1eb314b080db595",
+      "reading_copy_sha256": "87a8dc18f55344144353ae9c13f5e2096c0823dfc97e32372dc2b8441af542be",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_OUTER_CARRY_STACK_WINDOW_REVIEW_ZH.md",
+      "reviewed_source_sha256": "365d0c52a76cbba75622141290455fb5ce50a38b4e6e00e457a68fff9319b25c",
+      "reading_copy_sha256": "ba88513999bb9085119aa3d426ebe90d89d757480e54157a221f8fe74b92b49e",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留",
+        "非数学状态、来源呈现或已完成审读表述整理"
+      ]
+    },
+    {
+      "path": "BROWN_CARRY_ZERO_BLOCK_SMITH_ZH.md",
+      "reviewed_source_sha256": "4b961363c63be2bf15fcc635f96e07a84f2add6bfff3f418ecdd9d7739fc2e69",
+      "reading_copy_sha256": "fd61408e595bc88fd38477d5bc685d6cdcc2e90cc4fe3213505f4b632f5d6f1b",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CARRY_ZERO_BLOCK_SMITH_REVIEW_ZH.md",
+      "reviewed_source_sha256": "cd0baec2b61dca8637b1feb0be86f0c4bf3af9b54a84ac83ef203bd65c693301",
+      "reading_copy_sha256": "29d6dbd2af04ba24dc9b9b4013ed8440db769da0a997e205f00f7aad1d1031cf",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留",
+        "非数学状态、来源呈现或已完成审读表述整理"
+      ]
+    },
+    {
+      "path": "BROWN_CARRY_ZERO_BLOCK_COMPLETION_ZH.md",
+      "reviewed_source_sha256": "5f7c8dfcc629301ccb69b9368abfd195ba8cd210206b7acf34c41387199137a4",
+      "reading_copy_sha256": "5831a0178a3c2adfaa7960ddcb1a49b138d1d1ee500edd59dbea06840960111d",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_CARRY_ZERO_BLOCK_COMPLETION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "81bb637860470a648e958c83783052cc5ee356f049f98f810325d9efc56fb63f",
+      "reading_copy_sha256": "58b117be9e8f53eb1bdded825257bda0086da891a644efd0df484f068e2cc059",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_ACTUAL_TOP_RANK_HANKEL_ZH.md",
+      "reviewed_source_sha256": "aaaf9e03f3fcd495f1480ac1725c39e9845bf6a5772f50f9193049afff593727",
+      "reading_copy_sha256": "cc1e9a56f926570e7c4fc8a839150dba1c30b4bc854541f2f23a5d3007a19420",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_ACTUAL_TOP_RANK_HANKEL_REVIEW_ZH.md",
+      "reviewed_source_sha256": "008ce6405e39b447644a0f381ac5d8a49a4feb3d19a277c8decb3681cff3aec6",
+      "reading_copy_sha256": "931a95528be4edf8f356b1cce5b78674beb05f4f5a96ed855a3d42192b2d2c45",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留",
+        "非数学状态、来源呈现或已完成审读表述整理"
+      ]
+    },
+    {
+      "path": "BROWN_JOINT_LOCALIZATION_COST_ZH.md",
+      "reviewed_source_sha256": "8c0cc00be79984aa853cf80bd81dede3937dc149566de2c3b839b39cc8c441b5",
+      "reading_copy_sha256": "8f4332777fd2186371e33d117ccb494ab290918edfa121b22e5534cc348de2f9",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "BROWN_JOINT_LOCALIZATION_COST_REVIEW_ZH.md",
+      "reviewed_source_sha256": "11e527589a1e2bbf70071d1c814e9a79e77058c0907f631340700ea75176b142",
+      "reading_copy_sha256": "8fd4aee48ee88ab02643ce7aaa3de51ba93e40a5de930e0faae9cb09d6899050",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_BISECTOR_HERMITE_ZH.md",
+      "reviewed_source_sha256": "f52266912bd9a77f0d1b6ab8f51282f81e31d1118efbf0e825070e6d7f52483a",
+      "reading_copy_sha256": "cae0063925047fdb624c0b6238aaa46a6bc4b23d4e1e5901315a132aab276fc7",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留",
+        "截断log的方括号作Markdown转义，数学记号显示不变"
+      ]
+    },
+    {
+      "path": "PRIMITIVE_BISECTOR_HERMITE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "65b29d83eb0253b7fcc6aad1e7bbc89fbf7ecfd055a4fee7e58efcbf5d10b04a",
+      "reading_copy_sha256": "753508e18b044e233b0719f102fbd30f6d14ee7139779bce4a412b74e7559cb5",
+      "editorial_changes": [
+        "阅读版文件名与相对引用统一；审读中原源稿指纹保留"
+      ]
+    }
+  ]
+}

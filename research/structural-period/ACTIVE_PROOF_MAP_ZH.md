@@ -14,15 +14,17 @@
 
 **可用：** [Dixon–Anderson原moment闭式](PRIMITIVE_DIXON_ANDERSON_ZH.md)、[具体坏群的最小化及原域分离判据](PRIMITIVE_ORE_SEPARABILITY_ZH.md)、[明确的通用target模块](PRIMITIVE_UNIVERSAL_TARGET_MODULE_ZH.md)。[已审偶块／奇det gauge](PRIMITIVE_RELATIVE_EVEN_ZH.md)保持完整指数群与分离答案；relative triangle有显式弦forcing；[两个复pole商的目标排除](PRIMITIVE_Q_POLE_TARGET_EXCLUSION_ZH.md)已把该部分压回ordinary chord，所选cycle零值不等于整个模块消失。偶det的固定平方根未必属于原K，整数端点的接触项须保留。
 
-**可用与未证：** [普通弦/圈constituent排除](PRIMITIVE_ORDINARY_MODULE_ZH.md)、[全部2幂导子的单lobe C(n)忠实性](PRIMITIVE_CHORD_MONODROMY_ZH.md)及[ordinary Ind/Mellin不可约](PRIMITIVE_INDUCED_IRREDUCIBILITY_ZH.md)已证；[完整形式trace Ext非分裂](PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md)不能自动传给指定cycle quotient。[圈的char0 convolution/PV群](PRIMITIVE_CIRCLE_CHAR0_MELLIN_BRIDGE_ZH.md)已在中央单峰条件下确定；仍缺tensor求值、实际坏quotient定位及误差非零。[最高pole检验](PRIMITIVE_POLAR_WITNESS_ZH.md)仅关闭−1处额外一阶的witness。target系数存活和误差非零是两项不同条件；residue为0不排除同构target子商，pointwise矩阵谱不决定完整微分模块。
+**已闭合的结构接口（仅 M=2^k≥8）：** [ordinary good-p Katz群](PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_ZH.md)与既有char0/Mellin桥确定同一ordinary对象；[单角tensor／实际Ext](PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_ZH.md)、[M=8补充](PRIMITIVE_M8_PROJECTIVE_EXCLUSION_ZH.md)及[单角完整rate群](PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_ZH.md)先闭单角求值。[全多角projective分离](PRIMITIVE_PROJECTIVE_SEPARATION_ZH.md)排rank-one twist与dual-twist；[联合tensor／实际Ext及真实率](PRIMITIVE_MULTIANGLE_TENSOR_EXT_ZH.md)再给任意固定非零方向的同时忠实、完整rate群非消失与真实最大指数。它们是全n辅助序列的结论，不是原n=0 period的线性无关性。
 
-**已排除的证书：** [M≥4096仍沿用3d[K:Q]上界的全部固定阶滤波证书](PRIMITIVE_FILTER_BUDGET_BOUND_ZH.md)不能得负值。它不是实际Norm下界，不排除更小真实理想、新权重或增长阶算子。
+**已排除的固定滤波：** 对上述同一primitive W^nS_n、最终degree R的全部2幂导子，任何固定阶C(n) rational finite-shift算子若保留period通道 L(1)≠0，就不能改善真实指数率；有bad候选时不能靠这种精确过滤得到小误差。旧[M≥4096的3d[K:Q]预算障碍](PRIMITIVE_FILTER_BUDGET_BOUND_ZH.md)仍只是一种显示证书，不能解释成实际Norm下界。新结构限制也不排除增长阶、新权重、全M新族或其它方法。
+
+**下一未证接口：** 下文第5节的新degree-2 bisector族已另证全M原域显示格与关系下最终非零；真实content和全地方负净量仍须重新计算，不能沿用旧族已关闭的固定滤波。原primitive的完整有限处理想与全嵌入负净指数仍未得到。[最高pole检验](PRIMITIVE_POLAR_WITNESS_ZH.md)的历史边界继续有效：它本身只排−1处额外最高阶witness。target系数存活与误差最终非零始终是不同条件。
 
 ## 3. Holonomic／Eisenstein下降：原单一η关系
 
 **可用：** [有理cocycle下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)、[一般cusp条件](EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_ZH.md)、[有限dyadic集合中性满射](EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_ZH.md)。[已审完整共轭乘积](TENSOR_NORM_DESCENT_ZH.md)在原点Q下降；若其输出可填，任意d必杀最高Symᵈ通道。二因子另能推出代数输出；高d不能照搬。在有限 Gal-invariant 微分多项式及有理算子的已审框架内，[强形式单关系条件](TENSOR_FORMAL_SINGLE_RELATION_ZH.md)可推出全次数代数输出；该条件强于仅在实际η处正则。
 
-[互补Hadamard](EULER_HADAMARD_CONVOLUTION_ZH.md)已给完整单一η可填判据及新rank4 companion；首层分母率未降，仅两个parabolic模板获准；[canonical target幂返回](EULER_FULL_MONODROMY_ZH.md)已证仅M整除圈数时origin可填，未判任意mixed words。
+[互补Hadamard](EULER_HADAMARD_CONVOLUTION_ZH.md)已给完整单一η可填判据及新rank4 companion；首层分母率未降，仅两个parabolic模板获准；[canonical target幂返回](EULER_FULL_MONODROMY_ZH.md)已证仅M整除圈数时origin可填。[inverse-residue三段返回](EULER_POLARIZED_EXCEPTION_EXCLUSION_ZH.md)进一步在m+n≡0 modM下证明B^m A^(Mr) B^n可填恰当且仅当r=0或M|n；任意更长mixed words与其算术下降尚未完成。
 
 **下一接口：** 用[实际period核](TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md)核完整关系空间及真实输出；[具体对称幂算子](TENSOR_SYMMETRIC_POWER_TEST_ZH.md)已证输出非零但仍含目标log，不假定η代数独立，不共轭未知η关系；同时交付真正独立行、逐行分母profile、全部地方曲面与能量。
 
@@ -30,9 +32,17 @@
 
 ## 4. 其它对象与保留的证书边界
 
-- Brown采用full-grid H_L高极点两参数扩大族：[同一q的signed矩阵](BROWN_SIGNED_TARGET_MATRIX_ZH.md)及[原数域范数充分条件](BROWN_NUMBER_FIELD_CRITERION_ZH.md)已证，尚未达到全norm阈值；该族实际分母ideal须独立核算
+- Brown采用full-grid H_L高极点两参数扩大族：[同一q矩阵](BROWN_SIGNED_TARGET_MATRIX_ZH.md)、[原数域准则](BROWN_NUMBER_FIELD_CRITERION_ZH.md)及[全嵌入CT／fractional Γ](BROWN_CT_FULL_NORM_AND_CONTENT_ZH.md)保持原关系协议。[圆容量精确优化](BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_ZH.md)、[fiber-grid](BROWN_CT_FIBER_GRID_LOCALIZATION_ZH.md)和[联合域大定位强度](BROWN_JOINT_LOCALIZATION_COST_ZH.md)给真实容量成本；后者只限制大κ、整数column的显示证书。[原leading matrix实际秩](BROWN_ACTUAL_TOP_RANK_HANKEL_ZH.md)在明确h₀及移动窗口条件下有二维秩主项和第二层D³质量；它不是logΔ下界。正Smith内容、其它层与窗口、实际det消去及全norm负阈值仍开放，不能移植primitive预算
 - 旧正幂 H_L^(2n) 的[完整大素数profile](GEOMETRIC_LARGE_PRIME_PROFILE_ZH.md)、[第一层增量](GEOMETRIC_FIRST_LAYER_INCREMENT_ZH.md)属于另一具体族，不能转给Brown高极点矩阵或配primitive实率；只在已证特殊化等式处才能运输
 - Catalan／Sun [真实termwise gcd](RESIDUAL_TRUE_TERMWISE_GCD_ZH.md)和[完整2部](RESIDUAL_MATRIX_DYADIC_SMITH_ZH.md)已控制相应证书；[odd Gram](RESIDUAL_ODD_PRIME_BLOCK_MODEL_ZH.md)的一般Q(1)、高层Smith及同步增长预算仍开放。普通[M-step杀period纠正](RESIDUAL_MINOR_SELBERG_ZH.md)始终有效
 - 量子积分已有真实非零过滤、算术评价与Kummer机制，有限theta连接也已建立；增长扩域次数／原变量整数格下降未闭合。入口见[结构路线历史](../routes/structural-period-bridge.md)。不再把有限代数过滤或函数递推当作指定period的算术下降
+
+## 5. 新 degree-2 bisector：全M同一period的小量
+
+[角平分线Hermite族](PRIMITIVE_BISECTOR_HERMITE_ZH.md)及其[独立审读](PRIMITIVE_BISECTOR_HERMITE_REVIEW_ZH.md)覆盖全部M≥3。新的角适配f_U=X²−U、固定m=3n+1与旧degree-R family不同；完整μ_(2M)截断log使原period系数精确为1，旋转后的半角根从代数公式中消去。原K代数余项有共同格D_n=2T L_m L_(2m−1)，T=2M，所有有限处及全部共轭同时受控。
+
+真实率λ_θ=max{cos⁴(θ/2),4sin⁶(θ/2)/27}∈[1/16,1)，不同本原上半角两两不同；故任意固定非零有理方向在指定关系下有最终非零小量，其它嵌入保持bounded。这里没有共轭未知关系，也没有由此证明period独立。
+
+**剩余算术接口：** 当前非最小显示格logD_n=9n+o(n)，范数成本9h尚未胜过最多log16的主嵌入衰减。已审Beta比率β_n/τ_n=4/binom(6n+2,3n+1)给新rank1 ordinary×circle-dual的明确入口；真实content／累加分母仍未算。任何Hankel续推都须重新核同一辅助数的全成本，不能把rank-one atom不改变N²领先项解释为关系假设带来的收益。
 
 每次新结果进入范数论证前，先核：对象相同；域与所有地方明确；目标系数及误差均满足所需非零；使用实际理想还是显示上界已注明。报告数目不衡量缺口大小。

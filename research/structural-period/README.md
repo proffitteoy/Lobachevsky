@@ -128,3 +128,48 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 - [CHAR0_MELLIN_BRIDGE §§4–6 独立审读](PRIMITIVE_CIRCLE_MELLIN_BRIDGE_REVIEW_ZH.md)
 
 [简明证明接口图](ACTIVE_PROOF_MAP_ZH.md)区分抽象群、实际period求值与完整算术阈值。
+
+## 全2幂固定滤波与Brown容量、实际最高层（2026-10-01）
+
+- [ordinary平方弦的良好有限域纤维：初等spread与Katz GL(R)](PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_ZH.md)
+- [ordinary good-p 与 Katz GL(R)：独立审稿](PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_REVIEW_ZH.md)
+- [单角实际周期列的 tensor 忠实性与非分裂 trace extension](PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_ZH.md)
+- [单角 tensor 与实际 trace extension 独立审读](PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_REVIEW_ZH.md)
+- [M=8 的 projective 排除：两维无穷谱与全联合群 normalizer](PRIMITIVE_M8_PROJECTIVE_EXCLUSION_ZH.md)
+- [M=8 projective 谱排除独立审读](PRIMITIVE_M8_PROJECTIVE_EXCLUSION_REVIEW_ZH.md)
+- [单角完整 signed rate 群：Cramer 解列与同一 trace extension](PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_ZH.md)
+- [单角完整 rate 群独立审读](PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_REVIEW_ZH.md)
+- [全部2幂导子的多角 projective 分离：determinant、有限覆盖与低阶根矩](PRIMITIVE_PROJECTIVE_SEPARATION_ZH.md)
+- [多角 projective 分离独立审读](PRIMITIVE_PROJECTIVE_SEPARATION_REVIEW_ZH.md)
+- [全多角与完整 rate 群：条件性 joint tensor / trace Ext 接口](PRIMITIVE_MULTIANGLE_TENSOR_EXT_ZH.md)
+- [全多角 tensor / trace Ext 与真实 rate 独立审读](PRIMITIVE_MULTIANGLE_TENSOR_EXT_REVIEW_ZH.md)
+- [inverse-residue mixed返回的全部例外排除：使用原有限forcing，不给卷积假加正定性](EULER_POLARIZED_EXCEPTION_EXCLUSION_ZH.md)
+- [inverse-residue 三段返回排除独立审读](EULER_POLARIZED_EXCEPTION_EXCLUSION_REVIEW_ZH.md)
+- [CT 联合域、最大 coefficient lattice 与真正全 norm 阈值](BROWN_CT_FULL_NORM_AND_CONTENT_ZH.md)
+- [CT 联合域、最大 coefficient lattice 与全范数阈值：独立审读](BROWN_CT_FULL_NORM_AND_CONTENT_REVIEW_ZH.md)
+- [CT 联合像的平衡 Laurent minor：任意圆半径的严格容量下界](BROWN_CT_BALANCED_MINOR_CAPACITY_ZH.md)
+- [CT 平衡 Laurent minor 容量下界独立审读](BROWN_CT_BALANCED_MINOR_CAPACITY_REVIEW_ZH.md)
+- [非圆 CT 轮廓：cross-minor 与精确平衡 Laurent 畸变代价](BROWN_CT_NONCIRCULAR_DISTORTION_ZH.md)
+- [固定非圆 CT 轮廓畸变下界独立审读](BROWN_CT_NONCIRCULAR_DISTORTION_REVIEW_ZH.md)
+- [圆轮廓的真实 CT 容量：统一 Gram 夹逼、全 κ minor 与精确凸优化](BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_ZH.md)
+- [圆轮廓 Gram 优化与全参数容量夹逼独立审读](BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_REVIEW_ZH.md)
+- [CT fiber-grid 的精确 determinant 与定位强度的真实线性容量成本](BROWN_CT_FIBER_GRID_LOCALIZATION_ZH.md)
+- [CT fiber grid 定位容量成本独立审读](BROWN_CT_FIBER_GRID_LOCALIZATION_REVIEW_ZH.md)
+- [CT 续稿 §§5–7：row-clearing 与粗证书的独立审查](BROWN_CT_ROW_CLEARING_AUDIT_ZH.md)
+- [Full-grid Gram 的外侧 carry 零窗与逐行 D³ 节省](BROWN_OUTER_CARRY_STACK_WINDOW_ZH.md)
+- [外侧 carry 零窗与逐行 D³ 节省：独立审读](BROWN_OUTER_CARRY_STACK_WINDOW_REVIEW_ZH.md)
+- [Full-grid Gram 的真实零块与最高 Smith 层节省](BROWN_CARRY_ZERO_BLOCK_SMITH_ZH.md)
+- [Full-grid 真零块与最高 Smith 层节省：独立审读](BROWN_CARRY_ZERO_BLOCK_SMITH_REVIEW_ZH.md)
+- [零块方法在整个 t<p 窗口的完整积分](BROWN_CARRY_ZERO_BLOCK_COMPLETION_ZH.md)
+- [整个 t<p 零块节省的完整积分：独立审读](BROWN_CARRY_ZERO_BLOCK_COMPLETION_REVIEW_ZH.md)
+- [原 full-grid 最高层的实际 Hankel 单位块与二维秩](BROWN_ACTUAL_TOP_RANK_HANKEL_ZH.md)
+- [原 full-grid 实际 Hankel 单位块与二维最高秩：独立审读](BROWN_ACTUAL_TOP_RANK_HANKEL_REVIEW_ZH.md)
+- [全几何联合域的大定位强度主项与整数 column 证书的必要改进](BROWN_JOINT_LOCALIZATION_COST_ZH.md)
+- [全几何联合域定位成本独立审读](BROWN_JOINT_LOCALIZATION_COST_REVIEW_ZH.md)
+
+[当前证明接口图](ACTIVE_PROOF_MAP_ZH.md)与[本轮源稿／阅读版指纹](R26_SOURCE_PROVENANCE.json)区分已审结果、同对象条件与剩余全范数缺口。
+
+- [角平分线上的固定degree-2全M Hermite族](PRIMITIVE_BISECTOR_HERMITE_ZH.md)
+- [新bisector族独立审读](PRIMITIVE_BISECTOR_HERMITE_REVIEW_ZH.md)
+
+新族已给全M原period小量与完整显示格，9h范数预算未胜；真实content及累加分母仍开放。

@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-10-01）
 
+**一般主猜想及完整范数负净量仍未证明。** [证明接口图](structural-period/ACTIVE_PROOF_MAP_ZH.md)区分同一对象与证书范围。对原degree-R primitive family的全部2幂导子M≥8，[多角projective分离](structural-period/PRIMITIVE_PROJECTIVE_SEPARATION_ZH.md)及[实际joint tensor／Ext与rate定理](structural-period/PRIMITIVE_MULTIANGLE_TENSOR_EXT_ZH.md)已闭合：固定阶保period的原域rational finite-shift滤波不能改善真实指数率。这不排除新权重、增长阶、全M新族或其它方法，也不证明原period初值独立。[Euler inverse-residue三段返回](structural-period/EULER_POLARIZED_EXCEPTION_EXCLUSION_ZH.md)排尽该限定词族的非退化例外，仍未分类任意长词。[Brown全嵌入CT与fractional Γ](structural-period/BROWN_CT_FULL_NORM_AND_CONTENT_ZH.md)、[真实容量](structural-period/BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_ZH.md)、[大κ联合成本](structural-period/BROWN_JOINT_LOCALIZATION_COST_ZH.md)和[有条件的实际最高层秩](structural-period/BROWN_ACTUAL_TOP_RANK_HANKEL_ZH.md)均已审定；正Smith内容和全norm负阈值仍未闭合。仅指定嵌入反设一个关系，不共轭该未知关系；MAIN/BLOCKER及历史纠正保留。 [新degree-2 bisector全M族](structural-period/PRIMITIVE_BISECTOR_HERMITE_ZH.md)另给原period系数1、原K显示格、最终非零小量与bounded conjugates；它不是旧族固定滤波。当前9h显示预算仍未胜，真实content／累加分母与最终负范数净量开放。
+
+## 历史接口摘要：群比较与Brown同方向矩阵阶段（2026-10-01）
+
 **一般主猜想及完整范数净量仍未证明。** [证明接口图](structural-period/ACTIVE_PROOF_MAP_ZH.md)按对象记账。中央单峰条件下，[圈偶对象的有限域Katz群](structural-period/PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_ZH.md)及经双重独审的[char0 convolution/Mellin-PV桥](structural-period/PRIMITIVE_CIRCLE_CHAR0_MELLIN_BRIDGE_ZH.md)确定抽象GL(r+1)群；全部2幂导子的[ordinary Ind与Mellin不可约](structural-period/PRIMITIVE_INDUCED_IRREDUCIBILITY_ZH.md)另已证明。两者尚不等于指定tensor period忠实或实际bad quotient判定。[polar检验](structural-period/PRIMITIVE_POLAR_WITNESS_ZH.md)仅关闭−1处最高额外pole阶witness。[完整双Euler](structural-period/EULER_FULL_MONODROMY_ZH.md)证明canonical target幂返回origin的可填条件M整除圈数，未推广任意mixed words。[Brown同一q矩阵](structural-period/BROWN_SIGNED_TARGET_MATRIX_ZH.md)属于full-grid H_L扩大族，[数域充分条件](structural-period/BROWN_NUMBER_FIELD_CRITERION_ZH.md)保留其它嵌入period与真实格，尚未达到阈值。原相对链同伦、Delta杀period及其它历史纠正继续保留。
 
 ## 历史接口摘要：单lobe与原增量阶段（2026-10-01）

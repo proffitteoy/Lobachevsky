@@ -313,3 +313,15 @@ Dixon–Anderson与Beukers–Heckman继续按前列一手定位使用；新增�
 - Francis Brown，[2604.20741v1](https://arxiv.org/abs/2604.20741v1)及[正式版Oxford ORA](https://ora.ox.ac.uk/objects/uuid:15b46bec-e678-4996-92a0-31740741c2d3)，正式发表2026-08-19，[DOI](https://doi.org/10.1080/10586458.2026.2695605)。核§§3、7、8，Lemma7.8在v1印刷23页、正式版印刷24页。对该lemma显示的一般矩阵简写给局部反例与精确补充条件，不判整个方法无效；本项目另证原数域真实格/全嵌入充分条件，未证明阈值
 
 ordinary Ind的完整wreath证明和polar最高列取消均有自足逐式审稿。只保留原文链接，不复制PDF；新ordinary有限域稿及任意mixed word候选未纳入本组。
+
+## 实际tensor、CT容量与Hankel单位块（2026-10-01）
+
+- 既列Katz Chapter17 Theorem17.1、Loeser–Sabbah与Gabber–Loeser、Sun的fixed-diagram比较继续用于同一ordinary对象；[ordinary有限域审稿](../research/structural-period/PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_REVIEW_ZH.md)逐项核条件，[单角](../research/structural-period/PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_REVIEW_ZH.md)及[多角审稿](../research/structural-period/PRIMITIVE_MULTIANGLE_TENSOR_EXT_REVIEW_ZH.md)分别核joint群与实际求值。有限域群、char0比较及实际period列是不同步骤
+- 既列Brown正式版§§3.3–3.5用于[CT全norm审稿](../research/structural-period/BROWN_CT_FULL_NORM_AND_CONTENT_REVIEW_ZH.md)；最大fractional Γ、同一CT联合域与未消Ξ_σ均显式保留，不据文献替代本项目未证的负阈值
+- Christian Krattenthaler，[Advanced Determinant Calculus](https://arxiv.org/abs/math/9902004v3)，首次提交1999-02-01，v3修订1999-05-31；正式刊于Séminaire Lotharingien de Combinatoire 42 (1999)，B42q。核§2.7；原归一及p-adic单位条件在[最高层审稿](../research/structural-period/BROWN_ACTUAL_TOP_RANK_HANKEL_REVIEW_ZH.md)逐式另证
+- Peter J. Forrester、S. Ole Warnaar，[The importance of the Selberg integral](https://arxiv.org/abs/0710.3981v1)，v1为2007-10-22，正式刊于Bull. Amer. Math. Soc.45 (2008)，489–534。核§1.1式(1.1)–(1.2)，未把实Selberg正性直接当有限域非零
+- Wiesław Pleśniak，[Nearly optimal meshes in subanalytic sets](https://link.springer.com/article/10.1007/s11075-012-9578-6)，Numerical Algorithms60 (2012)，545–553，在线发表2012-04-26。核印刷547页Corollary3及其后Pawłucki–Pleśniak的UPC说明；[联合域审稿](../research/structural-period/BROWN_JOINT_LOCALIZATION_COST_REVIEW_ZH.md)只使用fat compact subanalytic集合的局部内尖条件，不外推任意集合的Bernstein–Markov性质
+
+保留公开原文链接，不复制源PDF或未审稿。文献核读范围与本项目全参数论证、有限代数恒等式核验分开记录。
+
+同轮[degree-2 bisector族](../research/structural-period/PRIMITIVE_BISECTOR_HERMITE_ZH.md)是自足新推导，独立审读分别核完整根单位网格、原域格、同period公式、全M真实率与Beta闭式；不新增未核文献依赖。Hankel后续未被该审稿覆盖。

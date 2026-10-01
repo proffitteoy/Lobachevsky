@@ -283,3 +283,19 @@ Eisenstein的[一般zero-cusp条件](../structural-period/EISENSTEIN_GENERAL_ZER
 [完整双Euler矩阵与实际向量](../structural-period/EULER_FULL_MONODROMY_ZH.md)适用于可约输入并保留真正period kernel。[齐次商校准](../structural-period/EULER_HOMOGENEOUS_CALIBRATION_ZH.md)仅用于Legendre块，不拿它给整个原输入减秩。canonical primitive方向在原eta=0下，沿target绕m圈返回origin可填恰当且仅当M整除m；此全参数结论不等于任意mixed word分类，也没有完成新全局模板。
 
 [Brown原数域准则](../structural-period/BROWN_NUMBER_FIELD_CRITERION_ZH.md)与[同一q的signed Gram矩阵](../structural-period/BROWN_SIGNED_TARGET_MATRIX_ZH.md)给合法共同格及单关系范数充分条件，几何/算术双审分别核准。本族是full-grid H_L高极点扩大族，不能套primitive W^nS_n的率或理想；其它嵌入的Xi_sigma仍须计入det(G_sigma-Xi_sigma B_sigma)。当前尚无transfinite-diameter/全norm阈值，主猜想及原MAIN/BLOCKER仍开放。
+
+## 27. 全2幂原族的固定滤波边界与Brown真实容量、最高层秩
+
+[ordinary good-p Katz群](../structural-period/PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_ZH.md)逐项证明有限坏处之外的cover、pure规范、无translate及两端特征条件。经既有同对象char0/Mellin桥，[单角tensor与实际Ext](../structural-period/PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_ZH.md)、[M=8 projective补充](../structural-period/PRIMITIVE_M8_PROJECTIVE_EXCLUSION_ZH.md)、[单角完整rate群](../structural-period/PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_ZH.md)先闭合单角。不同角再以[projective分离](../structural-period/PRIMITIVE_PROJECTIVE_SEPARATION_ZH.md)排rank-one twist/dual-twist；[全多角实际Ext](../structural-period/PRIMITIVE_MULTIANGLE_TENSOR_EXT_ZH.md)证明joint群、同时求值、完整rate群非消失及真实最大指数。
+
+因此，对同一原W^nS_n最终degree R、全部M=2^k≥8与任意固定非零方向，固定阶C(n) rational finite-shift只要L(1)≠0就不能改善真实指数率。此结论包括原K(n)的保period过滤；有bad候选时这种过滤不能产生小误差。它不是一般主猜想的否定，不覆盖增长阶、改变degree或权重后的新族，更不允许从全n序列忠实推出n=0 period独立。有限处真实理想与其它嵌入period主项仍须独立结算。
+
+[完整Euler inverse-residue三段返回](../structural-period/EULER_POLARIZED_EXCEPTION_EXCLUSION_ZH.md)在原单一η_c=0下证明：m+n≡0 modM时，B^m A^(Mr) B^nY在origin经有限覆盖可填，恰当且仅当r=0或M|n。正定性只用在原有限forcing空间，不虚加到卷积对象；任意更长交错word与原域算术下降尚未完成。
+
+Brown仍是同一full-grid R,V高极点族、原q及原K。[CT联合域和最大fractional Γ](../structural-period/BROWN_CT_FULL_NORM_AND_CONTENT_ZH.md)保留其它嵌入的Ξ_σ；不把指定关系作Galois共轭。[平衡minor](../structural-period/BROWN_CT_BALANCED_MINOR_CAPACITY_ZH.md)、[固定非圆畸变](../structural-period/BROWN_CT_NONCIRCULAR_DISTORTION_ZH.md)、[圆真实容量精确优化](../structural-period/BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_ZH.md)、[fiber-grid大κ律](../structural-period/BROWN_CT_FIBER_GRID_LOCALIZATION_ZH.md)和[全几何联合域成本](../structural-period/BROWN_JOINT_LOCALIZATION_COST_ZH.md)给出不同范围的严格容量信息。大κ结果只排除使用该Vandermonde和整数column指数I_D≥1的显示证书，不排fractional content或实际det消去，也不判所有有限κ失败。
+
+有限处的[完整carry零窗](../structural-period/BROWN_OUTER_CARRY_STACK_WINDOW_ZH.md)、[零块Smith上界](../structural-period/BROWN_CARRY_ZERO_BLOCK_SMITH_ZH.md)及[补充](../structural-period/BROWN_CARRY_ZERO_BLOCK_COMPLETION_ZH.md)改善安全上界；[实际Hankel单位块](../structural-period/BROWN_ACTUAL_TOP_RANK_HANKEL_ZH.md)另证明真实leading rank。准确分界为h₀≤(L−2)/2时明确移动窗口内r₂=y²D²/(4(L−2))+O_M(D)，其第二层总质量为2[K:Q]D³/(3(L−2)h₀)+o(D³)；h₀>(L−2)/2时整个安全t<p范围最高层为零。y接近0时不能宣称一致Θ(D²)。正Smith内容可能抵消负层，故该D³质量不是logΔ下界，更不是全norm不可能性。原MAIN/BLOCKER和完整负阈值保持开放。
+
+[新的角平分线degree-2 Hermite族](../structural-period/PRIMITIVE_BISECTOR_HERMITE_ZH.md)及[独立审读](../structural-period/PRIMITIVE_BISECTOR_HERMITE_REVIEW_ZH.md)已从旧degree-R固定滤波之外建立全M≥3的同period小量。固定m=3n+1、完整μ_(2M)截断log和monic余式保留原period coefficient1，半角根从原K代数余项中消去；共同整数D_n=2T L_m L_(2m−1)清全部有限处。真实率λ=max{cos⁴(θ/2),4sin⁶(θ/2)/27}在[1/16,1)，全M不同本原上半角两两不同，因此固定非零方向在指定关系下最终非零，其它嵌入bounded。仍只反设指定关系，不共轭它。
+
+新族的显示格成本为9h，主嵌入衰减最多log16，尚无负范数预算；该非最小格也不是实际理想下界。whole-domain反射和精确Beta比率β_n/τ_n=4/binom(6n+2,3n+1)提供rank1 ordinary×circle-dual的真实content入口。Hankel续推不在本轮已审结果中；rank-one atom不改变N²领先项不能被当作关系假设收益。所有新接口仍须在同一辅助数、原域与全部地方合账。

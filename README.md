@@ -55,3 +55,7 @@
 2026-10-01：[ordinary单lobe、原增量链同伦与互补Hadamard](research/routes/structural-period-bridge.md#25-单lobe忠实性原增量链同伦与互补hadamard)已审定。ordinary忠实性尚不包含circle-dual tensor或实际坏quotient；相对同伦只消去虚增层，Delta杀period后的累加与原完整norm净量仍未闭合。
 
 2026-10-01：[圈的群比较桥、ordinary不可约及Brown同方向矩阵](research/routes/structural-period-bridge.md#26-圈的群比较桥ordinary不可约与同一方向矩阵)已审定。抽象GL群不等于指定tensor period忠实；Brown合法范数准则尚未达到阈值，主猜想仍未证明。
+
+2026-10-01：[全2幂原primitive固定滤波边界与Brown真实容量、最高层秩](research/routes/structural-period-bridge.md#27-全2幂原族的固定滤波边界与brown真实容量最高层秩)已审定。原degree-R族的固定阶保period滤波不能改善真实指数；新权重、增长阶及其它方法未被排除。Brown真实content与全norm负阈值、一般主猜想仍未证明。
+
+同轮补充：[新的degree-2角平分线Hermite族](research/structural-period/PRIMITIVE_BISECTOR_HERMITE_ZH.md)已审定，覆盖全M的原period小量、原K显示格、最终非零及bounded conjugates。它改变了辅助族；当前9h显示预算仍未得到负范数净量。
