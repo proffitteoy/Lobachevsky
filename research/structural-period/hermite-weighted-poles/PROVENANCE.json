@@ -1,0 +1,104 @@
+{
+  "date": "2026-10-01",
+  "status": "New local derivation; independent review pending",
+  "scope": "Original mathematics and original Python standard-library exact QA; no frozen input modifications; no remote writes or third-party code execution",
+  "files": [
+    {
+      "kind": "input",
+      "path": "lobachevsky-hankel-transfer/FAUZAN_HANKEL_TRANSFER_TEST_ZH.md",
+      "bytes": 15424,
+      "sha256": "233655bb7e35cfa5f991d69db946c610c4cd669791170bdc744eafdf5d80d5ed"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hankel-transfer/FAUZAN_HANKEL_TRANSFER_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 7577,
+      "sha256": "2d931f8d9048c41623ad2c829696fe4b8e98f4e08fa15a49e627cf8d0cd07b3d"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_AND_RETURN_LEMMA_ZH.md",
+      "bytes": 20381,
+      "sha256": "e3b69f46dd333a53b483f8ef24e7aaa319b8f9e9dd065e20ed0d5231ab644d56"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 10927,
+      "sha256": "d0ba81716c113ef4a40abc7a5655d5b6f777c8357c9e073d2d8eb666bc281b48"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-vector-determinant/MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md",
+      "bytes": 18203,
+      "sha256": "2d591cfdbbd3986e53c2493eee8c30a032793d589c8b3e8fea0c0cf2d6ac95e5"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-vector-determinant-audit/INDEPENDENT_AUDIT_AND_ENDPOINT_ATOM_OBSTRUCTION_ZH.md",
+      "bytes": 15836,
+      "sha256": "00cda9fc51691411a06c7ad1758e09b13aa30a032aaf7ba623181146f124ff22"
+    },
+    {
+      "kind": "input",
+      "path": "Lobachevsky/research/structural-period/BROWN_ACTUAL_TOP_RANK_HANKEL_ZH.md",
+      "bytes": 10158,
+      "sha256": "cc1e9a56f926570e7c4fc8a839150dba1c30b4bc854541f2f23a5d3007a19420"
+    },
+    {
+      "kind": "input",
+      "path": "Lobachevsky/research/structural-period/BROWN_CT_FULL_NORM_AND_CONTENT_ZH.md",
+      "bytes": 9136,
+      "sha256": "807844fa87b0fce310dd21a989b86f0d119b9c09d590e1e69f4fa8befdd6e624"
+    },
+    {
+      "kind": "input",
+      "path": "Lobachevsky/research/structural-period/BROWN_CT_FIBER_GRID_LOCALIZATION_ZH.md",
+      "bytes": 5311,
+      "sha256": "520a2083428946115a04c948b3a1eae5d1cee6c7802ab9fd7ced5bc33423b3c6"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-hermite-weighted-poles/check_hermite_weighted_poles_exact.py",
+      "bytes": 8139,
+      "sha256": "6c0c947fb67bb25b2497c965ea1655dac1776e60920f9bef45bcc6859aeb8ca7"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-hermite-weighted-poles/exact-checks.json",
+      "bytes": 1823,
+      "sha256": "cdd58ef392547658ccb516a951cf916cf339b3479b7aa759a6307f24b73354c9"
+    }
+  ],
+  "new_interfaces": [
+    "parity-correct polynomial moments and square-pole Cauchy integral in one original period",
+    "weighted j^4 pole assignment with explicit algebraic corrections",
+    "uniform general-q finite Gram positivity after a paid O(sqrt(h)) degree shift",
+    "full-rank period coefficient and exact determinant degree h",
+    "conservative all-prime coefficient clearing with explicit quotient degree"
+  ],
+  "not_claimed": [
+    "pointwise positive weight for general q",
+    "optimal finite-place content",
+    "quadratic net budget",
+    "general Lobachevsky conjecture",
+    "priority for Vandermonde rank or signed localization"
+  ],
+  "qa_counts": {
+    "rank_cases": 144,
+    "derivative_and_clearing_checks": 126,
+    "full_affine_hankel_examples": 4
+  },
+  "review_priority": [
+    "Hermite identity and endpoint convergence",
+    "sqrt(h) localization constant and uniformity in N,J",
+    "period coefficient determinant",
+    "scope of subleading shift cost versus unknown optimal capacity"
+  ]
+}

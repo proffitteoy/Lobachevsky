@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "rank_cases": 144,
+  "derivative_and_clearing_checks": 126,
+  "moments_M12_q_1_minus2": [
+    [
+      "-2",
+      "3"
+    ],
+    [
+      "-42",
+      "72"
+    ],
+    [
+      "-3050",
+      "5280"
+    ]
+  ],
+  "signed_kernel_y2_coefficient_divided_by_pi_squared": "-5/108",
+  "affine_hankel_cases": [
+    {
+      "h": 1,
+      "N": 0,
+      "d": 2,
+      "J": 1,
+      "polynomial_degree_bound": 1,
+      "degree_in_X": 1,
+      "leading_coefficient": [
+        "20736",
+        "0"
+      ],
+      "entry_clearing": "18441561600"
+    },
+    {
+      "h": 2,
+      "N": 0,
+      "d": 3,
+      "J": 2,
+      "polynomial_degree_bound": 3,
+      "degree_in_X": 2,
+      "leading_coefficient": [
+        "-570630428688384",
+        "0"
+      ],
+      "entry_clearing": "1188909628852997328076800"
+    },
+    {
+      "h": 2,
+      "N": 1,
+      "d": 2,
+      "J": 3,
+      "polynomial_degree_bound": 7,
+      "degree_in_X": 2,
+      "leading_coefficient": [
+        "-17011244999642204289152263368229659869184",
+        "0"
+      ],
+      "entry_clearing": "3735893473288239589318503589478400000"
+    },
+    {
+      "h": 3,
+      "N": 1,
+      "d": 3,
+      "J": 4,
+      "polynomial_degree_bound": 9,
+      "degree_in_X": 3,
+      "leading_coefficient": [
+        "-7302637860170415386519675867959072871427635628519758930986348943769600000",
+        "0"
+      ],
+      "entry_clearing": "283171011282883142816792526336807437473333798502400000"
+    }
+  ],
+  "scope": "Exact finite algebra QA only. General Hermite identity and sqrt(h) localization are proved in the report and await independent review.",
+  "not_claimed": [
+    "net arithmetic budget",
+    "conjecture proof",
+    "optimal denominators",
+    "pointwise positive weight for general q",
+    "positivity inferred from finite examples"
+  ]
+}
