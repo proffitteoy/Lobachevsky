@@ -1,0 +1,276 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "af3cf9bf3a8764ac9209fc5cced42afce6e0173e",
+  "scope": "Reviewed mathematical sources preserved; only reading filenames, status, and evidence presentation edited. Main conjecture unproved.",
+  "files": [
+    {
+      "path": "BISECTOR_HANKEL_ANALYTIC_ZH.md",
+      "reviewed_source_sha256": "d4f2d0d5d7e35425db363b106ac1e434aadf331474c484bc5fee3e798df90b0b",
+      "reading_copy_sha256": "8f3a29ed377db42ca0f73549c9006e20c08ac453e25e572deed6a8e7e89feec7",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "附录 BETA_DISTRIBUTION_LEMMA_ZH.md 给相同分布计算，本稿把它接到实际新族。",
+          "after": "本文自足给出分布计算，并把它接到实际新族。"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_HANKEL_ANALYTIC_REVIEW_ZH.md",
+      "reviewed_source_sha256": "8627331ab872ce43f1c7dd3c4a72c0c4b1b70a4c2b54d485e30d4413e5b81757",
+      "reading_copy_sha256": "5344dafe2cf22671b8fdd3022434bc4442481026e59c1652258b2002f4315320",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_ZH.md",
+      "reviewed_source_sha256": "80816840a613f62fd221a028e735386ef91f4eaa088ff9e0418f2067c9cea6f5",
+      "reading_copy_sha256": "48c7fa447c02f9c47ce65937cc7f699563d693c929917594443438f8ace56d63",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "5eb9d1116a1d4e470bf28456db09aa213118dbc18947f8776392bc2306075fc0",
+      "reading_copy_sha256": "68e87632f9d7c77468065762d3c0d87b753d438791236adb07d4476d5fbbda7d",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "root已审源",
+          "after": "独立审读源"
+        },
+        {
+          "before": "按root审稿者授权",
+          "after": "按独立审稿意见"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_ZH.md",
+      "reviewed_source_sha256": "92b39ac0abecc6abbd7705f45cc898cec55d9f1d5b1eec2e5b79bff381d2cd1b",
+      "reading_copy_sha256": "f555cce79107c9f56d7f61f9cd4189704060088b686bf824364f1f573f39b60f",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "e6165f0fc1d82594d663c0d1e868268dc6cf4f4fdc90168e1d580fe1fa7767e7",
+      "reading_copy_sha256": "3d2b16aac90c2a3d587fed914dfd0981da8b074f9364b8e4c5e266f54084c702",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "root已审源",
+          "after": "独立审读源"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_MOVING_PRIME_DOUBLE_LAYER_ZH.md",
+      "reviewed_source_sha256": "d4267a5e2e7455febee94e5bc79722d2eb07f822856461b0e073c411d62da1aa",
+      "reading_copy_sha256": "1aa7a7a3e3dda5c11c223382a80e090fc62deb411050acc5cf04cdcf865d8806",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_MOVING_PRIME_DOUBLE_LAYER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "fd9ad9eff7ac92b8a06436b16f1bc9d607a7694d9b7a27f3f46417db4e14e5e5",
+      "reading_copy_sha256": "fd9ad9eff7ac92b8a06436b16f1bc9d607a7694d9b7a27f3f46417db4e14e5e5",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "EULER_AVERAGED_NEW_TARGET_CUSP_ZH.md",
+      "reviewed_source_sha256": "85e441df53d2676acf8b7548d735d9f1f1637f0225ce130c62c6bcbd0e9170b8",
+      "reading_copy_sha256": "150edfc3b306335625f5006240a0fb0825222b0b067e1490a8bfd7bb62c86976",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "不依赖把未审rank6大稿当作既定结论。",
+          "after": "不依赖另外的rank6接口作为前提。"
+        }
+      ]
+    },
+    {
+      "path": "EULER_NORMAL_CLOSURE_RESIDUE_INTERFACE_ZH.md",
+      "reviewed_source_sha256": "73970f075dbf426a272ab319bb845c0129a74748cbf4bf08bec1a792819a685f",
+      "reading_copy_sha256": "5d239661c8a38dd10a8121a1488652f7c34dc860dd6cb5156100d7f6836bbcd4",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "（在研）",
+          "after": "（已审接口）"
+        },
+        {
+          "before": "此稿推进低层剩余问题，尚未独审，不作为已完成stabilizer定理。",
+          "after": "此稿已通过独立审查，见 EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md；不作为已完成stabilizer定理。"
+        }
+      ]
+    },
+    {
+      "path": "EULER_UNIVERSAL_RESIDUE_SIX_ZH.md",
+      "reviewed_source_sha256": "cbd0ca86fbe0ca8a1edc0c2beb5ea749c8ebf1b92ad945b6bcce0cd709eb9474",
+      "reading_copy_sha256": "4b76ad030bc9964bbbde00489a3d3a6625e854f63eacbeda09d73892c8b367ad",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "在研待审；新模块的矩阵接口",
+          "after": "已通过独立审查，见 EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md；新模块的矩阵接口"
+        }
+      ]
+    },
+    {
+      "path": "EULER_ARITHMETIC_NORMAL_CLOSURE_ZH.md",
+      "reviewed_source_sha256": "0e1139e73405ee6c97b3cdcc380f7b6fddb534f3df639f0b1b3b730266ac29d0",
+      "reading_copy_sha256": "88c79dd78d392cd29f46ee98de8327c7b42392a5cc663c2116035a9c793037f0",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "在研待独审。本文",
+          "after": "已通过独立审查，见 EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md。本文"
+        }
+      ]
+    },
+    {
+      "path": "EULER_AVERAGED_NEW_TARGET_CUSP_REVIEW_ZH.md",
+      "reviewed_source_sha256": "bc65f7243082af364fa1d74bf224ef440af189f4a5ab45268b4d34b4251da5a8",
+      "reading_copy_sha256": "049a0da5cb7cf7076225cac49723918c0a8b1f60617d4bacadb032f0e643b4d4",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "实际阅读本地 PDF 对应文本",
+          "after": "实际阅读原文 PDF 对应文本"
+        }
+      ]
+    },
+    {
+      "path": "EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "114bd3210285b05714ec3e6491e4d35c5f36288768584fed1a556b617542615a",
+      "reading_copy_sha256": "a98c1e87981a0de6935474e5917c032603f680214f57eac53403db89f5f83154",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "此稿不发布到远程仓库，不修改主证明。",
+          "after": "本稿记录独立审查，不修改主证明。"
+        },
+        {
+          "before": "实际核读本地 PDF 对应文本",
+          "after": "实际核读原文 PDF 对应文本"
+        },
+        {
+          "before": "本审不使用未审的 `MIXED_WORD_ZH.md`、`HIGH_LOG_ARITHMETIC_ZH.md` 或 `GENERAL_HALF_PARAMETER_FORM_ZH.md`。",
+          "after": "本审不使用未审的混合词、高log算术或一般半参数分类稿。"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_PERIOD_STACK_CONTENT_ZH.md",
+      "reviewed_source_sha256": "703faa62533cce15c0aa6ec82fab292e2e4c6d80d9a87bf30a79c9cac657a14d",
+      "reading_copy_sha256": "1662940fe10823f7cde78f67c992e6a37492ee9c3ae4e95bc43b7975c8fdd788",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "BROWN_PERIOD_STACK_CONTENT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "eb843e71e4712e7ef3f11dea139df30c91d1d8e634cf19a875b725fede7ad1f4",
+      "reading_copy_sha256": "5c7d7101000a655b78d860253966e8c89d5ac660be9357f22d04c6ec40232189",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "cfec0f5022e8ca4e70367e8cc3ef79e1ccebb6a9d2dc5d88b1efa23ae8a48c47",
+      "reading_copy_sha256": "7431cf3850e519486ada053f59f71903549247a7c2cfc8faa2537b41758150f4",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "a7eb5b796ec2d5bf13108e28aad1351c43c3896ce92fa422fbf59c6bd6129588",
+      "reading_copy_sha256": "0dc043bae2b5fa09a2ba93bc71316c3a3babee76ac894aa8ebb8c293594fc304",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    },
+    {
+      "path": "BROWN_RADICAL_LIFT_ZH.md",
+      "reviewed_source_sha256": "7b90d711a10d61d0196f4809a72bc6dd441812f50dd2408bc219941ced92575e",
+      "reading_copy_sha256": "c24fb0c807378d7423c472918ebb8864b35db7bd117a360b8c3e58123d3a021d",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": [
+        {
+          "before": "附 `RADICAL_LIFT_CERTIFICATE.py` 可独立复核。",
+          "after": "精确证书已独立复核，源证书指纹保留于审读中。"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_RADICAL_LIFT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "e5392b52be1190c76a3de49df49d605fa903f0614cd68d50ca905988038a58f2",
+      "reading_copy_sha256": "86eaa01c6307baaa610398b5b6e4f4ba9a3896b1e71ea29361fee4359c2f77ce",
+      "editorial_changes": [
+        "Repository filenames and relative references normalized; reviewed source fingerprints retained; nonmathematical review status and evidence presentation updated."
+      ],
+      "exact_status_or_presentation_changes": []
+    }
+  ],
+  "additional_review_evidence_sha256": {
+    "brown-period-stack-content/REPORT_ZH.md": "703faa62533cce15c0aa6ec82fab292e2e4c6d80d9a87bf30a79c9cac657a14d",
+    "brown-period-stack-content/REPORT_REVIEW_ZH.md": "eb843e71e4712e7ef3f11dea139df30c91d1d8e634cf19a875b725fede7ad1f4",
+    "brown-period-stack-content/B_EXACT_DETERMINANT_OBSTRUCTION_ZH.md": "cfec0f5022e8ca4e70367e8cc3ef79e1ccebb6a9d2dc5d88b1efa23ae8a48c47",
+    "brown-period-stack-content/B_EXACT_DETERMINANT_OBSTRUCTION_REVIEW_ZH.md": "a7eb5b796ec2d5bf13108e28aad1351c43c3896ce92fa422fbf59c6bd6129588",
+    "brown-period-stack-content/RADICAL_LIFT_ZH.md": "7b90d711a10d61d0196f4809a72bc6dd441812f50dd2408bc219941ced92575e",
+    "brown-period-stack-content/RADICAL_LIFT_REVIEW_ZH.md": "e5392b52be1190c76a3de49df49d605fa903f0614cd68d50ca905988038a58f2",
+    "brown-period-stack-content/RADICAL_LIFT_CERTIFICATE.py": "66d5e7c25fe34823e7d8f6beb613cb66e9f44ca4133469bd1819a3473038de85",
+    "full-euler-monodromy/AVERAGED_NEW_TARGET_CUSP_ZH.md": "85e441df53d2676acf8b7548d735d9f1f1637f0225ce130c62c6bcbd0e9170b8",
+    "full-euler-monodromy/NORMAL_CLOSURE_RESIDUE_INTERFACE_ZH.md": "73970f075dbf426a272ab319bb845c0129a74748cbf4bf08bec1a792819a685f",
+    "full-euler-monodromy/UNIVERSAL_RESIDUE_SIX_ZH.md": "cbd0ca86fbe0ca8a1edc0c2beb5ea749c8ebf1b92ad945b6bcce0cd709eb9474",
+    "full-euler-monodromy/ARITHMETIC_NORMAL_CLOSURE_ZH.md": "0e1139e73405ee6c97b3cdcc380f7b6fddb534f3df639f0b1b3b730266ac29d0",
+    "full-euler-monodromy/AVERAGED_NEW_TARGET_CUSP_REVIEW_ZH.md": "bc65f7243082af364fa1d74bf224ef440af189f4a5ab45268b4d34b4251da5a8",
+    "full-euler-monodromy/RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md": "114bd3210285b05714ec3e6491e4d35c5f36288768584fed1a556b617542615a",
+    "full-euler-monodromy/audit_residue_average_exact.py": "bb8c5a3037d80cc732431e356f7a0b50c94d83f448767013131856ab6d159217",
+    "full-euler-monodromy/AUDIT_RESIDUE_AVERAGE_EXACT.json": "3df74cfcbf2637163ab8d27a2b9bd5bcb3a9e8876652211edc11fe9cec8691ff",
+    "full-euler-monodromy/REPORT_ZH.md": "14332ae6b83acb824aafcda36894bdafe069bffbef26b50d23e73f653581c559",
+    "full-euler-monodromy/HOMOGENEOUS_CALIBRATION_ZH.md": "b326b4cd8addd638493f7bdd2891b91ac3a20d7cf4875e3eb8326906f2967b95",
+    "full-euler-monodromy/../euler-hadamard-convolution/dettweiler-reiter-0305311.pdf": "101ea0e3bb99a02842a11038046f3ebb03c7bda67d1ad47c6c19aa99bf888199",
+    "full-euler-monodromy/../euler-hadamard-convolution/dettweiler-reiter-0305311.txt": "ea0596cc7805b4ac4aecf43dbe3782913e485f6c0c68ba7957929c1a34ef4461",
+    "full-euler-monodromy/../eisenstein-holonomy/EISENSTEIN_INPUT_ZH.md": "4897f76b781c7460d8cd13e114604c28159a71177f5beffa10ffc491506cd15c",
+    "full-euler-monodromy/../eisenstein-holonomy/MULTILEAF_TEMPLATE_ZH.md": "639e5e918f0f6b6e922bc66c50faf0326dc69fdfd4b7902cf792adfe66e66b06"
+  }
+}

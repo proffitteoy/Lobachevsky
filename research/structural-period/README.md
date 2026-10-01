@@ -173,3 +173,28 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 - [新bisector族独立审读](PRIMITIVE_BISECTOR_HERMITE_REVIEW_ZH.md)
 
 新族已给全M原period小量与完整显示格，9h范数预算未胜；真实content及累加分母仍开放。
+
+## R27 已审接口（2026-10-01）
+
+**一般主猜想仍未证明。** 新bisector同period的实际移位cofactor比已给出精确解析误差 exp(−g_K(λ)N+o(N))；真实完整分母ideal、cofactor分子带来的新素数及全部嵌入height预算尚未闭合，不能以N²领先容量冒充关系收益。Euler二倍平均得到一个实际新增target cusp，同一宽度下容量严格增加，但仍未胜过完整成本。Brown原整数B的moving-prime秩、joint-stack首层、精确radical lift与固定D切片均已审定；增长D时实际下一Schur/Bockstein与完整正内容、负范数阈值仍开放。
+
+- [bisector degree-2 族的真实 Hankel 桥：紧支撑分布、原子 correction 与无限非零](BISECTOR_HANKEL_ANALYTIC_ZH.md)
+- [bisector Hankel analytic 桥独立审读](BISECTOR_HANKEL_ANALYTIC_REVIEW_ZH.md)
+- [实际移位 Hankel 的正定、一次 cofactor 与线性 outlier 收益](BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_ZH.md)
+- [移位 cofactor / outlier 独立复核](BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_REVIEW_ZH.md)
+- [实际 signed Hankel 的精确 Jacobi outlier 指数](BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_ZH.md)
+- [精确 Jacobi outlier 独立复核](BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_REVIEW_ZH.md)
+- [新bisector原余项的moving-prime双层：完整ideal及Hankel rank1首层](BISECTOR_MOVING_PRIME_DOUBLE_LAYER_ZH.md)
+- [新 bisector moving-prime 双层独立复核](BISECTOR_MOVING_PRIME_DOUBLE_LAYER_REVIEW_ZH.md)
+- [同period二倍oldform平均：一条实际新增target闭路与完整成本](EULER_AVERAGED_NEW_TARGET_CUSP_ZH.md)
+- [target^M正规闭包的rank2 residue / rank6接口（已审接口）](EULER_NORMAL_CLOSURE_RESIDUE_INTERFACE_ZH.md)
+- [universal residue扩张的实际6×6 monodromy与完整origin正则平面](EULER_UNIVERSAL_RESIDUE_SIX_ZH.md)
+- [正规闭包的实际算术connection：有限Q-gauge、rank6 seed与完整四坐标测试](EULER_ARITHMETIC_NORMAL_CLOSURE_ZH.md)
+- [同 period 二倍 oldform 平均：独立审查](EULER_AVERAGED_NEW_TARGET_CUSP_REVIEW_ZH.md)
+- [实际 residue、忠实六维商与正规闭包算术连接：独立审查](EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md)
+- [整数 B 的实际有限域秩与完整 stack 的剩余正内容](BROWN_PERIOD_STACK_CONTENT_ZH.md)
+- [对整数 B 实际秩、stack 正内容界及 Schur 模型的独立审读](BROWN_PERIOD_STACK_CONTENT_REVIEW_ZH.md)
+- [实际整数 period 矩阵 B：完整小阶 Smith 障碍与可证明的大单位块](BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_ZH.md)
+- [实际 B 的小阶 Smith 与大单位 minor：独立审读](BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_REVIEW_ZH.md)
+- [实际 B 的 radical lift：一层猜想的精确反例与两个全参数切片](BROWN_RADICAL_LIFT_ZH.md)
+- [实际 B radical lift 的独立审读](BROWN_RADICAL_LIFT_REVIEW_ZH.md)

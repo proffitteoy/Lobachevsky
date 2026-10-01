@@ -299,3 +299,9 @@ Brown仍是同一full-grid R,V高极点族、原q及原K。[CT联合域和最大
 [新的角平分线degree-2 Hermite族](../structural-period/PRIMITIVE_BISECTOR_HERMITE_ZH.md)及[独立审读](../structural-period/PRIMITIVE_BISECTOR_HERMITE_REVIEW_ZH.md)已从旧degree-R固定滤波之外建立全M≥3的同period小量。固定m=3n+1、完整μ_(2M)截断log和monic余式保留原period coefficient1，半角根从原K代数余项中消去；共同整数D_n=2T L_m L_(2m−1)清全部有限处。真实率λ=max{cos⁴(θ/2),4sin⁶(θ/2)/27}在[1/16,1)，全M不同本原上半角两两不同，因此固定非零方向在指定关系下最终非零，其它嵌入bounded。仍只反设指定关系，不共轭它。
 
 新族的显示格成本为9h，主嵌入衰减最多log16，尚无负范数预算；该非最小格也不是实际理想下界。whole-domain反射和精确Beta比率β_n/τ_n=4/binom(6n+2,3n+1)提供rank1 ordinary×circle-dual的真实content入口。Hankel续推不在本轮已审结果中；rank-one atom不改变N²领先项不能被当作关系假设收益。所有新接口仍须在同一辅助数、原域与全部地方合账。
+
+## R27 同period与实际下一层（2026-10-01）
+
+**一般主猜想仍未证明。** 新bisector同period的实际移位cofactor比已给出精确解析误差 exp(−g_K(λ)N+o(N))；真实完整分母ideal、cofactor分子带来的新素数及全部嵌入height预算尚未闭合，不能以N²领先容量冒充关系收益。Euler二倍平均得到一个实际新增target cusp，同一宽度下容量严格增加，但仍未胜过完整成本。Brown原整数B的moving-prime秩、joint-stack首层、精确radical lift与固定D切片均已审定；增长D时实际下一Schur/Bockstein与完整正内容、负范数阈值仍开放。
+
+见[当前证明接口图](../structural-period/ACTIVE_PROOF_MAP_ZH.md)和[来源记录](../structural-period/R27_SOURCE_PROVENANCE.json)。

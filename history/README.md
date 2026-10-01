@@ -227,3 +227,7 @@ Python 3.12.0rc3、SymPy 1.14.0在隔离副本完成本轮全部精确回归。�
 本轮接入37份已审研究报告、独立审读与核验附件；基线提交为 `961ce488178a560e10417a008a56a218904a55ba`。内容入口见[结构路线第27节](../research/routes/structural-period-bridge.md#27-全2幂原族的固定滤波边界与brown真实容量最高层秩)。[逐文件来源记录](../research/structural-period/R26_SOURCE_PROVENANCE.json)分别列审定源稿SHA-256与仓库阅读版SHA-256；阅读版只整理文件名、相对引用、非数学状态和来源呈现，审读内的旧源稿指纹仍指其所审版本。[目录总清单](../research/structural-period/MANIFEST.sha256)核当前阅读字节。
 
 原degree-R primitive全2幂族的固定阶保period过滤边界、Euler限定三段返回、Brown同对象Γ／CT容量与有条件的实际最高层秩、新degree-2 bisector全M同period小量分开记录；新族9h显示格预算仍未胜。源PDF、未审候选及重复CT全norm对不重复接入。全部先前研究正文与历史纠正保留；MAIN/BLOCKER未改，一般主猜想与同一对象的全范数负净量仍未证明。
+
+## 2026-10-01 R27 同period与实际下一层
+
+本次保留所有先前正文与纠正，MAIN/BLOCKER未改。基线为 af3cf9bf3a8764ac9209fc5cced42afce6e0173e；[来源记录](../research/structural-period/R27_SOURCE_PROVENANCE.json)区别审定源稿和阅读字节。[证明接口图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)列精确解析收益、实际新增闭路及下一Schur的剩余缺口；这些结果不构成一般主猜想证明，文件数不衡量证明进度。

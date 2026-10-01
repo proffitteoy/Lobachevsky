@@ -59,3 +59,5 @@
 2026-10-01：[全2幂原primitive固定滤波边界与Brown真实容量、最高层秩](research/routes/structural-period-bridge.md#27-全2幂原族的固定滤波边界与brown真实容量最高层秩)已审定。原degree-R族的固定阶保period滤波不能改善真实指数；新权重、增长阶及其它方法未被排除。Brown真实content与全norm负阈值、一般主猜想仍未证明。
 
 同轮补充：[新的degree-2角平分线Hermite族](research/structural-period/PRIMITIVE_BISECTOR_HERMITE_ZH.md)已审定，覆盖全M的原period小量、原K显示格、最终非零及bounded conjugates。它改变了辅助族；当前9h显示预算仍未得到负范数净量。
+
+2026-10-01：[R27同period cofactor、Euler新增cusp与Brown实际下一层](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#6-r27同period-cofactor新增cusp与实际下一层)。一般主猜想仍未证明；完整分母ideal、全嵌入预算和增长D的下一Schur仍待闭合。

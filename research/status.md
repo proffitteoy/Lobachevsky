@@ -161,3 +161,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 [ML连接边界](structural-period/QUANTUM_MITTAG_LEFFLER_CONNECTION_ZH.md)、[直接降阶](structural-period/QUANTUM_REDUCED_ORE_SYSTEM_ZH.md)及[审定](structural-period/QUANTUM_MITTAG_LEFFLER_REVIEW_ZH.md)证明I/R满足约化双齐次系统，给全部主部、相容ML源与原积分非零Gaussian幅度。[约化模块](structural-period/REDUCED_QUANTUM_MODULE_ZH.md)及[审定](structural-period/REDUCED_QUANTUM_MODULE_REVIEW_ZH.md)给Sabbah判据下不可约性，故原非零I的C(L)有理最小阶为A+n²−1。此为函数命题；物理连接归一化、特化值算术下降与主猜想仍未证。PV常数域与全局q周期常数域严格区分。
 
 [实际不规则扇区](structural-period/QUANTUM_IRREGULAR_SECTOR_ZH.md)已获[独立审定](structural-period/QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)：固定充分小η后N→∞，原I沿μ=m₀+Nτ有非零q^(−N²/(2C))分量，而R_λ只有正规增长。此结果确定实际缺失分量；未判定N=0指定原值，未证明主猜想。
+
+## R27 最新已审接口（2026-10-01）
+
+**一般主猜想仍未证明。** 新bisector同period的实际移位cofactor比已给出精确解析误差 exp(−g_K(λ)N+o(N))；真实完整分母ideal、cofactor分子带来的新素数及全部嵌入height预算尚未闭合，不能以N²领先容量冒充关系收益。Euler二倍平均得到一个实际新增target cusp，同一宽度下容量严格增加，但仍未胜过完整成本。Brown原整数B的moving-prime秩、joint-stack首层、精确radical lift与固定D切片均已审定；增长D时实际下一Schur/Bockstein与完整正内容、负范数阈值仍开放。
+
+详见[证明接口图第6节](structural-period/ACTIVE_PROOF_MAP_ZH.md#6-r27同period-cofactor新增cusp与实际下一层)。

@@ -325,3 +325,9 @@ ordinary Ind的完整wreath证明和polar最高列取消均有自足逐式审稿
 保留公开原文链接，不复制源PDF或未审稿。文献核读范围与本项目全参数论证、有限代数恒等式核验分开记录。
 
 同轮[degree-2 bisector族](../research/structural-period/PRIMITIVE_BISECTOR_HERMITE_ZH.md)是自足新推导，独立审读分别核完整根单位网格、原域格、同period公式、全M真实率与Beta闭式；不新增未核文献依赖。Hankel后续未被该审稿覆盖。
+
+## R27 cofactor prior art与原对象审查（2026-10-01）
+
+- Timothy Ferguson，[Rational Approximations via Hankel Determinants](https://arxiv.org/abs/2003.10616v1)，2020，印刷p2 Theorem1。一般Hankel cofactor与Hilbert投影逼近是已有方法；[当前应用](../research/structural-period/BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_ZH.md)另证本题signed分布和随N移位的统一正定，未取得算术height阈值
+- Dettweiler–Reiter，[On the middle convolution](https://arxiv.org/abs/math/0305311)，2003，特别Lemma6.11；[实际residue审查](../research/structural-period/EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md)不将不可约满秩定理套给可约输入
+- 既列Krattenthaler与Forrester–Warnaar仅用于指定determinant／beta identity；[原B审查](../research/structural-period/BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_REVIEW_ZH.md)保持二维原整数B，不以经典正Gram替换

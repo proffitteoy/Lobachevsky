@@ -46,3 +46,14 @@
 **剩余算术接口：** 当前非最小显示格logD_n=9n+o(n)，范数成本9h尚未胜过最多log16的主嵌入衰减。已审Beta比率β_n/τ_n=4/binom(6n+2,3n+1)给新rank1 ordinary×circle-dual的明确入口；真实content／累加分母仍未算。任何Hankel续推都须重新核同一辅助数的全成本，不能把rank-one atom不改变N²领先项解释为关系假设带来的收益。
 
 每次新结果进入范数论证前，先核：对象相同；域与所有地方明确；目标系数及误差均满足所需非零；使用实际理想还是显示上界已注明。报告数目不衡量缺口大小。
+
+## 6. R27：同period cofactor、新增cusp与实际下一层
+
+**一般主猜想仍未证明。** 新bisector同period的实际移位cofactor比已给出精确解析误差 exp(−g_K(λ)N+o(N))；真实完整分母ideal、cofactor分子带来的新素数及全部嵌入height预算尚未闭合，不能以N²领先容量冒充关系收益。Euler二倍平均得到一个实际新增target cusp，同一宽度下容量严格增加，但仍未胜过完整成本。Brown原整数B的moving-prime秩、joint-stack首层、精确radical lift与固定D切片均已审定；增长D时实际下一Schur/Bockstein与完整正内容、负范数阈值仍开放。
+
+- [真实signed分布桥](BISECTOR_HANKEL_ANALYTIC_ZH.md)、[移位正定与一次cofactor](BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_ZH.md)、[精确Jacobi指数](BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_ZH.md)保持固定非零q及充分大固定K的量词；一般cofactor/投影公式已有文献，不宣称其新颖性
+- [新族moving-prime双层](BISECTOR_MOVING_PRIME_DOUBLE_LAYER_ZH.md)只处理所列窗口和首层rank1，不给完整cofactor分母预算
+- [实际平均新闭路](EULER_AVERAGED_NEW_TARGET_CUSP_ZH.md)及[正规闭包审查](EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md)区分通用差模块rank6、canonical差模块rank4和原Y完整模块，不能混称
+- [实际period stack](BROWN_PERIOD_STACK_CONTENT_ZH.md)、[原B小阶Smith与大单位块](BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_ZH.md)、[radical lift](BROWN_RADICAL_LIFT_ZH.md)不以正Gram替换原矩阵；固定D结论不外推增长D。旧R26有限内容文件保持原样
+
+[本轮来源与阅读版指纹](R27_SOURCE_PROVENANCE.json)记录审定版本和编辑范围；MAIN/BLOCKER不变。
