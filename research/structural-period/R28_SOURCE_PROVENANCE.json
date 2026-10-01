@@ -1,0 +1,401 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "f4456fefd0f33eb42ab575959e0d18ffa52b6dc5",
+  "base_tree": "ea0a4156ac3d44c404d105639caa1b72d85738db",
+  "scope": "Reviewed mathematical sources and a self-contained independently verified Pearson/A1 prerequisite extract. Main conjecture unproved. Entire earlier Pearson/carry draft is NOT certified; all imported lemmas are explicitly proved in the extract.",
+  "files": [
+    {
+      "path": "BISECTOR_BETA_INCREMENT_CONTENT_ZH.md",
+      "reviewed_source_sha256": "5dfa5885b23525233bb6774ea16aae525382e37d53c148960121c1847bdfb278",
+      "reading_copy_sha256": "e6fe38c50ca92547a151f70716766e4723a52e33de532b32c1a90254661a9d77",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "自写derive_increment.py完整重算，未执行外来源码。",
+          "after": "已用独立符号脚本完整重算，来源指纹见本轮来源记录。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_BETA_INCREMENT_CONTENT_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_BETA_INCREMENT_CONTENT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "6f6d23cd6c1cf7af27f99db22b58cae3c683cc367adc792cd6d928bd1d5734ab",
+      "reading_copy_sha256": "4ec502b8afe346c8189949d0e3348666d4ca7bcb14008673fd8071f0683c38d3",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "按协调要求",
+          "after": "按审读意见"
+        },
+        {
+          "before": "脚本及输出为 audit_increment_independent.py、audit_increment_independent.txt。",
+          "after": "独立复算脚本与输出的来源指纹见本轮来源记录。"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_BETA_STATE_INTEGRAL_FILTER_ZH.md",
+      "reviewed_source_sha256": "20de30447611027c070e0f8650cf9d0418130c72bdb015bac124d827639b7bfd",
+      "reading_copy_sha256": "45cf030ffd43f6607c60c476c98bb062744cccd153c6d56b361881861029d2e8",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导，待独审。",
+          "after": "已独立审读通过，范围见配套审读。"
+        },
+        {
+          "before": "自行符号重算见 derive_beta_state.py/.txt；",
+          "after": "独立符号复算的来源指纹见本轮来源记录；"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_BETA_STATE_INTEGRAL_FILTER_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_BETA_STATE_INTEGRAL_FILTER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "a6bd9be0f48984ab77b8de9b4ecb443d19f95396c79b24294775c80218a1942d",
+      "reading_copy_sha256": "d3d893edda4b3dfe7bb7cbd97567febb624e5d8329d9bffb8e6dc6644f20a5e9",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "复算输出另存 derive_beta_state_root_check.txt。",
+          "after": "复算输出的来源指纹见本轮来源记录。"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_GROWING_SQUARE_FILTER_BOUND_ZH.md",
+      "reviewed_source_sha256": "a268fdb489c142040ff93a8e6053c0f800374c138de928a7c012ab8d37abfe8f",
+      "reading_copy_sha256": "0b392a279c2b45b5ba821d7f35c305dd4ca4aec692ca5e716c8073b4913341fa",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导，待独审。",
+          "after": "已独立审读通过，范围见配套审读。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_GROWING_SQUARE_FILTER_BOUND_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_GROWING_SQUARE_FILTER_BOUND_REVIEW_ZH.md",
+      "reviewed_source_sha256": "53285cc4e083d23c8ba19283b5188d8caeea19a8b4296a52e7743daeb9b5b091",
+      "reading_copy_sha256": "53285cc4e083d23c8ba19283b5188d8caeea19a8b4296a52e7743daeb9b5b091",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_NEW_PRIME_TRANSVERSAL_CRITERION_ZH.md",
+      "reviewed_source_sha256": "45839be70641ef9a5f43746b897a33d30978caa5b9a07d3068085c1db76500d4",
+      "reading_copy_sha256": "1e94adcadfc9e43b06b337202fb3b3c5ef9d62776b378f21f307a64fcd668c19",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导，待独审。",
+          "after": "已独立审读通过，范围见配套审读。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_NEW_PRIME_TRANSVERSAL_CRITERION_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_NEW_PRIME_TRANSVERSAL_CRITERION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "f4e27c517bf2d7f3d3f11c4a8469525d83a50f7dcf5197fde3fe89f81019b4be",
+      "reading_copy_sha256": "c8841fd21d7656e941cdc3d32a0fc9ec9d204a2754a7dae7ef2076b76a8aa801",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_ODD_LEVEL_ALL_PARAMETER_THREE_BLOCK_CLASSIFICATION_ZH.md",
+      "reviewed_source_sha256": "89f3be0f595bc26fc8f7021bbd2e52816f196915ea56874e77869d201c2566b9",
+      "reading_copy_sha256": "083ff30d24b591fe9e3c7480db14a70b9a0bc8a221010533d67145bda33d27b3",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新扩展待独审；",
+          "after": "完整分类已独立审读通过；"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_ODD_LEVEL_ALL_PARAMETER_THREE_BLOCK_CLASSIFICATION_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_ODD_LEVEL_ALL_PARAMETER_THREE_BLOCK_CLASSIFICATION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "4bbba3b972f437501fb01c09c0647be736b1d52e860b51460eb57ee09b6a3937",
+      "reading_copy_sha256": "a9812fd864a1e2afe9e2c9435d2fb94afdf96ea2d8bb071b591095794cd204e6",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "未作 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_SIXTH_PARAMETER_REMAINING_PERIOD_ROWS_ZH.md",
+      "reviewed_source_sha256": "4dfb2c41eb2b3a8116ae545783c3de07d67a416194d50fa284098a9f836a2aa3",
+      "reading_copy_sha256": "a58f4501f911b86275611c3413a16e93a99cc8d4bdfb21c757fc48f5ce9f4c69",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导待独审。",
+          "after": "已独立审读通过的前置推导。"
+        },
+        {
+          "before": "未修改 GitHub。",
+          "after": ""
+        },
+        {
+          "before": "脚本 `derive_sixth_lowrows.py`",
+          "after": "原推导脚本（指纹见本轮来源记录）"
+        },
+        {
+          "before": "对 `ODD_CONDUCTOR_SIXTH_PARAMETER_KERNEL_ZH.md` 的奇 M、奇有理系数 c、c_(4a)=−c_a、β=1/6 或5/6，保持原 canonical f、仅假设 η_c=0。该稿的完整 forcing log² 核证明成立。",
+          "after": "对本文 §1 自足重证且配套审读 §1 已核准的特殊最高 forcing 核，取奇 M、奇有理系数 c、c_(4a)=−c_a、β=1/6 或5/6，保持原 canonical f、仅假设 η_c=0。此处不依赖先前特殊核稿的其它断言或成本讨论。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_SIXTH_PARAMETER_REMAINING_PERIOD_ROWS_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SIXTH_PARAMETER_REMAINING_PERIOD_ROWS_REVIEW_ZH.md",
+      "reviewed_source_sha256": "b541de0e8e7f371f179e2e45f4270ec3da274984f206b3528a2271c0e1b587b3",
+      "reading_copy_sha256": "c429423860f0c135ae6772cbd24deb2484752dc64788eaebf141a083372af61c",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "未执行 GitHub 写入。",
+          "after": ""
+        },
+        {
+          "before": "审查者另写 audit_sixth_rows_independent.py，",
+          "after": "审查者另写独立复算脚本，"
+        },
+        {
+          "before": "以及 ODD_CONDUCTOR_SIXTH_PARAMETER_KERNEL_ZH.md 的 canonical",
+          "after": "以及正文 §1 自足重证、本审 §1 独立核准的 canonical"
+        },
+        {
+          "before": "ODD_CONDUCTOR_SIXTH_PARAMETER_KERNEL_ZH.md",
+          "after": "特殊六分之一最高核前稿（未作为额外受信证明）"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SIXTH_FIRST_EULER_CONSTANT_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "a03ffaa6d9cee48debed1ca54ec2d6d68a5e6e4c49c7617bcda77405adce37e6",
+      "reading_copy_sha256": "9cb0a8889349adb6627af562325e170e19a99b8c08b20e5996c10eed98583af8",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "在研新接口，待独审。",
+          "after": "已独立审读通过的前置接口。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_SIXTH_FIRST_EULER_CONSTANT_OBSTRUCTION_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SIXTH_FIRST_EULER_CONSTANT_OBSTRUCTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "52e3b2716d0cad4a29c981b566ac577daf494f450a1129dfe27a913f3e87f43c",
+      "reading_copy_sha256": "10486d389f1baabbb6f66385422a8a58c5627dbded552b43fa22a6a49bdf5589",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "未作 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_SIXTH_PARAMETER_FULL_ORIGIN_EXCLUSION_ZH.md",
+      "reviewed_source_sha256": "e8ea89241508aa7760354d23afcb46af060e49140a9ad267df5f2112e22bd770",
+      "reading_copy_sha256": "8e98b571bc0a81decc2455c1fd92a4bae2eca048fa9f5ddaad1cfbae7e99491d",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新定理待独审。与已送审两份剩余行稿分开冻结；",
+          "after": "定理已独立审读通过，与两份前置剩余行稿分别保留；"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_SIXTH_PARAMETER_FULL_ORIGIN_EXCLUSION_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SIXTH_PARAMETER_FULL_ORIGIN_EXCLUSION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "3ac25aab3e8ebf8dfe54e51ef765444dde84a8328140b2c2cbec8c671b58a633",
+      "reading_copy_sha256": "aab5f554239602f36b0f960f9a0b655e0d0ee99c1ad046e6239a36b50b743065",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "未作 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "BROWN_CENTERED_CARTIER_PRIMITIVE_ANGLES_ZH.md",
+      "reviewed_source_sha256": "c51e92a499b86333e08e12ba3fb47848a98c48344e6a9026851a877779144d25",
+      "reading_copy_sha256": "09653ee45b225ff2c51e476d9af869551f349a095a02f954dfef35224a30a9e5",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`GROWING_SCHUR_CARTIER_ZH.md`",
+          "after": "前置 Pearson／carry 编译源（仅所用恒等式已复核，完整稿不列为已审定理）"
+        },
+        {
+          "before": "独立新研究稿，未审读，不改动任何冻结文件。",
+          "after": "已通过独立审读，审读范围见共同审读及前置恒等式审读补充。"
+        },
+        {
+          "before": "前置 Pearson／carry 编译源（仅所用恒等式已复核，完整稿不列为已审定理）",
+          "after": "`BROWN_VERIFIED_PEARSON_A1_PREREQUISITES_ZH.md`"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_ANOMALOUS_CENTERED_INDEPENDENT_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_ANOMALOUS_PEARSON_CAUCHY_ZH.md",
+      "reviewed_source_sha256": "8cf62d512343f5f9ee0d8df19417c8ba154f563b1b6bedbf0725e79783762241",
+      "reading_copy_sha256": "5515d28d5e1a47587887875b6939f8d03c422e9f5d8fc1e22bfb17596bc7a908",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "独立新稿，待审读。",
+          "after": "已通过独立审读。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_ANOMALOUS_CENTERED_INDEPENDENT_REVIEW_ZH.md)；[本轮当前结论](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_ACTUAL_A1_CORANK_CERTIFICATE.json",
+      "reviewed_source_sha256": "5b448f45d56bd6c1b11e129420ebd9b0fef17af21b723b51d4fb810a4be42b7d",
+      "reading_copy_sha256": "5b448f45d56bd6c1b11e129420ebd9b0fef17af21b723b51d4fb810a4be42b7d",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_INDEPENDENT_M8_P41_A1_CERTIFICATE.py",
+      "reviewed_source_sha256": "19a16024758ea7325ac58069a4f2107862735769cb8fff787b0effba18d38d87",
+      "reading_copy_sha256": "19a16024758ea7325ac58069a4f2107862735769cb8fff787b0effba18d38d87",
+      "editorial_changes": [
+        "Repository references normalized; review status updated; unshipped auxiliary filenames presented as provenance only. Mathematical statements unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_ANOMALOUS_CENTERED_INDEPENDENT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "94127b5dcd1760be47045fed6b4c04f6e90f2de43682aec3ca047956a9824fe9",
+      "reading_copy_sha256": "2666d85c47cb9019db0c000d4316966e5e30460d937bd255d3a8783301004d49",
+      "editorial_changes": [
+        "Repository references normalized; unreviewed predecessor explicitly excluded."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`GROWING_SCHUR_CARTIER_ZH.md`",
+          "after": "Pearson／carry 前稿（未整体审定，原文件仅作来源指纹）"
+        },
+        {
+          "before": "`ANOMALOUS_PEARSON_CAUCHY_CERTIFICATE.py`",
+          "after": "异常 Pearson 独立恒等式证书（源指纹）"
+        },
+        {
+          "before": "`CENTERED_CARTIER_CERTIFICATE.py`",
+          "after": "中心 Cartier 独立恒等式证书（源指纹）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_ACTUAL_A1_CORANK_INDEPENDENT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "8064a99b55053e96570556ae300ac946b28a44455ec1366cfbf717729ee8fc17",
+      "reading_copy_sha256": "84e0f17bc28c7eed1fec42f8ed1a6575904bc3bd5325a332016dcbd1759ce90a",
+      "editorial_changes": [
+        "Repository references normalized; unreviewed predecessor explicitly excluded."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`GROWING_SCHUR_CARTIER_ZH.md`",
+          "after": "Pearson／carry 前稿（未整体审定，原文件仅作来源指纹）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_VERIFIED_PEARSON_A1_PREREQUISITES_ZH.md",
+      "reviewed_source_sha256": "ce6b779ea2337dc33eb9ec40ff1be6f51583608f89ed4bdf56a6cd13b46afb43",
+      "reading_copy_sha256": "058247b8a50816faa3cc85121a9c6b95e08226ae3cb522806b634e5d0967afab",
+      "editorial_changes": [
+        "Repository references normalized; unreviewed predecessor explicitly excluded."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`GROWING_SCHUR_CARTIER_ZH.md`",
+          "after": "Pearson／carry 前稿（未整体审定，原文件仅作来源指纹）"
+        }
+      ]
+    }
+  ],
+  "additional_review_evidence_sha256": {
+    "bisector-hermite-family/audit_increment_independent.py": "8e923d401a63de8285b158e80eebfeb6b22de455e54c1839402d0e2a76ce3bf0",
+    "bisector-hermite-family/audit_increment_independent.txt": "0273bb2c3e7cfe711e3895be4b376c31380c2461591afca4918bd95dfd970be8",
+    "bisector-hermite-family/derive_increment.py": "79b94b4e0b93d13bc5e8232124590237e9160d5ad40ac3698171cccac4fcd906",
+    "bisector-hermite-family/derive_beta_state.py": "cb26440f411f5bdbfdddacdae10beaebe4dfbb2b419597beb5279ebe3266c715",
+    "bisector-hermite-family/derive_beta_state.txt": "54a09d7caf3ad8154a3c05e4ac8aff53a2520cef540c0324fffd02604b5257f9",
+    "bisector-hermite-family/derive_beta_state_root_check.txt": "54a09d7caf3ad8154a3c05e4ac8aff53a2520cef540c0324fffd02604b5257f9",
+    "full-euler-monodromy/audit_sixth_rows_independent.py": "f0ddceaf4c94f3dab9324ce28afc8f5eb2ee5c283d858965de5b9e11e1b965e7",
+    "full-euler-monodromy/derive_sixth_lowrows.py": "bbb266221366a96b07eca6af1a8be61b6bd1eb7d28ff2a6a643d435d657ef621",
+    "brown-period-stack-content/ANOMALOUS_PEARSON_CAUCHY_CERTIFICATE.py": "fe51cbff4b1290b1fc5a7f74822bfa728b7344a91442b3a535708e793a92dd8d",
+    "brown-period-stack-content/CENTERED_CARTIER_CERTIFICATE.py": "169fa29a02041d31a18ec1bfcbc518bf1ddd835e1742269d6aa85cb1497e2977",
+    "brown-period-stack-content/GROWING_SCHUR_CARTIER_ZH.md": "9a02380743b46a0748427bad95ebd35d08c9380a43a19c69b9cb9807d9164229"
+  }
+}

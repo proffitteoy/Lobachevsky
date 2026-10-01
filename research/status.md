@@ -167,3 +167,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 **一般主猜想仍未证明。** 新bisector同period的实际移位cofactor比已给出精确解析误差 exp(−g_K(λ)N+o(N))；真实完整分母ideal、cofactor分子带来的新素数及全部嵌入height预算尚未闭合，不能以N²领先容量冒充关系收益。Euler二倍平均得到一个实际新增target cusp，同一宽度下容量严格增加，但仍未胜过完整成本。Brown原整数B的moving-prime秩、joint-stack首层、精确radical lift与固定D切片均已审定；增长D时实际下一Schur/Bockstein与完整正内容、负范数阈值仍开放。
 
 详见[证明接口图第6节](structural-period/ACTIVE_PROOF_MAP_ZH.md#6-r27同period-cofactor新增cusp与实际下一层)。
+
+## R28 最新结论（2026-10-01）
+
+一般主猜想仍未证明。当前新结论是同一 bisector 的固定素数公共 content、整滤波接口及新素理想横截判据，奇 level 全互补参数的三段词完整分类，以及 Brown 实际 A₁ 的异常 Pearson–Cauchy 公式和一个严格余秩反例。精确约分后的 cofactor 分母 ideal、全嵌入净量与增长 D 的 whole-stack 正内容仍开放。
+
+[精确范围与当前依赖](structural-period/ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。

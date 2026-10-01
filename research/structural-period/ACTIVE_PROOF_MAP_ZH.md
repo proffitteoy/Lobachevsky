@@ -57,3 +57,25 @@
 - [实际period stack](BROWN_PERIOD_STACK_CONTENT_ZH.md)、[原B小阶Smith与大单位块](BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_ZH.md)、[radical lift](BROWN_RADICAL_LIFT_ZH.md)不以正Gram替换原矩阵；固定D结论不外推增长D。旧R26有限内容文件保持原样
 
 [本轮来源与阅读版指纹](R27_SOURCE_PROVENANCE.json)记录审定版本和编辑范围；MAIN/BLOCKER不变。
+
+## 7. R28：实际算术接口与完整三段词分类
+
+一般主猜想仍未证明。当前新结论是同一 bisector 的固定素数公共 content、整滤波接口及新素理想横截判据，奇 level 全互补参数的三段词完整分类，以及 Brown 实际 A₁ 的异常 Pearson–Cauchy 公式和一个严格余秩反例。精确约分后的 cofactor 分母 ideal、全嵌入净量与增长 D 的 whole-stack 正内容仍开放。
+
+### 同一 bisector 的算术推进
+
+[精确 Beta 增量与公共 content](BISECTOR_BETA_INCREMENT_CONTENT_ZH.md)给每个固定素理想的共同 quadratic content，保留实际原 A_n 和全部 U/V 约消；这不是移动素数或完整比值 height 的估计。[Beta 两状态与整系数滤波](BISECTOR_BETA_STATE_INTEGRAL_FILTER_ZH.md)覆盖所有和为1的整滤波，不依赖 Hankel 逆分子，但尚未给净量优势。[增长阶平方滤波界](BISECTOR_GROWING_SQUARE_FILTER_BOUND_ZH.md)只限制显示 moment 整格及其它嵌入 bounded 的预算，不是实际最小分母下界，也不排除 signed 方法。[新素理想横截判据](BISECTOR_NEW_PRIME_TRANSVERSAL_CRITERION_ZH.md)在 corank1、横截非零处精确给 scalar ratio 和最优滤波系数的完整 pole；满足条件素理想的全局 norm 总和仍未估计。
+
+### Euler：当前应使用最强分类
+
+[全参数三段词分类](EULER_ODD_LEVEL_ALL_PARAMETER_THREE_BLOCK_CLASSIFICATION_ZH.md)及[独立审读](EULER_ODD_LEVEL_ALL_PARAMETER_THREE_BLOCK_CLASSIFICATION_REVIEW_ZH.md)：奇 M≥3、非零 canonical primitive 方向、仅原 η_c=0、任意实 0<β<1 和整数 m,n,r，B^m A^r B^nY 在 origin 经有限覆盖全纯，当且仅当 r=0 且 M|(m+n)，或 r≠0 且 M|m、M|n。因此全部互补参数的 BAB⁻¹ 均排除。
+
+[剩余 period 行](EULER_SIXTH_PARAMETER_REMAINING_PERIOD_ROWS_ZH.md)、[一次 Euler 常数像](EULER_SIXTH_FIRST_EULER_CONSTANT_OBSTRUCTION_ZH.md)、[六分之一完整排除](EULER_SIXTH_PARAMETER_FULL_ORIGIN_EXCLUSION_ZH.md)保留为证明依赖与历史阶段；其当时未闭合的三段词问题已由后续分类解决。该结论不分类偶 level、neutral 改造输入或任意长交错词，更不是全部 Euler 方法的不可能性定理。
+
+### Brown：实际压缩已明确，普适单位捷径有诊断反例
+
+[中心 Cartier 与本原角](BROWN_CENTERED_CARTIER_PRIMITIVE_ANGLES_ZH.md)、[异常 Pearson–Cauchy](BROWN_ANOMALOUS_PEARSON_CAUCHY_ZH.md)及[共同独立审读](BROWN_ANOMALOUS_CENTERED_INDEPENDENT_REVIEW_ZH.md)保持原 signed full-grid、实际角、原格与边界项。[自足前置证明](BROWN_VERIFIED_PEARSON_A1_PREREQUISITES_ZH.md)逐项补齐实际所用 Pearson 边界、carry 与 Schur；未整体审定的旧编译稿不作为前提。将压缩识别为完整实际 A₁ 必须保留 γ_p 为单位及匹配饱和前提；observability 不推出压缩非退化。
+
+[实际余秩诊断](BROWN_ACTUAL_A1_CORANK_INDEPENDENT_REVIEW_ZH.md)用 M=8、D=3、J=6、p=41、q=(1,1) 严格给 rank B=2、rank A₁=13/14；附[完整矩阵证书](BROWN_ACTUAL_A1_CORANK_CERTIFICATE.json)及[独立原弦复算](BROWN_INDEPENDENT_M8_P41_A1_CERTIFICATE.py)。它只反驳无额外条件的“所有原方向、所有窗口 A₁ 均为单位”命题。q=(1,1) 的实际 period 为正，故不能据此反驳以未知关系 Ξ_q=0 为前提的命题；下一 Schur、增长 D 秩与 whole-stack 正内容仍开放。
+
+[本轮来源与阅读版指纹](R28_SOURCE_PROVENANCE.json)保留审定源和编辑范围；MAIN/BLOCKER不变。

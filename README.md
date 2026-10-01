@@ -61,3 +61,5 @@
 同轮补充：[新的degree-2角平分线Hermite族](research/structural-period/PRIMITIVE_BISECTOR_HERMITE_ZH.md)已审定，覆盖全M的原period小量、原K显示格、最终非零及bounded conjugates。它改变了辅助族；当前9h显示预算仍未得到负范数净量。
 
 2026-10-01：[R27同period cofactor、Euler新增cusp与Brown实际下一层](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#6-r27同period-cofactor新增cusp与实际下一层)。一般主猜想仍未证明；完整分母ideal、全嵌入预算和增长D的下一Schur仍待闭合。
+
+2026-10-01：[R28 实际算术接口与奇 level 全参数三段词分类](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。主猜想、完整 cofactor ideal 及增长 D whole-stack 内容仍未闭合；Brown 余秩反例只否定无条件普适单位捷径。

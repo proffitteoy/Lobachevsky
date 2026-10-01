@@ -331,3 +331,7 @@ ordinary Ind的完整wreath证明和polar最高列取消均有自足逐式审稿
 - Timothy Ferguson，[Rational Approximations via Hankel Determinants](https://arxiv.org/abs/2003.10616v1)，2020，印刷p2 Theorem1。一般Hankel cofactor与Hilbert投影逼近是已有方法；[当前应用](../research/structural-period/BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_ZH.md)另证本题signed分布和随N移位的统一正定，未取得算术height阈值
 - Dettweiler–Reiter，[On the middle convolution](https://arxiv.org/abs/math/0305311)，2003，特别Lemma6.11；[实际residue审查](../research/structural-period/EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md)不将不可约满秩定理套给可约输入
 - 既列Krattenthaler与Forrester–Warnaar仅用于指定determinant／beta identity；[原B审查](../research/structural-period/BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_REVIEW_ZH.md)保持二维原整数B，不以经典正Gram替换
+
+## R28 Pearson–Cauchy 的文献边界（2026-10-01）
+
+U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applications 122/123/124，1039–1097，[作者站点全文](https://math.bgu.ac.il/~paf/bezoutians.pdf)。共同审读核查 §2 Theorem 2.1、§3 Theorem 3.2 的 scalar polynomial model 与 Bezoutian 识别；不能直接套用于当前重谱及非不变 radical 压缩以证明非退化。见[完整审读范围](../research/structural-period/BROWN_ANOMALOUS_CENTERED_INDEPENDENT_REVIEW_ZH.md)。

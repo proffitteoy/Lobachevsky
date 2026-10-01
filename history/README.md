@@ -231,3 +231,7 @@ Python 3.12.0rc3、SymPy 1.14.0在隔离副本完成本轮全部精确回归。�
 ## 2026-10-01 R27 同period与实际下一层
 
 本次保留所有先前正文与纠正，MAIN/BLOCKER未改。基线为 af3cf9bf3a8764ac9209fc5cced42afce6e0173e；[来源记录](../research/structural-period/R27_SOURCE_PROVENANCE.json)区别审定源稿和阅读字节。[证明接口图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)列精确解析收益、实际新增闭路及下一Schur的剩余缺口；这些结果不构成一般主猜想证明，文件数不衡量证明进度。
+
+## 2026-10-01 R28 实际算术接口与三段词分类
+
+基线 f4456fefd0f33eb42ab575959e0d18ffa52b6dc5；[来源记录](../research/structural-period/R28_SOURCE_PROVENANCE.json)保留各已审源及阅读版指纹。所有既有历史正文、MAIN/BLOCKER和无关改动原样保留。进展按具体数学结论与边界衡量，不按报告数量。
