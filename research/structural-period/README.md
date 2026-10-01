@@ -318,3 +318,12 @@ At the target, only the analytic F projection Y c_F is evaluated, not the genera
 [Fixed-direction transfer test](hankel-transfer/FAUZAN_HANKEL_TRANSFER_TEST_ZH.md) is accepted with its [hash-bound independent review](hankel-transfer/FAUZAN_HANKEL_TRANSFER_INDEPENDENT_REVIEW_ZH.md). The frozen report retains its pre-review status; the paired review verifies the finite-jet translation obstruction, formal prime-block closure criterion and an explicit negative square moment for the natural M=12 mixed-direction measure. These statements exclude only the specified direct scalar transfer, not vector functionals, shifted moments, alternative auxiliary families or the original conjecture.
 
 [Source provenance](hankel-transfer/SOURCE_MANIFEST.json) distinguishes the external paper, fixed companion code, external CI and original deductions. No claim of a full independent audit of the external irrationality proof is made. [Original exact checks](hankel-transfer/check_exact_transfer.py) use only the Python standard library and reproduce [the recorded output](hankel-transfer/exact-checks.json). Third-party source caches and papers are not redistributed.
+
+
+### Constructive periodic-vector repair and scalar return
+
+[Periodic functional construction](periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_AND_RETURN_LEMMA_ZH.md), with [independent review](periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_INDEPENDENT_REVIEW_ZH.md), replaces the impossible finite local-jet repair by finite nonlocal residue-class channels. Its full prime identity retains near, far and polynomial corrections, including conductor primes and nonpositive integer poles.
+
+Intermediate period labels need not vanish: exact return to K[X_q], or more generally K+(X_q), is a sufficient final constant-term criterion under the original single relation. It is not a necessary condition for every possible numerical algebraicity claim. The same coefficient-wise valuation bound then applies to the returned constant. Safe denominators are explicit, but no positive matrix, nonzero growing determinant, adequate decay or all-place net gain has been established.
+
+[Original standard-library checks](periodic-functional/check_periodic_functional_exact.py) reproduce [2,382 general checks and the M12 example](periodic-functional/exact-checks.json); [provenance](periodic-functional/PROVENANCE.json) records the review-driven scope repairs.

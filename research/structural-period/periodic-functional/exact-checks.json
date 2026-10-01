@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "scope": "finite exact implementation QA; universal claims are proved in report; no period numerics",
+  "arithmetic": "Python standard-library fractions only",
+  "checks": {
+    "translation_tail": 285,
+    "prime_tail": 1140,
+    "tag_semigroup": 612,
+    "polynomial_translation": 135,
+    "full_translation": 15,
+    "full_prime": 60,
+    "denominator": 135
+  },
+  "total_general_assertions": 2382,
+  "M12_single_pole": {
+    "H5_rational": "-284/225",
+    "H5_sqrt3": "15/16",
+    "C5_rational": "-11/9",
+    "C5_sqrt3": "15/16",
+    "near_period_coefficients": [
+      "2/25",
+      "-1/25"
+    ],
+    "far_period_coefficients": [
+      "-27/25",
+      "51/25"
+    ],
+    "sum_period_coefficients": [
+      "-1",
+      "2"
+    ]
+  },
+  "not_tested": [
+    "period values",
+    "positivity",
+    "nonzero growing determinants",
+    "decay",
+    "all-prime net budget"
+  ]
+}

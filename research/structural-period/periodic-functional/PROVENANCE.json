@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-01",
+  "status": "revised scope statements after independent review; final review pending",
+  "scope": "local original math and original standard-library exact checks; no remote writes; no third-party code execution",
+  "files": [
+    {
+      "kind": "input",
+      "path": "lobachevsky-hankel-transfer/FAUZAN_HANKEL_TRANSFER_TEST_ZH.md",
+      "bytes": 15424,
+      "sha256": "233655bb7e35cfa5f991d69db946c610c4cd669791170bdc744eafdf5d80d5ed"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hankel-transfer/FAUZAN_HANKEL_TRANSFER_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 7577,
+      "sha256": "2d931f8d9048c41623ad2c829696fe4b8e98f4e08fa15a49e627cf8d0cd07b3d"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_AND_RETURN_LEMMA_ZH.md",
+      "bytes": 20381,
+      "sha256": "e3b69f46dd333a53b483f8ef24e7aaa319b8f9e9dd065e20ed0d5231ab644d56"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-periodic-functional/check_periodic_functional_exact.py",
+      "bytes": 4889,
+      "sha256": "90fa3fb4fd1d439ba37c469c93627210ca27a7c1e8fee1143a677692e331262b"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-periodic-functional/exact-checks.json",
+      "bytes": 904,
+      "sha256": "8ac92f21333a12c22856e40e3d7738380d519b89a31200c17e437a49e3c4696a"
+    }
+  ],
+  "proved_interfaces": [
+    "finite residue-class translation correction",
+    "Bernoulli polynomial extension and mean correction",
+    "all-prime including conductor-prime label and pole-multiplication formula",
+    "minimal invariant relation ideal criterion",
+    "final single-variable return and coefficient-wise constant-term valuation lemma",
+    "safe full coefficient denominator certificate"
+  ],
+  "not_claimed": [
+    "invariant scalar quotient for generic q",
+    "algebraicity of intermediate far or near blocks",
+    "positivity",
+    "nonzero growing determinant",
+    "analytic decay",
+    "positive net budget",
+    "original conjecture"
+  ],
+  "revision": {
+    "original_report_sha256": "f3420844acadc19d3f65b0ffdf2306999ad63a8e71adf9257962908147528d24",
+    "change": "Clarify sufficient rather than necessary scalar return, add K+(X_c) criterion, distinguish nonzero from nonalgebraic."
+  }
+}
