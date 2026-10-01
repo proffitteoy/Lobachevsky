@@ -1,0 +1,17 @@
+{
+  "scope": "Exact coefficient and rational-inequality checks; no numerical period evaluation and no Lean run",
+  "M": 12,
+  "q": [
+    1,
+    -2
+  ],
+  "P5q": [
+    -2,
+    1
+  ],
+  "direction_determinant": -3,
+  "negative_square_degree": 100,
+  "moment_matrix_size": 101,
+  "strict_rational_upper_bound": "-38287/65536000",
+  "all_checks_passed": true
+}

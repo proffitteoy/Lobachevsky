@@ -311,3 +311,10 @@ Deleting the first algebraic fundamental-coordinate under the assumed relation d
 [Star-cut RH construction](rh-interface/STAR_RH_NORMALITY_DRAFT_ZH.md) must be read with the [independent domain and algebraic repair](rh-interface/STAR_RH_NORMALITY_INDEPENDENT_REVIEW_ZH.md), Sections 3, 6 and 8. This supplies normality, exact jumps, determinant one and a rational polynomial gauge to the full original columns. The sphere domain includes infinity; open-edge boundary regularity and all-sector endpoint bounds are explicit.
 
 At the target, only the analytic F projection Y c_F is evaluated, not the generally divergent full Y. No positive-weight asymptotic theorem, uniform gauge cost, recessive connection or adequate exponential decay is established. Frozen draft status is retained; the paired review supplies the precise admissibility conditions needed for the accepted interface.
+
+
+### Positive-moment method: scoped cyclotomic transfer test
+
+[Fixed-direction transfer test](hankel-transfer/FAUZAN_HANKEL_TRANSFER_TEST_ZH.md) is accepted with its [hash-bound independent review](hankel-transfer/FAUZAN_HANKEL_TRANSFER_INDEPENDENT_REVIEW_ZH.md). The frozen report retains its pre-review status; the paired review verifies the finite-jet translation obstruction, formal prime-block closure criterion and an explicit negative square moment for the natural M=12 mixed-direction measure. These statements exclude only the specified direct scalar transfer, not vector functionals, shifted moments, alternative auxiliary families or the original conjecture.
+
+[Source provenance](hankel-transfer/SOURCE_MANIFEST.json) distinguishes the external paper, fixed companion code, external CI and original deductions. No claim of a full independent audit of the external irrationality proof is made. [Original exact checks](hankel-transfer/check_exact_transfer.py) use only the Python standard library and reproduce [the recorded output](hankel-transfer/exact-checks.json). Third-party source caches and papers are not redistributed.

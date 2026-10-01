@@ -1,0 +1,123 @@
+{
+  "checked_utc": "2026-10-01T15:07:31Z",
+  "repository": "mo271/Zeta5",
+  "commit": "7fe736760f4b96bfdb4334b68e3b3124ecbe10b0",
+  "handling": "Read-only source inspection. No third-party installation, build, or execution. PDF and extracted text are not part of deliverables. Original exact-check Python script executed independently.",
+  "code_license": "Apache-2.0",
+  "paper": {
+    "url": "https://zenodo.org/records/22826419",
+    "title_page_date": "2026-09-17",
+    "version": "v1",
+    "rights": "All rights reserved",
+    "sha256": "a42c05ccc46b9a7c36428913453c4617202c59109713ba20f464ab9ec640d0da",
+    "md5": "30dafe4adbb13a79f202e94a046c8c8d",
+    "pages": 32,
+    "render_checked_pages": [
+      5,
+      7
+    ]
+  },
+  "external_ci_source": "GitHub Actions status inspected at the pinned commit; not locally rerun",
+  "files": [
+    {
+      "file": "Apery/Arith/DirectBound.lean",
+      "sha256": "e0763eab1186e763c924c9dc254ac39ed07727b345b8ff4f9baf581ca8ebeef6",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Arith/DirectBound.lean"
+    },
+    {
+      "file": "Apery/Arith/DirectPoly.lean",
+      "sha256": "97bfb2fe0461c199808c09ef9b74db9903ef7807dbb8bd0aa84102eb5f9ac0e7",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Arith/DirectPoly.lean"
+    },
+    {
+      "file": "Apery/Arith/IntPoly.lean",
+      "sha256": "c76db89b16717b0bbecba1f35d3d08212936925f98419443f04b28e2db5a82a1",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Arith/IntPoly.lean"
+    },
+    {
+      "file": "Apery/Arith/LowRank.lean",
+      "sha256": "7529fc7a7bcf2a579595ab8a63455fb2e5aac22e2716861d31ade65908ed8a01",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Arith/LowRank.lean"
+    },
+    {
+      "file": "Apery/Arith/OuterEntryMain.lean",
+      "sha256": "2d05a67707da1bd4b091ef15cde7c662100dc64eab761c1a5af7bc177839d505",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Arith/OuterEntryMain.lean"
+    },
+    {
+      "file": "Apery/Arith/PoleFun.lean",
+      "sha256": "e4a67ef1941dc515e5796c48ce4631c2b8532542268252e740f1bfc56d736e36",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Arith/PoleFun.lean"
+    },
+    {
+      "file": "Apery/Arith/Pullback.lean",
+      "sha256": "91bd7b0c607286e54c876c94170291cbaf3d1a3d4558f11798bf715b84091f77",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Arith/Pullback.lean"
+    },
+    {
+      "file": "Apery/Arith/TauBound.lean",
+      "sha256": "d62efec8bd92978cd9021ba68c9ef2940ee5cad7d1a5779dfa7f24d70a5fafc2",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Arith/TauBound.lean"
+    },
+    {
+      "file": "Apery/Construction.lean",
+      "sha256": "3d68e36fd05c72ebed98b1f50d031bae46d6d68b20bc87f7e24306a293a804b1",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Construction.lean"
+    },
+    {
+      "file": "Apery/Criterion.lean",
+      "sha256": "21ecd2dd72b780c8734062d0a838bdeef2bbd4ee2325619e526248f6ca006473",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Criterion.lean"
+    },
+    {
+      "file": "Apery/Growth/Constants.lean",
+      "sha256": "49c7bc6ad2bb8b6675cf0616a0aaf056c30a1121f051f0bd754644f2c0b03cf2",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Growth/Constants.lean"
+    },
+    {
+      "file": "Apery/HermiteFormula.lean",
+      "sha256": "b0f70e33b415555196a695c4bd8065c3b4b3917fd4d41c69489bc3771e86b7c5",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/HermiteFormula.lean"
+    },
+    {
+      "file": "Apery/Main.lean",
+      "sha256": "e2c92d4eb7b3872b21acb5f2fed6a662b4f3a06cde7839ae5be829e4eb7d3531",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Main.lean"
+    },
+    {
+      "file": "Apery/MainEstimate.lean",
+      "sha256": "744660afa730c7161bd11be267baa9d95d01b4512cdfd1a700e8e90df45036f0",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/MainEstimate.lean"
+    },
+    {
+      "file": "Apery/Norm.lean",
+      "sha256": "7f270acf675a858f9a9c2c153ebb113923f67aa02234ba756f23fd1ad56d5a18",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Norm.lean"
+    },
+    {
+      "file": "Apery/Normalization.lean",
+      "sha256": "8d64d6f5576ed4cad9e9f44904ecbc7e7881b170ab5c1a738c2689a8b2161965",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Normalization.lean"
+    },
+    {
+      "file": "Apery/Positivity.lean",
+      "sha256": "3af77e4c7cc401fda76eeed093be147bceed88f5fa8ccc20b02a80e0bc3dc5d2",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/Positivity.lean"
+    },
+    {
+      "file": "Apery/RealBound.lean",
+      "sha256": "99ae38b30756a48e254189a10e0d369e560adce36c55f0c998c448bbdad68a59",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/Apery/RealBound.lean"
+    },
+    {
+      "file": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/LICENSE"
+    },
+    {
+      "file": "README.md",
+      "sha256": "69047fa5181ebe835862047d5f9bdb8f4ed60b0ff203d7026d023687880225e5",
+      "url": "https://github.com/mo271/Zeta5/blob/7fe736760f4b96bfdb4334b68e3b3124ecbe10b0/README.md"
+    }
+  ]
+}
