@@ -1,0 +1,393 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "e2196fef88a01b9d15fc489d46c4cccceee1283f",
+  "base_tree": "4bf605340c6114ee184ffb3a908fe08be8e944df",
+  "scope": "Reviewed sources and three exact runnable scripts only; conjecture unproved. Full-E versus angular transfer, real Plucker unit versus small-prime/global height, coordinate gauge versus unchanged actual function, restricted all-word noncancellation and D-squared decay versus unknown module costs preserved.",
+  "files": [
+    {
+      "path": "BISECTOR_DENSE_FIVE_AUXILIARY_ARITHMETIC_ZH.md",
+      "reviewed_source_sha256": "43570a1483c8c5ded9b609ea8eb3e4539e3af67091a6ecb8eb2a28be57548428",
+      "reading_copy_sha256": "6eac4577d6d36e64aa767a6b38e3664a75e5ffb8df475e534212b4591ed687f0",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "状态：供独立审查。",
+          "after": "状态：已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_FIVE_AUXILIARY_ARITHMETIC_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_FIVE_AUXILIARY_ARITHMETIC_REVIEW_ZH.md",
+      "reviewed_source_sha256": "68bfb81b480b4ac4f5d254ca2aeb53abb8c4beff630b6bd1301ddc8664155281",
+      "reading_copy_sha256": "515e12d4e8c284f56101bc99bb8afcb7b34b484469991407d096fe75add08aa6",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_DENSE_FIVE_STATE_TRANSFER_ZH.md",
+      "reviewed_source_sha256": "85c428d7518c7cd55a91ff66e8ff5cbeb3a96c3318bdf46fc87fd00b643a83d6",
+      "reading_copy_sha256": "28c0b245ddaa05e49405f291ff8c6f8ade85ca3704737ca79759cb1abc8fd771",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "状态：供独立审查。",
+          "after": "状态：已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_FIVE_STATE_TRANSFER_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_FIVE_STATE_TRANSFER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "c9301eb31299909e389e5424b3c330117524e6ae6132019ff947dcb525e1c54e",
+      "reading_copy_sha256": "c9c1de4ec6175dd0bb583620b8f900139fae4bc574ecddf735b7c64cd6f57c29",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_DENSE_ZERO_START_PLUCKER_ZH.md",
+      "reviewed_source_sha256": "825e258ca0c808ed79573b6697702896a08bf8e2106ee09b6b53f93b9c250af1",
+      "reading_copy_sha256": "09f566d8d155814f5891fddeb4e7fd49642cbb2035961df38df21adaca277624",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "状态：供独立审查。",
+          "after": "状态：已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_ZERO_START_PLUCKER_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_ZERO_START_PLUCKER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "645322bee8e756ddc4152798008b24df0bbbc1dd9088690e6f8783c7f5e6070b",
+      "reading_copy_sha256": "50a1189480d50f244e53a01a094d9057b97d3c822185b18812b209a40f569d3c",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_DENSE_FULL_FUNDAMENTAL_CONTENT_ZH.md",
+      "reviewed_source_sha256": "c72fadbc241c2d182401e4fa2a3c115c77d87418d7991b578b04bc98413bc3bc",
+      "reading_copy_sha256": "9bc0c3142e77a7496bce3396e1a4b1e20c11b9e179f83034d4470f011a638b82",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "状态：供独立审查。",
+          "after": "状态：已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_FULL_FUNDAMENTAL_CONTENT_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_FULL_FUNDAMENTAL_CONTENT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "631543aa54a65a8e64c70fbf62008fe26896559b78b9be13a37ab92ebb893765",
+      "reading_copy_sha256": "b8fdef6f5c955d6b2a42d105addd0f759cec8b97a11921eaf36643a133d487cb",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_PRIME_AFFINE_TRANSPORTED_LOW_LOG_INTERFACE_ZH.md",
+      "reviewed_source_sha256": "1a8a302e98e2f469bcf2e8ce903dd93ee81b27236335c233fe35f83e6100c1ac",
+      "reading_copy_sha256": "4dafc2d34928ccd2fb13390651bc38e5c724b1af32f26cd6c0c83c200500f37f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_PRIME_AFFINE_TRANSPORTED_LOW_LOG_INTERFACE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_PRIME_AFFINE_TRANSPORTED_LOW_LOG_INTERFACE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "a5351c53fca80c6a5ad076c2a64bc10cae9668fc96124bc0cbf282a9d5774d5f",
+      "reading_copy_sha256": "673897112e8f8805972b570917de3469f2089bc7368ed8977ceb1b922cf49643",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_TARGET_GAUGE_SINGLE_REMAINING_PERIOD_ROW_ZH.md",
+      "reviewed_source_sha256": "eda675de9921fcc9155872b56a08fc0cd11cae4f96b29b676528a610826e2005",
+      "reading_copy_sha256": "53f5830f7b781892579628df4dbba21c4cc3c1d49bef22649f1ff398117ebc04",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_TARGET_GAUGE_SINGLE_REMAINING_PERIOD_ROW_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_TARGET_GAUGE_SINGLE_REMAINING_PERIOD_ROW_REVIEW_ZH.md",
+      "reviewed_source_sha256": "92dcfcdd9be69b269bcba24a838d2de8d475e98f2719e45559107a4580a459f7",
+      "reading_copy_sha256": "8f51ab3bdca04b1c1ec50e8af49e3555fb4c71e48299fac4c1df958aa7569669",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿不属 R34 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_target_gauge_rows.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "EULER_AXIS_AFFINE_FORCING_NONCANCELLATION_ZH.md",
+      "reviewed_source_sha256": "af08ae1ddf8de7219f147edffb5432b029d37d54c5978b57f55409883e0eaef1",
+      "reading_copy_sha256": "b45f1d52fdd95bcdebcf2a357599af1f1ab7be8370524a599a0d5968eb5208cb",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新结构定理，待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_AXIS_AFFINE_FORCING_NONCANCELLATION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_AXIS_AFFINE_FORCING_NONCANCELLATION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "16cdc1f5e06120139fd0ca2962e9eda2833888405205cb32007cb73b685b9844",
+      "reading_copy_sha256": "3f158c9a90e4787b2a90b9ebe5228142af0274835d705880b73d994d686168b4",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md",
+      "reviewed_source_sha256": "feeabce8847024174a4b514ce4a091673bb498fb493a985dfe727e13dea0dd0d",
+      "reading_copy_sha256": "0951b815ab23735ca59f732b5b18a97ff22043f348ffa3fce22ae90d0925bdbb",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BIVARIATE_FULL_SCHUR_RATE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_FULL_SCHUR_RATE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "614e4352e322630369a24d9c33e0083f04e1f4a32f1864c6e61e149730f721b9",
+      "reading_copy_sha256": "f0cd0b9a6c3a6e94e404b2cc0942efb9c380e8b0f611d12010d67719ba2bf288",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿不属 R34 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_bivariate_full_schur.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_EXACT_PERIOD_FORMS_ZH.md",
+      "reviewed_source_sha256": "1893a2114babc6d67a0f2dfbcfd4fe792d3dbbe9499f049eae418d3f2df688c8",
+      "reading_copy_sha256": "b3a021ff3702fb8441badb6c5ca9d80f349bffc5bbbfb6d17b9085fa1aa647f4",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BIVARIATE_EXACT_PERIOD_FORMS_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_EXACT_PERIOD_FORMS_REVIEW_ZH.md",
+      "reviewed_source_sha256": "85c7c3d9cad9724e8905fa0943798a76cb054170ad826ee9351f81ca35d5d059",
+      "reading_copy_sha256": "0a3685cca9d132a22613a6d14c7f7c7b44a64da5bd3e864e901bc1605df9887f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿不属 R34 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_bivariate_period_forms.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_BILINEAR_HILBERT_BLOCK_ZH.md",
+      "reviewed_source_sha256": "11efa268995aba1d2d40bc7a523aa51d2a9123822581081f5ef9c35b5f55d880",
+      "reading_copy_sha256": "457ba0933bcdc70d442ea771a56139b9d1df1245beb6b007511dad809a9c5f8c",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BIVARIATE_BILINEAR_HILBERT_BLOCK_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_BILINEAR_HILBERT_BLOCK_REVIEW_ZH.md",
+      "reviewed_source_sha256": "81164f7332964c1860691412b01d4a85b0455f79e4aa7e4da70440994e8431f9",
+      "reading_copy_sha256": "3b13e527cec5520fb4ae28a56d8c9632940d9432a39449ca8a08170acf21cc30",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "本稿不属 R34 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_bivariate_bilinear_block.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "check_dense_five_state_transfer.py",
+      "reviewed_source_sha256": "ebb6f8eed5029b92457850a72a531b8a3a6adc7e9965660a4615dc3fd79f8a65",
+      "reading_copy_sha256": "ebb6f8eed5029b92457850a72a531b8a3a6adc7e9965660a4615dc3fd79f8a65",
+      "editorial_changes": [
+        "None; exact runnable dependency copied byte-for-byte."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "check_dense_zero_start_transfer.py",
+      "reviewed_source_sha256": "0be7649a1aad6d6a3415f6f678731cda918b37bd3c86e3a5e768a63be87ec6d7",
+      "reading_copy_sha256": "0be7649a1aad6d6a3415f6f678731cda918b37bd3c86e3a5e768a63be87ec6d7",
+      "editorial_changes": [
+        "None; exact runnable dependency copied byte-for-byte."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "check_dense_full_fundamental.py",
+      "reviewed_source_sha256": "6cb0410e449e745abb2b4c99e60033204fc7eb8531170773b06fe78cb712fcfd",
+      "reading_copy_sha256": "6cb0410e449e745abb2b4c99e60033204fc7eb8531170773b06fe78cb712fcfd",
+      "editorial_changes": [
+        "None; exact runnable dependency copied byte-for-byte."
+      ],
+      "exact_presentation_changes": []
+    }
+  ],
+  "additional_review_evidence_sha256": {
+    "full-euler-monodromy/audit_target_gauge_rows.py": "f8f0fd5c6db51e342b959c8f42eee241d9b6a5d433ceff24dcc92c6772a76932",
+    "brown-period-stack-content/audit_bivariate_full_schur.py": "dff1c58d43d824bf9c40af44437625530319fba234122cdbd0e4c2ee4f5877bc",
+    "brown-period-stack-content/audit_bivariate_period_forms.py": "86d413e9b5712d1073e03e85fd154eaa0f4ca4bd74cfdea572278f9b521cccc0",
+    "brown-period-stack-content/audit_bivariate_bilinear_block.py": "8157e3d47f1e77110f1139925765e67a0c378dca8dffe793c180f9c76c0b759b"
+  },
+  "required_runnable_scripts": [
+    {
+      "path": "check_dense_five_state_transfer.py",
+      "sha256": "ebb6f8eed5029b92457850a72a531b8a3a6adc7e9965660a4615dc3fd79f8a65",
+      "command_from_repository_root": "python3 research/structural-period/check_dense_five_state_transfer.py",
+      "python_imports": [
+        "sympy",
+        "math"
+      ],
+      "adjacent_dependencies": [],
+      "requirements": "Python3 and SymPy; do not use -O.",
+      "verified_python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "verified_sympy_version": "1.14.0",
+      "verified_exit_code": 0,
+      "verified_stdout": "PASS exact full Q and harmonic-plus-polynomial B transfer: 4 2\nPASS exact full Q and harmonic-plus-polynomial B transfer: 5 -2\nPASS exact full Q and harmonic-plus-polynomial B transfer: 6 3/2\nPASS determinant factorial-ratio identity in all test cases\n",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "check_dense_zero_start_transfer.py",
+      "sha256": "0be7649a1aad6d6a3415f6f678731cda918b37bd3c86e3a5e768a63be87ec6d7",
+      "command_from_repository_root": "python3 research/structural-period/check_dense_zero_start_transfer.py",
+      "python_imports": [
+        "check_dense_five_state_transfer",
+        "sympy",
+        "math"
+      ],
+      "adjacent_dependencies": [
+        "check_dense_five_state_transfer.py"
+      ],
+      "requirements": "Python3 and SymPy; do not use -O.",
+      "verified_python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "verified_sympy_version": "1.14.0",
+      "verified_exit_code": 0,
+      "verified_stdout": "PASS zero-start full Q/B, determinant and parity: 0\nPASS zero-start full Q/B, determinant and parity: 1\nPASS zero-start full Q/B, determinant and parity: 2\nPASS zero-start full Q/B, determinant and parity: 3\nPASS zero-start full Q/B, determinant and parity: 4\nPASS agrees with reviewed positive-index transfer\n",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "check_dense_full_fundamental.py",
+      "sha256": "6cb0410e449e745abb2b4c99e60033204fc7eb8531170773b06fe78cb712fcfd",
+      "command_from_repository_root": "python3 research/structural-period/check_dense_full_fundamental.py",
+      "python_imports": [
+        "check_dense_five_state_transfer",
+        "sympy",
+        "math"
+      ],
+      "adjacent_dependencies": [
+        "check_dense_five_state_transfer.py"
+      ],
+      "requirements": "Python3 and SymPy; do not use -O.",
+      "verified_python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "verified_sympy_version": "1.14.0",
+      "verified_exit_code": 0,
+      "verified_stdout": "funddet 0 PASS\nfunddet 1 PASS\nfunddet 2 PASS\nfunddet 3 PASS\nfunddet 4 PASS\n",
+      "source_bytes_unchanged": true
+    }
+  ]
+}

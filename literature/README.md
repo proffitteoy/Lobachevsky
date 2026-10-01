@@ -374,3 +374,10 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - W. Zudilin，Quadratic transformations and Guillera’s formulae for 1/π²，[arXiv:math/0509465v2](https://arxiv.org/pdf/math/0509465)，2006-04-30修订，Theorem1式(5)。本题逐项核对终止指标、无零denominator及factorial normalization；只改写H_N，不自动变换full harmonic remainder
 - P. Garrett，[Heisenberg groups over finite fields](https://www-users.cse.umn.edu/~garrett/m/repns/notes_2014-15/05_finite_heisenberg_ssw.pdf)，2014-10-19讲义，§7作为finite quadratic representation背景；本题intertwiner、谱、实际companion及selected-field descent直接证明。Eisenstein parity继续使用既列Berndt–Straub，原G/η规范另核
 - Brown的新Hilbert inverse、Legendre log projection、endpoint corner与rank-k ideal结论均在正文和独立审读自足展开；不由已有fixed-degree Christoffel公式自动推出inverse费用或整个Schur谱的指数衰减
+
+## R35 一手输入与精确可运行证据（2026-10-01）
+
+- 重新核对已列Heckman [Tsinghua Lectures](https://www.math.ru.nl/~heckman/tsinghua.pdf)，2015-12-08，§3.2 Theorem3.8及Levelt说明。零启动parity证明只在避开4N或6N共振的generic参数上用不可约性，再以rational matrix identity特殊化；不声称整数N模块不可约
+- Dense的full E/Q/B transfer由实际rational-function/Abel边界证明，不能只引用angular hypergeometric表示。三份exact SymPy脚本及其相互import均已发布，有限核验与all-N推导的角色分别记录
+- Euler的Fricke/distribution、Bernoulli原模块与target gauge沿用已列原Eichler来源和已审实际规范；本轮all-word axis-affine正交为直接group-ring证明，不借未验证表示论分类
+- Brown的arcsine/Schur主率、exact Li₁/Li₂ closure及tensor-Hilbert complementary-minor恒等式均在正文及配套独立审读展开；它们不提供未证明的actual cofactor-module upper。既有参考条目不重复登记

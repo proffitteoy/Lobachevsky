@@ -75,3 +75,5 @@
 2026-10-01：[R33 大M真实signed渐近、dense scalar filter、受限Euler排除与rank-one cofactor理想](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。一般主猜想仍未证明；新空间的完整cofactor费用尚未闭合。
 
 2026-10-01：[R34 dense完整递推及block独立、同conductor neutral与新Hilbert/双积分空间](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。一般主猜想仍未证明，真实cofactor/gcd及完整范数预算尚未闭合。
+
+2026-10-01：[R35 完整五状态、单period剩余行、prime forcing非消去与双变量Hilbert接口](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)。一般主猜想仍未证明；同q scalar isolation和完整actual cofactor预算尚未获胜。

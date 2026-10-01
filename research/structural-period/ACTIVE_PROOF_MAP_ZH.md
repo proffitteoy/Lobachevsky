@@ -288,3 +288,47 @@
 该radical在物理corner(1,1)消失，Schur complement必须保留确切constrained corner mode，满足cD^(−4h−4)≤λ_corner≤CD^(−4)。至少一个mode不能指数衰减；这也不决定全部增长维数Schur spectrum或determinant。最终相对covolume恒等式保留完整rank-(2D+1) cofactor module及detC新prime；固定sign系数在增长rank预算中也不能当O(1)总费。未审bivariate Szegő及其它后续不纳入本轮。
 
 [审定源、阅读版及运行证书记录](R34_SOURCE_PROVENANCE.json)。MAIN/BLOCKER及全部历史正文保持不变，一般主猜想未证明。
+
+## 14. R35：完整五状态、单period行与双变量算术接口
+
+一般主猜想仍未证明。Dense五辅助现在有真正full-E transfer、零启动实Plücker大素数unit及实际fundamental matrix的全prime线性content/entry界，但尚无获胜的同q scalar isolation。Euler把完整low-log条件分离为有理行和唯一剩余period行，并证明prime axis-affine的全word forcing非消去；没有新固定环。Brown已得含corner的完整D² Schur衰减、full Φ(xy)明确period closure及bilinear tensor-Hilbert接口，但实际cofactor module费用仍未知。
+
+### Dense五状态：实际完整函数与全prime界，尚非scalar norm胜利
+
+[五个完整auxiliaries](BISECTOR_DENSE_FIVE_AUXILIARY_ARITHMETIC_ZH.md)保留harmonic和polynomial Abel tails，修正odd projection正号，得到同原Ξ的五个实period/remainder pairs。对p>5N、p∤M，五个实际period coefficients的local ideal为unit；这尚不控制small-prime exponents、全域Bezout height或同时scalar isolation。
+
+[真正full-state transfer](BISECTOR_DENSE_FIVE_STATE_TRANSFER_ZH.md)从实际rational-function shift及Abel边界推导24步五维矩阵，同时传递完整E、Q、B，而非将angular hypergeometric determinant移植到full E。中心gauge精确消除phase，determinant为显式factorial ratio；prime support与archimedean product分别记账。
+
+[从N=0启动的实Plücker](BISECTOR_DENSE_ZERO_START_PLUCKER_ZH.md)改排moves并单独核准N=0边界，先由generic非共振参数证明矩阵parity，再特殊化到整数N，不假设整数N模块不可约。实际W,D的十个二阶minors在每个p>6N+1、p∤M处共同生成unit ideal。此处真实large-prime transversality不等于小prime高度已sharp，也不是某个固定minor处处unit。
+
+[完整fundamental matrix及全prime content](BISECTOR_DENSE_FULL_FUNDAMENTAL_CONTENT_ZH.md)补入实际simple-pole代数列（不增加未知log关系），显式给可逆Y_N和detY_N=W_N⁴/[V⁴(4−V)²]。完整列clearing、forward/inverse entry界及primitive化后的共同minor理想均有线性指数上界；五列同时primitive化使determinant除g_N⁵、所选pair的minors除g_N²，不能混用这两个指数。primitive content上界常数约39.3626[K:Q]仍粗，不等于优良Bezout coefficients。正文实际同q scalar测试恰化为Ξ_q+S₀(q)/W_N⁴，完整非零norm清分母后不趋0，明确不能由fundamental inverse直接宣布胜利。其它更好rows未被排除；未审共享五项diagonal及后续height改进不纳入本轮。
+
+### 可运行完整状态核验
+
+以下三份脚本按原字节发布，置于同一目录。需要Python3和SymPy（本轮验证版本1.14.0），不使用-O。仓库根目录分别运行：
+
+- `python3 research/structural-period/check_dense_five_state_transfer.py`
+- `python3 research/structural-period/check_dense_zero_start_transfer.py`
+- `python3 research/structural-period/check_dense_full_fundamental.py`
+
+后两份明确导入同目录第一份，所有依赖随本轮齐备。第一份核验三个actual Q/B transfer例及factorial determinant；第二份核验N=0,…,4的完整Q/B、determinant、parity及与旧positive-index矩阵一致；第三份逐N=0,…,4打印`funddet N PASS`，核验实际五列determinant。成功均退出0。精确输出、版本和SHA256见[来源记录](R35_SOURCE_PROVENANCE.json)；这些有限exact checks不替代正文all-N证明。
+
+### Euler：原函数不变的gauge、唯一period行及forcing修复边界
+
+[transported low-log接口](EULER_PRIME_AFFINE_TRANSPORTED_LOW_LOG_INTERFACE_ZH.md)核准完整level4p输入及全部尺度因子，把原模块中各η系数显式传播为有理arrays。定义处neutral的η消去不允许删除mixed word新产生的transported period行；只用原η_c=0的形式证书须使常数为0且period coefficient属于原完整c的一维span。
+
+[target-normalized section](EULER_TARGET_GAUGE_SINGLE_REMAINING_PERIOD_ROW_ZH.md)把period从cocycle移入初始homogeneous坐标与origin evaluation。它是坐标变换，实际Taylor函数没有被换成减去period的新函数。仅使用原η_c=0后，完整F3两行和F4为有理条件，最终F5仍恰有一条actual transported η行；不能把它丢掉，也不能因不在已知span就断言其实际值非零。
+
+[axis-affine全word forcing非消去](EULER_AXIS_AFFINE_FORCING_NONCANCELLATION_ZH.md)在已审prime level4p的具体global-odd axis+affine像上，对任意实际β及所有words证明同一个real group-ring row作用后的两部分正交。因此合法affine neutral不能取消原本非零的axis forcing residual，复系数亦不能规避。它不证明axis残差永不为零；base已通过forcing后，affine仍可能影响原low-log/最终period行。复合conductor even-quadratic输入或任意ambient neutral不在该Euler应用范围内。尚无新fixed loop或CDT收益。
+
+### Brown：正确的D²分析阈值与未闭合的actual module
+
+[M-step完整Schur rate](BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md)保留原corner，在每个embedding证明logdet S_G=−C_*D²+o(D²)，C_*=4log2+16G_Cat/π，且operator norm为O(logD/D)。单个polynomial corner mode与整体D² determinant衰减相容。代数norm中实际zero embeddings数z仍未知，仅知至少1；非零period embeddings只付O(D)。真正缺口是actual cofactor-module费用低于zC_*D²，不能重复计入已取消的radical determinant容量。
+
+[full Φ(xy)精确period forms](BROWN_BIVARIATE_EXACT_PERIOD_FORMS_ZH.md)同时计算Li₂和Li₁ coefficient forms；closure要求所有products共同满足条件，不只是单个向量在linear kernel。明确空间E_(K₀)⊕Φ_M(xy)P_(D−1,D−1)的period block是unit permutation，radical不再在corner消失。exterior estimate严格支付D−MK₀的degree费用，不能移植为任意full complement或最优capacity。
+
+[bilinear tensor-Hilbert block](BROWN_BIVARIATE_BILINEAR_HILBERT_BLOCK_ZH.md)采用该closure得到q-independent rational positive C及真实非对称Schur remainder。最终修正版用adaptive degree给MK₀<D全范围的uniform O(1/D)残差norm，合法证明eventual invertibility。其完整Hilbert embedding降为O(D)尺寸整数complement P，detP费用只收一次；没有旧log-vector所强迫的harmonic层。
+
+但safe cross-LCM上界即使删除P费用仍不能给负预算；这是命名充分证书限制，不是实际denominator下界或新family不可能。必须控制actual Λ中U_q/A_E的共同相消。D²解析衰减、period closure、integer complement都没有闭合该算术预算；未审组合Frobenius/resolvent后续不纳入本轮。
+
+[精确来源与阅读版记录](R35_SOURCE_PROVENANCE.json)保存十对审定稿及三份原字节可运行脚本。MAIN/BLOCKER及历史正文保持不变；一般主猜想未证明。

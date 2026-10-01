@@ -347,3 +347,9 @@ Brown仍是同一full-grid R,V高极点族、原q及原K。[CT联合域和最大
 一般主猜想仍未证明。临界dense族已有完整余项的共同递推、每个充分晚有界block的rank2及合法positive-binomial改写，但缺实际height/gcd预算。Euler新增同conductor半秩选择与prime affine两行neutral kernel，未取得新mixed固定环。Brown固定sign修正去掉增长shift，bilinear空间把inverse降为固定尺寸整数block；实际harmonic分母层限制当前解析证书。新双积分空间有整unit period与饱和radical，但必须保留corner的多项式衰减mode和完整cofactor module。
 
 [综合接口](../structural-period/ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)区分block rank与height/gcd、zero-period与fixed loop、真实分母下界与当前解析证书限制、单个corner mode与全Schur谱。
+
+## R35 完整五状态与双变量算术接口（2026-10-01）
+
+一般主猜想仍未证明。Dense五辅助现在有真正full-E transfer、零启动实Plücker大素数unit及实际fundamental matrix的全prime线性content/entry界，但尚无获胜的同q scalar isolation。Euler把完整low-log条件分离为有理行和唯一剩余period行，并证明prime axis-affine的全word forcing非消去；没有新固定环。Brown已得含corner的完整D² Schur衰减、full Φ(xy)明确period closure及bilinear tensor-Hilbert接口，但实际cofactor module费用仍未知。
+
+[综合接口](../structural-period/ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)区分full-E与angular、large-prime unit与global height、坐标gauge与实际函数、特定all-word排除与全方法、D²衰减与actual cofactor费用。
