@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "exact_counts": {
+    "Bezout_diagonal_no_pole": 1296,
+    "Euclidean_modular_inverse_and_interpolation": 432,
+    "actual_floor_h_over_12_signed_Schur_ratio": 27,
+    "empty_core_branch": 9,
+    "entrywise_nonnegative_not_PSD_counterexample": 3,
+    "exact_floor_outer_threshold_and_core_average": 300,
+    "full_Bezout_bivariate_identity_and_last_row": 432,
+    "integer_B_inverse_denominator_cost": 432,
+    "paid_Mh_inverse_and_determinant_scaling": 432,
+    "positive_Newton_coefficients_and_entrywise_sign": 432,
+    "positive_core_margin_without_eigenvalue_lower_estimate": 27,
+    "refined_Jensen_log_and_block_exponent_certificates": 16,
+    "relative_core_norm_in_paid_metric": 18,
+    "scattering_operator_orientation_and_characteristic_det": 432,
+    "small_correction_changes_singularity_counterexample": 12
+  },
+  "total_counted_checks": 4300,
+  "five_quarters_certificate_ratio": "7884006145722225659786915980287032625080636515894346994419761152/9420840448582813564041143840203318404746823944151401519775390625",
+  "methods": [
+    "Extended Euclidean modular inversion and complete bivariate coefficient identity against exact inverse matrices",
+    "Independent signed Newton reconstruction, integral-operator orientation and paid Mh scaling",
+    "Exact h/12 block tests with tiny nonzero period surrogates, metric norm inequalities and singularity counterexamples"
+  ],
+  "limits": [
+    "Finite exact tests are not universal Laplace/Jensen proofs.",
+    "No actual periods or floating eigenvalues evaluated.",
+    "Entrywise positivity is not PSD; the correction upper bound does not establish its actual size.",
+    "The core precision requirement is conditional on the current certificate, not a proof of resonance or the conjecture."
+  ]
+}

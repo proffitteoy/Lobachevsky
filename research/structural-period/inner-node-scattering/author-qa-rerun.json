@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "counts": {
+    "exact_modular_inverse_identities": 240,
+    "exact_bezout_inverse_matrices": 240,
+    "positive_newton_reconstructions": 240,
+    "exact_Mh_inverse_kernel_scalings": 240,
+    "exact_signed_schur_ratio_factorizations": 33,
+    "positive_schur_envelope_margins": 33,
+    "exact_refined_exponent_and_inner_band_certificates": 7,
+    "exact_low_frequency_embedding_counts": 232
+  },
+  "lambda_five_quarters_certificate_ratio": "7884006145722225659786915980287032625080636515894346994419761152/9420840448582813564041143840203318404746823944151401519775390625",
+  "scope": [
+    "Exact finite tests validate identities; the parameter-wide results use the displayed proofs",
+    "Entrywise nonnegativity of a signed B inverse is never identified with positive semidefiniteness",
+    "Schur corrections are retained even when exponentially small",
+    "No real-period approximation, floating eigenvalue calculation, or proof of the required resonance"
+  ]
+}

@@ -387,3 +387,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### 实际 signed 主导区与付费 Schur 递推
 
 [实际节点主导与精确递推](signed-dominance-recurrence/SIGNED_NODE_DOMINANCE_AND_EXACT_DISPLACEMENT_RECURRENCE_ZH.md)及[按修订版本通过的独立审稿](signed-dominance-recurrence/INDEPENDENT_SIGNED_DOMINANCE_AND_SCHUR_REVIEW_ZH.md)给出 λ≥2 全部嵌入、λ>1/2 且最低活跃频率至少2的实际 signed 主导估计。未知非零 period 的 finite-h 条件与零 period 分支均保留，指数界只写已证 O(e^{-ch})。当前证书所需相消仍限于非指定的低频1嵌入及 1/2<λ<2；这不排除其他证书或原猜想。精确 Schur 递推包含零 pivot 的2×2分支和逐place费用，尚非跨h闭合或新内容定理。
+
+
+### Bezout scattering 与保留修正的内部核心
+
+[精确 scattering 核与内部节点归约](inner-node-scattering/BEZOUT_SCATTERING_AND_PAID_INNER_NODE_REDUCTION_ZH.md)及[独立审稿](inner-node-scattering/INDEPENDENT_BEZOUT_AND_PAID_INNER_CORE_REVIEW_ZH.md)给出付费 Bezout inverse，改进实际主导区域到 λ≥5/4，并将剩余低频 1/2<λ<5/4 精确归约到至多 floor(h/12) 个内部节点。全部 Schur correction 保留；它的现有上界虽指数小，仍不足以替代更细的谱共振控制。entrywise 非负不等于 PSD，当前没有证明实际核心共振、负预算或原猜想。
