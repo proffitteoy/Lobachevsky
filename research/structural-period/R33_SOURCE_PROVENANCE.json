@@ -1,0 +1,226 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "2d0cbbadd2caa1c9386dfa8d8b3885a71d50dd1f",
+  "base_tree": "aa91cd467ce9a76f85c4015006d61d9e37b28ad6",
+  "scope": "Reviewed sources and required runnable rational proof certificate only; conjecture unproved. Raw growth is not normalized impossibility; trace exclusions have restricted input scope; corrected twist has no new fixed loop; actual cofactor ideal remains unbounded.",
+  "files": [
+    {
+      "path": "BISECTOR_POLYNOMIAL_PART_LARGE_CONDUCTOR_GROWTH_ZH.md",
+      "reviewed_source_sha256": "06726db3f8e3d5414118a080e5a0e6dd1179a61e026274d31202c7651c32773c",
+      "reading_copy_sha256": "a8c9ea3618cad6538a4e2c4eff71bd25f85e9e81fb3d44e2d7bdecfa0b818af1",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新定理，待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_POLYNOMIAL_PART_LARGE_CONDUCTOR_GROWTH_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_POLYNOMIAL_PART_LARGE_CONDUCTOR_GROWTH_REVIEW_ZH.md",
+      "reviewed_source_sha256": "b88c7dffe50a54ec19e422ef3d7fdcf46c9e536c9706d2bbee477dc7a4352fea",
+      "reading_copy_sha256": "bbee10b2fd2b1579563daf6fddbefc7e7fab038caa4e4d2003d979f26d8d8154",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "本次未改任何 GitHub 内容。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_POLE_SCALAR_FILTER_ZH.md",
+      "reviewed_source_sha256": "2d7c82e7a650d7e8c34deb03e9a9f2997d284fc3e450e9601d384a938eba36cd",
+      "reading_copy_sha256": "411fb8e9cdb91ff253ec3f7674cf59c30c9c50e9fda6a77f3c0a65312451ae3f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新构造，待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_POLE_SCALAR_FILTER_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_POLE_SCALAR_FILTER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "822822c2447f851480feb010e495a4950aa6faaa860e4e84073abe91a8054dc0",
+      "reading_copy_sha256": "9d5f0fa50ab79dafc40a7c6aa4f4d31d9a2fb8691813e66b2a1d92a1aac6ac2c",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_EXCHANGE_P_SQUARE_TRACE_ALL_PARAMETER_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "3fe41b64acf6aeaa01be4f08626c512b7801eb4e89a241354d7a0f2d9c65735f",
+      "reading_copy_sha256": "716f6d596da93b546edaa2723838f19881bbb591df3b43c01169e9afb3188bbe",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新证明，待独立审查。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_EXCHANGE_P_SQUARE_TRACE_ALL_PARAMETER_OBSTRUCTION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_EXCHANGE_P_SQUARE_TRACE_ALL_PARAMETER_OBSTRUCTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "1a3d1217bd568e3a3af483b98f67854459a02eac332cde0de663587d4f2b0ad0",
+      "reading_copy_sha256": "6b8f91ce9d0e54c2e3a3c41a5419b78349f104deb4f96ec3c5dc3d4b251a0ec1",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_EXCHANGE_P_SQUARE_SMALL_PRIME_EXTENSION_ZH.md",
+      "reviewed_source_sha256": "38afa38f4bc89d6fcf05d8a3ec80bf838c5ef98f5641ce03177a0454ecc23ecc",
+      "reading_copy_sha256": "8e5482fc09269a989b58e317d1f94ea67364fef8f569600dfb513936f28bd245",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_EXCHANGE_P_SQUARE_SMALL_PRIME_EXTENSION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_EXCHANGE_P_SQUARE_SMALL_PRIME_EXTENSION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "6ad9b5d2f8d007fb5c3d9e673630aec1fa4863ad9b2ba72aa8c48fac4f6541cd",
+      "reading_copy_sha256": "c8e2046a6f00dba7d105112e483bd561d660e7214a58bf6a9df8048c084921ff",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_QUADRATIC_TWIST_NEUTRAL_IMAGE_AND_DIAGONAL_WORD_ZH.md",
+      "reviewed_source_sha256": "ba9554dd7c3cc1a61df07c248944a80ec38ae9a3608e8bb739094cbe08628037",
+      "reading_copy_sha256": "dca9c7e86e27bc016f87860569bc7dab4cab6175fd449095d098e9bddb4d41b5",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新接口待独审。",
+          "after": "已独立审读通过的接口。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_QUADRATIC_TWIST_NEUTRAL_IMAGE_AND_DIAGONAL_WORD_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_QUADRATIC_TWIST_NEUTRAL_IMAGE_AND_DIAGONAL_WORD_REVIEW_ZH.md",
+      "reviewed_source_sha256": "e256253c72217305bae7625b7df303ae0b430ea58c684e505855cbdfb8346a97",
+      "reading_copy_sha256": "d21a0d6f31c87289204af1193b34daeeac9f397de03d7610512c4f3986fc7b90",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_REDUCED_CUTOFF_BALANCE_ZH.md",
+      "reviewed_source_sha256": "b450adbd9f3ce5816a7076d6f3da2b1acdb1ad7a36648af56df4e532d81b45bf",
+      "reading_copy_sha256": "1234da9b9efacd67803dbcb0f8019427126b5715ead018861a71e3778dba30f7",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_REDUCED_CUTOFF_BALANCE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_REDUCED_CUTOFF_BALANCE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "c74e2308dd1fae8ca47f022dbd65001a2b6e650f843a6d615b21493fa5cb9ba1",
+      "reading_copy_sha256": "83e88759a38d25aeb763c999da43029e69c3d86461083ff48fdc392b1c61669a",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_CYCLOTOMIC_IDEAL_RANK_ONE_AUXILIARY_ZH.md",
+      "reviewed_source_sha256": "2989dc6284a14adb624e675bacd322afda00a969393abfa266d754fcfc1d46f1",
+      "reading_copy_sha256": "e23c79f432bca7f50508d368161eb0e85d8686e8a32b6168639209815e3b2306",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_CYCLOTOMIC_IDEAL_RANK_ONE_AUXILIARY_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_CYCLOTOMIC_IDEAL_RANK_ONE_AUXILIARY_REVIEW_ZH.md",
+      "reviewed_source_sha256": "1b5e1d68d7500f96bd8d472c4d57a681c3c635d8cff6497eef2d6b3f71bcf0a7",
+      "reading_copy_sha256": "45a49075a62567c7f9b2a8cf9a537146586f3519822ada8f669f1109c09c4e48",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`audit_cyclotomic_rank_one.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文全参数证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "certify_large_conductor_saddle.py",
+      "reviewed_source_sha256": "f2463e1b1524d3ef06cbd6b587b606a8ea85af19114183c6ab2623796250d69b",
+      "reading_copy_sha256": "f2463e1b1524d3ef06cbd6b587b606a8ea85af19114183c6ab2623796250d69b",
+      "editorial_changes": [
+        "None; required rational proof certificate copied byte-for-byte."
+      ],
+      "exact_presentation_changes": []
+    }
+  ],
+  "additional_review_evidence_sha256": {
+    "brown-period-stack-content/audit_cyclotomic_rank_one.py": "13a58f7c19c56396443aa5c4affc70923af4f44fac5bf20682c37f254f98953c"
+  },
+  "required_runnable_proof_certificate": {
+    "path": "certify_large_conductor_saddle.py",
+    "sha256": "f2463e1b1524d3ef06cbd6b587b606a8ea85af19114183c6ab2623796250d69b",
+    "command_from_repository_root": "python3 research/structural-period/certify_large_conductor_saddle.py",
+    "requirements": "Python 3 standard library; do not use -O, since asserts are proof checks.",
+    "expected_pass_lines": [
+      "Exact rational Rouche and vertical-max certificate PASS",
+      "Exact lambda/amplitude non-resonance fallback bounds PASS"
+    ],
+    "verified_exit_code": 0,
+    "verified_stdout": "Exact rational Rouche and vertical-max certificate PASS\nRe f(w0) bounds: -4.999402269958422e-07 -4.999402269958422e-07\nIm f(w0) bounds: 1.0201603543567412e-06 1.0201603543567412e-06\nRe f'(w0)>26; Rouche radius=1e-5; 0.064<rho<0.066\nExact lambda/amplitude non-resonance fallback bounds PASS\n",
+    "verified_python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "source_bytes_unchanged": true
+  }
+}

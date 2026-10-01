@@ -359,3 +359,11 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - Wadim Zudilin，Approximations to -, di- and tri-logarithms，J. Comput. Appl. Math. 202 (2007)，450–459，[作者版](https://wain.mi-ras.ru/PS/poplog-JCAM2007-4author.pdf)，[DOI](https://doi.org/10.1016/j.cam.2005.04.076)。已核对§1 Lemmas1–3及解析延拓位置；本题step-M与独立zero order的算术、canonical Abel及contour另行自足证明，不移植该文的误差率
 - C. Krattenthaler，Hankel determinants of linear combinations of moments of orthogonal polynomials, II，[出版社全文](https://doi.org/10.1007/s11139-021-00514-8)。在线发表2021-11-22，正式卷61（2023），597–627。Theorem1的基础orthogonal norms非零及具体moment multiplier是必要输入；本题chord-dependent incomplete-beta/Cartier correction尚未匹配该输入，不能由此推出actual A₁ rank
 - Jacobi显式式与norm继续使用既列DLMF；本轮[B₁单位部分与实际扰动的区别](../research/structural-period/BROWN_HOMOGENIZED_SCHUR_JACOBI_CANCELLATION_ZH.md)已自足审定
+
+## R33 一手输入与不能移植的结论（2026-10-01）
+
+- Bhakta、Loughran、Rydin Myerson、Nakahara，The elliptic sieve and Brauer groups，Proc. London Math. Soc.126(6) (2023)，1884–1922，[出版社全文](https://doi.org/10.1112/plms.12520)。核§3.5 Lemma3.15的log-weighted prime sum及随后progression过滤；本题另用partial summation，不移用椭圆曲线特殊假设
+- Yang、Wang、Kanemitsu，Determinant expression for the class number of an abelian number field，Kyushu J. Math.77 (2023)，237–254，[原文](https://www.jstage.jst.go.jp/article/kyushujm/77/2/77_237/_pdf/-char/en)。核§1 composite-modulus cotangent independence背景及Dedekind/Dirichlet框架；weight-one输入只用于本题代数残数非零，不替代weight-two猜想
+- Bader–Onn，On some geometric representations of GL_n(o)，[arXiv:math/0404408v3](https://arxiv.org/pdf/math/0404408)，2012-10-05修订。有限局部环Hecke/incidence框架提供背景；本题p² projective fiber投影与SL action直接证明，不从GL不可约性跳步
+- 已列Berndt–Straub [arXiv:1406.2273](https://arxiv.org/pdf/1406.2273)，§§4–6用于characters、parity及Eichler展开背景；本轮quadratic twist另核原G/η规范和实际old-factor作用
+- 已列Krattenthaler [Advanced Determinant Calculus](https://arxiv.org/pdf/math/9902004)，Eq.(3.9)，与[Hankel moments II](https://doi.org/10.1007/s11139-021-00514-8)，Theorem1，分别用于新rank-one空间的Borchardt及固定degree Christoffel恒等式。它们不提供共同cofactor ideal或Smith费用定理

@@ -228,3 +228,9 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 一般主猜想仍未证明。多零点Abel族已取得原q完整算术、内生非零、较小显示clearing率及精确contour，但实际n趋∞小量仍缺。Euler exchange已有完整五行残差、squarefree高参数次数排除及p²合法neutral的受限输入像，尚无新固定环。Brown已给实际第一Schur及Jacobi相消，把同一空间的未解析prime band降至p≤4D，并证明原关系条件下首个非零residue满足H≤支撑数−1；实际A₁ rank、Lucas标量零模式及获胜范数预算仍未闭合。
 
 [综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)链接全部正文和独立审读；[精确来源记录](R32_SOURCE_PROVENANCE.json)。
+
+## R33 阅读入口（2026-10-01）
+
+一般主猜想仍未证明。Abel族已在大M、q₁非零的指定分支得到真实raw双saddle增长，不能扩大为归一化不可能；新dense-pole族保留原q并取得完整resultant账本及全方向内生非零。Euler已排除全部奇prime的指定p² trace像对旧exchange的修复，另给修正规范的quadratic twist新像与待解word。Brown新4D预算的最大Schur节省仍不足，另建rank-one圆分ideal空间并证明非零指数小Schur误差及精确算术取消；真实cofactor ideal的线性费用仍未知。
+
+[综合结论及有理证书运行命令](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)；[精确来源记录](R33_SOURCE_PROVENANCE.json)。

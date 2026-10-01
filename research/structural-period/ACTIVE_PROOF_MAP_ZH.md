@@ -203,3 +203,42 @@
 [原关系条件下的首residue](BROWN_RELATION_CONDITIONED_FIRST_RESIDUE_ZH.md)由原triangle period的严格完全单调性及divided differences证明：若同一非零q真的满足Ξ_q=0、支撑数为k，则首个非零c_H满足H≤k−1≤r−1。因此旧高prime partition至少一个χ_h=1，不能将全部已知residue都置零来优化关系方向预算。该结论既不证明一般猜想，也不决定新Lucas η_p或实际A₁ rank。新的conditional maximal-saving后续不在本轮。
 
 [精确来源与阅读版指纹](R32_SOURCE_PROVENANCE.json)保存十对审定版本；MAIN/BLOCKER及全部历史正文保持不变。
+
+## 12. R33：真实渐近、受限排除与cofactor理想
+
+一般主猜想仍未证明。Abel族已在大M、q₁非零的指定分支得到真实raw双saddle增长，不能扩大为归一化不可能；新dense-pole族保留原q并取得完整resultant账本及全方向内生非零。Euler已排除全部奇prime的指定p² trace像对旧exchange的修复，另给修正规范的quadratic twist新像与待解word。Brown新4D预算的最大Schur节省仍不足，另建rank-one圆分ideal空间并证明非零指数小Schur误差及精确算术取消；真实cofactor ideal的线性费用仍未知。
+
+### Abel真实raw增长与不同的dense-pole族
+
+[大conductor signed双saddle](BISECTOR_POLYNOMIAL_PART_LARGE_CONDUCTOR_GROWTH_ZH.md)对充分大M、固定原q且q₁≠0、τ=1+1/M，证明未除Q的canonical Abel E的additive双共轭渐近。指数ρ_M/M趋于(0.064,0.066)内的常数；整数子列及规定intrinsic prime子列的limsup均为ρ_M>1。证明保留完整polynomial tail、连接段、整条竖线、phase非消去和log-weighted prime sum后的partial summation。它不声称每阶增长，不排除更稀疏子列、其它方向或参数，也不证明E/Q不小或归一化预算不可能。
+
+该证明所用[有理证书](certify_large_conductor_saddle.py)以原字节随本轮发布；在仓库根目录运行：
+
+`python3 research/structural-period/certify_large_conductor_saddle.py`
+
+只需Python3标准库，不能使用-O禁用assert。成功退出码为0，并包含两行：
+
+- `Exact rational Rouche and vertical-max certificate PASS`
+- `Exact lambda/amplitude non-resonance fallback bounds PASS`
+
+中间浮点打印仅展示，存在性、分支所需符号及区间比较均由Fraction有理断言核验。[审读](BISECTOR_POLYNOMIAL_PART_LARGE_CONDUCTOR_GROWTH_REVIEW_ZH.md)与[来源记录](R33_SOURCE_PROVENANCE.json)记录同一脚本指纹。
+
+[新dense整数pole与scalar filter](BISECTOR_DENSE_POLE_SCALAR_FILTER_ZH.md)先除整个R的真实residue content，用positive-real roots与reciprocity证明所有原角period系数非零且实，再用原实圆分商环adjugate构造固定阶整shift filter。原ν权重及q完整保留。全prime清分母必须计入resultant c，fixed order不使其高度或新prime免费；正文还给真实公共content的大prime carry公式。指定outer-prime子列的完整残数化为非零cotangent组合，故对每个原非零有理q内生非零。归一化实际小量及resultant与完整A的gcd仍待证明；本轮不纳入dense r=4或其它后续分析。
+
+### Euler：trace像确实受阻，twist像尚无新固定环
+
+[p² trace全参数障碍](EULER_EXCHANGE_P_SQUARE_TRACE_ALL_PARAMETER_OBSTRUCTION_ZH.md)加上[p=3,5补充](EULER_EXCHANGE_P_SQUARE_SMALL_PRIME_EXTENSION_ZH.md)，对所有奇prime p∤M、共同N=p²M、规定全部signed lifts及σ≠0，证明合法t∞⊗原M轴向量输入不能通过旧exchange的完整F1/F2。复系数也不能修复这一特定输入像；结论不排除任意ambient neutral、其它mixed word或旧pM层。
+
+[修正quadratic twist与diagonal word](EULER_QUADRATIC_TWIST_NEUTRAL_IMAGE_AND_DIAGONAL_WORD_ZH.md)严格使用原η规范与G=F−2F(2τ)，保留twist后的χ(2)、二阶forcing的8因子及真实old-factor X不变性。新输入的target period和half-mode均为已知零，Taylor字段不扩大；p²-new像为tχ⊗实际old向量，Gauss系数域与Taylor域明确区分，真实forcing cover仍须付费。
+
+旧word排除只对pure-axis特例成立，不能套到含imprimitive成分的完整twist像。新diagonal mixed word在gcd(N,3)=1时具有winding −N−3，给完整五行与一条已应用的必要行，但尚无非零解或全排除。finite congruence不是新scalar fixed loop，不能从零period直接宣布容量或CDT增益。未审同conductor orientation后续不纳入本轮。
+
+### Brown：新的限定预算障碍与rank-one exact ideal接口
+
+[4D reduced-cutoff完整平衡](BROWN_HOMOGENIZED_REDUCED_CUTOFF_BALANCE_ZH.md)重新使用新p≤4D费用、0/1/2 Smith profile与原关系条件下的支持敏感residue/capacity界。即使p>4D未知Schur层实现所有允许正内容，保留8r小prime费与当前analytic公式的最乐观命名表达式仍有正gap，至少25−12log2−log5。它只说明该证书的rank-only优化不足，不给实际Γ或norm乘积正下界；更强小prime/解析估计、不同空间及增长κ未被排除。
+
+[新的rank-one圆分ideal辅助空间](BROWN_CYCLOTOMIC_IDEAL_RANK_ONE_AUXILIARY_ZH.md)改变为D+1维空间y^J(c+Φ_Mp)，所有乘积严格只保留原Ξ_q的rank-one系数。对固定κ足够大，整个增长空间在全部实嵌入定号；exterior-root approximation给每个嵌入的非零Schur误差O(ρ^(−2D))。原关系假设下s非零，其他嵌入不擅自共轭未知关系。
+
+修正版以covol(O_K^(D+1))=1的相对归一化得到精确恒等式：|Norm(detA)|covolΓ=|Norm(s)|/Norm(𝔍)，𝔍=O_K+sO_K+Σz_iO_K，z=C⁻¹v。detC的D²因子在恒等式中取消，其新prime与cofactor成本仍可藏在𝔍，不是免费D²优势。Cauchy-square/Borchardt及合法固定degree Christoffel恒等式给实际结构，却不提供Smith或cofactor费用界。真正剩余问题是同一𝔍的完整linear-in-D费用；一般猜想仍未证明，fixed-sign及bilinear后续不纳入本轮。
+
+[精确来源与阅读版指纹](R33_SOURCE_PROVENANCE.json)保存七对审定稿和可运行的必需有理证书；MAIN/BLOCKER及全部历史正文保持不变。

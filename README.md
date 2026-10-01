@@ -71,3 +71,5 @@
 2026-10-01：[R31 小κ真实渐近、原q双极点族、全方向Kubert修正与完整tensor预算](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。原猜想未证明；已证新接口尚未闭合完整范数净量。
 
 2026-10-01：[R32 Abel完整格、exchange残差、实际Schur相消与4D素数分层](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。一般主猜想仍未证明；完整实际小量、受限neutral残差像及获胜norm预算尚未闭合。
+
+2026-10-01：[R33 大M真实signed渐近、dense scalar filter、受限Euler排除与rank-one cofactor理想](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。一般主猜想仍未证明；新空间的完整cofactor费用尚未闭合。
