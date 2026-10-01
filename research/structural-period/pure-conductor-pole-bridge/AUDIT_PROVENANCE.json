@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-01",
+  "status": "Independent audit passed; no source repair required",
+  "scope": "Pure-conductor rational Volkenborn bridge and actual algebraic constant-entry lower bound; no remote writes, no real/p-adic period identification",
+  "files": [
+    {
+      "kind": "input",
+      "path": "lobachevsky-pure-conductor-pole-bridge/PROVENANCE.json",
+      "bytes": 2909,
+      "sha256": "b6de882e4a4abc0eef3917219db0072dc32122a3036e1c04df6b35c8fbf7f895"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md",
+      "bytes": 7777,
+      "sha256": "aaa29b5789b4fe967af8305772dfe51710687fd7d6562f03f784bca23915a75e"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-pure-conductor-pole-bridge/check_pure_conductor_bridge_exact.py",
+      "bytes": 5014,
+      "sha256": "9e323454b667f9b6369862d4acefba21988e4c1bd87bd6ed1cd8adad430a6342"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-pure-conductor-pole-bridge/exact-checks.json",
+      "bytes": 1080,
+      "sha256": "e6afad43462ad774c847a7ea99e80d1f7484c577337040d64639c987cc3c6feb"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/INDEPENDENT_PURE_CONDUCTOR_POLE_BRIDGE_REVIEW_ZH.md",
+      "bytes": 11905,
+      "sha256": "e96adb4fb7270a08205efe67a27a2ca44c2f614cce64ae582e8cc51665827c98"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/check_pure_conductor_bridge_independent.py",
+      "bytes": 10134,
+      "sha256": "9d6fd5e2fdd74700fb8387d94122ae324b27865306a339859775d6a80c3f2e4d"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/independent-exact-checks.json",
+      "bytes": 2609,
+      "sha256": "c0b4f7cee48bea1ff5d2a0f12ebd8021932da8137efaad0f93c3c601206ae665"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/author-qa-rerun.json",
+      "bytes": 1080,
+      "sha256": "e6afad43462ad774c847a7ea99e80d1f7484c577337040d64639c987cc3c6feb"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/input-integrity-checks.json",
+      "bytes": 1901,
+      "sha256": "caaf3b8a2c1c4d282edabbee1ff2cc213da55b7bf3567d46fece315ade911287"
+    }
+  ],
+  "source_manifest_entries_verified": 8,
+  "source_QA_exactly_reproduced": true,
+  "independent_QA": {
+    "finite_X_bounds": 69,
+    "signed_translation_congruences": 414,
+    "harmonic_bounds": 69,
+    "constant_entry_bounds": 1449,
+    "Laurent_integer_B": 1449,
+    "partial_fraction_identity_points": 4347,
+    "fixed_entry_clearing": 956,
+    "determinant_general_bounds": 184,
+    "determinant_fixed_bounds": 133,
+    "Taylor_coefficient_bounds": 4370,
+    "local_series_assignment_congruences": 115,
+    "local_series_integral_bounds": 230,
+    "original_q_support_identity": 9,
+    "original_q_boundary_valuation": 1
+  },
+  "additional_original_q_check": "M=9, q_(1,2,4)=(1,-1,1), h=2,N=d=0: v3(A00)=-11/3, refuting deletion of the sufficient parameter condition from the fixed entry bound",
+  "limits": [
+    "No other-prime clearing",
+    "No net budget or original-conjecture proof",
+    "No assumption Xi_q=0 implies X_p=0",
+    "No frozen source edits"
+  ]
+}

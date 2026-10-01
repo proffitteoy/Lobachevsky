@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "method": "Original standard-library rational exact checks; no imported source QA or period approximation.",
+  "conductors": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    16,
+    25,
+    27
+  ],
+  "counts": {
+    "finite_X_bounds": 69,
+    "signed_translation_congruences": 414,
+    "harmonic_bounds": 69,
+    "constant_entry_bounds": 1449,
+    "Laurent_integer_B": 1449,
+    "partial_fraction_identity_points": 4347,
+    "fixed_entry_clearing": 956,
+    "determinant_general_bounds": 184,
+    "determinant_fixed_bounds": 133,
+    "Taylor_coefficient_bounds": 4370,
+    "local_series_assignment_congruences": 115,
+    "local_series_integral_bounds": 230,
+    "original_q_support_identity": 9,
+    "original_q_boundary_valuation": 1
+  },
+  "total_assertion_groups": 13795,
+  "boundary_examples": [
+    {
+      "M": 8,
+      "p": 2,
+      "a": 3,
+      "auxiliary_weight_pair": [
+        2,
+        6
+      ],
+      "h": 2,
+      "N": 0,
+      "d": 0,
+      "r00": -2,
+      "A00": "1/39200",
+      "v_A00": -5,
+      "general_bound_A00": -9,
+      "fixed_bound_if_it_applied": -5
+    },
+    {
+      "M": 9,
+      "p": 3,
+      "a": 2,
+      "auxiliary_weight_pair": [
+        3,
+        6
+      ],
+      "h": 2,
+      "N": 0,
+      "d": 0,
+      "r00": -2,
+      "A00": "1/97200",
+      "v_A00": -5,
+      "general_bound_A00": -5,
+      "fixed_bound_if_it_applied": -3
+    },
+    {
+      "M": 16,
+      "p": 2,
+      "a": 4,
+      "auxiliary_weight_pair": [
+        4,
+        12
+      ],
+      "h": 2,
+      "N": 0,
+      "d": 0,
+      "r00": -2,
+      "A00": "1/627200",
+      "v_A00": -9,
+      "general_bound_A00": -13,
+      "fixed_bound_if_it_applied": -7
+    },
+    {
+      "M": 27,
+      "p": 3,
+      "a": 3,
+      "auxiliary_weight_pair": [
+        9,
+        18
+      ],
+      "h": 2,
+      "N": 0,
+      "d": 0,
+      "r00": -2,
+      "A00": "1/7873200",
+      "v_A00": -9,
+      "general_bound_A00": -9,
+      "fixed_bound_if_it_applied": -5
+    }
+  ],
+  "original_q_boundary_example": {
+    "M": 9,
+    "indices": [
+      1,
+      2,
+      4
+    ],
+    "integer_q": [
+      1,
+      -1,
+      1
+    ],
+    "h": 2,
+    "N": 0,
+    "d": 0,
+    "r00": -2,
+    "c3": "3*(zeta^3-zeta^6)/(zeta-zeta^-1)",
+    "A00": "c3/97200",
+    "v3_c3": "4/3",
+    "v3_A00": "-11/3",
+    "stronger_unconditional_claim_refuted": "v3(A00)>=-3 without the sufficient parameter condition"
+  },
+  "scope": "Auxiliary integral odd residue-basis weights test the general local lemma coefficientwise. They do not assume new original-q relations; general-M proof is in the independent review."
+}

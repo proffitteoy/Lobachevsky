@@ -352,3 +352,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 [Hermite 矩与有限处分母](hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md)及[独立复核](hermite-padic/INDEPENDENT_FINITE_PRIME_REVIEW_ZH.md)给出全阶代数矩的次数无关 clearing、整数值多项式的一阶损失及平方节点多项式内容。实际有理极点仍需单独处理；整个形式多项式的 Gauss 估计只是充分策略，不能当作直接估计常数项的必要条件。全处分母净收益和原猜想仍未证明。
 
 [旧路线重测](old-route-retests/OLD_ROUTE_RETESTS_MINIMAL_RELATION_ZH.md)、[二次域分离迹的指定割线模板](old-route-retests/QUADRATIC_SEPARATED_TRACE_CUT_TEMPLATE_TEST_ZH.md)及[独立审稿](old-route-retests/INDEPENDENT_REVIEW_ZH.md)重新区分原单个有理关系与加强证书：纯 Legendre 非零首项、共轭分离的有理 germ、Frobenius 最高层相消均有明确范围；目前收益尚不足以完成全局算术预算。指定模板失败不否定一般方法，也不把已明确写成充分条件的历史版本误报为字面等价错误。
+
+
+### Pure conductor 的实际常数矩阵估计
+
+[可去极点的 Volkenborn 延拓](pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md)及[独立审稿](pure-conductor-pole-bridge/INDEPENDENT_PURE_CONDUCTOR_POLE_BRIDGE_REVIEW_ZH.md)直接估计实际常数矩阵 A。对 M=p^a，在明确的充分参数区间内该 conductor prime 的行列式 clearing 仅为 O(h)；不要求整个形式多项式具有同样的内容，也不把实零关系转成 p-adic 零关系。独立检查保留 M=9 边界反检，不能删掉参数范围。其他素数、全部实嵌入和最终净预算仍开放。

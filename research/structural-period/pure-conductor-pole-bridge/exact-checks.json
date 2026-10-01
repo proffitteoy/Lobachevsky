@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "rational_direction_cases": [
+    3,
+    4
+  ],
+  "removable_translation_congruences": 60,
+  "finite_Riemann_Xp_bounds": 10,
+  "finite_harmonic_uniform_bounds": 160,
+  "actual_constant_entry_bounds": 720,
+  "fixed_conductor_clearing_entries": 650,
+  "examples": [
+    {
+      "M": 3,
+      "p": 3,
+      "a": 1,
+      "R": 5,
+      "finite_Riemann_Xp": "1017979675581118397438142182142932722210477456318175775143708063203083594249943652343417612126595464887/410075520311244962659461136977433115692054608944706405242129105590942141948994956848941679324160348368000",
+      "valuation": -1
+    },
+    {
+      "M": 4,
+      "p": 2,
+      "a": 2,
+      "R": 6,
+      "finite_Riemann_Xp": "448884781073499245781403/36945840128213195859730050",
+      "valuation": -1
+    }
+  ],
+  "scope": "Finite exact implementation QA. The all-M pure-conductor statements rely on the report proof.",
+  "not_claimed": [
+    "X_p equals the real period",
+    "real zero implies p-adic zero",
+    "optimal local valuation",
+    "bounds at other primes",
+    "net budget"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-01",
+  "status": "New local derivation; independent review pending",
+  "scope": "Pure conductor prime only; original mathematics and original Python standard-library exact QA; no remote writes or frozen-input edits",
+  "files": [
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-padic/PROVENANCE.json",
+      "bytes": 4086,
+      "sha256": "8ae1af49f1bb655bc1d4d3823c3651b93f1d19e049b1484aa03edea17c991f24"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-padic-audit/INDEPENDENT_FINITE_PRIME_REVIEW_ZH.md",
+      "bytes": 11841,
+      "sha256": "0176fbb9b597f035315cce468bb0bc659600ccadb9223cf7dbee0bcde463d9bc"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-padic-audit/AUDIT_PROVENANCE.json",
+      "bytes": 4860,
+      "sha256": "8a768d9caa44f9f0f494230b4eb06d3332f3aeed5f6f9c35617e26f59bf1adcc"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md",
+      "bytes": 7777,
+      "sha256": "aaa29b5789b4fe967af8305772dfe51710687fd7d6562f03f784bca23915a75e"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-pure-conductor-pole-bridge/check_pure_conductor_bridge_exact.py",
+      "bytes": 5014,
+      "sha256": "9e323454b667f9b6369862d4acefba21988e4c1bd87bd6ed1cd8adad430a6342"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-pure-conductor-pole-bridge/exact-checks.json",
+      "bytes": 1080,
+      "sha256": "e6afad43462ad774c847a7ea99e80d1f7484c577337040d64639c987cc3c6feb"
+    }
+  ],
+  "new_claims": [
+    "removable Volkenborn rational extension with exact X_p-H_j pole assignment",
+    "uniform local lower bound v(X_p)>=-2a+1",
+    "direct actual algebraic constant-entry valuation bound for the same rational family",
+    "linear pure-conductor determinant clearing in an explicitly sufficient parameter region"
+  ],
+  "scope_limits": [
+    "X_p is not identified with the real period",
+    "real Xi_q=0 does not imply X_p=0",
+    "the parameter region is sufficient, not necessary",
+    "no estimates at other primes",
+    "no optimal valuation or net budget claim"
+  ],
+  "qa_counts": {
+    "removable_translation_congruences": 60,
+    "finite_Riemann_Xp_bounds": 10,
+    "finite_harmonic_uniform_bounds": 160,
+    "actual_constant_entry_bounds": 720,
+    "fixed_conductor_clearing_entries": 650
+  }
+}
