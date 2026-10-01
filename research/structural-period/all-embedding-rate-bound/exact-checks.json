@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "exact_counts": {
+    "exact_normalized_atom_factorial": 420,
+    "exact_atom_Mh_scaling": 2100,
+    "exact_determinant_exponent": 120,
+    "hilbert_product_formula": 8,
+    "exact_interval_gram_scaling": 96,
+    "exact_symbolic_budget_cancellations": 6
+  },
+  "float_illustrations_not_proof_inputs": [
+    {
+      "lambda": 0.51,
+      "a": 1,
+      "continuous_Hadamard_rate_approx": -6.637014382870092,
+      "mixed_Hadamard_rate_approx": 2.9228514018235217,
+      "uniform_TV_budget_lower_bound_at_M3_approx": 4.2095428084633735
+    },
+    {
+      "lambda": 0.75,
+      "a": 1,
+      "continuous_Hadamard_rate_approx": -6.373318691630236,
+      "mixed_Hadamard_rate_approx": 4.984466833008045,
+      "uniform_TV_budget_lower_bound_at_M3_approx": 7.178922947935613
+    },
+    {
+      "lambda": 1.0,
+      "a": 1,
+      "continuous_Hadamard_rate_approx": -5.321769445901153,
+      "mixed_Hadamard_rate_approx": 7.618493985849695,
+      "uniform_TV_budget_lower_bound_at_M3_approx": 10.27202725988586
+    },
+    {
+      "lambda": 2.0,
+      "a": 1,
+      "continuous_Hadamard_rate_approx": 3.9599618811103516,
+      "mixed_Hadamard_rate_approx": 21.730017087870888,
+      "uniform_TV_budget_lower_bound_at_M3_approx": 22.644444507686845
+    }
+  ],
+  "scope": [
+    "Exact finite QA checks implementation; the proofs cover all parameters.",
+    "The obstruction concerns only total-variation Heine majorants combined with the audited arithmetic certificate in the lambda>1/2 asymptotic regime.",
+    "No lower bound on the actual signed determinants and no impossibility claim about the original relation or family."
+  ]
+}

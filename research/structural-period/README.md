@@ -372,3 +372,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### Good primes 的实际内容与全局账目
 
 [平方节点换基与完整预算](good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md)、[独立审稿](good-prime-actual-content/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md)直接为实际常数行列式建立 good-prime factorial 内容界，精确支付 Newton 商与 simple-pole 余项费用。结合 conductor 结果，h² log h 尺度可以匹配；全部实嵌入的归一化行列式主率及 h² 常数净额仍须证明。其余嵌入保留 full-rank period correction，不能由原单点零关系一并消去。未证明负预算或原猜想。
+
+
+### 全嵌入上率与 TV 证书的边界
+
+[实际行列式上率和 TV majorant 障碍](all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md)及[独立审稿](all-embedding-rate-bound/INDEPENDENT_ALL_EMBEDDING_RATE_AND_TV_REVIEW_ZH.md)完整保留负节点 correction、有限 h 与 d 成本，给出实际行列式的 h² 上率。同时证明 λ>1/2 下，完整 total-variation Heine majorant 配合当前算术证书仍有严格正预算，不能沿此取绝对值策略得到负预算。该障碍不是实际 signed determinant 的下界，也不否定原猜想或保留相消的路线；审稿附 signed det=0、TV det=1/6 的精确反例以明确逻辑边界。

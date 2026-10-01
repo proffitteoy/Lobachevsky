@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "method": "Independent Python standard-library rational and cyclotomic arithmetic; no imports of author code",
+  "exact_counts": {
+    "Hilbert_determinant_exact": 10,
+    "Legendre_exact_norm_and_leading_coefficient": 13,
+    "Legendre_lower_monomial_orthogonality": 78,
+    "affine_interval_h_squared_scale": 50,
+    "continuous_measure_Jacobian_and_scale": 540,
+    "determinant_permutation_scale": 4340,
+    "embedding_signed_permutation": 674,
+    "exact_Mh_residue_scale": 4704,
+    "explicit_nontransfer_counterexample": 1,
+    "formal_all_lambda_budget_cancellation": 1,
+    "formal_continuous_concavity_numerator": 1,
+    "full_rank_normalized_period_matrix": 196,
+    "positive_Gram_augmentation_exact": 29,
+    "signed_Heine_TV_Hadamard_exact": 29,
+    "signed_Heine_residue_identity": 196,
+    "signed_residue_factorial_and_sign": 784,
+    "tail_lowest_coefficient_nonzero": 674,
+    "transported_cyclotomic_coefficient_identity": 12940
+  },
+  "total_counted_checks": 25260,
+  "counterexample": {
+    "measure": "Lebesgue[0,1] - delta_{-1}/28",
+    "h": 2,
+    "signed_determinant": "0",
+    "TV_determinant": "1/6"
+  },
+  "limits": [
+    "Finite QA checks instances and algebra, not universal analytic limits.",
+    "No real period or p-adic period evaluated.",
+    "The TV lower bound is not a lower bound on the actual signed determinant."
+  ]
+}

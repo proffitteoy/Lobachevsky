@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-01",
+  "status": "Original proof and exact QA complete; awaiting independent review of this new manuscript",
+  "scope": "Actual all-embedding normalized determinant upper rate with complete atoms and paid tails, and an obstruction only to the full total-variation Heine majorant combined with the audited arithmetic certificate for N/h to lambda>1/2 and d=O(sqrt(h)).",
+  "files": [
+    {
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14318,
+      "sha256": "7cd922105755fb37152cf8066fe486aca75722c434cf2e5d47d62f90d1eab679"
+    },
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/AUDIT_PROVENANCE.json",
+      "role": "frozen_input",
+      "bytes": 6037,
+      "sha256": "edd80cb410acb3f4cfaf55525ea6be07d5f1d63a8af484826547975d32e588e8"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md",
+      "role": "new_local_output",
+      "bytes": 16864,
+      "sha256": "f02fd55a0f4120c1cbf48d95b03930b23b647a630df602fc8b8174ab3b359701"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound/check_mixed_node_rate_bound.py",
+      "role": "new_local_output",
+      "bytes": 4524,
+      "sha256": "140aecb8d9fa6d11324ebedeed00386062a1f85fc74633253021e240a205689a"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound/exact-checks.json",
+      "role": "new_local_output",
+      "bytes": 1649,
+      "sha256": "bff948a76337664823fbd1c064b8af9b5b08af0be5f8049771cc9f82db748bc1"
+    }
+  ],
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python check_mixed_node_rate_bound.py",
+    "result": "passed",
+    "exact_counts": {
+      "exact_normalized_atom_factorial": 420,
+      "exact_atom_Mh_scaling": 2100,
+      "exact_determinant_exponent": 120,
+      "hilbert_product_formula": 8,
+      "exact_interval_gram_scaling": 96,
+      "exact_symbolic_budget_cancellations": 6
+    },
+    "float_illustrations": "Explicitly labeled non-proof inputs; no theorem inferred from finite checks or floating-point values"
+  },
+  "logical_qualifications": [
+    "Only the designated embedding uses the original real zero relation",
+    "Other full-rank period corrections remain in the upper bound",
+    "The strictly positive lower budget is for the total-variation majorant, never for the actual signed determinant",
+    "The obstruction does not rule out the original relation, the entire family, stronger arithmetic content, signed cancellations, other asymptotic regimes, or isolated finite-h arguments",
+    "No real/p-adic period identification",
+    "No remote writes or frozen input edits"
+  ],
+  "next_interface": "Exact signed mixed-node expansion and cancellations, not further sharpening of positive majorants within the obstructed certificate."
+}
