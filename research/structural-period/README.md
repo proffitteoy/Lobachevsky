@@ -252,3 +252,11 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 一般主猜想仍未证明。Dense给出原q实际Frobenius top layer，并在整段moving primes上对p-integral period-one rows证明真实分母下界；higher multiplicity仅获stationary-action与指定证书比较。Euler排除特定shared-five diagonal及独立双参数B A^r B，另明确nonreal修复的field/normalization门槛。Brown确定D=p的实际combined module、全q resolvent非零及条件near-prime carry递归，但unit-minor坏素数与完整同D预算仍未知。
 
 [十项结果与准确边界](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)；[来源记录](R36_SOURCE_PROVENANCE.json)。
+
+
+## 原题与方法的重新核对（2026-10-01）
+
+- [原题和辅助证书的逻辑审计](FOUNDATIONAL_ROUTE_AUDIT_ZH.md)：单一 regulator 坐标、量词及固定系数域平移测试；充分条件不能改称等价的唯一缺口
+- [正性实现路线检验](POSITIVE_REALIZATION_ROUTE_TESTS_ZH.md)：M=12 排除普适同向完备流形实现；Mahler 商的零值及端点反例；严格保留适用范围
+
+一般猜想仍未证明。排除某种构造或重新组织证明义务，均不表示已经接近完成。
