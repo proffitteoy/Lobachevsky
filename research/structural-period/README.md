@@ -260,3 +260,10 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 - [正性实现路线检验](POSITIVE_REALIZATION_ROUTE_TESTS_ZH.md)：M=12 排除普适同向完备流形实现；Mahler 商的零值及端点反例；严格保留适用范围
 
 一般猜想仍未证明。排除某种构造或重新组织证明义务，均不表示已经接近完成。
+
+
+## Rational relations, coefficient fields, and a new rational germ (2026-10-01)
+
+- [Projective content first test](PROJECTIVE_CONTENT_FIRST_TEST_ZH.md): scale-invariant bookkeeping; no winning height estimate
+- [CDT rationality and branch descent](CDT_Q_BRANCH_DESCENT_CHECK_ZH.md): source equations and the exact obstruction to free coefficient descent
+- [Cyclotomic logarithmic rational-germ test](RATIONAL_GERM_CYCLOTOMIC_LOG_TEST_ZH.md): four independent Q-germs encode the original relation, but two direct denominator certificates fail; the conjecture remains unproved
