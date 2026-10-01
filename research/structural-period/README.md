@@ -272,3 +272,12 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 ### Actual arithmetic of the rational-germ candidate
 
 [All-prime convolution denominator proof](ACTUAL_CONVOLUTION_PRIME_PROFILE_ZH.md), with [independent review](RATIONAL_GERM_ARITHMETIC_INDEPENDENT_REVIEW_ZH.md), supplies exact integer certificates and a highest-denominator-layer obstruction. The refined specified four-row CDT certificate still fails for every unresolved conductor; this closes that application, not the original conjecture or all alternative evaluation-lattice methods.
+
+
+### Rational interpolation and the remaining single-prime layer
+
+- [Rational interpolation first test](RATIONAL_INTERPOLATION_FIRST_TEST_ZH.md): exact Q-germ construction and branch repair; the M=12 low-degree example has rank five and fails its specified LCM certificate
+- [Finite Bernoulli first layer](FINITE_BERNOULLI_FIRST_LAYER_ZH.md): exact Bernoulli and finite-period expressions for the remaining single-prime denominator layer; reversal/full-sum cancellation is excluded, but infinite nonvanishing and prime density are not proved
+- [Independent review](RATIONAL_INTERPOLATION_BERNOULLI_REVIEW_ZH.md): source hashes, formula checks, and the precise limits of both results
+
+These are verified partial results. They do not prove the original conjecture, exclude all interpolants, or establish an Archimedean-to-finite-period transfer.
