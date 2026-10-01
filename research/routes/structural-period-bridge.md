@@ -273,3 +273,13 @@ Eisenstein的[一般zero-cusp条件](../structural-period/EISENSTEIN_GENERAL_ZER
 [互补Euler/Hadamard](../structural-period/EULER_HADAMARD_CONVOLUTION_ZH.md)以完整局部monodromy证明目标有限覆盖全纯恰当且仅当原eta=0，保留全部Puiseux余项。新的不可约rank4 companion不是Legendre symmetric cube；实际卷积还有非零forcing，不能把完整模块阶数当4。所有有理互补参数保留good-prime首层分母率，参数坏素数与整数版缩放另计。目前只核准两个based parabolic loops，不继承旧mixed gamma、dyadic或其它cusp模板。这个明确模板/规范的失败不排除所有卷积方案。
 
 一般主猜想、MAIN/BLOCKER和完整范数净量仍开放，见[简明证明接口图](../structural-period/ACTIVE_PROOF_MAP_ZH.md)。
+
+## 26. 圈的群比较桥、ordinary不可约与同一方向矩阵
+
+[有限域圈Katz入口](../structural-period/PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_ZH.md)逐项核准纯性、无乘法translate、两端特征及Kummer规范；[char0桥](../structural-period/PRIMITIVE_CIRCLE_CHAR0_MELLIN_BRIDGE_ZH.md)分别通过[fixed mixed tensor特化审稿](../structural-period/PRIMITIVE_CIRCLE_CHAR0_SPECIALIZATION_REVIEW_ZH.md)和[Mellin/PV审稿](../structural-period/PRIMITIVE_CIRCLE_MELLIN_BRIDGE_REVIEW_ZH.md)。在中央单峰条件下得到原圈偶抽象差分PV群GL(r+1)，全部2幂导子满足该条件。finite-field结论与char0比较是不同证明，不从前者免费认同后者。
+
+[全部2幂导子的ordinary平方弦](../structural-period/PRIMITIVE_INDUCED_IRREDUCIBILITY_ZH.md)通过有界最外lobe包络及代数branch谓词运输，得g覆盖S_e、平方覆盖完整wreath及Ind不可约；同一Mellin模rank R且不可约。不能据这些各自的抽象群或不可约性，直接宣称指定circle-dual tensor period求值忠实、joint群直积或actual bad quotient看见formal Ext。[规范polar插值](../structural-period/PRIMITIVE_POLAR_WITNESS_ZH.md)只排除了−1处比全部F entries多一阶pole的witness；低阶Laurent须保留relation jets，其它点或同阶分离未被排除。
+
+[完整双Euler矩阵与实际向量](../structural-period/EULER_FULL_MONODROMY_ZH.md)适用于可约输入并保留真正period kernel。[齐次商校准](../structural-period/EULER_HOMOGENEOUS_CALIBRATION_ZH.md)仅用于Legendre块，不拿它给整个原输入减秩。canonical primitive方向在原eta=0下，沿target绕m圈返回origin可填恰当且仅当M整除m；此全参数结论不等于任意mixed word分类，也没有完成新全局模板。
+
+[Brown原数域准则](../structural-period/BROWN_NUMBER_FIELD_CRITERION_ZH.md)与[同一q的signed Gram矩阵](../structural-period/BROWN_SIGNED_TARGET_MATRIX_ZH.md)给合法共同格及单关系范数充分条件，几何/算术双审分别核准。本族是full-grid H_L高极点扩大族，不能套primitive W^nS_n的率或理想；其它嵌入的Xi_sigma仍须计入det(G_sigma-Xi_sigma B_sigma)。当前尚无transfinite-diameter/全norm阈值，主猜想及原MAIN/BLOCKER仍开放。

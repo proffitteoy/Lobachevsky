@@ -105,3 +105,26 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 - [完整 Raw 增量的相对链同伦：独立审稿](PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_REVIEW_ZH.md)
 
 全部为独立终审报告；[当前证明接口图](ACTIVE_PROOF_MAP_ZH.md)保留tensor/实际quotient与主净量的未证边界。
+
+## 群比较、canonical返回与Brown同方向矩阵（2026-10-01）
+
+- [圈偶模的有限域convolution群：Kummer twist后的Katz入口](PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_ZH.md)
+- [有限域圈偶 convolution 群独立审读](PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_REVIEW_ZH.md)
+- [完整双 Euler monodromy 与实际返回 zero-cusp 的全参数障碍](EULER_FULL_MONODROMY_ZH.md)
+- [完整双 Euler monodromy 主稿独立审读](EULER_FULL_MONODROMY_REVIEW_ZH.md)
+- [双 full convolution 的实际 rank4 quotient：全互补参数校准](EULER_HOMOGENEOUS_CALIBRATION_ZH.md)
+- [Homogeneous 双 Euler 校准的独立数学审查](EULER_HOMOGENEOUS_CALIBRATION_INDEPENDENT_REVIEW_ZH.md)
+- [规范Mellin插值与−1处的最高pole取消](PRIMITIVE_POLAR_WITNESS_ZH.md)
+- [规范Mellin插值的最高pole检验：独立审稿](PRIMITIVE_POLAR_WITNESS_REVIEW_ZH.md)
+- [Brown 型 determinant 方法的原数域单关系准则](BROWN_NUMBER_FIELD_CRITERION_ZH.md)
+- [原数域单关系 determinant 准则独立审读](BROWN_NUMBER_FIELD_CRITERION_REVIEW_ZH.md)
+- [Brown 多参数入口：保同一 q 的 signed Gram 矩阵与原 K 分母格](BROWN_SIGNED_TARGET_MATRIX_ZH.md)
+- [同一 q 的 signed Gram：几何与全参数非退化独立审读](BROWN_SIGNED_TARGET_MATRIX_GEOMETRY_REVIEW_ZH.md)
+- [SIGNED_TARGET_MATRIX §§5–6 的独立算术审读](BROWN_SIGNED_TARGET_MATRIX_ARITHMETIC_REVIEW_ZH.md)
+- [全部2幂导子的平方弦：完整wreath群、Ind不可约与ordinary Mellin不可约](PRIMITIVE_INDUCED_IRREDUCIBILITY_ZH.md)
+- [平方弦 Ind 不可约与同一 ordinary Mellin：独立审稿](PRIMITIVE_INDUCED_IRREDUCIBILITY_REVIEW_ZH.md)
+- [从良好有限域到原圈差分模：固定 mixed tensor 与 Mellin Serre 商](PRIMITIVE_CIRCLE_CHAR0_MELLIN_BRIDGE_ZH.md)
+- [特征零卷积群比较桥：第1–3节独立审读](PRIMITIVE_CIRCLE_CHAR0_SPECIALIZATION_REVIEW_ZH.md)
+- [CHAR0_MELLIN_BRIDGE §§4–6 独立审读](PRIMITIVE_CIRCLE_MELLIN_BRIDGE_REVIEW_ZH.md)
+
+[简明证明接口图](ACTIVE_PROOF_MAP_ZH.md)区分抽象群、实际period求值与完整算术阈值。

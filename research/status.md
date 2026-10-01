@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-10-01）
 
+**一般主猜想及完整范数净量仍未证明。** [证明接口图](structural-period/ACTIVE_PROOF_MAP_ZH.md)按对象记账。中央单峰条件下，[圈偶对象的有限域Katz群](structural-period/PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_ZH.md)及经双重独审的[char0 convolution/Mellin-PV桥](structural-period/PRIMITIVE_CIRCLE_CHAR0_MELLIN_BRIDGE_ZH.md)确定抽象GL(r+1)群；全部2幂导子的[ordinary Ind与Mellin不可约](structural-period/PRIMITIVE_INDUCED_IRREDUCIBILITY_ZH.md)另已证明。两者尚不等于指定tensor period忠实或实际bad quotient判定。[polar检验](structural-period/PRIMITIVE_POLAR_WITNESS_ZH.md)仅关闭−1处最高额外pole阶witness。[完整双Euler](structural-period/EULER_FULL_MONODROMY_ZH.md)证明canonical target幂返回origin的可填条件M整除圈数，未推广任意mixed words。[Brown同一q矩阵](structural-period/BROWN_SIGNED_TARGET_MATRIX_ZH.md)属于full-grid H_L扩大族，[数域充分条件](structural-period/BROWN_NUMBER_FIELD_CRITERION_ZH.md)保留其它嵌入period与真实格，尚未达到阈值。原相对链同伦、Delta杀period及其它历史纠正继续保留。
+
+## 历史接口摘要：单lobe与原增量阶段（2026-10-01）
+
 **一般主猜想及完整范数净量仍未证明。** [当前证明接口图](structural-period/ACTIVE_PROOF_MAP_ZH.md)保持同对象账本。[全部2幂导子的ordinary单lobe moment行](structural-period/PRIMITIVE_CHORD_MONODROMY_ZH.md)已证C(n)求值忠实，但与circle-dual的tensor及指定坏quotient仍未核准；[完整形式trace Ext非分裂](structural-period/PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md)不能自动传给这些quotient。[原primitive增量](structural-period/PRIMITIVE_POLYNOMIAL_CHORD_INCREMENT_ZH.md)在原域成为多项式弦积分，[Raw相对链同伦](structural-period/PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_ZH.md)给零端点primitive及真实除p，消去多算的第三层；Delta已杀period，累加与原norm净量未改善。[端点Fermat校正](structural-period/PRIMITIVE_ENDPOINT_HOMOTOPY_FERMAT_ZH.md)须完整合成，不能作为独立分母强加。[互补Hadamard](structural-period/EULER_HADAMARD_CONVOLUTION_ZH.md)保留完整eta iff可填判据，但good-prime首层率不降，只有两个parabolic模板获准。其它嵌入period及所有旧纠正保留。
 
 ## 历史接口摘要：相对运输与实际period核阶段（2026-10-01）

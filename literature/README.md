@@ -303,3 +303,13 @@ Dixon–Anderson与Beukers–Heckman继续按前列一手定位使用；新增�
 - Lai–Sprang–Zudilin，[2505.05005v2](https://arxiv.org/abs/2505.05005v2)，首发2025-05-08、v2为2026-05-26，第2页(1.1)与第17页谨慎的Calabi–Yau表述已核；仅作动机，不把当前rank4模块认同为该论文对象，也不把2-adic结果转成实zeta独立性
 
 源PDF只链接，未复制。无有限参数扫描替代一般证明，未审的新Euler或endpoint模型不在本组。
+
+## 卷积群比较、规范polar与Brown矩阵（2026-10-01）
+
+- Katz，[Convolution and Equidistribution作者稿](https://web.math.princeton.edu/~nmk/mellin329.pdf)，第81–82页Theorem17.1；pure、translate及两个端点的unipotent条件已逐项核准。有限域convolution群与char0差分PV群分别证明
+- Gabber–Loeser，[Duke 83 (1996),501–606原文](https://webusers.imj-prg.fr/~francois.loeser/gabber_loeser.pdf)，第505页char0范围、§§3.5–3.7的negligible商/middle image及§9的Mellin；与已列Loeser–Sabbah作者稿共同核同一Serre商及tensor结构
+- Shenghao Sun，[1511.01393v1](https://arxiv.org/abs/1511.01393v1)，2015-11-04，后刊J. Algebraic Geom.26 (2017),513–555。核Proposition4.1.1、Remark4.1.3及comparison；只特化一个固定有限mixed tensor图，不取所有tensor或逐ell层坏集合的无限交。trait上使用从generic纤维运输的perverse心
+- Brav–Thomas，[1210.0523v1](https://arxiv.org/abs/1210.0523v1)，2012-10-01，Theorem1及第4页d=16,k=8表；新增校准给明确conjugacy。齐次Z*Z性质不判可约原函数的指定向量stabilizer；full Euler使用已列Dettweiler–Reiter完整矩阵且保留actual kernel
+- Francis Brown，[2604.20741v1](https://arxiv.org/abs/2604.20741v1)及[正式版Oxford ORA](https://ora.ox.ac.uk/objects/uuid:15b46bec-e678-4996-92a0-31740741c2d3)，正式发表2026-08-19，[DOI](https://doi.org/10.1080/10586458.2026.2695605)。核§§3、7、8，Lemma7.8在v1印刷23页、正式版印刷24页。对该lemma显示的一般矩阵简写给局部反例与精确补充条件，不判整个方法无效；本项目另证原数域真实格/全嵌入充分条件，未证明阈值
+
+ordinary Ind的完整wreath证明和polar最高列取消均有自足逐式审稿。只保留原文链接，不复制PDF；新ordinary有限域稿及任意mixed word候选未纳入本组。

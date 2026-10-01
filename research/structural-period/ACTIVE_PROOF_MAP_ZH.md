@@ -14,7 +14,7 @@
 
 **可用：** [Dixon–Anderson原moment闭式](PRIMITIVE_DIXON_ANDERSON_ZH.md)、[具体坏群的最小化及原域分离判据](PRIMITIVE_ORE_SEPARABILITY_ZH.md)、[明确的通用target模块](PRIMITIVE_UNIVERSAL_TARGET_MODULE_ZH.md)。[已审偶块／奇det gauge](PRIMITIVE_RELATIVE_EVEN_ZH.md)保持完整指数群与分离答案；relative triangle有显式弦forcing；[两个复pole商的目标排除](PRIMITIVE_Q_POLE_TARGET_EXCLUSION_ZH.md)已把该部分压回ordinary chord，所选cycle零值不等于整个模块消失。偶det的固定平方根未必属于原K，整数端点的接触项须保留。
 
-**可用与未证：** [普通弦/圈constituent排除](PRIMITIVE_ORDINARY_MODULE_ZH.md)、[全部2幂导子的单lobe C(n)忠实性](PRIMITIVE_CHORD_MONODROMY_ZH.md)已证；[完整形式trace Ext非分裂](PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md)不能自动传给指定cycle quotient。尚缺tensor求值与实际坏cyclic模块的定位，以及过滤后误差最终非零。target系数存活和误差非零是两项不同条件；residue为0不排除同构target子商，pointwise矩阵谱不决定完整微分模块。
+**可用与未证：** [普通弦/圈constituent排除](PRIMITIVE_ORDINARY_MODULE_ZH.md)、[全部2幂导子的单lobe C(n)忠实性](PRIMITIVE_CHORD_MONODROMY_ZH.md)及[ordinary Ind/Mellin不可约](PRIMITIVE_INDUCED_IRREDUCIBILITY_ZH.md)已证；[完整形式trace Ext非分裂](PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md)不能自动传给指定cycle quotient。[圈的char0 convolution/PV群](PRIMITIVE_CIRCLE_CHAR0_MELLIN_BRIDGE_ZH.md)已在中央单峰条件下确定；仍缺tensor求值、实际坏quotient定位及误差非零。[最高pole检验](PRIMITIVE_POLAR_WITNESS_ZH.md)仅关闭−1处额外一阶的witness。target系数存活和误差非零是两项不同条件；residue为0不排除同构target子商，pointwise矩阵谱不决定完整微分模块。
 
 **已排除的证书：** [M≥4096仍沿用3d[K:Q]上界的全部固定阶滤波证书](PRIMITIVE_FILTER_BUDGET_BOUND_ZH.md)不能得负值。它不是实际Norm下界，不排除更小真实理想、新权重或增长阶算子。
 
@@ -22,15 +22,16 @@
 
 **可用：** [有理cocycle下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)、[一般cusp条件](EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_ZH.md)、[有限dyadic集合中性满射](EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_ZH.md)。[已审完整共轭乘积](TENSOR_NORM_DESCENT_ZH.md)在原点Q下降；若其输出可填，任意d必杀最高Symᵈ通道。二因子另能推出代数输出；高d不能照搬。在有限 Gal-invariant 微分多项式及有理算子的已审框架内，[强形式单关系条件](TENSOR_FORMAL_SINGLE_RELATION_ZH.md)可推出全次数代数输出；该条件强于仅在实际η处正则。
 
-[互补Hadamard](EULER_HADAMARD_CONVOLUTION_ZH.md)已给完整单一η可填判据及新rank4 companion；首层分母率未降，仅两个parabolic模板获准。
+[互补Hadamard](EULER_HADAMARD_CONVOLUTION_ZH.md)已给完整单一η可填判据及新rank4 companion；首层分母率未降，仅两个parabolic模板获准；[canonical target幂返回](EULER_FULL_MONODROMY_ZH.md)已证仅M整除圈数时origin可填，未判任意mixed words。
 
 **下一接口：** 用[实际period核](TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md)核完整关系空间及真实输出；[具体对称幂算子](TENSOR_SYMMETRIC_POWER_TEST_ZH.md)已证输出非零但仍含目标log，不假定η代数独立，不共轭未知η关系；同时交付真正独立行、逐行分母profile、全部地方曲面与能量。
 
 **已排除的协议：** [仅运输原单关系已知形式后果、其它地方用q-disk的dyadic账本](EISENSTEIN_DYADIC_SURFACE_LEDGER_ZH.md)在现有 rate-1 分母证书与整数行能量基线下失败。不得扩大成其它曲面或所有下降方法均失败；共轭后的cusp条件仍需逐处重核。总分母率降低不等于一张可用CDT矩阵。
 
-## 4. 保留结论但暂停重复尝试的分支
+## 4. 其它对象与保留的证书边界
 
-- 原正幂 H_L^(2n) 的[完整大素数profile](GEOMETRIC_LARGE_PRIME_PROFILE_ZH.md)、[第一层增量](GEOMETRIC_FIRST_LAYER_INCREMENT_ZH.md)属于另一族，不能配primitive实率；只在已证特殊化等式处才能运输
+- Brown采用full-grid H_L高极点两参数扩大族：[同一q的signed矩阵](BROWN_SIGNED_TARGET_MATRIX_ZH.md)及[原数域范数充分条件](BROWN_NUMBER_FIELD_CRITERION_ZH.md)已证，尚未达到全norm阈值；该族实际分母ideal须独立核算
+- 旧正幂 H_L^(2n) 的[完整大素数profile](GEOMETRIC_LARGE_PRIME_PROFILE_ZH.md)、[第一层增量](GEOMETRIC_FIRST_LAYER_INCREMENT_ZH.md)属于另一具体族，不能转给Brown高极点矩阵或配primitive实率；只在已证特殊化等式处才能运输
 - Catalan／Sun [真实termwise gcd](RESIDUAL_TRUE_TERMWISE_GCD_ZH.md)和[完整2部](RESIDUAL_MATRIX_DYADIC_SMITH_ZH.md)已控制相应证书；[odd Gram](RESIDUAL_ODD_PRIME_BLOCK_MODEL_ZH.md)的一般Q(1)、高层Smith及同步增长预算仍开放。普通[M-step杀period纠正](RESIDUAL_MINOR_SELBERG_ZH.md)始终有效
 - 量子积分已有真实非零过滤、算术评价与Kummer机制，有限theta连接也已建立；增长扩域次数／原变量整数格下降未闭合。入口见[结构路线历史](../routes/structural-period-bridge.md)。不再把有限代数过滤或函数递推当作指定period的算术下降
 

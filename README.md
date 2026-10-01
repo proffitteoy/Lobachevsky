@@ -53,3 +53,5 @@
 2026-10-01：[当前证明接口图](research/structural-period/ACTIVE_PROOF_MAP_ZH.md)及[相对运输与实际period核](research/routes/structural-period-bridge.md#24-同一本原族的相对运输与实际-period-核)已接入。实际系数p-Bockstein不等于raw配对；具体对称幂输出仍有目标log，一般主猜想与完整范数净量保持未证。
 
 2026-10-01：[ordinary单lobe、原增量链同伦与互补Hadamard](research/routes/structural-period-bridge.md#25-单lobe忠实性原增量链同伦与互补hadamard)已审定。ordinary忠实性尚不包含circle-dual tensor或实际坏quotient；相对同伦只消去虚增层，Delta杀period后的累加与原完整norm净量仍未闭合。
+
+2026-10-01：[圈的群比较桥、ordinary不可约及Brown同方向矩阵](research/routes/structural-period-bridge.md#26-圈的群比较桥ordinary不可约与同一方向矩阵)已审定。抽象GL群不等于指定tensor period忠实；Brown合法范数准则尚未达到阈值，主猜想仍未证明。
