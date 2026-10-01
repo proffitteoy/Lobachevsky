@@ -304,3 +304,10 @@ The original single relation removes the specified target residue and creates a 
 [Affine n-transfer](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md), with [independent review](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_INDEPENDENT_REVIEW_ZH.md), proves that the same completed Pade family has an affine backward transfer, one rank-D nilpotent chain, and a degree-D forward transfer. The original F remainder obeys this exact finite-dimensional system; coefficients can be computed from rational moments without the unknown target period.
 
 Deleting the first algebraic fundamental-coordinate under the assumed relation does not identify the actual recessive subspace. The graph domain, its connection functional, absolute exponential rate and positive norm budget remain unknown. Frozen [source hashes](affine-transfer/PROVENANCE.json) retain their pre-review status; the independent review records acceptance only of the stated exact identities and conditional criterion.
+
+
+### Exact star-cut RH interface, with admissibility repair
+
+[Star-cut RH construction](rh-interface/STAR_RH_NORMALITY_DRAFT_ZH.md) must be read with the [independent domain and algebraic repair](rh-interface/STAR_RH_NORMALITY_INDEPENDENT_REVIEW_ZH.md), Sections 3, 6 and 8. This supplies normality, exact jumps, determinant one and a rational polynomial gauge to the full original columns. The sphere domain includes infinity; open-edge boundary regularity and all-sector endpoint bounds are explicit.
+
+At the target, only the analytic F projection Y c_F is evaluated, not the generally divergent full Y. No positive-weight asymptotic theorem, uniform gauge cost, recessive connection or adequate exponential decay is established. Frozen draft status is retained; the paired review supplies the precise admissibility conditions needed for the accepted interface.

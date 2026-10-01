@@ -1,6 +1,16 @@
 # Milnor 猜想：Lobachevsky 函数有理点值
 
-**一般有理角的主猜想 B 尚未证明。** 人类可读的连续证明在 [proof/MAIN.md](proof/MAIN.md)：有理约化 → 固定 Rodrigues 完整代数和 → 非零整数范数判据 → 待证的完整分母理想估计。准确量词和最后缺口集中在 [proof/BLOCKER.md](proof/BLOCKER.md)。
+## 当前研究状态（2026-10-01 更新）
+
+一般主猜想仍未证明。新有理增广 Padé 族的全阶非零子式、显式全素数证书、精确边界核和跨阶转移已分别复核；目前仍缺目标分支满足范数门槛的绝对余项衰减及真实渐近连接。方法的待证充分条件不应称为原猜想等价的“唯一最后一步”。
+
+- [新路线与审稿导航](research/structural-period/README.md)包含系数域/量词审计、指定证书的失败范围及新有理构造
+- [跨阶转移及 recessive 判据](research/structural-period/affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md)已配独立审稿；真正衰减子空间和连接泛函尚未算出
+- [星形 RH 接口与精确条件补证](research/structural-period/rh-interface/STAR_RH_NORMALITY_INDEPENDENT_REVIEW_ZH.md)处理完整矩阵与合法 F 投影的区别，不提供现成渐近结论
+
+以下保留历史路线与各轮记录；各结论须按对应原文和独立补证的范围使用。
+
+**一般有理角的主猜想 B 尚未证明。** 一条历史证明路线整理在 [proof/MAIN.md](proof/MAIN.md)：有理约化 → 固定 Rodrigues 完整代数和 → 非零整数范数判据 → 待证的完整分母理想估计。该路线的量词与尚待证明的充分条件记录在 [proof/BLOCKER.md](proof/BLOCKER.md)。
 
 [当前进度与方法总览](research/methods-overview.md)说明已有结论、证书障碍和可继续推进的对象；[数学推进接口](docs/research-main-direction-action.md)直接列出每个构造的固定输入、已有输出、待交付估计及验收条件。[简短状态](research/status.md)同步维护证明状态。
 
