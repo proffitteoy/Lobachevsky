@@ -382,3 +382,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### 保留符号的实际 Loewner 结构
 
 [实际 rank-two displacement 与半秩相消](signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md)及[独立审稿](signed-loewner-structure/INDEPENDENT_SIGNED_LOEWNER_AND_CANCELLATION_REVIEW_ZH.md)给出实际常数矩阵的 Loewner congruence，明确支付 Vandermonde 换基费用，保留完整 signed mixed-node 展开。E≤TV≤3E 的已证矩阵序使 envelope 预算只差 O(h)；半秩相消乘积精确分离出当前证书需要的谱共振。该共振尚未证明发生，也没有负预算或原猜想证明；displacement rank≤2 不等于矩阵 rank≤2。
+
+
+### 实际 signed 主导区与付费 Schur 递推
+
+[实际节点主导与精确递推](signed-dominance-recurrence/SIGNED_NODE_DOMINANCE_AND_EXACT_DISPLACEMENT_RECURRENCE_ZH.md)及[按修订版本通过的独立审稿](signed-dominance-recurrence/INDEPENDENT_SIGNED_DOMINANCE_AND_SCHUR_REVIEW_ZH.md)给出 λ≥2 全部嵌入、λ>1/2 且最低活跃频率至少2的实际 signed 主导估计。未知非零 period 的 finite-h 条件与零 period 分支均保留，指数界只写已证 O(e^{-ch})。当前证书所需相消仍限于非指定的低频1嵌入及 1/2<λ<2；这不排除其他证书或原猜想。精确 Schur 递推包含零 pivot 的2×2分支和逐place费用，尚非跨h闭合或新内容定理。

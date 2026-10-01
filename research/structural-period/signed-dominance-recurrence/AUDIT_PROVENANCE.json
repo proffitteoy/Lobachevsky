@@ -1,0 +1,514 @@
+{
+  "date": "2026-10-01",
+  "verdict": "PASS for the author-revised manuscript after two required local proof-text repairs",
+  "original_manuscript_sha256": "cca87a64c25d6b142721a161da6e6fbe5fbf2c29d1af02405caff44b89d44d9a",
+  "reviewed_manuscript_sha256": "7394854e98decb8ea0a9b714f3cf84d1312d232b2d9a0808e9af47cda6c99c49",
+  "original_version_status": "Required correction of an unproved exact exponential-rate equality and explicit restoration of the normalized numerator scale/prefactor",
+  "author_revision": {
+    "prior_manuscript_preserved": true,
+    "prior_provenance_preserved": true,
+    "revision_diff_verified": true,
+    "repairs": [
+      "Section 5 now proves only delta_h=O(exp(-c h)) from the strict negative limsup, without asserting existence of an exact rate.",
+      "Section 3.2 now explicitly divides the numerator by (Mh)^(2(d+5N+h-1)) and retains the h^10 Riemann factor, as already accounted for in h^19."
+    ],
+    "main_conclusions_unchanged": true
+  },
+  "scope": "Actual signed node dominance for lambda>=2 at all embeddings and lambda>1/2 for transported active frequency at least 2; exact low-frequency support count; fixed-h 1x1/2x2 displacement Schur recurrence and full Vandermonde finite-place ledger.",
+  "files": [
+    {
+      "path": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 14106,
+      "sha256": "c47cd34358a2a54e5d21cafa977f19f3a729098f78aa068c437305ba700b2f3f"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound-audit/INDEPENDENT_ALL_EMBEDDING_RATE_AND_TV_REVIEW_ZH.md",
+      "role": "bound_input",
+      "bytes": 20595,
+      "sha256": "653eadba3e52ad6ec306e6f6031d48f48ad9178c371cb37f97952461770a6519"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound-audit/author-qa-rerun.json",
+      "role": "bound_input",
+      "bytes": 1649,
+      "sha256": "bff948a76337664823fbd1c064b8af9b5b08af0be5f8049771cc9f82db748bc1"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound-audit/build_audit_receipt.py",
+      "role": "bound_input",
+      "bytes": 3834,
+      "sha256": "df31349eb24f9e2f727dcf7116f88d5b35b5729093f2820a2335c06100875f58"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound-audit/check_all_embedding_independent.py",
+      "role": "bound_input",
+      "bytes": 11575,
+      "sha256": "377cec6f650c148f6cff133fb889aeda70da330a691fe95383cf2740e319acbb"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound-audit/independent-exact-checks.json",
+      "role": "bound_input",
+      "bytes": 1387,
+      "sha256": "92d30bf2678e1087d8aacc291a32fa73fc0806d3978fe78eb192978c619ecf11"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound-audit/input-integrity-checks.json",
+      "role": "bound_input",
+      "bytes": 19708,
+      "sha256": "7de90ec132303cf270e01735ad9492f805d3d9e38e02a2d96022d934af1a307f"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound-audit/verify_input_integrity.py",
+      "role": "bound_input",
+      "bytes": 1595,
+      "sha256": "aa3d0bf9aad0725cf383f81ad11099b6d44e5d98c2c0d86dffcbdeeee605704b"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md",
+      "role": "bound_input",
+      "bytes": 16864,
+      "sha256": "f02fd55a0f4120c1cbf48d95b03930b23b647a630df602fc8b8174ab3b359701"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 3407,
+      "sha256": "142d2a9a67e04a102dc868d2f7aea4e9fe6712b1c387d6af1e64437993fbd4ec"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound/check_mixed_node_rate_bound.py",
+      "role": "bound_input",
+      "bytes": 4524,
+      "sha256": "140aecb8d9fa6d11324ebedeed00386062a1f85fc74633253021e240a205689a"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound/exact-checks.json",
+      "role": "bound_input",
+      "bytes": 1649,
+      "sha256": "bff948a76337664823fbd1c064b8af9b5b08af0be5f8049771cc9f82db748bc1"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/AUDIT_PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 6037,
+      "sha256": "edd80cb410acb3f4cfaf55525ea6be07d5f1d63a8af484826547975d32e588e8"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md",
+      "role": "bound_input",
+      "bytes": 14318,
+      "sha256": "7cd922105755fb37152cf8066fe486aca75722c434cf2e5d47d62f90d1eab679"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/author-qa-rerun.json",
+      "role": "bound_input",
+      "bytes": 1754,
+      "sha256": "b1d4fff855173f5608f34954cc9cb01e2a2edf1e2c403b0adf511b62432dd7cd"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/check_good_content_independent.py",
+      "role": "bound_input",
+      "bytes": 13616,
+      "sha256": "c9c0a2a94fb4f8bb010caa03fb7ed7b8b9bafb9088f0b7abee997b7a7e508697"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content-audit/independent-exact-checks.json",
+      "role": "bound_input",
+      "bytes": 4931,
+      "sha256": "91827dcb43f4ba3988af3db3b2b57a13e53a6692c49c8fce30f7a6d9f162a5c8"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "role": "bound_input",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 3529,
+      "sha256": "52dc74ac8eefe504676f4e2315fe833da539a6513714b03973404778384588cd"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/check_actual_square_basis_content.py",
+      "role": "bound_input",
+      "bytes": 11184,
+      "sha256": "2fd957524804ae8a91f2e536a16ab5829d3dff88e9889e4462266982c7f155c2"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/exact-checks.json",
+      "role": "bound_input",
+      "bytes": 1754,
+      "sha256": "b1d4fff855173f5608f34954cc9cb01e2a2edf1e2c403b0adf511b62432dd7cd"
+    },
+    {
+      "path": "lobachevsky-hermite-padic-audit/AUDIT_PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 4860,
+      "sha256": "8a768d9caa44f9f0f494230b4eb06d3332f3aeed5f6f9c35617e26f59bf1adcc"
+    },
+    {
+      "path": "lobachevsky-hermite-padic-audit/INDEPENDENT_FINITE_PRIME_REVIEW_ZH.md",
+      "role": "bound_input",
+      "bytes": 11841,
+      "sha256": "0176fbb9b597f035315cce468bb0bc659600ccadb9223cf7dbee0bcde463d9bc"
+    },
+    {
+      "path": "lobachevsky-hermite-padic/HERMITE_FUNCTIONAL_AND_SQRT_LOCALIZATION_INDEPENDENT_REVIEW_ZH.md",
+      "role": "bound_input",
+      "bytes": 9170,
+      "sha256": "38e132c9ea36ae0275733d4e40c6a4809090af5939fedcfd7f1ad40ed75139a3"
+    },
+    {
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "role": "bound_input",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e"
+    },
+    {
+      "path": "lobachevsky-hermite-padic/PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 4086,
+      "sha256": "8ae1af49f1bb655bc1d4d3823c3651b93f1d19e049b1484aa03edea17c991f24"
+    },
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "bound_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/AUDIT_PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 3422,
+      "sha256": "b7c26979592c6af631c54203f832e7f4fdb4da68f4eb0201a96725d27e096289"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/INDEPENDENT_MIXED_CONDUCTOR_CORE_REVIEW_ZH.md",
+      "role": "bound_input",
+      "bytes": 15047,
+      "sha256": "cf84c5448b2314981319131ec3f6c97dde4249b6b8a4b50c18047889818746b1"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/author-qa-rerun.json",
+      "role": "bound_input",
+      "bytes": 4970,
+      "sha256": "3f60f0cf12cb19ed4e4051d5ad50a35ad4995b56a5a5f1fd5241793a85662b8c"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/check_mixed_core_independent.py",
+      "role": "bound_input",
+      "bytes": 11618,
+      "sha256": "ccaa8ef80029acf482086982dcb14e8a6cdb35fd55981e55b6ba17d3748408ff"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/independent-exact-checks.json",
+      "role": "bound_input",
+      "bytes": 2644,
+      "sha256": "6a96d9e320e6ea5abf16cba6647c3ebdf3f18065b7408dacc701a20e971a17e5"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/input-integrity-checks.json",
+      "role": "bound_input",
+      "bytes": 2280,
+      "sha256": "679857db59ce4088b23ee61c82d997deda848ad40d9239db8342df50db454ce3"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md",
+      "role": "bound_input",
+      "bytes": 15280,
+      "sha256": "f3cc4b17cdec3ed7ffaf2ed8f315656787a4d3ff853f5bd19f538eb072f233bb"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 3577,
+      "sha256": "9c02c202129d8f25f10f3e19d31b480f68d83a95c97565d30249c369fa2e79fd"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/check_mixed_support_and_core_exact.py",
+      "role": "bound_input",
+      "bytes": 13861,
+      "sha256": "bd8d4395c6c8ffac911f36ca336b236fede569e6d56d8006a841a4b75a79ee36"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/exact-checks.json",
+      "role": "bound_input",
+      "bytes": 4970,
+      "sha256": "3f60f0cf12cb19ed4e4051d5ad50a35ad4995b56a5a5f1fd5241793a85662b8c"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/AUDIT_PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 3348,
+      "sha256": "ba8fecf2aa4d18f092c3961cfbbb44c9d2877da0af4faa96bdb6900fdcd46684"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/INDEPENDENT_PURE_CONDUCTOR_POLE_BRIDGE_REVIEW_ZH.md",
+      "role": "bound_input",
+      "bytes": 11905,
+      "sha256": "e96adb4fb7270a08205efe67a27a2ca44c2f614cce64ae582e8cc51665827c98"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/author-qa-rerun.json",
+      "role": "bound_input",
+      "bytes": 1080,
+      "sha256": "e6afad43462ad774c847a7ea99e80d1f7484c577337040d64639c987cc3c6feb"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/check_pure_conductor_bridge_independent.py",
+      "role": "bound_input",
+      "bytes": 10134,
+      "sha256": "9d6fd5e2fdd74700fb8387d94122ae324b27865306a339859775d6a80c3f2e4d"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/independent-exact-checks.json",
+      "role": "bound_input",
+      "bytes": 2609,
+      "sha256": "c0b4f7cee48bea1ff5d2a0f12ebd8021932da8137efaad0f93c3c601206ae665"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/input-integrity-checks.json",
+      "role": "bound_input",
+      "bytes": 1901,
+      "sha256": "caaf3b8a2c1c4d282edabbee1ff2cc213da55b7bf3567d46fece315ade911287"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge/PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 2909,
+      "sha256": "b6de882e4a4abc0eef3917219db0072dc32122a3036e1c04df6b35c8fbf7f895"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md",
+      "role": "bound_input",
+      "bytes": 7777,
+      "sha256": "aaa29b5789b4fe967af8305772dfe51710687fd7d6562f03f784bca23915a75e"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge/check_pure_conductor_bridge_exact.py",
+      "role": "bound_input",
+      "bytes": 5014,
+      "sha256": "9e323454b667f9b6369862d4acefba21988e4c1bd87bd6ed1cd8adad430a6342"
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge/exact-checks.json",
+      "role": "bound_input",
+      "bytes": 1080,
+      "sha256": "e6afad43462ad774c847a7ea99e80d1f7484c577337040d64639c987cc3c6feb"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 4784,
+      "sha256": "ccaec6507ec1aec05bbacc7117c27176999340936afa058676dcf7fd7774ac1e"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/SIGNED_NODE_DOMINANCE_AND_EXACT_DISPLACEMENT_RECURRENCE_ZH.md",
+      "role": "bound_input",
+      "bytes": 15802,
+      "sha256": "7394854e98decb8ea0a9b714f3cf84d1312d232b2d9a0808e9af47cda6c99c49"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/check_dominance_and_displacement_exact.py",
+      "role": "bound_input",
+      "bytes": 4093,
+      "sha256": "bc9664bb6652249a8971213b3e7d6719e14df1f846176943df639bf80e12210c"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/exact-checks.json",
+      "role": "bound_input",
+      "bytes": 764,
+      "sha256": "d4c391d5acb490c424043a286df7af0795a2e1eb5c3ea60889f46aa9fe3061df"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/revisions/PROVENANCE_v1_4929b14a.json",
+      "role": "bound_input",
+      "bytes": 3591,
+      "sha256": "4929b14a250f0353e1f67102e2b5e2824aa27de99eae783a71886c49d50543cc"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/revisions/SIGNED_NODE_DOMINANCE_v1_cca87a64.md",
+      "role": "bound_input",
+      "bytes": 15440,
+      "sha256": "cca87a64c25d6b142721a161da6e6fbe5fbf2c29d1af02405caff44b89d44d9a"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure-audit/AUDIT_PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 17825,
+      "sha256": "874b4dc6cb8d373d69c9f519ad7d41c83ac016278130a442ef139599c6bc394e"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure-audit/INDEPENDENT_SIGNED_LOEWNER_AND_CANCELLATION_REVIEW_ZH.md",
+      "role": "bound_input",
+      "bytes": 19552,
+      "sha256": "611eb51d85a841b0a93f75492fff7377b879d55a1c78466d6924f7c0cc905e86"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure-audit/author-qa-rerun.json",
+      "role": "bound_input",
+      "bytes": 1107,
+      "sha256": "ec27aac2be5ca7d326ab442d2eae80372dfa85bd3c22eca41f9688e102298bda"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure-audit/build_audit_receipt.py",
+      "role": "bound_input",
+      "bytes": 4350,
+      "sha256": "01be7acfd82dca923b128521d1e867da6d3f1617fbaf6d761c2e4aaced2e348e"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure-audit/check_signed_structure_independent.py",
+      "role": "bound_input",
+      "bytes": 17192,
+      "sha256": "ae3c15313a14cdecc0d4717ad229a194c2d1b71f1443e94294dacd53ff3efd2c"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure-audit/independent-exact-checks.json",
+      "role": "bound_input",
+      "bytes": 2018,
+      "sha256": "c867e75fb8d7705243b676236c8183af13708379b44a65fa4f47bf2aba533427"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure-audit/input-integrity-checks.json",
+      "role": "bound_input",
+      "bytes": 19304,
+      "sha256": "6c0f4ef2c00cb55e5b3874a05d8ca75086baf512e9d3a9ddb145c27d8fd7ca7c"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure-audit/verify_input_integrity.py",
+      "role": "bound_input",
+      "bytes": 1296,
+      "sha256": "020f3c3c1e7c44e74c01cd939cd6d094f753771ad7f82526c0142e67b4742d32"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md",
+      "role": "bound_input",
+      "bytes": 16783,
+      "sha256": "0c6ee0b97c139c72aede2f8a58fa32c08a3d9c3f6b196b13c31f2ce91c3a20eb"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "role": "bound_input",
+      "bytes": 3888,
+      "sha256": "c9752d73502450bf678598c1816de7f5ba01ebe108da0a5e20710ee22efdb1bc"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure/check_signed_loewner_exact.py",
+      "role": "bound_input",
+      "bytes": 8163,
+      "sha256": "2fb13e7b74832c4ba6614249245fa5c24b7fd0876d44b2371ee08df2fda28934"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure/exact-checks.json",
+      "role": "bound_input",
+      "bytes": 1107,
+      "sha256": "ec27aac2be5ca7d326ab442d2eae80372dfa85bd3c22eca41f9688e102298bda"
+    },
+    {
+      "path": "lobachevsky-vector-determinant-audit/INDEPENDENT_AUDIT_AND_ENDPOINT_ATOM_OBSTRUCTION_ZH.md",
+      "role": "bound_input",
+      "bytes": 15836,
+      "sha256": "00cda9fc51691411a06c7ad1758e09b13aa30a032aaf7ba623181146f124ff22"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence-audit/INDEPENDENT_SIGNED_DOMINANCE_AND_SCHUR_REVIEW_ZH.md",
+      "role": "independent_audit_output",
+      "bytes": 20287,
+      "sha256": "b9f68a0e3ffe82facf2740778f1cf1440bbfdce976f2ff03aed4c8af77f7db84"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence-audit/check_dominance_recurrence_independent.py",
+      "role": "independent_audit_output",
+      "bytes": 14068,
+      "sha256": "54d0362fe7266e631ea33ccb5ddd96d482eea855364a7281ceb2142de3e9c39f"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence-audit/verify_input_integrity.py",
+      "role": "independent_audit_output",
+      "bytes": 2176,
+      "sha256": "4b381a90a6600bd650604aa70b92aade94e98cad0b457181c93f749518ad029e"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence-audit/build_audit_receipt.py",
+      "role": "independent_audit_output",
+      "bytes": 5026,
+      "sha256": "bbd8806ea302809e5363dbeaede58fde849782351f704fb663969930bfcb7140"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence-audit/independent-exact-checks.json",
+      "role": "independent_audit_output",
+      "bytes": 1987,
+      "sha256": "38ff57b663788377001584bb7f7e5c0f1bd79478935734bf70b45a8143fefaca"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence-audit/input-integrity-checks.json",
+      "role": "independent_audit_output",
+      "bytes": 24385,
+      "sha256": "38273d32e1bfaded699afa83c51ae128e302efcc993cb75203d7de6f8a029d4a"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence-audit/author-qa-rerun.json",
+      "role": "independent_audit_output",
+      "bytes": 764,
+      "sha256": "d4c391d5acb490c424043a286df7af0795a2e1eb5c3ea60889f46aa9fe3061df"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence-audit/reviewed-source-revision.diff",
+      "role": "independent_audit_output",
+      "bytes": 1400,
+      "sha256": "e98ddb0763323bb2eca6bf61c0216e2b84224d2f54e3752ccddf1915ebb6fefe"
+    }
+  ],
+  "verification": {
+    "manifest_count": 3,
+    "verified_manifest_entries": 76,
+    "unique_bound_files": 64,
+    "author_QA_byte_identical": true,
+    "independent_QA_byte_identical_on_repeat": true,
+    "independent_total_counted_checks": 10002,
+    "independent_exact_counts": {
+      "absolute_node_congruence_to_D": 45,
+      "actual_complete_elimination": 135,
+      "actual_finite_place_pivot_valuation_identity": 1485,
+      "actual_one_by_one_pivot": 405,
+      "actual_schur_Vandermonde_determinant": 135,
+      "arbitrary_invertible_two_block_update": 112,
+      "continuous_numerator_Jacobian_Mh_scale": 567,
+      "elementary_uniform_exponent_certificates": 11,
+      "exact_low_frequency_and_designated_support_counts": 555,
+      "general_complete_elimination": 122,
+      "general_one_by_one_pivot": 586,
+      "general_singular_stop": 22,
+      "general_two_by_two_pivot": 24,
+      "period_dependent_finite_h_signed_dominance": 48,
+      "regular_primitive_Galois_action": 66,
+      "relative_denominator_Mh_scale": 4704,
+      "relative_denominator_factorial_endpoints": 784,
+      "relative_diagonal_integral_identity": 135,
+      "relative_trace_operator_bound_exact": 45,
+      "zero_period_positive_branch": 16
+    }
+  },
+  "independence": {
+    "author_code_imported": false,
+    "real_periods_evaluated": false,
+    "p_adic_periods_evaluated": false,
+    "floating_eigenvalues_used": false,
+    "reviewer_source_file_writes": false,
+    "remote_writes": false,
+    "method": "Independent exact Mh/product/Jacobian checks, regular primitive action enumeration, period-dependent determinant bounds, and general plus actual Bernoulli/Hermite Schur elimination with finite-prime valuation identities"
+  },
+  "logical_limits": [
+    "The original zero relation remains designated-only; all other periods are split into explicit zero/nonzero branches.",
+    "Finite-h nonzero-period dominance retains delta_h<abs(Xi)/2; there is no claimed uniform effective lower bound on unknown periods.",
+    "Zero-period nonzero determinants and envelope comparisons require the common sufficient paid-positivity choice with d still O(sqrt(h)).",
+    "The positive-budget obstruction and remaining low-frequency window apply only to the fixed current arithmetic certificate and stated family/regime.",
+    "No actual exponential spectral resonance, new factorial-content bound, or original-conjecture proof/refutation is established.",
+    "The Schur recurrence is fixed-h elimination, not a closed recurrence across the original h-indexed family.",
+    "Displacement rank two is not matrix rank two, and singular/zero-pivot cases are separated.",
+    "Finite QA does not replace universal Laplace/Jensen or asymptotic proofs."
+  ],
+  "next_unproved_interface": "New uniform arithmetic or spectral control of actual low-frequency Loewner pivots in 1/2<lambda<2, or substantive improvements to the arithmetic certificate."
+}

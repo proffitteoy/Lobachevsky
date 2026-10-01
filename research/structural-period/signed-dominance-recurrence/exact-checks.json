@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "counts": {
+    "exact_uniform_exponent_certificates": 4,
+    "exact_relative_gram_denominators": 420,
+    "displacement_states": 390,
+    "complete_exact_schur_determinants": 96,
+    "one_by_one_pivots": 364,
+    "two_by_two_pivots": 14
+  },
+  "certificate_ratio": "15694875837511107032853175326421948416/29130436842016786701977252960205078125",
+  "scope": [
+    "Exact identities and elementary rational certificates only; no finite-to-general inference",
+    "No real period approximation and no floating spectral test",
+    "Schur elimination retains rank-two displacement, not rank-two matrix rank",
+    "The signed-dominance obstruction is limited to the current arithmetic certificate and stated parameter/frequency regimes"
+  ]
+}

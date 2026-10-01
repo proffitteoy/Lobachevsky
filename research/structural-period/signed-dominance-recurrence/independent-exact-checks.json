@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "exact_counts": {
+    "absolute_node_congruence_to_D": 45,
+    "actual_complete_elimination": 135,
+    "actual_finite_place_pivot_valuation_identity": 1485,
+    "actual_one_by_one_pivot": 405,
+    "actual_schur_Vandermonde_determinant": 135,
+    "arbitrary_invertible_two_block_update": 112,
+    "continuous_numerator_Jacobian_Mh_scale": 567,
+    "elementary_uniform_exponent_certificates": 11,
+    "exact_low_frequency_and_designated_support_counts": 555,
+    "general_complete_elimination": 122,
+    "general_one_by_one_pivot": 586,
+    "general_singular_stop": 22,
+    "general_two_by_two_pivot": 24,
+    "period_dependent_finite_h_signed_dominance": 48,
+    "regular_primitive_Galois_action": 66,
+    "relative_denominator_Mh_scale": 4704,
+    "relative_denominator_factorial_endpoints": 784,
+    "relative_diagonal_integral_identity": 135,
+    "relative_trace_operator_bound_exact": 45,
+    "zero_period_positive_branch": 16
+  },
+  "total_counted_checks": 10002,
+  "exponent_certificate_ratio": "15694875837511107032853175326421948416/29130436842016786701977252960205078125",
+  "support_conductors": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    15,
+    16,
+    18,
+    20,
+    21,
+    24,
+    30,
+    36,
+    40,
+    42
+  ],
+  "methods": [
+    "Independent product/factorial and Mh Jacobian calculations",
+    "Primitive regular-action support enumeration",
+    "Exact finite-h period-dependent determinant/envelope inequalities",
+    "General nonconstant-generator and actual Bernoulli/Hermite Schur elimination, with finite-place valuation identities"
+  ],
+  "limits": [
+    "Finite checks do not prove universal Laplace/Jensen limits.",
+    "No actual real period or floating eigenvalue is evaluated.",
+    "The original unproved exact-rate equality was corrected to the sufficient exponential upper bound in the audited revision.",
+    "No new uniform pivot valuation invariant or cross-h closed recurrence is claimed."
+  ]
+}

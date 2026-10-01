@@ -1,0 +1,97 @@
+{
+  "date": "2026-10-01",
+  "status": "Original signed-dominance and recurrence proofs complete; exact QA passed; awaiting independent review",
+  "scope": "Uniform actual signed discrete-node dominance for lambda>=2 (all embeddings), and for lambda>1/2 when the least transported active Fourier index is at least 2; exact low-frequency support count; complete rank-two-displacement Schur recurrence with 1x1/2x2 pivots and explicit Vandermonde valuation costs.",
+  "files": [
+    {
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb"
+    },
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "path": "lobachevsky-all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md",
+      "role": "frozen_input",
+      "bytes": 16864,
+      "sha256": "f02fd55a0f4120c1cbf48d95b03930b23b647a630df602fc8b8174ab3b359701"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md",
+      "role": "frozen_input",
+      "bytes": 16783,
+      "sha256": "0c6ee0b97c139c72aede2f8a58fa32c08a3d9c3f6b196b13c31f2ce91c3a20eb"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/SIGNED_NODE_DOMINANCE_AND_EXACT_DISPLACEMENT_RECURRENCE_ZH.md",
+      "role": "new_local_output",
+      "bytes": 15802,
+      "sha256": "7394854e98decb8ea0a9b714f3cf84d1312d232b2d9a0808e9af47cda6c99c49"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/check_dominance_and_displacement_exact.py",
+      "role": "new_local_output",
+      "bytes": 4093,
+      "sha256": "bc9664bb6652249a8971213b3e7d6719e14df1f846176943df639bf80e12210c"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/exact-checks.json",
+      "role": "new_local_output",
+      "bytes": 764,
+      "sha256": "d4c391d5acb490c424043a286df7af0795a2e1eb5c3ea60889f46aa9fe3061df"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/revisions/SIGNED_NODE_DOMINANCE_v1_cca87a64.md",
+      "role": "preserved_prior_version",
+      "bytes": 15440,
+      "sha256": "cca87a64c25d6b142721a161da6e6fbe5fbf2c29d1af02405caff44b89d44d9a"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/revisions/PROVENANCE_v1_4929b14a.json",
+      "role": "preserved_prior_version",
+      "bytes": 3591,
+      "sha256": "4929b14a250f0353e1f67102e2b5e2824aa27de99eae783a71886c49d50543cc"
+    }
+  ],
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python check_dominance_and_displacement_exact.py",
+    "result": "passed",
+    "rerun_byte_identical": true,
+    "counts": {
+      "exact_uniform_exponent_certificates": 4,
+      "exact_relative_gram_denominators": 420,
+      "displacement_states": 390,
+      "complete_exact_schur_determinants": 96,
+      "one_by_one_pivots": 364,
+      "two_by_two_pivots": 14
+    },
+    "total_counted_checks": 1288,
+    "floating_numerics_in_proof": false,
+    "real_period_approximation": false
+  },
+  "logical_limits": [
+    "Only the original designated zero relation is used when needed; other periods are treated by explicit zero/nonzero branches",
+    "No uniform lower bound for an unknown nonzero real period is assumed; finite-h dominance requires the displayed delta_h<abs(Xi)/2",
+    "The positive-budget obstruction concerns the current arithmetic certificate and specified asymptotic regimes, not all proofs or the original conjecture",
+    "Displacement rank two is not matrix rank two",
+    "The Schur recurrence is within fixed-h matrices and does not yet give a closed original-family recurrence across h or a new factorial-content invariant",
+    "Finite exact QA is not a substitute for all-parameter proof",
+    "No remote writes and no frozen input edits"
+  ],
+  "revision": {
+    "date": "2026-10-01",
+    "previous_manuscript_sha256": "cca87a64c25d6b142721a161da6e6fbe5fbf2c29d1af02405caff44b89d44d9a",
+    "previous_provenance_sha256": "4929b14a250f0353e1f67102e2b5e2824aa27de99eae783a71886c49d50543cc",
+    "reason": "Independent reviewer requested two scope clarifications.",
+    "changes": [
+      "Section 5 now states the proved exponential upper bound delta_h=O(exp(-c h)), not an unproved exact exponential rate.",
+      "Section 3.2 explicitly normalizes the numerator by (Mh)^(2(d+5N+h-1)), matching gamma, and displays the h^10 Riemann-error factor already paid in h^19."
+    ],
+    "mathematical_claims_changed": false
+  }
+}
