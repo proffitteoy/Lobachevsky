@@ -1,6 +1,10 @@
 # 当前研究状态
 
-## 最新接口摘要（2026-09-30）
+## 最新接口摘要（2026-10-01）
+
+**一般主猜想与完整范数净量仍未证明。** [当前证明接口图](structural-period/ACTIVE_PROOF_MAP_ZH.md)按对象区分可用定理、真实缺口和已排除证书。同一 primitive 的 [circle/Frobenius bridge](structural-period/PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_ZH.md)、固定初态和第二共振已接到实际系数；[实际 p-Bockstein](structural-period/PRIMITIVE_ACTUAL_P_BOCKSTEIN_ZH.md)给高位两态降参，不能与普通 modp 或形式 epsilon-Smith 混用，系数state也不等于raw配对。偶块及[复pole商目标排除](structural-period/PRIMITIVE_Q_POLE_TARGET_EXCLUSION_ZH.md)保留目标并压回ordinary chord，但完整相对边界及最终误差非零仍须核准。Holonomic [实际period核](structural-period/TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md)有认证有限jet算法；强形式单关系条件与只在实际eta处可填不同。具体[对称幂算子](structural-period/TENSOR_SYMMETRIC_POWER_TEST_ZH.md)输出非零、非代数且目标仍有log，只排除此候选。所有其它嵌入的period继续保留；完整分母与实率必须属于同一辅助数。以下历史保留。
+
+## 历史接口摘要：局部分母与目标模块阶段（2026-09-30）
 
 **主猜想、原主线BLOCKER及完整范数净量仍未证明。** 同一 primitive W^nS_n 现有[完整两层算法](structural-period/PRIMITIVE_LARGE_PRIME_PROFILE_ZH.md)、[kernel子集真实第二份密度](structural-period/PRIMITIVE_KERNEL_SECTOR_DENSITY_ZH.md)及[外侧第一层判据](structural-period/PRIMITIVE_OUTER_FIRST_LAYER_ZH.md)，可与本族signed率讨论；nonkernel、第一份完整密度与净量仍开放。旧 H_L^(2n) 的第一层结论仍属另一族。[Dixon–Anderson与Ore目标模块](structural-period/PRIMITIVE_UNIVERSAL_TARGET_MODULE_ZH.md)给具体原域分离检验，须同时核目标系数存活和误差最终非零；固定滤波的显示证书障碍不等于真实Norm下界。[dyadic曲面账本](structural-period/EISENSTEIN_DYADIC_SURFACE_LEDGER_ZH.md)仅约束明示单一relation运输协议及现有分母证书，不能共轭未知period关系。[Catalan odd边缘unit](structural-period/RESIDUAL_ODD_EDGE_UNIT_ZH.md)不覆盖同步增长的全部窗口。M-step纠正、真实半周期其它嵌入ξ_σ及t=0条件性最终非零均继续有效。以下历史保留。
 

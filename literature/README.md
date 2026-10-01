@@ -285,3 +285,10 @@ CDT 已列主文的整数行输入、积分 τ♯ 和任意矩阵 τ♭♭ 用�
 - [DLMF25.15](https://dlmf.nist.gov/25.15) 的有限Hurwitz表达、Euler因子、functional equation与L(1)非消失用于dyadic中性满射；这不是非临界L(2)独立性。CDT全共轭账本继续按已列作者稿Remark8.2.42的数域规范
 
 所有新结论均附对应独立审稿。源PDF只给原文链接；显示证书、真实最小理想、同一关系运输和目标/误差的不同非零条件分别保留。
+
+## Cartier 整格与微分 Galois 扩张（2026-10-01）
+
+- Nicholas M. Katz，[Nilpotent connections and the monodromy theorem: applications of a result of Turrittin](https://www.numdam.org/item/PMIHES_1970__39__175_0/)，Publ. Math. IHÉS 39 (1970), 175–232。已审稿核§5定义(5.0.4)、Theorem5.1（190–191页）及Theorem7.2尤其(7.2.3)（200–201页）。相对于基底Frobenius twist的Cartier不等于triangle pair的边界上同调；一般零p-curvature也不自动给多项式整格余核、实际除p的高位或raw配对非零
+- Daniel Bertrand，[Unipotent radicals of differential Galois group and integrals of solutions of inhomogeneous equations](https://www.imj-prg.fr/preprints/239.pdf)，Math. Ann. 321 (2001), 645–666，[DOI](https://doi.org/10.1007/s002080100243)。核作者稿§§1.1–1.2、PDF5–8页Theorem1.1及向量子群构造；稿未标明确修订日。当前tensor结果使用相应扩张的直接证明，未借用更深三层扩张结论
+
+Dixon–Anderson与Beukers–Heckman继续按前列一手定位使用；新增的偶块、relative forcing、实际核及对称幂递推均附逐式审稿。只链接源PDF，不复制；cohomology商与所选cycle的零值、强形式关系与实际eta分别表述。

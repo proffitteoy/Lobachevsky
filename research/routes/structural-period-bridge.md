@@ -253,3 +253,13 @@ Eisenstein方面，[有理cocycle下降](../structural-period/EISENSTEIN_RATIONA
 Catalan同一residual的[odd Gram归约](../structural-period/RESIDUAL_ODD_PRIME_BLOCK_MODEL_ZH.md)、[精确变形因子](../structural-period/RESIDUAL_ODD_HYPERGEOMETRIC_BOUNDARY_ZH.md)及[无限边缘unit子族](../structural-period/RESIDUAL_ODD_EDGE_UNIT_ZH.md)均已审定。一般Q(1)、高层Smith与B²奇部改善仍开放。另有旧 H_L^(2n) 族的[第一层增量](../structural-period/GEOMETRIC_FIRST_LAYER_INCREMENT_ZH.md)及[M4端点](../structural-period/GEOMETRIC_FIRST_LAYER_ENDPOINT_ZH.md)；后者未证明非零分布，且两族不能交叉配预算。
 
 Eisenstein的[一般zero-cusp条件](../structural-period/EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_ZH.md)与[dyadic中性满射](../structural-period/EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_ZH.md)使任意有限dyadic集合可在原η关系下修复。[真实曲面账本](../structural-period/EISENSTEIN_DYADIC_SURFACE_LEDGER_ZH.md)在“只运输原单一relation的已知形式后果、其它嵌入用q-disk”的协议及现有两半列分母证书下给全H族障碍；共轭后的cusp条件还需逐处重核，不把其它η_σ宣称非零，也不排除其它曲面/算术证书。普通M-step消去period的纠正及真实半周期其它嵌入主项继续保留。
+
+## 24. 同一本原族的相对运输与实际 period 核
+
+[当前证明接口图](../structural-period/ACTIVE_PROOF_MAP_ZH.md)汇总准确对象。原 MAIN/BLOCKER 条件链不变，一般主猜想仍未证明。
+
+[偶块和 relative triangle](../structural-period/PRIMITIVE_RELATIVE_EVEN_ZH.md)给完整/偶 determinant 常数、原域奇det gauge及同一谱群的卷积对应；偶det的固定平方根未必在原K，整数端点接触项不能漏掉。[两个复pole的cohomology商](../structural-period/PRIMITIVE_Q_POLE_TARGET_EXCLUSION_ZH.md)在全部M≠4没有normalized target，可保目标压回ordinary chord。这是整个商的结构排除，不能仅凭所选cycle residue为零推出；ordinary chord与radial extension的目标包含仍未完成。
+
+同一 primitive 的[circle bridge](../structural-period/PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_ZH.md)、[固定初态](../structural-period/PRIMITIVE_RESONANT_INITIAL_TRANSPORT_ZH.md)、[第二共振lift](../structural-period/PRIMITIVE_SECOND_RESONANCE_LIFT_ZH.md)和[generic p-step](../structural-period/PRIMITIVE_GENERIC_P_STEP_ZH.md)接通原系数算子。[形式epsilon-Smith](../structural-period/PRIMITIVE_RESONANT_SMITH_INDEPENDENT_ZH.md)与[实际除p Bockstein](../structural-period/PRIMITIVE_ACTUAL_P_BOCKSTEIN_ZH.md)各有精确整格结论，前者不能替代后者。普通modp兼容状态不能决定第二共振，不妨碍实际高位的两态降参；[triangle Cartier固定维frame](../structural-period/PRIMITIVE_RELATIVE_CARTIER_FRAME_ZH.md)仍不等于完整相对lift或raw移动素数配对的非零分布。
+
+[完整Norm tensor](../structural-period/TENSOR_NORM_DESCENT_ZH.md)在任意d仅强制杀最高Sym^d通道，二因子另有代数输出结论。[有限Gal-invariant微分多项式的强形式单关系条件](../structural-period/TENSOR_FORMAL_SINGLE_RELATION_ZH.md)给全次数代数输出；它强于实际eta处可填。[实际period核](../structural-period/TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md)可用indicial阈值认证有限jet：非代数而可填将强制额外代数系数关系，未证明这些关系不存在。[具体P_d](../structural-period/TENSOR_SYMMETRIC_POWER_TEST_ZH.md)的精确核与全字符检测则证明其非零输出仍有目标log。不得将这条具体失败或强形式框架扩成所有holonomic下降法失败，也不能共轭未知period关系。
