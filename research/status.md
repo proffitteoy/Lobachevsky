@@ -191,3 +191,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 一般主猜想仍未证明。径向Rodrigues小κ真实衰减严格变慢；新全period双极点族已保留原q、完整清分母及prime子列内生非零，但未赢范数。Euler的Kubert已知零period修正覆盖全部原方向，消去dyadic相位而保留奇root与实际算术成本。Brown齐次化tensor已补齐全部有限位上、下界，现行完整充分预算恒正，只否定该证书，不否定实际family。
 
 [准确对象、范围与未闭合净量](structural-period/ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。
+
+## R32 当前结论（2026-10-01）
+
+一般主猜想仍未证明。多零点Abel族已取得原q完整算术、内生非零、较小显示clearing率及精确contour，但实际n趋∞小量仍缺。Euler exchange已有完整五行残差、squarefree高参数次数排除及p²合法neutral的受限输入像，尚无新固定环。Brown已给实际第一Schur及Jacobi相消，把同一空间的未解析prime band降至p≤4D，并证明原关系条件下首个非零residue满足H≤支撑数−1；实际A₁ rank、Lucas标量零模式及获胜范数预算仍未闭合。
+
+[准确对象、量词与剩余缺口](structural-period/ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。

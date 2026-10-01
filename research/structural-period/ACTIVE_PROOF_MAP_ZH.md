@@ -171,3 +171,35 @@
 [完整充分预算限制](BROWN_HOMOGENIZED_FULL_BUDGET_LIMIT_ZH.md)证明现行命名表达式F对L≥2、r≥1、κ≥1恒正，甚至所有χ_h=0也如此。这是完整上界证书无法产生负预算，不是实际Γ或实际norm乘积的正下界，不能宣布family不可能。仍需改进实际单层/小素数内容或同一矩阵解析界；未审first-Schur、truncated-boundary及其它扩展不纳入本轮。
 
 [来源与阅读版指纹](R31_SOURCE_PROVENANCE.json)保留精确审定版本及编辑记录。MAIN/BLOCKER及原历史正文保持不变。
+
+## 11. R32：Abel完整格、exchange残差与4D素数分层
+
+一般主猜想仍未证明。多零点Abel族已取得原q完整算术、内生非零、较小显示clearing率及精确contour，但实际n趋∞小量仍缺。Euler exchange已有完整五行残差、squarefree高参数次数排除及p²合法neutral的受限输入像，尚无新固定环。Brown已给实际第一Schur及Jacobi相消，把同一空间的未解析prime band降至p≤4D，并证明原关系条件下首个非零residue满足H≤支撑数−1；实际A₁ rank、Lucas标量零模式及获胜范数预算仍未闭合。
+
+### 多零点Abel族：完整算术进步，不冒充实际小量
+
+[完整算术](BISECTOR_POLYNOMIAL_PART_ARITHMETIC_ZH.md)在同一原q及period上允许polynomial part，通过canonical Abel极限得到E=QΞ+A，证明Q非零、全部系数及余项清分母、完整embedding界，并沿规定prime-indexed子列证明实际A内生非零。固定n,N的Abel极限存在不表示n趋∞时误差趋零；额外double zeros也不自动给解析增益。
+
+[conductor交叉格与精确contour](BISECTOR_POLYNOMIAL_PART_CONDUCTOR_CONTOUR_ZH.md)用原实kernel的even Abel moments和monic division得到第二个合法tail格，再取已证clearing整数的gcd/lcm，沿N=n+(n−1)/M子列给log D_sharp/n→2M+logM+ε_M，严格小于旧proper双极点的2M+2logM。这里是显示完整clearing的改进，不是实际最小ideal。修正版明确只有D_mono保证在intrinsic prime处为unit，D_safe的L_(Mn)²不保证unit。
+
+该稿还证明canonical Abel值本身等于精确cotangent导数contour，未丢弃polynomial尾项。真正n渐近仍需原log branches、contour可达性、整条积分及全部embedding控制；形式saddle多项式的任意root不能直接当dominant saddle。period-one归一化的Q numerator成本仍须保留。本轮不纳入未审signed-saddle后续。
+
+### Euler exchange：完整残差、限定排除和真实neutral像
+
+[exchange完整Euler残差](EULER_EXCHANGE_LIFT_COMPLETE_EULER_RESIDUAL_ZH.md)把winding −2的候选word落实为forcing F1–F2及原period/low-log F3–F5。finite congruence identity只控制原forcing作用，不能替代这五条实际条件；当前没有构造新scalar固定环。
+
+[squarefree参数次数障碍](EULER_EXCHANGE_LIFT_SQUAREFREE_PARAMETER_DEGREE_OBSTRUCTION_ZH.md)对规定actual sector、共同奇squarefree level N和非零有理输入，证明两个forcing残差的最高σ³项不能同时消失，因此排除[Q(σ):Q]>3的参数。低次数参数、非squarefree level、扩域修正及其他word不在此结论内；本轮不纳入待审all-σ排除。
+
+[p²合法neutral trace像](EULER_EXCHANGE_P_SQUARE_NEUTRAL_TRACE_IMAGE_ZH.md)预先固定N=p²M及相应word，构造known-zero-period修正并核准其top-new输入恰为t∞⊗原M轴向量像（差一个明确非零标量与可逆重标）。ambient infinity averaging kernel确实存在，却位于另一fiber；其存在不证明残差在合法输入像上有核。仍须解受限像上的完整forcing条件、old层与全部F3–F5。Taylor字段保持不构成forcing cover/rank折扣，实际首频与完整费用仍须另算。
+
+### Brown：actual A₁已可计算，旧预算边界与新cutoff分开
+
+[实际第一Schur公式](BROWN_HOMOGENIZED_ACTUAL_FIRST_SCHUR_ZH.md)在原moving窗口与unit pivot假设下保留全部Cartier项，给真实A₁=γ_H B₁+boundary correction，并用同一家族展示逐entry除权能把低rank forcing放大成满rank矩阵。[Jacobi精确相消](BROWN_HOMOGENIZED_SCHUR_JACOBI_CANCELLATION_ZH.md)进一步恢复原已知unit系数γ_(H−1)：A₁=γ_(H−1)B₁+E，E是原chord上端的incomplete-beta/Cartier deformation。B₁的Jacobi norm为unit不证明实际A₁非退化，实际rank仍未知。
+
+[旧cutoff下的最大Schur节省限制](BROWN_HOMOGENIZED_SCHUR_SAVING_LIMIT_ZH.md)保留p≤4(J+D)的旧clearing费和旧analytic上界，即使大素数达到理论最乐观Schur数据，命名充分表达式仍为正。它不是实际family不可能；也不适用于下一稿新cutoff而无需重算。仅证明O(D) defect不能改善D³主率，方向应是实际大corank/内容节省，而非更高rank。
+
+[同一矩阵的4D cutoff](BROWN_HOMOGENIZED_FOUR_D_CUTOFF_ZH.md)对good p>4D且p²>2m+2，证明真实p²A=η_p B同余、harmonic Lucas块、angular exact Smith及B的0/1/2指数profile。η_p的零状态未被假定，也不能冒认成旧窗口c_h。固定κ时p≤4D完整费用降为8rD³+o(D³)，新全finite-place上界相较旧证书至少节省r(2κ−1)的D³系数；最终参数可行性仍未证明。正tail现在可能为2，不能沿用旧的至多1。
+
+[原关系条件下的首residue](BROWN_RELATION_CONDITIONED_FIRST_RESIDUE_ZH.md)由原triangle period的严格完全单调性及divided differences证明：若同一非零q真的满足Ξ_q=0、支撑数为k，则首个非零c_H满足H≤k−1≤r−1。因此旧高prime partition至少一个χ_h=1，不能将全部已知residue都置零来优化关系方向预算。该结论既不证明一般猜想，也不决定新Lucas η_p或实际A₁ rank。新的conditional maximal-saving后续不在本轮。
+
+[精确来源与阅读版指纹](R32_SOURCE_PROVENANCE.json)保存十对审定版本；MAIN/BLOCKER及全部历史正文保持不变。

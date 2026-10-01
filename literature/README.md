@@ -353,3 +353,9 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - A. Heimonen、T. Matala-aho、K. Väänänen，An application of Jacobi type polynomials to irrationality measures，Bull. Austral. Math. Soc. 50 (1994)，225–243，[DOI](https://doi.org/10.1017/S0004972700013691)。已核对出版社19页原文；只作Jacobi构造背景，完整Beta误差及prime集合不能直接移植到本题moving triangle，[本题独立重证](../research/structural-period/BISECTOR_RADIAL_RODRIGUES_FILTER_ZH.md)
 - C. Krattenthaler、T. Rivoal，On a linear form for Catalan’s constant，[作者原文](https://rivoal.perso.math.cnrs.fr/articles/catandrews.pdf)，arXiv:0810.1927。已核对11页原文的§3 Lemma1；双极点稿另证所需一阶integer-valued binomial-brick整性，不移用未匹配的well-poised变换或content结论，[准确范围](../research/structural-period/BISECTOR_FULL_PERIOD_DOUBLE_POLE_ZH.md)
 - 本轮Kubert零period修正的distribution与Bernoulli规范在[正文及审读](../research/structural-period/EULER_KUBERT_NEUTRAL_EVEN_PHASE_ALL_DIRECTIONS_ZH.md)自足核对，不依赖从未知关系作Galois或字符投影
+
+## R32 Abel正则化与Jacobi应用边界（2026-10-01）
+
+- Wadim Zudilin，Approximations to -, di- and tri-logarithms，J. Comput. Appl. Math. 202 (2007)，450–459，[作者版](https://wain.mi-ras.ru/PS/poplog-JCAM2007-4author.pdf)，[DOI](https://doi.org/10.1016/j.cam.2005.04.076)。已核对§1 Lemmas1–3及解析延拓位置；本题step-M与独立zero order的算术、canonical Abel及contour另行自足证明，不移植该文的误差率
+- C. Krattenthaler，Hankel determinants of linear combinations of moments of orthogonal polynomials, II，[出版社全文](https://doi.org/10.1007/s11139-021-00514-8)。在线发表2021-11-22，正式卷61（2023），597–627。Theorem1的基础orthogonal norms非零及具体moment multiplier是必要输入；本题chord-dependent incomplete-beta/Cartier correction尚未匹配该输入，不能由此推出actual A₁ rank
+- Jacobi显式式与norm继续使用既列DLMF；本轮[B₁单位部分与实际扰动的区别](../research/structural-period/BROWN_HOMOGENIZED_SCHUR_JACOBI_CANCELLATION_ZH.md)已自足审定

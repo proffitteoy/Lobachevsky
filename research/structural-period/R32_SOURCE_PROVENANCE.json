@@ -1,0 +1,308 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "8defaefad3abb54b110540271d695838642c3886",
+  "base_tree": "154bbb737cd84bc3f0a9a2a2380605243890db62",
+  "scope": "Reviewed sources only; conjecture unproved. Canonical Abel versus n-asymptotic gap, rational squarefree high-degree exclusion, restricted neutral input image, unknown actual first-Schur rank and Lucas scalars, and old-cutoff versus improved 4D-budget distinction preserved.",
+  "files": [
+    {
+      "path": "BISECTOR_POLYNOMIAL_PART_ARITHMETIC_ZH.md",
+      "reviewed_source_sha256": "8bd0d8b0bd0e9efda8ed6e4f2e7f325045dd67e7880b630dfb330ae282cd7b0e",
+      "reading_copy_sha256": "81c8b27a859f8cea76342959a06694b2c0d688b935924f9ba22f6efd1994bdc9",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导，待独审。",
+          "after": "已独立审读通过，范围见配套审读。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_POLYNOMIAL_PART_ARITHMETIC_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_POLYNOMIAL_PART_ARITHMETIC_REVIEW_ZH.md",
+      "reviewed_source_sha256": "991d05a3e491378851036f08bb0cdc22f20c28bbfa8c925d0537962e0ba86d0b",
+      "reading_copy_sha256": "615a4152c8186bb02f6f9b12e02c3e51b061cd6f835af04ac2a95322f3c69d31",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`audit_polynomial_part_arithmetic.py` / `.txt`",
+          "after": "独立精确核算（辅助脚本及输出指纹见本轮来源记录；不作为正文证明的额外前提）"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_POLYNOMIAL_PART_CONDUCTOR_CONTOUR_ZH.md",
+      "reviewed_source_sha256": "6bf7531296bd456625ad5f27e0aa4d7570f4fe122759d7d0efc883167d99acfd",
+      "reading_copy_sha256": "9f5ce6b9b7febddb26d36b74492758390a3e71646559e920ac7a366cf8fc8fa5",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导，待独审。",
+          "after": "已独立审读通过，范围见配套审读。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_POLYNOMIAL_PART_CONDUCTOR_CONTOUR_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_POLYNOMIAL_PART_CONDUCTOR_CONTOUR_REVIEW_ZH.md",
+      "reviewed_source_sha256": "e963e080779bc1173bac0d2c0ba4237898f48500f9e860cd91f9d02e08eb71bf",
+      "reading_copy_sha256": "b5eca707eba381c914ade60ccd8efc0b98bed3a3b9c60494e6798116956aaf2b",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`audit_polynomial_conductor_contour.py` / `.txt`",
+          "after": "独立精确核算（辅助脚本及输出指纹见本轮来源记录；不作为正文证明的额外前提）"
+        }
+      ]
+    },
+    {
+      "path": "EULER_EXCHANGE_LIFT_COMPLETE_EULER_RESIDUAL_ZH.md",
+      "reviewed_source_sha256": "61d5bf98ac7e46236921e993f534e8e6b9df017cc413b9b9fe113021506030d9",
+      "reading_copy_sha256": "decc5fadeccdb4c3d6a8f247d8a711ccdd5fa635b114f3f314740df095a28741",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导待独审；",
+          "after": "已独立审读通过；"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_EXCHANGE_LIFT_COMPLETE_EULER_RESIDUAL_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_EXCHANGE_LIFT_COMPLETE_EULER_RESIDUAL_REVIEW_ZH.md",
+      "reviewed_source_sha256": "8fd2d2b5f5b1ebd3ffc872038c7f7a201fe9dc3fa09406a3d435ab917598f9f2",
+      "reading_copy_sha256": "33d6d60f3f22f2049797e514c770fa55d7f88420beb10f5431c2bba78bd1c146",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "无 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_EXCHANGE_LIFT_SQUAREFREE_PARAMETER_DEGREE_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "992ea3885f023355e829e600fe20ed407210c9342ce6160d1ec02cc31e5a77ea",
+      "reading_copy_sha256": "b8469af4fe3379ad022b8b9d7070db1c3122fbee7f03b819c009799da984060a",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_EXCHANGE_LIFT_SQUAREFREE_PARAMETER_DEGREE_OBSTRUCTION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_EXCHANGE_LIFT_SQUAREFREE_PARAMETER_DEGREE_OBSTRUCTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "e7b1ad251646212a117e935aaec3d87333bb58a9cbeab4e68a891931df9f245c",
+      "reading_copy_sha256": "c98aecaa2a47be3a9613965385cd476225a6e48b0f33ac86810a78396a16fa00",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_EXCHANGE_P_SQUARE_NEUTRAL_TRACE_IMAGE_ZH.md",
+      "reviewed_source_sha256": "8a218e3c794631383e39124a8447b26108f53c6625f687b90518398e23fc5628",
+      "reading_copy_sha256": "aa80c559fc82f2c3153acb5998b292d30aaa2051c6d34b05d4997f5833795acd",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审的下一接口。",
+          "after": "已独立审读通过的接口。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_EXCHANGE_P_SQUARE_NEUTRAL_TRACE_IMAGE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_EXCHANGE_P_SQUARE_NEUTRAL_TRACE_IMAGE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "456caa42872acc11cf67b473dd84efb71a521fd38a27ba97448eff405dcceb8d",
+      "reading_copy_sha256": "70c58f78d4b259e33ebf3202bb125b41761602069a7e8728f05913c5dcab989d",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_ACTUAL_FIRST_SCHUR_ZH.md",
+      "reviewed_source_sha256": "16e33e5f26b0832701dd7fcb51a81db0f06a3fa4e54840180fa60073bfd89007",
+      "reading_copy_sha256": "ff77b5e681f346182ab281c6ff09d3edd6412f6d778be9b8a05295da31537108",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_ACTUAL_FIRST_SCHUR_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_ACTUAL_FIRST_SCHUR_REVIEW_ZH.md",
+      "reviewed_source_sha256": "c9cf58479d4d381297de2bf30f7ddddcf34b01f6124fb048549b8094dae4b16f",
+      "reading_copy_sha256": "e40e022f9dbe0f9e1650e22ac6b488cebefca413aa06bcfdfe64069cfa4ef099",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`audit_homogenized_first_schur.py` / `.txt`",
+          "after": "独立精确核算（辅助脚本及输出指纹见本轮来源记录；不作为正文证明的额外前提）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_SCHUR_JACOBI_CANCELLATION_ZH.md",
+      "reviewed_source_sha256": "f55c8bc18c7fce3c96a529da3a7d7084376e64c725f9ec1a10bd950f27658e97",
+      "reading_copy_sha256": "2651c5ba12c1610239346d231d6cc05c3063ecafb0a79e7b445317a8adcbfb02",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_SCHUR_JACOBI_CANCELLATION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_SCHUR_JACOBI_CANCELLATION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "8ebb82719c51d37c3d323e8b9136eccebe6e8f9679485d8f86ff9d6067154b38",
+      "reading_copy_sha256": "12f4811c9dee33596f0309b4a03270d6a03a87a255d2764cca82a468ac2d83cd",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`audit_homogenized_first_schur.py`",
+          "after": "独立精确核算（辅助脚本及输出指纹见本轮来源记录；不作为正文证明的额外前提）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_SCHUR_SAVING_LIMIT_ZH.md",
+      "reviewed_source_sha256": "0b4efb6770239c119023d5592556f0e2ebceefa03e42a362200e14205262aa05",
+      "reading_copy_sha256": "d16d43f628efd660555d041b061780781b242135c1fff794064ebeefd4d6d2e1",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_SCHUR_SAVING_LIMIT_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_SCHUR_SAVING_LIMIT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "f4921a806dd0a9010afc5c1cfdcd211191af379c13e750230319287215d656f2",
+      "reading_copy_sha256": "490cb3a3c738229e6296165383198467a14a76fbbafccd927dbb848ba4c1cd59",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_FOUR_D_CUTOFF_ZH.md",
+      "reviewed_source_sha256": "4a065a82d4c0e9fc0752f0b98c150a7f46285474e1b575b6b3f822294b0342ff",
+      "reading_copy_sha256": "6401c64463c9574b9c31c07c23cfb43c58b69112f6723da743cc14e59675cca2",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_FOUR_D_CUTOFF_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_FOUR_D_CUTOFF_REVIEW_ZH.md",
+      "reviewed_source_sha256": "cfa7138758a39e4a4aff6606531393b32b8a11cc46889e3197e7afd826c92cea",
+      "reading_copy_sha256": "7a75d5f4a520dfc1b8fc8c69f8564fdd23ad4a9ddb7eb3550bbd8ab013f3afb8",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "`audit_homogenized_four_d.py` / `.txt`",
+          "after": "独立精确核算（辅助脚本及输出指纹见本轮来源记录；不作为正文证明的额外前提）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_RELATION_CONDITIONED_FIRST_RESIDUE_ZH.md",
+      "reviewed_source_sha256": "05122a1c5ea76916e0ad84d2cbda22a4a6c9a541f5073578b016860864a8231f",
+      "reading_copy_sha256": "a298e40d2fd28a242b87c2a007e7f3f524077decaed6972ab2e3e604ef6aeda6",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_RELATION_CONDITIONED_FIRST_RESIDUE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_RELATION_CONDITIONED_FIRST_RESIDUE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "3e85d62991ca1a297376967a5456940ee393376c1953285419784fcb32fab4a2",
+      "reading_copy_sha256": "19a6e552203610cccc541da4c1bdbd7de79aaa1c6fdf63ea90ce014be5b2b03a",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    }
+  ],
+  "additional_review_evidence_sha256": {
+    "bisector-hermite-family/audit_polynomial_part_arithmetic.py": "2c593ca1ab15078d81a7c3cc584bdfb2291060e3f1326895557342f251c57ba5",
+    "bisector-hermite-family/audit_polynomial_part_arithmetic.txt": "782928851a34d12a82c2ee04bcdfffa8871e987b0de7dd8f612584318d94a42d",
+    "bisector-hermite-family/audit_polynomial_conductor_contour.py": "a0584ea34ad8e54b4112a7dfc79599c78225aef9e320f122b8044ec6d851b2df",
+    "bisector-hermite-family/audit_polynomial_conductor_contour.txt": "79fd1ff1785e62571e91ca6f5ef95b1a7843a0cd338a2c2be5410d13551fec56",
+    "brown-period-stack-content/audit_homogenized_first_schur.py": "1ed4a996aad04c88dc165c933158d53677fc7aaa6e69fcad6c59de884867668e",
+    "brown-period-stack-content/audit_homogenized_first_schur.txt": "1c154b7f61c7bc742652b53d5a0043a003d3553cc6a26f77a143c1ca00f530f8",
+    "brown-period-stack-content/audit_homogenized_four_d.py": "5510d1a674053ff22c759a22dab6698a5f8466494f2fed6a39226a592d746c3a",
+    "brown-period-stack-content/audit_homogenized_four_d.txt": "c8b8102b35739b83a200a33bece663f2121c4a37296ef9662a491b65ba52edb7"
+  }
+}

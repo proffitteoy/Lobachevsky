@@ -69,3 +69,5 @@
 2026-10-01：[R30 实际state/P分母主率、Euler限定障碍与齐次化tensor新空间](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。完整A/cofactor理想、有限κ及所有窗口费用仍未闭合，一般主猜想未证明。
 
 2026-10-01：[R31 小κ真实渐近、原q双极点族、全方向Kubert修正与完整tensor预算](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。原猜想未证明；已证新接口尚未闭合完整范数净量。
+
+2026-10-01：[R32 Abel完整格、exchange残差、实际Schur相消与4D素数分层](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。一般主猜想仍未证明；完整实际小量、受限neutral残差像及获胜norm预算尚未闭合。
