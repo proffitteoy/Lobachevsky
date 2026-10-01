@@ -1,0 +1,311 @@
+{
+  "status": "passed",
+  "counts": {
+    "support_classes": 64,
+    "support_finite_restrictions": 173,
+    "pole_class_fourier_equivalences": 15,
+    "shell_classifications": 64,
+    "alpha_unit_certificates": 10,
+    "laurent_scalings": 2496,
+    "actual_core_remainder_bounds": 2496,
+    "actual_constant_bounds": 2496,
+    "selected_integral_entries": 1997,
+    "harmonic_decompositions": 78,
+    "polynomial_core_decompositions": 35,
+    "shell_pole_congruences": 28
+  },
+  "support_examples": [
+    {
+      "M": 6,
+      "p": 2,
+      "q": {
+        "1": 1
+      },
+      "P": 2,
+      "m": 3,
+      "zero_residue_classes": [],
+      "lower_odd_coefficients": {
+        "1": 1,
+        "2": -1
+      }
+    },
+    {
+      "M": 6,
+      "p": 3,
+      "q": {
+        "1": 1
+      },
+      "P": 3,
+      "m": 2,
+      "zero_residue_classes": [
+        0
+      ],
+      "lower_odd_coefficients": {
+        "1": 0
+      }
+    },
+    {
+      "M": 10,
+      "p": 5,
+      "q": {
+        "1": 1,
+        "3": -1
+      },
+      "P": 5,
+      "m": 2,
+      "zero_residue_classes": [
+        0
+      ],
+      "lower_odd_coefficients": {
+        "1": 0
+      }
+    },
+    {
+      "M": 12,
+      "p": 2,
+      "q": {
+        "1": 1,
+        "5": 1
+      },
+      "P": 4,
+      "m": 3,
+      "zero_residue_classes": [
+        0,
+        2
+      ],
+      "lower_odd_coefficients": {
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "M": 12,
+      "p": 2,
+      "q": {
+        "1": 1,
+        "5": -1
+      },
+      "P": 4,
+      "m": 3,
+      "zero_residue_classes": [
+        1,
+        3
+      ],
+      "lower_odd_coefficients": {
+        "1": 2,
+        "2": -2
+      }
+    },
+    {
+      "M": 12,
+      "p": 3,
+      "q": {
+        "1": 1,
+        "5": -1
+      },
+      "P": 3,
+      "m": 4,
+      "zero_residue_classes": [
+        0
+      ],
+      "lower_odd_coefficients": {
+        "1": 0,
+        "3": 0
+      }
+    },
+    {
+      "M": 12,
+      "p": 3,
+      "q": {
+        "1": 1,
+        "5": -2
+      },
+      "P": 3,
+      "m": 4,
+      "zero_residue_classes": [],
+      "lower_odd_coefficients": {
+        "1": -1,
+        "3": 1
+      }
+    },
+    {
+      "M": 15,
+      "p": 3,
+      "q": {
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "7": -1
+      },
+      "P": 3,
+      "m": 5,
+      "zero_residue_classes": [
+        0
+      ],
+      "lower_odd_coefficients": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "M": 15,
+      "p": 5,
+      "q": {
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "7": -1
+      },
+      "P": 5,
+      "m": 3,
+      "zero_residue_classes": [
+        0
+      ],
+      "lower_odd_coefficients": {
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "M": 18,
+      "p": 3,
+      "q": {
+        "1": 1,
+        "5": 1,
+        "7": 1
+      },
+      "P": 9,
+      "m": 2,
+      "zero_residue_classes": [
+        0
+      ],
+      "lower_odd_coefficients": {
+        "1": 0
+      }
+    },
+    {
+      "M": 20,
+      "p": 2,
+      "q": {
+        "1": 1,
+        "3": -1,
+        "7": 1,
+        "9": -1
+      },
+      "P": 4,
+      "m": 5,
+      "zero_residue_classes": [
+        1,
+        3
+      ],
+      "lower_odd_coefficients": {
+        "1": 2,
+        "2": 2,
+        "3": -2,
+        "4": -2
+      }
+    },
+    {
+      "M": 24,
+      "p": 2,
+      "q": {
+        "1": 1,
+        "5": -1,
+        "7": 1,
+        "11": -1
+      },
+      "P": 8,
+      "m": 3,
+      "zero_residue_classes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "lower_odd_coefficients": {
+        "1": 4,
+        "2": -4
+      }
+    },
+    {
+      "M": 36,
+      "p": 3,
+      "q": {
+        "1": 1,
+        "5": -1,
+        "7": 1,
+        "11": -1,
+        "13": 1,
+        "17": -1
+      },
+      "P": 9,
+      "m": 4,
+      "zero_residue_classes": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "lower_odd_coefficients": {
+        "1": 0,
+        "3": 0
+      }
+    },
+    {
+      "M": 3,
+      "p": 2,
+      "q": {
+        "1": 1
+      },
+      "P": 1,
+      "m": 3,
+      "zero_residue_classes": [],
+      "lower_odd_coefficients": {
+        "1": 1,
+        "2": -1
+      }
+    },
+    {
+      "M": 6,
+      "p": 5,
+      "q": {
+        "1": 1
+      },
+      "P": 1,
+      "m": 6,
+      "zero_residue_classes": [],
+      "lower_odd_coefficients": {
+        "1": 1,
+        "5": -1
+      }
+    }
+  ],
+  "actual_constant_boundary_examples": [
+    {
+      "M": 3,
+      "p": 2,
+      "A_00": "-3/4",
+      "valuation": -2
+    },
+    {
+      "M": 6,
+      "p": 2,
+      "A_00": "-459/400",
+      "valuation": -4
+    }
+  ],
+  "scope": "Exact finite implementation QA; all-parameter statements are proved in the report.",
+  "not_claimed": [
+    "real period equals a p-adic constant",
+    "global net budget",
+    "necessary parameter threshold",
+    "impossibility of other regularizations"
+  ]
+}

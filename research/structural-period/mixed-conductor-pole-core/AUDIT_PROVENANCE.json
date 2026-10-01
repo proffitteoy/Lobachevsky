@@ -1,0 +1,87 @@
+{
+  "date": "2026-10-01",
+  "status": "Independent mathematical audit and exact QA passed; no source correction required",
+  "scope": "Mixed-conductor support, lower-conductor algebraic constants, scaling and sufficient local integrality; no remote writes",
+  "files": [
+    {
+      "role": "input",
+      "path": "lobachevsky-mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md",
+      "bytes": 15280,
+      "sha256": "f3cc4b17cdec3ed7ffaf2ed8f315656787a4d3ff853f5bd19f538eb072f233bb"
+    },
+    {
+      "role": "input",
+      "path": "lobachevsky-mixed-conductor-pole-core/check_mixed_support_and_core_exact.py",
+      "bytes": 13861,
+      "sha256": "bd8d4395c6c8ffac911f36ca336b236fede569e6d56d8006a841a4b75a79ee36"
+    },
+    {
+      "role": "input",
+      "path": "lobachevsky-mixed-conductor-pole-core/exact-checks.json",
+      "bytes": 4970,
+      "sha256": "3f60f0cf12cb19ed4e4051d5ad50a35ad4995b56a5a5f1fd5241793a85662b8c"
+    },
+    {
+      "role": "input",
+      "path": "lobachevsky-mixed-conductor-pole-core/PROVENANCE.json",
+      "bytes": 3577,
+      "sha256": "9c02c202129d8f25f10f3e19d31b480f68d83a95c97565d30249c369fa2e79fd"
+    },
+    {
+      "role": "output",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/INDEPENDENT_MIXED_CONDUCTOR_CORE_REVIEW_ZH.md",
+      "bytes": 15047,
+      "sha256": "cf84c5448b2314981319131ec3f6c97dde4249b6b8a4b50c18047889818746b1"
+    },
+    {
+      "role": "output",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/check_mixed_core_independent.py",
+      "bytes": 11618,
+      "sha256": "ccaa8ef80029acf482086982dcb14e8a6cdb35fd55981e55b6ba17d3748408ff"
+    },
+    {
+      "role": "output",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/independent-exact-checks.json",
+      "bytes": 2644,
+      "sha256": "6a96d9e320e6ea5abf16cba6647c3ebdf3f18065b7408dacc701a20e971a17e5"
+    },
+    {
+      "role": "output",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/author-qa-rerun.json",
+      "bytes": 4970,
+      "sha256": "3f60f0cf12cb19ed4e4051d5ad50a35ad4995b56a5a5f1fd5241793a85662b8c"
+    },
+    {
+      "role": "output",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/input-integrity-checks.json",
+      "bytes": 2280,
+      "sha256": "679857db59ce4088b23ee61c82d997deda848ad40d9239db8342df50db454ce3"
+    }
+  ],
+  "author_manifest_verified": 8,
+  "author_QA_exact_byte_reproduction": true,
+  "independent_QA_counts": {
+    "antisymmetric_lower_indexing": 62,
+    "alpha_unit_certificates": 55,
+    "primitive_direction_core_coefficients": 335,
+    "finite_ball_fiber_identities": 1110,
+    "complete_residue_support_tests": 293,
+    "finite_harmonic_decompositions": 186,
+    "Laurent_exact_scalings": 1922,
+    "actual_core_error_bounds": 1922,
+    "actual_constant_entry_bounds": 1922,
+    "sufficient_integrality_checks": 1178,
+    "polynomial_shell_core_congruences": 32,
+    "signed_shell_pole_congruences": 32,
+    "minus_one_determinant_bounds": 26,
+    "exact_threshold_algebra": 20
+  },
+  "independent_counted_checks": 9095,
+  "logical_limits": [
+    "No real-period to p-adic identification",
+    "No lower or conjugate real zero relations assumed",
+    "No all-place net budget or original conjecture proof",
+    "No conclusion excluding alternative good-prime regularizations",
+    "Thresholds are sufficient conditions, not necessary original-target conditions"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "method": "Independent original Fraction/cyclotomic power-basis implementation; no author-code imports, no real-period evaluation.",
+  "conductors": [
+    6,
+    10,
+    12,
+    14,
+    15,
+    18,
+    20,
+    21,
+    24,
+    28,
+    30,
+    36,
+    40,
+    45
+  ],
+  "mixed_prime_cases": 29,
+  "counts": {
+    "antisymmetric_lower_indexing": 62,
+    "alpha_unit_certificates": 55,
+    "primitive_direction_core_coefficients": 335,
+    "finite_ball_fiber_identities": 1110,
+    "complete_residue_support_tests": 293,
+    "finite_harmonic_decompositions": 186,
+    "Laurent_exact_scalings": 1922,
+    "actual_core_error_bounds": 1922,
+    "actual_constant_entry_bounds": 1922,
+    "sufficient_integrality_checks": 1178,
+    "polynomial_shell_core_congruences": 32,
+    "signed_shell_pole_congruences": 32,
+    "minus_one_determinant_bounds": 26,
+    "exact_threshold_algebra": 20
+  },
+  "counted_checks": 9095,
+  "boundary_examples": [
+    {
+      "M": 6,
+      "p": 2,
+      "actual_A00": "-459/400",
+      "v2": -4,
+      "lower_qprime": [
+        0,
+        1,
+        -1
+      ]
+    }
+  ],
+  "thresholds": [
+    {
+      "p": 2,
+      "a": 1,
+      "threshold": "1/2"
+    },
+    {
+      "p": 2,
+      "a": 2,
+      "threshold": "1/3"
+    },
+    {
+      "p": 2,
+      "a": 3,
+      "threshold": "2/7"
+    },
+    {
+      "p": 2,
+      "a": 4,
+      "threshold": "5/19"
+    },
+    {
+      "p": 3,
+      "a": 1,
+      "threshold": "1/3"
+    },
+    {
+      "p": 3,
+      "a": 2,
+      "threshold": "5/19"
+    },
+    {
+      "p": 3,
+      "a": 3,
+      "threshold": "7/29"
+    },
+    {
+      "p": 3,
+      "a": 4,
+      "threshold": "3/13"
+    },
+    {
+      "p": 5,
+      "a": 1,
+      "threshold": "5/19"
+    },
+    {
+      "p": 5,
+      "a": 2,
+      "threshold": "3/13"
+    },
+    {
+      "p": 5,
+      "a": 3,
+      "threshold": "13/59"
+    },
+    {
+      "p": 5,
+      "a": 4,
+      "threshold": "17/79"
+    },
+    {
+      "p": 7,
+      "a": 1,
+      "threshold": "7/29"
+    },
+    {
+      "p": 7,
+      "a": 2,
+      "threshold": "13/59"
+    },
+    {
+      "p": 7,
+      "a": 3,
+      "threshold": "19/89"
+    },
+    {
+      "p": 7,
+      "a": 4,
+      "threshold": "25/119"
+    },
+    {
+      "p": 11,
+      "a": 1,
+      "threshold": "11/49"
+    },
+    {
+      "p": 11,
+      "a": 2,
+      "threshold": "7/33"
+    },
+    {
+      "p": 11,
+      "a": 3,
+      "threshold": "31/149"
+    },
+    {
+      "p": 11,
+      "a": 4,
+      "threshold": "41/199"
+    }
+  ],
+  "valuation_note": "Coefficientwise rational p-adic lower bounds certify all places above p; they are not asserted to be exact ramified valuations."
+}

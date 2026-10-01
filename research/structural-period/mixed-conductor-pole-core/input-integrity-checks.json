@@ -1,0 +1,61 @@
+{
+  "verified_entries": [
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b",
+      "verified": true
+    },
+    {
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e",
+      "verified": true
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md",
+      "role": "frozen_input",
+      "bytes": 7777,
+      "sha256": "aaa29b5789b4fe967af8305772dfe51710687fd7d6562f03f784bca23915a75e",
+      "verified": true
+    },
+    {
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/INDEPENDENT_PURE_CONDUCTOR_POLE_BRIDGE_REVIEW_ZH.md",
+      "role": "frozen_input",
+      "bytes": 11905,
+      "sha256": "e96adb4fb7270a08205efe67a27a2ca44c2f614cce64ae582e8cc51665827c98",
+      "verified": true
+    },
+    {
+      "path": "lobachevsky-hermite-padic/HERMITE_FUNCTIONAL_AND_SQRT_LOCALIZATION_INDEPENDENT_REVIEW_ZH.md",
+      "role": "frozen_input",
+      "bytes": 9170,
+      "sha256": "38e132c9ea36ae0275733d4e40c6a4809090af5939fedcfd7f1ad40ed75139a3",
+      "verified": true
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md",
+      "role": "new_local_output",
+      "bytes": 15280,
+      "sha256": "f3cc4b17cdec3ed7ffaf2ed8f315656787a4d3ff853f5bd19f538eb072f233bb",
+      "verified": true
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/check_mixed_support_and_core_exact.py",
+      "role": "new_local_output",
+      "bytes": 13861,
+      "sha256": "bd8d4395c6c8ffac911f36ca336b236fede569e6d56d8006a841a4b75a79ee36",
+      "verified": true
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/exact-checks.json",
+      "role": "new_local_output",
+      "bytes": 4970,
+      "sha256": "3f60f0cf12cb19ed4e4051d5ad50a35ad4995b56a5a5f1fd5241793a85662b8c",
+      "verified": true
+    }
+  ],
+  "source_QA_exact_byte_reproduction": true
+}

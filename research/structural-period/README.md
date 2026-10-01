@@ -362,3 +362,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### 固定方向的单位各向异性投影
 
 [定向投影重试](unit-directional-projection/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md)与[独立审稿及补充](unit-directional-projection/INDEPENDENT_UNIT_PROJECTION_REVIEW_ZH.md)去掉同一舍入服务全部方向的要求，固定原关系 q 后以全实单位平衡误差。指定嵌入误差可达 O(D^{-r})，完整粗净预算降至 O(1)，尚无严格获胜余量。Pell 反模型的净范数恒为1；审稿给出净量等于 |Nz|/g 的精确解释。仍需真实周期输入特有的内容或舍入收益，不能把近似精度提升称为猜想证明。
+
+
+### Mixed conductor 的实际常数归约
+
+[支撑分类与 lower-conductor 常数分解](mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md)及[独立审稿](mixed-conductor-pole-core/INDEPENDENT_MIXED_CONDUCTOR_CORE_REVIEW_ZH.md)精确处理 conductor-prime 的零邻域与剩余核。对固定 mixed M，保守的 N/h>1/2 充分区域使这些 conductor primes 的实际 A 最终全整；该选参对其余费用的影响必须继续计入。good primes、全部实嵌入及总体净预算尚未由本稿解决，未证明原猜想。
