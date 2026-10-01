@@ -397,3 +397,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### 原 Fourier 权的实际 phase front 与正 Schur 核
 
 [实际指数与正 Schur 多尺度](positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md)、[独立审稿](positive-schur-phase-front/INDEPENDENT_ACTUAL_PHASE_AND_POSITIVE_SCHUR_REVIEW_ZH.md)用原 Fourier 尾部补齐 Laplace 下界，证明低频 relative-Gram norm 的精确指数 Γ。PSD Schur 相对控制无需 cross block 的绝对小量假设，保留完整修正后可缩至 h/64 核心并恢复半秩相消。Γ 的唯一零点经审稿有理区间核验位于 (7/8,1)；这属于 norm 指数，不能称作实际 determinant 相变。必要的极细核心谱隙、新算术收益及原猜想仍未解决。
+
+
+### 原周期数据的平方阶乘种子与精确 shift 边界
+
+[平方阶乘种子及 shift reduction](periodic-square-seed/PERIODIC_SQUARE_FACTORIAL_SEED_AND_EXACT_SHIFT_REDUCTION_ZH.md)与[独立审稿](periodic-square-seed/INDEPENDENT_PERIODIC_SEED_AND_KUBERT_REVIEW_ZH.md)给出原有限周期权独有的显式生成函数及至多4M维固定系统，且实际有理输入可返回单周期代数边界。唯一离散 residue 正是原 period coefficient。纯保period Kubert提升使完整归一化pencil不变，不能凭提升产生新的核心相消；提升后非primitive方向的有限处费用必须从原账本运输。种子闭合不等于 growing determinant 闭合，实际核心细谱隙及负总预算仍开放。
