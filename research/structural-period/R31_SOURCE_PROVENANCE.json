@@ -1,0 +1,289 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "01f341f6d79eccff276fb21cbf2dabaf90df5cf2",
+  "base_tree": "e85d71ac38faeed0afdebd654e2c7124a068280c",
+  "scope": "Reviewed sources only; conjecture unproved. Small-kappa worsening, prime-subsequence intrinsic nonzero, unchanged Taylor field without rank discounts, odd-root and parameter restrictions, and named sufficient-budget limitation preserved.",
+  "files": [
+    {
+      "path": "BISECTOR_RADIAL_RODRIGUES_FILTER_ZH.md",
+      "reviewed_source_sha256": "4a7f0651211bfcad667eec05d343b3087a4df092db9acd75e4ffd7ff575966f2",
+      "reading_copy_sha256": "6174037db8d5658c869073114578e0d0c245b85bff92ed252f544dbf4b19f46d",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新构造，待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_RADIAL_RODRIGUES_FILTER_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_RADIAL_RODRIGUES_FILTER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "57d9e48bc7de2932ae9680e1a03e7cb8e07e7a51b61d6d9a3b7a0b74b2ad9845",
+      "reading_copy_sha256": "71394b1be9c999afe0ca54954a23101f421a488a86387bfdd67b58a10010a22a",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_RADIAL_RODRIGUES_ASYMPTOTIC_ZH.md",
+      "reviewed_source_sha256": "7cc318cf5923d39f0c2283863dfaa2ffc142d4c3dd579e6fde5e547da3501546",
+      "reading_copy_sha256": "835c6d19d856d03b3e5c3243d8840115418ae29728bed35e25e2d3f0c453ac08",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导，待独审。",
+          "after": "已独立审读通过，范围见配套审读。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_RADIAL_RODRIGUES_ASYMPTOTIC_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_RADIAL_RODRIGUES_ASYMPTOTIC_REVIEW_ZH.md",
+      "reviewed_source_sha256": "b5598862f6bcf7f20029aec25d88cde4a5d5c89a664a4be416c1696fbf195e1c",
+      "reading_copy_sha256": "12d352e17d45b83113783bf3328b452b2a4e13661802bac9998df2f53279f339",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_FULL_PERIOD_DOUBLE_POLE_ZH.md",
+      "reviewed_source_sha256": "c554b778e98406fd9b604841b5e5064ec53e82edaaaf8e9b80a3225d9d83a2ac",
+      "reading_copy_sha256": "7e487055f784a6046b9c648837814ba6b58b0ecc3387e729b307d8458f7af7b1",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新构造，待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_FULL_PERIOD_DOUBLE_POLE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_FULL_PERIOD_DOUBLE_POLE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "9b6e293ffae048d456f0380693aa79a38dc68fa8915f73184195f9a55a5446d0",
+      "reading_copy_sha256": "e37e602e51cffb1bb6e1114160da9652999d2fd0dbc79a56d9ad88bac5fb587b",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_DOUBLE_POLE_INTRINSIC_NONZERO_ZH.md",
+      "reviewed_source_sha256": "8e656fc0fa853eac49ed2edfc1f836afa4c871f123993f2003eecefdfab3d1fa",
+      "reading_copy_sha256": "381117027e9c5a26f57d1d10d834d7656c7e15d0fbe12a6145b4eec2b60c8b67",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新定理，待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DOUBLE_POLE_INTRINSIC_NONZERO_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DOUBLE_POLE_INTRINSIC_NONZERO_REVIEW_ZH.md",
+      "reviewed_source_sha256": "92349c727f03fe24fa6c506be5e1d8241f671c6dfc0485d161a946d4e3f5ed6e",
+      "reading_copy_sha256": "b32980ec01d16d40711918926fede678ea42cc1f66343c330db369240a2bfa4f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_EVEN_NEUTRAL_NONTRIVIAL_PHASE_LOOP_ZH.md",
+      "reviewed_source_sha256": "98164e6e4a8c59d4cdacee2abcb75ae3bad8336b671e3223258217a6e6577f55",
+      "reading_copy_sha256": "57d5ea3109992deed3106e5402a00d7c5663cce6538540bc8bf0b954a425cfca",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新构造待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_EVEN_NEUTRAL_NONTRIVIAL_PHASE_LOOP_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_EVEN_NEUTRAL_NONTRIVIAL_PHASE_LOOP_REVIEW_ZH.md",
+      "reviewed_source_sha256": "dcdfc3baed7e3b59d6beaf549c66fbab8b5bc9b364d468cebfa47ab2231adf3f",
+      "reading_copy_sha256": "42ef6957e4804f7e296c8a6d2e3eb722f0a1f00e9fe304d6822f7de54325c7a3",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "无 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_DYADIC_INFINITY_ODD_CONDUCTOR_BOUNDARY_ZH.md",
+      "reviewed_source_sha256": "1c698dded706d2569833677d945b9b65a90be7de96f6810b5cef38b5f7b28378",
+      "reading_copy_sha256": "ecd164779b9967c57e59cf1fa824599741aeea5c5e8f957f883f181b699db72f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审的短结构界；",
+          "after": "已独立审读通过的短结构界；"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_DYADIC_INFINITY_ODD_CONDUCTOR_BOUNDARY_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_DYADIC_INFINITY_ODD_CONDUCTOR_BOUNDARY_REVIEW_ZH.md",
+      "reviewed_source_sha256": "2b3538441ff5d5ed783230c8473dbafb801bb10f6dbb6a84e766e3a7ff5aeecb",
+      "reading_copy_sha256": "a3f53c88cb452d6b33055321211979148b0eb90b2ea06fe4d5dfcd87d82d643f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "无 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_GENERAL_DYADIC_NEUTRAL_HALF_MODE_ROW_ZH.md",
+      "reviewed_source_sha256": "a7a9fae4ed7de5bc8b6a692ef227309b780594803c2a62b0fa390184e437823f",
+      "reading_copy_sha256": "8c9a03146e3158b1d4a045d4cdb72cb448b428abd2caec1010c2c0b7254aed29",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审的新稿，不改已审偶level构造。",
+          "after": "已独立审读通过，不改已审偶level构造。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_GENERAL_DYADIC_NEUTRAL_HALF_MODE_ROW_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_GENERAL_DYADIC_NEUTRAL_HALF_MODE_ROW_REVIEW_ZH.md",
+      "reviewed_source_sha256": "cb1eaddc0a92fe2261b765b19097eaf888f987bcfa7e13c3f1b3ea2c061f5530",
+      "reading_copy_sha256": "7a6d96f7d76f68ed72a93b2a5de4713ecf03d13ea701624f6a50e349d86909ce",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "无 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_KUBERT_NEUTRAL_EVEN_PHASE_ALL_DIRECTIONS_ZH.md",
+      "reviewed_source_sha256": "944f290d31643a432bd4935f94b8452116eeaa32805f5750a30a367d56e3259f",
+      "reading_copy_sha256": "b4550b1248e8074fba5f6da2581449173030db0eb57203d1d0d040c7c621f6c4",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_KUBERT_NEUTRAL_EVEN_PHASE_ALL_DIRECTIONS_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_KUBERT_NEUTRAL_EVEN_PHASE_ALL_DIRECTIONS_REVIEW_ZH.md",
+      "reviewed_source_sha256": "30bf2cca4b1c34acb7fe5b0d32019f6d6846f1a56ef775fdb32397497ee1d313",
+      "reading_copy_sha256": "72ea2b5ca2c4ce289c19f53b7a7aedfc24715e93be5bb266f72618874db50756",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "无 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_FULL_PRIME_BUDGET_ZH.md",
+      "reviewed_source_sha256": "baf83563591c07f436e67eb12f5ca2e889814d9b0ca074f784e6ff07fc239c8d",
+      "reading_copy_sha256": "c050f7b6764b1d5349ad239f5ed4a4e9ae0908afc3e898b6b1c152acb965f999",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_FULL_PRIME_BUDGET_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_FULL_PRIME_BUDGET_REVIEW_ZH.md",
+      "reviewed_source_sha256": "789ea9bd7300a572d6bc10f7788aea5d1adcc3935842845adaf7fc2446323109",
+      "reading_copy_sha256": "7ff8ff963cbb6e4ec0beaefa21d4466ed8c64bafcef2324730931d5750ce70bb",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_FULL_BUDGET_LIMIT_ZH.md",
+      "reviewed_source_sha256": "644aace671644289dba9409ab4484edb8ffa61dde38d5e273ddd53d47cf80f78",
+      "reading_copy_sha256": "ff2b1fd9cb3292dfe8c3b3fea415e938757fa8b1760cff90060ff2c0afbf41dc",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_FULL_BUDGET_LIMIT_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_FULL_BUDGET_LIMIT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "a0249baa8105be94296d82f28faa58eb3373b1f7cb4ef476ac8dfb1d0047e2e7",
+      "reading_copy_sha256": "1e2a59a902a799aed835903cd9ff13274b9d66ffc74e0879af81f503f3443909",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    }
+  ],
+  "additional_review_evidence_sha256": {}
+}

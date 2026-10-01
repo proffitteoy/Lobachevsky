@@ -143,3 +143,31 @@
 [齐次化pole-budget新空间](BROWN_HOMOGENIZED_POLE_TENSOR_SMITH_ZH.md)使所有乘积齐次degree一致，period矩阵严格为K⊗H，并给大素数完整period Smith及特定移动窗口实际A顶层。[饱和radical lift](BROWN_HOMOGENIZED_RADICAL_LIFT_ZH.md)在Hankel及γ单位前提下识别实际第一Schur reduction，正tail至多1；不宣称A₁为单位。[Formal Jacobi及全部嵌入界](BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_ZH.md)严格支付新basis成本，不将负Jacobi参数当成正测度。局部成本已受控，但窗口外全部费用、全局Γ上界与最终负净量仍未合账。
 
 [本轮来源与阅读版指纹](R30_SOURCE_PROVENANCE.json)保留审定数学版本；MAIN/BLOCKER及既有历史保持不变。未审后续不作为本轮结论。
+
+## 10. R31：新辅助族与完整预算边界
+
+一般主猜想仍未证明。径向Rodrigues小κ真实衰减严格变慢；新全period双极点族已保留原q、完整清分母及prime子列内生非零，但未赢范数。Euler的Kubert已知零period修正覆盖全部原方向，消去dyadic相位而保留奇root与实际算术成本。Brown齐次化tensor已补齐全部有限位上、下界，现行完整充分预算恒正，只否定该证书，不否定实际family。
+
+### Bisector：小κ的严格退步与不同的双极点族
+
+[独立径向Rodrigues整滤波](BISECTOR_RADIAL_RODRIGUES_FILTER_ZH.md)在同一原period上给整系数、完整moving-prime窗口从双层降为至多单层及全prime显示格；显示成本为[K:Q](9+2κ)n+o(n)。[真实signed渐近](BISECTOR_RADIAL_RODRIGUES_ASYMPTOTIC_ZH.md)进一步在每个固定M的充分小固定正有理κ、d=κn整数子列上证明角间rate分离、最终非零及bounded代数共轭，但Λκ(U)>λ₀(U)：真实衰减严格更慢。该小κ分支没有范数优势；较大κ、不同参数未被排除。
+
+[全period双极点新族](BISECTOR_FULL_PERIOD_DOUBLE_POLE_ZH.md)重新布置完整M周期pole，使用修正ν权重，严格保留原有理q：E_n(q)=Q_nΞ_q+A_n(q)，Q_n>0，Li₁项消去，D_n=M^(2n+1)L_(Mn)²清掉完整A。它同时给全部嵌入的真实误差与Q_n增长预算；归一化后必须支付D_nQ_n，不能漏掉其numerator primes。
+
+[内生非零子列](BISECTOR_DOUBLE_POLE_INTRINSIC_NONZERO_ZH.md)对每个固定非零原q选最小非零Fourier指标ℓ，沿p≡1(modM)、n=1+ℓ(p−1)/M，排除有限例外后在每个𝔭|p严格有v𝔭(A_n)=−2。故在原关系假设下，新族自身沿该无限prime子列非零，无需旧族fallback。此处每个n仅强制一个p，贡献为O(log n)，既非线性n的全分母下界，也非获胜norm证书。
+
+### Euler：全方向消去half-mode，奇root与费用仍在
+
+[条件化doubling不变方向](EULER_EVEN_NEUTRAL_NONTRIVIAL_PHASE_LOOP_ZH.md)先得到实际偶level非1相位环；不能把任意未知η_c=0投影成这个子空间。[有限dyadic奇导子界](EULER_DYADIC_INFINITY_ODD_CONDUCTOR_BOUNDARY_ZH.md)仅涵盖同一primitive输入的有限dyadic混合及所述非共振cyclic-span协议；不覆盖任意mixed word或全部Euler period kernel。
+
+[一般两尺度neutral](EULER_GENERAL_DYADIC_NEUTRAL_HALF_MODE_ROW_ZH.md)以有理可逆算子保持同一η_c，forcing中和解唯一；完整scalar固定仍恰需额外非零有理行Δ(c)=0。随后[全方向Kubert修正](EULER_KUBERT_NEUTRAL_EVEN_PHASE_ALL_DIRECTIONS_ZH.md)使用已知distribution零period恒等式去掉该行，覆盖每个原非零奇c，保持原η与selected最小Taylor字段。取奇prime p∤M、N=pM，真实target/infinity阶分别为2N/N；规定奇分母参数给完整Euler非1相位返回。
+
+增大的forcing/torsion level不是Taylor字段增长，也不能折算为rank、覆盖度或范数费用折扣。N-root仍下降并给原容量界R<e；实际首频须用m*重记，good-prime率仍1/m*。对已证参数分母为奇prime ℓ∤pM，精确bad-prime成本2[1+1/(ℓ−1)]logℓ已超过logR；该负预算只限于正文已证参数及原单位finite-disc协议。分母素数落在pM内的情况尚须另核，不扩大断言。
+
+### Brown：完整有限位账本已到位，充分证书仍不胜出
+
+[齐次化tensor全prime预算](BROWN_HOMOGENIZED_FULL_PRIME_BUDGET_ZH.md)把actual top identity扩至所有规定大素数，结合精确prime partition与小素数、prime powers、坏素数成本，给同一真实最大可积格Γ的完整limsup/liminf界。零residue方向χ_h=0被保留；未知单层不能假作单位。
+
+[完整充分预算限制](BROWN_HOMOGENIZED_FULL_BUDGET_LIMIT_ZH.md)证明现行命名表达式F对L≥2、r≥1、κ≥1恒正，甚至所有χ_h=0也如此。这是完整上界证书无法产生负预算，不是实际Γ或实际norm乘积的正下界，不能宣布family不可能。仍需改进实际单层/小素数内容或同一矩阵解析界；未审first-Schur、truncated-boundary及其它扩展不纳入本轮。
+
+[来源与阅读版指纹](R31_SOURCE_PROVENANCE.json)保留精确审定版本及编辑记录。MAIN/BLOCKER及原历史正文保持不变。

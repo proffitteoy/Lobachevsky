@@ -67,3 +67,5 @@
 2026-10-01：[R29 同对象整滤波、完整可填有限行与新 balanced-pole 族](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#8-r29整滤波有限行与新辅助族)。实际小量和算术节约已有同对象交集，但全素数／全嵌入净量未闭合，一般主猜想仍未证明。
 
 2026-10-01：[R30 实际state/P分母主率、Euler限定障碍与齐次化tensor新空间](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。完整A/cofactor理想、有限κ及所有窗口费用仍未闭合，一般主猜想未证明。
+
+2026-10-01：[R31 小κ真实渐近、原q双极点族、全方向Kubert修正与完整tensor预算](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)。原猜想未证明；已证新接口尚未闭合完整范数净量。

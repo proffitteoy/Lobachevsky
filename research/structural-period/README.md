@@ -216,3 +216,9 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 一般主猜想仍未证明。Bisector 已给实际 circle/Beta state、固定尺寸增量块及原 angular P 的全素数分母主率，但完整 A 与增长 cofactor ideal 仍缺。单 Euler 的真实 bad-prime 成本与所选phase-1协议限制、固定阶有理微分二择一及偶dyadic完整可填行已审定。Brown 已有直接Γ上界、明确条件下的大κ实际障碍，以及新齐次化tensor矩阵的局部Smith/lift和全部嵌入界；有限κ与窗口外完整费用仍开放。
 
 [综合说明](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)链接源与配套独立审读；[来源记录](R30_SOURCE_PROVENANCE.json)保存精确版本。
+
+## R31 阅读入口（2026-10-01）
+
+一般主猜想仍未证明。径向Rodrigues小κ真实衰减严格变慢；新全period双极点族已保留原q、完整清分母及prime子列内生非零，但未赢范数。Euler的Kubert已知零period修正覆盖全部原方向，消去dyadic相位而保留奇root与实际算术成本。Brown齐次化tensor已补齐全部有限位上、下界，现行完整充分预算恒正，只否定该证书，不否定实际family。
+
+[最强当前综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)链接全部源与配套独立审读；[来源记录](R31_SOURCE_PROVENANCE.json)保存精确版本。

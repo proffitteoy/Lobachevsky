@@ -347,3 +347,9 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - NIST DLMF [18.5.7](https://dlmf.nist.gov/18.5#E7)、[18.3归一表](https://dlmf.nist.gov/18.3)用于formal Jacobi显式式。负参数specialization的合法性由本题另证的多项式恒等式和分母控制保证，见[审读](../research/structural-period/BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_REVIEW_ZH.md)
 - Richard P. Stanley，[The Smith normal form of a specialized Jacobi–Trudi matrix](https://math.mit.edu/~rstan/papers/jtsnf.pdf)，作者稿日期2016-12-27，Theorem1.1在Q[n]上。它与既列Krattenthaler的binomial determinant只作背景，不替代本题大素数Z_p specialization证明
 - Wadim Zudilin，[Well-poised hypergeometric service for diophantine problems of zeta values](https://www.numdam.org/item/JTNB_2003__15_2_593_0.pdf)，JTNB15(2)，2003，593–626。端点分母稿仅列作特殊超几何整性背景，自足普遍模证明不借此移植实际entry整性
+
+## R31 Jacobi与binomial-brick来源边界（2026-10-01）
+
+- A. Heimonen、T. Matala-aho、K. Väänänen，An application of Jacobi type polynomials to irrationality measures，Bull. Austral. Math. Soc. 50 (1994)，225–243，[DOI](https://doi.org/10.1017/S0004972700013691)。已核对出版社19页原文；只作Jacobi构造背景，完整Beta误差及prime集合不能直接移植到本题moving triangle，[本题独立重证](../research/structural-period/BISECTOR_RADIAL_RODRIGUES_FILTER_ZH.md)
+- C. Krattenthaler、T. Rivoal，On a linear form for Catalan’s constant，[作者原文](https://rivoal.perso.math.cnrs.fr/articles/catandrews.pdf)，arXiv:0810.1927。已核对11页原文的§3 Lemma1；双极点稿另证所需一阶integer-valued binomial-brick整性，不移用未匹配的well-poised变换或content结论，[准确范围](../research/structural-period/BISECTOR_FULL_PERIOD_DOUBLE_POLE_ZH.md)
+- 本轮Kubert零period修正的distribution与Bernoulli规范在[正文及审读](../research/structural-period/EULER_KUBERT_NEUTRAL_EVEN_PHASE_ALL_DIRECTIONS_ZH.md)自足核对，不依赖从未知关系作Galois或字符投影

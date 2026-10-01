@@ -243,3 +243,7 @@ Python 3.12.0rc3、SymPy 1.14.0在隔离副本完成本轮全部精确回归。�
 ## 2026-10-01 R30 分母对象与局部矩阵边界
 
 基线178b6d80ae0365206550ef108b92d81a648f29e3；[来源记录](../research/structural-period/R30_SOURCE_PROVENANCE.json)区分审定源及阅读版。保留MAIN/BLOCKER、全部历史正文和无关改动。以数学对象、量词和完整预算衡量进展，不以报告数量衡量。
+
+## 2026-10-01 R31 新族与完整预算边界
+
+基线01f341f6d79eccff276fb21cbf2dabaf90df5cf2；[来源记录](../research/structural-period/R31_SOURCE_PROVENANCE.json)区分审定源及阅读版。只纳入十份已审数学稿及十份配套审读，MAIN/BLOCKER、既有历史和无关改动保持不变。
