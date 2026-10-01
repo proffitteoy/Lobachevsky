@@ -1,0 +1,105 @@
+{
+  "date": "2026-10-01",
+  "scope": "Independent local audit; immutable sources; original standard-library exact QA; no remote writes",
+  "status": "Original claims accepted within stated scope; endpoint-atom obstruction proved; research-budget interpretation requires repair",
+  "files": [
+    {
+      "path": "lobachevsky-periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_AND_RETURN_LEMMA_ZH.md",
+      "bytes": 20381,
+      "sha256": "e3b69f46dd333a53b483f8ef24e7aaa319b8f9e9dd065e20ed0d5231ab644d56",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "lobachevsky-periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 10927,
+      "sha256": "d0ba81716c113ef4a40abc7a5655d5b6f777c8357c9e073d2d8eb666bc281b48",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "Lobachevsky/research/structural-period/BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_ZH.md",
+      "bytes": 3960,
+      "sha256": "b388087455ffc18f480f8c99bb9dceff6629104b923e15a8aee1fccf324b773f",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "Lobachevsky/research/structural-period/BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_REVIEW_ZH.md",
+      "bytes": 5375,
+      "sha256": "eebded9a6c12d652bed6fb4e5f1b734f0ad4e4cc43c40c78d92ba09db05302cf",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "Lobachevsky/research/structural-period/BISECTOR_POLYNOMIAL_PART_ARITHMETIC_ZH.md",
+      "bytes": 8032,
+      "sha256": "81c8b27a859f8cea76342959a06694b2c0d688b935924f9ba22f6efd1994bdc9",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "lobachevsky-vector-determinant/MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md",
+      "bytes": 18203,
+      "sha256": "2d591cfdbbd3986e53c2493eee8c30a032793d589c8b3e8fea0c0cf2d6ac95e5",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "lobachevsky-vector-determinant/check_vector_determinant_exact.py",
+      "bytes": 5966,
+      "sha256": "7f80b1b6117a8fbe3429916cdaf14257b339f200d5951cf9adae3cc3ce826411",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "lobachevsky-vector-determinant/exact-checks.json",
+      "bytes": 3771,
+      "sha256": "43d40a35f27b8f4646e6b95188bd15d963a46c9c273596a21d21c712b8c878e8",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "lobachevsky-vector-determinant/PROVENANCE.json",
+      "bytes": 3494,
+      "sha256": "19bc4657e6dc599894f4f52a38e5484de1d7851de0c08721f092e83bf3ecbec8",
+      "kind": "reviewed_source"
+    },
+    {
+      "path": "lobachevsky-vector-determinant-audit/INDEPENDENT_AUDIT_AND_ENDPOINT_ATOM_OBSTRUCTION_ZH.md",
+      "bytes": 15836,
+      "sha256": "00cda9fc51691411a06c7ad1758e09b13aa30a032aaf7ba623181146f124ff22",
+      "kind": "audit_output"
+    },
+    {
+      "path": "lobachevsky-vector-determinant-audit/check_endpoint_atom_exact.py",
+      "bytes": 5875,
+      "sha256": "4888124a72cf84be6afddfbb5be67248501fb2fa2dfdece419d6bb157df3e094",
+      "kind": "audit_output"
+    },
+    {
+      "path": "lobachevsky-vector-determinant-audit/endpoint-exact-checks.json",
+      "bytes": 1941,
+      "sha256": "f7de203b7691843c742b7e7b8fcb34450f82c07595328d9d8fd09c1797d8ddf5",
+      "kind": "audit_output"
+    }
+  ],
+  "source_replay_exact_match": true,
+  "source_manifest_entries_matched": 8,
+  "new_results": [
+    "unconditional eventual nonvanishing of algebraic endpoint-subtracted Hankel determinants",
+    "unconditional signed-measure Chebyshev/Hadamard quadratic upper bound at every real embedding",
+    "elementary polynomial Christoffel upper and lower bounds from finite endpoint order",
+    "elementary shared leading determinant rate using a fixed polynomial density minorant",
+    "normalized scalar linear-form error is polynomially bounded above and below"
+  ],
+  "scope_limits": [
+    "No conjecture proof",
+    "No optimal prime-by-prime denominator claim",
+    "No exclusion of support-exterior or other relation-sensitive families"
+  ],
+  "provenance_note": "The current inherited Bezout report and its old review bind different report hashes; needed current mathematical statements were rechecked directly.",
+  "revisions": [
+    {
+      "date": "2026-10-01",
+      "kind": "publication_editorial_only",
+      "source_original_sha256": "6b37e185444cca600670afde882b5c8697b561806a3980953b7bbb23a5457f79",
+      "source_final_sha256": "2d591cfdbbd3986e53c2493eee8c30a032793d589c8b3e8fea0c0cf2d6ac95e5",
+      "mathematical_text_unchanged": true,
+      "source_and_review_bindings_updated": true,
+      "exact_QA_replayed": true
+    }
+  ]
+}

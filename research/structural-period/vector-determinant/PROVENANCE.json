@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-01",
+  "status": "frozen new mathematical derivation; independent review pending",
+  "scope": "local original mathematics and original Python standard-library exact QA; no remote writes or third-party code execution",
+  "files": [
+    {
+      "kind": "input",
+      "path": "lobachevsky-periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_AND_RETURN_LEMMA_ZH.md",
+      "bytes": 20381,
+      "sha256": "e3b69f46dd333a53b483f8ef24e7aaa319b8f9e9dd065e20ed0d5231ab644d56"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 10927,
+      "sha256": "d0ba81716c113ef4a40abc7a5655d5b6f777c8357c9e073d2d8eb666bc281b48"
+    },
+    {
+      "kind": "input",
+      "path": "Lobachevsky/research/structural-period/BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_ZH.md",
+      "bytes": 3960,
+      "sha256": "b388087455ffc18f480f8c99bb9dceff6629104b923e15a8aee1fccf324b773f"
+    },
+    {
+      "kind": "input",
+      "path": "Lobachevsky/research/structural-period/BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_REVIEW_ZH.md",
+      "bytes": 5375,
+      "sha256": "eebded9a6c12d652bed6fb4e5f1b734f0ad4e4cc43c40c78d92ba09db05302cf"
+    },
+    {
+      "kind": "input",
+      "path": "Lobachevsky/research/structural-period/BISECTOR_POLYNOMIAL_PART_ARITHMETIC_ZH.md",
+      "bytes": 8032,
+      "sha256": "81c8b27a859f8cea76342959a06694b2c0d688b935924f9ba22f6efd1994bdc9"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-vector-determinant/MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md",
+      "bytes": 18203,
+      "sha256": "2d591cfdbbd3986e53c2493eee8c30a032793d589c8b3e8fea0c0cf2d6ac95e5"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-vector-determinant/check_vector_determinant_exact.py",
+      "bytes": 5966,
+      "sha256": "7f80b1b6117a8fbe3429916cdaf14257b339f200d5951cf9adae3cc3ce826411"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-vector-determinant/exact-checks.json",
+      "bytes": 3771,
+      "sha256": "43d40a35f27b8f4646e6b95188bd15d963a46c9c273596a21d21c712b8c878e8"
+    }
+  ],
+  "new_claims": [
+    "eventual alternating even moments for every original nonzero rational direction",
+    "all-real-X indefiniteness of the explicit growing moving-pole Hankel family",
+    "no fixed polynomial twist makes the canonical polynomial functional positive on all squares",
+    "exact bounded-degree tau lifting of the previously established Bezout positive Hankel",
+    "explicit primary and corrected-family all-prime clearing certificates"
+  ],
+  "inherited_not_new": [
+    "Bezout positive compact measure",
+    "same-period algebraic correction",
+    "cyclotomic negative-polylog denominator mechanism",
+    "basic monic-Chebyshev determinant upper bound"
+  ],
+  "not_claimed": [
+    "general conjecture",
+    "primary determinant nonvanishing for all n",
+    "optimal content or denominator ideals",
+    "positive net arithmetic budget"
+  ],
+  "revisions": [
+    {
+      "date": "2026-10-01",
+      "kind": "publication_editorial_only",
+      "file": "MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md",
+      "previous_sha256": "6b37e185444cca600670afde882b5c8697b561806a3980953b7bbb23a5457f79",
+      "new_sha256": "2d591cfdbbd3986e53c2493eee8c30a032793d589c8b3e8fea0c0cf2d6ac95e5",
+      "mathematical_text_unchanged": true,
+      "description": "来源说明的纯编辑替换",
+      "replacement_text": "修订后独立审定的版本"
+    }
+  ]
+}

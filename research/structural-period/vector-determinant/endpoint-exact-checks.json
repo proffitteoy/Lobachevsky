@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "source_manifest_entries_matched": 8,
+  "original_replay_matches_saved_json": true,
+  "orthogonality_checks": 343,
+  "endpoint_kernel_checks": 63,
+  "rank_one_and_normalized_ratio_checks": 189,
+  "signed_capacity_bound_checks": 189,
+  "tested_alpha": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "tested_n": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "examples": [
+    {
+      "alpha": 1,
+      "n": 0,
+      "kappa": "2",
+      "normalized_error": "1/2",
+      "gram_determinant": "1/2"
+    },
+    {
+      "alpha": 1,
+      "n": 1,
+      "kappa": "18",
+      "normalized_error": "1/18",
+      "gram_determinant": "1/72"
+    },
+    {
+      "alpha": 1,
+      "n": 4,
+      "kappa": "450",
+      "normalized_error": "1/450",
+      "gram_determinant": "1/67212633600000"
+    },
+    {
+      "alpha": 1,
+      "n": 8,
+      "kappa": "4050",
+      "normalized_error": "1/4050",
+      "gram_determinant": "1/50019370356486058711268515056654483456000000000"
+    },
+    {
+      "alpha": 3,
+      "n": 0,
+      "kappa": "4",
+      "normalized_error": "1/4",
+      "gram_determinant": "1/4"
+    },
+    {
+      "alpha": 3,
+      "n": 1,
+      "kappa": "100",
+      "normalized_error": "1/100",
+      "gram_determinant": "1/600"
+    },
+    {
+      "alpha": 3,
+      "n": 4,
+      "kappa": "19600",
+      "normalized_error": "1/19600",
+      "gram_determinant": "1/195185487974400000"
+    },
+    {
+      "alpha": 3,
+      "n": 8,
+      "kappa": "980100",
+      "normalized_error": "1/980100",
+      "gram_determinant": "1/1411074528634863918815457058146278795451668889600000000"
+    }
+  ],
+  "scope": "Finite exact QA. General statements follow from the audit proofs. No numerical periods.",
+  "not_claimed": [
+    "a Lobachevsky relation",
+    "conjecture proof",
+    "optimal denominator ideals",
+    "exact Christoffel power asymptotic",
+    "failure of other auxiliary families"
+  ]
+}

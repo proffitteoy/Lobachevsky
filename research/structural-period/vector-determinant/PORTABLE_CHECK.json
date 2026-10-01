@@ -1,0 +1,7 @@
+{
+  "original_check_sha256": "4888124a72cf84be6afddfbb5be67248501fb2fa2dfdece419d6bb157df3e094",
+  "portable_check_sha256": "0322d2e240145a25b3103ece4b499f2234da1ff83ffc3a759439d02ccefee9bc",
+  "change": "Only source location resolver: repository-relative sibling paths instead of original workspace layout. Expected hashes, math, assertions and output unchanged.",
+  "reviewed_original_preserved": "check_endpoint_atom_exact.py",
+  "preferred_command": "python check_endpoint_atom_portable.py"
+}
