@@ -392,3 +392,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### Bezout scattering 与保留修正的内部核心
 
 [精确 scattering 核与内部节点归约](inner-node-scattering/BEZOUT_SCATTERING_AND_PAID_INNER_NODE_REDUCTION_ZH.md)及[独立审稿](inner-node-scattering/INDEPENDENT_BEZOUT_AND_PAID_INNER_CORE_REVIEW_ZH.md)给出付费 Bezout inverse，改进实际主导区域到 λ≥5/4，并将剩余低频 1/2<λ<5/4 精确归约到至多 floor(h/12) 个内部节点。全部 Schur correction 保留；它的现有上界虽指数小，仍不足以替代更细的谱共振控制。entrywise 非负不等于 PSD，当前没有证明实际核心共振、负预算或原猜想。
+
+
+### 原 Fourier 权的实际 phase front 与正 Schur 核
+
+[实际指数与正 Schur 多尺度](positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md)、[独立审稿](positive-schur-phase-front/INDEPENDENT_ACTUAL_PHASE_AND_POSITIVE_SCHUR_REVIEW_ZH.md)用原 Fourier 尾部补齐 Laplace 下界，证明低频 relative-Gram norm 的精确指数 Γ。PSD Schur 相对控制无需 cross block 的绝对小量假设，保留完整修正后可缩至 h/64 核心并恢复半秩相消。Γ 的唯一零点经审稿有理区间核验位于 (7/8,1)；这属于 norm 指数，不能称作实际 determinant 相变。必要的极细核心谱隙、新算术收益及原猜想仍未解决。

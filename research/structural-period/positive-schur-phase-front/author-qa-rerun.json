@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "counts": {
+    "exact_phase_derivative_reductions": 99,
+    "exact_phase_endpoint_and_core_width_certificates": 3,
+    "positive_actual_schur_cores": 36,
+    "two_sided_relative_gram_comparisons": 72,
+    "relative_core_envelope_comparisons": 72,
+    "exact_signed_multiscale_determinants": 36,
+    "exact_fine_gap_schur_counterexamples": 58,
+    "large_norm_small_signed_spectrum_examples": 29
+  },
+  "scope": [
+    "All calculations are exact Fraction identities, not numerical period or eigenvalue scans",
+    "The general actual phase exponent uses the separately written Laplace lower and upper proofs",
+    "Positive Schur cores do not justify discarding their corrections",
+    "Matrix counterexamples demonstrate only insufficiency of those abstract conditions; they are not original cyclotomic q counterexamples"
+  ]
+}

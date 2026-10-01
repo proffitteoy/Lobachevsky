@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "exact_counts": {
+    "PSD_relative_cross_bound_with_large_cross_entries": 48,
+    "actual_Fourier_leading_term_and_uniform_tail_certificate": 60,
+    "actual_sign_changing_Fourier_weight_example": 1,
+    "adaptive_margin_exact_power_dominance": 50,
+    "exact_zero_and_superexponential_core_gap_examples": 80,
+    "formal_phase_branch_derivative_and_width_certificates": 14,
+    "full_actual_and_envelope_Schur_factorization": 48,
+    "h_over_64_core_and_half_rank_rounding": 1024,
+    "large_Gram_norm_small_signed_spectrum_examples": 40,
+    "multiscale_associativity_relative_cost_and_determinants": 8,
+    "paid_core_envelope_matrix_and_determinant_comparison": 48,
+    "positive_effective_Gram_and_two_sided_order": 48,
+    "positive_phase_front_exact_brackets": 4,
+    "restored_half_rank_factor_identity": 48,
+    "rigorous_rational_phase_and_outer_margin_intervals": 5
+  },
+  "total_counted_checks": 1526,
+  "rigorous_phase_intervals": [
+    {
+      "lambda": "1/2",
+      "Gamma_lower": "1308120359/5000000000",
+      "Gamma_upper": "2616240719/10000000000"
+    },
+    {
+      "lambda": "5/8",
+      "Gamma_lower": "2134214423/10000000000",
+      "Gamma_upper": "266776803/1250000000"
+    },
+    {
+      "lambda": "3/4",
+      "Gamma_lower": "724705549/5000000000",
+      "Gamma_upper": "1449411099/10000000000"
+    },
+    {
+      "lambda": "7/8",
+      "Gamma_lower": "152178423/2500000000",
+      "Gamma_upper": "608713693/10000000000"
+    },
+    {
+      "lambda": "1",
+      "Gamma_lower": "-71104513/2000000000",
+      "Gamma_upper": "-88880641/2500000000"
+    }
+  ],
+  "methods": [
+    "Formal polynomial identities, rigorous rational logarithm/square-root enclosures, and original Fourier tail numerator certificates",
+    "Positive Schur tests with cross entries exceeding one, restored half-rank identities, and two-stage exact elimination",
+    "Floor/dimension and margin checks plus exact fine-gap and norm-versus-spectrum counterexamples"
+  ],
+  "limits": [
+    "No actual period or floating eigenvalue was evaluated.",
+    "Rational phase enclosures concern only the explicit universal analytic phase function.",
+    "Finite QA does not prove the Fourier Laplace limit or adaptive asymptotics; these are independently proved in the audit.",
+    "The phase is a relative-Gram norm/diagonal phase, not a proved determinant resonance."
+  ]
+}

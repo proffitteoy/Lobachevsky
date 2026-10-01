@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-01",
+  "status": "Original actual phase and positive-Schur proofs complete; exact QA passed; awaiting independent review",
+  "scope": "Actual low-frequency relative-Gram norm exponent with a Fourier-tail Laplace lower bound; unique universal critical lambda in (1/2,1); exact positive Schur residual comparison without absolute cross-smallness; h/64 and adaptive phase-front core elimination retaining all corrections and restoring half-rank cancellation factors.",
+  "files": [
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md",
+      "role": "frozen_input",
+      "bytes": 16783,
+      "sha256": "0c6ee0b97c139c72aede2f8a58fa32c08a3d9c3f6b196b13c31f2ce91c3a20eb"
+    },
+    {
+      "path": "lobachevsky-signed-dominance-recurrence/SIGNED_NODE_DOMINANCE_AND_EXACT_DISPLACEMENT_RECURRENCE_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15802,
+      "sha256": "7394854e98decb8ea0a9b714f3cf84d1312d232b2d9a0808e9af47cda6c99c49"
+    },
+    {
+      "path": "lobachevsky-inner-node-scattering/BEZOUT_SCATTERING_AND_PAID_INNER_NODE_REDUCTION_ZH.md",
+      "role": "frozen_input",
+      "bytes": 16113,
+      "sha256": "240152c0411140ffc164ca3db07e7f4c817b2e512cd3831efdf7de18e7d45b5c"
+    },
+    {
+      "path": "lobachevsky-positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md",
+      "role": "new_local_output",
+      "bytes": 14930,
+      "sha256": "6db6062af32c1ab1219be0820a2728ce2634f3b8d15b5e4c27f54621c0fca954"
+    },
+    {
+      "path": "lobachevsky-positive-schur-phase-front/check_phase_and_positive_schur_exact.py",
+      "role": "new_local_output",
+      "bytes": 4802,
+      "sha256": "dce15aa6a73bde9b2f826b197d6c09519a190740fbae101da61748b1647cb0a9"
+    },
+    {
+      "path": "lobachevsky-positive-schur-phase-front/exact-checks.json",
+      "role": "new_local_output",
+      "bytes": 855,
+      "sha256": "f1345b58440ac1268d5318d6e5ff7900a5ba429084139508a4aa186582417e02"
+    }
+  ],
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python check_phase_and_positive_schur_exact.py",
+    "status": "passed",
+    "counts": {
+      "exact_phase_derivative_reductions": 99,
+      "exact_phase_endpoint_and_core_width_certificates": 3,
+      "positive_actual_schur_cores": 36,
+      "two_sided_relative_gram_comparisons": 72,
+      "relative_core_envelope_comparisons": 72,
+      "exact_signed_multiscale_determinants": 36,
+      "exact_fine_gap_schur_counterexamples": 58,
+      "large_norm_small_signed_spectrum_examples": 29
+    },
+    "total_counted_checks": 405,
+    "real_period_numerics": false,
+    "floating_proof_steps": false
+  },
+  "logical_qualifications": [
+    "The exact exponential limit is proved only where both original Fourier-tail lower and uniform upper bounds are supplied; it is not inferred from a limsup",
+    "The phase transition concerns relative-Gram norm/diagonal, not an unproved determinant or signed-eigenvalue transition",
+    "The Schur correction remains exact and the new Gram depends on the fixed real period",
+    "Entrywise positivity, PSD, displacement rank two, and matrix rank remain distinct",
+    "Only the designated original period is assumed zero; all other zero/nonzero branches are explicit",
+    "No effective uniform lower bound for unknown nonzero periods is assumed",
+    "All Vandermonde, outer-block, normalization, and original arithmetic certificate costs remain present",
+    "Matrix counterexamples are not original cyclotomic q counterexamples",
+    "No required fine core gap, new uniform arithmetic content, negative norm budget, or original-conjecture result is claimed",
+    "No remote writes or frozen input edits"
+  ]
+}
