@@ -267,3 +267,8 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 - [Projective content first test](PROJECTIVE_CONTENT_FIRST_TEST_ZH.md): scale-invariant bookkeeping; no winning height estimate
 - [CDT rationality and branch descent](CDT_Q_BRANCH_DESCENT_CHECK_ZH.md): source equations and the exact obstruction to free coefficient descent
 - [Cyclotomic logarithmic rational-germ test](RATIONAL_GERM_CYCLOTOMIC_LOG_TEST_ZH.md): four independent Q-germs encode the original relation, but two direct denominator certificates fail; the conjecture remains unproved
+
+
+### Actual arithmetic of the rational-germ candidate
+
+[All-prime convolution denominator proof](ACTUAL_CONVOLUTION_PRIME_PROFILE_ZH.md), with [independent review](RATIONAL_GERM_ARITHMETIC_INDEPENDENT_REVIEW_ZH.md), supplies exact integer certificates and a highest-denominator-layer obstruction. The refined specified four-row CDT certificate still fails for every unresolved conductor; this closes that application, not the original conjecture or all alternative evaluation-lattice methods.
