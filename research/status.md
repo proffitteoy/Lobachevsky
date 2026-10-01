@@ -2,6 +2,10 @@
 
 ## 最新接口摘要（2026-10-01）
 
+**一般主猜想及完整范数净量仍未证明。** [当前证明接口图](structural-period/ACTIVE_PROOF_MAP_ZH.md)保持同对象账本。[全部2幂导子的ordinary单lobe moment行](structural-period/PRIMITIVE_CHORD_MONODROMY_ZH.md)已证C(n)求值忠实，但与circle-dual的tensor及指定坏quotient仍未核准；[完整形式trace Ext非分裂](structural-period/PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md)不能自动传给这些quotient。[原primitive增量](structural-period/PRIMITIVE_POLYNOMIAL_CHORD_INCREMENT_ZH.md)在原域成为多项式弦积分，[Raw相对链同伦](structural-period/PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_ZH.md)给零端点primitive及真实除p，消去多算的第三层；Delta已杀period，累加与原norm净量未改善。[端点Fermat校正](structural-period/PRIMITIVE_ENDPOINT_HOMOTOPY_FERMAT_ZH.md)须完整合成，不能作为独立分母强加。[互补Hadamard](structural-period/EULER_HADAMARD_CONVOLUTION_ZH.md)保留完整eta iff可填判据，但good-prime首层率不降，只有两个parabolic模板获准。其它嵌入period及所有旧纠正保留。
+
+## 历史接口摘要：相对运输与实际period核阶段（2026-10-01）
+
 **一般主猜想与完整范数净量仍未证明。** [当前证明接口图](structural-period/ACTIVE_PROOF_MAP_ZH.md)按对象区分可用定理、真实缺口和已排除证书。同一 primitive 的 [circle/Frobenius bridge](structural-period/PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_ZH.md)、固定初态和第二共振已接到实际系数；[实际 p-Bockstein](structural-period/PRIMITIVE_ACTUAL_P_BOCKSTEIN_ZH.md)给高位两态降参，不能与普通 modp 或形式 epsilon-Smith 混用，系数state也不等于raw配对。偶块及[复pole商目标排除](structural-period/PRIMITIVE_Q_POLE_TARGET_EXCLUSION_ZH.md)保留目标并压回ordinary chord，但完整相对边界及最终误差非零仍须核准。Holonomic [实际period核](structural-period/TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md)有认证有限jet算法；强形式单关系条件与只在实际eta处可填不同。具体[对称幂算子](structural-period/TENSOR_SYMMETRIC_POWER_TEST_ZH.md)输出非零、非代数且目标仍有log，只排除此候选。所有其它嵌入的period继续保留；完整分母与实率必须属于同一辅助数。以下历史保留。
 
 ## 历史接口摘要：局部分母与目标模块阶段（2026-09-30）

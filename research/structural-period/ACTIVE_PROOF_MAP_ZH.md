@@ -8,19 +8,21 @@
 
 **未证：** nonkernel及第一份分母的完整分布、同一实际最小理想与所有嵌入的负净指数。其它嵌入仍含未消period，不能共轭指定嵌入的未知关系。
 
-**下一接口：** [circle exact系数残量](PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_ZH.md)、[固定初态](PRIMITIVE_RESONANT_INITIAL_TRANSPORT_ZH.md)和[两极点逆传递](PRIMITIVE_SECOND_RESONANCE_LIFT_ZH.md)已接到原多项式；[实际p-Bockstein](PRIMITIVE_ACTUAL_P_BOCKSTEIN_ZH.md)给两态高位降参，[triangle Cartier frame](PRIMITIVE_RELATIVE_CARTIER_FRAME_ZH.md)仍需完整相对边界。需证明实际指定q配对在移动素数窗口中的行为。circle Cartier的核、系数残量非零或有限维运输都不能替代raw配对；普通modp不闭合也不否定p-Bockstein计算。
+**下一接口：** [circle exact系数残量](PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_ZH.md)、[固定初态](PRIMITIVE_RESONANT_INITIAL_TRANSPORT_ZH.md)和[两极点逆传递](PRIMITIVE_SECOND_RESONANCE_LIFT_ZH.md)已接到原多项式；[实际p-Bockstein](PRIMITIVE_ACTUAL_P_BOCKSTEIN_ZH.md)给两态高位降参，[triangle Cartier frame](PRIMITIVE_RELATIVE_CARTIER_FRAME_ZH.md)仍需完整相对边界。[Raw增量的相对链同伦](PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_ZH.md)已给零端点整lift、消去表面第三层；仍须证明实际指定q配对在移动素数窗口中的行为。circle Cartier的核、系数残量非零或有限维运输都不能替代raw配对；普通modp不闭合也不否定p-Bockstein计算。
 
 ## 2. 原 primitive 的解析过滤：固定阶 K(n) shift
 
 **可用：** [Dixon–Anderson原moment闭式](PRIMITIVE_DIXON_ANDERSON_ZH.md)、[具体坏群的最小化及原域分离判据](PRIMITIVE_ORE_SEPARABILITY_ZH.md)、[明确的通用target模块](PRIMITIVE_UNIVERSAL_TARGET_MODULE_ZH.md)。[已审偶块／奇det gauge](PRIMITIVE_RELATIVE_EVEN_ZH.md)保持完整指数群与分离答案；relative triangle有显式弦forcing；[两个复pole商的目标排除](PRIMITIVE_Q_POLE_TARGET_EXCLUSION_ZH.md)已把该部分压回ordinary chord，所选cycle零值不等于整个模块消失。偶det的固定平方根未必属于原K，整数端点的接触项须保留。
 
-**未证：** 实际坏cyclic模块是否含target，以及过滤后误差是否最终非零。target系数存活和误差非零是两项不同条件；residue为0不排除同构target子商，pointwise矩阵谱不决定完整微分模块。
+**可用与未证：** [普通弦/圈constituent排除](PRIMITIVE_ORDINARY_MODULE_ZH.md)、[全部2幂导子的单lobe C(n)忠实性](PRIMITIVE_CHORD_MONODROMY_ZH.md)已证；[完整形式trace Ext非分裂](PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md)不能自动传给指定cycle quotient。尚缺tensor求值与实际坏cyclic模块的定位，以及过滤后误差最终非零。target系数存活和误差非零是两项不同条件；residue为0不排除同构target子商，pointwise矩阵谱不决定完整微分模块。
 
 **已排除的证书：** [M≥4096仍沿用3d[K:Q]上界的全部固定阶滤波证书](PRIMITIVE_FILTER_BUDGET_BOUND_ZH.md)不能得负值。它不是实际Norm下界，不排除更小真实理想、新权重或增长阶算子。
 
 ## 3. Holonomic／Eisenstein下降：原单一η关系
 
 **可用：** [有理cocycle下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)、[一般cusp条件](EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_ZH.md)、[有限dyadic集合中性满射](EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_ZH.md)。[已审完整共轭乘积](TENSOR_NORM_DESCENT_ZH.md)在原点Q下降；若其输出可填，任意d必杀最高Symᵈ通道。二因子另能推出代数输出；高d不能照搬。在有限 Gal-invariant 微分多项式及有理算子的已审框架内，[强形式单关系条件](TENSOR_FORMAL_SINGLE_RELATION_ZH.md)可推出全次数代数输出；该条件强于仅在实际η处正则。
+
+[互补Hadamard](EULER_HADAMARD_CONVOLUTION_ZH.md)已给完整单一η可填判据及新rank4 companion；首层分母率未降，仅两个parabolic模板获准。
 
 **下一接口：** 用[实际period核](TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md)核完整关系空间及真实输出；[具体对称幂算子](TENSOR_SYMMETRIC_POWER_TEST_ZH.md)已证输出非零但仍含目标log，不假定η代数独立，不共轭未知η关系；同时交付真正独立行、逐行分母profile、全部地方曲面与能量。
 

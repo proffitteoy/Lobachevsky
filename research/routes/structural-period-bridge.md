@@ -263,3 +263,13 @@ Eisenstein的[一般zero-cusp条件](../structural-period/EISENSTEIN_GENERAL_ZER
 同一 primitive 的[circle bridge](../structural-period/PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_ZH.md)、[固定初态](../structural-period/PRIMITIVE_RESONANT_INITIAL_TRANSPORT_ZH.md)、[第二共振lift](../structural-period/PRIMITIVE_SECOND_RESONANCE_LIFT_ZH.md)和[generic p-step](../structural-period/PRIMITIVE_GENERIC_P_STEP_ZH.md)接通原系数算子。[形式epsilon-Smith](../structural-period/PRIMITIVE_RESONANT_SMITH_INDEPENDENT_ZH.md)与[实际除p Bockstein](../structural-period/PRIMITIVE_ACTUAL_P_BOCKSTEIN_ZH.md)各有精确整格结论，前者不能替代后者。普通modp兼容状态不能决定第二共振，不妨碍实际高位的两态降参；[triangle Cartier固定维frame](../structural-period/PRIMITIVE_RELATIVE_CARTIER_FRAME_ZH.md)仍不等于完整相对lift或raw移动素数配对的非零分布。
 
 [完整Norm tensor](../structural-period/TENSOR_NORM_DESCENT_ZH.md)在任意d仅强制杀最高Sym^d通道，二因子另有代数输出结论。[有限Gal-invariant微分多项式的强形式单关系条件](../structural-period/TENSOR_FORMAL_SINGLE_RELATION_ZH.md)给全次数代数输出；它强于实际eta处可填。[实际period核](../structural-period/TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md)可用indicial阈值认证有限jet：非代数而可填将强制额外代数系数关系，未证明这些关系不存在。[具体P_d](../structural-period/TENSOR_SYMMETRIC_POWER_TEST_ZH.md)的精确核与全字符检测则证明其非零输出仍有目标log。不得将这条具体失败或强形式框架扩成所有holonomic下降法失败，也不能共轭未知period关系。
+
+## 25. 单lobe忠实性、原增量链同伦与互补Hadamard
+
+[普通弦/圈模](../structural-period/PRIMITIVE_ORDINARY_MODULE_ZH.md)在中央单峰条件下排除共同constituent，全部2幂导子满足该条件。[实际弦的dyadic约化与monodromy](../structural-period/PRIMITIVE_CHORD_MONODROMY_ZH.md)另给全部2幂导子、每个单lobe的C(n)求值忠实；证明使用纯coset循环性、同一dt/t截面和Mellin局部化，没有从固定振幅独立跳跃。它不证明circle-dual tensor或指定bad quotient的求值忠实。[完整形式trace Ext](../structural-period/PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md)的整数轨道principal part非分裂亦不能自动下降至该实际quotient。
+
+[同一primitive的polynomial chord增量](../structural-period/PRIMITIVE_POLYNOMIAL_CHORD_INCREMENT_ZH.md)在两相邻实际状态degree约束下全M成立。[完整Raw与该增量的链同伦](../structural-period/PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_ZH.md)给E(0)=E(1)=0、全部prime的共同格包含，以及表面第三层的实际Bockstein消去。它不增加原格成本，也没有降低原norm净量；Delta已杀原period，恢复原族仍须累加与原方向全嵌入结算。[指定端点germ的Fermat校正](../structural-period/PRIMITIVE_ENDPOINT_HOMOTOPY_FERMAT_ZH.md)在M3/M4全参数窗口确有非零系数，但有限域值不能代替整个germ，且其它链项可能取消这些校正。
+
+[互补Euler/Hadamard](../structural-period/EULER_HADAMARD_CONVOLUTION_ZH.md)以完整局部monodromy证明目标有限覆盖全纯恰当且仅当原eta=0，保留全部Puiseux余项。新的不可约rank4 companion不是Legendre symmetric cube；实际卷积还有非零forcing，不能把完整模块阶数当4。所有有理互补参数保留good-prime首层分母率，参数坏素数与整数版缩放另计。目前只核准两个based parabolic loops，不继承旧mixed gamma、dyadic或其它cusp模板。这个明确模板/规范的失败不排除所有卷积方案。
+
+一般主猜想、MAIN/BLOCKER和完整范数净量仍开放，见[简明证明接口图](../structural-period/ACTIVE_PROOF_MAP_ZH.md)。

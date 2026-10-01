@@ -51,3 +51,5 @@
 2026-09-30 同对象接口：[primitive局部分母、原moment目标模块与dyadic全共轭账本](research/routes/structural-period-bridge.md#23-同一本原族的局部分母与目标模块)已独立审定；第一份完整密度、实际目标分离与全范数净量仍开放，一般主猜想未证。
 
 2026-10-01：[当前证明接口图](research/structural-period/ACTIVE_PROOF_MAP_ZH.md)及[相对运输与实际period核](research/routes/structural-period-bridge.md#24-同一本原族的相对运输与实际-period-核)已接入。实际系数p-Bockstein不等于raw配对；具体对称幂输出仍有目标log，一般主猜想与完整范数净量保持未证。
+
+2026-10-01：[ordinary单lobe、原增量链同伦与互补Hadamard](research/routes/structural-period-bridge.md#25-单lobe忠实性原增量链同伦与互补hadamard)已审定。ordinary忠实性尚不包含circle-dual tensor或实际坏quotient；相对同伦只消去虚增层，Delta杀period后的累加与原完整norm净量仍未闭合。

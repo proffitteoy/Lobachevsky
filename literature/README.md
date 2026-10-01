@@ -292,3 +292,14 @@ CDT 已列主文的整数行输入、积分 τ♯ 和任意矩阵 τ♭♭ 用�
 - Daniel Bertrand，[Unipotent radicals of differential Galois group and integrals of solutions of inhomogeneous equations](https://www.imj-prg.fr/preprints/239.pdf)，Math. Ann. 321 (2001), 645–666，[DOI](https://doi.org/10.1007/s002080100243)。核作者稿§§1.1–1.2、PDF5–8页Theorem1.1及向量子群构造；稿未标明确修订日。当前tensor结果使用相应扩张的直接证明，未借用更深三层扩张结论
 
 Dixon–Anderson与Beukers–Heckman继续按前列一手定位使用；新增的偶块、relative forcing、实际核及对称幂递推均附逐式审稿。只链接源PDF，不复制；cohomology商与所选cycle的零值、强形式关系与实际eta分别表述。
+
+## 单lobe moment、Mellin同对象与完整Hadamard monodromy（2026-10-01）
+
+- Pakovich，[On the polynomial moment problem](https://arxiv.org/abs/math/0205134)，Math. Res. Lett.10 (2003),401–410，第402页Theorem1：不可复合及两个端点等式均已核。该定理只先给固定振幅结论，C(n)忠实性另证
+- Loeser–Sabbah，[41页作者稿](https://perso.pages.math.cnrs.fr/users/claude.sabbah/articles/det.pdf)，§1.2第7–8页Theorem1.2.1/Lemma1.2.2及§1.3第11页(1.3.2)–(1.3.3)。出版为Comment. Math. Helv.66 (1991),458–503；当前定位使用作者稿，不混出版页码。保留de Rham/solution对偶、dt/t的Euler移位及局部化torsion
+- Pérez-Marco，[2011.10497v1](https://arxiv.org/abs/2011.10497v1)，2020-11-20，第2页Theorem1.1及§§2–3，使用完整integrable-singularity monodromy公式，不仅Darboux首项
+- Heckman，[2015-12-08讲义](https://www.math.ru.nl/~heckman/tsinghua.pdf)，§3.2第62–65页Theorems3.8–3.9，核disjoint-spectrum、Levelt及rank-one目标monodromy。Dettweiler–Reiter [math/0305311v1](https://arxiv.org/abs/math/0305311v1)首次2003-05-22，PDF排版日期2018-10-30另记；Theorem1.2及Euler条件不能直接套在当前含扩张输入上
+- Silverman，[1988原文入口](https://www.sciencedirect.com/science/article/pii/0022314X88900194)，JNT30,226–237；Graves–Weiss [2503.19144](https://arxiv.org/abs/2503.19144)引言用于区分abc条件与非Wieferich分布。本文端点校正不等于最终原raw密度
+- Lai–Sprang–Zudilin，[2505.05005v2](https://arxiv.org/abs/2505.05005v2)，首发2025-05-08、v2为2026-05-26，第2页(1.1)与第17页谨慎的Calabi–Yau表述已核；仅作动机，不把当前rank4模块认同为该论文对象，也不把2-adic结果转成实zeta独立性
+
+源PDF只链接，未复制。无有限参数扫描替代一般证明，未审的新Euler或endpoint模型不在本组。
