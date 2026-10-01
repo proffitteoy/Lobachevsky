@@ -367,3 +367,10 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - Bader–Onn，On some geometric representations of GL_n(o)，[arXiv:math/0404408v3](https://arxiv.org/pdf/math/0404408)，2012-10-05修订。有限局部环Hecke/incidence框架提供背景；本题p² projective fiber投影与SL action直接证明，不从GL不可约性跳步
 - 已列Berndt–Straub [arXiv:1406.2273](https://arxiv.org/pdf/1406.2273)，§§4–6用于characters、parity及Eichler展开背景；本轮quadratic twist另核原G/η规范和实际old-factor作用
 - 已列Krattenthaler [Advanced Determinant Calculus](https://arxiv.org/pdf/math/9902004)，Eq.(3.9)，与[Hankel moments II](https://doi.org/10.1007/s11139-021-00514-8)，Theorem1，分别用于新rank-one空间的Borchardt及固定degree Christoffel恒等式。它们不提供共同cofactor ideal或Smith费用定理
+
+## R34 递推、quadratic与neutral来源边界（2026-10-01）
+
+- Branquinho、Díaz、Foulquié-Moreno、Mañas、Wolfs，Integral and hypergeometric representations for multiple orthogonal polynomials，[arXiv:2407.15001v1](https://arxiv.org/html/2407.15001v1)，2024-07-20。核§1.4.2及§3.2.2；本题负且重复参数不满足其正权/AT前提，不能移植normality或Casoratian结论
+- W. Zudilin，Quadratic transformations and Guillera’s formulae for 1/π²，[arXiv:math/0509465v2](https://arxiv.org/pdf/math/0509465)，2006-04-30修订，Theorem1式(5)。本题逐项核对终止指标、无零denominator及factorial normalization；只改写H_N，不自动变换full harmonic remainder
+- P. Garrett，[Heisenberg groups over finite fields](https://www-users.cse.umn.edu/~garrett/m/repns/notes_2014-15/05_finite_heisenberg_ssw.pdf)，2014-10-19讲义，§7作为finite quadratic representation背景；本题intertwiner、谱、实际companion及selected-field descent直接证明。Eisenstein parity继续使用既列Berndt–Straub，原G/η规范另核
+- Brown的新Hilbert inverse、Legendre log projection、endpoint corner与rank-k ideal结论均在正文和独立审读自足展开；不由已有fixed-degree Christoffel公式自动推出inverse费用或整个Schur谱的指数衰减

@@ -1,0 +1,298 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "1c8d23eecd8fb5e4c9eb2ad3a728931f28d6d0a4",
+  "base_tree": "2be564ee2e8fa760db8aaa17e87eaee83d4b06ce",
+  "scope": "Reviewed sources and required exact rank certificate only; conjecture unproved. Actual block rank does not supply height/gcd control; neutral channels do not give new fixed loops; harmonic ideal lower bound obstructs only the named analytic certificate; bivariate corner and full cofactor module retained.",
+  "files": [
+    {
+      "path": "BISECTOR_DENSE_CRITICAL_TELESCOPER_ZH.md",
+      "reviewed_source_sha256": "6d51d0b07a57e37b4e539db28687993f9f4a81d8e0dcb61f00a7c38f541d82c2",
+      "reading_copy_sha256": "5e78a410a5e09b8ee9871aef36cc71d5b6fafd385348d24f5f435463bcc0e68e",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "状态：供独立审查。",
+          "after": "状态：已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_CRITICAL_TELESCOPER_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_CRITICAL_TELESCOPER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "0e62c1e27f9a5e2f83fa1473525242cd79706a7d9a4f96a82ba864f79edd6a44",
+      "reading_copy_sha256": "56a6962a232b6524782fa162202beae1884ef8e4fc54a0a88af6eec9e66664cb",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_DENSE_CRITICAL_BLOCK_INDEPENDENCE_ZH.md",
+      "reviewed_source_sha256": "7e5bcdc70ae83e8b4d34c648c1eb00fdd5c87b67de8fc25f6063c333c7241da9",
+      "reading_copy_sha256": "0a8444746e6ac0e7ed9965d92805564ff620c2e66938b63efc75a7ce721dcf9c",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "状态：供独立审查；",
+          "after": "状态：已独立审读通过；"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_CRITICAL_BLOCK_INDEPENDENCE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_CRITICAL_BLOCK_INDEPENDENCE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "30fb60b905c4d46172a8694c288b101251f24490b2f7ad483b9a9f16b346cbaf",
+      "reading_copy_sha256": "2acda18a9864ec97a4c4b9b8c885af9585a422990cf485e6c7e79367524ea820",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BISECTOR_DENSE_CRITICAL_QUADRATIC_IDENTITY_ZH.md",
+      "reviewed_source_sha256": "759342a490f2250cc05ccd453892ce3fd098e9f3beef65d11033c3fb0eb6e556",
+      "reading_copy_sha256": "997326d9d64e60e93c36ea3f95070e60490701f37d763a2a907d1637e15f0377",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "状态：供独立审查。",
+          "after": "状态：已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_DENSE_CRITICAL_QUADRATIC_IDENTITY_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_DENSE_CRITICAL_QUADRATIC_IDENTITY_REVIEW_ZH.md",
+      "reviewed_source_sha256": "2d8bff0e3f3000deddfa26381e7cd36bb8f5ba280873c1cbefbe330130da4006",
+      "reading_copy_sha256": "22b8c8d372d9cd27b48d0f416020b0fca34127a18dd471e2688470f6e9aa23ce",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_SAME_CONDUCTOR_EVEN_QUADRATIC_NEUTRAL_SELECTION_ZH.md",
+      "reviewed_source_sha256": "903aa924ae91efef4594cdc8f434a6510d0c038a7e304dc29febe02c50fbb652",
+      "reading_copy_sha256": "14c2f88a1bbed7e3e2896271bc1f5d986b2e7f5becc74be1a82796db6943a257",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_SAME_CONDUCTOR_EVEN_QUADRATIC_NEUTRAL_SELECTION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SAME_CONDUCTOR_EVEN_QUADRATIC_NEUTRAL_SELECTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "a120c719bd3551c25ccfcbd5bbb24b7cdf9235183955cf9e1808edf389fb3b27",
+      "reading_copy_sha256": "48c8e7ef66128de7deaaee43e19eb0985c18eafb603b68fe4c9e111a43ae5d1f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_PRIME_AFFINE_BERNOULLI_NEUTRAL_KERNEL_ZH.md",
+      "reviewed_source_sha256": "978c4fcfdc720a8f8416282d3abed9749aa0563858ffb015dab0a533840acff8",
+      "reading_copy_sha256": "0c5e837f00d97ad827f4ec800ceb50fc27142e1eed4f1be536eea1365f7ef7b0",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新构造待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_PRIME_AFFINE_BERNOULLI_NEUTRAL_KERNEL_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_PRIME_AFFINE_BERNOULLI_NEUTRAL_KERNEL_REVIEW_ZH.md",
+      "reviewed_source_sha256": "596346a13f34edc075836a87ea0e7ba8eef3a0adfe8237a98e21073d60073e9e",
+      "reading_copy_sha256": "e68719e1dec82c5a147f908e2435c0175fbae904f67b71b1fa93a413bbcee6c4",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "本稿不属 R33 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_prime_affine_neutral.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_ZH.md",
+      "reviewed_source_sha256": "683959e116e09ff1f97c3151a8c7f73d23e2475535737ab9c33b5afbdbeaf67a",
+      "reading_copy_sha256": "b388087455ffc18f480f8c99bb9dceff6629104b923e15a8aee1fccf324b773f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "c68f69bbdbef430dfa4e9c319b2c15a994cfb1b82165129b99371bc107f80970",
+      "reading_copy_sha256": "eebded9a6c12d652bed6fb4e5f1b734f0ad4e4cc43c40c78d92ba09db05302cf",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿在 R33 已冻结范围之外。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "BROWN_CYCLOTOMIC_BILINEAR_HILBERT_AUXILIARY_ZH.md",
+      "reviewed_source_sha256": "5361dfbd673defd0b0f5a49f6cfe6393d8efc0dc36db7c76704d35c68070a884",
+      "reading_copy_sha256": "2b6a9eed9f9c7b6d467a35a4a9535686248ad5ba996ae9afc0187f2c8aede084",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_CYCLOTOMIC_BILINEAR_HILBERT_AUXILIARY_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_CYCLOTOMIC_BILINEAR_HILBERT_AUXILIARY_REVIEW_ZH.md",
+      "reviewed_source_sha256": "041a3737a592f38be08b112aed25d675c7bc26fc95607bcb2a88f473caaff4a4",
+      "reading_copy_sha256": "383042fc1bf2ce96a68c07a7ec7a1995c96fa6a87d4a3c5739ecff267351ed6d",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿不属 R33 已冻结范围。",
+          "after": ""
+        },
+        {
+          "before": "`audit_cyclotomic_bilinear_hilbert.py`",
+          "after": "独立精确核算（辅助脚本指纹见本轮来源记录；正文证明自足）"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BILINEAR_UNAVOIDABLE_HARMONIC_LAYER_ZH.md",
+      "reviewed_source_sha256": "351bba881a9836684a42374d82084b36064e6cea58e4fab2ea5ecc293082ec1e",
+      "reading_copy_sha256": "9fe1339640d35ce6d782b1cb39b95dead9bda5aa0ba7d63b0a8b5bae4157934c",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BILINEAR_UNAVOIDABLE_HARMONIC_LAYER_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BILINEAR_UNAVOIDABLE_HARMONIC_LAYER_REVIEW_ZH.md",
+      "reviewed_source_sha256": "f0d4ae932a50e85b8e9a6b9ed74a90e7b3945b6d7caf44cac7b2765bdac677de",
+      "reading_copy_sha256": "903d9e7114c8be2643cdcc40e1cda7bd0e45d88ddc49176c79433ca05be954eb",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "此稿不属 R33 已冻结范围。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_PERIOD_UNIT_SPACE_ZH.md",
+      "reviewed_source_sha256": "e11839b27f55126a5f881374defd792648e161c722ac0436639f37df6bf5ae65",
+      "reading_copy_sha256": "8cea7b76c5da547c32ed903419bdc0eac8d72234d9c0eaa51ca9724ad7d264cb",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BIVARIATE_PERIOD_UNIT_SPACE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BIVARIATE_PERIOD_UNIT_SPACE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "eff5096b21b7d3e8b85397feb6d773f979ee2cbe1d681ecdf18f0489364fa4d7",
+      "reading_copy_sha256": "fc6c59f06e198cd454f20cd7c77b1ac3fe467c085e8927115de5300d39bbc853",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "check_dense_telescoper_rank.py",
+      "reviewed_source_sha256": "2651ac08e135de0b4cf1321f3d187e52f28eb6e11d37c5dcd7117030e0e71762",
+      "reading_copy_sha256": "2651ac08e135de0b4cf1321f3d187e52f28eb6e11d37c5dcd7117030e0e71762",
+      "editorial_changes": [
+        "None; required exact finite-field rank witness copied byte-for-byte."
+      ],
+      "exact_presentation_changes": []
+    }
+  ],
+  "additional_review_evidence_sha256": {
+    "full-euler-monodromy/audit_prime_affine_neutral.py": "1b70c54c1197c6da49ac047f0afa615af069c5019273b94a5c7c52939dad06dd",
+    "brown-period-stack-content/audit_cyclotomic_bilinear_hilbert.py": "bea6b3f0213d28e4187f99c045b4c6ddbcc17867bdaed72e7ba4d9f30195ac3d"
+  },
+  "required_runnable_proof_certificate": {
+    "path": "check_dense_telescoper_rank.py",
+    "sha256": "2651ac08e135de0b4cf1321f3d187e52f28eb6e11d37c5dcd7117030e0e71762",
+    "command_from_repository_root": "python3 research/structural-period/check_dense_telescoper_rank.py",
+    "requirements": "Python 3.8+ standard library; do not use -O, since asserts verify the witness.",
+    "expected_output_lines": [
+      "PASS: rank 61 over F_1009 at N=23,z=2; c_0 and c_5 nonzero",
+      "recurrence coefficient residues: [258, 806, 894, 237, 252, 1]",
+      "deleted column for nonzero 61x61 minor: 61"
+    ],
+    "verified_exit_code": 0,
+    "verified_stdout": "PASS: rank 61 over F_1009 at N=23,z=2; c_0 and c_5 nonzero\nrecurrence coefficient residues: [258, 806, 894, 237, 252, 1]\ndeleted column for nonzero 61x61 minor: 61\n",
+    "verified_python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "source_bytes_unchanged": true
+  }
+}

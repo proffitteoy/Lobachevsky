@@ -73,3 +73,5 @@
 2026-10-01：[R32 Abel完整格、exchange残差、实际Schur相消与4D素数分层](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)。一般主猜想仍未证明；完整实际小量、受限neutral残差像及获胜norm预算尚未闭合。
 
 2026-10-01：[R33 大M真实signed渐近、dense scalar filter、受限Euler排除与rank-one cofactor理想](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)。一般主猜想仍未证明；新空间的完整cofactor费用尚未闭合。
+
+2026-10-01：[R34 dense完整递推及block独立、同conductor neutral与新Hilbert/双积分空间](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)。一般主猜想仍未证明，真实cofactor/gcd及完整范数预算尚未闭合。

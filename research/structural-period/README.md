@@ -234,3 +234,9 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 一般主猜想仍未证明。Abel族已在大M、q₁非零的指定分支得到真实raw双saddle增长，不能扩大为归一化不可能；新dense-pole族保留原q并取得完整resultant账本及全方向内生非零。Euler已排除全部奇prime的指定p² trace像对旧exchange的修复，另给修正规范的quadratic twist新像与待解word。Brown新4D预算的最大Schur节省仍不足，另建rank-one圆分ideal空间并证明非零指数小Schur误差及精确算术取消；真实cofactor ideal的线性费用仍未知。
 
 [综合结论及有理证书运行命令](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)；[精确来源记录](R33_SOURCE_PROVENANCE.json)。
+
+## R34 阅读入口（2026-10-01）
+
+一般主猜想仍未证明。临界dense族已有完整余项的共同递推、每个充分晚有界block的rank2及合法positive-binomial改写，但缺实际height/gcd预算。Euler新增同conductor半秩选择与prime affine两行neutral kernel，未取得新mixed固定环。Brown固定sign修正去掉增长shift，bilinear空间把inverse降为固定尺寸整数block；实际harmonic分母层限制当前解析证书。新双积分空间有整unit period与饱和radical，但必须保留corner的多项式衰减mode和完整cofactor module。
+
+[综合结论与证书运行命令](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)；[精确来源记录](R34_SOURCE_PROVENANCE.json)。

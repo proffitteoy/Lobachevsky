@@ -341,3 +341,9 @@ Brown仍是同一full-grid R,V高极点族、原q及原K。[CT联合域和最大
 一般主猜想仍未证明。Abel族已在大M、q₁非零的指定分支得到真实raw双saddle增长，不能扩大为归一化不可能；新dense-pole族保留原q并取得完整resultant账本及全方向内生非零。Euler已排除全部奇prime的指定p² trace像对旧exchange的修复，另给修正规范的quadratic twist新像与待解word。Brown新4D预算的最大Schur节省仍不足，另建rank-one圆分ideal空间并证明非零指数小Schur误差及精确算术取消；真实cofactor ideal的线性费用仍未知。
 
 [综合接口](../structural-period/ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)严格区分raw增长与normalized预算、特定neutral输入像与ambient空间、命名充分证书与实际family、determinant取消与cofactor ideal费用。
+
+## R34 实际递推、neutral通道与新period空间（2026-10-01）
+
+一般主猜想仍未证明。临界dense族已有完整余项的共同递推、每个充分晚有界block的rank2及合法positive-binomial改写，但缺实际height/gcd预算。Euler新增同conductor半秩选择与prime affine两行neutral kernel，未取得新mixed固定环。Brown固定sign修正去掉增长shift，bilinear空间把inverse降为固定尺寸整数block；实际harmonic分母层限制当前解析证书。新双积分空间有整unit period与饱和radical，但必须保留corner的多项式衰减mode和完整cofactor module。
+
+[综合接口](../structural-period/ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)区分block rank与height/gcd、zero-period与fixed loop、真实分母下界与当前解析证书限制、单个corner mode与全Schur谱。

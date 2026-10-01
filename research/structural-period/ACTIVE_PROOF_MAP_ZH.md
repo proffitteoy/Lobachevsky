@@ -242,3 +242,49 @@
 修正版以covol(O_K^(D+1))=1的相对归一化得到精确恒等式：|Norm(detA)|covolΓ=|Norm(s)|/Norm(𝔍)，𝔍=O_K+sO_K+Σz_iO_K，z=C⁻¹v。detC的D²因子在恒等式中取消，其新prime与cofactor成本仍可藏在𝔍，不是免费D²优势。Cauchy-square/Borchardt及合法固定degree Christoffel恒等式给实际结构，却不提供Smith或cofactor费用界。真正剩余问题是同一𝔍的完整linear-in-D费用；一般猜想仍未证明，fixed-sign及bilinear后续不纳入本轮。
 
 [精确来源与阅读版指纹](R33_SOURCE_PROVENANCE.json)保存七对审定稿和可运行的必需有理证书；MAIN/BLOCKER及全部历史正文保持不变。
+
+## 13. R34：实际递推、neutral通道与新period空间
+
+一般主猜想仍未证明。临界dense族已有完整余项的共同递推、每个充分晚有界block的rank2及合法positive-binomial改写，但缺实际height/gcd预算。Euler新增同conductor半秩选择与prime affine两行neutral kernel，未取得新mixed固定环。Brown固定sign修正去掉增长shift，bilinear空间把inverse降为固定尺寸整数block；实际harmonic分母层限制当前解析证书。新双积分空间有整unit period与饱和radical，但必须保留corner的多项式衰减mode和完整cofactor module。
+
+### Dense临界族：完整递推、真实block独立与合法quadratic恒等式
+
+[临界telescoper](BISECTOR_DENSE_CRITICAL_TELESCOPER_ZH.md)用61×62整数多项式矩阵和精确非零minor建立宽度至多5的特殊化complex recurrence，逐项支付无穷求和及全部pole residue边界。E、Q、完整T处于同一homogeneous recurrence；原实period gauge与共同归一化K-linear projection再给H、完整D的共同宽度至多10递推。不能宣称每个M的最小阶数恰为5，不能把复递推直接当实五阶。
+
+[实际block independence](BISECTOR_DENSE_CRITICAL_BLOCK_INDEPENDENCE_ZH.md)利用无限moving-prime的完整D/H双层pole排除tail比例，继而对每个充分晚的固定长度block证明实际H、D恰有rank2。非零minor的位置可随N改变；递推系数的polynomial高度不等于迭代minor的小height，也没有给full-A gcd或获胜norm预算。
+
+[well-poised quadratic identity](BISECTOR_DENSE_CRITICAL_QUADRATIC_IDENTITY_ZH.md)在实际终止指标范围核准参数，给H_N(2−V)的严格正整数binomial coefficients及原content的一致性。它变换的是period coefficient，不是完整harmonic companion的cancellation theorem；不能把同一恒等式未经证明转给full E/D。
+
+必需的[精确rank证书](check_dense_telescoper_rank.py)按原字节发布。在仓库根运行：
+
+`python3 research/structural-period/check_dense_telescoper_rank.py`
+
+要求Python3.8或更新标准库，不使用-O。成功退出码0，预期输出：
+
+- `PASS: rank 61 over F_1009 at N=23,z=2; c_0 and c_5 nonzero`
+- `recurrence coefficient residues: [258, 806, 894, 237, 252, 1]`
+- `deleted column for nonzero 61x61 minor: 61`
+
+这个精确finite-field minor证明整数多项式minor非零；不是从有限值猜测无限递推。[来源记录](R34_SOURCE_PROVENANCE.json)保留执行结果及原脚本指纹。
+
+### Euler：同原η的实际neutral通道，不等于新的固定环
+
+[同conductor even-quadratic选择](EULER_SAME_CONDUCTOR_EVEN_QUADRATIC_NEUTRAL_SELECTION_ZH.md)限M=pM₀、p≡1(mod4)、奇M₀≥3的χ_p sector，明确排除prime-only情形。直接证明intertwiner与真实zero-period companion，保持原完整η及selected Taylor field；只把该sector的forcing rank减半，不把其它sector一起删除。两个cusp固定子空间的principal angles不是α、β自身夹角。
+
+该半秩操作不能救活rational σ下原本非零的forcing行。p=5的shared-field参数则留下具体有理条件2A+5B+J₀B=0，还需F1/F2及原F3–F5同时检验。参数prime已在conductor内，kernel本身成本不等于最终输入的exact local radius；目前没有新mixed固定环或正CDT预算。
+
+[prime affine Bernoulli neutral kernel](EULER_PRIME_AFFINE_BERNOULLI_NEUTRAL_KERNEL_ZH.md)先消除origin B₃/log²行，再取target B₁行kernel。修正版按fractional-part解释重标Bernoulli值。最终同conductor p、dyadic level4p的合法有理Taylor neutral空间维数为(p−5)/2（p≥5），p=3,5无非零方向，p=7有一维。线性cusp行由真实函数恒等式消失，不向Taylor系数中减π²，也不把未知η按character拆零。受限实际像仍须计算完整mixed-word残差与新算术费用；零period本身不是fixed loop。
+
+### Brown：固定正性、actual harmonic成本与双变量corner
+
+[固定sign correction](BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_ZH.md)先约去inactive因素，用固定degree Bezout multiplier得到全部实embedding、所有D的positive Gram，原period仅添明确代数项，允许J=0。exterior error与exact cofactor-ideal恒等式继续成立，但new-prime费用并未消失。
+
+[ordinary-Hilbert bilinear空间](BROWN_CYCLOTOMIC_BILINEAR_HILBERT_AUXILIARY_ZH.md)保留原period与完整非对称cross rows，给实际ρ^(−D)误差。weighted Galois equivariance与非奇异regulator证明充分大D时代数approximants为Q-basis；这不等于原one-row period无关性，不能共轭未知数值关系。整个growing inverse精确降为固定d×d整数block P_D，log projection付一个LCM，actual cofactor ideal有明确linear-in-D安全上界，但当前常数未胜出。
+
+[不可删除harmonic层](BROWN_BILINEAR_UNAVOIDABLE_HARMONIC_LAYER_ZH.md)从实际Cz_f=v_f直接证明每个√(2D+d)<p≤D至少一个z_f坐标有p分母，从而真实ideal费用至少rD+o(D)。对r≥2，它压过当前仅由一个关系embedding得到的logρ_*<2解析证书，故单独优化P_D content不足。此处actual denominator下界是真实的；“无法胜出”只限当前解析证书，不证明实际误差不能更快或family永久失败。
+
+[双积分period-unit空间](BROWN_BIVARIATE_PERIOD_UNIT_SPACE_ZH.md)以x^(Mi)y^(Mj)构造真实square Gram，不增加log period。period矩阵B的rank为2D+1、非零Smith全为1；显式整unimodular链basis给饱和radical(1−(xy)^M)P_(D−1,D−1)。radical block为固定多个ordinary-Hilbert tensor之和，其inverse/Smith不能由单项免费推断。
+
+该radical在物理corner(1,1)消失，Schur complement必须保留确切constrained corner mode，满足cD^(−4h−4)≤λ_corner≤CD^(−4)。至少一个mode不能指数衰减；这也不决定全部增长维数Schur spectrum或determinant。最终相对covolume恒等式保留完整rank-(2D+1) cofactor module及detC新prime；固定sign系数在增长rank预算中也不能当O(1)总费。未审bivariate Szegő及其它后续不纳入本轮。
+
+[审定源、阅读版及运行证书记录](R34_SOURCE_PROVENANCE.json)。MAIN/BLOCKER及全部历史正文保持不变，一般主猜想未证明。
