@@ -1,0 +1,29 @@
+{
+  "status": "draft awaiting independent review",
+  "repo_baseline": "8469816069bf2cf7794b36ee0f095968a2b8a050",
+  "source_git_blob": "e262e993d856d066b75b4e6779c449c38e2b9762",
+  "external_read": "https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/mit18_785f21_full_lec.pdf#page=145",
+  "external_scope": "Proposition 15.11 only; Dirichlet unit log lattice",
+  "files": [
+    {
+      "path": "UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md",
+      "sha256": "d51e16367d8382a98078232c54601f0959e998925e7bb8f395d37b1c4a005b62",
+      "bytes": 14606
+    },
+    {
+      "path": "check_unit_directional_projection.py",
+      "sha256": "c0cc308d244cfb739dae03378237e5034316a6b2a12341cfd173a36e611034f1",
+      "bytes": 6428
+    },
+    {
+      "path": "unit-directional-projection-checks.json",
+      "sha256": "4aa4ca500ddb5049a806da157517eb6d817fe4cf28bf964380a483ffcc3a9a1b",
+      "bytes": 354020
+    },
+    {
+      "path": "sources/JOINT_PROJECTION_8469816_ZH.md",
+      "sha256": "79e2a78919befb87493e758526673af8169058a9b699f8198fcc30b69beecf6f",
+      "bytes": 13420
+    }
+  ]
+}

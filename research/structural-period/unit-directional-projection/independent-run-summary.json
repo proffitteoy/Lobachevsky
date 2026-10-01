@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "python": "3.12.14",
+  "target_sha256": "d51e16367d8382a98078232c54601f0959e998925e7bb8f395d37b1c4a005b62",
+  "original_rows_recomputed": 132,
+  "original_countermodel_rows": 63,
+  "independent_pell_cases": 420,
+  "ideal_quotient_enumerations": 1859,
+  "common_scaling_cases": 192,
+  "dyadic_finite_state_cases": 624,
+  "directional_beats_isotropic": 120,
+  "observed_g_values": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "relation_certificate_below_one": 0,
+  "independence": "No import of author code; independent finite-sum ordering, polynomial derivative, determinantal-divisor ideal index, and exact Q(sqrt(3)) inequalities.",
+  "limits": "Finite exact checks are not a general-field implementation or an infinite-order proof about actual relation directions."
+}

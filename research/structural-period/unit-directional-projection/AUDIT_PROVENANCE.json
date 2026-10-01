@@ -1,0 +1,108 @@
+{
+  "audit_date_utc": "2026-10-01",
+  "decision": "PASS core mathematics and finite-QA scope; main conjecture remains unproved",
+  "target_sha256": "d51e16367d8382a98078232c54601f0959e998925e7bb8f395d37b1c4a005b62",
+  "source_directory": "/workspace/shared/lobachevsky-old-route-retests",
+  "review_directory": "/workspace/shared/lobachevsky-unit-projection-review",
+  "sources_modified": false,
+  "remote_repository_modified": false,
+  "original_source_files_unchanged": {
+    "UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md": true,
+    "check_unit_directional_projection.py": true,
+    "unit-directional-projection-checks.json": true
+  },
+  "author_rerun_byte_identical": true,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "frozen_sources": {
+    "frozen/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md": {
+      "sha256": "d51e16367d8382a98078232c54601f0959e998925e7bb8f395d37b1c4a005b62",
+      "bytes": 14606,
+      "git_blob_sha1": "8f5a74a4bbc960a8e07b1ed4617b93ef693f522e"
+    },
+    "frozen/check_unit_directional_projection.py": {
+      "sha256": "c0cc308d244cfb739dae03378237e5034316a6b2a12341cfd173a36e611034f1",
+      "bytes": 6428,
+      "git_blob_sha1": "6b84fd7bd615303f07ea2aed2d3059dfb00162a5"
+    },
+    "frozen/sources/JOINT_PROJECTION_8469816_ZH.md": {
+      "sha256": "79e2a78919befb87493e758526673af8169058a9b699f8198fcc30b69beecf6f",
+      "bytes": 13420,
+      "git_blob_sha1": "e262e993d856d066b75b4e6779c449c38e2b9762"
+    },
+    "frozen/sources/LEGACY_018_MAIN_READONLY.md": {
+      "sha256": "f677b3b19767d80201546cd76fa5e391188c8527c34e1b2cdd26dfb69aa6e950",
+      "bytes": 25395,
+      "git_blob_sha1": "f0bb8c28071915c09bb1ae36dce93bf1c0b50b95"
+    },
+    "frozen/sources/PROBLEM.md": {
+      "sha256": "57402e2b8a3e537e79ce55c6ed9ba8c80758d01e7c60e1552bc263e9a1c7446e",
+      "bytes": 3479,
+      "git_blob_sha1": "ce2c3bfbb6d18ce60565ed77769ff31c15de5109"
+    },
+    "frozen/sources/proof/BLOCKER.md": {
+      "sha256": "c7e86d880ee00beac4468605599e50fd2e767beb8e74fc754d3fc4a29861c69a",
+      "bytes": 4400,
+      "git_blob_sha1": "2835533fcf1fd244bd1fafe6e1ce76acfe4744dc"
+    },
+    "frozen/sources/proof/MAIN.md": {
+      "sha256": "4aa75ffe9303d359de974c2848a25dd8646517600231fb3f49b0495d8d5c2a04",
+      "bytes": 5809,
+      "git_blob_sha1": "233fd0b52ccf2d1789df9b219a7d2966cbad93b3"
+    },
+    "frozen/sources/proof/lemmas/02-algebraic-approximation.md": {
+      "sha256": "4b2057c82f05ed29f963557e3550dd7e04f15d0c3f41ff376ea099492d0642c7",
+      "bytes": 2257,
+      "git_blob_sha1": "ca188b85a0e72b0b54eb151947fd6e5b6e8c81e6"
+    },
+    "frozen/sources/proof/lemmas/03-rodrigues-family.md": {
+      "sha256": "e30188c94594b5776b66d16b4df63c0f6356c22317756f77129d7ce099e8b90c",
+      "bytes": 5787,
+      "git_blob_sha1": "2ee1765df41ab2fa6af053c1444b03784c6c4b27"
+    },
+    "frozen/sources/proof/lemmas/05-denominator-ideal.md": {
+      "sha256": "d1b690605653628f2a86008166e1d6fcdea829e0c1d3f6999859644e7a58c8bf",
+      "bytes": 2805,
+      "git_blob_sha1": "aadf9f6d88aae9c5cd42feadca579e1b3b8c6c77"
+    },
+    "frozen/unit-directional-projection-checks.json": {
+      "sha256": "4aa4ca500ddb5049a806da157517eb6d817fe4cf28bf964380a483ffcc3a9a1b",
+      "bytes": 354020,
+      "git_blob_sha1": "058aa7a8f3a03c8f32939e2473f0f5780abf8ba0"
+    }
+  },
+  "review_outputs": {
+    "INDEPENDENT_UNIT_PROJECTION_REVIEW_ZH.md": {
+      "sha256": "fb987df5f2798a6b69d0c92646522f2b4de88c66a5410e49c759a6978a210d0b",
+      "bytes": 17740
+    },
+    "check_independent_projection_review.py": {
+      "sha256": "0f54f86ec275a7af399ab6a557e92a3548c2b04b86fe70bacc7df7c6909afdbe",
+      "bytes": 9449
+    },
+    "independent-projection-checks.json": {
+      "sha256": "173dce4bd6770796c887239674ac4f3da0f74cf0368c47361ddff564923fbdd7",
+      "bytes": 117852
+    }
+  },
+  "inherited_joint_projection": {
+    "reported_commit": "8469816069bf2cf7794b36ee0f095968a2b8a050",
+    "verified_local_git_blob_sha1": "e262e993d856d066b75b4e6779c449c38e2b9762",
+    "url": "https://github.com/proffitteoy/Lobachevsky/blob/8469816069bf2cf7794b36ee0f095968a2b8a050/history/submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md"
+  },
+  "materialized_repository_note": "Read-only preexisting local snapshot; directory is not a Git worktree. Audit binds per-file frozen content hashes, not an independently verified HEAD.",
+  "external_verified_source": {
+    "url": "https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/mit18_785f21_full_lec.pdf#page=145",
+    "statement": "Proposition 15.11: image of units is a lattice in the trace-zero hyperplane",
+    "verified_pdf_page_1_based": 145,
+    "lecture_page": 7
+  },
+  "independence": [
+    "No import of author QA program",
+    "Rodrigues sums recomputed with interchanged tail weights",
+    "Sine ratio recurrence rather than period lookup",
+    "R7 derivatives recomputed from polynomial coefficients",
+    "Ideal norm from all maximal minors and finite quotient enumeration",
+    "Exact algebraic inequality checks in Q(sqrt(3))"
+  ]
+}

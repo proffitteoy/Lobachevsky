@@ -357,3 +357,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### Pure conductor 的实际常数矩阵估计
 
 [可去极点的 Volkenborn 延拓](pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md)及[独立审稿](pure-conductor-pole-bridge/INDEPENDENT_PURE_CONDUCTOR_POLE_BRIDGE_REVIEW_ZH.md)直接估计实际常数矩阵 A。对 M=p^a，在明确的充分参数区间内该 conductor prime 的行列式 clearing 仅为 O(h)；不要求整个形式多项式具有同样的内容，也不把实零关系转成 p-adic 零关系。独立检查保留 M=9 边界反检，不能删掉参数范围。其他素数、全部实嵌入和最终净预算仍开放。
+
+
+### 固定方向的单位各向异性投影
+
+[定向投影重试](unit-directional-projection/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md)与[独立审稿及补充](unit-directional-projection/INDEPENDENT_UNIT_PROJECTION_REVIEW_ZH.md)去掉同一舍入服务全部方向的要求，固定原关系 q 后以全实单位平衡误差。指定嵌入误差可达 O(D^{-r})，完整粗净预算降至 O(1)，尚无严格获胜余量。Pell 反模型的净范数恒为1；审稿给出净量等于 |Nz|/g 的精确解释。仍需真实周期输入特有的内容或舍入收益，不能把近似精度提升称为猜想证明。
