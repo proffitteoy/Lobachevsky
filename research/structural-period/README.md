@@ -297,3 +297,10 @@ The specified enlarged family proves an every-n, every-finite-point rank-four po
 [Boundary-kernel identities and cancellation test](RODRIGUES_BOUNDARY_KERNEL_AND_CANCELLATION_ZH.md) are accepted only together with the [independent boundary audit](BOUNDARY_CANCELLATION_IDENTITY_AUDIT_ZH.md). Its Section 4 repairs the initial j=0 logarithmic estimate by retaining the factor 1+|log t|; these bounds prove exact integration-by-parts identities for each n, not uniform exponential decay. Frozen draft/source status and [hash provenance](BOUNDARY_KERNEL_PROVENANCE.json) are retained.
 
 The original single relation removes the specified target residue and creates a high-order zero in the transformed kernel. Exact nonzero monodromy remains at active endpoints, excluding only global removal of every endpoint jump. This does not bound the signed remainder at the target from below. The single-F norm threshold is explicit, but no sufficient decay rate or original conjecture proof has been obtained.
+
+
+### Exact n-transfer and the unresolved recessive connection
+
+[Affine n-transfer](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md), with [independent review](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_INDEPENDENT_REVIEW_ZH.md), proves that the same completed Pade family has an affine backward transfer, one rank-D nilpotent chain, and a degree-D forward transfer. The original F remainder obeys this exact finite-dimensional system; coefficients can be computed from rational moments without the unknown target period.
+
+Deleting the first algebraic fundamental-coordinate under the assumed relation does not identify the actual recessive subspace. The graph domain, its connection functional, absolute exponential rate and positive norm budget remain unknown. Frozen [source hashes](affine-transfer/PROVENANCE.json) retain their pre-review status; the independent review records acceptance only of the stated exact identities and conditional criterion.

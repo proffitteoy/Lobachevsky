@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-01",
+  "status": "new mathematical derivation; independent review pending",
+  "scope": "same fixed Rodrigues family and same F remainder; local writes only; no remote writes",
+  "files": [
+    {
+      "path": "lobachevsky-boundary-remainder/RODRIGUES_BOUNDARY_KERNEL_AND_CANCELLATION_ZH.md",
+      "bytes": 18182,
+      "sha256": "c33e6e5bf38329484ce30e9cc8ba6bcec4ae9343002dacf5aea7452ded9f6c69"
+    },
+    {
+      "path": "lobachevsky-boundary-remainder/independent-review/BOUNDARY_CANCELLATION_IDENTITY_AUDIT_ZH.md",
+      "bytes": 15679,
+      "sha256": "3acaa1548b37ea3edaced559142332631e67b30ea9ce3685943c594fc7df387a"
+    },
+    {
+      "path": "lobachevsky-reconsideration/RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md",
+      "bytes": 15465,
+      "sha256": "bdf4100b004a43366d0a7c4c152e4b3c4f91b59fe5eb41fc451b20e67b45b332"
+    },
+    {
+      "path": "lobachevsky-reconsideration/independent-review/RODRIGUES_COMPLETION_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 16144,
+      "sha256": "946636c26a8c42cafdaee405a1ba8a6310a42a1d85ffc31423e2eb49b5fa2ba6"
+    },
+    {
+      "path": "lobachevsky-target-connection/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md",
+      "bytes": 16446,
+      "sha256": "54e852e0be72527bf142dd03df83f91b2116352f3f67772cefae374de500d149"
+    }
+  ],
+  "new_claims": [
+    "affine backward n transfer",
+    "regular nilpotent rank D factor",
+    "polynomial forward transfer degree exactly D",
+    "period-free finite rational coefficient formulas",
+    "exact fixed-target geometric solution and connection coordinates",
+    "recessive graph-space criterion with unknown graph",
+    "active endpoint monodromy adds a nonzero geometric solution"
+  ],
+  "not_claimed": [
+    "rational-in-n transfer entries",
+    "computed asymptotic connection matrix",
+    "recessiveness of actual F remainder",
+    "positive arithmetic budget",
+    "original conjecture"
+  ]
+}
