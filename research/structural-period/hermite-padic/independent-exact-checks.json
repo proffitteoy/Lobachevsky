@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "source_manifest_entries_matched": 10,
+  "original_QA_replay_equal": true,
+  "cyclotomic_primitive_direction_clearings": 460,
+  "odd_moment_checks": 138,
+  "mixed_conductor_support_ball_checks": 120,
+  "conductors": [
+    {
+      "M": 3,
+      "cyclotomic_degree": 2,
+      "primitive_upper_directions": 1,
+      "Htilde": 3
+    },
+    {
+      "M": 4,
+      "cyclotomic_degree": 2,
+      "primitive_upper_directions": 1,
+      "Htilde": 4
+    },
+    {
+      "M": 5,
+      "cyclotomic_degree": 4,
+      "primitive_upper_directions": 2,
+      "Htilde": 5
+    },
+    {
+      "M": 6,
+      "cyclotomic_degree": 2,
+      "primitive_upper_directions": 1,
+      "Htilde": 1
+    },
+    {
+      "M": 7,
+      "cyclotomic_degree": 6,
+      "primitive_upper_directions": 3,
+      "Htilde": 7
+    },
+    {
+      "M": 8,
+      "cyclotomic_degree": 4,
+      "primitive_upper_directions": 2,
+      "Htilde": 8
+    },
+    {
+      "M": 9,
+      "cyclotomic_degree": 6,
+      "primitive_upper_directions": 3,
+      "Htilde": 9
+    },
+    {
+      "M": 10,
+      "cyclotomic_degree": 4,
+      "primitive_upper_directions": 2,
+      "Htilde": 1
+    },
+    {
+      "M": 12,
+      "cyclotomic_degree": 4,
+      "primitive_upper_directions": 2,
+      "Htilde": 1
+    },
+    {
+      "M": 15,
+      "cyclotomic_degree": 8,
+      "primitive_upper_directions": 4,
+      "Htilde": 1
+    },
+    {
+      "M": 16,
+      "cyclotomic_degree": 8,
+      "primitive_upper_directions": 4,
+      "Htilde": 16
+    },
+    {
+      "M": 18,
+      "cyclotomic_degree": 6,
+      "primitive_upper_directions": 3,
+      "Htilde": 1
+    },
+    {
+      "M": 20,
+      "cyclotomic_degree": 8,
+      "primitive_upper_directions": 4,
+      "Htilde": 1
+    },
+    {
+      "M": 24,
+      "cyclotomic_degree": 8,
+      "primitive_upper_directions": 4,
+      "Htilde": 1
+    },
+    {
+      "M": 25,
+      "cyclotomic_degree": 20,
+      "primitive_upper_directions": 10,
+      "Htilde": 25
+    }
+  ],
+  "scope": "Finite supplementary QA; universal conclusions follow from the independent review proofs.",
+  "not_claimed": [
+    "rational-family positive content",
+    "optimal denominators",
+    "identification of a p-adic period with formal X",
+    "net budget"
+  ]
+}

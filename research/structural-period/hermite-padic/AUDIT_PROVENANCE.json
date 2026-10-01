@@ -1,0 +1,118 @@
+{
+  "date": "2026-10-01",
+  "status": "Passed within explicit scope; no required manuscript corrections",
+  "scope": "Independent local mathematical audit and original standard-library QA; no changes to reviewed sources, no remote writes, no third-party code execution",
+  "files": [
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-weighted-poles/PROVENANCE.json",
+      "bytes": 4103,
+      "sha256": "8637b00cf7c8dbf497f352582e128a350be264315388d8c750f877dbebb0ee10"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-weighted-poles/check_hermite_weighted_poles_exact.py",
+      "bytes": 8139,
+      "sha256": "6c0c947fb67bb25b2497c965ea1655dac1776e60920f9bef45bcc6859aeb8ca7"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-weighted-poles/exact-checks.json",
+      "bytes": 1823,
+      "sha256": "cdd58ef392547658ccb516a951cf916cf339b3479b7aa759a6307f24b73354c9"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "Lobachevsky/research/structural-period/BISECTOR_POLYNOMIAL_PART_CONDUCTOR_CONTOUR_ZH.md",
+      "bytes": 7035,
+      "sha256": "9f5ce6b9b7febddb26d36b74492758390a3e71646559e920ac7a366cf8fc8fa5"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-padic/HERMITE_FUNCTIONAL_AND_SQRT_LOCALIZATION_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 9170,
+      "sha256": "38e132c9ea36ae0275733d4e40c6a4809090af5939fedcfd7f1ad40ed75139a3"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-padic/independent-author-qa.json",
+      "bytes": 1823,
+      "sha256": "cdd58ef392547658ccb516a951cf916cf339b3479b7aa759a6307f24b73354c9"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-padic/check_hermite_padic_exact.py",
+      "bytes": 8259,
+      "sha256": "22c6bbc95fc2e50be4e14fac068f574f9bc5eb780cb5125dc73e410b42a8b697"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-padic/padic-exact-checks.json",
+      "bytes": 4785,
+      "sha256": "def3d3ea6854999a333962a62375f68a18c5945a6e6c9c00389b7225a4a3ff28"
+    },
+    {
+      "kind": "reviewed_source",
+      "path": "lobachevsky-hermite-padic/PROVENANCE.json",
+      "bytes": 4086,
+      "sha256": "8ae1af49f1bb655bc1d4d3823c3651b93f1d19e049b1484aa03edea17c991f24"
+    },
+    {
+      "kind": "audit_output",
+      "path": "lobachevsky-hermite-padic-audit/INDEPENDENT_FINITE_PRIME_REVIEW_ZH.md",
+      "bytes": 11841,
+      "sha256": "0176fbb9b597f035315cce468bb0bc659600ccadb9223cf7dbee0bcde463d9bc"
+    },
+    {
+      "kind": "audit_output",
+      "path": "lobachevsky-hermite-padic-audit/check_independent_cyclotomic_clearings.py",
+      "bytes": 6106,
+      "sha256": "698eff7e511e73fba10d9ca6509924507839a8ac2bff764f455b8f820e02531d"
+    },
+    {
+      "kind": "audit_output",
+      "path": "lobachevsky-hermite-padic-audit/independent-exact-checks.json",
+      "bytes": 2239,
+      "sha256": "f45e61b435c350c5ad14ebfb0bfab54b59e437809197652b7a20933795090c8c"
+    }
+  ],
+  "original_manifest_entries_matched": 10,
+  "original_QA_replay_equal": true,
+  "supplementary_checks": {
+    "cyclotomic_clearings": 460,
+    "odd_moments": 138,
+    "mixed_conductor_support_balls": 120
+  },
+  "additional_scope_note": "Local pole removal can also occur for mixed conductors, for example M=6,p=3; this does not establish the formal pole assignment or positive rational-family content.",
+  "not_certified": [
+    "positive content for the actual rational determinant",
+    "net arithmetic budget",
+    "optimal denominator factors",
+    "identification of real and p-adic zero relations",
+    "Lobachevsky conjecture"
+  ],
+  "revisions": [
+    {
+      "date": "2026-10-01",
+      "kind": "scope_qualification_only",
+      "source_original_sha256": "ddd935b1a104ae24d83e7a5bab51afbafb7c91fa65c5a9410ec4868a2ee4ddcc",
+      "source_final_sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e",
+      "description": "Gauss coefficient-wise conditions are sufficient-certificate requirements only; direct F(0) estimates remain allowed, and a unit leading coefficient does not exclude constant-term content.",
+      "theorems_and_estimates_unchanged": true,
+      "source_and_review_bindings_updated": true,
+      "original_and_supplementary_QA_replayed": true
+    }
+  ]
+}

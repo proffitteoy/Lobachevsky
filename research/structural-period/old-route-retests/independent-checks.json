@@ -1,0 +1,501 @@
+{
+  "warning": "Finite exact QA only. No unknown period relation, asymptotic claim, or infinite subsequence is inferred.",
+  "extended_prime_cases": [
+    {
+      "M": 4,
+      "q": [
+        1
+      ],
+      "p": 3,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 4,
+      "q": [
+        1
+      ],
+      "p": 5,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 4,
+      "q": [
+        1
+      ],
+      "p": 3,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 4,
+      "q": [
+        1
+      ],
+      "p": 5,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 6,
+      "q": [
+        1
+      ],
+      "p": 5,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 6,
+      "q": [
+        1
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 6,
+      "q": [
+        1
+      ],
+      "p": 5,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 6,
+      "q": [
+        1
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        0
+      ],
+      "p": 5,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        0
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 8,
+      "q": [
+        0,
+        1
+      ],
+      "p": 5,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 8,
+      "q": [
+        0,
+        1
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 5,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        0
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        0
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 10,
+      "q": [
+        0,
+        1
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 10,
+      "q": [
+        0,
+        1
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 12,
+      "q": [
+        0,
+        1
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 12,
+      "q": [
+        0,
+        1
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 7,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 14,
+      "q": [
+        1,
+        0,
+        0
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 14,
+      "q": [
+        1,
+        0,
+        0
+      ],
+      "p": 13,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 14,
+      "q": [
+        0,
+        1,
+        0
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 14,
+      "q": [
+        0,
+        1,
+        0
+      ],
+      "p": 13,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 14,
+      "q": [
+        0,
+        0,
+        1
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 14,
+      "q": [
+        0,
+        0,
+        1
+      ],
+      "p": 13,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 14,
+      "q": [
+        1,
+        -2,
+        3
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 14,
+      "q": [
+        1,
+        -2,
+        3
+      ],
+      "p": 13,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 18,
+      "q": [
+        1,
+        0,
+        0
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 18,
+      "q": [
+        1,
+        0,
+        0
+      ],
+      "p": 13,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 18,
+      "q": [
+        0,
+        1,
+        0
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 18,
+      "q": [
+        0,
+        1,
+        0
+      ],
+      "p": 13,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 18,
+      "q": [
+        0,
+        0,
+        1
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 18,
+      "q": [
+        0,
+        0,
+        1
+      ],
+      "p": 13,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 18,
+      "q": [
+        1,
+        -2,
+        3
+      ],
+      "p": 11,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    },
+    {
+      "M": 18,
+      "q": [
+        1,
+        -2,
+        3
+      ],
+      "p": 13,
+      "full_trace_congruence": true,
+      "algebraic_vector_congruence": true,
+      "integer_trace_lcm": true
+    }
+  ],
+  "M12_independent_matrix_trace": {
+    "Tr_aS": "0",
+    "T1": "-150084/49"
+  },
+  "two_cut_conformal_identity": [
+    {
+      "w": "-4/5",
+      "identity": true
+    },
+    {
+      "w": "-1/2",
+      "identity": true
+    },
+    {
+      "w": "0",
+      "identity": true
+    },
+    {
+      "w": "1/3",
+      "identity": true
+    },
+    {
+      "w": "3/4",
+      "identity": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2026-10-01",
+  "status": {
+    "hermite_source_review": "passed for the source hash bound in independent review",
+    "padic_moment_report": "new original derivation; independent review pending"
+  },
+  "scope": "local mathematics and original standard-library exact checks; no remote writes or third-party code execution",
+  "files": [
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-weighted-poles/PROVENANCE.json",
+      "bytes": 4103,
+      "sha256": "8637b00cf7c8dbf497f352582e128a350be264315388d8c750f877dbebb0ee10"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-weighted-poles/check_hermite_weighted_poles_exact.py",
+      "bytes": 8139,
+      "sha256": "6c0c947fb67bb25b2497c965ea1655dac1776e60920f9bef45bcc6859aeb8ca7"
+    },
+    {
+      "kind": "input",
+      "path": "lobachevsky-hermite-weighted-poles/exact-checks.json",
+      "bytes": 1823,
+      "sha256": "cdd58ef392547658ccb516a951cf916cf339b3479b7aa759a6307f24b73354c9"
+    },
+    {
+      "kind": "input",
+      "path": "Lobachevsky/research/structural-period/BISECTOR_POLYNOMIAL_PART_CONDUCTOR_CONTOUR_ZH.md",
+      "bytes": 7035,
+      "sha256": "9f5ce6b9b7febddb26d36b74492758390a3e71646559e920ac7a366cf8fc8fa5"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-hermite-padic/HERMITE_FUNCTIONAL_AND_SQRT_LOCALIZATION_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 9170,
+      "sha256": "38e132c9ea36ae0275733d4e40c6a4809090af5939fedcfd7f1ad40ed75139a3"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-hermite-padic/independent-author-qa.json",
+      "bytes": 1823,
+      "sha256": "cdd58ef392547658ccb516a951cf916cf339b3479b7aa759a6307f24b73354c9"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-hermite-padic/check_hermite_padic_exact.py",
+      "bytes": 8259,
+      "sha256": "22c6bbc95fc2e50be4e14fac068f574f9bc5eb780cb5125dc73e410b42a8b697"
+    },
+    {
+      "kind": "output",
+      "path": "lobachevsky-hermite-padic/padic-exact-checks.json",
+      "bytes": 4785,
+      "sha256": "def3d3ea6854999a333962a62375f68a18c5945a6e6c9c00389b7225a4a3ff28"
+    }
+  ],
+  "new_padic_claims": [
+    "compatible finite distributions with correct positive polylog moments and zeroth-moment correction",
+    "local paired-measure integrality including mixed conductor primes",
+    "one-derivative Hermite functional and sharp odd-good-prime integer-valued loss",
+    "Volkenborn representation and degree-independent global Hermite-moment clearing",
+    "polynomial Hankel and square-node numerator content only",
+    "legitimate improved conservative clearing for actual rational family",
+    "exact M-scaling determinant factor"
+  ],
+  "not_claimed": [
+    "a bounded measure for the new Hermite functional in general",
+    "direct measure integration of rational poles",
+    "positive content for the actual rational determinant",
+    "identification of real and p-adic period zero relations",
+    "positive net arithmetic budget",
+    "conjecture proof"
+  ],
+  "revisions": [
+    {
+      "date": "2026-10-01",
+      "kind": "scope_qualification_only",
+      "file": "PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "previous_sha256": "ddd935b1a104ae24d83e7a5bab51afbafb7c91fa65c5a9410ec4868a2ee4ddcc",
+      "new_sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e",
+      "description": "明确全系数 Gauss 界仅是所讨论充分证书的要求；允许直接研究 F(0)/specialized A；单位最高系数反例不否定常数内容。",
+      "theorems_and_estimates_unchanged": true
+    }
+  ]
+}

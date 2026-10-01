@@ -1,0 +1,142 @@
+{
+  "audit_date_utc": "2026-10-01",
+  "status": "passed_with_bounded_claims_after_three_repairs",
+  "scope": "Original fixed-rational-direction Lobachevsky relation; pure Legendre endpoint, separated variable trace, prime-order Frobenius trace cancellation, and specified quadratic common-cut LCM certificate. General conjecture remains unproved.",
+  "input_history": {
+    "initial_manuscript_sha256": "c2886cc8650c6eb59eb4a972c3a7c38e10fdae4314df51b41251f2695e7863bb",
+    "stdlib_editorial_version_sha256": "acf8849b1c1ba205ef318b62405c76e2bcfa9ffe33a5bb62384f12e78e0f24c8",
+    "final_manuscript_sha256": "0555be564ccee9a6e6b80273e2e5ada8a1d9006b511a69c6f0b8786d3cc5eb9f"
+  },
+  "inputs": [
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests/OLD_ROUTE_RETESTS_MINIMAL_RELATION_ZH.md",
+      "bytes": 19512,
+      "sha256": "0555be564ccee9a6e6b80273e2e5ada8a1d9006b511a69c6f0b8786d3cc5eb9f"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests/QUADRATIC_SEPARATED_TRACE_CUT_TEMPLATE_TEST_ZH.md",
+      "bytes": 5058,
+      "sha256": "2a1c6ae3ce62d22dbc1e377e394f076598b60df4d78130f0f1b2a3416af4a604"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests/check_old_route_retests.py",
+      "bytes": 8381,
+      "sha256": "39144a568b2095b2f03878fd9f89fd551bbafc133c2d448d1d2b6ef90f25f301"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests/exact-checks.json",
+      "bytes": 18919,
+      "sha256": "a301a306fce013f6163d3aea49ee391bfb1eb61d09b878885a66256befca5b5b"
+    }
+  ],
+  "sources_read": [
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests/sources/GENERAL_N_LEGENDRE_REPORT_88538df_ZH.md",
+      "bytes": 29280,
+      "sha256": "1257048a989765cf5fe9f8e720370ac164c43b30b85e3d0f2027c165d9f213c7",
+      "git_blob": "91567c1449298e1865e3071aebb6458d4b3f8fe7",
+      "retrieval_note": "Author supplied read-only source bytes; reviewer independently read and hashed. GitHub web read attempted by reviewer returned cache miss."
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests/LEGACY_018_MAIN_READONLY.md",
+      "bytes": 25395,
+      "sha256": "f677b3b19767d80201546cd76fa5e391188c8527c34e1b2cdd26dfb69aa6e950",
+      "git_blob": "f0bb8c28071915c09bb1ae36dce93bf1c0b50b95",
+      "retrieval_note": "Author supplied read-only source bytes; reviewer independently read and hashed. GitHub web read attempted by reviewer returned cache miss."
+    },
+    {
+      "path": "/workspace/shared/Lobachevsky/proof/lemmas/01-rational-reduction.md",
+      "bytes": 1794,
+      "sha256": "1848d7a2f5dd24a8141f43aaf4b41571a4635a0991b406adba1d0511dd894b25"
+    },
+    {
+      "path": "/workspace/shared/Lobachevsky/proof/lemmas/02-algebraic-approximation.md",
+      "bytes": 2257,
+      "sha256": "4b2057c82f05ed29f963557e3550dd7e04f15d0c3f41ff376ea099492d0642c7"
+    },
+    {
+      "path": "/workspace/shared/Lobachevsky/proof/lemmas/03-rodrigues-family.md",
+      "bytes": 5787,
+      "sha256": "e30188c94594b5776b66d16b4df63c0f6356c22317756f77129d7ce099e8b90c"
+    },
+    {
+      "path": "/workspace/shared/Lobachevsky/research/structural-period/FOUNDATIONAL_ROUTE_AUDIT_ZH.md",
+      "bytes": 7417,
+      "sha256": "13519bc6b9d6aac35190527ff5f670934e86ba7f4a8d06e4489bd22a64db4246"
+    },
+    {
+      "path": "/workspace/shared/Lobachevsky/research/structural-period/BROWN_CYCLOTOMIC_BILINEAR_HILBERT_AUXILIARY_ZH.md",
+      "bytes": 6944,
+      "sha256": "2b6a9eed9f9c7b6d467a35a4a9535686248ad5ba996ae9afc0187f2c8aede084"
+    },
+    {
+      "path": "/workspace/shared/eisenstein-holonomy/cdt-main.txt",
+      "bytes": 848979,
+      "sha256": "19a1d69cd866816f90b0c38978b51cdb6c14b5a63766dbd0399f5b484a4fbdce"
+    },
+    {
+      "path": "/workspace/shared/eisenstein-holonomy/cdt-icm.txt",
+      "bytes": 119245,
+      "sha256": "44f96e89706f2e0a33045c4280d048904d795e654276e7fe1529f9fba017df3f"
+    }
+  ],
+  "repaired": [
+    "ell_N squared common-denominator index",
+    "Cauchy estimate on relative holomorphic error",
+    "positive-integer rescaling and unreduced-certificate boundary"
+  ],
+  "checks": {
+    "author_qa_command": "python -I qa-original/check_old_route_retests.py",
+    "author_qa_exit_code": 0,
+    "author_result_byte_identical": true,
+    "author_legendre_rows": 28,
+    "author_mellin_rows": 30,
+    "author_prime_trace_rows": 12,
+    "independent_qa_command": "python -I check_independent_review.py",
+    "independent_qa_exit_code": 0,
+    "independent_prime_cases": 42,
+    "independent_M_values": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      18
+    ],
+    "independent_trace_method": "diagonal trace of exact multiplication matrices; no import from author checker",
+    "M12_T1": "-150084/49",
+    "two_cut_exact_identity_rows": 5,
+    "finite_checks_are_not_general_proofs": true
+  },
+  "not_proved": [
+    "Milnor conjecture in general",
+    "actual full-sum denominator ideal savings",
+    "prime-subsequence nonvanishing and decay of the new full trace",
+    "optimal holonomy rank/denominator/analytic budget",
+    "universal obstruction to other traces, complex scalings, or analytic domains"
+  ],
+  "network_and_execution": "No upstream code execution, dependency installation, repository edit, remote publication, or browser mutation. Read-only web opens failed; all computations local.",
+  "deliverables": [
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests-review/INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 13231,
+      "sha256": "44db2343f27daffac4ad65fa0d0654af75054199041bb1e97bb4f7117c27a4f6"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests-review/check_independent_review.py",
+      "bytes": 4205,
+      "sha256": "6942d9f51e37de2892615155e3ef362a630b8fb1dafc3b0dccce0928b3e23596"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests-review/independent-checks.json",
+      "bytes": 8926,
+      "sha256": "bab6a92c7963eac57212c29c2ee52e9fc1232c731df67219c871eeab764aa230"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-old-route-retests-review/qa-original/exact-checks.json",
+      "bytes": 18919,
+      "sha256": "a301a306fce013f6163d3aea49ee391bfb1eb61d09b878885a66256befca5b5b"
+    }
+  ]
+}
