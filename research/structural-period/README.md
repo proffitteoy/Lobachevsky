@@ -377,3 +377,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### 全嵌入上率与 TV 证书的边界
 
 [实际行列式上率和 TV majorant 障碍](all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md)及[独立审稿](all-embedding-rate-bound/INDEPENDENT_ALL_EMBEDDING_RATE_AND_TV_REVIEW_ZH.md)完整保留负节点 correction、有限 h 与 d 成本，给出实际行列式的 h² 上率。同时证明 λ>1/2 下，完整 total-variation Heine majorant 配合当前算术证书仍有严格正预算，不能沿此取绝对值策略得到负预算。该障碍不是实际 signed determinant 的下界，也不否定原猜想或保留相消的路线；审稿附 signed det=0、TV det=1/6 的精确反例以明确逻辑边界。
+
+
+### 保留符号的实际 Loewner 结构
+
+[实际 rank-two displacement 与半秩相消](signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md)及[独立审稿](signed-loewner-structure/INDEPENDENT_SIGNED_LOEWNER_AND_CANCELLATION_REVIEW_ZH.md)给出实际常数矩阵的 Loewner congruence，明确支付 Vandermonde 换基费用，保留完整 signed mixed-node 展开。E≤TV≤3E 的已证矩阵序使 envelope 预算只差 O(h)；半秩相消乘积精确分离出当前证书需要的谱共振。该共振尚未证明发生，也没有负预算或原猜想证明；displacement rank≤2 不等于矩阵 rank≤2。

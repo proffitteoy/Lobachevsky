@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "counts": {
+    "actual_algebraic_loewner_congruences": 108,
+    "actual_determinant_vandermonde_costs": 108,
+    "actual_rank_two_displacement_identities": 108,
+    "actual_period_diagonalization": 108,
+    "actual_normalized_loewner_scales": 108,
+    "alternating_node_inertia_signs": 180,
+    "positive_christoffel_subset_minors": 540,
+    "complete_signed_mixed_node_polynomials": 72,
+    "exact_half_rank_cancellation_factorizations": 144
+  },
+  "methods": [
+    "Fraction arithmetic; original M=3,4,6 Bernoulli moments and finite harmonic constants for the actual Loewner identities",
+    "Complete formal determinant polynomials for signed mixed-node expansions on finite positive measures",
+    "Exact reduced matrix determinants for cancellation ratios, without approximate eigenvalues"
+  ],
+  "limits": [
+    "Finite QA does not replace all-parameter proofs",
+    "Synthetic positive-measure tests validate algebraic identities, not claims about the original periods",
+    "No exponential spectral resonance is proved, and no negative global budget is established"
+  ]
+}

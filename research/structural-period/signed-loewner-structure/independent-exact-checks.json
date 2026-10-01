@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "actual_M": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    15,
+    16,
+    18,
+    20,
+    24,
+    30
+  ],
+  "actual_parameter_cases": 729,
+  "exact_counts": {
+    "actual_Vandermonde_cost": 729,
+    "actual_alternating_residue_sign": 1458,
+    "actual_cyclotomic_Loewner_congruence": 729,
+    "actual_displacement_identity": 729,
+    "actual_normalized_determinant_scale": 729,
+    "actual_period_diagonalization": 729,
+    "all_cyclotomic_automorphism_congruence": 4158,
+    "bivariate_positive_coefficient_support_and_values": 30,
+    "complete_signed_mixed_node_polynomial": 60,
+    "empty_bad_rank_no_cancellation": 12,
+    "envelope_TV_matrix_and_determinant_sandwich": 180,
+    "exact_Sturm_all_real_pencil_roots": 60,
+    "exact_reduced_half_rank_factorization": 108,
+    "factor_three_requires_paid_order_counterexample": 1,
+    "half_rank_averaging_constant_exact": 1300,
+    "integer_basis_evaluation_and_signed_determinant": 243,
+    "mixed_polynomial_shift_about_true_parameter": 180,
+    "paid_signed_continuous_order": 5,
+    "repeated_root_and_singular_branch": 28,
+    "signed_continuous_modified_minors_positive": 372,
+    "zero_parameter_no_cancellation": 60
+  },
+  "total_counted_checks": 11900,
+  "methods": [
+    "Original cyclotomic power-basis actual Bernoulli and harmonic constants, reciprocal-series quotient, signed determinant and all automorphisms",
+    "Exact signed continuous interval measure with trace-certified negative-part domination",
+    "Full determinant-polynomial coefficient comparison by Newton interpolation, exact Sturm real-root counts and reduced matrices"
+  ],
+  "limits": [
+    "No author code imported; no real or p-adic periods evaluated.",
+    "Synthetic signed continuous tests validate algebraic identities and matrix-order implications, not spectral resonance for the actual family.",
+    "Universal proofs and asymptotic necessity are established in the accompanying audit, not inferred from finite QA."
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "status": "passed",
+  "manifest_count": 3,
+  "verified_manifest_entries": 61,
+  "unique_bound_files": 50,
+  "author_QA_byte_identical": true,
+  "entries": [
+    {
+      "manifest": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content-audit/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md",
+      "bytes": 14318,
+      "sha256": "7cd922105755fb37152cf8066fe486aca75722c434cf2e5d47d62f90d1eab679",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md",
+      "bytes": 16864,
+      "sha256": "f02fd55a0f4120c1cbf48d95b03930b23b647a630df602fc8b8174ab3b359701",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "path": "lobachevsky-vector-determinant-audit/INDEPENDENT_AUDIT_AND_ENDPOINT_ATOM_OBSTRUCTION_ZH.md",
+      "bytes": 15836,
+      "sha256": "00cda9fc51691411a06c7ad1758e09b13aa30a032aaf7ba623181146f124ff22",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "path": "lobachevsky-signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md",
+      "bytes": 16783,
+      "sha256": "0c6ee0b97c139c72aede2f8a58fa32c08a3d9c3f6b196b13c31f2ce91c3a20eb",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "path": "lobachevsky-signed-loewner-structure/check_signed_loewner_exact.py",
+      "bytes": 8163,
+      "sha256": "2fb13e7b74832c4ba6614249245fa5c24b7fd0876d44b2371ee08df2fda28934",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-signed-loewner-structure/PROVENANCE.json",
+      "path": "lobachevsky-signed-loewner-structure/exact-checks.json",
+      "bytes": 1107,
+      "sha256": "ec27aac2be5ca7d326ab442d2eae80372dfa85bd3c22eca41f9688e102298bda",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content-audit/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md",
+      "bytes": 14318,
+      "sha256": "7cd922105755fb37152cf8066fe486aca75722c434cf2e5d47d62f90d1eab679",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content-audit/AUDIT_PROVENANCE.json",
+      "bytes": 6037,
+      "sha256": "edd80cb410acb3f4cfaf55525ea6be07d5f1d63a8af484826547975d32e588e8",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md",
+      "bytes": 16864,
+      "sha256": "f02fd55a0f4120c1cbf48d95b03930b23b647a630df602fc8b8174ab3b359701",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound/check_mixed_node_rate_bound.py",
+      "bytes": 4524,
+      "sha256": "140aecb8d9fa6d11324ebedeed00386062a1f85fc74633253021e240a205689a",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound/exact-checks.json",
+      "bytes": 1649,
+      "sha256": "bff948a76337664823fbd1c064b8af9b5b08af0be5f8049771cc9f82db748bc1",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md",
+      "bytes": 16864,
+      "sha256": "f02fd55a0f4120c1cbf48d95b03930b23b647a630df602fc8b8174ab3b359701",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound/PROVENANCE.json",
+      "bytes": 3407,
+      "sha256": "142d2a9a67e04a102dc868d2f7aea4e9fe6712b1c387d6af1e64437993fbd4ec",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound/check_mixed_node_rate_bound.py",
+      "bytes": 4524,
+      "sha256": "140aecb8d9fa6d11324ebedeed00386062a1f85fc74633253021e240a205689a",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound/exact-checks.json",
+      "bytes": 1649,
+      "sha256": "bff948a76337664823fbd1c064b8af9b5b08af0be5f8049771cc9f82db748bc1",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content-audit/AUDIT_PROVENANCE.json",
+      "bytes": 6037,
+      "sha256": "edd80cb410acb3f4cfaf55525ea6be07d5f1d63a8af484826547975d32e588e8",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content-audit/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md",
+      "bytes": 14318,
+      "sha256": "7cd922105755fb37152cf8066fe486aca75722c434cf2e5d47d62f90d1eab679",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content-audit/author-qa-rerun.json",
+      "bytes": 1754,
+      "sha256": "b1d4fff855173f5608f34954cc9cb01e2a2edf1e2c403b0adf511b62432dd7cd",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content-audit/check_good_content_independent.py",
+      "bytes": 13616,
+      "sha256": "c9c0a2a94fb4f8bb010caa03fb7ed7b8b9bafb9088f0b7abee997b7a7e508697",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content-audit/independent-exact-checks.json",
+      "bytes": 4931,
+      "sha256": "91827dcb43f4ba3988af3db3b2b57a13e53a6692c49c8fce30f7a6d9f162a5c8",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content/PROVENANCE.json",
+      "bytes": 3529,
+      "sha256": "52dc74ac8eefe504676f4e2315fe833da539a6513714b03973404778384588cd",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content/check_actual_square_basis_content.py",
+      "bytes": 11184,
+      "sha256": "2fd957524804ae8a91f2e536a16ab5829d3dff88e9889e4462266982c7f155c2",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-good-prime-actual-content/exact-checks.json",
+      "bytes": 1754,
+      "sha256": "b1d4fff855173f5608f34954cc9cb01e2a2edf1e2c403b0adf511b62432dd7cd",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-hermite-padic-audit/AUDIT_PROVENANCE.json",
+      "bytes": 4860,
+      "sha256": "8a768d9caa44f9f0f494230b4eb06d3332f3aeed5f6f9c35617e26f59bf1adcc",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-hermite-padic-audit/INDEPENDENT_FINITE_PRIME_REVIEW_ZH.md",
+      "bytes": 11841,
+      "sha256": "0176fbb9b597f035315cce468bb0bc659600ccadb9223cf7dbee0bcde463d9bc",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-hermite-padic/HERMITE_FUNCTIONAL_AND_SQRT_LOCALIZATION_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 9170,
+      "sha256": "38e132c9ea36ae0275733d4e40c6a4809090af5939fedcfd7f1ad40ed75139a3",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-hermite-padic/PROVENANCE.json",
+      "bytes": 4086,
+      "sha256": "8ae1af49f1bb655bc1d4d3823c3651b93f1d19e049b1484aa03edea17c991f24",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/AUDIT_PROVENANCE.json",
+      "bytes": 3422,
+      "sha256": "b7c26979592c6af631c54203f832e7f4fdb4da68f4eb0201a96725d27e096289",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/INDEPENDENT_MIXED_CONDUCTOR_CORE_REVIEW_ZH.md",
+      "bytes": 15047,
+      "sha256": "cf84c5448b2314981319131ec3f6c97dde4249b6b8a4b50c18047889818746b1",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/author-qa-rerun.json",
+      "bytes": 4970,
+      "sha256": "3f60f0cf12cb19ed4e4051d5ad50a35ad4995b56a5a5f1fd5241793a85662b8c",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/check_mixed_core_independent.py",
+      "bytes": 11618,
+      "sha256": "ccaa8ef80029acf482086982dcb14e8a6cdb35fd55981e55b6ba17d3748408ff",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/independent-exact-checks.json",
+      "bytes": 2644,
+      "sha256": "6a96d9e320e6ea5abf16cba6647c3ebdf3f18065b7408dacc701a20e971a17e5",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core-audit/input-integrity-checks.json",
+      "bytes": 2280,
+      "sha256": "679857db59ce4088b23ee61c82d997deda848ad40d9239db8342df50db454ce3",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md",
+      "bytes": 15280,
+      "sha256": "f3cc4b17cdec3ed7ffaf2ed8f315656787a4d3ff853f5bd19f538eb072f233bb",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core/PROVENANCE.json",
+      "bytes": 3577,
+      "sha256": "9c02c202129d8f25f10f3e19d31b480f68d83a95c97565d30249c369fa2e79fd",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core/check_mixed_support_and_core_exact.py",
+      "bytes": 13861,
+      "sha256": "bd8d4395c6c8ffac911f36ca336b236fede569e6d56d8006a841a4b75a79ee36",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-mixed-conductor-pole-core/exact-checks.json",
+      "bytes": 4970,
+      "sha256": "3f60f0cf12cb19ed4e4051d5ad50a35ad4995b56a5a5f1fd5241793a85662b8c",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/AUDIT_PROVENANCE.json",
+      "bytes": 3348,
+      "sha256": "ba8fecf2aa4d18f092c3961cfbbb44c9d2877da0af4faa96bdb6900fdcd46684",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/INDEPENDENT_PURE_CONDUCTOR_POLE_BRIDGE_REVIEW_ZH.md",
+      "bytes": 11905,
+      "sha256": "e96adb4fb7270a08205efe67a27a2ca44c2f614cce64ae582e8cc51665827c98",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/author-qa-rerun.json",
+      "bytes": 1080,
+      "sha256": "e6afad43462ad774c847a7ea99e80d1f7484c577337040d64639c987cc3c6feb",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/check_pure_conductor_bridge_independent.py",
+      "bytes": 10134,
+      "sha256": "9d6fd5e2fdd74700fb8387d94122ae324b27865306a339859775d6a80c3f2e4d",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/independent-exact-checks.json",
+      "bytes": 2609,
+      "sha256": "c0b4f7cee48bea1ff5d2a0f12ebd8021932da8137efaad0f93c3c601206ae665",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge-audit/input-integrity-checks.json",
+      "bytes": 1901,
+      "sha256": "caaf3b8a2c1c4d282edabbee1ff2cc213da55b7bf3567d46fece315ade911287",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge/PROVENANCE.json",
+      "bytes": 2909,
+      "sha256": "b6de882e4a4abc0eef3917219db0072dc32122a3036e1c04df6b35c8fbf7f895",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md",
+      "bytes": 7777,
+      "sha256": "aaa29b5789b4fe967af8305772dfe51710687fd7d6562f03f784bca23915a75e",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge/check_pure_conductor_bridge_exact.py",
+      "bytes": 5014,
+      "sha256": "9e323454b667f9b6369862d4acefba21988e4c1bd87bd6ed1cd8adad430a6342",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-pure-conductor-pole-bridge/exact-checks.json",
+      "bytes": 1080,
+      "sha256": "e6afad43462ad774c847a7ea99e80d1f7484c577337040d64639c987cc3c6feb",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound-audit/INDEPENDENT_ALL_EMBEDDING_RATE_AND_TV_REVIEW_ZH.md",
+      "bytes": 20595,
+      "sha256": "653eadba3e52ad6ec306e6f6031d48f48ad9178c371cb37f97952461770a6519",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound-audit/check_all_embedding_independent.py",
+      "bytes": 11575,
+      "sha256": "377cec6f650c148f6cff133fb889aeda70da330a691fe95383cf2740e319acbb",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound-audit/verify_input_integrity.py",
+      "bytes": 1595,
+      "sha256": "aa3d0bf9aad0725cf383f81ad11099b6d44e5d98c2c0d86dffcbdeeee605704b",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound-audit/build_audit_receipt.py",
+      "bytes": 3834,
+      "sha256": "df31349eb24f9e2f727dcf7116f88d5b35b5729093f2820a2335c06100875f58",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound-audit/independent-exact-checks.json",
+      "bytes": 1387,
+      "sha256": "92d30bf2678e1087d8aacc291a32fa73fc0806d3978fe78eb192978c619ecf11",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound-audit/input-integrity-checks.json",
+      "bytes": 19708,
+      "sha256": "7de90ec132303cf270e01735ad9492f805d3d9e38e02a2d96022d934af1a307f",
+      "match": true
+    },
+    {
+      "manifest": "lobachevsky-all-embedding-rate-bound-audit/AUDIT_PROVENANCE.json",
+      "path": "lobachevsky-all-embedding-rate-bound-audit/author-qa-rerun.json",
+      "bytes": 1649,
+      "sha256": "bff948a76337664823fbd1c064b8af9b5b08af0be5f8049771cc9f82db748bc1",
+      "match": true
+    }
+  ]
+}
