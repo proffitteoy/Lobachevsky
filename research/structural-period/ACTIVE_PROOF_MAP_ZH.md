@@ -79,3 +79,37 @@
 [实际余秩诊断](BROWN_ACTUAL_A1_CORANK_INDEPENDENT_REVIEW_ZH.md)用 M=8、D=3、J=6、p=41、q=(1,1) 严格给 rank B=2、rank A₁=13/14；附[完整矩阵证书](BROWN_ACTUAL_A1_CORANK_CERTIFICATE.json)及[独立原弦复算](BROWN_INDEPENDENT_M8_P41_A1_CERTIFICATE.py)。它只反驳无额外条件的“所有原方向、所有窗口 A₁ 均为单位”命题。q=(1,1) 的实际 period 为正，故不能据此反驳以未知关系 Ξ_q=0 为前提的命题；下一 Schur、增长 D 秩与 whole-stack 正内容仍开放。
 
 [本轮来源与阅读版指纹](R28_SOURCE_PROVENANCE.json)保留审定源和编辑范围；MAIN/BLOCKER不变。
+
+## 8. R29：整滤波、有限行与新辅助族
+
+一般主猜想仍未证明。Bisector 已在同一原对象上兼得 quadratic-tail 移动素数单层节约、真实非零小量及有界共轭，并以实际 pivots/CRT 再清一层，但其系数高度及全嵌入费用仍未胜出。Euler 已给完整有限可填准则与忠实 forcing 基、排除有理奇 canonical 的 BABAB，并在同一η关系下构造真实 infinity 固定环；严格增容仍受原root省点预算限制。Brown 新 balanced-pole family 已可在 K₀=0 严格分离原角并控制所有嵌入；实际算术上界与负净量仍缺，不能宣布整个family失败。
+
+### Bisector：算术节约与实际小量须在同一对象合账
+
+[正 binomial tails](BISECTOR_BINOMIAL_TAIL_CANCELLATION_ZH.md)与[交错版本](BISECTOR_ALTERNATING_BINOMIAL_TAIL_ZH.md)确消去移动窗口内原 A 的一层分母，但两者实际误差均指数增长；这里只排除这两个具体 family，不能排除一般 signed 滤波。
+
+[Quadratic tails](BISECTOR_QUADRATIC_TAIL_FILTER_ZH.md)保持 period 系数1，整数系数仅 polynomial 高度；实际误差 F_n∼−9n²J_n 最终非零且趋零，所有其它共轭有界，显示分母 norm 指数从9hr降到8hr。其完整显示预算仍为正，不是实际最小分母下界。
+
+[实际增量可观测性](BISECTOR_ACTUAL_INCREMENT_OBSERVABILITY_ZH.md)对固定非零方向、充分大 good primes 的全部上方素理想给有界长度块内 single-p pivot。[Progression CRT](BISECTOR_PROGRESSION_CRT_SINGLE_LAYER_ZH.md)利用这些实际 pivots 将同一窗口两层都清掉，显示格为 D_r/P_r²，代数非零可精确选择；代价是 O_K 系数 exp(r+o(r)) 高度。指定原关系下只在 λ_id<e⁻¹ 时此估计保证小量，其它嵌入也必须付 max(0,1+logλ_σ)，现有完整证书仍为正。
+
+[独立径向 Beta 族](BISECTOR_INDEPENDENT_RADIAL_BETA_ZH.md)保留原 angular state 与 period，另变径向幂；完整原域余项、全 prime 格、联合 saddle 已定。单角渐近保持正首项；任意固定非零方向的唯一主导率和最终非零目前保证在固定有理 0≤κ<ε_M。径向单项式的显示格预算仍不足；旧 coupled-index 的窗口与 CRT 不自动移植。
+
+### Euler：完整准则与更长单一词形排除
+
+[OC1–OC4 完整可填准则](EULER_ODD_LEVEL_COMPLETE_ORIGIN_ROW_CRITERION_ZH.md)在奇 canonical level 上适用于任意 word 的同一实际返回，把未知 Euler finite parts 压成有限 forcing／原 period 行；它没有求出全部 word 解，原 η-cocycle 仍保留。
+
+[Primitive torsion 忠实基](EULER_PRIMITIVE_TORSION_FAITHFUL_FORCING_BASIS_ZH.md)证明实际 forcing 的关系完备性和 canonical 奇方向的非零 sector 投影，未将原完整行或双 Euler 行变成自由基。[BABAB 全参数排除](EULER_SHORTEST_TWO_ORIGIN_ALL_PARAMETER_EXCLUSION_ZH.md)据此覆盖奇 M≥3、非零有理奇 canonical c、任意实0<β<1；该单一词形无需额外使用 η_c=0 即不能给可填返回。不能扩大到任意复 c、一般两 origin 幂词或完整稳定子分类。
+
+[非共振 infinity 固定环](EULER_NONRESONANT_INFINITY_FIXED_LOOP_ZH.md)是本轮新增的真实正结果：奇 M、原 canonical 方向、仅原η_c=0、 rational β 且 z^M≠−1，取 N=lcm(2M,ord z)，同一实际 Y 满足(BA)^N Y=Y。β=1/3对所有奇 M可用且不改原Taylor域；新loop严格超出旧子群并严格增容。但新子群全部有限宽origin cusp仍只有root相位1；不填∞时奇M≥5仍有25π/32<e的原省点上界，M=3须另用其原估计。核scale27及good-prime成本保持完整账本，没有得到CDT正净量。
+
+### Brown：区分原 full-grid 与新 balanced-pole family
+
+原 full-grid 的[两个 bulk Pearson 算子](BROWN_TWO_BULK_PEARSON_OPERATORS_ZH.md)保留修正后的(1−R)边界因子，给实际 A、B 恒等式和安全截边下 O_M(D) 边界约束缺损；不推出有限域 rank 或正 Smith 内容。
+
+[Balanced-pole 新辅助族](BROWN_BALANCED_POLE_AUXILIARY_FAMILY_ZH.md)是不同的整数多项式空间，但保留同一原 period。其 period determinant 为显式 shifted central-binomial Hankel 乘积，提供全部可能正内容的上界和 signed 非退化入口。[实际算术窗口](BROWN_BALANCED_POLE_ACTUAL_ARITHMETIC_ZH.md)在 stated 条件下给全负−2层及真实 covolume 下界，说明增强 localization 有线性 K₀ 成本。[整数 Toeplitz 分解与全嵌入 norm 估计](BROWN_BALANCED_POLE_INTEGRAL_FACTOR_AND_NORM_ZH.md)给完整整数等价、所有嵌入的 mixed determinant 上界；参数先固定再令 D 增长。
+
+当前更强的[原角精确最大值](BROWN_BALANCED_POLE_ZERO_RADIAL_LOCALIZATION_ZH.md)已证明 K₀=0 就有严格角排序和signed localization，不需要先加径向shift。[独立K₀=0全嵌入估计](BROWN_BALANCED_POLE_K0_ZERO_NORM_ZH.md)给显式η₀(κ)，足够大但固定有限κ可使其小于1，保留Toeplitz变基及period determinant的全部成本。尚未认证任何合法有限κ的总算术净量为负。
+
+这些算术下界与解析上界不能相加后宣称整个新 family 失败。要形成反证仍须同一新 Γ 的足够好 covolume／分母上界与真实非零估计合账；原 full-grid 的增长维 whole-stack 内容也未因此解决。
+
+[本轮源及阅读版指纹](R29_SOURCE_PROVENANCE.json)保留审定版本和编辑范围；MAIN/BLOCKER不变。未审后续不作为本轮结论。

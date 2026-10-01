@@ -173,3 +173,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 一般主猜想仍未证明。当前新结论是同一 bisector 的固定素数公共 content、整滤波接口及新素理想横截判据，奇 level 全互补参数的三段词完整分类，以及 Brown 实际 A₁ 的异常 Pearson–Cauchy 公式和一个严格余秩反例。精确约分后的 cofactor 分母 ideal、全嵌入净量与增长 D 的 whole-stack 正内容仍开放。
 
 [精确范围与当前依赖](structural-period/ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。
+
+## R29 当前结论（2026-10-01）
+
+一般主猜想仍未证明。Bisector 已在同一原对象上兼得 quadratic-tail 移动素数单层节约、真实非零小量及有界共轭，并以实际 pivots/CRT 再清一层，但其系数高度及全嵌入费用仍未胜出。Euler 已给完整有限可填准则与忠实 forcing 基、排除有理奇 canonical 的 BABAB，并在同一η关系下构造真实 infinity 固定环；严格增容仍受原root省点预算限制。Brown 新 balanced-pole family 已可在 K₀=0 严格分离原角并控制所有嵌入；实际算术上界与负净量仍缺，不能宣布整个family失败。
+
+[准确量词、费用与开放缺口](structural-period/ACTIVE_PROOF_MAP_ZH.md#8-r29整滤波有限行与新辅助族)。

@@ -63,3 +63,5 @@
 2026-10-01：[R27同period cofactor、Euler新增cusp与Brown实际下一层](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#6-r27同period-cofactor新增cusp与实际下一层)。一般主猜想仍未证明；完整分母ideal、全嵌入预算和增长D的下一Schur仍待闭合。
 
 2026-10-01：[R28 实际算术接口与奇 level 全参数三段词分类](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)。主猜想、完整 cofactor ideal 及增长 D whole-stack 内容仍未闭合；Brown 余秩反例只否定无条件普适单位捷径。
+
+2026-10-01：[R29 同对象整滤波、完整可填有限行与新 balanced-pole 族](research/structural-period/ACTIVE_PROOF_MAP_ZH.md#8-r29整滤波有限行与新辅助族)。实际小量和算术节约已有同对象交集，但全素数／全嵌入净量未闭合，一般主猜想仍未证明。

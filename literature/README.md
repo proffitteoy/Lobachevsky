@@ -335,3 +335,9 @@ ordinary Ind的完整wreath证明和polar最高列取消均有自足逐式审稿
 ## R28 Pearson–Cauchy 的文献边界（2026-10-01）
 
 U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applications 122/123/124，1039–1097，[作者站点全文](https://math.bgu.ac.il/~paf/bezoutians.pdf)。共同审读核查 §2 Theorem 2.1、§3 Theorem 3.2 的 scalar polynomial model 与 Bezoutian 识别；不能直接套用于当前重谱及非不变 radical 压缩以证明非退化。见[完整审读范围](../research/structural-period/BROWN_ANOMALOUS_CENTERED_INDEPENDENT_REVIEW_ZH.md)。
+
+## R29 忠实 forcing 基与 Pearson/Selberg 的使用范围（2026-10-01）
+
+- Soumyadip Sahu，A note on the spaces of Eisenstein series on general congruence subgroups of SL₂(Z)，[arXiv:2312.10627v2](https://arxiv.org/html/2312.10627v2)，2024-07-15修订版。primitive residue 基、odd cusp常数项及§7.1 G-series区分已由[独立审读](../research/structural-period/EULER_PRIMITIVE_TORSION_FAITHFUL_FORCING_BASIS_REVIEW_ZH.md)核查；additive的有理关系完备性由本题另证
+- M. Álvarez de Morales、L. Fernández、T. E. Pérez、M. A. Piñar，[A semiclassical perspective on multivariate orthogonal polynomials](https://arxiv.org/abs/math/0610153)，2006-10-04预印本，Definition3.1先假设quasi-definiteness。[实际双Pearson审读](../research/structural-period/BROWN_TWO_BULK_PEARSON_OPERATORS_REVIEW_ZH.md)不逆用结构关系证明有限域非退化
+- 既列Forrester–Warnaar的[Selberg恒等式及收敛条件](https://arxiv.org/html/0710.3981v1#S1)用于新period determinant的精确归一；原real积分身份不是未证Smith秩的替代
