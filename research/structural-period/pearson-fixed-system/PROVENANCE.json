@@ -1,0 +1,118 @@
+{
+  "date": "2026-10-01",
+  "status": "Original general contour/source/transfer proofs and exact QA frozen; awaiting independent review",
+  "scope": "Actual rational Hermite family: sourced imaginary-shift Pearson identity valid in K[X], fixed-width falling-factorial recurrence, fixed (2M+3)-dimensional Christoffel/Geronimus parameter system on J>N and J<6N+6, explicit initial chart and nonsingular path, and all transfer denominator costs.",
+  "files": [
+    {
+      "path": "lobachevsky-pearson-lead/ROOT_IMAGINARY_SHIFT_LEAD_ZH.md",
+      "role": "frozen_input",
+      "bytes": 2025,
+      "sha256": "cc73f288e5597da765c97d5a35f27fac7478054eccb0e728f1cc4031c870adb7"
+    },
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "path": "lobachevsky-hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 18968,
+      "sha256": "45fab2b04e1e7e885c60131fadc49c233202b51a8a11df02205227e772af948e"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb"
+    },
+    {
+      "path": "lobachevsky-signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md",
+      "role": "frozen_input",
+      "bytes": 16783,
+      "sha256": "0c6ee0b97c139c72aede2f8a58fa32c08a3d9c3f6b196b13c31f2ce91c3a20eb"
+    },
+    {
+      "path": "lobachevsky-positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14930,
+      "sha256": "6db6062af32c1ab1219be0820a2728ce2634f3b8d15b5e4c27f54621c0fca954"
+    },
+    {
+      "path": "lobachevsky-periodic-square-seed/PERIODIC_SQUARE_FACTORIAL_SEED_AND_EXACT_SHIFT_REDUCTION_ZH.md",
+      "role": "frozen_input",
+      "bytes": 22281,
+      "sha256": "96cb0f1d3474a89369eb58b64d118983c767257e1d1d4158400edcabe9a9b0e9"
+    },
+    {
+      "path": "lobachevsky-pearson-fixed-system/ACTUAL_PEARSON_SOURCES_AND_FIXED_PARAMETER_SYSTEM_ZH.md",
+      "role": "new_local_output",
+      "bytes": 21788,
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b"
+    },
+    {
+      "path": "lobachevsky-pearson-fixed-system/check_pearson_fixed_system_exact.py",
+      "role": "new_local_output",
+      "bytes": 8416,
+      "sha256": "01df77828360b665530e6b4345169f5345444088ab0d99484e0dee71d3f8f29a"
+    },
+    {
+      "path": "lobachevsky-pearson-fixed-system/exact-checks.json",
+      "role": "new_local_output",
+      "bytes": 736,
+      "sha256": "1f76ba8bfc404054a36c4aa26c4952e39c3873a14d378b531b963b3f323dac36"
+    }
+  ],
+  "primary_literature": [
+    {
+      "url": "https://dlmf.nist.gov/18.19.E7",
+      "use": "Verified normalization of Meixner-Pollaczek weights; signed derivative interface checked directly"
+    },
+    {
+      "url": "https://arxiv.org/html/1101.2982v2",
+      "sections": [
+        "2.1",
+        "3.3"
+      ],
+      "use": "Read actual positive multiple-orthogonality and recurrence scope; no unsupported transfer of these conclusions"
+    }
+  ],
+  "parent_provenance": {
+    "published_seed_commit_reported_by_parent": "e612a5f96bfcb8c124fd41411877b6db2f0be0e9",
+    "qualification": "No remote or local HEAD assertion is made; exact input files are independently hashed above.",
+    "root_lead_status": "Unreviewed candidate lead independently checked in this report; not treated as an already proven public result.",
+    "additional_root_suggestion": "Divided-difference derivative-sign proof for the earliest period coefficient; verified and proved in section 4.1."
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python check_pearson_fixed_system_exact.py",
+    "status": "passed",
+    "counts": {
+      "sourced_pearson_direct_constant_and_period_coefficients": 1134,
+      "five_even_moment_reconstruction": 972,
+      "geronimus_fixed_state_transfer": 162,
+      "christoffel_fixed_state_transfer": 108,
+      "homogeneous_fixed_width_falling_recurrence": 45,
+      "nonsingular_full_parameter_paths": 96,
+      "actual_paid_degree_matrix_and_determinant_reconstructions": 288,
+      "whole_transfer_matrix_denominator_columns": 288,
+      "first_period_mode_at_pearson_resonance": 78
+    },
+    "total_counted_checks": 3171,
+    "period_numerics": false,
+    "floating_proof_steps": false
+  },
+  "logical_qualifications": [
+    "Only the designated original real period is assumed zero; the entire formal X is retained in the parameter system",
+    "Initial chart is (N,J)=(0,1), with nonzero X direction and source coordinates independent of X",
+    "All transports keep J>N; no crossing of the pole-free chart J<=N is allowed and no inversion there is claimed",
+    "Canonical path increases J before N; all needed denominators are explicitly nonzero",
+    "The singular leading coefficient outside the five-moment cone can coincide with the first nonzero period mode and is not divided away",
+    "Fixed-width degree recurrence, five-moment reconstruction, fixed parameter state, and growing determinant recurrence are distinguished",
+    "Source channels are a sufficient ambient state, not independent unknown periods",
+    "Common paid d is retained as actual test degree and determines the needed reconstruction range",
+    "All transfer denominator, conductor, lcm, Vandermonde, scaling, embedding, and exact Schur costs remain",
+    "No fine core spectral gap, new negative global budget, or original conjecture result is claimed",
+    "No remote writes, frozen input modifications, or third-party code execution"
+  ]
+}

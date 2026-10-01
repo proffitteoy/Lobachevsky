@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "counts": {
+    "sourced_pearson_direct_constant_and_period_coefficients": 1134,
+    "five_even_moment_reconstruction": 972,
+    "geronimus_fixed_state_transfer": 162,
+    "christoffel_fixed_state_transfer": 108,
+    "homogeneous_fixed_width_falling_recurrence": 45,
+    "nonsingular_full_parameter_paths": 96,
+    "actual_paid_degree_matrix_and_determinant_reconstructions": 288,
+    "whole_transfer_matrix_denominator_columns": 288,
+    "first_period_mode_at_pearson_resonance": 78
+  },
+  "total_counted_checks": 3171,
+  "scope": "Exact finite implementation checks; general contour, source, transfer, and denominator proofs are in the report.",
+  "period_numerics": false,
+  "floating_proof_steps": false
+}

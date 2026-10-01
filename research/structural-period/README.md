@@ -402,3 +402,8 @@ The quotient degree and conservative all-prime clearing are explicit. Positive f
 ### 原周期数据的平方阶乘种子与精确 shift 边界
 
 [平方阶乘种子及 shift reduction](periodic-square-seed/PERIODIC_SQUARE_FACTORIAL_SEED_AND_EXACT_SHIFT_REDUCTION_ZH.md)与[独立审稿](periodic-square-seed/INDEPENDENT_PERIODIC_SEED_AND_KUBERT_REVIEW_ZH.md)给出原有限周期权独有的显式生成函数及至多4M维固定系统，且实际有理输入可返回单周期代数边界。唯一离散 residue 正是原 period coefficient。纯保period Kubert提升使完整归一化pencil不变，不能凭提升产生新的核心相消；提升后非primitive方向的有限处费用必须从原账本运输。种子闭合不等于 growing determinant 闭合，实际核心细谱隙及负总预算仍开放。
+
+
+### 实际 rational family 的固定维参数系统
+
+[实际 Pearson source 与 N、J 固定系统](pearson-fixed-system/ACTUAL_PEARSON_SOURCES_AND_FIXED_PARAMETER_SYSTEM_ZH.md)及[独立审稿](pearson-fixed-system/INDEPENDENT_ACTUAL_PEARSON_AND_PARAMETER_SYSTEM_REVIEW_ZH.md)算清 contour 残数，给出保留原 formal X 的 2M+3 维有理参数转移。起点固定 (0,1)，采用先增 J 后增 N 的路径，明确 J>N、五矩锥域及所有分母；不能从无极点多项式初值重新创造 period。锥域外 κ 的奇异对应首次隐藏 period 信息，不可约去。本结果是实际参数族的闭合，仍未证明 growing-size determinant 的固定阶闭合、所需细谱隙或负全局预算。
