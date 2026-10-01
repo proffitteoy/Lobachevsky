@@ -290,3 +290,10 @@ These are verified partial results. They do not prove the original conjecture, e
 The specified enlarged family proves an every-n, every-finite-point rank-four polynomial minor certificate, with exact degrees, integer numerator polynomials and all-prime cost accounting. It does not prove unit-circle exponential remainder decay, a positive arithmetic/analytic budget, or the original numerical period independence. The completed family contains a fixed singular logarithm at the target.
 
 [Input/source hashes](RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json) bind locally retained primary sources; third-party PDF/HTML/screenshots are not redistributed here. [Supplementary exact checks](check_completion_examples.py) require SymPy and reproduce [the recorded output](check_completion_examples.txt); finite examples do not replace the general proofs.
+
+
+### Exact boundary kernel of the same Rodrigues family
+
+[Boundary-kernel identities and cancellation test](RODRIGUES_BOUNDARY_KERNEL_AND_CANCELLATION_ZH.md) are accepted only together with the [independent boundary audit](BOUNDARY_CANCELLATION_IDENTITY_AUDIT_ZH.md). Its Section 4 repairs the initial j=0 logarithmic estimate by retaining the factor 1+|log t|; these bounds prove exact integration-by-parts identities for each n, not uniform exponential decay. Frozen draft/source status and [hash provenance](BOUNDARY_KERNEL_PROVENANCE.json) are retained.
+
+The original single relation removes the specified target residue and creates a high-order zero in the transformed kernel. Exact nonzero monodromy remains at active endpoints, excluding only global removal of every endpoint jump. This does not bound the signed remainder at the target from below. The single-F norm threshold is explicit, but no sufficient decay rate or original conjecture proof has been obtained.

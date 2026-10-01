@@ -1,0 +1,36 @@
+{
+  "date_utc": "2026-10-01",
+  "status": "frozen for independent review; branch, sign, all integration-by-parts endpoint terms checked",
+  "inputs": [
+    {
+      "path": "/workspace/shared/lobachevsky-reconsideration/RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md",
+      "bytes": 15465,
+      "sha256": "bdf4100b004a43366d0a7c4c152e4b3c4f91b59fe5eb41fc451b20e67b45b332"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-reconsideration/independent-review/RODRIGUES_COMPLETION_INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 16144,
+      "sha256": "946636c26a8c42cafdaee405a1ba8a6310a42a1d85ffc31423e2eb49b5fa2ba6"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-reconsideration/RATIONAL_GERM_CYCLOTOMIC_LOG_TEST_ZH.md",
+      "bytes": 12114,
+      "sha256": "6ae0c2781e36917e30f00a461198622ebc59377f355bf391cf4640d94e2c369b"
+    },
+    {
+      "path": "/workspace/shared/lobachevsky-reconsideration/ACTUAL_CONVOLUTION_PRIME_PROFILE_ZH.md",
+      "bytes": 13220,
+      "sha256": "1511c9f978e0c9f297e8e8064d66fe7ad151b9714924fbe1f54d6c03507aa826"
+    }
+  ],
+  "deliverable": {
+    "path": "/workspace/shared/lobachevsky-boundary-remainder/RODRIGUES_BOUNDARY_KERNEL_AND_CANCELLATION_ZH.md",
+    "bytes": 18182,
+    "sha256": "c33e6e5bf38329484ce30e9cc8ba6bcec4ae9343002dacf5aea7452ded9f6c69"
+  },
+  "primary_sources": [
+    "https://arxiv.org/html/2605.17756v1",
+    "https://dlmf.nist.gov/25.12#i"
+  ],
+  "scope": "Fixed R_n only, exact integral/contour/kernel recurrence and local monodromy; no target decay proof or remote write."
+}
