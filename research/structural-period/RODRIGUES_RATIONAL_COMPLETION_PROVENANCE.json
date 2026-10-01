@@ -1,0 +1,99 @@
+{
+  "status": "complete draft awaiting independent review; no remote publication",
+  "created_utc": "2026-10-01T13:19:14.140836+00:00",
+  "scope": "Original fixed-M primitive Lobachevsky Q-independence remains unproved. Formal rational completion and explicit arithmetic certificates only.",
+  "inputs": [
+    {
+      "path": "RATIONAL_GERM_CYCLOTOMIC_LOG_TEST_ZH.md",
+      "bytes": 12114,
+      "sha256": "6ae0c2781e36917e30f00a461198622ebc59377f355bf391cf4640d94e2c369b"
+    },
+    {
+      "path": "ACTUAL_CONVOLUTION_PRIME_PROFILE_ZH.md",
+      "bytes": 13220,
+      "sha256": "1511c9f978e0c9f297e8e8064d66fe7ad151b9714924fbe1f54d6c03507aa826"
+    },
+    {
+      "path": "RATIONAL_INTERPOLATION_FIRST_TEST_ZH.md",
+      "bytes": 14278,
+      "sha256": "cf6136f0b3fc3c4241e10daca8f20d472c624d76eb09b789f11ccec1bd2117a8"
+    },
+    {
+      "path": "FINITE_BERNOULLI_FIRST_LAYER_ZH.md",
+      "bytes": 11494,
+      "sha256": "dcd3fdda7294cf263970b8eb3a2ab4d502b4ca79dfe2cfde1814f334816f36ad"
+    },
+    {
+      "path": "RATIONAL_INTERPOLATION_BERNOULLI_REVIEW_ZH.md",
+      "bytes": 6621,
+      "sha256": "3e639be8a95b75329b63704134b6026f941ce708c49172cbd6f0c9fa43204fcf"
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "KAWASHIMA_FORMAL_SOURCE_CHECK_ZH.md",
+      "bytes": 6047,
+      "sha256": "fd797bcd03d27a0141aefd5dbcce921c566291dc111bf704c54c563c52d388f7"
+    },
+    {
+      "path": "RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md",
+      "bytes": 15465,
+      "sha256": "bdf4100b004a43366d0a7c4c152e4b3c4f91b59fe5eb41fc451b20e67b45b332"
+    }
+  ],
+  "retained_primary_sources": [
+    {
+      "path": "kawashima-2605.17756v1.pdf",
+      "bytes": 560099,
+      "sha256": "4b32b848140daecf0127e25bd1d224f01e54b8df510abf80755d2a540c253105"
+    },
+    {
+      "path": "kawashima-2605.17756v1.html",
+      "bytes": 846489,
+      "sha256": "f85e0dc91cb71acdadfbb0f1be26c27bd4859060c46849638db01fe4f7a6c594"
+    },
+    {
+      "path": "kawashima-2605.17756v1.txt",
+      "bytes": 109823,
+      "sha256": "5f3077b7ce6fc255842914142a47d42a2381932f7f16eece5bff47052fd4450b"
+    },
+    {
+      "path": "kawashima-page10.png",
+      "bytes": 118235,
+      "sha256": "1c3f04d2ebb7efeeaef96671a2ad6d1a70f1e6a6c187de5ec4302cebfbf685f8"
+    },
+    {
+      "path": "kawashima-page13.png",
+      "bytes": 138644,
+      "sha256": "2628831eac8b9ced3f3d57f3be87699f1ecbefab4e7ea68c4683367e22a3918f"
+    }
+  ],
+  "primary_urls": {
+    "pdf": "https://arxiv.org/pdf/2605.17756v1",
+    "html": "https://arxiv.org/html/2605.17756v1",
+    "property_P": "https://arxiv.org/html/2605.17756v1#S5.Thmtheorem8",
+    "lemma_5_10": "https://arxiv.org/html/2605.17756v1#S5.Thmtheorem10",
+    "proposition_6_1": "https://arxiv.org/html/2605.17756v1#S6.Thmtheorem1",
+    "proposition_7_1": "https://arxiv.org/html/2605.17756v1#S7.Thmtheorem1",
+    "proposition_8_3": "https://arxiv.org/html/2605.17756v1#S8.Thmtheorem3"
+  },
+  "visual_checks": [
+    "PDF printed page 10: property(P) index discrepancy",
+    "PDF printed page 13: leading-coefficient extraction order discrepancy"
+  ],
+  "new_results": [
+    "Corrected Weyl highest-coefficient formulation and primitive normalization counterexample to printed index",
+    "Necessary jet dimension bound d>=max(a+2,a+rho)",
+    "Galois-stable roots-of-unity alphabet rational operator construction",
+    "Exact ord(R_n)=Dn, differential order Sn, degree Dn+ell, integral P polynomials and leading coefficient",
+    "Full constant determinant gives rank 4 of original polynomial rows at every finite beta",
+    "Explicit all-prime denominator, archimedean height, root-of-unity evaluation field and norm costs"
+  ],
+  "unproved": [
+    "Original special-value Q-independence",
+    "Unit-circle exponential Padé remainder decay",
+    "Optimal Padé content or minimal denominator cost",
+    "Positive final arithmetic-analytic budget",
+    "Universal impossibility of smaller completions or other Rodrigues families"
+  ]
+}

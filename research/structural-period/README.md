@@ -281,3 +281,12 @@ Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审�
 - [Independent review](RATIONAL_INTERPOLATION_BERNOULLI_REVIEW_ZH.md): source hashes, formula checks, and the precise limits of both results
 
 These are verified partial results. They do not prove the original conjecture, exclude all interpolants, or establish an Archimedean-to-finite-period transfer.
+
+
+### Reviewed rational Rodrigues completion (2026-10-01)
+
+[Formal completion](RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md) and [source-formula check](KAWASHIMA_FORMAL_SOURCE_CHECK_ZH.md) must be read together with the [independent review and full-weight surjectivity repair](RODRIGUES_COMPLETION_INDEPENDENT_REVIEW_ZH.md), especially its Section 4. The frozen drafts preserve their pre-review status and hashes; this navigation records their acceptance in the limited scope of formal transfer and explicit upper-bound certificates.
+
+The specified enlarged family proves an every-n, every-finite-point rank-four polynomial minor certificate, with exact degrees, integer numerator polynomials and all-prime cost accounting. It does not prove unit-circle exponential remainder decay, a positive arithmetic/analytic budget, or the original numerical period independence. The completed family contains a fixed singular logarithm at the target.
+
+[Input/source hashes](RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json) bind locally retained primary sources; third-party PDF/HTML/screenshots are not redistributed here. [Supplementary exact checks](check_completion_examples.py) require SymPy and reproduce [the recorded output](check_completion_examples.txt); finite examples do not replace the general proofs.

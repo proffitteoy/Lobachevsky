@@ -1,0 +1,5 @@
+one-letter alpha=1 weight<=3 jet determinant 1/110612791296000000
+n 1 all degrees, leading coefficients, integer P, moment vanishings and determinants at 0,1,2: PASS; theta= 1/816273624996550065903680618496000000
+n 2 all degrees, leading coefficients, integer P, moment vanishings and determinants at 0,1,2: PASS; theta= 1/5706607369347895979481885336717515820610670661992448000
+Lemma 7.3 n=2 ell=1: printed coefficient (1 - 2*z)/z**2 correct -1/z
+shifted partial-fraction coefficient identity n<=8: PASS (general proof in audit)
