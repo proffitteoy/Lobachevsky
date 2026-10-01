@@ -113,3 +113,33 @@
 这些算术下界与解析上界不能相加后宣称整个新 family 失败。要形成反证仍须同一新 Γ 的足够好 covolume／分母上界与真实非零估计合账；原 full-grid 的增长维 whole-stack 内容也未因此解决。
 
 [本轮源及阅读版指纹](R29_SOURCE_PROVENANCE.json)保留审定版本和编辑范围；MAIN/BLOCKER不变。未审后续不作为本轮结论。
+
+## 9. R30：精确局部分母与新矩阵边界
+
+一般主猜想仍未证明。Bisector 已给实际 circle/Beta state、固定尺寸增量块及原 angular P 的全素数分母主率，但完整 A 与增长 cofactor ideal 仍缺。单 Euler 的真实 bad-prime 成本与所选phase-1协议限制、固定阶有理微分二择一及偶dyadic完整可填行已审定。Brown 已有直接Γ上界、明确条件下的大κ实际障碍，以及新齐次化tensor矩阵的局部Smith/lift和全部嵌入界；有限κ与窗口外完整费用仍开放。
+
+### Bisector：三个真实对象的分母率不能混用
+
+[完整 angular Frobenius 层](BISECTOR_FROBENIUS_ANGULAR_PRIMITIVE_ZH.md)保留原 μ_T source 与真实 remainder，给全角 pS primitive 及每个固定非零方向、全部上方素理想的 bounded-block single/double-p pivots；完整 A 的 radial 与 angular Cartier 项必须一起保留。
+
+[实际 state 的全素数主率](BISECTOR_ACTUAL_STATE_DENOMINATOR_ZH.md)对 M>3 给 c_S=3+2log2−(3/2)log3−π/(2√3)=1.831476246…，Beta state 及固定尺寸实际增量块的 log denominator norm 主率为 [K:Q](log108+c_S)n；M=3另为[K:Q]log432·n。[原 angular P 系数](BISECTOR_ANGULAR_PRIMITIVE_DENOMINATOR_ZH.md)则有2[K:Q]n主率，包括M=3。这些是各自完整 coefficient/state ideal 的渐近，不是逐阶全prime公式，也不能当作积分后完整 A_n、单个增量或增长尺寸 cofactor 的分母率。
+
+### Euler：准确算术障碍与更一般可填准则
+
+[单次 Euler 非共振替代](EULER_SINGLE_EULER_NONRESONANT_ALTERNATIVE_ZH.md)明确换用一次 Euler 对象。对奇 M、原η_c=0及β=a/b满足 b∤2M，实际target和infinity固定环成立，Taylor域不变。[真实 bad-prime 半径](EULER_SINGLE_EULER_EXACT_BAD_PRIME_COST_ZH.md)在p|b、p∤M处精确为p^(−v_p(b)−1/(p−1))；如β=1/4为1/8。核费用变小并未改善移动good-prime首层。
+
+[Phase-1预算界](EULER_SINGLE_EULER_PHASE_ONE_BUDGET_BOUND_ZH.md)仅对已证子群、gcd(b,M)=1、单位finite discs和既有证书协议，结合R≤25π/32<e与C_single≥4给严格负收益上界。它不排除扩大实际稳定子、不同输入或另证finite-place bonus。
+
+[固定有理微分算子二择一](EULER_RATIONAL_DIFFERENTIAL_GOOD_PRIME_OBSTRUCTION_ZH.md)只涵盖固定有限阶、固定数域有理函数系数：若DH≠0，完整Frobenius块保留原good-prime共同分母率1/m₀；若DH=0，则D为Legendre算子的左倍数，输出代数。增长阶算子、随截断变系数或非有理连接不在此结论内。
+
+[偶dyadic完整行E1–E4](EULER_EVEN_DYADIC_COMPLETE_ORIGIN_ROW_CRITERION_ZH.md)给有限dyadic原模块任意word返回的完整可填判据，保留真实period与+1通道；实际fixed部分须先张成允许seed的群轨道空间再投影。ambient +1非零不等于允许neutral像满射，尚未据此构造非1root相位返回。
+
+### Brown：限定证书障碍与新的tensor空间
+
+[修订后的直接分母](BROWN_BALANCED_POLE_DIRECT_DENOMINATORS_ZH.md)补齐Euler迭代中的binom(t,r)分母，仍给实际balanced Γ的合法上界。[双LCM预算限制](BROWN_BALANCED_POLE_LCM_CERTIFICATE_LIMIT_ZH.md)只判定所命名上界证书不胜出；[端点普遍分母](BROWN_BALANCED_POLE_ENDPOINT_DENOMINATOR_OBSTRUCTION_ZH.md)只针对整个整数多项式模，不能把最坏元素的分母强加给特殊实际entry。
+
+[大κ实际障碍](BROWN_BALANCED_POLE_LARGE_KAPPA_ACTUAL_OBSTRUCTION_ZH.md)这次正确合并实际covolume下界与实际Norm determinant下界，但仅在c_H(q)≠0、L>2H及 r(L−2H)/(H(H+1))>z(1+logL) 的规定条件下，排除充分大固定κ；z是零period实嵌入的实际个数。其余方向、其余H和有限κ仍开放。
+
+[齐次化pole-budget新空间](BROWN_HOMOGENIZED_POLE_TENSOR_SMITH_ZH.md)使所有乘积齐次degree一致，period矩阵严格为K⊗H，并给大素数完整period Smith及特定移动窗口实际A顶层。[饱和radical lift](BROWN_HOMOGENIZED_RADICAL_LIFT_ZH.md)在Hankel及γ单位前提下识别实际第一Schur reduction，正tail至多1；不宣称A₁为单位。[Formal Jacobi及全部嵌入界](BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_ZH.md)严格支付新basis成本，不将负Jacobi参数当成正测度。局部成本已受控，但窗口外全部费用、全局Γ上界与最终负净量仍未合账。
+
+[本轮来源与阅读版指纹](R30_SOURCE_PROVENANCE.json)保留审定数学版本；MAIN/BLOCKER及既有历史保持不变。未审后续不作为本轮结论。

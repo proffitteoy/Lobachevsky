@@ -1,0 +1,435 @@
+{
+  "date": "2026-10-01",
+  "base_commit": "178b6d80ae0365206550ef108b92d81a648f29e3",
+  "base_tree": "2f081e22c0bf2085e31790116e8f3af7236428fc",
+  "scope": "Reviewed mathematical sources preserved; main conjecture unproved. Exact coefficient/state ideals are not full remainder/cofactor ideals; protocol, order, direction and local-window restrictions retained.",
+  "files": [
+    {
+      "path": "BISECTOR_FROBENIUS_ANGULAR_PRIMITIVE_ZH.md",
+      "reviewed_source_sha256": "940d1fee7b02296a0bb24a39c5d060106528f8ef36499d3bcb3b6a23e2ff1653",
+      "reading_copy_sha256": "ac38273477100c5ac82a0cd3e495359c3c16987529bb9218bd31177d56bf644b",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "check_frobenius_layer.py自写exact QA",
+          "after": "独立 exact QA（源脚本指纹见本轮来源记录）"
+        },
+        {
+          "before": "新推导，待独审。",
+          "after": "已独立审读通过，范围见配套审读。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_FROBENIUS_ANGULAR_PRIMITIVE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_FROBENIUS_ANGULAR_PRIMITIVE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "57f06473828241f695dbc1f36a62d55a1f895a8497420594ba9b50072d2a2ba1",
+      "reading_copy_sha256": "bdd75c89c6fa6d1841998927d67c0b157540a0d3619f95bf576b38de3eca0f16",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "没有 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_ACTUAL_STATE_DENOMINATOR_ZH.md",
+      "reviewed_source_sha256": "78a4e5589a12e2b9700297486e88d4ae6171fd75ec74655276ae6d335f8bedfb",
+      "reading_copy_sha256": "aaebb7cdad76b6ff90297c9c3d203cf060366a9ffd93ff4c931a52bf6e5dab01",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导，待独审。",
+          "after": "已独立审读通过，范围见配套审读。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_ACTUAL_STATE_DENOMINATOR_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_ACTUAL_STATE_DENOMINATOR_REVIEW_ZH.md",
+      "reviewed_source_sha256": "ef46288f5ed041a9bf4e43eef6e8e8abe4796b6ded6609a8e825be3828edbe45",
+      "reading_copy_sha256": "bc366625f38507ebbe58188baaba4dbbbe37930706cf3d982bb9b89db5794c71",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "无 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_ANGULAR_PRIMITIVE_DENOMINATOR_ZH.md",
+      "reviewed_source_sha256": "1905bd55b0f7becc9c61dad859d9e1531be0e3edd0fe5b06834811707ede6542",
+      "reading_copy_sha256": "0c31f8b86497c8cd79defbbf45450ae65d03e41c319e51dc2bf809f35b98445e",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新短证明，待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BISECTOR_ANGULAR_PRIMITIVE_DENOMINATOR_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BISECTOR_ANGULAR_PRIMITIVE_DENOMINATOR_REVIEW_ZH.md",
+      "reviewed_source_sha256": "0a9794cafc289459d32522e2915e3dbd95921773777bc4f900ff53c7940df2de",
+      "reading_copy_sha256": "a2eca06921734dfebc6fd91ba1efcb8d5e45ac7cc83d87af116a09ebb6b52839",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "没有 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_SINGLE_EULER_NONRESONANT_ALTERNATIVE_ZH.md",
+      "reviewed_source_sha256": "d834d6f2cb79a5591159d33c6607cbd353d896c83803a40c968da438c484d110",
+      "reading_copy_sha256": "8a5c4bcdd537b8a15eca89b90a5d33fcfdee18849665990b0b402742432c313b",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新结果待独审；",
+          "after": "已独立审读通过；"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_SINGLE_EULER_NONRESONANT_ALTERNATIVE_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SINGLE_EULER_NONRESONANT_ALTERNATIVE_REVIEW_ZH.md",
+      "reviewed_source_sha256": "c09431bef1f48077a7c900e66faa2db64f0e8bb3dd1f8bfa19688089186048c2",
+      "reading_copy_sha256": "162e0d28dc2c5618be3050130129b62acdd4bb63ebf962c6903fa1d62d22d05f",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "没有 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_SINGLE_EULER_EXACT_BAD_PRIME_COST_ZH.md",
+      "reviewed_source_sha256": "e2c445e511597ba05e4a17516202bbfb1ca2b7da83141a2a3c2bfc867bc7c441",
+      "reading_copy_sha256": "fb39668a42ab75991b448b3681bc1897eeb230c5a99990a8eb3cac9714cce75e",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审的独立补充；",
+          "after": "已独立审读通过的补充；"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_SINGLE_EULER_EXACT_BAD_PRIME_COST_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SINGLE_EULER_EXACT_BAD_PRIME_COST_REVIEW_ZH.md",
+      "reviewed_source_sha256": "b3a06c344231146d790145831a1fda75b584d50b631c3d8fca4f7f950bf3b38a",
+      "reading_copy_sha256": "5645187e5c91d6a806961d64171f42d1266af3cbe2feff35bc9da65ac64c7b88",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "没有 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_SINGLE_EULER_PHASE_ONE_BUDGET_BOUND_ZH.md",
+      "reviewed_source_sha256": "f4a3d7eaeba7fd1109a47c65cfdb73ceae8bbb367f872f642673b6f7e44d7390",
+      "reading_copy_sha256": "a18b0ecc31f936778cf1886ec68e8efdf4dbd455b5ebc926ca3de84fe2e30410",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_SINGLE_EULER_PHASE_ONE_BUDGET_BOUND_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_SINGLE_EULER_PHASE_ONE_BUDGET_BOUND_REVIEW_ZH.md",
+      "reviewed_source_sha256": "78c0f5714eaabcee9d7546e053c8f2485140ec2a0f808c146f72c67066bed715",
+      "reading_copy_sha256": "57f351f5967ce0f6c5c1a09d70b40977d322f6e5ede974cf06d372443224e1bd",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "未作 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "EULER_RATIONAL_DIFFERENTIAL_GOOD_PRIME_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "ec5d9a7a2d4638574b4805303e37dd59022aca729a3cc48689dae811202823ee",
+      "reading_copy_sha256": "86342d540d99afa9878626ec1eb4d8f6237266863d5a033d868046f26cc9d0b0",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_RATIONAL_DIFFERENTIAL_GOOD_PRIME_OBSTRUCTION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_RATIONAL_DIFFERENTIAL_GOOD_PRIME_OBSTRUCTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "ada912a9a6dd55a25e1752db9b5815140dcc7c9216829cc5aee64e2ceb2fcabb",
+      "reading_copy_sha256": "a5ef04bc024efa83d133ead54f45e9243b041eb3df75f31edb61a94896774af6",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "EULER_EVEN_DYADIC_COMPLETE_ORIGIN_ROW_CRITERION_ZH.md",
+      "reviewed_source_sha256": "2154da4e86ef7d58f7c5dc0d983e6827e938004c3017e8d5e13ba3e2fab7c7e9",
+      "reading_copy_sha256": "139d7e7e211f8b5328b8911dd7a798e6b17808ee06ad09837a0c3eb63d8efdfc",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新推导待独审。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](EULER_EVEN_DYADIC_COMPLETE_ORIGIN_ROW_CRITERION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "EULER_EVEN_DYADIC_COMPLETE_ORIGIN_ROW_CRITERION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "2cbcc404ea025d8b124ffba51e71ed50860e4b7deee2d12eb37b6112338dc2ab",
+      "reading_copy_sha256": "a658d20c1ebe3baa14bf72c82e134a18da526fe313285d363bf8434c4db56b52",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "无 GitHub 写入。",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BALANCED_POLE_DIRECT_DENOMINATORS_ZH.md",
+      "reviewed_source_sha256": "0e43442374774f77afa9e389f1afaa8c3e6fc9c43a4eec525431cf602accb880",
+      "reading_copy_sha256": "2667c9fb6cfddad56a28175c4bc80410dbd05711efad18d64f3029305fa8d24c",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BALANCED_POLE_DIRECT_DENOMINATORS_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BALANCED_POLE_DIRECT_DENOMINATORS_REVIEW_ZH.md",
+      "reviewed_source_sha256": "7b39f1e9a046f202d84e6ea068e55a7065f446c0c65117f8089f46fdee4a6ddf",
+      "reading_copy_sha256": "7b39f1e9a046f202d84e6ea068e55a7065f446c0c65117f8089f46fdee4a6ddf",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_BALANCED_POLE_LCM_CERTIFICATE_LIMIT_ZH.md",
+      "reviewed_source_sha256": "5e9da65a40b3856055c2dd2502e5db614400545957c2e58edb97eeee829f5465",
+      "reading_copy_sha256": "0129ad2849eb3a11cc4625c8c1f5ca4c7389f6e0d1c8679489b1caddb1370e56",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BALANCED_POLE_DENOMINATOR_LIMITS_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BALANCED_POLE_DENOMINATOR_LIMITS_REVIEW_ZH.md",
+      "reviewed_source_sha256": "d9e5fd3a408a43440041321cd2abbcf1db083418cfc3f60fcf5937082b760772",
+      "reading_copy_sha256": "d9e5fd3a408a43440041321cd2abbcf1db083418cfc3f60fcf5937082b760772",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_BALANCED_POLE_ENDPOINT_DENOMINATOR_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "8f8169f464da58aa0e31ffec2705e1008d89c04dc7c82a9b9c09bc94d884b1fd",
+      "reading_copy_sha256": "1cdeff741bc1ec850b516b6eccbff2afe73a257c6cc3da534ae181c978a89471",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BALANCED_POLE_DENOMINATOR_LIMITS_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BALANCED_POLE_LARGE_KAPPA_ACTUAL_OBSTRUCTION_ZH.md",
+      "reviewed_source_sha256": "9e52076886cc16e651ce6d895bff64f02c202d863e92dcea4feabbc4a00427ad",
+      "reading_copy_sha256": "7040f80b37a52ebb3574b84a7a5549d3f41058f74e60c2278566a2411326c808",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_BALANCED_POLE_LARGE_KAPPA_ACTUAL_OBSTRUCTION_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_BALANCED_POLE_LARGE_KAPPA_ACTUAL_OBSTRUCTION_REVIEW_ZH.md",
+      "reviewed_source_sha256": "154c7a98c481e6755cddc2b2e6f940853c81ae5e27d1364d99030cc2c34077ba",
+      "reading_copy_sha256": "154c7a98c481e6755cddc2b2e6f940853c81ae5e27d1364d99030cc2c34077ba",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_POLE_TENSOR_SMITH_ZH.md",
+      "reviewed_source_sha256": "c7e81d683c23ca81f4022dbc4c5bee21be49825974f3a67c8a96ff7ccbdc9cf2",
+      "reading_copy_sha256": "5f6620ca3728b2dde2107df69a80313dfcc0354e2931762aa6f0ad024e7d6381",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "Stanley, Smith normal form of Jacobi–Trudi matrices and principal specializations",
+          "after": "Stanley, The Smith normal form of a specialized Jacobi–Trudi matrix"
+        },
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_POLE_TENSOR_SMITH_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_POLE_TENSOR_SMITH_REVIEW_ZH.md",
+      "reviewed_source_sha256": "b8cf0b28429a848beb57e52b1288d98028f95bd7de6519d33a64b9a5c6360edf",
+      "reading_copy_sha256": "b8cf0b28429a848beb57e52b1288d98028f95bd7de6519d33a64b9a5c6360edf",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_RADICAL_LIFT_ZH.md",
+      "reviewed_source_sha256": "2b8e205487ff01bfb0b91963d6462125a1dac47207d09d7618faa866e7e6f82c",
+      "reading_copy_sha256": "918f3dd594d4433e78728f93915de4c9eb2e73e17f1cd87f8f4c6f80cf2e53fb",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_RADICAL_LIFT_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_RADICAL_LIFT_REVIEW_ZH.md",
+      "reviewed_source_sha256": "488582b70dcb57b6acd86d885841b203fc483636f76b202d7c7187c11112e742",
+      "reading_copy_sha256": "488582b70dcb57b6acd86d885841b203fc483636f76b202d7c7187c11112e742",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_ZH.md",
+      "reviewed_source_sha256": "87e020e15ac1697236acff2766838016572714d6702b7f7c397d9367202feb10",
+      "reading_copy_sha256": "4323f5eb7a71671c778aaa246f745d419da9e1dccce96cdb8adaf5354153ce28",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": [
+        {
+          "before": "新稿，未审读。",
+          "after": "已独立审读通过。"
+        },
+        {
+          "append": "\n## 阅读导航\n\n[独立审读与准确范围](BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_REVIEW_ZH.md)；[本轮综合结论](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。\n"
+        }
+      ]
+    },
+    {
+      "path": "BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_REVIEW_ZH.md",
+      "reviewed_source_sha256": "12ca8c573154fe0590621ba6b5daea447652b21c4caa0b93ceb527509b5cdb85",
+      "reading_copy_sha256": "12ca8c573154fe0590621ba6b5daea447652b21c4caa0b93ceb527509b5cdb85",
+      "editorial_changes": [
+        "Repository links, review status and bibliographic title normalized; mathematics unchanged."
+      ],
+      "exact_presentation_changes": []
+    }
+  ],
+  "additional_review_evidence_sha256": {
+    "bisector-hermite-family/check_frobenius_layer.py": "036d9f55acab4955a6d3bb72de519dee2349aa904c241f434f1dcee81f642d26"
+  }
+}

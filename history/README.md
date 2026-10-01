@@ -239,3 +239,7 @@ Python 3.12.0rc3、SymPy 1.14.0在隔离副本完成本轮全部精确回归。�
 ## 2026-10-01 R29 整滤波、有限行与新辅助族
 
 基线7592d33cfa246814b9539706c6546c4400557f27；[源记录](../research/structural-period/R29_SOURCE_PROVENANCE.json)区分审定源与阅读版。MAIN/BLOCKER、全部历史正文和无关改动保持不变。数学进展按具体量词、原对象及完整预算衡量，不按报告数量。
+
+## 2026-10-01 R30 分母对象与局部矩阵边界
+
+基线178b6d80ae0365206550ef108b92d81a648f29e3；[来源记录](../research/structural-period/R30_SOURCE_PROVENANCE.json)区分审定源及阅读版。保留MAIN/BLOCKER、全部历史正文和无关改动。以数学对象、量词和完整预算衡量进展，不以报告数量衡量。

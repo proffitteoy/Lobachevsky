@@ -179,3 +179,9 @@ Habiro、E-算子、Mahler 与新鼓形文献的精确适用边界已经接入[�
 一般主猜想仍未证明。Bisector 已在同一原对象上兼得 quadratic-tail 移动素数单层节约、真实非零小量及有界共轭，并以实际 pivots/CRT 再清一层，但其系数高度及全嵌入费用仍未胜出。Euler 已给完整有限可填准则与忠实 forcing 基、排除有理奇 canonical 的 BABAB，并在同一η关系下构造真实 infinity 固定环；严格增容仍受原root省点预算限制。Brown 新 balanced-pole family 已可在 K₀=0 严格分离原角并控制所有嵌入；实际算术上界与负净量仍缺，不能宣布整个family失败。
 
 [准确量词、费用与开放缺口](structural-period/ACTIVE_PROOF_MAP_ZH.md#8-r29整滤波有限行与新辅助族)。
+
+## R30 当前结论（2026-10-01）
+
+一般主猜想仍未证明。Bisector 已给实际 circle/Beta state、固定尺寸增量块及原 angular P 的全素数分母主率，但完整 A 与增长 cofactor ideal 仍缺。单 Euler 的真实 bad-prime 成本与所选phase-1协议限制、固定阶有理微分二择一及偶dyadic完整可填行已审定。Brown 已有直接Γ上界、明确条件下的大κ实际障碍，以及新齐次化tensor矩阵的局部Smith/lift和全部嵌入界；有限κ与窗口外完整费用仍开放。
+
+[准确对象、量词与开放预算](structural-period/ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)。

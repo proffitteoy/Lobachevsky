@@ -341,3 +341,9 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - Soumyadip Sahu，A note on the spaces of Eisenstein series on general congruence subgroups of SL₂(Z)，[arXiv:2312.10627v2](https://arxiv.org/html/2312.10627v2)，2024-07-15修订版。primitive residue 基、odd cusp常数项及§7.1 G-series区分已由[独立审读](../research/structural-period/EULER_PRIMITIVE_TORSION_FAITHFUL_FORCING_BASIS_REVIEW_ZH.md)核查；additive的有理关系完备性由本题另证
 - M. Álvarez de Morales、L. Fernández、T. E. Pérez、M. A. Piñar，[A semiclassical perspective on multivariate orthogonal polynomials](https://arxiv.org/abs/math/0610153)，2006-10-04预印本，Definition3.1先假设quasi-definiteness。[实际双Pearson审读](../research/structural-period/BROWN_TWO_BULK_PEARSON_OPERATORS_REVIEW_ZH.md)不逆用结构关系证明有限域非退化
 - 既列Forrester–Warnaar的[Selberg恒等式及收敛条件](https://arxiv.org/html/0710.3981v1#S1)用于新period determinant的精确归一；原real积分身份不是未证Smith秩的替代
+
+## R30 Jacobi、Smith与普遍分母的来源边界（2026-10-01）
+
+- NIST DLMF [18.5.7](https://dlmf.nist.gov/18.5#E7)、[18.3归一表](https://dlmf.nist.gov/18.3)用于formal Jacobi显式式。负参数specialization的合法性由本题另证的多项式恒等式和分母控制保证，见[审读](../research/structural-period/BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_REVIEW_ZH.md)
+- Richard P. Stanley，[The Smith normal form of a specialized Jacobi–Trudi matrix](https://math.mit.edu/~rstan/papers/jtsnf.pdf)，作者稿日期2016-12-27，Theorem1.1在Q[n]上。它与既列Krattenthaler的binomial determinant只作背景，不替代本题大素数Z_p specialization证明
+- Wadim Zudilin，[Well-poised hypergeometric service for diophantine problems of zeta values](https://www.numdam.org/item/JTNB_2003__15_2_593_0.pdf)，JTNB15(2)，2003，593–626。端点分母稿仅列作特殊超几何整性背景，自足普遍模证明不借此移植实际entry整性
