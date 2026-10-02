@@ -1,0 +1,23 @@
+{"kind": "source_hashes", "hashes": {"TWO_PRIME_RECTANGULAR_LEMMA_AND_COUPLING_OBSTRUCTION.md": "6d0a64289500be5c3cbbd089718c7b888b37a32f91909c37edff8709bc32ede9", "check_two_prime_obstruction.py": "6e5b34068c7efca8ac2d9f68a16b347aa5ec4f0a3e22c51dfd6b14174a0dba16", "exact-check-results.json": "3a0452e883f0d1ca3e5e80aae3e32d871a9268f68260bca82883c136dad513bf"}}
+{"kind": "anchored_components", "tested_moduli": 385, "maximum": 400, "includes_m1": true}
+{"kind": "exact_convolution_rectangular_rank", "m": 1, "rows": 2, "rank": 0}
+{"kind": "exact_convolution_rectangular_rank", "m": 2, "rows": 4, "rank": 1}
+{"kind": "exact_convolution_rectangular_rank", "m": 3, "rows": 4, "rank": 2}
+{"kind": "exact_convolution_rectangular_rank", "m": 5, "rows": 8, "rank": 4}
+{"kind": "exact_convolution_rectangular_rank", "m": 6, "rows": 8, "rank": 5}
+{"kind": "exact_convolution_rectangular_rank", "m": 8, "rows": 16, "rank": 7}
+{"kind": "exact_convolution_rectangular_rank", "m": 9, "rows": 12, "rank": 8}
+{"kind": "exact_convolution_rectangular_rank", "m": 15, "rows": 16, "rank": 14}
+{"kind": "exact_convolution_rectangular_rank", "m": 21, "rows": 24, "rank": 20}
+{"kind": "exact_convolution_rectangular_rank", "m": 30, "rows": 32, "rank": 29}
+{"kind": "exact_convolution_rectangular_rank", "m": 35, "rows": 48, "rank": 34}
+{"kind": "exact_convolution_rectangular_rank", "m": 45, "rows": 48, "rank": 44}
+{"kind": "exact_convolution_rectangular_rank", "m": 60, "rows": 64, "rank": 59}
+{"kind": "exact_convolution_rectangular_rank", "m": 77, "rows": 120, "rank": 76}
+{"kind": "exact_convolution_rectangular_rank", "m": 99, "rows": 120, "rank": 98}
+{"kind": "exact_convolution_rectangular_rank", "m": 143, "rows": 240, "rank": 142}
+{"kind": "weak_decomposition_exact", "upper_half_G": {"3": 45, "5": 15, "9": -5, "15": -34, "21": -13, "25": 48, "27": 10}}
+{"kind": "full_coupled_distribution", "RH_at_1": "-1081/40", "p3_tail_start": 1, "p3_period": 4, "p5_tail_start": 1, "p5_period": 2}
+{"kind": "original_product_remainder", "normalization": "64*i*T_M(q)", "remainder": "136*x**15 + 452*x**14 - 56*x**12 - 488*x**11 - 912*x**10 - 488*x**9 + 508*x**6 - 452*x**4 + 488*x + 428", "constant": 428, "cotangent_crosscheck": true}
+{"kind": "source_hashes_unchanged"}
+{"status": "PASS", "reported_groups": 22}

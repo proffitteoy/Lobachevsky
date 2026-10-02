@@ -1,0 +1,104 @@
+{
+  "date": "2026-10-02",
+  "repository": "proffitteoy/Lobachevsky",
+  "input_commit": "9c8aad0397b4380bd75a7930fe4b8a684bc51fbd",
+  "path_base": "repository root",
+  "existing_inputs": [
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md",
+      "sha256": "251f6c4fa4b8b99e77f77776ee5b5fea3fe45c930f34dae9655711a14a6749dd",
+      "git_blob_sha": "3762e76236960d9c3bea53a77eb0124495ba97c6",
+      "bytes": 7168,
+      "source_commit": "9c8aad0397b4380bd75a7930fe4b8a684bc51fbd"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md",
+      "sha256": "989716a798b4d8ccf2018dc4eb9dd119c913f4a59037e62de662689e3c075c7c",
+      "git_blob_sha": "0876b28a7ab80576732837e7a4bfa3a05a25c367",
+      "bytes": 8609,
+      "source_commit": "9c8aad0397b4380bd75a7930fe4b8a684bc51fbd",
+      "reviewed_snapshot_sha256": "1442ce5b355223635fb076714e4e2a0976a4d41f8b0e4f00fdc8d0b8eb0c4c16"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-independent-audit-20261002/AUDIT.md",
+      "sha256": "60fc73b8dd530090dee84d00c0f15b3d8f54705c302ac049e07ed6da935a19f5",
+      "git_blob_sha": "2051fd46db11635b9f7002028e339722c13d1a2d",
+      "bytes": 13314,
+      "source_commit": "9c8aad0397b4380bd75a7930fe4b8a684bc51fbd",
+      "reviewed_snapshot_sha256": "da035174b5164872fb2dbb7652ad8605eb9ed1b09f3304919ded1a3388027546"
+    }
+  ],
+  "reviewed_to_current_changes": [
+    {
+      "repository_path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/TWO_PRIME_RECTANGULAR_LEMMA_AND_COUPLING_OBSTRUCTION.md",
+      "reviewed_snapshot_sha256": "f162d5995b75332bfcbc7d3f17958c5438c45a6b80961a92cc35866d34a67a69",
+      "sha256": "6d0a64289500be5c3cbbd089718c7b888b37a32f91909c37edff8709bc32ede9",
+      "change": "Introductory review-status metadata only; mathematical body unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/README.md",
+      "reviewed_snapshot_sha256": "fb24b21c585c8278f96b7dd1506de2685e3a62dfc6de01afccb4ea9b9a194d64",
+      "sha256": "fcf81ce6cfdecf1a6b9c4188964068e3e643ac766c83f3d48aa4039599bd99d0",
+      "change": "Review-status metadata only"
+    },
+    {
+      "repository_path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-two-prime-rectangular-independent-audit-20261002/AUDIT.md",
+      "reviewed_snapshot_sha256": "4f819546abe91d7d04b17b1d6cc1d7e220ac968d74df1ebf038ae6ffa3396a35",
+      "sha256": "a562dd516077adfe8a7e21930714945a58ad9aa8436c464131e8457d401cbc5a",
+      "change": "Source-provenance wording only"
+    },
+    {
+      "repository_path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-two-prime-rectangular-independent-audit-20261002/AUDIT.md",
+      "reviewed_snapshot_sha256": "a562dd516077adfe8a7e21930714945a58ad9aa8436c464131e8457d401cbc5a",
+      "sha256": "d3f263c5a6a14a7433a6291fa87a0fd66724451ef0fc871df172fb8522290f9d",
+      "change": "Source-provenance wording only; scientific audit sections unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-two-prime-rectangular-independent-audit-20261002/independent_checks.py",
+      "reviewed_snapshot_sha256": "f188baade0281a30822feec2506c6daa2b6003aef81a7af7590e3680bf8552c8",
+      "sha256": "72eeefaac696827d52bdc44a69157e7dd257355bca6814c7be52fe44647ba3b5",
+      "change": "Manuscript metadata fingerprint only; all mathematical checker logic unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/PROVENANCE.json",
+      "reviewed_snapshot_sha256": "55e865369004e9c8e7d5c9af055dd8701eb10b1f5d156a5ebe7d495fbb330623",
+      "sha256": "49d592b9bf450bda6c6c0ce10c576cbf053444244cdad7e4290fb597035aa320",
+      "change": "Scientific provenance: repository-relative existing inputs, accepted scope, and separate reviewed/current fingerprints"
+    },
+    {
+      "repository_path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-two-prime-rectangular-independent-audit-20261002/independent-check-results.json",
+      "reviewed_snapshot_sha256": "dd085fa5ca88cbce50c0f0d9e20b96b2830277a52f9fdf8d5922fd5bc7bf96fb",
+      "sha256": "9d018ac32ec0b3c37a730b956b9c2aa297b47a2c13164e34806bdf69cdbce323",
+      "change": "Rerun changes only the manuscript fingerprint; all mathematical results unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-two-prime-rectangular-independent-audit-20261002/independent_checks.out",
+      "reviewed_snapshot_sha256": "ed6750369cb7c97d1da08cc97a778bbbf93abc9f5161dafeaaab245c5837277e",
+      "sha256": "8e7eeee78b83abd2a9d697754577de3645d015e72b4fcb56b50b111ab14a18f5",
+      "change": "Rerun changes only the manuscript fingerprint; all mathematical results unchanged"
+    }
+  ],
+  "proof_mathematics_unchanged": true,
+  "checker_mathematics_unchanged": true,
+  "author_checker_byte_identical": true,
+  "exact_checks": [
+    {
+      "script": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/check_two_prime_obstruction.py",
+      "status": "passed",
+      "exact_checks_or_groups": 24,
+      "result_difference": "None"
+    },
+    {
+      "script": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-two-prime-rectangular-independent-audit-20261002/independent_checks.py",
+      "status": "passed",
+      "exact_checks_or_groups": 22,
+      "result_difference": "Manuscript fingerprint only; all mathematical records unchanged"
+    }
+  ],
+  "scope": "Independently accepted uniform two-prime rectangular uniqueness and exact obstruction to sufficiency of a weakened distribution decomposition.",
+  "limits": [
+    "No actual coefficient injectivity theorem for arbitrary two-odd-prime moduli",
+    "M=30 example has a nonzero actual coefficient and is not an actual injectivity counterexample",
+    "No original Milnor/Lobachevsky, global connection or CDT result"
+  ]
+}

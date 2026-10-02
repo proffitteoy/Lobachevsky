@@ -1,0 +1,64 @@
+{
+  "checks_passed": 24,
+  "rectangular_ranks": [
+    {
+      "m": 15,
+      "rank": 14,
+      "rows": 16
+    },
+    {
+      "m": 21,
+      "rank": 20,
+      "rows": 24
+    },
+    {
+      "m": 35,
+      "rank": 34,
+      "rows": 48
+    },
+    {
+      "m": 30,
+      "rank": 29,
+      "rows": 32
+    },
+    {
+      "m": 42,
+      "rank": 41,
+      "rows": 48
+    },
+    {
+      "m": 45,
+      "rank": 44,
+      "rows": 48
+    },
+    {
+      "m": 63,
+      "rank": 62,
+      "rows": 72
+    },
+    {
+      "m": 75,
+      "rank": 74,
+      "rows": 80
+    },
+    {
+      "m": 99,
+      "rank": 98,
+      "rows": 120
+    },
+    {
+      "m": 143,
+      "rank": 142,
+      "rows": 240
+    }
+  ],
+  "q": {
+    "1": -5,
+    "7": -17,
+    "11": -1,
+    "13": 3
+  },
+  "corrected_RH_at_1": "-1081/40",
+  "actual_remainder": "136*X**15 + 452*X**14 - 56*X**12 - 488*X**11 - 912*X**10 - 488*X**9 + 508*X**6 - 452*X**4 + 488*X + 428",
+  "verdict": "Two-prime rectangular lemma supported by exact regressions; weaker decomposition does not imply actual coefficient vanishing."
+}
