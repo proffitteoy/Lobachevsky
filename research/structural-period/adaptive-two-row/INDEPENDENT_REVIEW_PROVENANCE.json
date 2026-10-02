@@ -1,0 +1,73 @@
+{
+  "date_utc": "2026-10-02",
+  "status": "passed within the explicitly bounded claims; no proof of Milnor original conjecture",
+  "initial_main_sha256": "b489224ff96ddb7992486b77ba4132fe7471bdacbcaafe93c074275c59c5b4db",
+  "reviewed_files": [
+    {
+      "path": "ADAPTIVE_TWO_ROW_CONTENT_AND_SIGNED_GAIN_ZH.md",
+      "bytes": 22459,
+      "sha256": "5585f7ea6e272cb9b9c6bb677a33e40fc08db98f56381228e072d9c82c214d4b"
+    },
+    {
+      "path": "Q_ADAPTIVE_AND_ACTUAL_CONTENT_ADDENDUM_ZH.md",
+      "bytes": 6137,
+      "sha256": "9322377134c9000d7162bb50ae66ede9aa2c1f089d287390337e3c91c89817f5"
+    },
+    {
+      "path": "check_two_row.py",
+      "bytes": 6898,
+      "sha256": "d2b79f8e419d3fa7c871f31f306313f2fe83df925d7b2a086ddffe93cb296032"
+    },
+    {
+      "path": "check_signed_budget.py",
+      "bytes": 4418,
+      "sha256": "a25b7d305f066dd2a66e344b894816809bbae3585233db045d6a053b42aa0171"
+    },
+    {
+      "path": "exact-checks.json",
+      "bytes": 48511,
+      "sha256": "69aad36d6d2345b4d0f79e0744ff03e8b57ba05d78ebf29e17fa44fcd7a5cfa3"
+    },
+    {
+      "path": "signed-budget-checks.json",
+      "bytes": 97774,
+      "sha256": "22ab092ed586650b52b862767300694232e29d832a369d1e986c0c00ee74e267"
+    },
+    {
+      "path": "INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 12723,
+      "sha256": "eefe5804f36b3b0b3da05e951e365ba97e7d768f88570e37f5aa73cdc8bc4d1a"
+    }
+  ],
+  "replayed": [
+    "python check_two_row.py",
+    "python check_signed_budget.py"
+  ],
+  "replay_environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "source_ref": "113a3354b5a32c24ad41f1199f60ead2c9394190",
+  "source_verification": "Both source Type-I files independently read via read-only GitHub contents API at exact ref and compared byte-for-byte to local copies; Git blob and SHA-256 computed locally. Four listed local mathematical input lengths and hashes also match.",
+  "repairs_reviewed": [
+    "Main LaTeX backslash",
+    "Explicit Q=||q||_1 and epsilon summation parameters",
+    "Exhaustive all-137 triangle certificate outcome count",
+    "Addendum polynomial-cost growth restricted to r>=2"
+  ],
+  "test_counts": {
+    "actual_cases": 28,
+    "full_smith_saturation": 28,
+    "intermediate_index_and_projection": 168,
+    "primitive_rows": 137,
+    "exact_denominator_formula": 137,
+    "common_unit_certificate_invariance": 137,
+    "triangle_certificate_less_than_one": 0,
+    "exact_signed_kernel_identity": 7
+  },
+  "signed_cases": 4,
+  "signed_certificate_improvements": 3,
+  "signed_certificates_below_one": 0,
+  "remote_writes": false,
+  "scope_note": "General Smith/CRT/projection conclusions are proved algebraically; finite arithmetic cases do not establish asymptotic content, primitive height bounds, or a winning infinite subsequence."
+}

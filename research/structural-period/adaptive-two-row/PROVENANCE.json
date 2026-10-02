@@ -1,0 +1,45 @@
+{
+  "date_utc": "2026-10-02",
+  "verified_repository_ref": "113a3354b5a32c24ad41f1199f60ead2c9394190",
+  "repository_ref_verification": "read-only GitHub Git tree API; truncated=false",
+  "sources": [
+    {
+      "path": "sources/ERROR_SLOPE_RESULTS_ZH.md",
+      "bytes": 18938,
+      "git_blob": "679edf3a3d5795347573befb41b967bc764c8f21",
+      "sha256": "1245803dc915916a0329cde618cb750416808821d1333169bf3942612c4e98f9"
+    },
+    {
+      "path": "sources/GLOBAL_FILTER_RESULTS_ZH.md",
+      "bytes": 23462,
+      "git_blob": "b6bb0f4e3d09b280c4018e2bdaf582bb48b3a179",
+      "sha256": "69c6f1188eb490120f185eaa3a6ce10bc607387ae443108f10cbcb713e4b6cff"
+    }
+  ],
+  "local_mathematical_inputs": [
+    {
+      "path": "scalar-content-recurrence/SCALAR_CASORATIAN_CONTENT_RECURRENCE_ZH.md",
+      "bytes": 13289,
+      "sha256": "454a90f050205676b946298985c77bfe91ca5e7b6001da0107b00d49839329dc"
+    },
+    {
+      "path": "actual-projection-dynamics/sources/02-algebraic-approximation.md",
+      "bytes": 2257,
+      "sha256": "4b2057c82f05ed29f963557e3550dd7e04f15d0c3f41ff376ea099492d0642c7"
+    },
+    {
+      "path": "actual-projection-dynamics/sources/03-rodrigues-family.md",
+      "bytes": 5787,
+      "sha256": "e30188c94594b5776b66d16b4df63c0f6356c22317756f77129d7ce099e8b90c"
+    },
+    {
+      "path": "actual-projection-dynamics/sources/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md",
+      "bytes": 14606,
+      "sha256": "d51e16367d8382a98078232c54601f0959e998925e7bb8f395d37b1c4a005b62"
+    }
+  ],
+  "review_status": "Core manuscript and addendum independently reviewed and passed within bounded claims",
+  "remote_writes": false,
+  "claims": "Subexponential signed gain and exact two-row ideal/lattice reductions; no winning full certificate or conjecture proof.",
+  "independent_review_provenance": "INDEPENDENT_REVIEW_PROVENANCE.json"
+}
