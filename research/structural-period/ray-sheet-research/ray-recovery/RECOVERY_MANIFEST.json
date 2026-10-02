@@ -1,0 +1,133 @@
+{
+  "kind": "actual_recovery_inventory",
+  "date_utc": "2026-10-02",
+  "original_artifacts": [
+    {
+      "family": "ray",
+      "original_name": "ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH.md",
+      "expected_bytes": 31424,
+      "expected_sha256": "2a8ef38f8c27de414a63667c62b03efe09d87550671da1864d59605904b73812",
+      "recovered_path": null,
+      "status": "original_bytes_not_recovered"
+    },
+    {
+      "family": "ray",
+      "original_name": "PROVENANCE.json",
+      "expected_bytes": 6532,
+      "expected_sha256": "a81463e09a035af566af47a790501840ec099d121196865f848da5010c719e7c",
+      "recovered_path": "RAY_PROVENANCE_ORIGINAL.json",
+      "actual_bytes": 6532,
+      "actual_sha256": "a81463e09a035af566af47a790501840ec099d121196865f848da5010c719e7c",
+      "status": "exact_original_byte_match"
+    },
+    {
+      "family": "ray",
+      "original_name": "check_ray_connection_exact.py",
+      "expected_bytes": 5973,
+      "expected_sha256": "eb3501935bf4a5b7729bf008d456dcd0d44ebd8ffd2272ce8713c2ece107bb61",
+      "recovered_path": null,
+      "status": "original_bytes_not_recovered"
+    },
+    {
+      "family": "ray",
+      "original_name": "exact-checks.json",
+      "expected_bytes": 1329,
+      "expected_sha256": "8c19c697e6b54e7f4eee2404ef27b1089e5136ce88223a319e98db79eef4d1e9",
+      "recovered_path": null,
+      "status": "original_bytes_not_recovered"
+    },
+    {
+      "family": "multivalent",
+      "original_name": "MULTIVALENT_CDT_MARGIN_AND_REGISTERED_VALUE_BOUND_ZH.md",
+      "expected_bytes": 12223,
+      "expected_sha256": "9f69297e8a83699aa12f7d03cff50deb173eb752bfdbf0bbfabbf8eb4c39aa64",
+      "recovered_path": "MULTIVALENT_CDT_MARGIN_AND_REGISTERED_VALUE_BOUND_ZH.md",
+      "actual_bytes": 12223,
+      "actual_sha256": "9f69297e8a83699aa12f7d03cff50deb173eb752bfdbf0bbfabbf8eb4c39aa64",
+      "status": "exact_original_byte_match"
+    },
+    {
+      "family": "multivalent",
+      "original_name": "PROVENANCE.json",
+      "expected_bytes": 4673,
+      "expected_sha256": "30c92b592c6ba8e7ea437e8a99664bd0979e9af603bfd493b70517bb1773b52f",
+      "recovered_path": null,
+      "status": "original_bytes_not_recovered"
+    },
+    {
+      "family": "multivalent",
+      "original_name": "check_multivalent_margin_exact.py",
+      "expected_bytes": 2959,
+      "expected_sha256": "a3b2e72052504e7fb00a814a794e45be1915241009edf29f4d13e80fce243a08",
+      "recovered_path": null,
+      "status": "original_bytes_not_recovered"
+    },
+    {
+      "family": "multivalent",
+      "original_name": "exact-checks.json",
+      "expected_bytes": 565,
+      "expected_sha256": "0ddcb317408cc5f81f938e11a58161ea956c64440928477a2827778bc6a725f4",
+      "recovered_path": null,
+      "status": "original_bytes_not_recovered"
+    }
+  ],
+  "current_files": [
+    {
+      "path": "ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "bytes": 20715,
+      "sha256": "aaf6dfca18f4609fd95a51bd11a14ad0679727779ba69cd7fba357f10df3c937"
+    },
+    {
+      "path": "MULTIVALENT_CDT_MARGIN_AND_REGISTERED_VALUE_BOUND_ZH.md",
+      "bytes": 12223,
+      "sha256": "9f69297e8a83699aa12f7d03cff50deb173eb752bfdbf0bbfabbf8eb4c39aa64"
+    },
+    {
+      "path": "ORIGINAL_HASH_RECORDS.json",
+      "bytes": 1191,
+      "sha256": "dfe0e00335d853bd18bf8cecb01c769b5d295762564b2c74b1a4f9950c34178f"
+    },
+    {
+      "path": "PEARSON_SOURCE_ORIGINAL.md",
+      "bytes": 21788,
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b"
+    },
+    {
+      "path": "PROVENANCE_RECONSTRUCTED.json",
+      "bytes": 2464,
+      "sha256": "c6d72e1861d37e15cfd70708ee82faaf029fbcf040523b4b275f3e510b135d41"
+    },
+    {
+      "path": "RAY_FRAGMENT_ORIGINAL_LINES_300_415.txt",
+      "bytes": 8123,
+      "sha256": "ebc142adf8f5400e79b5d07d83851222559346936c9a6465c3d6b881bf58d7bd"
+    },
+    {
+      "path": "RAY_PROVENANCE_ORIGINAL.json",
+      "bytes": 6532,
+      "sha256": "a81463e09a035af566af47a790501840ec099d121196865f848da5010c719e7c"
+    },
+    {
+      "path": "RECOVERY_STATUS.md",
+      "bytes": 3542,
+      "sha256": "53ac903dfdbf2c71a5480df26d6d9a6b1063f2ca20481a521bcc1aaf4d270d3c"
+    },
+    {
+      "path": "build_recovery_manifest.py",
+      "bytes": 2524,
+      "sha256": "6f95620fb010d56272c3a059bef731a42e3c837114acd573d107c7bc3d118b92"
+    },
+    {
+      "path": "check_reconstructed_artifacts.py",
+      "bytes": 5005,
+      "sha256": "363a0453b3c8f8d5c62469317a1e5ce272c383cbb985e807094df8c645a8aa67"
+    },
+    {
+      "path": "reconstruction-checks.json",
+      "bytes": 937,
+      "sha256": "0db521d1352c604ff8bb74d416b9be1f2abf110ec406c23bf442f65a2eb99463"
+    }
+  ],
+  "review_scope": "Original ray was pending independent review; recovery QA is new and does not reproduce missing original QA scripts.",
+  "no_remote_writes": true
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-01",
+  "status": "Original general proofs and exact QA frozen for independent review; no publication performed",
+  "scope": "Actual N=k,J=2k scalar G-functions; explicit all-place prefix denominator; exact signed period coefficient saddle; one physical-period nonmeromorphic branch deletion; universal four-point ray system; conjugate-scaled rational trace package with g+1 independent functions and a fully paid standard CDT denominator array. No winning multivalent energy inequality.",
+  "files": [
+    {
+      "path": "lobachevsky-hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md",
+      "role": "frozen_input",
+      "bytes": 14661,
+      "sha256": "076fc53d8b2ea61e464196784a8e892f92ff46fb08e39e4b269bcd1ad042e10b"
+    },
+    {
+      "path": "lobachevsky-good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15952,
+      "sha256": "e04a398b8d3db314a5d8fd6d8829b25088944c85ab197873feca6bbecb08cbdb"
+    },
+    {
+      "path": "lobachevsky-mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md",
+      "role": "frozen_input",
+      "bytes": 15280,
+      "sha256": "f3cc4b17cdec3ed7ffaf2ed8f315656787a4d3ff853f5bd19f538eb072f233bb"
+    },
+    {
+      "path": "lobachevsky-pearson-fixed-system/ACTUAL_PEARSON_SOURCES_AND_FIXED_PARAMETER_SYSTEM_ZH.md",
+      "role": "frozen_input",
+      "bytes": 21788,
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b"
+    },
+    {
+      "path": "lobachevsky-pearson-fixed-system/check_pearson_fixed_system_exact.py",
+      "role": "frozen_input",
+      "bytes": 8416,
+      "sha256": "01df77828360b665530e6b4345169f5345444088ab0d99484e0dee71d3f8f29a"
+    },
+    {
+      "path": "lobachevsky-reconsideration/CDT_Q_BRANCH_DESCENT_CHECK_ZH.md",
+      "role": "frozen_input",
+      "bytes": 11624,
+      "sha256": "5759979a6d83eee98c2670b174a1344b0597d87fbedff8c03484d936f33f3ef0"
+    },
+    {
+      "path": "lobachevsky-ray-connection-germ/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH.md",
+      "role": "new_local_output",
+      "bytes": 31424,
+      "sha256": "2a8ef38f8c27de414a63667c62b03efe09d87550671da1864d59605904b73812"
+    },
+    {
+      "path": "lobachevsky-ray-connection-germ/check_ray_connection_exact.py",
+      "role": "new_local_output",
+      "bytes": 5973,
+      "sha256": "eb3501935bf4a5b7729bf008d456dcd0d44ebd8ffd2272ce8713c2ece107bb61"
+    },
+    {
+      "path": "lobachevsky-ray-connection-germ/exact-checks.json",
+      "role": "new_local_output",
+      "bytes": 1329,
+      "sha256": "8c19c697e6b54e7f4eee2404ef27b1089e5136ce88223a319e98db79eef4d1e9"
+    }
+  ],
+  "parent_provenance": {
+    "reviewed_fixed_system_commit_reported_by_parent": "e098b0c4e51dcc03fcc463fd9337e5a4dd08e589",
+    "qualification": "No remote HEAD is independently asserted; exact local source files are hashed above.",
+    "root_contributions": [
+      "Suggested the common-good trace package H_j=Tr(alpha^j a(alpha z)); its unique-point/Vandermonde independence is proved in section 11.3",
+      "Required explicit q-dependent paid d, normalization costs, initial-chart protection, and common-good-domain quantifiers"
+    ]
+  },
+  "primary_literature": [
+    {
+      "url": "https://www.math.uchicago.edu/~fcale/papers/L2chi.pdf",
+      "tool_observed_pages": 220,
+      "sections": [
+        "Theorem 2.5.1",
+        "Theorem 2.7.1",
+        "Basic Remark 2.11.1",
+        "Lemma 11.1.4"
+      ],
+      "use": "Checked rational-series, independence, denominator-array, common pullback and strict-energy hypotheses; no successful application is claimed"
+    },
+    {
+      "url": "https://dlmf.nist.gov/4.36.E1",
+      "use": "Euler product for sinh in the boundary-saddle dominated-convergence argument"
+    }
+  ],
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python check_ray_connection_exact.py",
+    "status": "passed",
+    "counts": {
+      "all_coefficient_coordinate_denominator_caps": 300,
+      "positive_period_coefficients_and_caps": 240,
+      "full_alternating_residue_vs_positive_coefficient": 240,
+      "exact_rational_ray_parameter_transfers": 16,
+      "fixed_degree_gamma_normalized_ray": 96,
+      "exact_saddle_root_intervals": 3,
+      "rigorous_dominant_vs_continuous_gap": 1,
+      "four_growth_clusters_separated_by_three_halves": 4,
+      "conjugate_separated_rational_trace_same_cap": 60,
+      "full_rational_package_standard_lcm_rows": 60,
+      "limiting_quotient_algebra_and_double_16_mode": 3
+    },
+    "total_counted_checks": 1023,
+    "period_numerics": false,
+    "floating_proof_steps": false,
+    "helper_binding": "The QA imports only the definitions before the test loops of the frozen fixed-system QA and asserts its full SHA256 before loading."
+  },
+  "logical_qualifications": [
+    "Only Xi_id=0 is used as the original physical-embedding relation; each other real Xi_sigma is defined separately",
+    "All Fourier orientations share a fixed d chosen for that fixed q; no uniform bound in q or q-independent finite d range is claimed",
+    "The factor (k+1)^(-2d) and the resulting LCM exponent 2d and array cost 4d are fully paid",
+    "G-function status uses explicit prefix denominator and all coefficient-embedding growth, not P-recursiveness alone",
+    "The positive coefficient formula equals the complete alternating residue sum B_k, not its total variation",
+    "Nonmeromorphic branch deletion is proved by exact connection plus radial derivative divergence",
+    "The four-point set concerns possible system singularities; it does not erase all monodromy branches",
+    "Conjugate-dependent integral variable scaling precedes trace; same-variable scalar restriction alone is not claimed to preserve one-embedding deletion",
+    "The rational trace package pays all 4g scaled points and the archimedean alpha scale; it does not preserve the full original large disk",
+    "The g+1 common-good package excludes H_B; H_B remains singular at the deleted point",
+    "The explicit integer variable scale Q_M pays fixed-prime exponential denominators and shrinks all analytic points accordingly",
+    "The scalar norm and univalent obstructions apply only to the displayed certificates and normalizations",
+    "No winning multivalent pullback/energy inequality, new conjecture proof, or general impossibility theorem is claimed",
+    "No remote writes, publication, frozen input modifications, or third-party source-code execution"
+  ]
+}

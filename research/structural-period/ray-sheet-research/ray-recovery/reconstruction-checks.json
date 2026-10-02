@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "kind": "new_exact_recovery_QA_not_original_script_replay",
+  "counts": {
+    "limit_quotient_matrix_entries": 25,
+    "limit_characteristic": 1,
+    "R_at_zero": 1,
+    "R_derivative_at_zero": 1,
+    "exact_root_brackets": 3,
+    "actual_B_positive_coefficient": 27,
+    "actual_B_strict_positive": 27,
+    "gamma_ratio": 27,
+    "B_LCM_integrality": 27,
+    "bivalent_difference_factorization": 1,
+    "bivalent_Mobius_form": 1,
+    "two_actual_preimages": 2,
+    "exact_minimum_beta": 1,
+    "Gamma_quarter_bound": 2,
+    "Landau_constant_bound": 1,
+    "CDT_array_weight": 448,
+    "CDT_array_positive": 448,
+    "recovered_multivalent_original_hash": 1
+  },
+  "total_assertions": 1044,
+  "scope": "finite exact algebra and hash check only; no finite-check-to-general-proof inference",
+  "original_recorded_QA_counts": {
+    "ray": 1023,
+    "multivalent": 3143
+  },
+  "original_scripts_recovered": false
+}

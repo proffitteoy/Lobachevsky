@@ -1,0 +1,49 @@
+{
+  "scope": "Focused exact Section 9 identities; not a complete ray-paper audit",
+  "status": "passed",
+  "counted_assertions": 38,
+  "pearson_source_sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b",
+  "reviewed_ray_text_sha256_from_pretransition_read": "2a8ef38f8c27de414a63667c62b03efe09d87550671da1864d59605904b73812",
+  "normalized_pearson_limit": "-8*y**10 + 20*y**8 + 48*y**6 + 4*y**4",
+  "geronimus_denominator_limit": 64,
+  "homogeneous_limit_matrix": [
+    [
+      16,
+      -88,
+      132144,
+      1615976,
+      1061680
+    ],
+    [
+      0,
+      16,
+      530752,
+      6502224,
+      4270176
+    ],
+    [
+      0,
+      0,
+      2135104,
+      26151808,
+      17177664
+    ],
+    [
+      0,
+      0,
+      8588832,
+      105201088,
+      69095968
+    ],
+    [
+      0,
+      0,
+      34547984,
+      423164640,
+      277941008
+    ]
+  ],
+  "characteristic_polynomial": "(lambda - 16)**2*(lambda**3 - 385277200*lambda**2 + 707092545536*lambda - 17592186044416)",
+  "source_limit": "16 I_(2M-2); source-to-moment limit zero",
+  "analytic_qualification": "0 remains a possible system singularity on other sheets"
+}

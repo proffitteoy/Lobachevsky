@@ -1,0 +1,11 @@
+{
+  "coefficient_identity_assertions": 120,
+  "critical_polynomial_verified": true,
+  "morse_nondegeneracy_verified": true,
+  "b2_first": [
+    "29160",
+    "7556976000000",
+    "1662220176886269000000",
+    "384130647151491471912705024000"
+  ]
+}

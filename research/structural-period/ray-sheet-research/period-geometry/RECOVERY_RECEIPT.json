@@ -1,0 +1,25 @@
+{
+  "recovered_at_utc": "2026-10-02T01:18:36Z",
+  "recovery_method": "Exact reconstruction from retained complete file-creation commands and the subsequent T0 correction; no new mathematical research",
+  "original_directory_available": false,
+  "checker_rerun_during_recovery": false,
+  "files": {
+    "EXACT_PERIOD_AND_SHEET_ACCESS.md": {
+      "bytes": 14786,
+      "sha256": "12b7e787595c895dd6f98e8cd9f7087cc49b79aee453efd8aa4ad47ba20b5a2d",
+      "verification": "Matches the original final report hash supplied by the parent"
+    },
+    "check_period.py": {
+      "bytes": 1434,
+      "sha256": "1fa3b800c10fb6c305d3aaefbd8373626357960d9de1a94b13f79eabd3bffb0e",
+      "verification": "Matches the original checker hash retained from the original completed tool output"
+    },
+    "exact-checks.json": {
+      "bytes": 247,
+      "sha256": "deda618f15f4341f0c5304436294f844c04a8063d94bd7e6deb7b6f99c93711b",
+      "verification": "Reconstructed verbatim from the original completed run output, not independently rerun during recovery"
+    }
+  },
+  "original_frozen_source_sha256": "2a8ef38f8c27de414a63667c62b03efe09d87550671da1864d59605904b73812",
+  "delivery": "Root confirmed direct access to the shared /tmp recovered files. Partial chat base64 delivery was abandoned and must not be used."
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "recovery_provenance_not_original_manifest",
+  "date_utc": "2026-10-02",
+  "requested_scope": "Recover the two frozen reports, their proof text, provenance and QA; no new research and no remote writes.",
+  "source_loss": "The former /workspace/shared directory is absent in the transitioned environment.",
+  "recovery_inputs": [
+    "Retained detailed completed mathematical content in the author's conversation context",
+    "Full completed multivalent report tool output retained by analyze_meromorphic_sheet_access",
+    "Full completed ray report tool outputs retained by review_ray_germ_proofs",
+    "Published exact Pearson source retrieved read-only and hash-verified by review_ray_germ_proofs"
+  ],
+  "original_hashes": "See ORIGINAL_HASH_RECORDS.json; records alone are not evidence of recovered bytes.",
+  "new_QA": {
+    "script": "check_reconstructed_artifacts.py",
+    "result": "reconstruction-checks.json",
+    "assertions": 1044,
+    "scope": "Exact finite algebra, coefficient/residue identity samples, positivity, factorial normalization, quotient-algebra limiting matrix, bivalent identities, CDT row weights and original multivalent hash.",
+    "excluded": [
+      "No claim to have reproduced the original QA scripts byte-for-byte",
+      "No finite-check-to-general-proof inference",
+      "No numerical evaluation of the transcendental periods",
+      "No claim of a winning CDT energy inequality"
+    ]
+  },
+  "mathematical_scope_preserved": [
+    "Only Xi_id=0 is assumed; other embedded real periods remain independent analytic constants.",
+    "Registered system singular values are distinguished from actual nonmeromorphic germs on continuation sheets.",
+    "The fixed d may depend on q, and its LCM/array cost is retained.",
+    "The bivalent candidate has rigorously negative margin.",
+    "The Landau obstruction is restricted to the direct registered-value avoidance protocol.",
+    "The original target and unrestricted multivalent CDT route remain open."
+  ],
+  "review_qualification": "Independent review of the original ray report was pending when the environment changed. Any later independent review is a separate artifact and does not turn a reconstructed file into a byte-matched original.",
+  "primary_sources_recorded_in_original_work": [
+    "https://www.math.uchicago.edu/~fcale/papers/L2chi.pdf",
+    "https://dlmf.nist.gov/4.36.E1",
+    "https://www.acadsci.fi/mathematica/Vol40/vol40pp875-887.pdf"
+  ]
+}

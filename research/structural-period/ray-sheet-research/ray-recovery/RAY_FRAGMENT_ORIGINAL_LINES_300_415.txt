@@ -1,0 +1,116 @@
+
+指定 Ξ=0 因而确实消去一个非亚纯类，使 a 的 Taylor radius 至少扩大到 1/Λ_1；这不是对本来允许的 meromorphic pole 作去除。若某个其它 Ξ_σ≠0，则其 a^σ 仍有同一坏分支；若它也为0，则单独进入对应 g_σ 分支。未假设哪一分支实际发生。
+
+## 8 G-function 条件全部到位
+
+第2节给 a、b 的 D-finiteness；第3节给同时覆盖前 n 项的 exponential denominator；第6–7节和有限个真实 Ξ_σ 给全部 algebraic coefficient embeddings 的 exponential growth bound。故 a、b 满足 Siegel G-function 的通常三项定义。
+
+这个结论是无条件的，不以 Ξ=0 为前提；关系只影响指定 a 的解析分支。g_σ 的 coefficients 在 Ξ_σ 未知时不被冒充为代数 coefficients。
+
+在原反设下 a=g_id，并且 a 是非零、非 rational germ。若 a_id≤2，由 (7.3) 与第6节相同的导数论证，a 在 1/Λ_{a_id} 非亚纯。若 a_id≥3，因为 d≥1，(7.4) 使 a 在1/16 有有限值，而第2d阶导数径向发散，也不可能亚纯。
+
+进一步，在原反设下 {1,a,b} 在 C(z) 上线性独立：在 r_B 取局部非亚纯类先迫 b 的 rational coefficient 恒为0；随后 a 非 rational 迫其余两个 coefficients 为0。乘一个非零 rational function 不会把 b 的非亚纯类变成亚纯，因为反除同一 rational function 即可还原 b。
+
+这只是三个独立连接 germs，不是已经完成的 CDT 好函数包。b 保留 r_B 的坏分支，不能与 a 一起免费使用跨过 r_B 的同一个解析域。
+
+## 9 固定 ray 系统的四个有限非零奇点
+
+本节从已审实际 transfer 推导解析延拓域，不由数值谱猜测。将 ray 状态作 rational k-gauge：
+
+    Z_k=γ_k diag(1,(Mk)^{-2},…,(Mk)^{-8},1,…,1)Y_{k,2k}。
+
+它满足 Z_{k+1}=T̃(k)Z_k，T̃(k)∈Mat_{2M+3}(Q(k))。全部矩阵条目在 k→∞ 有有限极限。
+
+### 9.1 五矩 homogeneous block
+
+把 x=Mky，令 z=y²。原 sourced Pearson 的 homogeneous polynomial，除去共同尺度后，趋向
+
+    y^4[(y−1)^6(y+2)−(y+1)^6(y−2)]
+       =−4z² f(z)。                                (9.1)
+
+所以 limiting five-moment algebra 是
+
+    Q[z]/(z²f(z))。
+
+每个 Geronimus 步在移去共同 (Mk)^{-2} 尺度后趋向除以 4−z；该元素在 quotient algebra 中可逆，因为 f(4)=−1。Christoffel 步在移去 (Mk)^{12} 后趋向乘 (1−z)^6。由 (2.2)，γ ratio 的主项为256/(Mk)^8。因此 homogeneous limit 是该 quotient algebra 上乘
+
+    R(z)=256(1−z)^6/(4−z)²。                        (9.2)
+
+这一步仅需有限六次补矩：其 normalized leading denominators 均非零；Geronimus 的 normalized denominator 趋于64。因而把各步有理公式取极限是合法的，并且不产生隐藏的 chart singularity。
+
+在 moment coordinates 1,z,…,z⁴ 的对偶上，显式矩阵为
+
+    [16, −88, 132144, 1615976, 1061680]
+    [ 0,  16, 530752, 6502224, 4270176]
+    [ 0,   0, 2135104, 26151808, 17177664]
+    [ 0,   0, 8588832, 105201088, 69095968]
+    [ 0,   0, 34547984, 423164640, 277941008]。
+
+R(0)=16、R′(0)=−88，所以0的 double root 给一个非平凡的二阶 Jordan block。其它三个 eigenvalues 正是 Λ_1、Λ_2、Λ_B；它们满足
+
+    Λ³−385277200Λ²+707092545536Λ−17592186044416=0。 (9.3)
+
+### 9.2 Source block 与最高阶 differential coefficient
+
+一个固定 source 节点 k₀∈{1,…,M−1} 的 r、r′ 通道，在一次 ray 步中，共同主尺度为 (Mk)^8/16；其 derivative off-diagonal 相对项是 O(k⁻²)。乘 γ ratio 后，source block 趋于16I。
+
+source 到五矩的 forcing 不改变该谱：A_− 及其一阶导数在固定 k₀ 的增长只为 O(k⁷)，而 normalized Pearson equation 的尺度为 k^{11}，所以该 block 为 O(k⁻⁴)。有限次数的补矩和三次参数步保持这个消失率。下方反向 block 恒为0。
+
+因此 T̃(∞) 的谱为 Λ_B、Λ_1、Λ_2 及重数2M的16。取公共 polynomial denominator Q(k)，写 T̃=P(k)/Q(k)。因为矩阵在∞有有限极限，可取 deg P≤deg Q，且最高系数满足 P_top=Q_top T̃(∞)。
+
+对 generating vector Z(z)=Σ_{k≥1}Z_kz^k，θ=z d/dz，精确有一个只含有限 polynomial boundary 的系统
+
+    [Q(θ−1)I−zP(θ)]Z(z)=polynomial vector。
+
+其最高阶 θ coefficient 为 Q_top(I−zT̃(∞))。所以除0以外，系统只可能在
+
+    r_B=1/Λ_B，r_1=1/Λ_1，r_2=1/Λ_2，r_0=1/16    (9.4)
+
+有有限奇点。恢复固定 d 的 u_d 只需 rational-in-k operations；对应 polynomial differential operations 和其 inhomogeneous inverses，不会产生新的有限非零奇点。a、b、全部 g_σ 因而都能沿避开 (9.4) 的路径继续解析。
+
+这里给的是 actual functions 的可能奇点集合；不声称每个函数在所有这些点都奇异，也不声称指定分支的消去自动传播到所有 monodromy 分支。
+
+## 10 当前 scalar 范数证书的精确限定障碍
+
+本节不是上一轮 growing determinant／TV 障碍的套用。由 (7.1) 及严格增长分离：
+
+- 若 Ξ_σ≠0，a_k^σ∼−Ξ_σ C_B k⁻³Λ_B^k
+- 若 Ξ_σ=0，a_k^σ=g_{σ,k}，其绝对指数率分别是 Λ_1、Λ_2 或16
+
+因此在指定反设下，全部 a_k≠0，并且对每个 σ，
+
+    lim_{k→∞}|a_k^σ|^{1/k}≥16。                    (10.1)
+
+用本文确切的 integral auxiliary number Z_k=D_k a_k∈O_K∖{0}，得到
+
+    liminf_{k→∞} k⁻¹log|Norm Z_k|≥[K:Q]log16>0。    (10.2)
+
+所以“这个 scalar 归一化加上 (3.4) clearing，然后用范数趋零”的协议不能收尾，即使使用 actual signed values。这里没有以正上界代替 actual norm。
+
+范围必须保持准确：(10.2) 没有排除更强的 actual positive content、新的辅助 linear combinations、固定-size minors、不同 slope、CDT 多函数方法或原猜想。特别 (3.4) 不是最优共同内容；进一步可合法除掉的指数因子仍须实际证明。
+
+## 11 CDT 的可用输入与尚未核准的假设
+
+本轮直接阅读 Calegari–Dimitrov–Tang 的 [Theorem 2.5.1、Theorem 2.7.1 与 Lemma 11.1.4](https://www.math.uchicago.edu/~fcale/papers/L2chi.pdf)。其基本 theorem 要求 Q[[z]] 中的 Q(z)-独立函数、指定 denominator array、共同 meromorphic pullback，以及实际严格的 holonomy inequality；holonomicity 只放宽其中一项阈值，不会取消其它 hypotheses。
+
+本稿确实取得该类机制中以前未核准的实际输入：原 growing rational family 的 G-functions、原 period 作为非亚纯连接系数、四点 continuation system，以及单处零关系产生的真实分支消去。没有把 CDT 的特殊 conductor 结论直接搬来。
+
+### 11.1 通过分开共轭奇点得到一个真正的 Q germ
+
+a∈K[[z]]，一般并非 Q[[z]]。同变量的 coefficient projection 仍有旧障碍：取 Q 基 e_j，写 a=Σ_j e_j f_j、f_j∈Q[[z]]，可逆 embedding matrix 说明全部 f_j 在一个共同分支域亚纯，当且仅当全部 a^σ 在该域亚纯。(7.6) 没有给后一个结论。
+
+本稿可以利用已经证明的有限四点集合，改变变量后再取迹。令
+
+    α=10+ζ_M+ζ_M⁻¹∈O_K，α_σ=σ(α)，
+    H_A(z)=Tr_{K/Q}(a(αz))=Σ_σ a^σ(α_σ z)，
+    H_B(z)=Tr_{K/Q}(b(αz))=Σ_σ b(α_σ z)。             (11.1)
+
+所有 α_σ 位于 (8,12)，彼此不同；α_id 最大，因为原角2π/M是 primitive 上半圆的最小角。两者的 Taylor coefficients 都有理，且
+
+    D_n[z^k]H_A∈Z，D_n[z^k]H_B∈Z，1≤k≤n。           (11.2)
+
+原因是 D_na_k∈O_K、α 整，所以 Tr(D_na_kα^k)∈Z；b 的情况相同。没有新增指数型 finite denominator。P-recursiveness 也保持：在 K 的 Q 基上，用乘 α 的固定 companion representation 与第2节系统作 restriction of scalars，即得一个有限维 Q(k) 系统。
+
+### 11.2 所有缩放点严格分离且仅删除指定点
+
+四个增长簇的相邻比值都严格大于3/2。除了第7节的巨大 gap，还可完全有理地核验：u_2∈(−1/10,−1/12)，R(−1/12)>24、R(−1/10)<32，而 Λ_1>R(−1)=16384/25。因此 Λ_2>24=(3/2)16，Λ_1>(3/2)Λ_2。

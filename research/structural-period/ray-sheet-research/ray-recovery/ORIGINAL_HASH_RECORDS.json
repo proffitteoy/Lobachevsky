@@ -1,0 +1,15 @@
+{
+  "status": "historical_records_only_not_recovered_original_bytes",
+  "ray": [
+    {"name":"ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH.md","bytes":31424,"sha256":"2a8ef38f8c27de414a63667c62b03efe09d87550671da1864d59605904b73812"},
+    {"name":"PROVENANCE.json","bytes":6532,"sha256":"a81463e09a035af566af47a790501840ec099d121196865f848da5010c719e7c"},
+    {"name":"check_ray_connection_exact.py","bytes":5973,"sha256":"eb3501935bf4a5b7729bf008d456dcd0d44ebd8ffd2272ce8713c2ece107bb61"},
+    {"name":"exact-checks.json","bytes":1329,"sha256":"8c19c697e6b54e7f4eee2404ef27b1089e5136ce88223a319e98db79eef4d1e9"}
+  ],
+  "multivalent": [
+    {"name":"MULTIVALENT_CDT_MARGIN_AND_REGISTERED_VALUE_BOUND_ZH.md","bytes":12223,"sha256":"9f69297e8a83699aa12f7d03cff50deb173eb752bfdbf0bbfabbf8eb4c39aa64"},
+    {"name":"PROVENANCE.json","bytes":4673,"sha256":"30c92b592c6ba8e7ea437e8a99664bd0979e9af603bfd493b70517bb1773b52f"},
+    {"name":"check_multivalent_margin_exact.py","bytes":2959,"sha256":"a3b2e72052504e7fb00a814a794e45be1915241009edf29f4d13e80fce243a08"},
+    {"name":"exact-checks.json","bytes":565,"sha256":"0ddcb317408cc5f81f938e11a58161ea956c64440928477a2827778bc6a725f4"}
+  ]
+}

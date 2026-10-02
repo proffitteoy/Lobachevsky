@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-02",
+  "status": "New local arguments narrowly independently reviewed: conditional pass. Frozen inputs remain pending their separate audits; no global sheet classification.",
+  "scope": "Actual local log classes at simple saddle points; source-only double ramification at16; exact trace orbit criterion. No global accessible good sheet, no winning CDT margin, no original conjecture proof.",
+  "files": [
+    {
+      "path": "lobachevsky-ray-connection-germ/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH.md",
+      "role": "frozen input, independently awaiting audit",
+      "sha256": "2a8ef38f8c27de414a63667c62b03efe09d87550671da1864d59605904b73812",
+      "bytes": 31424
+    },
+    {
+      "path": "lobachevsky-multivalent-cdt-test/MULTIVALENT_CDT_MARGIN_AND_REGISTERED_VALUE_BOUND_ZH.md",
+      "role": "frozen input, independently awaiting audit",
+      "sha256": "9f69297e8a83699aa12f7d03cff50deb173eb752bfdbf0bbfabbf8eb4c39aa64",
+      "bytes": 12223
+    },
+    {
+      "path": "lobachevsky-actual-sheet-access/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "role": "new conditional local monodromy report",
+      "sha256": "114fbd70c8f3b3448ad6da382530d481ad1423052c0fb9c36da85ca413d7864e",
+      "bytes": 18815
+    },
+    {
+      "path": "lobachevsky-actual-sheet-access/check_actual_sheet_access.py",
+      "role": "new exact QA",
+      "sha256": "9c79fa47544cabc7084ed55145d48e055b9fb6ea0ff723bcd91936a3da1791a0",
+      "bytes": 2625
+    },
+    {
+      "path": "lobachevsky-actual-sheet-access/exact-checks.json",
+      "role": "new exact QA result",
+      "sha256": "9b5a78504e0644a7cd8798ad59ae54d93ff6da1bdc21fbe2ec7cf79f0403e901",
+      "bytes": 760
+    },
+    {
+      "path": "lobachevsky-sheet-access-b-geometry/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "role": "independent companion period geometry",
+      "sha256": "12b7e787595c895dd6f98e8cd9f7087cc49b79aee453efd8aa4ad47ba20b5a2d",
+      "bytes": 14786
+    },
+    {
+      "path": "lobachevsky-sheet-access-b-geometry/check_period.py",
+      "role": "companion exact QA",
+      "sha256": "1fa3b800c10fb6c305d3aaefbd8373626357960d9de1a94b13f79eabd3bffb0e",
+      "bytes": 1434
+    },
+    {
+      "path": "lobachevsky-actual-sheet-access/rechecked-period-geometry.json",
+      "role": "independent rerun of companion exact QA",
+      "sha256": "deda618f15f4341f0c5304436294f844c04a8063d94bd7e6deb7b6f99c93711b",
+      "bytes": 247
+    },
+    {
+      "path": "lobachevsky-actual-sheet-access/LOCAL_LEMMAS_AUDIT.md",
+      "role": "narrow independent audit result",
+      "sha256": "ddc9ced7520e9f2ce70ffec270d05f14b2a59f65b26282ac23ead90d984ae6ca",
+      "bytes": 2075
+    }
+  ],
+  "logical_qualifications": [
+    "Frozen transfer/continuation/asymptotic results remain conditional pending their audits",
+    "Only Xi_id=0 is assumed; all other real periods are separately defined",
+    "Local generator powers, not arbitrary global words, are ruled out",
+    "Monodromy at0 must be included even though initial germs are Taylor",
+    "Source double-ramification theorem is not transferred to fulla",
+    "Clearing16 alone does not escape previously selected two-saddle derivative bounds",
+    "All fixed q-dependent d, Q_M, alpha and tau costs remain",
+    "No remote writes or frozen-source edits"
+  ],
+  "primary_sources": [
+    {
+      "url": "https://math.uchicago.edu/~drinfeld/Hypergeometric_motives/Beukers-Heckman.pdf",
+      "consulted": "Section2, local exponents and Proposition2.8",
+      "use": "Noninteger-excess local hypergeometric basis only; no irreducible global-group classification"
+    }
+  ],
+  "verification": {
+    "own_exact_assertions": 3347,
+    "companion_coefficient_assertions": 120,
+    "period_numerics": false,
+    "numerical_monodromy": false,
+    "global_connection_matrices_computed": false,
+    "narrow_independent_audit": "conditional pass; two explanatory scope insertions applied; original frozen inputs not certified by this audit"
+  }
+}

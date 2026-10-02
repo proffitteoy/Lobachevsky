@@ -1,0 +1,16 @@
+{
+  "frozen_bindings_verified": {
+    "lobachevsky-ray-connection-germ/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH.md": "2a8ef38f8c27de414a63667c62b03efe09d87550671da1864d59605904b73812",
+    "lobachevsky-multivalent-cdt-test/MULTIVALENT_CDT_MARGIN_AND_REGISTERED_VALUE_BOUND_ZH.md": "9f69297e8a83699aa12f7d03cff50deb173eb752bfdbf0bbfabbf8eb4c39aa64"
+  },
+  "counts": {
+    "source_parameter_excess": 216,
+    "source_exact_hypergeometric": 1512,
+    "counterexample_positive_coefficients": 45,
+    "counterexample_prefix_denominator": 1035,
+    "log_class_coefficient_sign": 98,
+    "local_transvection_log_invariance": 441
+  },
+  "total": 3347,
+  "scope": "Exact coefficient/parameter QA, not numerical monodromy and not global sheet classification"
+}

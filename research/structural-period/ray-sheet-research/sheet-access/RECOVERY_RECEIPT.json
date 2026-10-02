@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-02",
+  "reason": "Original /workspace/shared disappeared after execution-environment transition. Reconstructed completed files from retained full write commands, exact patches and full readouts.",
+  "research_rerun": false,
+  "qa_rerun": false,
+  "recovered": [
+    {
+      "file": "ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "bytes": 18815,
+      "sha256": "114fbd70c8f3b3448ad6da382530d481ad1423052c0fb9c36da85ca413d7864e",
+      "status": "matches retained original SHA256 exactly"
+    },
+    {
+      "file": "PROVENANCE.json",
+      "bytes": 3979,
+      "sha256": "b4ed857dc2a6eb08d4a9b174955f309631d6608951b2066694607d665f845484",
+      "status": "matches retained original SHA256 exactly"
+    },
+    {
+      "file": "check_actual_sheet_access.py",
+      "bytes": 2625,
+      "sha256": "9c79fa47544cabc7084ed55145d48e055b9fb6ea0ff723bcd91936a3da1791a0",
+      "status": "matches retained original SHA256 exactly"
+    },
+    {
+      "file": "exact-checks.json",
+      "bytes": 760,
+      "sha256": "9b5a78504e0644a7cd8798ad59ae54d93ff6da1bdc21fbe2ec7cf79f0403e901",
+      "status": "matches retained original SHA256 exactly"
+    },
+    {
+      "file": "rechecked-period-geometry.json",
+      "bytes": 247,
+      "sha256": "deda618f15f4341f0c5304436294f844c04a8063d94bd7e6deb7b6f99c93711b",
+      "status": "matches retained original SHA256 exactly"
+    },
+    {
+      "file": "MULTIVALENT_CDT_MARGIN_AND_REGISTERED_VALUE_BOUND_ZH.md",
+      "bytes": 12223,
+      "sha256": "9f69297e8a83699aa12f7d03cff50deb173eb752bfdbf0bbfabbf8eb4c39aa64",
+      "status": "matches retained original SHA256 exactly"
+    },
+    {
+      "file": "LOCAL_LEMMAS_AUDIT.md",
+      "bytes": 2075,
+      "sha256": "ddc9ced7520e9f2ce70ffec270d05f14b2a59f65b26282ac23ead90d984ae6ca",
+      "status": "complete retained creation command; metadata validated by exact recovered PROVENANCE.json"
+    },
+    {
+      "file": "RAY_PROVENANCE.json",
+      "bytes": 6532,
+      "sha256": "a81463e09a035af566af47a790501840ec099d121196865f848da5010c719e7c",
+      "status": "matches original SHA256 and 6532-byte size retained independently by /root/audit_good_prime_content; confirmed via collaboration message"
+    },
+    {
+      "file": "RAY_LINES_300_415.txt",
+      "bytes": 8123,
+      "sha256": "ebc142adf8f5400e79b5d07d83851222559346936c9a6465c3d6b881bf58d7bd",
+      "status": "complete retained tool-output text; original separate file/fragment hash unavailable"
+    }
+  ],
+  "companion_directory": "/tmp/lobachevsky-sheet-access-b-geometry-recovery",
+  "unrecovered_originals": [
+    "Full frozen ray manuscript recovery is being handled by root source reviewers; a fragment and its full provenance are supplied here",
+    "Original multivalent provenance, checker and exact-checks JSON were never read by this worker"
+  ],
+  "qualification": "Original mathematical/audit statuses are preserved. In particular, actual gauged transfer boundedness and limiting matrix remain conditional on separate ray audit."
+}
