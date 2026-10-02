@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-02",
+  "status": "passed independent mathematical audit; separate audit records final source hashes",
+  "scope": "actual all-branch truncated denominator differences in T_m/3<p<=T_m/2, fixed even M>=10 and fixed integer direction q",
+  "prior_published_commit": "ab5e8b301e9723e39e7c3a5df06c6c931c08c9b4",
+  "input_sha256": {
+    "/workspace/shared/moving-tail-zero-counts-publication-20261002/AVERAGED_UPPER_HALF_THEOREM.md": "46cf1c8ec99c94821dfb3938166d08ccfc7c7eabb5ffa9b23621366f75321050",
+    "/workspace/shared/moving-tail-zero-counts-publication-20261002/independent_audit/AUDIT.md": "a5174c9e35c1f095a1ab8b34e13e3355244968e2c50d813f31123dce87cdb302",
+    "/workspace/shared/moving-tail-zero-counts-publication-20261002/telescoper_e0.json": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+    "/workspace/shared/moving-tail-zero-counts-publication-20261002/telescoper_e1.json": "c4d71b2f2cc42fac49a707bd3c4b5224aa7f6c34e7416a1f764d4756f0ceca0c",
+    "/workspace/shared/bounded-row-content-20261002/BOUNDED_ROW_MOVING_PRIME_CONTENT_ZH.md": "2d9aa4b6ee9678943465a99cafad28a0c4ef89488c26a526a3ecdef78f9d680f",
+    "/workspace/shared/jacobi-tail-arithmetic-20261002/ACTUAL_JACOBI_TAILS.md": "0b99401bbfb818016bbc3b3992c2a548875ec3883d7d19cf81a43b426e80e825"
+  },
+  "certificates": "Copied unchanged from reviewed upper-half package; exact hash equality verified.",
+  "new_method": "Two-source confluent gap determinant, first nonzero Laurent coefficient at infinity, degree O(H), certified coefficient log-height O(H), root count and charged bad-prime log weights.",
+  "verification_policy": "All-order claims rest on displayed proofs. Finite exact replay is implementation verification only, not an extrapolated density theorem.",
+  "remote_changes": "None in preparing this package.",
+  "outstanding_original_costs": [
+    "G_1/G_0 numerator normalization",
+    "sqrt(T_m)<p<=T_m/3 with all branches and weights",
+    "all-conjugate absolute analytic costs",
+    "signed -log m row threshold and stronger original Milnor budget",
+    "exceptional winning subsequences"
+  ]
+}

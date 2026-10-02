@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-02",
+  "verdict": "PASS: corrected actual second-band theorem and confluent lemma",
+  "scope": "All-order recurrence, confluent determinant, degree and coefficient-height, root counting, weighted bad-prime averaging, branch normalization, explicit weight-norm costs. Inherited full arithmetic decomposition accepted as reviewed input. No original Milnor-conjecture claim.",
+  "required_correction": "The prime-uniform raw W_e zero-count assertion now explicitly assumes (A,B)!=(0,0).",
+  "reviewed_sources": {
+    "ACTUAL_SECOND_BAND_THEOREM.md": "f82f5434bc93254454d1e3c172d393bc442a6c4e6e3974bae019f3c288043efe",
+    "confluent/confluent_short_gap_lemma.md": "2218990a352d24d9e6498972594499266c805d001795ebc173de05bdfcdb6e9a",
+    "confluent/verify_confluent_coefficient.py": "f966a5c62eac329f1b6ac3305f5b5a490cbf836cd32bb330fc7a7434eb1454b1",
+    "check_second_band.py": "d05b89fd846a4852a8f63bf5e87558859e138ea6606cb04602a2d4fe501ce64a",
+    "second-band-checks.json": "eb261d30774e219b2b93280123148f34eee692d5b24a4584eb69a353e947b848",
+    "telescoper_e0.json": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+    "telescoper_e1.json": "c4d71b2f2cc42fac49a707bd3c4b5224aa7f6c34e7416a1f764d4756f0ceca0c",
+    "README.md": "c922e0c02b37ad9bb40989221a017c13504a9df41a88b0182bfaa1df130c3082",
+    "PROVENANCE.json": "f6b02a7acbf98677aa60b61f787eea434e9f7bb7f0e51584343c9700a86bf9c5"
+  },
+  "inherited_upper_half_publication_commit": "ab5e8b301e9723e39e7c3a5df06c6c931c08c9b4",
+  "inherited_inputs": {
+    "moving-tail-zero-counts-publication-20261002": {
+      "AVERAGED_UPPER_HALF_THEOREM.md": "46cf1c8ec99c94821dfb3938166d08ccfc7c7eabb5ffa9b23621366f75321050",
+      "independent_audit/AUDIT.md": "a5174c9e35c1f095a1ab8b34e13e3355244968e2c50d813f31123dce87cdb302",
+      "telescoper_e0.json": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+      "telescoper_e1.json": "c4d71b2f2cc42fac49a707bd3c4b5224aa7f6c34e7416a1f764d4756f0ceca0c",
+      "PROVENANCE.json": "24d0d1d771d8d05ab9cd6fe994ae3f3f21a0d0d386cd0140b2047c3020364743"
+    },
+    "bounded-row-content-20261002": {
+      "BOUNDED_ROW_MOVING_PRIME_CONTENT_ZH.md": "2d9aa4b6ee9678943465a99cafad28a0c4ef89488c26a526a3ecdef78f9d680f",
+      "PROVENANCE.json": "822f7fb20c8663eae1ffe689a7a9fea815cdf06ee19a74bc006ef3c4f6e857d4"
+    },
+    "jacobi-tail-arithmetic-20261002": {
+      "ACTUAL_JACOBI_TAILS.md": "0b99401bbfb818016bbc3b3992c2a548875ec3883d7d19cf81a43b426e80e825",
+      "AUDIT.md": "8aa4452a2e81bf3b38d7f603fa8c1bbcfb02ce8e731aa1ac0c6330243ecb978f",
+      "PROVENANCE.json": "1007606604c154e6dcffaf03fc3ff529827ec21e31d9fc378f8ea0cdbcbec51b"
+    }
+  },
+  "certificate_identity_to_reviewed_inputs": true,
+  "producer_replay": "Isolated temporary copy; result JSON byte-identical to producer output.",
+  "confluent_producer_replay": "168 exact cases through H=8.",
+  "independent_replay": "See independent-checks.json; exact polynomial checks plus finite implementation replays only.",
+  "remote_writes": false,
+  "final_wording_note": "Final source metadata refreshed after status changes and deletion of an internal publication-role sentence; no mathematical body changes."
+}

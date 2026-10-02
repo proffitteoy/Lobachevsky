@@ -1,0 +1,4 @@
+PASS: 105 exact coefficient identities for all 1<=a<b<c<=7
+PASS: all limiting determinants vanish and all Schur factors are positive
+PASS: arbitrary top-block first-order perturbations do not change the answer
+K = 46897456405219363125/2251799813685248

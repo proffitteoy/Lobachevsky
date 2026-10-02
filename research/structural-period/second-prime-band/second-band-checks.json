@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "scope": "symbolic leading terms and finite exact recurrence/arithmetic replay only, not a prime-density argument",
+  "counts": {
+    "symbolic_source_leading": 2,
+    "symbolic_g_first_order": 2,
+    "interval_endpoints": 6279,
+    "rational_cutoff_classes": 643,
+    "boundary_units": 20080,
+    "weighted_states": 49220,
+    "p2_integer_domination": 35140,
+    "circular_weight_identity": 1580,
+    "branch_factor_lifts": 288,
+    "p2_all_branch_domination": 1440,
+    "both_weights_zero": 247,
+    "one_weight_zero": 119,
+    "norm_exception_branches": 3
+  },
+  "conductors_modular": [
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    24
+  ],
+  "prime_ceiling_modular": 500,
+  "branch_conductors": [
+    10,
+    12,
+    16,
+    18
+  ],
+  "branch_m_ceiling": 8
+}
