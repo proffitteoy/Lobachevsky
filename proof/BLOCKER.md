@@ -1,6 +1,6 @@
 # 唯一主线缺口：完整分母理想的净量趋零
 
-更新：2026-09-30。**状态：未证。** 本页是 [MAIN](MAIN.md) 第 5 节命题 B 的唯一维护位置。路线探索记录在 [research/status.md](../research/status.md)，不向本页追加候选方法日志。
+阅读导航整理：2026-10-02；数学命题更新：2026-09-30。**状态：未证。** 本页是 [MAIN](MAIN.md) 第 5 节命题 B 的唯一维护位置。当前状态记录在 [research/status.md](../research/status.md)，替代构造见[推进接口](../docs/research-main-direction-action.md)；不向本页追加候选方法日志。
 
 ## 固定对象
 

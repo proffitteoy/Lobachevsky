@@ -1,409 +1,483 @@
-# 单个周期关系的全局结构审查
-
-统一阅读入口：[结构性周期桥梁](../routes/structural-period-bridge.md)。主猜想仍未证明。
-
-本包仅保存自足全参数推导与原始定理适用性核查，不包含误差优化或有限扫描。量子径向稿给出真正关系依赖的必要后果；其他各稿明确区分已排除接法与尚缺的新结构。文献日期、版本及阅读范围保留在各稿来源节。
-
-全部核心数学推导已经独立交叉复核。高阶算术交积附录属于明确页码的来源适用性核查，不宣称重新证明原文或其所援引的Milnor版本。
-
-新增正面构造：[正定 Nahm 实现](POSITIVE_NAHM_REALIZATION_ZH.md)与[独立复核](NAHM_REALIZATION_REVIEW_ZH.md)。[扇区选择](NAHM_SECTOR_SELECTION_ZH.md)区分已经证明的局部公式和仍在研究的全阶算术投影。
-
-旁线：[Habiro 完备化](HABIRO_COMPLETION_SCOPE_ZH.md)、[E-算子](E_OPERATOR_SCOPE_ZH.md)、[E-算子来源](E_OPERATOR_SOURCES.md)、[有限 Mahler](FINITE_MAHLER_OBSTRUCTION_ZH.md)、[鼓形形变](DRUM_DEFORMATION_ZH.md)、[旁线独立审稿](NEW_ROUTES_REVIEW_ZH.md)。主猜想仍未证明。
-
-真实解析周期的新入口：[一变量目标主导](CONVERGENT_STATE_INTEGRAL_ZH.md)、[独立审稿](QUANTUM_INTEGRAL_REVIEW_ZH.md)。平衡接口见[有限部](BALANCED_NAHM_BOUNDARY_ZH.md)、[带权整格](BALANCED_NAHM_LATTICE_ZH.md)、[真实平衡积分](BALANCED_STATE_INTEGRALS_ZH.md)。来源见[descendant审查](DESCENDANT_PROJECTOR_LITERATURE_ZH.md)与[量子积分文献](QUANTUM_INTEGRAL_LITERATURE_ZH.md)。所有结论保留参数、方向、系数域及剩余算术限制。
-
-算术连接续稿：[有理点评价](RATIONAL_INTEGRAL_EVALUATION_ZH.md)、[过滤周期非零与条件代数性](FILTERED_QUANTUM_CYCLES_ZH.md)、[过滤算术审稿](FILTERED_CYCLE_REVIEW_ZH.md)、[精确Kummer类](FILTERED_KUMMER_CLASS_ZH.md)、[算术曲率](ARITHMETIC_CURVATURE_ZH.md)、[后两项独立审稿](CURVATURE_KUMMER_REVIEW_ZH.md)。新对象保留增长Kummer次数，尚未产生原关系的矛盾。
-
-模双续稿：[实际双递推与归一化](MODULAR_DOUBLE_NORMALIZATION_ZH.md)、[自对偶完成与ℓ≡−1层](MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md)、[共同零参数基准](MODULAR_DOUBLE_COMMON_BASE_ZH.md)、[分版本独立审定](MODULAR_DOUBLE_REVIEW_ZH.md)。共同基准稿引用已有ℓ≡1 Kummer定理；新增仅是该基准归一化仍不降低次数。固定系数格、有限T轨道与一个已知基准均未完成全局算术下降。
-
-q级数接口：[实际块与残数障碍](QUANTUM_QSERIES_BLOCKS_ZH.md)、[theta/q-Borel正规化](THETA_REGULARIZATION_ZH.md)、[独立审稿](THETA_REGULARIZATION_REVIEW_ZH.md)。固定S Taylor格仅属于正规化候选，原I_b=R_λ未证；辅助z渐近与原b→0严格区分。
-
-进一步的独立测试：[CM二次转移](CM_BLOCH_TRANSFER_ZH.md)、[Morita粗商](FINITE_REGULATOR_MORITA_ZH.md)、[两稿审定](CM_MORITA_REVIEW_ZH.md)、[有限量子刚性反射](FINITE_QUANTUM_RIGIDITY_ZH.md)、[原积分的参数族连接](QUANTUM_THETA_CONNECTION_ZH.md)、[连接审定](QUANTUM_THETA_CONNECTION_REVIEW_ZH.md)。具体反射失败不等于所有方法失败；参数族不恒相等不等于指定m单点不等。
-
-连续系统与代数模块：[Mittag–Leffler连接边界](QUANTUM_MITTAG_LEFFLER_CONNECTION_ZH.md)、[降一阶Ore系统](QUANTUM_REDUCED_ORE_SYSTEM_ZH.md)、[两稿审定](QUANTUM_MITTAG_LEFFLER_REVIEW_ZH.md)、[不可约性与最小阶](REDUCED_QUANTUM_MODULE_ZH.md)、[模块审定](REDUCED_QUANTUM_MODULE_REVIEW_ZH.md)。这些结果建立函数层面的有理最小阶，未完成物理归一化或主猜想。
-
-新增解析输入：[真实积分的非零不规则扇区](QUANTUM_IRREGULAR_SECTOR_ZH.md)与[独立审定](QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md)。极限顺序为先固定充分小η，再N→∞；N=0值与物理算术归一化仍开放。
-
-实际连续连接：[双边Jackson解、显式权重平均及Poisson展开](QUANTUM_BILATERAL_JACKSON_ZH.md)、[§§1–9独立审定](QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md)。固定anchor整系数不含character和F₀权重，也没有消去原积分的连续平均；不能登记为原I整数格或平均已算术化。
-
-有限连接：[D项显式q×T theta配对](FINITE_QUANTUM_THETA_PAIRING_ZH.md)、[divisor与Lagrange插值](FINITE_QUANTUM_THETA_INTERPOLATION_ZH.md)、[收敛及整数系数格审定](FINITE_QUANTUM_THETA_ARITHMETIC_REVIEW_ZH.md)、[逐项双系统](FINITE_QUANTUM_THETA_DUAL_SYSTEM_ZH.md)及[审定](FINITE_QUANTUM_THETA_DUAL_REVIEW_ZH.md)。联合根单位径向次数下降、原Rodrigues w格及主猜想仍未完成。
-
-最新解析检验：[整双解唯一性与不可整插值](QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md)及[审定](QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_REVIEW_ZH.md)，与[局部谱投影](QUANTUM_LOCAL_PROJECTORS_ZH.md)及[审定](QUANTUM_LOCAL_PROJECTORS_REVIEW_ZH.md)对照。边界接口：[根单位联合配对](QUANTUM_ROOT_UNITY_PAIRING_ZH.md)及[审定](QUANTUM_ROOT_UNITY_PAIRING_REVIEW_ZH.md)。独立方案：[多对数收缩](POLYLOGARITHM_CONTRACTION_ZH.md)及[审定](POLYLOGARITHM_CONTRACTION_REVIEW_ZH.md)。[固定点数值QA](checks/finite-theta-qa/QA_REPORT_ZH.md)仅为验证附录。没有新算术下降，主猜想未证。
-
-正向接口：[全部后裔det的有限乘积](QUANTUM_DETERMINANT_SELBERG_ZH.md)及[审定](QUANTUM_DETERMINANT_SELBERG_REVIEW_ZH.md)、[单点CM扩展](CM_DILOGARITHM_EXTENSION_ZH.md)及[严审](CM_DILOGARITHM_EXTENSION_REVIEW_ZH.md)、[共同单位处多log联合独立](MULTILOG_HERMITE_PADE_ZH.md)及[审定](MULTILOG_HERMITE_PADE_REVIEW_ZH.md)。这些结论均保留对象范围；单目标period下降和主猜想仍未完成。
-
-新边界核查：[Eisenstein总接口](EISENSTEIN_HOLONOMY_ZH.md)、[模形式输入](EISENSTEIN_MODULAR_INPUT_ZH.md)、[多叶模板](EISENSTEIN_MULTILEAF_TEMPLATE_ZH.md)、[局部迹](EISENSTEIN_TRACE_PROJECTION_ZH.md)、[总审定](EISENSTEIN_HOLONOMY_REVIEW_ZH.md)；[量子minor](QUANTUM_CONNECTION_MINORS_ZH.md)及[审定](QUANTUM_CONNECTION_MINORS_REVIEW_ZH.md)；[G函数period连接](GFUNCTION_PERIOD_CONNECTION_ZH.md)及[审定](GFUNCTION_PERIOD_CONNECTION_REVIEW_ZH.md)。没有取得全方向CDT预算、目标CRT连接次数下降或主猜想证明。
-
-新增已审：[全圆分几何线性形式](CYCLOTOMIC_GEOMETRIC_FORMS_ZH.md)、[任意方向最终非零/本原权重](CYCLOTOMIC_GEOMETRY_NONVANISHING_PRIMITIVE_ZH.md)、[正化成本](CYCLOTOMIC_GEOMETRY_POSITIVIZATION_ZH.md)、[几何总审定](CYCLOTOMIC_GEOMETRY_REVIEW_ZH.md)；[完整根点 Smith](QUANTUM_ROOT_SMITH_FLAGS_ZH.md)及[审定](QUANTUM_ROOT_SMITH_FLAGS_REVIEW_ZH.md)；[低分母辅助](EISENSTEIN_LOW_DENOMINATOR_AUXILIARIES_ZH.md)、[真实秩](EISENSTEIN_AUXILIARY_RANK_ZH.md)、[审定](EISENSTEIN_LOW_AUXILIARIES_REVIEW_ZH.md)。几何真实分母净量和量子单 entry 算术下降仍开放。
-
-新增已审：[完整几何和的算术首层](GEOMETRIC_COMPLETE_SUM_ARITHMETIC_ZH.md)及[审定](GEOMETRIC_COMPLETE_SUM_ARITHMETIC_REVIEW_ZH.md)；[精确分母](EISENSTEIN_PRIME_DENOMINATOR_PROFILE_ZH.md)、[积分链](EISENSTEIN_INTEGRATED_PROFILE_ZH.md)、[真实薄群模板](EISENSTEIN_THIN_STABILIZER_TEMPLATE_ZH.md)、[总审定](EISENSTEIN_PROFILE_TEMPLATE_REVIEW_ZH.md)；[残余 minor 的 Selberg 主项](RESIDUAL_MINOR_SELBERG_ZH.md)及[审定](RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md)；[量子 parity 连接](QUANTUM_ROOT_PARITY_CONNECTION_ZH.md)及[审定](QUANTUM_ROOT_PARITY_CONNECTION_REVIEW_ZH.md)。完整范数净量尚未闭合。
-
-
-M-step 范围纠正：[残余块正文 §11](RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)证明该普通差分恒等消去原 period；其非零主项不能检测原关系。Catalan 交错尾的 Selberg 定理不受影响。
-
-最新：[M-step period 恒等消去纠正](RESIDUAL_MINOR_SELBERG_ZH.md#11-m-step-原-period-的恒等消去与适用范围纠正)；[本原安全格](PRIMITIVE_HERMITE_ARITHMETIC_ZH.md)/[审定](PRIMITIVE_HERMITE_ARITHMETIC_REVIEW_ZH.md)、[全根网格](PRIMITIVE_GRID_DENOMINATOR_ZH.md)/[审定](PRIMITIVE_GRID_DENOMINATOR_REVIEW_ZH.md)；[Cartier下一层](GEOMETRIC_CARTIER_NEXT_REDUCTION_ZH.md)/[审定](GEOMETRIC_CARTIER_NEXT_REVIEW_ZH.md)、[素数窗口](GEOMETRIC_PRIME_WINDOW_BOUND_ZH.md)/[审定](GEOMETRIC_PRIME_WINDOW_BOUND_REVIEW_ZH.md)、[简单极点归一化](GEOMETRIC_SIMPLE_POLE_NORMALIZATION_ZH.md)/[审定](GEOMETRIC_SIMPLE_POLE_NORMALIZATION_REVIEW_ZH.md)、[高极点反例](GEOMETRIC_HIGH_POLE_WEIGHT_TWO_OBSTRUCTION_ZH.md)/[审定](GEOMETRIC_HIGH_POLE_WEIGHT_TWO_OBSTRUCTION_REVIEW_ZH.md)；[能量基线](EISENSTEIN_ENERGY_BASELINE_ZH.md)/[审定](EISENSTEIN_ENERGY_BASELINE_REVIEW_ZH.md)、[树模板](EISENSTEIN_EXPLICIT_TREE_TEMPLATE_ZH.md)/[审定](EISENSTEIN_EXPLICIT_TREE_REVIEW_ZH.md)、[积分成本比较](EISENSTEIN_LOG_INTEGRATION_COMPARISON_ZH.md)/[审定](EISENSTEIN_LOG_INTEGRATION_REVIEW_ZH.md)。这些结果仍未闭合主猜想。
-
-新增已审：[真半周期](ANTIPERIODIC_RESIDUAL_INTERFACE_ZH.md)/[审定](ANTIPERIODIC_RESIDUAL_REVIEW_ZH.md)、[odd预算](RESIDUAL_ODD_BUDGET_ZH.md)/[审定](RESIDUAL_ODD_BUDGET_REVIEW_ZH.md)、[全层优化](RESIDUAL_ALL_LEVEL_GCD_ZH.md)/[审定](RESIDUAL_ALL_LEVEL_GCD_REVIEW_ZH.md)；[截断log格](PRIMITIVE_TRUNCATED_LOG_DENOMINATOR_ZH.md)/[审定](PRIMITIVE_TRUNCATED_LOG_REVIEW_ZH.md)、[angular首层](PRIMITIVE_ANGULAR_TOP_ZH.md)/[审定](PRIMITIVE_ANGULAR_TOP_REVIEW_ZH.md)、[t=0条件性非零](PRIMITIVE_CONDITIONAL_NONVANISHING_ZH.md)/[审定](PRIMITIVE_CONDITIONAL_NONVANISHING_REVIEW_ZH.md)、[Angelesco实分析](PRIMITIVE_ANGELESCO_ANALYSIS_ZH.md)/[审定](PRIMITIVE_ANGELESCO_ANALYSIS_REVIEW_ZH.md)；[显式cocycle](EISENSTEIN_EXPLICIT_COCYCLE_ZH.md)/[审定](EISENSTEIN_EXPLICIT_COCYCLE_REVIEW_ZH.md)。半周期其它嵌入、signed primitive 实衰减及全部真实算术净量仍须处理。
-
-新增已审研究组：[signed实际率](PRIMITIVE_SIGNED_SADDLES_ZH.md)、[相位审定](PRIMITIVE_SIGNED_PHASE_REVIEW_ZH.md)、[有效判零审定](PRIMITIVE_SIGNED_EFFECTIVE_REVIEW_ZH.md)、[方向旗标](PRIMITIVE_SIGNED_DIRECTION_FLAGS_ZH.md)/[审定](PRIMITIVE_SIGNED_DIRECTION_FLAGS_REVIEW_ZH.md)；[Chebyshev代价](PRIMITIVE_CHEBYSHEV_TRADEOFF_ZH.md)/[审定](PRIMITIVE_CHEBYSHEV_TRADEOFF_REVIEW_ZH.md)、[resultant](PRIMITIVE_CRITICAL_RESULTANT_ZH.md)/[审定](PRIMITIVE_CRITICAL_RESULTANT_REVIEW_ZH.md)。
-
-原正幂族另有[binomial格](GEOMETRIC_BINOMIAL_SPECIFIC_NORMALIZATION_ZH.md)/[审定](GEOMETRIC_BINOMIAL_SPECIFIC_NORMALIZATION_REVIEW_ZH.md)、[大素数profile](GEOMETRIC_LARGE_PRIME_PROFILE_ZH.md)/[审定](GEOMETRIC_LARGE_PRIME_PROFILE_REVIEW_ZH.md)、[第二层密度](GEOMETRIC_SECOND_LAYER_DENSITY_ZH.md)/[审定](GEOMETRIC_SECOND_LAYER_DENSITY_REVIEW_ZH.md)，不与primitive真实率混成同一对象。
-
-Catalan residual另有[真实tail](RESIDUAL_TRUE_TAIL_LARGE_PRIMES_ZH.md)/[审定](RESIDUAL_TRUE_TAIL_LARGE_PRIMES_REVIEW_ZH.md)、[真实termwise gcd](RESIDUAL_TRUE_TERMWISE_GCD_ZH.md)/[审定](RESIDUAL_TRUE_TERMWISE_GCD_REVIEW_ZH.md)、[Σ后2部](RESIDUAL_SUM_DYADIC_ZH.md)/[审定](RESIDUAL_SUM_DYADIC_REVIEW_ZH.md)、[G₂识别](RESIDUAL_G2_IDENTIFICATION_ZH.md)/[审定](RESIDUAL_G2_IDENTIFICATION_REVIEW_ZH.md)、[完整矩阵](RESIDUAL_MATRIX_DYADIC_SMITH_ZH.md)/[审定](RESIDUAL_MATRIX_DYADIC_SMITH_REVIEW_ZH.md)。
-
-Eisenstein新增[有理下降](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md)/[审定](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_REVIEW_ZH.md)、[mixed rank2](EISENSTEIN_MIXED_NEUTRAL_RANK_ZH.md)/[审定](EISENSTEIN_MIXED_NEUTRAL_RANK_REVIEW_ZH.md)、[annulus](EISENSTEIN_MIXED_STABILIZER_SURFACE_ZH.md)/[审定](EISENSTEIN_MIXED_STABILIZER_SURFACE_REVIEW_ZH.md)、[Euclidean递推](EISENSTEIN_EUCLIDEAN_BLIND_REDUCTION_ZH.md)/[审定](EISENSTEIN_EUCLIDEAN_BLIND_REDUCTION_REVIEW_ZH.md)、[zero-cusp修复](EISENSTEIN_ZERO_CUSP_NEUTRAL_REPAIR_ZH.md)/[审定](EISENSTEIN_ZERO_CUSP_NEUTRAL_REPAIR_REVIEW_ZH.md)。所有组仍保留各自的完整净量缺口。
-
-## 同对象局部分母、目标模块与dyadic账本（2026-09-30）
-
-同一原始本原族：[完整大素数算法](PRIMITIVE_LARGE_PRIME_PROFILE_ZH.md)、[系数理想](PRIMITIVE_COEFFICIENT_IDEAL_ZH.md)、[kernel降度](PRIMITIVE_KERNEL_SECTOR_CARTIER_ZH.md)、[分类](PRIMITIVE_KERNEL_SECTOR_CLASSIFICATION_ZH.md)、[子集第二份密度](PRIMITIVE_KERNEL_SECTOR_DENSITY_ZH.md)、[外侧第一层判据](PRIMITIVE_OUTER_FIRST_LAYER_ZH.md)。各稿有对应独立审定；第一份完整密度及全范数净量仍开放。
-
-[LARGE_PRIME_PROFILE](PRIMITIVE_LARGE_PRIME_PROFILE_ZH.md)；[LARGE_PRIME_PROFILE_REVIEW](PRIMITIVE_LARGE_PRIME_PROFILE_REVIEW_ZH.md)；[COEFFICIENT_IDEAL](PRIMITIVE_COEFFICIENT_IDEAL_ZH.md)；[COEFFICIENT_IDEAL_REVIEW](PRIMITIVE_COEFFICIENT_IDEAL_REVIEW_ZH.md)；[KERNEL_SECTOR_CARTIER](PRIMITIVE_KERNEL_SECTOR_CARTIER_ZH.md)；[KERNEL_SECTOR_CARTIER_REVIEW](PRIMITIVE_KERNEL_SECTOR_CARTIER_REVIEW_ZH.md)；[KERNEL_SECTOR_CLASSIFICATION](PRIMITIVE_KERNEL_SECTOR_CLASSIFICATION_ZH.md)；[KERNEL_SECTOR_CLASSIFICATION_REVIEW](PRIMITIVE_KERNEL_SECTOR_CLASSIFICATION_REVIEW_ZH.md)；[KERNEL_SECTOR_DENSITY](PRIMITIVE_KERNEL_SECTOR_DENSITY_ZH.md)；[KERNEL_SECTOR_DENSITY_REVIEW](PRIMITIVE_KERNEL_SECTOR_DENSITY_REVIEW_ZH.md)；[OUTER_FIRST_LAYER](PRIMITIVE_OUTER_FIRST_LAYER_ZH.md)；[OUTER_FIRST_LAYER_REVIEW](PRIMITIVE_OUTER_FIRST_LAYER_REVIEW_ZH.md)。
-
-同一原 moment/Ore 接口：[Dixon–Anderson](PRIMITIVE_DIXON_ANDERSON_ZH.md)、[精确可分离性](PRIMITIVE_ORE_SEPARABILITY_ZH.md)、[传递与residue](PRIMITIVE_EXACT_TRANSFER_AND_RESIDUE_ZH.md)、[显示证书边界](PRIMITIVE_FILTER_BUDGET_BOUND_ZH.md)、[通用目标模块](PRIMITIVE_UNIVERSAL_TARGET_MODULE_ZH.md)。目标系数存活与过滤误差最终非零须分别核准。
-
-[DIXON_ANDERSON](PRIMITIVE_DIXON_ANDERSON_ZH.md)；[DIXON_ANDERSON_REVIEW](PRIMITIVE_DIXON_ANDERSON_REVIEW_ZH.md)；[ORE_SEPARABILITY](PRIMITIVE_ORE_SEPARABILITY_ZH.md)；[ORE_SEPARABILITY_REVIEW](PRIMITIVE_ORE_SEPARABILITY_REVIEW_ZH.md)；[EXACT_TRANSFER_AND_RESIDUE](PRIMITIVE_EXACT_TRANSFER_AND_RESIDUE_ZH.md)；[EXACT_TRANSFER_AND_RESIDUE_REVIEW](PRIMITIVE_EXACT_TRANSFER_AND_RESIDUE_REVIEW_ZH.md)；[FILTER_BUDGET_BOUND](PRIMITIVE_FILTER_BUDGET_BOUND_ZH.md)；[FILTER_BUDGET_BOUND_REVIEW](PRIMITIVE_FILTER_BUDGET_BOUND_REVIEW_ZH.md)；[UNIVERSAL_TARGET_MODULE](PRIMITIVE_UNIVERSAL_TARGET_MODULE_ZH.md)；[UNIVERSAL_TARGET_MODULE_REVIEW](PRIMITIVE_UNIVERSAL_TARGET_MODULE_REVIEW_ZH.md)。
-
-同一 Catalan residual：[奇素数Gram模型](RESIDUAL_ODD_PRIME_BLOCK_MODEL_ZH.md)、[精确退化因子](RESIDUAL_ODD_HYPERGEOMETRIC_BOUNDARY_ZH.md)、[无限边缘unit子族](RESIDUAL_ODD_EDGE_UNIT_ZH.md)。一般Q(1)、高层Smith及二次规模奇部收益仍未证明。
-
-[ODD_PRIME_BLOCK_MODEL](RESIDUAL_ODD_PRIME_BLOCK_MODEL_ZH.md)；[ODD_PRIME_BLOCK_MODEL_REVIEW](RESIDUAL_ODD_PRIME_BLOCK_MODEL_REVIEW_ZH.md)；[ODD_HYPERGEOMETRIC_BOUNDARY](RESIDUAL_ODD_HYPERGEOMETRIC_BOUNDARY_ZH.md)；[ODD_HYPERGEOMETRIC_BOUNDARY_REVIEW](RESIDUAL_ODD_HYPERGEOMETRIC_BOUNDARY_REVIEW_ZH.md)；[ODD_EDGE_UNIT](RESIDUAL_ODD_EDGE_UNIT_ZH.md)；[ODD_EDGE_UNIT_REVIEW](RESIDUAL_ODD_EDGE_UNIT_REVIEW_ZH.md)。
-
-相关：[一般zero-cusp条件](EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_ZH.md)、[dyadic中性满射](EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_ZH.md)、[真实曲面与全共轭账本](EISENSTEIN_DYADIC_SURFACE_LEDGER_ZH.md)。单一关系的合法运输及逐嵌入cusp条件仍须保留。
-
-[GENERAL_ZERO_CUSP_CRITERION](EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_ZH.md)；[GENERAL_ZERO_CUSP_CRITERION_REVIEW](EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_REVIEW_ZH.md)；[DYADIC_NEUTRAL_SURJECTIVITY](EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_ZH.md)；[DYADIC_NEUTRAL_SURJECTIVITY_REVIEW](EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_REVIEW_ZH.md)；[DYADIC_SURFACE_LEDGER](EISENSTEIN_DYADIC_SURFACE_LEDGER_ZH.md)；[DYADIC_SURFACE_LEDGER_REVIEW](EISENSTEIN_DYADIC_SURFACE_LEDGER_REVIEW_ZH.md)。
-
-本组属于原 H_L^(2n) 正幂族：[第一层增量](GEOMETRIC_FIRST_LAYER_INCREMENT_ZH.md)、[M4端点有限和](GEOMETRIC_FIRST_LAYER_ENDPOINT_ZH.md)。不与另一 primitive W^nS_n 的实率交叉拼成范数证书。
-
-[FIRST_LAYER_INCREMENT](GEOMETRIC_FIRST_LAYER_INCREMENT_ZH.md)；[FIRST_LAYER_INCREMENT_REVIEW](GEOMETRIC_FIRST_LAYER_INCREMENT_REVIEW_ZH.md)；[FIRST_LAYER_ENDPOINT](GEOMETRIC_FIRST_LAYER_ENDPOINT_ZH.md)；[FIRST_LAYER_ENDPOINT_REVIEW](GEOMETRIC_FIRST_LAYER_ENDPOINT_REVIEW_ZH.md)。
-
-## 相对运输、实际高位与 period 核（2026-10-01）
-
-[当前证明接口图](ACTIVE_PROOF_MAP_ZH.md)给对象和未证接口。以下13对均经独立审定，主猜想仍未证明。
-
-[REPORT](PRIMITIVE_RELATIVE_EVEN_ZH.md)；[REVIEW](PRIMITIVE_RELATIVE_EVEN_REVIEW_ZH.md)；[Q_POLE_TARGET_EXCLUSION](PRIMITIVE_Q_POLE_TARGET_EXCLUSION_ZH.md)；[Q_POLE_TARGET_EXCLUSION_REVIEW](PRIMITIVE_Q_POLE_TARGET_EXCLUSION_REVIEW_ZH.md)。
-
-[REPORT](TENSOR_NORM_DESCENT_ZH.md)；[REVIEW](TENSOR_NORM_DESCENT_REVIEW_ZH.md)；[FORMAL_SINGLE_RELATION](TENSOR_FORMAL_SINGLE_RELATION_ZH.md)；[FORMAL_SINGLE_RELATION_REVIEW](TENSOR_FORMAL_SINGLE_RELATION_REVIEW_ZH.md)；[ACTUAL_PERIOD_KERNEL](TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md)；[ACTUAL_PERIOD_KERNEL_REVIEW](TENSOR_ACTUAL_PERIOD_KERNEL_REVIEW_ZH.md)；[SYMMETRIC_POWER_TEST](TENSOR_SYMMETRIC_POWER_TEST_ZH.md)；[SYMMETRIC_POWER_TEST_REVIEW](TENSOR_SYMMETRIC_POWER_TEST_REVIEW_ZH.md)。
-
-[CIRCLE_RELATIVE_FROBENIUS](PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_ZH.md)；[CIRCLE_RELATIVE_FROBENIUS_REVIEW](PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_REVIEW_ZH.md)；[RESONANT_INITIAL_TRANSPORT](PRIMITIVE_RESONANT_INITIAL_TRANSPORT_ZH.md)；[RESONANT_INITIAL_TRANSPORT_REVIEW](PRIMITIVE_RESONANT_INITIAL_TRANSPORT_REVIEW_ZH.md)；[SECOND_RESONANCE_LIFT](PRIMITIVE_SECOND_RESONANCE_LIFT_ZH.md)；[SECOND_RESONANCE_LIFT_REVIEW](PRIMITIVE_SECOND_RESONANCE_LIFT_REVIEW_ZH.md)。
-
-[GENERIC_P_STEP](PRIMITIVE_GENERIC_P_STEP_ZH.md)；[GENERIC_P_STEP_REVIEW](PRIMITIVE_GENERIC_P_STEP_REVIEW_ZH.md)；[RESONANT_SMITH_INDEPENDENT](PRIMITIVE_RESONANT_SMITH_INDEPENDENT_ZH.md)；[RESONANT_SMITH_REVIEW](PRIMITIVE_RESONANT_SMITH_REVIEW_ZH.md)；[RELATIVE_CARTIER_FRAME](PRIMITIVE_RELATIVE_CARTIER_FRAME_ZH.md)；[RELATIVE_CARTIER_FRAME_REVIEW](PRIMITIVE_RELATIVE_CARTIER_FRAME_REVIEW_ZH.md)；[ACTUAL_P_BOCKSTEIN](PRIMITIVE_ACTUAL_P_BOCKSTEIN_ZH.md)；[ACTUAL_P_BOCKSTEIN_REVIEW](PRIMITIVE_ACTUAL_P_BOCKSTEIN_REVIEW_ZH.md)。
-
-## ordinary忠实性、原增量与Hadamard（2026-10-01）
-
-- [普通弦与物理圈的 constituent 障碍：中央单峰准则及全部 2 幂导子](PRIMITIVE_ORDINARY_MODULE_ZH.md)
-- [普通弦／圈偶模块与 Mellin 接口：独立严格审读](PRIMITIVE_ORDINARY_MODULE_REVIEW_ZH.md)
-- [全部2幂导子的弦多项式：dyadic不可复合与固定lobe moment忠实性](PRIMITIVE_CHORD_MONODROMY_ZH.md)
-- [2幂导子的真实弦单值群与单lobe忠实性：独立审稿](PRIMITIVE_CHORD_MONODROMY_REVIEW_ZH.md)
-- [同一 primitive 的增量直接成为原域多项式弦积分](PRIMITIVE_POLYNOMIAL_CHORD_INCREMENT_ZH.md)
-- [POLYNOMIAL_CHORD_INCREMENT 独立审读](PRIMITIVE_POLYNOMIAL_CHORD_INCREMENT_REVIEW_ZH.md)
-- [原 trace cocycle 的非分裂：整数轨道的实际 principal part](PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md)
-- [INTEGER_ORBIT_EXT 独立审读](PRIMITIVE_INTEGER_ORBIT_EXT_REVIEW_ZH.md)
-- [完整 primitive endpoint homotopy 中的真实 Fermat quotient](PRIMITIVE_ENDPOINT_HOMOTOPY_FERMAT_ZH.md)
-- [ENDPOINT_HOMOTOPY_FERMAT 独立审读](PRIMITIVE_ENDPOINT_HOMOTOPY_FERMAT_REVIEW_ZH.md)
-- [互补双 Euler / Hadamard 卷积：保留单一 η 的完整 cusp 判据与新四阶模块](EULER_HADAMARD_CONVOLUTION_ZH.md)
-- [互补 Euler／Hadamard 卷积：独立审稿](EULER_HADAMARD_CONVOLUTION_REVIEW_ZH.md)
-- [完整 Raw 与 polynomial increment 的相对链同伦及第三层抵消](PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_ZH.md)
-- [完整 Raw 增量的相对链同伦：独立审稿](PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_REVIEW_ZH.md)
-
-全部为独立终审报告；[当前证明接口图](ACTIVE_PROOF_MAP_ZH.md)保留tensor/实际quotient与主净量的未证边界。
-
-## 群比较、canonical返回与Brown同方向矩阵（2026-10-01）
-
-- [圈偶模的有限域convolution群：Kummer twist后的Katz入口](PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_ZH.md)
-- [有限域圈偶 convolution 群独立审读](PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_REVIEW_ZH.md)
-- [完整双 Euler monodromy 与实际返回 zero-cusp 的全参数障碍](EULER_FULL_MONODROMY_ZH.md)
-- [完整双 Euler monodromy 主稿独立审读](EULER_FULL_MONODROMY_REVIEW_ZH.md)
-- [双 full convolution 的实际 rank4 quotient：全互补参数校准](EULER_HOMOGENEOUS_CALIBRATION_ZH.md)
-- [Homogeneous 双 Euler 校准的独立数学审查](EULER_HOMOGENEOUS_CALIBRATION_INDEPENDENT_REVIEW_ZH.md)
-- [规范Mellin插值与−1处的最高pole取消](PRIMITIVE_POLAR_WITNESS_ZH.md)
-- [规范Mellin插值的最高pole检验：独立审稿](PRIMITIVE_POLAR_WITNESS_REVIEW_ZH.md)
-- [Brown 型 determinant 方法的原数域单关系准则](BROWN_NUMBER_FIELD_CRITERION_ZH.md)
-- [原数域单关系 determinant 准则独立审读](BROWN_NUMBER_FIELD_CRITERION_REVIEW_ZH.md)
-- [Brown 多参数入口：保同一 q 的 signed Gram 矩阵与原 K 分母格](BROWN_SIGNED_TARGET_MATRIX_ZH.md)
-- [同一 q 的 signed Gram：几何与全参数非退化独立审读](BROWN_SIGNED_TARGET_MATRIX_GEOMETRY_REVIEW_ZH.md)
-- [SIGNED_TARGET_MATRIX §§5–6 的独立算术审读](BROWN_SIGNED_TARGET_MATRIX_ARITHMETIC_REVIEW_ZH.md)
-- [全部2幂导子的平方弦：完整wreath群、Ind不可约与ordinary Mellin不可约](PRIMITIVE_INDUCED_IRREDUCIBILITY_ZH.md)
-- [平方弦 Ind 不可约与同一 ordinary Mellin：独立审稿](PRIMITIVE_INDUCED_IRREDUCIBILITY_REVIEW_ZH.md)
-- [从良好有限域到原圈差分模：固定 mixed tensor 与 Mellin Serre 商](PRIMITIVE_CIRCLE_CHAR0_MELLIN_BRIDGE_ZH.md)
-- [特征零卷积群比较桥：第1–3节独立审读](PRIMITIVE_CIRCLE_CHAR0_SPECIALIZATION_REVIEW_ZH.md)
-- [CHAR0_MELLIN_BRIDGE §§4–6 独立审读](PRIMITIVE_CIRCLE_MELLIN_BRIDGE_REVIEW_ZH.md)
-
-[简明证明接口图](ACTIVE_PROOF_MAP_ZH.md)区分抽象群、实际period求值与完整算术阈值。
-
-## 全2幂固定滤波与Brown容量、实际最高层（2026-10-01）
-
-- [ordinary平方弦的良好有限域纤维：初等spread与Katz GL(R)](PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_ZH.md)
-- [ordinary good-p 与 Katz GL(R)：独立审稿](PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_REVIEW_ZH.md)
-- [单角实际周期列的 tensor 忠实性与非分裂 trace extension](PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_ZH.md)
-- [单角 tensor 与实际 trace extension 独立审读](PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_REVIEW_ZH.md)
-- [M=8 的 projective 排除：两维无穷谱与全联合群 normalizer](PRIMITIVE_M8_PROJECTIVE_EXCLUSION_ZH.md)
-- [M=8 projective 谱排除独立审读](PRIMITIVE_M8_PROJECTIVE_EXCLUSION_REVIEW_ZH.md)
-- [单角完整 signed rate 群：Cramer 解列与同一 trace extension](PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_ZH.md)
-- [单角完整 rate 群独立审读](PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_REVIEW_ZH.md)
-- [全部2幂导子的多角 projective 分离：determinant、有限覆盖与低阶根矩](PRIMITIVE_PROJECTIVE_SEPARATION_ZH.md)
-- [多角 projective 分离独立审读](PRIMITIVE_PROJECTIVE_SEPARATION_REVIEW_ZH.md)
-- [全多角与完整 rate 群：条件性 joint tensor / trace Ext 接口](PRIMITIVE_MULTIANGLE_TENSOR_EXT_ZH.md)
-- [全多角 tensor / trace Ext 与真实 rate 独立审读](PRIMITIVE_MULTIANGLE_TENSOR_EXT_REVIEW_ZH.md)
-- [inverse-residue mixed返回的全部例外排除：使用原有限forcing，不给卷积假加正定性](EULER_POLARIZED_EXCEPTION_EXCLUSION_ZH.md)
-- [inverse-residue 三段返回排除独立审读](EULER_POLARIZED_EXCEPTION_EXCLUSION_REVIEW_ZH.md)
-- [CT 联合域、最大 coefficient lattice 与真正全 norm 阈值](BROWN_CT_FULL_NORM_AND_CONTENT_ZH.md)
-- [CT 联合域、最大 coefficient lattice 与全范数阈值：独立审读](BROWN_CT_FULL_NORM_AND_CONTENT_REVIEW_ZH.md)
-- [CT 联合像的平衡 Laurent minor：任意圆半径的严格容量下界](BROWN_CT_BALANCED_MINOR_CAPACITY_ZH.md)
-- [CT 平衡 Laurent minor 容量下界独立审读](BROWN_CT_BALANCED_MINOR_CAPACITY_REVIEW_ZH.md)
-- [非圆 CT 轮廓：cross-minor 与精确平衡 Laurent 畸变代价](BROWN_CT_NONCIRCULAR_DISTORTION_ZH.md)
-- [固定非圆 CT 轮廓畸变下界独立审读](BROWN_CT_NONCIRCULAR_DISTORTION_REVIEW_ZH.md)
-- [圆轮廓的真实 CT 容量：统一 Gram 夹逼、全 κ minor 与精确凸优化](BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_ZH.md)
-- [圆轮廓 Gram 优化与全参数容量夹逼独立审读](BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_REVIEW_ZH.md)
-- [CT fiber-grid 的精确 determinant 与定位强度的真实线性容量成本](BROWN_CT_FIBER_GRID_LOCALIZATION_ZH.md)
-- [CT fiber grid 定位容量成本独立审读](BROWN_CT_FIBER_GRID_LOCALIZATION_REVIEW_ZH.md)
-- [CT 续稿 §§5–7：row-clearing 与粗证书的独立审查](BROWN_CT_ROW_CLEARING_AUDIT_ZH.md)
-- [Full-grid Gram 的外侧 carry 零窗与逐行 D³ 节省](BROWN_OUTER_CARRY_STACK_WINDOW_ZH.md)
-- [外侧 carry 零窗与逐行 D³ 节省：独立审读](BROWN_OUTER_CARRY_STACK_WINDOW_REVIEW_ZH.md)
-- [Full-grid Gram 的真实零块与最高 Smith 层节省](BROWN_CARRY_ZERO_BLOCK_SMITH_ZH.md)
-- [Full-grid 真零块与最高 Smith 层节省：独立审读](BROWN_CARRY_ZERO_BLOCK_SMITH_REVIEW_ZH.md)
-- [零块方法在整个 t<p 窗口的完整积分](BROWN_CARRY_ZERO_BLOCK_COMPLETION_ZH.md)
-- [整个 t<p 零块节省的完整积分：独立审读](BROWN_CARRY_ZERO_BLOCK_COMPLETION_REVIEW_ZH.md)
-- [原 full-grid 最高层的实际 Hankel 单位块与二维秩](BROWN_ACTUAL_TOP_RANK_HANKEL_ZH.md)
-- [原 full-grid 实际 Hankel 单位块与二维最高秩：独立审读](BROWN_ACTUAL_TOP_RANK_HANKEL_REVIEW_ZH.md)
-- [全几何联合域的大定位强度主项与整数 column 证书的必要改进](BROWN_JOINT_LOCALIZATION_COST_ZH.md)
-- [全几何联合域定位成本独立审读](BROWN_JOINT_LOCALIZATION_COST_REVIEW_ZH.md)
-
-[当前证明接口图](ACTIVE_PROOF_MAP_ZH.md)与[本轮源稿／阅读版指纹](R26_SOURCE_PROVENANCE.json)区分已审结果、同对象条件与剩余全范数缺口。
-
-- [角平分线上的固定degree-2全M Hermite族](PRIMITIVE_BISECTOR_HERMITE_ZH.md)
-- [新bisector族独立审读](PRIMITIVE_BISECTOR_HERMITE_REVIEW_ZH.md)
-
-新族已给全M原period小量与完整显示格，9h范数预算未胜；真实content及累加分母仍开放。
-
-## R27 已审接口（2026-10-01）
-
-**一般主猜想仍未证明。** 新bisector同period的实际移位cofactor比已给出精确解析误差 exp(−g_K(λ)N+o(N))；真实完整分母ideal、cofactor分子带来的新素数及全部嵌入height预算尚未闭合，不能以N²领先容量冒充关系收益。Euler二倍平均得到一个实际新增target cusp，同一宽度下容量严格增加，但仍未胜过完整成本。Brown原整数B的moving-prime秩、joint-stack首层、精确radical lift与固定D切片均已审定；增长D时实际下一Schur/Bockstein与完整正内容、负范数阈值仍开放。
-
-- [bisector degree-2 族的真实 Hankel 桥：紧支撑分布、原子 correction 与无限非零](BISECTOR_HANKEL_ANALYTIC_ZH.md)
-- [bisector Hankel analytic 桥独立审读](BISECTOR_HANKEL_ANALYTIC_REVIEW_ZH.md)
-- [实际移位 Hankel 的正定、一次 cofactor 与线性 outlier 收益](BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_ZH.md)
-- [移位 cofactor / outlier 独立复核](BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_REVIEW_ZH.md)
-- [实际 signed Hankel 的精确 Jacobi outlier 指数](BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_ZH.md)
-- [精确 Jacobi outlier 独立复核](BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_REVIEW_ZH.md)
-- [新bisector原余项的moving-prime双层：完整ideal及Hankel rank1首层](BISECTOR_MOVING_PRIME_DOUBLE_LAYER_ZH.md)
-- [新 bisector moving-prime 双层独立复核](BISECTOR_MOVING_PRIME_DOUBLE_LAYER_REVIEW_ZH.md)
-- [同period二倍oldform平均：一条实际新增target闭路与完整成本](EULER_AVERAGED_NEW_TARGET_CUSP_ZH.md)
-- [target^M正规闭包的rank2 residue / rank6接口（已审接口）](EULER_NORMAL_CLOSURE_RESIDUE_INTERFACE_ZH.md)
-- [universal residue扩张的实际6×6 monodromy与完整origin正则平面](EULER_UNIVERSAL_RESIDUE_SIX_ZH.md)
-- [正规闭包的实际算术connection：有限Q-gauge、rank6 seed与完整四坐标测试](EULER_ARITHMETIC_NORMAL_CLOSURE_ZH.md)
-- [同 period 二倍 oldform 平均：独立审查](EULER_AVERAGED_NEW_TARGET_CUSP_REVIEW_ZH.md)
-- [实际 residue、忠实六维商与正规闭包算术连接：独立审查](EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md)
-- [整数 B 的实际有限域秩与完整 stack 的剩余正内容](BROWN_PERIOD_STACK_CONTENT_ZH.md)
-- [对整数 B 实际秩、stack 正内容界及 Schur 模型的独立审读](BROWN_PERIOD_STACK_CONTENT_REVIEW_ZH.md)
-- [实际整数 period 矩阵 B：完整小阶 Smith 障碍与可证明的大单位块](BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_ZH.md)
-- [实际 B 的小阶 Smith 与大单位 minor：独立审读](BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_REVIEW_ZH.md)
-- [实际 B 的 radical lift：一层猜想的精确反例与两个全参数切片](BROWN_RADICAL_LIFT_ZH.md)
-- [实际 B radical lift 的独立审读](BROWN_RADICAL_LIFT_REVIEW_ZH.md)
-
-## R28 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。当前新结论是同一 bisector 的固定素数公共 content、整滤波接口及新素理想横截判据，奇 level 全互补参数的三段词完整分类，以及 Brown 实际 A₁ 的异常 Pearson–Cauchy 公式和一个严格余秩反例。精确约分后的 cofactor 分母 ideal、全嵌入净量与增长 D 的 whole-stack 正内容仍开放。
-
-以[当前综合说明](ACTIVE_PROOF_MAP_ZH.md#7-r28实际算术接口与完整三段词分类)为入口；Euler 最强结果见[全参数分类](EULER_ODD_LEVEL_ALL_PARAMETER_THREE_BLOCK_CLASSIFICATION_ZH.md)，前置剩余行只作依赖阅读。各 source 配套 review 及[来源记录](R28_SOURCE_PROVENANCE.json)区分证明、诊断与尚未闭合预算。
-
-## R29 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。Bisector 已在同一原对象上兼得 quadratic-tail 移动素数单层节约、真实非零小量及有界共轭，并以实际 pivots/CRT 再清一层，但其系数高度及全嵌入费用仍未胜出。Euler 已给完整有限可填准则与忠实 forcing 基、排除有理奇 canonical 的 BABAB，并在同一η关系下构造真实 infinity 固定环；严格增容仍受原root省点预算限制。Brown 新 balanced-pole family 已可在 K₀=0 严格分离原角并控制所有嵌入；实际算术上界与负净量仍缺，不能宣布整个family失败。
-
-按[综合说明](ACTIVE_PROOF_MAP_ZH.md#8-r29整滤波有限行与新辅助族)阅读各 source 与配套独立审读；[来源记录](R29_SOURCE_PROVENANCE.json)保留数学原稿及阅读版指纹。
-
-## R30 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。Bisector 已给实际 circle/Beta state、固定尺寸增量块及原 angular P 的全素数分母主率，但完整 A 与增长 cofactor ideal 仍缺。单 Euler 的真实 bad-prime 成本与所选phase-1协议限制、固定阶有理微分二择一及偶dyadic完整可填行已审定。Brown 已有直接Γ上界、明确条件下的大κ实际障碍，以及新齐次化tensor矩阵的局部Smith/lift和全部嵌入界；有限κ与窗口外完整费用仍开放。
-
-[综合说明](ACTIVE_PROOF_MAP_ZH.md#9-r30精确局部分母与新矩阵边界)链接源与配套独立审读；[来源记录](R30_SOURCE_PROVENANCE.json)保存精确版本。
-
-## R31 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。径向Rodrigues小κ真实衰减严格变慢；新全period双极点族已保留原q、完整清分母及prime子列内生非零，但未赢范数。Euler的Kubert已知零period修正覆盖全部原方向，消去dyadic相位而保留奇root与实际算术成本。Brown齐次化tensor已补齐全部有限位上、下界，现行完整充分预算恒正，只否定该证书，不否定实际family。
-
-[最强当前综合结论](ACTIVE_PROOF_MAP_ZH.md#10-r31新辅助族与完整预算边界)链接全部源与配套独立审读；[来源记录](R31_SOURCE_PROVENANCE.json)保存精确版本。
-
-## R32 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。多零点Abel族已取得原q完整算术、内生非零、较小显示clearing率及精确contour，但实际n趋∞小量仍缺。Euler exchange已有完整五行残差、squarefree高参数次数排除及p²合法neutral的受限输入像，尚无新固定环。Brown已给实际第一Schur及Jacobi相消，把同一空间的未解析prime band降至p≤4D，并证明原关系条件下首个非零residue满足H≤支撑数−1；实际A₁ rank、Lucas标量零模式及获胜范数预算仍未闭合。
-
-[综合结论](ACTIVE_PROOF_MAP_ZH.md#11-r32abel完整格exchange残差与4d素数分层)链接全部正文和独立审读；[精确来源记录](R32_SOURCE_PROVENANCE.json)。
-
-## R33 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。Abel族已在大M、q₁非零的指定分支得到真实raw双saddle增长，不能扩大为归一化不可能；新dense-pole族保留原q并取得完整resultant账本及全方向内生非零。Euler已排除全部奇prime的指定p² trace像对旧exchange的修复，另给修正规范的quadratic twist新像与待解word。Brown新4D预算的最大Schur节省仍不足，另建rank-one圆分ideal空间并证明非零指数小Schur误差及精确算术取消；真实cofactor ideal的线性费用仍未知。
-
-[综合结论及有理证书运行命令](ACTIVE_PROOF_MAP_ZH.md#12-r33真实渐近受限排除与cofactor理想)；[精确来源记录](R33_SOURCE_PROVENANCE.json)。
-
-## R34 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。临界dense族已有完整余项的共同递推、每个充分晚有界block的rank2及合法positive-binomial改写，但缺实际height/gcd预算。Euler新增同conductor半秩选择与prime affine两行neutral kernel，未取得新mixed固定环。Brown固定sign修正去掉增长shift，bilinear空间把inverse降为固定尺寸整数block；实际harmonic分母层限制当前解析证书。新双积分空间有整unit period与饱和radical，但必须保留corner的多项式衰减mode和完整cofactor module。
-
-[综合结论与证书运行命令](ACTIVE_PROOF_MAP_ZH.md#13-r34实际递推neutral通道与新period空间)；[精确来源记录](R34_SOURCE_PROVENANCE.json)。
-
-## R35 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。Dense五辅助现在有真正full-E transfer、零启动实Plücker大素数unit及实际fundamental matrix的全prime线性content/entry界，但尚无获胜的同q scalar isolation。Euler把完整low-log条件分离为有理行和唯一剩余period行，并证明prime axis-affine的全word forcing非消去；没有新固定环。Brown已得含corner的完整D² Schur衰减、full Φ(xy)明确period closure及bilinear tensor-Hilbert接口，但实际cofactor module费用仍未知。
-
-[综合结论及三份脚本运行命令](ACTIVE_PROOF_MAP_ZH.md#14-r35完整五状态单period行与双变量算术接口)；[精确来源记录](R35_SOURCE_PROVENANCE.json)。
-
-## R36 阅读入口（2026-10-01）
-
-一般主猜想仍未证明。Dense给出原q实际Frobenius top layer，并在整段moving primes上对p-integral period-one rows证明真实分母下界；higher multiplicity仅获stationary-action与指定证书比较。Euler排除特定shared-five diagonal及独立双参数B A^r B，另明确nonreal修复的field/normalization门槛。Brown确定D=p的实际combined module、全q resolvent非零及条件near-prime carry递归，但unit-minor坏素数与完整同D预算仍未知。
-
-[十项结果与准确边界](ACTIVE_PROOF_MAP_ZH.md#15-r36实际frobenius层字段门槛与条件carry递归)；[来源记录](R36_SOURCE_PROVENANCE.json)。
-
-
-## 原题与方法的重新核对（2026-10-01）
-
-- [原题和辅助证书的逻辑审计](FOUNDATIONAL_ROUTE_AUDIT_ZH.md)：单一 regulator 坐标、量词及固定系数域平移测试；充分条件不能改称等价的唯一缺口
-- [正性实现路线检验](POSITIVE_REALIZATION_ROUTE_TESTS_ZH.md)：M=12 排除普适同向完备流形实现；Mahler 商的零值及端点反例；严格保留适用范围
-
-一般猜想仍未证明。排除某种构造或重新组织证明义务，均不表示已经接近完成。
-
-
-## Rational relations, coefficient fields, and a new rational germ (2026-10-01)
-
-- [Projective content first test](PROJECTIVE_CONTENT_FIRST_TEST_ZH.md): scale-invariant bookkeeping; no winning height estimate
-- [CDT rationality and branch descent](CDT_Q_BRANCH_DESCENT_CHECK_ZH.md): source equations and the exact obstruction to free coefficient descent
-- [Cyclotomic logarithmic rational-germ test](RATIONAL_GERM_CYCLOTOMIC_LOG_TEST_ZH.md): four independent Q-germs encode the original relation, but two direct denominator certificates fail; the conjecture remains unproved
-
-
-### Actual arithmetic of the rational-germ candidate
-
-[All-prime convolution denominator proof](ACTUAL_CONVOLUTION_PRIME_PROFILE_ZH.md), with [independent review](RATIONAL_GERM_ARITHMETIC_INDEPENDENT_REVIEW_ZH.md), supplies exact integer certificates and a highest-denominator-layer obstruction. The refined specified four-row CDT certificate still fails for every unresolved conductor; this closes that application, not the original conjecture or all alternative evaluation-lattice methods.
-
-
-### Rational interpolation and the remaining single-prime layer
-
-- [Rational interpolation first test](RATIONAL_INTERPOLATION_FIRST_TEST_ZH.md): exact Q-germ construction and branch repair; the M=12 low-degree example has rank five and fails its specified LCM certificate
-- [Finite Bernoulli first layer](FINITE_BERNOULLI_FIRST_LAYER_ZH.md): exact Bernoulli and finite-period expressions for the remaining single-prime denominator layer; reversal/full-sum cancellation is excluded, but infinite nonvanishing and prime density are not proved
-- [Independent review](RATIONAL_INTERPOLATION_BERNOULLI_REVIEW_ZH.md): source hashes, formula checks, and the precise limits of both results
-
-These are verified partial results. They do not prove the original conjecture, exclude all interpolants, or establish an Archimedean-to-finite-period transfer.
-
-
-### Reviewed rational Rodrigues completion (2026-10-01)
-
-[Formal completion](RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md) and [source-formula check](KAWASHIMA_FORMAL_SOURCE_CHECK_ZH.md) must be read together with the [independent review and full-weight surjectivity repair](RODRIGUES_COMPLETION_INDEPENDENT_REVIEW_ZH.md), especially its Section 4. The frozen drafts preserve their pre-review status and hashes; this navigation records their acceptance in the limited scope of formal transfer and explicit upper-bound certificates.
-
-The specified enlarged family proves an every-n, every-finite-point rank-four polynomial minor certificate, with exact degrees, integer numerator polynomials and all-prime cost accounting. It does not prove unit-circle exponential remainder decay, a positive arithmetic/analytic budget, or the original numerical period independence. The completed family contains a fixed singular logarithm at the target.
-
-[Input/source hashes](RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json) bind locally retained primary sources; third-party PDF/HTML/screenshots are not redistributed here. [Supplementary exact checks](check_completion_examples.py) require SymPy and reproduce [the recorded output](check_completion_examples.txt); finite examples do not replace the general proofs.
-
-
-### Exact boundary kernel of the same Rodrigues family
-
-[Boundary-kernel identities and cancellation test](RODRIGUES_BOUNDARY_KERNEL_AND_CANCELLATION_ZH.md) are accepted only together with the [independent boundary audit](BOUNDARY_CANCELLATION_IDENTITY_AUDIT_ZH.md). Its Section 4 repairs the initial j=0 logarithmic estimate by retaining the factor 1+|log t|; these bounds prove exact integration-by-parts identities for each n, not uniform exponential decay. Frozen draft/source status and [hash provenance](BOUNDARY_KERNEL_PROVENANCE.json) are retained.
-
-The original single relation removes the specified target residue and creates a high-order zero in the transformed kernel. Exact nonzero monodromy remains at active endpoints, excluding only global removal of every endpoint jump. This does not bound the signed remainder at the target from below. The single-F norm threshold is explicit, but no sufficient decay rate or original conjecture proof has been obtained.
-
-
-### Exact n-transfer and the unresolved recessive connection
-
-[Affine n-transfer](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md), with [independent review](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_INDEPENDENT_REVIEW_ZH.md), proves that the same completed Pade family has an affine backward transfer, one rank-D nilpotent chain, and a degree-D forward transfer. The original F remainder obeys this exact finite-dimensional system; coefficients can be computed from rational moments without the unknown target period.
-
-Deleting the first algebraic fundamental-coordinate under the assumed relation does not identify the actual recessive subspace. The graph domain, its connection functional, absolute exponential rate and positive norm budget remain unknown. Frozen [source hashes](affine-transfer/PROVENANCE.json) retain their pre-review status; the independent review records acceptance only of the stated exact identities and conditional criterion.
-
-
-### Exact star-cut RH interface, with admissibility repair
-
-[Star-cut RH construction](rh-interface/STAR_RH_NORMALITY_DRAFT_ZH.md) must be read with the [independent domain and algebraic repair](rh-interface/STAR_RH_NORMALITY_INDEPENDENT_REVIEW_ZH.md), Sections 3, 6 and 8. This supplies normality, exact jumps, determinant one and a rational polynomial gauge to the full original columns. The sphere domain includes infinity; open-edge boundary regularity and all-sector endpoint bounds are explicit.
-
-At the target, only the analytic F projection Y c_F is evaluated, not the generally divergent full Y. No positive-weight asymptotic theorem, uniform gauge cost, recessive connection or adequate exponential decay is established. Frozen draft status is retained; the paired review supplies the precise admissibility conditions needed for the accepted interface.
-
-
-### Positive-moment method: scoped cyclotomic transfer test
-
-[Fixed-direction transfer test](hankel-transfer/FAUZAN_HANKEL_TRANSFER_TEST_ZH.md) is accepted with its [hash-bound independent review](hankel-transfer/FAUZAN_HANKEL_TRANSFER_INDEPENDENT_REVIEW_ZH.md). The frozen report retains its pre-review status; the paired review verifies the finite-jet translation obstruction, formal prime-block closure criterion and an explicit negative square moment for the natural M=12 mixed-direction measure. These statements exclude only the specified direct scalar transfer, not vector functionals, shifted moments, alternative auxiliary families or the original conjecture.
-
-[Source provenance](hankel-transfer/SOURCE_MANIFEST.json) distinguishes the external paper, fixed companion code, external CI and original deductions. No claim of a full independent audit of the external irrationality proof is made. [Original exact checks](hankel-transfer/check_exact_transfer.py) use only the Python standard library and reproduce [the recorded output](hankel-transfer/exact-checks.json). Third-party source caches and papers are not redistributed.
-
-
-### Constructive periodic-vector repair and scalar return
-
-[Periodic functional construction](periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_AND_RETURN_LEMMA_ZH.md), with [independent review](periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_INDEPENDENT_REVIEW_ZH.md), replaces the impossible finite local-jet repair by finite nonlocal residue-class channels. Its full prime identity retains near, far and polynomial corrections, including conductor primes and nonpositive integer poles.
-
-Intermediate period labels need not vanish: exact return to K[X_q], or more generally K+(X_q), is a sufficient final constant-term criterion under the original single relation. It is not a necessary condition for every possible numerical algebraicity claim. The same coefficient-wise valuation bound then applies to the returned constant. Safe denominators are explicit, but no positive matrix, nonzero growing determinant, adequate decay or all-place net gain has been established.
-
-[Original standard-library checks](periodic-functional/check_periodic_functional_exact.py) reproduce [2,382 general checks and the M12 example](periodic-functional/exact-checks.json); [provenance](periodic-functional/PROVENANCE.json) records the review-driven scope repairs.
-
-
-### Growing determinant test and an unconditional endpoint obstruction
-
-[Moving-pole family and same-functional Bezout lifting](vector-determinant/MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md) is accepted with the [independent audit and endpoint-atom theorem](vector-determinant/INDEPENDENT_AUDIT_AND_ENDPOINT_ATOM_OBSTRUCTION_ZH.md). The original moving-pole Gram is eventually indefinite for every nonzero original rational direction. The alternative inputs honestly realize the already-known positive Bezout moments inside the same functional; positivity is inherited, not a newly solved arithmetic problem.
-
-The review supplies a decisive additional restriction: the algebraic matrix is the positive Gram minus the original period times an endpoint atom. Its determinant is eventually nonzero unconditionally, and every embedding already has the same negative quadratic capacity term without assuming the period relation. The relative linear-form error is bounded on polynomial scales via the endpoint Christoffel kernel. Thus a strictly negative complete quadratic norm budget for these same raw determinants cannot be the missing relation-specific argument. Future work must change the relevant structure or establish a genuinely relation-sensitive normalization; this does not rule out other families or the conjecture.
-
-[Portable original exact checks](vector-determinant/check_endpoint_atom_portable.py) reproduce [the reviewed output](vector-determinant/endpoint-exact-checks.json); only repository-relative source resolution differs from the preserved original runner, as recorded in [portability provenance](vector-determinant/PORTABLE_CHECK.json). [Source](vector-determinant/PROVENANCE.json) and [audit](vector-determinant/AUDIT_PROVENANCE.json) fingerprints retain the editorial revision history and inherited-source qualification.
-
-
-### A different Hermite-compatible functional with high-rank period dependence
-
-[Square-pole Hermite construction](hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md), with [independent mathematical review](hermite-weighted-poles/HERMITE_FUNCTIONAL_AND_SQRT_LOCALIZATION_INDEPENDENT_REVIEW_ZH.md), matches algebraic polynomial moments and the original single period to one exact half-line integral. It is a different functional, not an unproved transfer of the previous Bernoulli extension or the external source's full local estimates.
-
-General rational directions still give signed weights. A fully quantified two-interval comparison proves positive definiteness of every finite h-dimensional Gram after a paid d=ceil(K(M,q)sqrt(h)) degree shift, uniformly in the pole counts. With exactly h uncancelled poles, the period coefficient has rank h and the determinant has exact degree h. This removes the particular fixed-rank endpoint-atom obstruction; it does not by itself prove a favorable norm budget.
-
-The quotient degree and conservative all-prime clearing are explicit. Positive finite-place content, effective normalization and adequate bounds at every embedding remain open. [Original standard-library algebra checks](hermite-weighted-poles/check_hermite_weighted_poles_exact.py), [recorded output](hermite-weighted-poles/exact-checks.json) and [provenance](hermite-weighted-poles/PROVENANCE.json) accompany the general proof; finite QA does not establish its analytic claims.
-
-
-### 有限处估计与原单关系下的旧路线重测
-
-[Hermite 矩与有限处分母](hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md)及[独立复核](hermite-padic/INDEPENDENT_FINITE_PRIME_REVIEW_ZH.md)给出全阶代数矩的次数无关 clearing、整数值多项式的一阶损失及平方节点多项式内容。实际有理极点仍需单独处理；整个形式多项式的 Gauss 估计只是充分策略，不能当作直接估计常数项的必要条件。全处分母净收益和原猜想仍未证明。
-
-[旧路线重测](old-route-retests/OLD_ROUTE_RETESTS_MINIMAL_RELATION_ZH.md)、[二次域分离迹的指定割线模板](old-route-retests/QUADRATIC_SEPARATED_TRACE_CUT_TEMPLATE_TEST_ZH.md)及[独立审稿](old-route-retests/INDEPENDENT_REVIEW_ZH.md)重新区分原单个有理关系与加强证书：纯 Legendre 非零首项、共轭分离的有理 germ、Frobenius 最高层相消均有明确范围；目前收益尚不足以完成全局算术预算。指定模板失败不否定一般方法，也不把已明确写成充分条件的历史版本误报为字面等价错误。
-
-
-### Pure conductor 的实际常数矩阵估计
-
-[可去极点的 Volkenborn 延拓](pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md)及[独立审稿](pure-conductor-pole-bridge/INDEPENDENT_PURE_CONDUCTOR_POLE_BRIDGE_REVIEW_ZH.md)直接估计实际常数矩阵 A。对 M=p^a，在明确的充分参数区间内该 conductor prime 的行列式 clearing 仅为 O(h)；不要求整个形式多项式具有同样的内容，也不把实零关系转成 p-adic 零关系。独立检查保留 M=9 边界反检，不能删掉参数范围。其他素数、全部实嵌入和最终净预算仍开放。
-
-
-### 固定方向的单位各向异性投影
-
-[定向投影重试](unit-directional-projection/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md)与[独立审稿及补充](unit-directional-projection/INDEPENDENT_UNIT_PROJECTION_REVIEW_ZH.md)去掉同一舍入服务全部方向的要求，固定原关系 q 后以全实单位平衡误差。指定嵌入误差可达 O(D^{-r})，完整粗净预算降至 O(1)，尚无严格获胜余量。Pell 反模型的净范数恒为1；审稿给出净量等于 |Nz|/g 的精确解释。仍需真实周期输入特有的内容或舍入收益，不能把近似精度提升称为猜想证明。
-
-
-### Mixed conductor 的实际常数归约
-
-[支撑分类与 lower-conductor 常数分解](mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md)及[独立审稿](mixed-conductor-pole-core/INDEPENDENT_MIXED_CONDUCTOR_CORE_REVIEW_ZH.md)精确处理 conductor-prime 的零邻域与剩余核。对固定 mixed M，保守的 N/h>1/2 充分区域使这些 conductor primes 的实际 A 最终全整；该选参对其余费用的影响必须继续计入。good primes、全部实嵌入及总体净预算尚未由本稿解决，未证明原猜想。
-
-
-### Good primes 的实际内容与全局账目
-
-[平方节点换基与完整预算](good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md)、[独立审稿](good-prime-actual-content/INDEPENDENT_ACTUAL_CONTENT_AND_LEDGER_REVIEW_ZH.md)直接为实际常数行列式建立 good-prime factorial 内容界，精确支付 Newton 商与 simple-pole 余项费用。结合 conductor 结果，h² log h 尺度可以匹配；全部实嵌入的归一化行列式主率及 h² 常数净额仍须证明。其余嵌入保留 full-rank period correction，不能由原单点零关系一并消去。未证明负预算或原猜想。
-
-
-### 全嵌入上率与 TV 证书的边界
-
-[实际行列式上率和 TV majorant 障碍](all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md)及[独立审稿](all-embedding-rate-bound/INDEPENDENT_ALL_EMBEDDING_RATE_AND_TV_REVIEW_ZH.md)完整保留负节点 correction、有限 h 与 d 成本，给出实际行列式的 h² 上率。同时证明 λ>1/2 下，完整 total-variation Heine majorant 配合当前算术证书仍有严格正预算，不能沿此取绝对值策略得到负预算。该障碍不是实际 signed determinant 的下界，也不否定原猜想或保留相消的路线；审稿附 signed det=0、TV det=1/6 的精确反例以明确逻辑边界。
-
-
-### 保留符号的实际 Loewner 结构
-
-[实际 rank-two displacement 与半秩相消](signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md)及[独立审稿](signed-loewner-structure/INDEPENDENT_SIGNED_LOEWNER_AND_CANCELLATION_REVIEW_ZH.md)给出实际常数矩阵的 Loewner congruence，明确支付 Vandermonde 换基费用，保留完整 signed mixed-node 展开。E≤TV≤3E 的已证矩阵序使 envelope 预算只差 O(h)；半秩相消乘积精确分离出当前证书需要的谱共振。该共振尚未证明发生，也没有负预算或原猜想证明；displacement rank≤2 不等于矩阵 rank≤2。
-
-
-### 实际 signed 主导区与付费 Schur 递推
-
-[实际节点主导与精确递推](signed-dominance-recurrence/SIGNED_NODE_DOMINANCE_AND_EXACT_DISPLACEMENT_RECURRENCE_ZH.md)及[按修订版本通过的独立审稿](signed-dominance-recurrence/INDEPENDENT_SIGNED_DOMINANCE_AND_SCHUR_REVIEW_ZH.md)给出 λ≥2 全部嵌入、λ>1/2 且最低活跃频率至少2的实际 signed 主导估计。未知非零 period 的 finite-h 条件与零 period 分支均保留，指数界只写已证 O(e^{-ch})。当前证书所需相消仍限于非指定的低频1嵌入及 1/2<λ<2；这不排除其他证书或原猜想。精确 Schur 递推包含零 pivot 的2×2分支和逐place费用，尚非跨h闭合或新内容定理。
-
-
-### Bezout scattering 与保留修正的内部核心
-
-[精确 scattering 核与内部节点归约](inner-node-scattering/BEZOUT_SCATTERING_AND_PAID_INNER_NODE_REDUCTION_ZH.md)及[独立审稿](inner-node-scattering/INDEPENDENT_BEZOUT_AND_PAID_INNER_CORE_REVIEW_ZH.md)给出付费 Bezout inverse，改进实际主导区域到 λ≥5/4，并将剩余低频 1/2<λ<5/4 精确归约到至多 floor(h/12) 个内部节点。全部 Schur correction 保留；它的现有上界虽指数小，仍不足以替代更细的谱共振控制。entrywise 非负不等于 PSD，当前没有证明实际核心共振、负预算或原猜想。
-
-
-### 原 Fourier 权的实际 phase front 与正 Schur 核
-
-[实际指数与正 Schur 多尺度](positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md)、[独立审稿](positive-schur-phase-front/INDEPENDENT_ACTUAL_PHASE_AND_POSITIVE_SCHUR_REVIEW_ZH.md)用原 Fourier 尾部补齐 Laplace 下界，证明低频 relative-Gram norm 的精确指数 Γ。PSD Schur 相对控制无需 cross block 的绝对小量假设，保留完整修正后可缩至 h/64 核心并恢复半秩相消。Γ 的唯一零点经审稿有理区间核验位于 (7/8,1)；这属于 norm 指数，不能称作实际 determinant 相变。必要的极细核心谱隙、新算术收益及原猜想仍未解决。
-
-
-### 原周期数据的平方阶乘种子与精确 shift 边界
-
-[平方阶乘种子及 shift reduction](periodic-square-seed/PERIODIC_SQUARE_FACTORIAL_SEED_AND_EXACT_SHIFT_REDUCTION_ZH.md)与[独立审稿](periodic-square-seed/INDEPENDENT_PERIODIC_SEED_AND_KUBERT_REVIEW_ZH.md)给出原有限周期权独有的显式生成函数及至多4M维固定系统，且实际有理输入可返回单周期代数边界。唯一离散 residue 正是原 period coefficient。纯保period Kubert提升使完整归一化pencil不变，不能凭提升产生新的核心相消；提升后非primitive方向的有限处费用必须从原账本运输。种子闭合不等于 growing determinant 闭合，实际核心细谱隙及负总预算仍开放。
-
-
-### 实际 rational family 的固定维参数系统
-
-[实际 Pearson source 与 N、J 固定系统](pearson-fixed-system/ACTUAL_PEARSON_SOURCES_AND_FIXED_PARAMETER_SYSTEM_ZH.md)及[独立审稿](pearson-fixed-system/INDEPENDENT_ACTUAL_PEARSON_AND_PARAMETER_SYSTEM_REVIEW_ZH.md)算清 contour 残数，给出保留原 formal X 的 2M+3 维有理参数转移。起点固定 (0,1)，采用先增 J 后增 N 的路径，明确 J>N、五矩锥域及所有分母；不能从无极点多项式初值重新创造 period。锥域外 κ 的奇异对应首次隐藏 period 信息，不可约去。本结果是实际参数族的闭合，仍未证明 growing-size determinant 的固定阶闭合、所需细谱隙或负全局预算。
+# 结构研究目录：正文、审读与可复算证据
+
+整理：2026-10-02；R36 阶段与后续材料同步至远端基线 `b479de5`（2026-10-02）。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+
+先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
+
+正文、审读、来源清单和脚本保留原路径。下列审读链接是已有报告的定位；本次整理没有重新独立审定其数学。使用前须核对对象、冻结版本及适用范围。
+
+[后续原稿与研究包](#后续原稿与研究包)列出已同步的新增材料及所有子目录。
+
+## 主题导航
+
+- [角平分线与 dense](#bisector-index)
+- [Euler 与下降](#euler-index)
+- [Brown 矩阵与算术](#brown-index)
+- [原 primitive](#primitive-index)
+- [量子、Nahm 与模双](#quantum-index)
+- [几何与残余矩阵](#geometry-index)
+- [跨实现与其他方法](#other-index)
+- [代码、证书及来源](#code-evidence)
+
+<a id="bisector-index"></a>
+
+## 角平分线、Beta、Hankel 与 dense
+
+| 正文或专题 | 对应审读 |
+|---|---|
+| [实际双状态的可观测性：所有原方向都有移动 single-p 增量 pivot](BISECTOR_ACTUAL_INCREMENT_OBSERVABILITY_ZH.md) | [审读](BISECTOR_ACTUAL_INCREMENT_OBSERVABILITY_REVIEW_ZH.md) |
+| [原circle/Beta state的完整分母渐近及固定长度actual increment blocks](BISECTOR_ACTUAL_STATE_DENOMINATOR_ZH.md) | [审读](BISECTOR_ACTUAL_STATE_DENOMINATOR_REVIEW_ZH.md) |
+| [同一移动素数消去族的交错尾：精确 Beta 表示及真实指数增长](BISECTOR_ALTERNATING_BINOMIAL_TAIL_ZH.md) | [审读](BISECTOR_ALTERNATING_BINOMIAL_TAIL_REVIEW_ZH.md) |
+| [原angular primitive P_n的完整coefficient分母：2h n预算确实sharp](BISECTOR_ANGULAR_PRIMITIVE_DENOMINATOR_ZH.md) | [审读](BISECTOR_ANGULAR_PRIMITIVE_DENOMINATOR_REVIEW_ZH.md) |
+| [同一 bisector 增量的精确 Beta 行与 Hankel 固定素数公共 content](BISECTOR_BETA_INCREMENT_CONTENT_ZH.md) | [审读](BISECTOR_BETA_INCREMENT_CONTENT_REVIEW_ZH.md) |
+| [无 Hankel 逆的实际 Beta 两状态与整系数滤波接口](BISECTOR_BETA_STATE_INTEGRAL_FILTER_ZH.md) | [审读](BISECTOR_BETA_STATE_INTEGRAL_FILTER_REVIEW_ZH.md) |
+| [一个实际整系数增长滤波：完整移动双层消去，但正尾版本指数增长](BISECTOR_BINOMIAL_TAIL_CANCELLATION_ZH.md) | [审读](BISECTOR_BINOMIAL_TAIL_CANCELLATION_REVIEW_ZH.md) |
+| [临界 dense-pole 族的全导数非零 state minor](BISECTOR_DENSE_CRITICAL_BLOCK_INDEPENDENCE_ZH.md) | [审读](BISECTOR_DENSE_CRITICAL_BLOCK_INDEPENDENCE_REVIEW_ZH.md) |
+| [临界 dense-pole 的合法 well-poised quadratic identity](BISECTOR_DENSE_CRITICAL_QUADRATIC_IDENTITY_ZH.md) | [审读](BISECTOR_DENSE_CRITICAL_QUADRATIC_IDENTITY_REVIEW_ZH.md) |
+| [临界 dense-pole 族：有边界证书的五阶递推与完整实 period gauge](BISECTOR_DENSE_CRITICAL_TELESCOPER_ZH.md) | [审读](BISECTOR_DENSE_CRITICAL_TELESCOPER_REVIEW_ZH.md) |
+| [五个实际 dense auxiliaries：完整原 period 与大新素数排除](BISECTOR_DENSE_FIVE_AUXILIARY_ARITHMETIC_ZH.md) | [审读](BISECTOR_DENSE_FIVE_AUXILIARY_ARITHMETIC_REVIEW_ZH.md) |
+| [完整 dense Fourier states 的显式五维 transfer 与 factorial determinant](BISECTOR_DENSE_FIVE_STATE_TRANSFER_ZH.md) | [审读](BISECTOR_DENSE_FIVE_STATE_TRANSFER_REVIEW_ZH.md) |
+| [实际 dense remainder 的 Frobenius top layer 与原 q 分母定理](BISECTOR_DENSE_FROBENIUS_REMAINDER_ZH.md) | [审读](BISECTOR_DENSE_FROBENIUS_REMAINDER_REVIEW_ZH.md) |
+| [完整五状态 fundamental matrix、所有素数的 Plücker content 界与 scalar norm 检查](BISECTOR_DENSE_FULL_FUNDAMENTAL_CONTENT_ZH.md) | [审读](BISECTOR_DENSE_FULL_FUNDAMENTAL_CONTENT_REVIEW_ZH.md) |
+| [Dense integer poles：reciprocal period、固定阶整shift filter和实际prime非零](BISECTOR_DENSE_POLE_SCALAR_FILTER_ZH.md) | [审读](BISECTOR_DENSE_POLE_SCALAR_FILTER_REVIEW_ZH.md) |
+| [从 N=0 启动的实际实 transfer：完整二阶 minor ideal 的大素数 unit 定理](BISECTOR_DENSE_ZERO_START_PLUCKER_ZH.md) | [审读](BISECTOR_DENSE_ZERO_START_PLUCKER_REVIEW_ZH.md) |
+| [全period双极点族：每个原方向的实际双层prime与内生非零子列](BISECTOR_DOUBLE_POLE_INTRINSIC_NONZERO_ZH.md) | [审读](BISECTOR_DOUBLE_POLE_INTRINSIC_NONZERO_REVIEW_ZH.md) |
+| [首个p≤2n窗口的实际Frobenius层：pS_n primitive与新的double-p increments](BISECTOR_FROBENIUS_ANGULAR_PRIMITIVE_ZH.md) | [审读](BISECTOR_FROBENIUS_ANGULAR_PRIMITIVE_REVIEW_ZH.md) |
+| [全period pole grid：双极点辅助族、完整系数整性和全M误差](BISECTOR_FULL_PERIOD_DOUBLE_POLE_ZH.md) | [审读](BISECTOR_FULL_PERIOD_DOUBLE_POLE_REVIEW_ZH.md) |
+| [增长阶保 period 平方滤波：精确解析上限与现有整格证书的无限障碍](BISECTOR_GROWING_SQUARE_FILTER_BOUND_ZH.md) | [审读](BISECTOR_GROWING_SQUARE_FILTER_BOUND_REVIEW_ZH.md) |
+| [bisector degree-2 族的真实 Hankel 桥：紧支撑分布、原子 correction 与无限非零](BISECTOR_HANKEL_ANALYTIC_ZH.md) | [审读](BISECTOR_HANKEL_ANALYTIC_REVIEW_ZH.md) |
+| [实际 signed Hankel 的精确 Jacobi outlier 指数](BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_ZH.md) | [审读](BISECTOR_HANKEL_EXACT_JACOBI_OUTLIER_REVIEW_ZH.md) |
+| [实际移位 Hankel 的正定、一次 cofactor 与线性 outlier 收益](BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_ZH.md) | [审读](BISECTOR_HANKEL_SHIFTED_COFACTOR_OUTLIER_REVIEW_ZH.md) |
+| [Higher zero multiplicity 的先行可行性检查](BISECTOR_HIGHER_MULTIPLICITY_FEASIBILITY_ZH.md) | [审读](BISECTOR_HIGHER_MULTIPLICITY_FEASIBILITY_REVIEW_ZH.md) |
+| [独立径向指数：同一period的两参数族和真正Jacobi/Beta增量](BISECTOR_INDEPENDENT_RADIAL_BETA_ZH.md) | [审读](BISECTOR_INDEPENDENT_RADIAL_BETA_REVIEW_ZH.md) |
+| [新bisector原余项的moving-prime双层：完整ideal及Hankel rank1首层](BISECTOR_MOVING_PRIME_DOUBLE_LAYER_ZH.md) | [审读](BISECTOR_MOVING_PRIME_DOUBLE_LAYER_REVIEW_ZH.md) |
+| [原 shifted cofactor 新素理想的严格存活判据](BISECTOR_NEW_PRIME_TRANSVERSAL_CRITERION_ZH.md) | [审读](BISECTOR_NEW_PRIME_TRANSVERSAL_CRITERION_REVIEW_ZH.md) |
+| [多零点、固定pole cutoff的Abel正则化族：完整算术和原方向内生非零](BISECTOR_POLYNOMIAL_PART_ARITHMETIC_ZH.md) | [审读](BISECTOR_POLYNOMIAL_PART_ARITHMETIC_REVIEW_ZH.md) |
+| [Abel polynomial part：真实conductor清分母、交叉格改进及精确contour](BISECTOR_POLYNOMIAL_PART_CONDUCTOR_CONTOUR_ZH.md) | [审读](BISECTOR_POLYNOMIAL_PART_CONDUCTOR_CONTOUR_REVIEW_ZH.md) |
+| [Polynomial-part族的大conductor真实signed双saddle](BISECTOR_POLYNOMIAL_PART_LARGE_CONDUCTOR_GROWTH_ZH.md) | [审读](BISECTOR_POLYNOMIAL_PART_LARGE_CONDUCTOR_GROWTH_REVIEW_ZH.md) |
+| [实际 single-p pivots 的同时 CRT：整段双层全部去掉，系数高度明确为 exp(r)](BISECTOR_PROGRESSION_CRT_SINGLE_LAYER_ZH.md) | [审读](BISECTOR_PROGRESSION_CRT_SINGLE_LAYER_REVIEW_ZH.md) |
+| [低高度 quadratic tails：原 period、真正小量及整段移动双层取消同时成立](BISECTOR_QUADRATIC_TAIL_FILTER_ZH.md) | [审读](BISECTOR_QUADRATIC_TAIL_FILTER_REVIEW_ZH.md) |
+| [Rodrigues径向族的真实signed小κ渐近](BISECTOR_RADIAL_RODRIGUES_ASYMPTOTIC_ZH.md) | [审读](BISECTOR_RADIAL_RODRIGUES_ASYMPTOTIC_REVIEW_ZH.md) |
+| [独立径向 Rodrigues filter：整系数、完整 moving-prime 消去和全M小量](BISECTOR_RADIAL_RODRIGUES_FILTER_ZH.md) | [审读](BISECTOR_RADIAL_RODRIGUES_FILTER_REVIEW_ZH.md) |
+| [角平分线上的固定 degree-2 Hermite 族：全M原period、小量、原域格与Beta接口](PRIMITIVE_BISECTOR_HERMITE_ZH.md) | [审读](PRIMITIVE_BISECTOR_HERMITE_REVIEW_ZH.md) |
+
+<a id="euler-index"></a>
+
+## Euler、Eisenstein 与 tensor 下降
+
+| 正文或专题 | 对应审读 |
+|---|---|
+| [低分母辅助函数：真实秩、整数 Taylor 基与共同解析域](EISENSTEIN_AUXILIARY_RANK_ZH.md) | 见正文的来源与范围 |
+| [有限dyadic zero-cusp集合：period-neutral评估矩阵的全参数满射](EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_ZH.md) | [审读](EISENSTEIN_DYADIC_NEUTRAL_SURJECTIVITY_REVIEW_ZH.md) |
+| [Dyadic family 的统一真实曲面与全共轭成本账本](EISENSTEIN_DYADIC_SURFACE_LEDGER_ZH.md) | [审读](EISENSTEIN_DYADIC_SURFACE_LEDGER_REVIEW_ZH.md) |
+| [整数辅助行的能量基线：正预算不等于完整反证](EISENSTEIN_ENERGY_BASELINE_ZH.md) | [审读](EISENSTEIN_ENERGY_BASELINE_REVIEW_ZH.md) |
+| [原 forcing 的 blind family：有限 Euclidean 递推与全参数零判定](EISENSTEIN_EUCLIDEAN_BLIND_REDUCTION_ZH.md) | [审读](EISENSTEIN_EUCLIDEAN_BLIND_REDUCTION_REVIEW_ZH.md) |
+| [Γ(4M) 上的实际 Eisenstein cocycle：单一 dilogarithm coboundary 与有限代数和](EISENSTEIN_EXPLICIT_COCYCLE_ZH.md) | [审读](EISENSTEIN_EXPLICIT_COCYCLE_REVIEW_ZH.md) |
+| [T 形树补集的显式合法模板](EISENSTEIN_EXPLICIT_TREE_TEMPLATE_ZH.md) | 见正文的来源与范围 |
+| [任意 zero-cusp 的精确可填条件：不引入新的 period 关系](EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_ZH.md) | [审读](EISENSTEIN_GENERAL_ZERO_CUSP_CRITERION_REVIEW_ZH.md) |
+| [全分母Eisenstein连接与CDT算术holonomy接口](EISENSTEIN_HOLONOMY_ZH.md) | [审读](EISENSTEIN_HOLONOMY_REVIEW_ZH.md) |
+| [真实积分链与 CDT 的 τ♯：全参数闭式核查](EISENSTEIN_INTEGRATED_PROFILE_ZH.md) | 见正文的来源与范围 |
+| [对数幂的 n⁻¹ 抽取：τ♯ 精确值及全参数成本比较](EISENSTEIN_LOG_INTEGRATION_COMPARISON_ZH.md) | 见正文的来源与范围 |
+| [低分母辅助函数：实际独立行、共同模板与新增奇点成本](EISENSTEIN_LOW_DENOMINATOR_AUXILIARIES_ZH.md) | 见正文的来源与范围 |
+| [全参数二列 rank witness：非稀疏的 period-neutral 混合与真实 scalar escape](EISENSTEIN_MIXED_NEUTRAL_RANK_ZH.md) | [审读](EISENSTEIN_MIXED_NEUTRAL_RANK_REVIEW_ZH.md) |
+| [Mixed forcing 的实际多生成元群与填点曲面](EISENSTEIN_MIXED_STABILIZER_SURFACE_ZH.md) | [审读](EISENSTEIN_MIXED_STABILIZER_SURFACE_REVIEW_ZH.md) |
+| [全 M 圆分 Bloch–Wigner 的权三 Eisenstein 输入与真实 cusp 取消](EISENSTEIN_MODULAR_INPUT_ZH.md) | 见正文的来源与范围 |
+| [全M多叶模板的实际构造与cusp/分母预算](EISENSTEIN_MULTILEAF_TEMPLATE_ZH.md) | 见正文的来源与范围 |
+| [逐素数分母、对数幂的真实分层及非单调 τ♭♭](EISENSTEIN_PRIME_DENOMINATOR_PROFILE_ZH.md) | 见正文的来源与范围 |
+| [更强下降：原 rational 方向的全 cocycle 实际在 Qπ²](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md) | [审读](EISENSTEIN_RATIONAL_COCYCLE_DESCENT_REVIEW_ZH.md) |
+| [只填合法 cusp 的薄 stabilizer 模板](EISENSTEIN_THIN_STABILIZER_TEMPLATE_ZH.md) | 见正文的来源与范围 |
+| [有限局部迹投影：确实去分歧，但原 cusp 的代数 Taylor 标架不保持](EISENSTEIN_TRACE_PROJECTION_ZH.md) | 见正文的来源与范围 |
+| [同时保留 mixed γ 核并填入最近两个 zero cusps](EISENSTEIN_ZERO_CUSP_NEUTRAL_REPAIR_ZH.md) | [审读](EISENSTEIN_ZERO_CUSP_NEUTRAL_REPAIR_REVIEW_ZH.md) |
+| [正规闭包的实际算术connection：有限Q-gauge、rank6 seed与完整四坐标测试](EULER_ARITHMETIC_NORMAL_CLOSURE_ZH.md) | 见正文的来源与范围 |
+| [同period二倍oldform平均：一条实际新增target闭路与完整成本](EULER_AVERAGED_NEW_TARGET_CUSP_ZH.md) | [审读](EULER_AVERAGED_NEW_TARGET_CUSP_REVIEW_ZH.md) |
+| [Axis 与 affine forcing 的全 word 正交：neutral 不能修复原非零 forcing 行](EULER_AXIS_AFFINE_FORCING_NONCANCELLATION_ZH.md) | [审读](EULER_AXIS_AFFINE_FORCING_NONCANCELLATION_REVIEW_ZH.md) |
+| [有限dyadic neutral 混合的infinity机制保留原奇导子](EULER_DYADIC_INFINITY_ODD_CONDUCTOR_BOUNDARY_ZH.md) | [审读](EULER_DYADIC_INFINITY_ODD_CONDUCTOR_BOUNDARY_REVIEW_ZH.md) |
+| [dyadic neutral 输入的偶 level 完整 origin 行：保留真正的 infinity +1 通道](EULER_EVEN_DYADIC_COMPLETE_ORIGIN_ROW_CRITERION_ZH.md) | [审读](EULER_EVEN_DYADIC_COMPLETE_ORIGIN_ROW_CRITERION_REVIEW_ZH.md) |
+| [偶 level 的实际 +1 通道：同一 η 的非1相位 infinity 固定环](EULER_EVEN_NEUTRAL_NONTRIVIAL_PHASE_LOOP_ZH.md) | [审读](EULER_EVEN_NEUTRAL_NONTRIVIAL_PHASE_LOOP_REVIEW_ZH.md) |
+| [winding −2 的exchange lift：完整Euler残差与实际第一障碍行](EULER_EXCHANGE_LIFT_COMPLETE_EULER_RESIDUAL_ZH.md) | [审读](EULER_EXCHANGE_LIFT_COMPLETE_EULER_RESIDUAL_REVIEW_ZH.md) |
+| [exchange lift的结构性非零最高参数项：squarefree level排除高次数参数](EULER_EXCHANGE_LIFT_SQUAREFREE_PARAMETER_DEGREE_OBSTRUCTION_ZH.md) | [审读](EULER_EXCHANGE_LIFT_SQUAREFREE_PARAMETER_DEGREE_OBSTRUCTION_REVIEW_ZH.md) |
+| [p² neutral修正的真实像：不是任意ambient短轨道kernel](EULER_EXCHANGE_P_SQUARE_NEUTRAL_TRACE_IMAGE_ZH.md) | [审读](EULER_EXCHANGE_P_SQUARE_NEUTRAL_TRACE_IMAGE_REVIEW_ZH.md) |
+| [p² trace exchange 障碍补充：p=3,5 同样排除](EULER_EXCHANGE_P_SQUARE_SMALL_PRIME_EXTENSION_ZH.md) | [审读](EULER_EXCHANGE_P_SQUARE_SMALL_PRIME_EXTENSION_REVIEW_ZH.md) |
+| [p² trace 输入的全参数 exchange 障碍：局部 Hecke 投影与轴支撑](EULER_EXCHANGE_P_SQUARE_TRACE_ALL_PARAMETER_OBSTRUCTION_ZH.md) | [审读](EULER_EXCHANGE_P_SQUARE_TRACE_ALL_PARAMETER_OBSTRUCTION_REVIEW_ZH.md) |
+| [完整双 Euler monodromy 与实际返回 zero-cusp 的全参数障碍](EULER_FULL_MONODROMY_ZH.md) | [审读](EULER_FULL_MONODROMY_REVIEW_ZH.md) |
+| [去掉doubling不变假设：唯一两尺度neutral投影及其真实额外有理行](EULER_GENERAL_DYADIC_NEUTRAL_HALF_MODE_ROW_ZH.md) | [审读](EULER_GENERAL_DYADIC_NEUTRAL_HALF_MODE_ROW_REVIEW_ZH.md) |
+| [互补双 Euler / Hadamard 卷积：保留单一 η 的完整 cusp 判据与新四阶模块](EULER_HADAMARD_CONVOLUTION_ZH.md) | [审读](EULER_HADAMARD_CONVOLUTION_REVIEW_ZH.md) |
+| [双 full convolution 的实际 rank4 quotient：全互补参数校准](EULER_HOMOGENEOUS_CALIBRATION_ZH.md) | 见正文的来源与范围 |
+| [两个独立 Euler 参数下 B A^r B 的全参数 forcing 障碍](EULER_INDEPENDENT_EULER_ONE_ORIGIN_BLOCK_OBSTRUCTION_ZH.md) | [审读](EULER_INDEPENDENT_EULER_ONE_ORIGIN_BLOCK_OBSTRUCTION_REVIEW_ZH.md) |
+| [Kubert已知零period修正：任意原方向的真实偶level非1相位环](EULER_KUBERT_NEUTRAL_EVEN_PHASE_ALL_DIRECTIONS_ZH.md) | [审读](EULER_KUBERT_NEUTRAL_EVEN_PHASE_ALL_DIRECTIONS_REVIEW_ZH.md) |
+| [Non-complementary Euler：真实 complex rows 与 forcing repair 的字段门槛](EULER_NONCOMPLEMENTARY_PARAMETER_FIELD_REPAIR_GATE_ZH.md) | [审读](EULER_NONCOMPLEMENTARY_PARAMETER_FIELD_REPAIR_GATE_REVIEW_ZH.md) |
+| [非共振 Euler 的真实 infinity 固定环：同一η关系下的新合法生成元](EULER_NONRESONANT_INFINITY_FIXED_LOOP_ZH.md) | [审读](EULER_NONRESONANT_INFINITY_FIXED_LOOP_REVIEW_ZH.md) |
+| [target^M正规闭包的rank2 residue / rank6接口（已审接口）](EULER_NORMAL_CLOSURE_RESIDUE_INTERFACE_ZH.md) | 见正文的来源与范围 |
+| [奇 level 任意互补 Euler 参数的三段词完整分类](EULER_ODD_LEVEL_ALL_PARAMETER_THREE_BLOCK_CLASSIFICATION_ZH.md) | [审读](EULER_ODD_LEVEL_ALL_PARAMETER_THREE_BLOCK_CLASSIFICATION_REVIEW_ZH.md) |
+| [奇 level 任意 word 的完整 origin 可填准则：消去全部未知 Euler finite parts](EULER_ODD_LEVEL_COMPLETE_ORIGIN_ROW_CRITERION_ZH.md) | [审读](EULER_ODD_LEVEL_COMPLETE_ORIGIN_ROW_CRITERION_REVIEW_ZH.md) |
+| [inverse-residue mixed返回的全部例外排除：使用原有限forcing，不给卷积假加正定性](EULER_POLARIZED_EXCEPTION_EXCLUSION_ZH.md) | [审读](EULER_POLARIZED_EXCEPTION_EXCLUSION_REVIEW_ZH.md) |
+| [Prime conductor 的 affine Bernoulli neutral kernel：两条合法性行与确切维数](EULER_PRIME_AFFINE_BERNOULLI_NEUTRAL_KERNEL_ZH.md) | [审读](EULER_PRIME_AFFINE_BERNOULLI_NEUTRAL_KERNEL_REVIEW_ZH.md) |
+| [Prime affine neutral 的 transported low-log 行：显式 η 系数与原单关系检验](EULER_PRIME_AFFINE_TRANSPORTED_LOW_LOG_INTERFACE_ZH.md) | [审读](EULER_PRIME_AFFINE_TRANSPORTED_LOW_LOG_INTERFACE_REVIEW_ZH.md) |
+| [原 weight-3 forcing 的忠实 primitive-torsion 模型与有理下降](EULER_PRIMITIVE_TORSION_FAITHFUL_FORCING_BASIS_ZH.md) | [审读](EULER_PRIMITIVE_TORSION_FAITHFUL_FORCING_BASIS_REVIEW_ZH.md) |
+| [改变 neutral 像：偶 quadratic twist 与 winding −N−3 的 mixed word](EULER_QUADRATIC_TWIST_NEUTRAL_IMAGE_AND_DIAGONAL_WORD_ZH.md) | [审读](EULER_QUADRATIC_TWIST_NEUTRAL_IMAGE_AND_DIAGONAL_WORD_REVIEW_ZH.md) |
+| [有理微分 neutral 修改的全阶障碍：保留 p² 率，或退化为代数 forcing](EULER_RATIONAL_DIFFERENTIAL_GOOD_PRIME_OBSTRUCTION_ZH.md) | [审读](EULER_RATIONAL_DIFFERENTIAL_GOOD_PRIME_OBSTRUCTION_REVIEW_ZH.md) |
+| [同 conductor 的 even quadratic neutral orientation：保留原 η 的半秩选择](EULER_SAME_CONDUCTOR_EVEN_QUADRATIC_NEUTRAL_SELECTION_ZH.md) | [审读](EULER_SAME_CONDUCTOR_EVEN_QUADRATIC_NEUTRAL_SELECTION_REVIEW_ZH.md) |
+| [p=5 shared-field diagonal 候选的结构性 forcing 障碍](EULER_SHARED_FIVE_DIAGONAL_FORCING_OBSTRUCTION_ZH.md) | [审读](EULER_SHARED_FIVE_DIAGONAL_FORCING_OBSTRUCTION_REVIEW_ZH.md) |
+| [最短正向双 origin 词 BABAB：奇 canonical level 全参数排除](EULER_SHORTEST_TWO_ORIGIN_ALL_PARAMETER_EXCLUSION_ZH.md) | [审读](EULER_SHORTEST_TWO_ORIGIN_ALL_PARAMETER_EXCLUSION_REVIEW_ZH.md) |
+| [单 Euler 替代的实际 bad-prime 半径：排除原系数的指数抵消](EULER_SINGLE_EULER_EXACT_BAD_PRIME_COST_ZH.md) | [审读](EULER_SINGLE_EULER_EXACT_BAD_PRIME_COST_REVIEW_ZH.md) |
+| [单次 Euler 的非共振替代：实际固定环与严格限定的核算术降价](EULER_SINGLE_EULER_NONRESONANT_ALTERNATIVE_ZH.md) | [审读](EULER_SINGLE_EULER_NONRESONANT_ALTERNATIVE_REVIEW_ZH.md) |
+| [单 Euler 的已证 phase-1 协议仍无正预算](EULER_SINGLE_EULER_PHASE_ONE_BUDGET_BOUND_ZH.md) | [审读](EULER_SINGLE_EULER_PHASE_ONE_BUDGET_BOUND_REVIEW_ZH.md) |
+| [六分之一剩余 period 的有限 forcing 归约：一阶 Euler 常数像问题](EULER_SIXTH_FIRST_EULER_CONSTANT_OBSTRUCTION_ZH.md) | [审读](EULER_SIXTH_FIRST_EULER_CONSTANT_OBSTRUCTION_REVIEW_ZH.md) |
+| [奇 level 六分之一最高核的完整排除：剩余 single-log 不能消失](EULER_SIXTH_PARAMETER_FULL_ORIGIN_EXCLUSION_ZH.md) | [审读](EULER_SIXTH_PARAMETER_FULL_ORIGIN_EXCLUSION_REVIEW_ZH.md) |
+| [六分之一候选的完整剩余 origin 行：两条显式有理障碍与一阶 Euler 有限部分](EULER_SIXTH_PARAMETER_REMAINING_PERIOD_ROWS_ZH.md) | [审读](EULER_SIXTH_PARAMETER_REMAINING_PERIOD_ROWS_REVIEW_ZH.md) |
+| [Target-normalized section：全部 rational 障碍之后只剩一条 transported η row](EULER_TARGET_GAUGE_SINGLE_REMAINING_PERIOD_ROW_ZH.md) | [审读](EULER_TARGET_GAUGE_SINGLE_REMAINING_PERIOD_ROW_REVIEW_ZH.md) |
+| [universal residue扩张的实际6×6 monodromy与完整origin正则平面](EULER_UNIVERSAL_RESIDUE_SIX_ZH.md) | 见正文的来源与范围 |
+| [高次数实际残余的精确 period 核](TENSOR_ACTUAL_PERIOD_KERNEL_ZH.md) | [审读](TENSOR_ACTUAL_PERIOD_KERNEL_REVIEW_ZH.md) |
+| [全次数的形式单关系下降：微分多项式若只靠原关系填点，则输出代数](TENSOR_FORMAL_SINGLE_RELATION_ZH.md) | [审读](TENSOR_FORMAL_SINGLE_RELATION_REVIEW_ZH.md) |
+| [共轭乘积的有理 Taylor 下降与最高 period 通道的微分模块障碍](TENSOR_NORM_DESCENT_ZH.md) | [审读](TENSOR_NORM_DESCENT_REVIEW_ZH.md) |
+| [真正去掉最高齐次通道之后：对称幂算子的全 M 实测定理](TENSOR_SYMMETRIC_POWER_TEST_ZH.md) | [审读](TENSOR_SYMMETRIC_POWER_TEST_REVIEW_ZH.md) |
+| [显式 T 树模板：独立审稿](EISENSTEIN_EXPLICIT_TREE_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [对数幂抽取一次积分成本：独立审稿](EISENSTEIN_LOG_INTEGRATION_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [低分母辅助行的独立严审](EISENSTEIN_LOW_AUXILIARIES_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [精确分母 profile、积分链与实际模板：独立审稿](EISENSTEIN_PROFILE_TEMPLATE_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [Homogeneous 双 Euler 校准的独立数学审查](EULER_HOMOGENEOUS_CALIBRATION_INDEPENDENT_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [实际 residue、忠实六维商与正规闭包算术连接：独立审查](EULER_RESIDUE_NORMAL_CLOSURE_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+
+<a id="brown-index"></a>
+
+## Brown：单变量、双变量与实际算术
+
+| 正文或专题 | 对应审读 |
+|---|---|
+| [原 full-grid 最高层的实际 Hankel 单位块与二维秩](BROWN_ACTUAL_TOP_RANK_HANKEL_ZH.md) | [审读](BROWN_ACTUAL_TOP_RANK_HANKEL_REVIEW_ZH.md) |
+| [增长维数 actual A₁ 的异常 Pearson–Cauchy 模型](BROWN_ANOMALOUS_PEARSON_CAUCHY_ZH.md) | 见正文的来源与范围 |
+| [Balanced-pole 新 family 的实际全 rank 双层窗口与 localization 成本](BROWN_BALANCED_POLE_ACTUAL_ARITHMETIC_ZH.md) | [审读](BROWN_BALANCED_POLE_ACTUAL_ARITHMETIC_REVIEW_ZH.md) |
+| [新的 balanced-pole 辅助 Gram：完整显式 period determinant](BROWN_BALANCED_POLE_AUXILIARY_FAMILY_ZH.md) | [审读](BROWN_BALANCED_POLE_AUXILIARY_FAMILY_REVIEW_ZH.md) |
+| [Balanced entries 的直接分母与实际 Γ 上界](BROWN_BALANCED_POLE_DIRECT_DENOMINATORS_ZH.md) | [审读](BROWN_BALANCED_POLE_DIRECT_DENOMINATORS_REVIEW_ZH.md) |
+| [端点消失阶单独不能降低主阶积分分母](BROWN_BALANCED_POLE_ENDPOINT_DENOMINATOR_OBSTRUCTION_ZH.md) | 见正文的来源与范围 |
+| [Balanced-pole：整数 Toeplitz 分解与全部嵌入的独立 determinant 上界](BROWN_BALANCED_POLE_INTEGRAL_FACTOR_AND_NORM_ZH.md) | [审读](BROWN_BALANCED_POLE_INTEGRAL_FACTOR_AND_NORM_REVIEW_ZH.md) |
+| [K₀=0 balanced-pole family 的全部嵌入 mixed bound](BROWN_BALANCED_POLE_K0_ZERO_NORM_ZH.md) | 见正文的来源与范围 |
+| [某些实际 q 的大 κ 真正乘积下界](BROWN_BALANCED_POLE_LARGE_KAPPA_ACTUAL_OBSTRUCTION_ZH.md) | [审读](BROWN_BALANCED_POLE_LARGE_KAPPA_ACTUAL_OBSTRUCTION_REVIEW_ZH.md) |
+| [直接 LCM 上界证书的全参数正预算](BROWN_BALANCED_POLE_LCM_CERTIFICATE_LIMIT_ZH.md) | 见正文的来源与范围 |
+| [Balanced-pole 可取 K₀=0：原角上 W 的精确最大值](BROWN_BALANCED_POLE_ZERO_RADIAL_LOCALIZATION_ZH.md) | 见正文的来源与范围 |
+| [Ordinary-Hilbert bilinear auxiliary 的不可删除 harmonic denominator 层](BROWN_BILINEAR_UNAVOIDABLE_HARMONIC_LAYER_ZH.md) | [审读](BROWN_BILINEAR_UNAVOIDABLE_HARMONIC_LAYER_REVIEW_ZH.md) |
+| [Full cyclotomic radical 的 bilinear tensor-Hilbert block](BROWN_BIVARIATE_BILINEAR_HILBERT_BLOCK_ZH.md) | [审读](BROWN_BIVARIATE_BILINEAR_HILBERT_BLOCK_REVIEW_ZH.md) |
+| [Combined cofactor module：精确 quotient map 与实际 Frobenius 障碍](BROWN_BIVARIATE_COMBINED_MODULE_FROBENIUS_ZH.md) | [审读](BROWN_BIVARIATE_COMBINED_MODULE_FROBENIUS_REVIEW_ZH.md) |
+| [Full Φ(xy)方向的有限period forms与明确closed growing complement](BROWN_BIVARIATE_EXACT_PERIOD_FORMS_ZH.md) | [审读](BROWN_BIVARIATE_EXACT_PERIOD_FORMS_REVIEW_ZH.md) |
+| [M-step双积分空间的完整Schur determinant rate（含corner与全部嵌入）](BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md) | [审读](BROWN_BIVARIATE_FULL_SCHUR_RATE_REVIEW_ZH.md) |
+| [p<D<3p/2 的实际 weighted carry recursion](BROWN_BIVARIATE_NEAR_PRIME_CARRY_RECURSION_ZH.md) | [审读](BROWN_BIVARIATE_NEAR_PRIME_CARRY_RECURSION_REVIEW_ZH.md) |
+| [双积分辅助：低rank整period、饱和radical与真实corner障碍](BROWN_BIVARIATE_PERIOD_UNIT_SPACE_ZH.md) | [审读](BROWN_BIVARIATE_PERIOD_UNIT_SPACE_REVIEW_ZH.md) |
+| [实际整数 period 矩阵 B：完整小阶 Smith 障碍与可证明的大单位块](BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_ZH.md) | [审读](BROWN_B_EXACT_DETERMINANT_OBSTRUCTION_REVIEW_ZH.md) |
+| [零块方法在整个 t<p 窗口的完整积分](BROWN_CARRY_ZERO_BLOCK_COMPLETION_ZH.md) | [审读](BROWN_CARRY_ZERO_BLOCK_COMPLETION_REVIEW_ZH.md) |
+| [Full-grid Gram 的真实零块与最高 Smith 层节省](BROWN_CARRY_ZERO_BLOCK_SMITH_ZH.md) | [审读](BROWN_CARRY_ZERO_BLOCK_SMITH_REVIEW_ZH.md) |
+| [实际第一 Schur 层的中心 Cartier 化简与本原角范围核查](BROWN_CENTERED_CARTIER_PRIMITIVE_ANGLES_ZH.md) | 见正文的来源与范围 |
+| [CT 联合像的平衡 Laurent minor：任意圆半径的严格容量下界](BROWN_CT_BALANCED_MINOR_CAPACITY_ZH.md) | [审读](BROWN_CT_BALANCED_MINOR_CAPACITY_REVIEW_ZH.md) |
+| [圆轮廓的真实 CT 容量：统一 Gram 夹逼、全 κ minor 与精确凸优化](BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_ZH.md) | [审读](BROWN_CT_CIRCLE_EXACT_OPTIMIZATION_REVIEW_ZH.md) |
+| [CT fiber-grid 的精确 determinant 与定位强度的真实线性容量成本](BROWN_CT_FIBER_GRID_LOCALIZATION_ZH.md) | [审读](BROWN_CT_FIBER_GRID_LOCALIZATION_REVIEW_ZH.md) |
+| [CT 联合域、最大 coefficient lattice 与真正全 norm 阈值](BROWN_CT_FULL_NORM_AND_CONTENT_ZH.md) | [审读](BROWN_CT_FULL_NORM_AND_CONTENT_REVIEW_ZH.md) |
+| [非圆 CT 轮廓：cross-minor 与精确平衡 Laurent 畸变代价](BROWN_CT_NONCIRCULAR_DISTORTION_ZH.md) | [审读](BROWN_CT_NONCIRCULAR_DISTORTION_REVIEW_ZH.md) |
+| [CT 续稿 §§5–7：row-clearing 与粗证书的独立审查](BROWN_CT_ROW_CLEARING_AUDIT_ZH.md) | 见正文的来源与范围 |
+| [Ordinary-Hilbert bilinear auxiliary：精确 period rows、uniform nonzero 与固定尺寸 inverse](BROWN_CYCLOTOMIC_BILINEAR_HILBERT_AUXILIARY_ZH.md) | [审读](BROWN_CYCLOTOMIC_BILINEAR_HILBERT_AUXILIARY_REVIEW_ZH.md) |
+| [固定 degree 的 sign correction：J=0、全部嵌入正性、原 period 不变](BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_ZH.md) | [审读](BROWN_CYCLOTOMIC_FIXED_SIGN_CORRECTION_REVIEW_ZH.md) |
+| [Cyclotomic-ideal univariate auxiliary：原 period、exterior error 与精确 cofactor ideal](BROWN_CYCLOTOMIC_IDEAL_RANK_ONE_AUXILIARY_ZH.md) | [审读](BROWN_CYCLOTOMIC_IDEAL_RANK_ONE_AUXILIARY_REVIEW_ZH.md) |
+| [Rational resolvent at 1/4：原 q 的无例外 algebraic nonvanishing](BROWN_CYCLOTOMIC_RESOLVENT_NONZERO_ZH.md) | [审读](BROWN_CYCLOTOMIC_RESOLVENT_NONZERO_REVIEW_ZH.md) |
+| [齐次化 actual 第一 Schur 层：完整 Jacobi derivative 与 Cartier 项](BROWN_HOMOGENIZED_ACTUAL_FIRST_SCHUR_ZH.md) | [审读](BROWN_HOMOGENIZED_ACTUAL_FIRST_SCHUR_REVIEW_ZH.md) |
+| [同一 homogenized 空间：把未解析 prime band 降至 p≤4D](BROWN_HOMOGENIZED_FOUR_D_CUTOFF_ZH.md) | [审读](BROWN_HOMOGENIZED_FOUR_D_CUTOFF_REVIEW_ZH.md) |
+| [完整 prime-budget 充分上界的明确限制](BROWN_HOMOGENIZED_FULL_BUDGET_LIMIT_ZH.md) | [审读](BROWN_HOMOGENIZED_FULL_BUDGET_LIMIT_REVIEW_ZH.md) |
+| [齐次化 family 的全部大素数顶层恒等式与完整 Γ 预算](BROWN_HOMOGENIZED_FULL_PRIME_BUDGET_ZH.md) | [审读](BROWN_HOMOGENIZED_FULL_PRIME_BUDGET_REVIEW_ZH.md) |
+| [齐次化 T=2D 的 formal Jacobi 分解与新矩阵全部嵌入界](BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_ZH.md) | [审读](BROWN_HOMOGENIZED_JACOBI_INVERSE_AND_NORM_REVIEW_ZH.md) |
+| [齐次化 pole-budget 空间：精确 tensor period、移动素数 Smith 与实际负层](BROWN_HOMOGENIZED_POLE_TENSOR_SMITH_ZH.md) | [审读](BROWN_HOMOGENIZED_POLE_TENSOR_SMITH_REVIEW_ZH.md) |
+| [齐次化 tensor 空间的显式 integral radical lift](BROWN_HOMOGENIZED_RADICAL_LIFT_ZH.md) | [审读](BROWN_HOMOGENIZED_RADICAL_LIFT_REVIEW_ZH.md) |
+| [Reduced-cutoff 的完整平衡：relation-conditioned 最大 Schur 节省仍不足](BROWN_HOMOGENIZED_REDUCED_CUTOFF_BALANCE_ZH.md) | [审读](BROWN_HOMOGENIZED_REDUCED_CUTOFF_BALANCE_REVIEW_ZH.md) |
+| [Actual A₁ 的精确 boundary 求和与 pivot-coefficient 回归](BROWN_HOMOGENIZED_SCHUR_JACOBI_CANCELLATION_ZH.md) | [审读](BROWN_HOMOGENIZED_SCHUR_JACOBI_CANCELLATION_REVIEW_ZH.md) |
+| [Schur corank 能节省多少：完整上界证书的最优大素数障碍](BROWN_HOMOGENIZED_SCHUR_SAVING_LIMIT_ZH.md) | [审读](BROWN_HOMOGENIZED_SCHUR_SAVING_LIMIT_REVIEW_ZH.md) |
+| [全几何联合域的大定位强度主项与整数 column 证书的必要改进](BROWN_JOINT_LOCALIZATION_COST_ZH.md) | [审读](BROWN_JOINT_LOCALIZATION_COST_REVIEW_ZH.md) |
+| [Brown 型 determinant 方法的原数域单关系准则](BROWN_NUMBER_FIELD_CRITERION_ZH.md) | [审读](BROWN_NUMBER_FIELD_CRITERION_REVIEW_ZH.md) |
+| [Full-grid Gram 的外侧 carry 零窗与逐行 D³ 节省](BROWN_OUTER_CARRY_STACK_WINDOW_ZH.md) | [审读](BROWN_OUTER_CARRY_STACK_WINDOW_REVIEW_ZH.md) |
+| [整数 B 的实际有限域秩与完整 stack 的剩余正内容](BROWN_PERIOD_STACK_CONTENT_ZH.md) | [审读](BROWN_PERIOD_STACK_CONTENT_REVIEW_ZH.md) |
+| [实际 B 的 radical lift：一层猜想的精确反例与两个全参数切片](BROWN_RADICAL_LIFT_ZH.md) | [审读](BROWN_RADICAL_LIFT_REVIEW_ZH.md) |
+| [原 period relation 对 first nonzero residue 的支持敏感限制](BROWN_RELATION_CONDITIONED_FIRST_RESIDUE_ZH.md) | [审读](BROWN_RELATION_CONDITIONED_FIRST_RESIDUE_REVIEW_ZH.md) |
+| [Brown 多参数入口：保同一 q 的 signed Gram 矩阵与原 K 分母格](BROWN_SIGNED_TARGET_MATRIX_ZH.md) | 见正文的来源与范围 |
+| [Ordinary tensor-Hilbert 的 saturated carry lattice 与实际 next layer](BROWN_TENSOR_HILBERT_CARRY_LATTICE_ZH.md) | [审读](BROWN_TENSOR_HILBERT_CARRY_LATTICE_REVIEW_ZH.md) |
+| [原 A、B 的两个固定次数 bulk Pearson 算子](BROWN_TWO_BULK_PEARSON_OPERATORS_ZH.md) | [审读](BROWN_TWO_BULK_PEARSON_OPERATORS_REVIEW_ZH.md) |
+| [经独立核验的原 Pearson、carry 与 actual A₁ 前置命题](BROWN_VERIFIED_PEARSON_A1_PREREQUISITES_ZH.md) | 见正文的来源与范围 |
+| [实际 weighted minors：Jacobi/Cartier identification 与 unconditional bounded look-ahead](BROWN_WEIGHTED_MINORS_CARTIER_AND_LOOKAHEAD_ZH.md) | [审读](BROWN_WEIGHTED_MINORS_CARTIER_AND_LOOKAHEAD_REVIEW_ZH.md) |
+| [实际 M=8、p=41 的 A₁ 余秩一证书：独立审读](BROWN_ACTUAL_A1_CORANK_INDEPENDENT_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [异常 Pearson–Cauchy 与中心 Cartier 的独立审读](BROWN_ANOMALOUS_CENTERED_INDEPENDENT_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [两项明确分母证书限制的独立复核](BROWN_BALANCED_POLE_DENOMINATOR_LIMITS_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [K₀=0 新族精确角最大值与全嵌入预算复核](BROWN_BALANCED_POLE_K0_ZERO_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [SIGNED_TARGET_MATRIX §§5–6 的独立算术审读](BROWN_SIGNED_TARGET_MATRIX_ARITHMETIC_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [同一 q 的 signed Gram：几何与全参数非退化独立审读](BROWN_SIGNED_TARGET_MATRIX_GEOMETRY_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+
+<a id="primitive-index"></a>
+
+## 原 primitive：模块、真实率与有限处
+
+| 正文或专题 | 对应审读 |
+|---|---|
+| [真实除 p 的系数 Bockstein：Frobenius 高位导数与两态降参](PRIMITIVE_ACTUAL_P_BOCKSTEIN_ZH.md) | [审读](PRIMITIVE_ACTUAL_P_BOCKSTEIN_REVIEW_ZH.md) |
+| [本原 Hermite 权重的 Angelesco 实接口与真实指数率](PRIMITIVE_ANGELESCO_ANALYSIS_ZH.md) | [审读](PRIMITIVE_ANGELESCO_ANALYSIS_REVIEW_ZH.md) |
+| [p-整 angular primitive 权重的完整双 p 首层](PRIMITIVE_ANGULAR_TOP_ZH.md) | [审读](PRIMITIVE_ANGULAR_TOP_REVIEW_ZH.md) |
+| [降 degree 的实侧代价：峰高分裂与最终变号](PRIMITIVE_CHEBYSHEV_TRADEOFF_ZH.md) | [审读](PRIMITIVE_CHEBYSHEV_TRADEOFF_REVIEW_ZH.md) |
+| [全部2幂导子的弦多项式：dyadic不可复合与固定lobe moment忠实性](PRIMITIVE_CHORD_MONODROMY_ZH.md) | [审读](PRIMITIVE_CHORD_MONODROMY_REVIEW_ZH.md) |
+| [从良好有限域到原圈差分模：固定 mixed tensor 与 Mellin Serre 商](PRIMITIVE_CIRCLE_CHAR0_MELLIN_BRIDGE_ZH.md) | 见正文的来源与范围 |
+| [圈偶模的有限域convolution群：Kummer twist后的Katz入口](PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_ZH.md) | [审读](PRIMITIVE_CIRCLE_FINITE_FIELD_KATZ_REVIEW_ZH.md) |
+| [同一 primitive 核的 circle Frobenius：精确桥、强制退化与相对边界](PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_ZH.md) | [审读](PRIMITIVE_CIRCLE_RELATIVE_FROBENIUS_REVIEW_ZH.md) |
+| [本原 P_n 系数分母理想：所有好素数的精确阶](PRIMITIVE_COEFFICIENT_IDEAL_ZH.md) | [审读](PRIMITIVE_COEFFICIENT_IDEAL_REVIEW_ZH.md) |
+| [本原简单极点族：所有假定关系方向的最终非零](PRIMITIVE_CONDITIONAL_NONVANISHING_ZH.md) | [审读](PRIMITIVE_CONDITIONAL_NONVANISHING_REVIEW_ZH.md) |
+| [全部角峰高的精确 resultant 乘积](PRIMITIVE_CRITICAL_RESULTANT_ZH.md) | [审读](PRIMITIVE_CRITICAL_RESULTANT_REVIEW_ZH.md) |
+| [原 moment determinant 的 Dixon–Anderson 闭式与无指数损失的 Ore 接口](PRIMITIVE_DIXON_ANDERSON_ZH.md) | [审读](PRIMITIVE_DIXON_ANDERSON_REVIEW_ZH.md) |
+| [完整 primitive endpoint homotopy 中的真实 Fermat quotient](PRIMITIVE_ENDPOINT_HOMOTOPY_FERMAT_ZH.md) | [审读](PRIMITIVE_ENDPOINT_HOMOTOPY_FERMAT_REVIEW_ZH.md) |
+| [圈 moment 的有理传递矩阵与对角 residue 的全参数结构](PRIMITIVE_EXACT_TRANSFER_AND_RESIDUE_ZH.md) | [审读](PRIMITIVE_EXACT_TRANSFER_AND_RESIDUE_REVIEW_ZH.md) |
+| [当前有限处预算下，全部固定 Ore 谱滤波的无限范围边界](PRIMITIVE_FILTER_BUDGET_BOUND_ZH.md) | [审读](PRIMITIVE_FILTER_BUDGET_BOUND_REVIEW_ZH.md) |
+| [同一 primitive 圈传递的 generic p 步谱与实际共振](PRIMITIVE_GENERIC_P_STEP_ZH.md) | [审读](PRIMITIVE_GENERIC_P_STEP_REVIEW_ZH.md) |
+| [完整根单位网格消除粗判别式成本](PRIMITIVE_GRID_DENOMINATOR_ZH.md) | [审读](PRIMITIVE_GRID_DENOMINATOR_REVIEW_ZH.md) |
+| [本原 Hermite 权重的全参数分母、共轭高度与正化成本](PRIMITIVE_HERMITE_ARITHMETIC_ZH.md) | [审读](PRIMITIVE_HERMITE_ARITHMETIC_REVIEW_ZH.md) |
+| [全部2幂导子的平方弦：完整wreath群、Ind不可约与ordinary Mellin不可约](PRIMITIVE_INDUCED_IRREDUCIBILITY_ZH.md) | [审读](PRIMITIVE_INDUCED_IRREDUCIBILITY_REVIEW_ZH.md) |
+| [原 trace cocycle 的非分裂：整数轨道的实际 principal part](PRIMITIVE_INTEGER_ORBIT_EXT_ZH.md) | [审读](PRIMITIVE_INTEGER_ORBIT_EXT_REVIEW_ZH.md) |
+| [同一本原族的 kernel 扇区：有限小余式与完整 Cartier 降度](PRIMITIVE_KERNEL_SECTOR_CARTIER_ZH.md) | [审读](PRIMITIVE_KERNEL_SECTOR_CARTIER_REVIEW_ZH.md) |
+| [kernel 小余式的识别：整步 P_a 与半步交替符号](PRIMITIVE_KERNEL_SECTOR_CLASSIFICATION_ZH.md) | [审读](PRIMITIVE_KERNEL_SECTOR_CLASSIFICATION_REVIEW_ZH.md) |
+| [同一本原族 kernel 子集的第二份分母密度](PRIMITIVE_KERNEL_SECTOR_DENSITY_ZH.md) | [审读](PRIMITIVE_KERNEL_SECTOR_DENSITY_REVIEW_ZH.md) |
+| [同一本原 Hermite 权重的完整大素数双层与单层入口](PRIMITIVE_LARGE_PRIME_PROFILE_ZH.md) | [审读](PRIMITIVE_LARGE_PRIME_PROFILE_REVIEW_ZH.md) |
+| [M=8 的 projective 排除：两维无穷谱与全联合群 normalizer](PRIMITIVE_M8_PROJECTIVE_EXCLUSION_ZH.md) | [审读](PRIMITIVE_M8_PROJECTIVE_EXCLUSION_REVIEW_ZH.md) |
+| [全多角与完整 rate 群：条件性 joint tensor / trace Ext 接口](PRIMITIVE_MULTIANGLE_TENSOR_EXT_ZH.md) | [审读](PRIMITIVE_MULTIANGLE_TENSOR_EXT_REVIEW_ZH.md) |
+| [ordinary平方弦的良好有限域纤维：初等spread与Katz GL(R)](PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_ZH.md) | [审读](PRIMITIVE_ORDINARY_FINITE_FIELD_KATZ_REVIEW_ZH.md) |
+| [普通弦与物理圈的 constituent 障碍：中央单峰准则及全部 2 幂导子](PRIMITIVE_ORDINARY_MODULE_ZH.md) | [审读](PRIMITIVE_ORDINARY_MODULE_REVIEW_ZH.md) |
+| [坏谱精确消去能否保留 period：最小局部方程的有限判定](PRIMITIVE_ORE_SEPARABILITY_ZH.md) | [审读](PRIMITIVE_ORE_SEPARABILITY_REVIEW_ZH.md) |
+| [原 primitive 外侧素数窗口：完整第一层的一维有限域和](PRIMITIVE_OUTER_FIRST_LAYER_ZH.md) | [审读](PRIMITIVE_OUTER_FIRST_LAYER_REVIEW_ZH.md) |
+| [规范Mellin插值与−1处的最高pole取消](PRIMITIVE_POLAR_WITNESS_ZH.md) | [审读](PRIMITIVE_POLAR_WITNESS_REVIEW_ZH.md) |
+| [同一 primitive 的增量直接成为原域多项式弦积分](PRIMITIVE_POLYNOMIAL_CHORD_INCREMENT_ZH.md) | [审读](PRIMITIVE_POLYNOMIAL_CHORD_INCREMENT_REVIEW_ZH.md) |
+| [全部2幂导子的多角 projective 分离：determinant、有限覆盖与低阶根矩](PRIMITIVE_PROJECTIVE_SEPARATION_ZH.md) | [审读](PRIMITIVE_PROJECTIVE_SEPARATION_REVIEW_ZH.md) |
+| [relative 弦系统的两个复 pole：全 M 目标 constituent 排除](PRIMITIVE_Q_POLE_TARGET_EXCLUSION_ZH.md) | [审读](PRIMITIVE_Q_POLE_TARGET_EXCLUSION_REVIEW_ZH.md) |
+| [完整 Raw 与 polynomial increment 的相对链同伦及第三层抵消](PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_ZH.md) | [审读](PRIMITIVE_RAW_INCREMENT_CHAIN_HOMOTOPY_REVIEW_ZH.md) |
+| [原 triangle forcing 的固定维 Cartier frame 与必须保留的边界](PRIMITIVE_RELATIVE_CARTIER_FRAME_ZH.md) | [审读](PRIMITIVE_RELATIVE_CARTIER_FRAME_REVIEW_ZH.md) |
+| [本原三角形 relative extension 的精确偶块：同对象分解与弦 forcing](PRIMITIVE_RELATIVE_EVEN_ZH.md) | [审读](PRIMITIVE_RELATIVE_EVEN_REVIEW_ZH.md) |
+| [同一 primitive 系数的首个 carry：固定初态与两极点逆传递](PRIMITIVE_RESONANT_INITIAL_TRANSPORT_ZH.md) | [审读](PRIMITIVE_RESONANT_INITIAL_TRANSPORT_REVIEW_ZH.md) |
+| [一维共振、整格 Bockstein 与 ε-adic 正规形：独立代数核验](PRIMITIVE_RESONANT_SMITH_INDEPENDENT_ZH.md) | 见正文的来源与范围 |
+| [第二次共振的真实 lift 项与固定初态的原域算法](PRIMITIVE_SECOND_RESONANCE_LIFT_ZH.md) | [审读](PRIMITIVE_SECOND_RESONANCE_LIFT_REVIEW_ZH.md) |
+| [全有理方向的有限真实率旗标（已审定的线性代数推论）](PRIMITIVE_SIGNED_DIRECTION_FLAGS_ZH.md) | [审读](PRIMITIVE_SIGNED_DIRECTION_FLAGS_REVIEW_ZH.md) |
+| [本原 Hermite 三角形的真实 signed 指数：有限退化与全阶消失判定](PRIMITIVE_SIGNED_SADDLES_ZH.md) | 见正文的来源与范围 |
+| [单角完整 signed rate 群：Cramer 解列与同一 trace extension](PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_ZH.md) | [审读](PRIMITIVE_SINGLE_ANGLE_RATE_GROUP_REVIEW_ZH.md) |
+| [单角实际周期列的 tensor 忠实性与非分裂 trace extension](PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_ZH.md) | [审读](PRIMITIVE_SINGLE_ANGLE_TENSOR_EXT_REVIEW_ZH.md) |
+| [直接截断 log：本原 Hermite 权重的统一整数格](PRIMITIVE_TRUNCATED_LOG_DENOMINATOR_ZH.md) | 见正文的来源与范围 |
+| [period 系数的全 R 通用不可约超几何模块](PRIMITIVE_UNIVERSAL_TARGET_MODULE_ZH.md) | [审读](PRIMITIVE_UNIVERSAL_TARGET_MODULE_REVIEW_ZH.md) |
+| [特征零卷积群比较桥：第1–3节独立审读](PRIMITIVE_CIRCLE_CHAR0_SPECIALIZATION_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [CHAR0_MELLIN_BRIDGE §§4–6 独立审读](PRIMITIVE_CIRCLE_MELLIN_BRIDGE_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [整格共振 Smith 与 Bockstein：第二次逐式审定](PRIMITIVE_RESONANT_SMITH_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [有效 holonomic 消去与有限 jet 判零独立复核](PRIMITIVE_SIGNED_EFFECTIVE_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [signed 原周期相位与局部 density 的独立审稿](PRIMITIVE_SIGNED_PHASE_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [直接截断 log 整数格及完整积分理想的独立严审](PRIMITIVE_TRUNCATED_LOG_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+
+<a id="quantum-index"></a>
+
+## 量子积分、Nahm、模双与 theta
+
+| 正文或专题 | 对应审读 |
+|---|---|
+| [等参数一变量 Nahm 系统：真实级数、有限作用量端点和正规化源](BALANCED_NAHM_BOUNDARY_ZH.md) | 见正文的来源与范围 |
+| [等参数 Nahm 边界的独立审定与带权整格](BALANCED_NAHM_LATTICE_ZH.md) | 见正文的来源与范围 |
+| [平衡 Faddeev 状态积分：精确端部与非齐次边界恒等式](BALANCED_STATE_INTEGRALS_ZH.md) | 见正文的来源与范围 |
+| [Descendant 算术投影：精确 q-差分与鞍点连接的文献核查](DESCENDANT_PROJECTOR_LITERATURE_ZH.md) | 见正文的来源与范围 |
+| [P=2非零过滤量子乘积的精确Kummer类](FILTERED_KUMMER_CLASS_ZH.md) | 见正文的来源与范围 |
+| [匹配原目标的过滤量子循环：精确分解与素数列非零定理](FILTERED_QUANTUM_CYCLES_ZH.md) | 见正文的来源与范围 |
+| [Radchenko–Wheeler有限刚性机制：对本项目的独立核查](FINITE_QUANTUM_RIGIDITY_ZH.md) | 见正文的来源与范围 |
+| [有限配对的每个块确满足完整双系统](FINITE_QUANTUM_THETA_DUAL_SYSTEM_ZH.md) | 见正文的来源与范围 |
+| [有限theta连接的极点、显式插值及固定T系数格核查](FINITE_QUANTUM_THETA_INTERPOLATION_ZH.md) | 见正文的来源与范围 |
+| [显式有限 theta 配对：从真实 Jackson 平均到有限 q×T 表示](FINITE_QUANTUM_THETA_PAIRING_ZH.md) | 见正文的来源与范围 |
+| [共同零参数基准：精确实现与剩余谱归一化](MODULAR_DOUBLE_COMMON_BASE_ZH.md) | 见正文的来源与范围 |
+| [模双与连接矩阵能否控制量子归一化：核心核查](MODULAR_DOUBLE_NORMALIZATION_ZH.md) | 见正文的来源与范围 |
+| [自对偶完成续推：真实主导、固定descendant比较与精确Kummer次数](MODULAR_DOUBLE_SYMMETRIC_COMPLETION_ZH.md) | 见正文的来源与范围 |
+| [“有理二重对数主作用量 ⇒ 模性”的明确反例及边界](NAHM_COUNTEREXAMPLE_SCOPE_ZH.md) | 见正文的来源与范围 |
+| [指定复杂分支的主值表达式、sector匹配与全阶投影（在研）](NAHM_SECTOR_SELECTION_ZH.md) | 见正文的来源与范围 |
+| [任意圆分关系方向的正定 Nahm 实现与收敛整系数和](POSITIVE_NAHM_REALIZATION_ZH.md) | 见正文的来源与范围 |
+| [约后模块的双边收敛解与连接接口（续稿）](QUANTUM_BILATERAL_JACKSON_ZH.md) | [审读](QUANTUM_BILATERAL_JACKSON_REVIEW_ZH.md) |
+| [有限 determinant 评价之后：实际外幂连接及未消去的 rank-one 周期](QUANTUM_CONNECTION_MINORS_ZH.md) | [审读](QUANTUM_CONNECTION_MINORS_REVIEW_ZH.md) |
+| [完整双 descendant 行列式：实际 hyperbolic rank-zero 评价](QUANTUM_DETERMINANT_SELBERG_ZH.md) | [审读](QUANTUM_DETERMINANT_SELBERG_REVIEW_ZH.md) |
+| [整 μ 双解的椭圆丛唯一性与局部谱网格的解析插值障碍](QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_ZH.md) | [审读](QUANTUM_ENTIRE_DOUBLE_INTERPOLATION_REVIEW_ZH.md) |
+| [多斜率一变量 Faddeev 积分：可和性与整数轮廓定理适用性核查](QUANTUM_INTEGRAL_LITERATURE_ZH.md) | 见正文的来源与范围 |
+| [真实积分沿 μ→μ+Nτ 的非零不规则 C 扇区](QUANTUM_IRREGULAR_SECTOR_ZH.md) | [审读](QUANTUM_IRREGULAR_SECTOR_REVIEW_ZH.md) |
+| [根单位CRT不能全局有理提升；固定平凡化中的局部全阶谱投影](QUANTUM_LOCAL_PROJECTORS_ZH.md) | [审读](QUANTUM_LOCAL_PROJECTORS_REVIEW_ZH.md) |
+| [Mittag–Leffler 修正、完整双递推与实际边界标定](QUANTUM_MITTAG_LEFFLER_CONNECTION_ZH.md) | 见正文的来源与范围 |
+| [同一量子积分的 q 级数块接口：收敛单侧块与实际残数障碍](QUANTUM_QSERIES_BLOCKS_ZH.md) | 见正文的来源与范围 |
+| [固定有理关系的全局后果：真实径向极限与无界 Kummer 次数](QUANTUM_RADIAL_BRIDGE_ZH.md) | 见正文的来源与范围 |
+| [实际积分与正规化的降一阶双 Ore 系统](QUANTUM_REDUCED_ORE_SYSTEM_ZH.md) | 见正文的来源与范围 |
+| [满秩负 r 基准与目标 CRT 周期的根点 parity 连接](QUANTUM_ROOT_PARITY_CONNECTION_ZH.md) | [审读](QUANTUM_ROOT_PARITY_CONNECTION_REVIEW_ZH.md) |
+| [负 r 满秩基准、descendant 的完整 Smith 因子与 regular 连接旗标](QUANTUM_ROOT_SMITH_FLAGS_ZH.md) | [审读](QUANTUM_ROOT_SMITH_FLAGS_REVIEW_ZH.md) |
+| [有限模双配对的联合根单位边界：相容性、循环常数与Kummer界限](QUANTUM_ROOT_UNITY_PAIRING_ZH.md) | [审读](QUANTUM_ROOT_UNITY_PAIRING_REVIEW_ZH.md) |
+| [原倾斜积分的边界标定与 theta 正规化连接缺口](QUANTUM_THETA_CONNECTION_ZH.md) | [审读](QUANTUM_THETA_CONNECTION_REVIEW_ZH.md) |
+| [有理 b² 的准周期评价、倾斜轮廓修复及固定残数过滤](RATIONAL_INTEGRAL_EVALUATION_ZH.md) | 见正文的来源与范围 |
+| [约化 descendant 模块：不可约性与局部斜率](REDUCED_QUANTUM_MODULE_ZH.md) | [审读](REDUCED_QUANTUM_MODULE_REVIEW_ZH.md) |
+| [一次可验证的 theta / q-Borel 修复：得到收敛块，尚未得到原积分连接](THETA_REGULARIZATION_ZH.md) | [审读](THETA_REGULARIZATION_REVIEW_ZH.md) |
+| [泛曲率与过滤周期 Kummer 类：独立审定](CURVATURE_KUMMER_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [单根过滤循环及素数赋值定理：独立审定](FILTERED_CYCLE_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [有限 theta 配对的收敛、系数格与解析范围：独立审稿](FINITE_QUANTUM_THETA_ARITHMETIC_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [有限 theta 配对逐项双系统的独立审稿](FINITE_QUANTUM_THETA_DUAL_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [实际积分双递推与归一化报告：独立审定](MODULAR_DOUBLE_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [GSWZ v2 Corollary 1.10 的独立核验](NAHM_REALIZATION_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [两个一变量量子积分的独立审定](QUANTUM_INTEGRAL_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [Mittag–Leffler、连续双递推与降阶系统：独立审稿](QUANTUM_MITTAG_LEFFLER_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+
+<a id="geometry-index"></a>
+
+## 几何、残余矩阵与 Selberg
+
+| 正文或专题 | 对应审读 |
+|---|---|
+| [半周期接口：保留原 period、系数矩阵满秩与同步 Selberg 主项](ANTIPERIODIC_RESIDUAL_INTERFACE_ZH.md) | 见正文的来源与范围 |
+| [高极点的专用 binomial 归一化格：允许新增层而不提高全部 Lcm 次数](GEOMETRIC_BINOMIAL_SPECIFIC_NORMALIZATION_ZH.md) | [审读](GEOMETRIC_BINOMIAL_SPECIFIC_NORMALIZATION_REVIEW_ZH.md) |
+| [完整单分母层的 exact-differential 消去与有限 Cartier 系数](GEOMETRIC_CARTIER_NEXT_REDUCTION_ZH.md) | 见正文的来源与范围 |
+| [正几何族完整代数和的移动素数层、Frobenius 首系数与导子 kernel](GEOMETRIC_COMPLETE_SUM_ARITHMETIC_ZH.md) | [审读](GEOMETRIC_COMPLETE_SUM_ARITHMETIC_REVIEW_ZH.md) |
+| [正几何实现的共轭支配障碍](GEOMETRIC_DOMINATION_ZH.md) | 见正文的来源与范围 |
+| [M4 首层端点的完整有限和及文献适用边界](GEOMETRIC_FIRST_LAYER_ENDPOINT_ZH.md) | [审读](GEOMETRIC_FIRST_LAYER_ENDPOINT_REVIEW_ZH.md) |
+| [simple-pole 第一份分母：全 M 的确切 n-递推及一个完整单层窗口](GEOMETRIC_FIRST_LAYER_INCREMENT_ZH.md) | [审读](GEOMETRIC_FIRST_LAYER_INCREMENT_REVIEW_ZH.md) |
+| [高极点归一化的统一 weight-two 格：无限移动素数反例](GEOMETRIC_HIGH_POLE_WEIGHT_TWO_OBSTRUCTION_ZH.md) | [审读](GEOMETRIC_HIGH_POLE_WEIGHT_TWO_OBSTRUCTION_REVIEW_ZH.md) |
+| [未归一化完整辅助数的大素数双层 profile 与 simple-pole Dwork 降阶](GEOMETRIC_LARGE_PRIME_PROFILE_ZH.md) | [审读](GEOMETRIC_LARGE_PRIME_PROFILE_REVIEW_ZH.md) |
+| [全高极点族的统一分母改进：删除多余 L_t 与真实单层窗口](GEOMETRIC_PRIME_WINDOW_BOUND_ZH.md) | [审读](GEOMETRIC_PRIME_WINDOW_BOUND_REVIEW_ZH.md) |
+| [简单极点 raw 辅助数：真实第二份素理想分母的极限](GEOMETRIC_SECOND_LAYER_DENSITY_ZH.md) | [审读](GEOMETRIC_SECOND_LAYER_DENSITY_REVIEW_ZH.md) |
+| [简单极点族按真实共同 period 系数归一化的全素数 gcd](GEOMETRIC_SIMPLE_POLE_NORMALIZATION_ZH.md) | [审读](GEOMETRIC_SIMPLE_POLE_NORMALIZATION_REVIEW_ZH.md) |
+| [同一 p 的全部层：weighted p-ordering 精确模型与该修改的边界](RESIDUAL_ALL_LEVEL_GCD_ZH.md) | [审读](RESIDUAL_ALL_LEVEL_GCD_REVIEW_ZH.md) |
+| [同一 2-adic Euler 极限的规范识别与非零极限](RESIDUAL_G2_IDENTIFICATION_ZH.md) | [审读](RESIDUAL_G2_IDENTIFICATION_REVIEW_ZH.md) |
+| [完整 2-adic 矩阵条件数：Krawtchouk–Cauchy 因子与最终 determinant 赋值](RESIDUAL_MATRIX_DYADIC_SMITH_ZH.md) | [审读](RESIDUAL_MATRIX_DYADIC_SMITH_REVIEW_ZH.md) |
+| [残余余子式的真实积分、Legendre 消去与 Selberg 主项](RESIDUAL_MINOR_SELBERG_ZH.md) | [审读](RESIDUAL_MINOR_SELBERG_REVIEW_ZH.md) |
+| [同一固定 minor 的全奇素数预算：严格正下界](RESIDUAL_ODD_BUDGET_ZH.md) | [审读](RESIDUAL_ODD_BUDGET_REVIEW_ZH.md) |
+| [Odd 第二层的一个全素数边缘 unit 子族](RESIDUAL_ODD_EDGE_UNIT_ZH.md) | [审读](RESIDUAL_ODD_EDGE_UNIT_REVIEW_ZH.md) |
+| [Odd 第二层的超几何接口、精确退化因子与适用边界](RESIDUAL_ODD_HYPERGEOMETRIC_BOUNDARY_ZH.md) | [审读](RESIDUAL_ODD_HYPERGEOMETRIC_BOUNDARY_REVIEW_ZH.md) |
+| [奇素数的真实leading矩阵：Lucas首层与干净第二层的有限Gram模型](RESIDUAL_ODD_PRIME_BLOCK_MODEL_ZH.md) | [审读](RESIDUAL_ODD_PRIME_BLOCK_MODEL_REVIEW_ZH.md) |
+| [真正求和后的 dyadic 内容与一个独立的 2-adic period](RESIDUAL_SUM_DYADIC_ZH.md) | [审读](RESIDUAL_SUM_DYADIC_REVIEW_ZH.md) |
+| [真实 Catalan tail 的比例大素数赋值：额外内容的位置限制](RESIDUAL_TRUE_TAIL_LARGE_PRIMES_ZH.md) | [审读](RESIDUAL_TRUE_TAIL_LARGE_PRIMES_REVIEW_ZH.md) |
+| [真实 termwise gcd 的全素数上界：好前缀块避零与剩余求和消去](RESIDUAL_TRUE_TERMWISE_GCD_ZH.md) | [审读](RESIDUAL_TRUE_TERMWISE_GCD_REVIEW_ZH.md) |
+| [真半周期 residual 与同步 Selberg 主项的独立严审](ANTIPERIODIC_RESIDUAL_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [单分母 Cartier 降阶的独立审稿](GEOMETRIC_CARTIER_NEXT_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+
+<a id="other-index"></a>
+
+## 跨实现、文献及其他方法
+
+| 正文或专题 | 对应审读 |
+|---|---|
+| [该反对称量子乘积的模性异常：单个周期关系不能消去全部异常](ANTISYMMETRIC_MODULAR_ANOMALY_ZH.md) | 见正文的来源与范围 |
+| [量子积分的算术曲率：实际计算、全环面结论与运输缺口](ARITHMETIC_CURVATURE_ZH.md) | 见正文的来源与范围 |
+| [Burgos–Goswami 高阶算术交积：针对单嵌入桥梁的核查](ARITHMETIC_INTERSECTION_SCOPE_ZH.md) | 见正文的来源与范围 |
+| [Hurwitz 导数与 Barnes 乘法刚性：全分母精确审查](BARNES_PERIOD_RIGIDITY_ZH.md) | 见正文的来源与范围 |
+| [CM Bloch单符号与二次转移：文献核查及实际范数计算](CM_BLOCH_TRANSFER_ZH.md) | 见正文的来源与范围 |
+| [允许低阶 log 依赖的二对数独立性：Viola–Zudilin 机制测试](CM_DILOGARITHM_EXTENSION_ZH.md) | [审读](CM_DILOGARITHM_EXTENSION_REVIEW_ZH.md) |
+| [连续性为什么不能直接补成全局单位等变性](CONTINUITY_BOUNDARY_ZH.md) | 见正文的来源与范围 |
+| [圆分方向的一变量收敛 Faddeev 积分：独立核验](CONVERGENT_STATE_INTEGRAL_ZH.md) | 见正文的来源与范围 |
+| [最新 Catalan 机制审计与全圆分几何线性形式](CYCLOTOMIC_GEOMETRIC_FORMS_ZH.md) | 见正文的来源与范围 |
+| [全参数非零性、最小角频率与本原边界投影](CYCLOTOMIC_GEOMETRY_NONVANISHING_PRIMITIVE_ZH.md) | 见正文的来源与范围 |
+| [本原边界权重可以正化，但正化成本必须留在净量中](CYCLOTOMIC_GEOMETRY_POSITIVIZATION_ZH.md) | 见正文的来源与范围 |
+| [无穷分母直极限：关系核、单位闭包与新素数极限的精确边界](DIRECT_LIMIT_ZH.md) | 见正文的来源与范围 |
+| [2026 理想鼓形多面体：五项归约、全分母形变障碍与体积刚性边界](DRUM_DEFORMATION_ZH.md) | 见正文的来源与范围 |
+| [单点关系、1-period 算法与 E-函数无穷远连接系数](E_OPERATOR_SCOPE_ZH.md) | 见正文的来源与范围 |
+| [一手文献与实际阅读范围](E_OPERATOR_SOURCES.md) | 见正文的来源与范围 |
+| [下一入口：有限 Mahler 差分系统的全分母障碍](FINITE_MAHLER_OBSTRUCTION_ZH.md) | 见正文的来源与范围 |
+| [Gangl–Kontsevich 的 Morita 矩阵有限调节子：全文核查与直接推导](FINITE_REGULATOR_MORITA_ZH.md) | 见正文的来源与范围 |
+| [单个有理角关系的函数方程与单值化传播：准确边界](FUNCTIONAL_PROPAGATION_ZH.md) | 见正文的来源与范围 |
+| [固定圆分period的G函数连接：精确缩放反检与尚缺的算术不等式](GFUNCTION_PERIOD_CONNECTION_ZH.md) | [审读](GFUNCTION_PERIOD_CONNECTION_REVIEW_ZH.md) |
+| [圆分完备化与量子径向下降：适用性审查](HABIRO_COMPLETION_SCOPE_ZH.md) | 见正文的来源与范围 |
+| [实关系真正新增了什么：权重二 Hodge 分裂与有限处之间的缺失箭头](HODGE_BRIDGE_ZH.md) | 见正文的来源与范围 |
+| [Mahler 零量刚性路线：全分母精确编码及正周期约束](MAHLER_RIGIDITY_ZH.md) | 见正文的来源与范围 |
+| [多log Hermite–Padé商系统：函数满秩与共同单位处联合独立](MULTILOG_HERMITE_PADE_ZH.md) | [审读](MULTILOG_HERMITE_PADE_REVIEW_ZH.md) |
+| [单个圆分纤维的分裂不能直接套用 normal-function / Ax–Schanuel 刚性](NORMAL_FUNCTION_LIMITS_ZH.md) | 见正文的来源与范围 |
+| [多点多对数判据与圆分方向的收缩测试](POLYLOGARITHM_CONTRACTION_ZH.md) | [审读](POLYLOGARITHM_CONTRACTION_REVIEW_ZH.md) |
+| [2024 年剪拼结构定理没有给出周期单射性](SCISSORS_2024_SCOPE_ZH.md) | 见正文的来源与范围 |
+| [Barnes 特殊值报告独立审定](BARNES_INDEPENDENT_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [CM二次转移与Morita有限调节子：独立审定](CM_MORITA_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [全圆分三角形线性形式与最新 Catalan 机制的独立审稿](CYCLOTOMIC_GEOMETRY_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+| [独立数学审稿：E / rapid-decay、有限 Mahler 与鼓形路线](NEW_ROUTES_REVIEW_ZH.md) | 补充或综合审读；范围依原文 |
+
+<a id="code-evidence"></a>
+
+## 可运行代码、证书及来源
+
+程序与 JSON 只支持其记录的有限核验范围，不替代正文的全阶证明。依赖和运行版本见相应来源记录；会写结果的程序应在隔离副本运行。
+
+R35 完整五状态脚本互有同目录依赖。仓库根目录可用本机约定的 Python 启动：
+
+```powershell
+py -3.12 -B research/structural-period/check_dense_five_state_transfer.py
+py -3.12 -B research/structural-period/check_dense_zero_start_transfer.py
+py -3.12 -B research/structural-period/check_dense_full_fundamental.py
+```
+
+上述有限 exact checks 的既有版本、输出及 SHA-256 见 [R35_SOURCE_PROVENANCE.json](R35_SOURCE_PROVENANCE.json)。本次整理复用该记录。
+
+| 文件 | 角色 |
+|---|---|
+| [BROWN_ACTUAL_A1_CORANK_CERTIFICATE.json](BROWN_ACTUAL_A1_CORANK_CERTIFICATE.json) | 冻结证书或 QA 结果；证据边界依对应来源 |
+| [BROWN_INDEPENDENT_M8_P41_A1_CERTIFICATE.py](BROWN_INDEPENDENT_M8_P41_A1_CERTIFICATE.py) | 有限精确核验程序；参数与依赖依对应正文／审读 |
+| [certify_large_conductor_saddle.py](certify_large_conductor_saddle.py) | 有限精确核验程序；参数与依赖依对应正文／审读 |
+| [check_dense_five_state_transfer.py](check_dense_five_state_transfer.py) | 有限精确核验程序；参数与依赖依对应正文／审读 |
+| [check_dense_full_fundamental.py](check_dense_full_fundamental.py) | 有限精确核验程序；参数与依赖依对应正文／审读 |
+| [check_dense_telescoper_rank.py](check_dense_telescoper_rank.py) | 有限精确核验程序；参数与依赖依对应正文／审读 |
+| [check_dense_zero_start_transfer.py](check_dense_zero_start_transfer.py) | 有限精确核验程序；参数与依赖依对应正文／审读 |
+| [MANIFEST.sha256](MANIFEST.sha256) | 辅助证据；用途依来源记录 |
+| [R26_SOURCE_PROVENANCE.json](R26_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R27_SOURCE_PROVENANCE.json](R27_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R28_SOURCE_PROVENANCE.json](R28_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R29_SOURCE_PROVENANCE.json](R29_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R30_SOURCE_PROVENANCE.json](R30_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R31_SOURCE_PROVENANCE.json](R31_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R32_SOURCE_PROVENANCE.json](R32_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R33_SOURCE_PROVENANCE.json](R33_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R34_SOURCE_PROVENANCE.json](R34_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R35_SOURCE_PROVENANCE.json](R35_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+| [R36_SOURCE_PROVENANCE.json](R36_SOURCE_PROVENANCE.json) | 审定源、阅读版或程序的来源指纹；范围依清单 |
+
+## 后续原稿与研究包
+
+下列新增材料保留远端原路径、正文、审读和证书；本次同步没有重写其字节或重新审定数学。包内早期 checkpoint、有限核验与完整证明以各包的阅读说明区分。
+
+| 后续根目录材料 | 入口 |
+|---|---|
+| H 的实际卷积分母：素数幂、合法整数证书与四行方案的停点 | [ACTUAL_CONVOLUTION_PRIME_PROFILE_ZH.md](ACTUAL_CONVOLUTION_PRIME_PROFILE_ZH.md) |
+| 固定 Rodrigues 边界核与局部消去的独立复核 | [BOUNDARY_CANCELLATION_IDENTITY_AUDIT_ZH.md](BOUNDARY_CANCELLATION_IDENTITY_AUDIT_ZH.md) |
+| BOUNDARY_KERNEL_PROVENANCE.json | [BOUNDARY_KERNEL_PROVENANCE.json](BOUNDARY_KERNEL_PROVENANCE.json) |
+| CDT §13 / Appendix A.5：Q 算术性与分支消去的首个下降检验 | [CDT_Q_BRANCH_DESCENT_CHECK_ZH.md](CDT_Q_BRANCH_DESCENT_CHECK_ZH.md) |
+| check_completion_examples.py | [check_completion_examples.py](check_completion_examples.py) |
+| check_completion_examples.txt | [check_completion_examples.txt](check_completion_examples.txt) |
+| 原四行系统的单 p 分母：精确 Bernoulli 与有限周期表达 | [FINITE_BERNOULLI_FIRST_LAYER_ZH.md](FINITE_BERNOULLI_FIRST_LAYER_ZH.md) |
+| 原题与当前 auxiliary route 的逻辑审计 | [FOUNDATIONAL_ROUTE_AUDIT_ZH.md](FOUNDATIONAL_ROUTE_AUDIT_ZH.md) |
+| Kawashima v1：形式判据的原式核对与可直接使用的更正版 | [KAWASHIMA_FORMAL_SOURCE_CHECK_ZH.md](KAWASHIMA_FORMAL_SOURCE_CHECK_ZH.md) |
+| 正性实现路线检验：双曲流形与 Mahler measure | [POSITIVE_REALIZATION_ROUTE_TESTS_ZH.md](POSITIVE_REALIZATION_ROUTE_TESTS_ZH.md) |
+| 同时逼近向量的 projective content：首个形式检验 | [PROJECTIVE_CONTENT_FIRST_TEST_ZH.md](PROJECTIVE_CONTENT_FIRST_TEST_ZH.md) |
+| 有理 germ 与实际卷积分母的独立复核 | [RATIONAL_GERM_ARITHMETIC_INDEPENDENT_REVIEW_ZH.md](RATIONAL_GERM_ARITHMETIC_INDEPENDENT_REVIEW_ZH.md) |
+| 把根单位放在目标点：一个真正 Q-germ 的分支检验 | [RATIONAL_GERM_CYCLOTOMIC_LOG_TEST_ZH.md](RATIONAL_GERM_CYCLOTOMIC_LOG_TEST_ZH.md) |
+| 有理插值与单素数分母层的独立复核 | [RATIONAL_INTERPOLATION_BERNOULLI_REVIEW_ZH.md](RATIONAL_INTERPOLATION_BERNOULLI_REVIEW_ZH.md) |
+| 圆分点有理插值：分支可修复，次数下降不保留四行预算 | [RATIONAL_INTERPOLATION_FIRST_TEST_ZH.md](RATIONAL_INTERPOLATION_FIRST_TEST_ZH.md) |
+| 固定 Rodrigues 族的真实边界核：单点留数消去与未消失的端点单值化差 | [RODRIGUES_BOUNDARY_KERNEL_AND_CANCELLATION_ZH.md](RODRIGUES_BOUNDARY_KERNEL_AND_CANCELLATION_ZH.md) |
+| 有理 Rodrigues 完成族的独立数学复核 | [RODRIGUES_COMPLETION_INDEPENDENT_REVIEW_ZH.md](RODRIGUES_COMPLETION_INDEPENDENT_REVIEW_ZH.md) |
+| RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json | [RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json](RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json) |
+| 原 Q-germ 的 Rodrigues 转移：有理有限增广、真实 minor 证书与完整费用 | [RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md](RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md) |
+
+| 研究包 | 阅读与证据入口 |
+|---|---|
+| `actual-projection-dynamics`（17 文件） | [实际 Rodrigues 投影动力学](actual-projection-dynamics/README.md)；[PROVENANCE.json](actual-projection-dynamics/PROVENANCE.json)；[SOURCE_MANIFEST.json](actual-projection-dynamics/SOURCE_MANIFEST.json)；[SHA256SUMS](actual-projection-dynamics/SHA256SUMS) |
+| `adaptive-two-row`（13 文件） | [原两行自适应内容研究](adaptive-two-row/README.md)；[PROVENANCE.json](adaptive-two-row/PROVENANCE.json)；[SHA256SUMS](adaptive-two-row/SHA256SUMS) |
+| `affine-transfer`（3 文件） | [同一 Rodrigues 余项的全阶 n 连接：一次后向矩阵、单链幂零因子与 recessive 判据](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md)；[PROVENANCE.json](affine-transfer/PROVENANCE.json) |
+| `all-embedding-rate-bound`（13 文件） | [全嵌入的实际上率与当前 total-variation 证书的严格边界](all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md)；[PROVENANCE.json](all-embedding-rate-bound/PROVENANCE.json)；[AUDIT_PROVENANCE.json](all-embedding-rate-bound/AUDIT_PROVENANCE.json)；[SHA256SUMS](all-embedding-rate-bound/SHA256SUMS) |
+| `bounded-row-content`（21 文件） | [原有界行的实际移动素数内容](bounded-row-content/README.md)；[PROVENANCE.json](bounded-row-content/PROVENANCE.json)；[SHA256SUMS](bounded-row-content/SHA256SUMS) |
+| `checks`（7 文件） | [balanced_finite_part.py](checks/balanced_finite_part.py)；[balanced_finite_part_output.txt](checks/balanced_finite_part_output.txt) |
+| `cyclotomic-geometry-qa`（8 文件） | [一手来源版本](cyclotomic-geometry-qa/SOURCES.md) |
+| `eisenstein-cocycle-qa`（4 文件） | [blind_M5_r3_certificates.json](eisenstein-cocycle-qa/blind_M5_r3_certificates.json)；[blind_M5_r3_validation.json](eisenstein-cocycle-qa/blind_M5_r3_validation.json)；[euclidean_bernoulli.py](eisenstein-cocycle-qa/euclidean_bernoulli.py)；[symbolic_blind.py](eisenstein-cocycle-qa/symbolic_blind.py) |
+| `good-prime-actual-content`（9 文件） | [实际常数矩阵的平方节点内容与完整全局预算](good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md)；[PROVENANCE.json](good-prime-actual-content/PROVENANCE.json)；[AUDIT_PROVENANCE.json](good-prime-actual-content/AUDIT_PROVENANCE.json) |
+| `hankel-transfer`（5 文件） | [Fauzan 正矩与全素数泛函的固定方向迁移检验](hankel-transfer/FAUZAN_HANKEL_TRANSFER_TEST_ZH.md)；[SOURCE_MANIFEST.json](hankel-transfer/SOURCE_MANIFEST.json) |
+| `hermite-padic`（8 文件） | [Hermite L₂ 矩的有限处：兼容分布、一阶损失、统一坏素数 clearing 与真实 pole 边界](hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md)；[PROVENANCE.json](hermite-padic/PROVENANCE.json)；[AUDIT_PROVENANCE.json](hermite-padic/AUDIT_PROVENANCE.json) |
+| `hermite-weighted-poles`（5 文件） | [奇周期 L₂ 的 Hermite-compatible 平方极点泛函与付费增长次数正定化](hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md)；[PROVENANCE.json](hermite-weighted-poles/PROVENANCE.json) |
+| `inner-node-scattering`（13 文件） | [Bezout scattering 核与付费的内部负节点归约](inner-node-scattering/BEZOUT_SCATTERING_AND_PAID_INNER_NODE_REDUCTION_ZH.md)；[PROVENANCE.json](inner-node-scattering/PROVENANCE.json)；[AUDIT_PROVENANCE.json](inner-node-scattering/AUDIT_PROVENANCE.json)；[SHA256SUMS](inner-node-scattering/SHA256SUMS) |
+| `jacobi-tail-arithmetic`（10 文件） | [Moving Jacobi-tail research package](jacobi-tail-arithmetic/README.md)；[PROVENANCE.json](jacobi-tail-arithmetic/PROVENANCE.json)；[SHA256SUMS](jacobi-tail-arithmetic/SHA256SUMS) |
+| `mixed-conductor-pole-core`（10 文件） | [Mixed conductor 的精确 support 与实际常数矩阵的局部归约](mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md)；[PROVENANCE.json](mixed-conductor-pole-core/PROVENANCE.json)；[AUDIT_PROVENANCE.json](mixed-conductor-pole-core/AUDIT_PROVENANCE.json) |
+| `moving-tail-zero-counts`（17 文件） | [A proved average bound for actual upper-half Jacobi tails](moving-tail-zero-counts/README.md)；[PROVENANCE.json](moving-tail-zero-counts/PROVENANCE.json)；[SHA256SUMS](moving-tail-zero-counts/SHA256SUMS) |
+| `old-route-retests`（9 文件） | [回到原单关系之后：旧 Legendre、分母理想与算术 holonomy 的实际重测](old-route-retests/OLD_ROUTE_RETESTS_MINIMAL_RELATION_ZH.md)；[PROVENANCE.json](old-route-retests/PROVENANCE.json)；[AUDIT_PROVENANCE.json](old-route-retests/AUDIT_PROVENANCE.json) |
+| `pearson-fixed-system`（13 文件） | [原实际有理族的 Pearson 残数与固定维参数转移](pearson-fixed-system/ACTUAL_PEARSON_SOURCES_AND_FIXED_PARAMETER_SYSTEM_ZH.md)；[PROVENANCE.json](pearson-fixed-system/PROVENANCE.json)；[AUDIT_PROVENANCE.json](pearson-fixed-system/AUDIT_PROVENANCE.json)；[SHA256SUMS](pearson-fixed-system/SHA256SUMS) |
+| `periodic-functional`（5 文件） | [周期向量泛函：精确 translation 修复、全素数标签与最终单变量返回](periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_AND_RETURN_LEMMA_ZH.md)；[PROVENANCE.json](periodic-functional/PROVENANCE.json) |
+| `periodic-square-seed`（13 文件） | [原周期系数的平方阶乘种子与实际有理泛函的精确差分返回](periodic-square-seed/PERIODIC_SQUARE_FACTORIAL_SEED_AND_EXACT_SHIFT_REDUCTION_ZH.md)；[PROVENANCE.json](periodic-square-seed/PROVENANCE.json)；[AUDIT_PROVENANCE.json](periodic-square-seed/AUDIT_PROVENANCE.json)；[SHA256SUMS](periodic-square-seed/SHA256SUMS) |
+| `positive-schur-phase-front`（13 文件） | [实际 relative-Gram 相变与保正的 Schur 多尺度归约](positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md)；[PROVENANCE.json](positive-schur-phase-front/PROVENANCE.json)；[AUDIT_PROVENANCE.json](positive-schur-phase-front/AUDIT_PROVENANCE.json)；[SHA256SUMS](positive-schur-phase-front/SHA256SUMS) |
+| `primitive-weight-qa`（5 文件） | [check_coefficients.py](primitive-weight-qa/check_coefficients.py)；[check_truncated_log.py](primitive-weight-qa/check_truncated_log.py)；[coefficient_checks.json](primitive-weight-qa/coefficient_checks.json)；[grid_checks.json](primitive-weight-qa/grid_checks.json)；[truncated_log_checks.json](primitive-weight-qa/truncated_log_checks.json) |
+| `pure-conductor-pole-bridge`（10 文件） | [Pure conductor 的可去 pole assignment 与实际常数矩阵的局部 clearing](pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md)；[PROVENANCE.json](pure-conductor-pole-bridge/PROVENANCE.json)；[AUDIT_PROVENANCE.json](pure-conductor-pole-bridge/AUDIT_PROVENANCE.json) |
+| `ray-sheet-research`（30 文件） | [Ray germs, pullback tests and sheet access: research status](ray-sheet-research/README.md) |
+| `residual-minor-constants`（10 文件） | [budget_constant_certificate.json](residual-minor-constants/budget_constant_certificate.json)；[constant_certificates.json](residual-minor-constants/constant_certificates.json)；[fixed_constants.json](residual-minor-constants/fixed_constants.json)；[matrix_dyadic_constant_certificate.json](residual-minor-constants/matrix_dyadic_constant_certificate.json)；[true_gcd_constant_certificate.json](residual-minor-constants/true_gcd_constant_certificate.json)；[verify_budget_constant.py](residual-minor-constants/verify_budget_constant.py)；[verify_constants.py](residual-minor-constants/verify_constants.py)；[verify_fixed_constants.py](residual-minor-constants/verify_fixed_constants.py)；[verify_matrix_dyadic_constant.py](residual-minor-constants/verify_matrix_dyadic_constant.py)；[verify_true_gcd_constant.py](residual-minor-constants/verify_true_gcd_constant.py) |
+| `rh-interface`（2 文件） | [固定完成族的星形轮廓 Riemann–Hilbert 首测](rh-interface/STAR_RH_NORMALITY_DRAFT_ZH.md) |
+| `scalar-content-recurrence`（7 文件） | [原 Rodrigues 标量内容与 Casoratian](scalar-content-recurrence/README.md)；[PROVENANCE.json](scalar-content-recurrence/PROVENANCE.json)；[SHA256SUMS](scalar-content-recurrence/SHA256SUMS) |
+| `second-prime-band`（20 文件） | [Actual second-prime-band denominator differences](second-prime-band/README.md)；[PROVENANCE.json](second-prime-band/PROVENANCE.json)；[SHA256SUMS](second-prime-band/SHA256SUMS) |
+| `signed-dominance-recurrence`（16 文件） | [Actual signed 节点主导区与精确 displacement 递推](signed-dominance-recurrence/SIGNED_NODE_DOMINANCE_AND_EXACT_DISPLACEMENT_RECURRENCE_ZH.md)；[PROVENANCE.json](signed-dominance-recurrence/PROVENANCE.json)；[AUDIT_PROVENANCE.json](signed-dominance-recurrence/AUDIT_PROVENANCE.json)；[SHA256SUMS](signed-dominance-recurrence/SHA256SUMS) |
+| `signed-loewner-structure`（13 文件） | [实际 signed determinant 的 Loewner 结构与半秩相消账目](signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md)；[PROVENANCE.json](signed-loewner-structure/PROVENANCE.json)；[AUDIT_PROVENANCE.json](signed-loewner-structure/AUDIT_PROVENANCE.json)；[SHA256SUMS](signed-loewner-structure/SHA256SUMS) |
+| `unit-directional-projection`（9 文件） | [固定有理方向的单位各向异性投影](unit-directional-projection/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md)；[AUDIT_PROVENANCE.json](unit-directional-projection/AUDIT_PROVENANCE.json) |
+| `vector-determinant`（10 文件） | [移动单极点 Hankel 的统一不定性，以及 Bezout 正矩回到同一 τ 的显式输入](vector-determinant/MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md)；[PROVENANCE.json](vector-determinant/PROVENANCE.json)；[AUDIT_PROVENANCE.json](vector-determinant/AUDIT_PROVENANCE.json) |
+
+| `local-regularity-20261002` | [完整源块的二次覆盖局部正则性及审读范围](local-regularity-20261002/README.md)；[发布来源](local-regularity-20261002/PUBLICATION_PROVENANCE.json) |

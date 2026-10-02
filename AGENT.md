@@ -19,6 +19,9 @@
 - `archive/` 提供特例、提交和实验的分类导航。原始提交及清单受控实验继续保留在 `history/` 和 `experiments/results/` 的既有路径；#018 旧主稿快照停止追加研究。
 - `docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md`、`docs/research-status.md` 仅为兼容入口；`docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md` 是阶段日志，不承担主证明功能。
 
+- 当前结构研究按对象维护在 `research/structural-period/ACTIVE_PROOF_MAP_ZH.md`，全方法接口维护在 `docs/research-main-direction-action.md`；`research/structural-period/README.md` 是主题和证据目录。当前页更新相应方法段，不按轮次追加。
+- 逐轮发展放在 `history/`。旧节深链接通过原路径的兼容锚点进入历史；证据正文、审读、程序和来源清单继续留在原路径，不因主题分类改动其字节或指纹。
+
 ## 辅助技能
 
 - 已全局安装 Pika 数学学习工具包 2.1.3；使用前按需阅读 [工具说明](docs/skill-toolkit.md) 和对应 skill 的 `SKILL.md`。研究记录、计算、文献检索分别优先考虑 `math-research-solve`、`math-science-computation`、`pdf-problem-search`。

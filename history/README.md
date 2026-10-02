@@ -2,6 +2,16 @@
 
 这里保存阶段性整理和用户提交正文；**一般 $N$ 的当前证明链以[proof/MAIN.md](../proof/MAIN.md)为准；特殊分母有[独立专题](../docs/N12_PROOF_WITH_GAP.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。分类导航见 [archive/](../archive/README.md)；`docs/` 保留问题、特例与兼容入口；可复算的解包材料留在 `experiments/results/`，不改清单受控内容。原 ZIP 经逐项覆盖审计后退役，其 SHA-256 记在下方。
 
+## 当前与历史的分界（2026-10-02 整理）
+
+数学材料已整合至 R36；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
+
+- [结构方法的发展记录](docs/structural-period-development-2026-10-01.md)：保留旧结构路线的 §§1–27 及 R27–R36，含纠正与桥接边界。
+- [结构方法的阶段接口记录](docs/structural-period-proof-map-2026-10-01.md)：保留旧证明地图的全部数学内容和逐轮验收条件。
+- [全部正文、审读与可运行证据](../research/structural-period/README.md)：文件继续保留既有路径，来源指纹不变。
+
+上述两页从提交 `87ca738` 的导航文字整理，增加历史标识、换算相对链接，并补齐两处会误作链接的公式分隔符；数学内容保留。旧 README 和状态页的重复摘要由这两份记录及原稿覆盖，不再重复保存为新的报告。
+
 ## 阶段索引
 
 | 阶段 | 归档整理 | 主要进展及当时限制 |

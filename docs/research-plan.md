@@ -1,16 +1,24 @@
 # 研究计划与文档归属
 
-更新：2026-09-27。目标保持为每个分母的 Milnor 猜想 B。当前选定的数学链只维护在 [proof/MAIN.md](../proof/MAIN.md)，待证命题只维护在 [proof/BLOCKER.md](../proof/BLOCKER.md)，验收要求见[行动文档](research-main-direction-action.md)。
+整理：2026-10-02；数学材料截至 R36。目标始终是一般有理角的 Milnor 猜想，尚未证明。分母固定目标，阶数控制辅助构造；具体数值实例不组织主目标。
 
-| 材料 | 维护位置 |
+## 接续研究
+
+先读[当前状态](../research/status.md)和[方法总览](../research/methods-overview.md)，在[推进接口](research-main-direction-action.md)选择一个固定对象。当前结构接口是 dense 周期分离、Euler 实际可填闭路、Brown 同阶共同模预算；原 Rodrigues 的完整理想估计继续开放。
+
+接口选择不自动更换主证明。若新构造真正接通周期、非零性、全部嵌入、真实有限处成本和整数矛盾，再明确替代关系并同步 MAIN、BLOCKER 与状态。
+
+## 维护位置
+
+| 内容 | 唯一维护位置 |
 |---|---|
-| 连续条件性证明与必要引理 | `proof/MAIN.md`、`proof/lemmas/` |
-| 唯一主线待证命题 | `proof/BLOCKER.md` |
-| 候选方法、失败接法、成本审计 | `research/routes/` |
-| 简短状态和路线索引 | [research/status.md](../research/status.md) |
-| 各轮证据边界的历史日志 | [阶段记录](GLOBAL_CYCLOTOMIC_CURRENT_STATE.md) |
-| 特例、提交原件、实验和早期稿 | [archive 分类入口](../archive/README.md)，原件保留既有路径 |
+| 问题定义、系数域、出处 | [docs/problem.md](problem.md) |
+| 连续条件性证明与必要计算 | [proof/MAIN.md](../proof/MAIN.md)、`proof/lemmas/` |
+| 原主线完整未证命题 | [proof/BLOCKER.md](../proof/BLOCKER.md) |
+| 简短当前状态 | [research/status.md](../research/status.md) |
+| 全方法比较与待交付命题 | [方法总览](../research/methods-overview.md)、[推进接口](research-main-direction-action.md) |
+| 最新结构方法的数学输入与边界 | [当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md) |
+| 正文、审读、程序和证书导航 | [结构主题目录](../research/structural-period/README.md)、[实验索引](../experiments/README.md) |
+| 各轮变化、旧开放状态和纠正 | [历史导航](../archive/README.md)、[阶段记录](../history/README.md) |
 
-下一步围绕固定 Rodrigues 完整和的分母理想开展算术研究。新增有限计算只更新相应研究页；只有证明依赖发生实质变化，才修改必要引理和主线。未来若替换构造，须同步更新证明对象、误差证书、整数判据及缺口，不能沿用属于另一族的成本条件。
-
-本次整理未新增文献结论；已核验出处仍以[文献目录](../literature/README.md)为准。特殊分母的独立材料见 [N=12 归档入口](../archive/n12/README.md)。
+新贡献先归入现有方法段。历史日志保留当时状态；README 和当前状态页不追加轮次记录。证据原件及哈希清单继续留在原路径。

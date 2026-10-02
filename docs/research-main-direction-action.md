@@ -1,12 +1,78 @@
 # 主猜想的数学推进接口
 
-更新：2026-09-30。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
+整理：2026-10-02；R36 阶段及后续材料同步至远端基线 `b479de5`（2026-10-02）。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
 
 ## 共同输入与验收规则
 
-固定任意偶分母 $M=2h$、对应数域 $K$ 和不随逼近阶数变化的 $0\ne q\in\mathbb Z^{I_M}$，记 $Q=\|q\|_1$。仅在指定实嵌入中反设 $\xi_q=0$。每个接口需覆盖全部这样的固定对象；常数与无限子列可以依赖 $M,q$。
+固定任意偶分母 $M=2h$、对应数域 $K$ 和不随逼近阶数变化的 $0\ne q\in\mathbb Z^{I_M}$，记 $Q=\|q\|_1$。仅在指定实嵌入中反设 $\xi_q=0$。一般完成结论须覆盖全部固定对象；范围较窄的新引理须写清导子、参数及模块条件，并另给补齐一般情形的论证。常数与无限子列可以依赖 $M,q$。Euler 的具体输入依其原 level 和归一化定义，不由本页的偶分母约化自动取得其额外假设。
 
 输出必须同时固定一个全局有限代数数、系数域、选择规则、非零性、所有嵌入界和真实完整分母理想。原构造的误差与新构造的分母不得交叉使用。无条件公共范数成本、关系带来的差额及归一化新成本均应明确计入。
+
+<a id="actual-row-content"></a>
+
+## 后续原 Rodrigues 实际行内容接口
+
+已同步[实际有界行内容](../research/structural-period/bounded-row-content/README.md)、[Jacobi 移动尾和](../research/structural-period/jacobi-tail-arithmetic/README.md)、[上半区间平均定理](../research/structural-period/moving-tail-zero-counts/README.md)与[第二区间全分支平均定理](../research/structural-period/second-prime-band/README.md)。保留各稿固定方向、导子、截断及素理想范围；没有将平均结论提升为逐阶完整估计。
+
+仍需在同一原方向及同一辅助数上控制实际正常化分子约消、其余素数区间和全部嵌入的绝对成本，证明真实净量获胜。新有理增广 Padé 与原固定 Rodrigues 属于不同构造；使用[跨阶转移](../research/structural-period/affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md)或[RH 接口](../research/structural-period/rh-interface/STAR_RH_NORMALITY_INDEPENDENT_REVIEW_ZH.md)时，还须核实际衰减子空间、连接泛函和该族的范数门槛，不能直接沿用原 BLOCKER。
+
+## R36 结构方法接口
+
+以下三条分别针对新辅助构造。原 Rodrigues 的命题不变；不同构造的余项与算术成本不可交叉配对。可用输入和审读范围在[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)，本节只维护需要交付的命题。
+
+<a id="dense-interface"></a>
+
+### Dense：同一原方向的周期分离与实际成本
+
+**输入。** [完整五状态](../research/structural-period/BISECTOR_DENSE_FIVE_STATE_TRANSFER_ZH.md)、[基本解矩阵](../research/structural-period/BISECTOR_DENSE_FULL_FUNDAMENTAL_CONTENT_ZH.md)和[原方向 Frobenius 层](../research/structural-period/BISECTOR_DENSE_FROBENIUS_REMAINDER_ZH.md)。逐个本原角的完整状态满足 $E_{N,s}=W_{N,s}\Xi+D_{N,s}$，这里的 $\Xi$ 及投影依原稿定义。
+
+**需要输出。** 固定原有理方向，给出全局代数行的选择规则，使实际周期系数为一；合成后的代数辅助数记为 $b_N(q)$。在同一子列证明其关系假设下非零，并对每个嵌入给可核对的上界 $B_{\sigma,N}$，其中指定嵌入的界趋零。最终验收为
+
+$$
+N\mathfrak d_K(b_N(q))\prod_{\sigma:K\hookrightarrow\mathbb R}B_{\sigma,N}\longrightarrow0.
+$$
+
+**必须计入。** 分离行的全域高度、所有移动系数极点、小素数／分歧处和完整 harmonic、polynomial tails。若改变数域，应改为新域的全部嵌入与理想，不能继续使用上式的旧成本。
+
+**已知边界。** 对固定基阶 $n$ 的窗口 $N/(n+1/5)<p\le N/n$，在原稿全部条件及固定坏素数排除后，局部整且保周期的行保留原方向的赋值 $-2$。利用非整行相消时，须把其新极点和所有嵌入重新算入。基本解矩阵的逆、二阶 minors 的单位理想及全素数粗界均未完成上述输出。
+
+角平分线 Hankel／Beta／径向 Rodrigues 仍是其他可选对象，使用时须重新固定完整和及本族界；[高重数候选](../research/structural-period/BISECTOR_HIGHER_MULTIPLICITY_FEASIBILITY_ZH.md)还需补全轮廓、主导鞍点及 signed 非相消，才能作为实际解析输入。
+
+<a id="euler-interface"></a>
+
+### Euler：实际闭路、完整周期行与全地方账本
+
+**输入。** 原单一关系 $\eta_c=0$、原函数及实际归一化系数域；相应范围的[奇 level 完整原点判据](../research/structural-period/EULER_ODD_LEVEL_COMPLETE_ORIGIN_ROW_CRITERION_ZH.md)、[偶二幂完整判据](../research/structural-period/EULER_EVEN_DYADIC_COMPLETE_ORIGIN_ROW_CRITERION_ZH.md)和[gauge 后的剩余周期行](../research/structural-period/EULER_TARGET_GAUGE_SINGLE_REMAINING_PERIOD_ROW_ZH.md)。既有排除定理仅用于其输入与词型范围。
+
+**需要输出。** 明确实际 word、Euler 参数和 neutral 修正；计算全部有理残差行及最后 transported 周期行，证明只由原单一关系即可通过完整原点条件。形式使用该关系时须核常数为零、周期系数属于原关系的允许张成；若采用其他实际数值相消，必须另证，不能假设新的关系。
+
+继而给出真正独立的行、每行完整分母 profile、实际可用曲面与能量估计，并逐项满足所引用 holonomy／CDT 定理的假设和负预算。仅找到新 cusp 或容量增加不能验收。
+
+**字段门槛。** 对有理参数使用[真实字段修复条件](../research/structural-period/EULER_NONCOMPLEMENTARY_PARAMETER_FIELD_REPAIR_GATE_ZH.md)。$K$ 必须包含原 normalization 的实际数组，不能以去掉代数 scalar 后的较小 Taylor 域替代。非实交域或扩域仅是可能逃离现有限制的必要门槛；仍须支付新增次数、所有嵌入、坏素数及解析域费用。
+
+<a id="brown-interface"></a>
+
+### Brown：同一双线性矩阵的共同模预算
+
+**输入。** [双变量双线性矩阵](../research/structural-period/BROWN_BIVARIATE_BILINEAR_HILBERT_BLOCK_ZH.md)中的固定原方向、$F=\Phi_M$、$MK_0<D$、$k=2K_0+1$、原整数补空间和全部矩阵块；[共同模](../research/structural-period/BROWN_BIVARIATE_COMBINED_MODULE_FROBENIUS_ZH.md)精确固定
+
+$$
+Z=VC^{-1},\qquad S=A_E-ZU_q,\qquad
+\Lambda_0=\mathcal O_K^k+Z\mathcal O_K^{D^2},\qquad
+\Lambda=\Lambda_0+S\mathcal O_K^k.
+$$
+
+**需要输出。** 给出固定阶 $D$ 下该实际共同模在所有素理想的成本及对应全局归一化，推导同一个非零代数行列式 $b_D(q)$ 的真实分母界。再与该矩阵自己的全嵌入估计合账，证明
+
+$$
+N\mathfrak d_K(b_D(q))\,|N_{K/\mathbb Q}b_D(q)|<1
+$$
+
+在每个假定关系方向的某个已保证非零的阶成立，或沿同一子列趋零。使用显示分母证书时须注明只是上界；若采用比值，还要支付共同理想和归一化新素数。
+
+**解析输入。** 此双线性族的实际余项满足其原稿中的 $\|S_G\|=O(1/D)$ 及合法参数范围的 determinant 界。另一 M-step 族的二次 Schur 常数不自动属于这个矩阵。使用另一族应同时重建其真实分母和范数对象。
+
+**局部输入。** 对角 $D=p$ 的 resolvent 非零只排除固定有限的主项坏素数。近素数 $D=p+e$ 的递归还要求两个实际 moving minors 为单位；须在同一 $D$ 下控制这些条件失败的素数及其余层。look-ahead 改变 $e$，不能直接用于原阶全素数总和；一元 minor 结论也不能移植到二维。整数坐标、Hilbert 逆整性、实正性及无权 Smith 都不能替代实际 $\Lambda$ 的计算。
 
 ## 原 Rodrigues 完整和
 

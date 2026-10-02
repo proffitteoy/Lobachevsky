@@ -1,26 +1,36 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-更新：2026-09-30。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-02；R36 阶段与后续远端材料同步至 `b479de5`（2026-10-02）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
-目标是有理角 Lobachevsky 值的全部预期有理线性关系。当前连续证明针对 Milnor 猜想 B：每个有限分母的 primitive 半角数族在有理数域上线性无关。通过有理可逆约化，固定偶分母 $M$；此后固定任意不随逼近阶数变化的非零整数方向 $q$，只假定其指定实周期 $\xi_q$ 为零。全部方向的这一条件性反证完成后，才得到一般结论。$n,m,B$ 是辅助逼近参数。
+**一般主猜想仍未证明。** 目标是有理角 Lobachevsky 值的全部预期有理线性关系。当前连续证明针对 Milnor 猜想 B：每个有限分母的 primitive 半角数族在有理数域上线性无关。通过有理可逆约化，固定偶分母 $M$；此后固定任意不随逼近阶数变化的非零整数方向 $q$，只假定其指定实周期 $\xi_q$ 为零。全部方向的这一条件性反证完成后，才得到一般结论。$n,m,B$ 是辅助逼近参数。
 
 已建立的主线是：固定 Rodrigues 完整有限代数和；显式有理误差和其他嵌入界；关系假设下充分大阶非零；真实分母理想将范数转成非零整数。最后仍缺同一个有限和的完整分母理想净量沿无限子列趋零。每阶 Smith 公式、有限证书、群谱非退化都没有完成这个无限估计。
 
 所有路线共用这一验收原则：误差、非零性、全部有限处成本必须属于同一个全局代数数和同一子列。只有代数数为零才能传播其共轭；指定实周期关系不能自动传播。一般代数系数 Fourier 变换也不保持目标实数族的有理维数。
 
-## 现在可直接继续的对象
+## 后续材料的接续位置
+
+远端新增的实际 Rodrigues 行内容、移动素数平均定理、新有理增广 Padé、signed Schur、定向投影及 ray／sheet 已同步，入口见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)和[主题目录](structural-period/README.md)。其剩余任务保留在[实际行内容接口](../docs/research-main-direction-action.md#actual-row-content)及对应原目标缺口图；平均局部成本、新构造的闭合递推和受限审读均未完成一般证明。
+
+## 当前可继续的对象
 
 | 构造 | 已提供的数学输出 | 待交付的内容 |
 |---|---|---|
+| [角平分线／dense](structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) | 同周期小量、完整五状态、基本解矩阵全素数粗界及实际 Frobenius 层 | 有净收益的周期分离行，移动极点与全嵌入成本 |
+| [Euler](structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) | 完整可填准则、剩余周期行、限定词族排除和实际字段门槛 | 新有效固定闭路及全部地方的曲面／能量预算 |
+| [Brown 双变量](structural-period/ACTIVE_PROOF_MAP_ZH.md#brown) | 周期闭合、双线性 Hilbert 补空间、共同模及条件 carry 层 | 同一固定阶的 weighted minors、共同模全素数费用与本族范数预算 |
+| [原 primitive／量子连接](structural-period/ACTIVE_PROOF_MAP_ZH.md#retained) | 指定范围的模块忠实、真实率及量子 Kummer 连接 | 原族的完整理想预算或真正次数下降 |
 | [固定 Rodrigues](../proof/MAIN.md) | 完整余项、最终非零、局部算法及指定轨道增长精度、首层非退化和局部分母等式 | 全部有限处的总成本使 BLOCKER 净量沿同一无限子列趋零 |
 | [带边框 Hankel](routes/combined-tail-hankel.md) | 符号变化满秩、秩一共轭项、单列归一化、全处两层 Smith 上界 | 归一化后的完整成本进入线性关系差额窗口 |
 | [显式合流矩](routes/mellin-constructions.md) | 无需逐阶求逆的整系数族、全阶矩消去、误差与统一非零 | 真实完整求和额外约消，或突破当前一致范数证书的余项 |
 | [二维 Mellin 边界块](routes/mellin-constructions.md) | 原域周期保持正则化、共同理想成本、内部因子保留界和首层 Hankel 分解 | 较小 Smith 因子的全阶分布、正则化高度与全部有限处共同扣账 |
 | [整基联合投影](routes/cutoff-projection.md) | 固定维有理 Gram、独立分母及辅助逼近最终非零 | 同一子列上投影距离与真实理想公因子的联合增长估计 |
 
-各行的具体输入、输出公式、程序函数和验收量在[推进接口](../docs/research-main-direction-action.md)。以下综合既有材料及最新素数幂、闭合核查两轮的进展。
+各行的具体输入、输出公式、程序函数和验收量在[推进接口](../docs/research-main-direction-action.md)。结构方法的当前状态由[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)统一维护，逐轮变化见[历史记录](../history/docs/structural-period-proof-map-2026-10-01.md)。这些候选未替换 MAIN；各自对象不同，不能把某族的解析率与另一族的理想成本拼接。
+
+下文保留原 Hankel、Mellin、投影和 Rodrigues 的完整已建输入，方便复用。它们的局部结论没有因新结构方法出现而失效。
 
 ## Hankel：公共衰减与关系优势分开记账
 

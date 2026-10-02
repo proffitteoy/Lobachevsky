@@ -1,5 +1,11 @@
 # 2026-09-30 接收与本地复算
 
+## 当前证据入口
+
+本目录保存冻结实验；最新结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)，没有为了分类重复复制。最新数学状态截至 R36，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
+
+R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的代码区](../research/structural-period/README.md#code-evidence)及[R35 来源](../research/structural-period/R35_SOURCE_PROVENANCE.json)。R36 的补充 QA 与实际正文范围见[R36 来源](../research/structural-period/R36_SOURCE_PROVENANCE.json)。本次整理未覆盖或重跑这些冻结结果。
+
 当前数学进度见[方法总览](../research/methods-overview.md)，待交付估计见[推进接口](../docs/research-main-direction-action.md)。下表只记录证据范围；全阶推导仍来自报告正文，有限重跑不审定全部证明。
 
 | 材料 | 原件与代码 | 本地复算范围与结果 |
