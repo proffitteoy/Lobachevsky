@@ -1,0 +1,223 @@
+{
+  "status": "PASS",
+  "reported_groups": 19,
+  "records": [
+    {
+      "kind": "input_hashes",
+      "hashes": {
+        "LARGE_TWO_ODD_PRIME_THEOREM.md": "243e51f3539a09eaabd65d2f166baf85f1e391db089ac48d95725f13ebd9ebb7",
+        "check_large_two_odd_prime_theorem.py": "fed5c5ad5e236380452813b42629c7d835e55ec6413a21de69410673cd09a490",
+        "check-results.json": "99ad6714115541631e8a0a98c22433668eeb4f638645a636e3f38709a3c916d4"
+      }
+    },
+    {
+      "kind": "symbolic_anchor_inverse_and_threshold"
+    },
+    {
+      "kind": "nearby_anchor_residues",
+      "prime_pairs": 66,
+      "exceptional_positions": 132,
+      "max_prime": 43
+    },
+    {
+      "kind": "complex_norm_sample",
+      "m": 35,
+      "D_squared": 601,
+      "delta_squared": 5512
+    },
+    {
+      "kind": "complex_norm_sample",
+      "m": 70,
+      "D_squared": 676,
+      "delta_squared": 6152
+    },
+    {
+      "kind": "complex_norm_sample",
+      "m": 175,
+      "D_squared": 720,
+      "delta_squared": 6997
+    },
+    {
+      "kind": "complex_norm_sample",
+      "m": 245,
+      "D_squared": 881,
+      "delta_squared": 6997
+    },
+    {
+      "kind": "complex_norm_sample",
+      "m": 527,
+      "D_squared": 832,
+      "delta_squared": 7976
+    },
+    {
+      "kind": "complex_norm_sample",
+      "m": 871,
+      "D_squared": 832,
+      "delta_squared": 7976
+    },
+    {
+      "kind": "complex_norm_sample",
+      "m": 1054,
+      "D_squared": 832,
+      "delta_squared": 7976
+    },
+    {
+      "kind": "exact_full_resolvent",
+      "M": 140,
+      "N": 280,
+      "primes": [
+        5,
+        7
+      ],
+      "contraction_factor": "55/12",
+      "covered": false,
+      "D": 16,
+      "delta": 45,
+      "max_exact_tail": "316391/26040",
+      "mixed_resolvent_verified": true,
+      "exponents": [
+        2,
+        1,
+        1
+      ],
+      "nonprimitive_input_present": true,
+      "p2_factor_verified": true,
+      "unit_output_norm": "27373411/520800"
+    },
+    {
+      "kind": "exact_full_resolvent",
+      "M": 350,
+      "N": 700,
+      "primes": [
+        5,
+        7
+      ],
+      "contraction_factor": "55/12",
+      "covered": false,
+      "D": 16,
+      "delta": 45,
+      "max_exact_tail": "65849/6000",
+      "mixed_resolvent_verified": true,
+      "exponents": [
+        1,
+        2,
+        1
+      ],
+      "nonprimitive_input_present": true,
+      "p2_factor_verified": true,
+      "unit_output_norm": "111177/2000"
+    },
+    {
+      "kind": "exact_full_resolvent",
+      "M": 490,
+      "N": 980,
+      "primes": [
+        5,
+        7
+      ],
+      "contraction_factor": "55/12",
+      "covered": false,
+      "D": 12,
+      "delta": 48,
+      "max_exact_tail": "101998207447831943148099284503657/7579122514774401982625325520800",
+      "mixed_resolvent_verified": true,
+      "exponents": [
+        1,
+        1,
+        2
+      ],
+      "nonprimitive_input_present": true,
+      "p2_factor_verified": true,
+      "unit_output_norm": "439699993155195039012951724233751/7579122514774401982625325520800"
+    },
+    {
+      "kind": "exact_full_resolvent",
+      "M": 1054,
+      "N": 2108,
+      "primes": [
+        17,
+        31
+      ],
+      "contraction_factor": "47/48",
+      "covered": true,
+      "D": 16,
+      "delta": 40,
+      "max_exact_tail": "4365830841843521096013486677489068507303578036316388148083/1193933576963290039872661740701403504731856569036501301120",
+      "mixed_resolvent_verified": true,
+      "exponents": [
+        1,
+        1,
+        1
+      ],
+      "nonprimitive_input_present": true,
+      "p2_factor_verified": true,
+      "unit_output_norm": "52041201401806416191849056676149283105355278326154347089547/1193933576963290039872661740701403504731856569036501301120"
+    },
+    {
+      "kind": "exact_full_resolvent",
+      "M": 2108,
+      "N": 4216,
+      "primes": [
+        17,
+        31
+      ],
+      "contraction_factor": "47/48",
+      "covered": true,
+      "D": 28,
+      "delta": 71,
+      "max_exact_tail": "227858023477795619763247658587493061559299577399338226745/56185109504154825405772317209477811987381485601717708288",
+      "mixed_resolvent_verified": true,
+      "exponents": [
+        2,
+        1,
+        1
+      ],
+      "nonprimitive_input_present": true,
+      "p2_factor_verified": true,
+      "unit_output_norm": "4154307299375615314349571573634052556450554394145559859431/56185109504154825405772317209477811987381485601717708288"
+    },
+    {
+      "kind": "exact_full_resolvent",
+      "M": 1742,
+      "N": 3484,
+      "primes": [
+        13,
+        67
+      ],
+      "contraction_factor": "395/396",
+      "covered": true,
+      "D": 24,
+      "delta": 77,
+      "max_exact_tail": "241708447800086133557034083351514779145691224106280774234904511633022757588442181292032759687/35862213287912404278591373763563186093350987537026371791200405642479953274471148833945081008",
+      "mixed_resolvent_verified": true,
+      "exponents": [
+        1,
+        1,
+        1
+      ],
+      "nonprimitive_input_present": true,
+      "p2_factor_verified": true,
+      "unit_output_norm": "8952448604493346341064674721242699885263461169828595364626605747904892323574903638695416871117/107586639863737212835774121290689558280052962611079115373601216927439859823413446501835243024"
+    },
+    {
+      "kind": "all_odd_input_original_bridge",
+      "M": 70,
+      "odd_directions": 17,
+      "includes_nonprimitive": [
+        5,
+        7,
+        15,
+        21,
+        25
+      ],
+      "normalization": "64*T=sum H_j D_N(j)"
+    },
+    {
+      "kind": "advertised_uniform_families"
+    },
+    {
+      "kind": "source_hashes_unchanged"
+    }
+  ],
+  "scope": "Exact regression evidence; infinite-parameter proof audited separately."
+}

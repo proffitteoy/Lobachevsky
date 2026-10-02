@@ -1,0 +1,34 @@
+{
+  "status": "PASS_WITH_STATED_FULL_CORE_DEPENDENCIES_CORRECTION_VERIFIED",
+  "source_hashes_before": {
+    "FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md": "f09d4ae65b8644f1c50fbaf7e4037e3923a8d413bd0f68861022a2c7ce0eacdb",
+    "SCALAR_LEADING_LOG_AND_CANONICAL_CORE_CROSSWALK.md": "74fbad5442decd5c6bde1f28ef81edac878c2a5dba2990ef5a60c9fc6718abbd",
+    "PROVENANCE.json": "1e7f08c8d768d9fee76b5e97c3f2091d0e1ef13b2a49a5c160b83aafaceb3ed4"
+  },
+  "source_hashes_after": {
+    "FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md": "f09d4ae65b8644f1c50fbaf7e4037e3923a8d413bd0f68861022a2c7ce0eacdb",
+    "SCALAR_LEADING_LOG_AND_CANONICAL_CORE_CROSSWALK.md": "74fbad5442decd5c6bde1f28ef81edac878c2a5dba2990ef5a60c9fc6718abbd",
+    "PROVENANCE.json": "1e7f08c8d768d9fee76b5e97c3f2091d0e1ef13b2a49a5c160b83aafaceb3ed4"
+  },
+  "counts": {
+    "exact_single_paragraph_revision": 1,
+    "updated_provenance_source_hash": 5,
+    "actual_source_leading_coefficient": 4,
+    "actual_source_weighted_degree": 208,
+    "parameter_derivative_weighted_degree": 208,
+    "Euler_denominator_leading_parameter_independent": 1,
+    "Euler_denominator_weighted_degree": 17,
+    "universal_core_coefficient_intertwiner": 110,
+    "canonical_image_leading_derivative": 11,
+    "canonical_core_scalar_factor": 11,
+    "unshifted_forcing_auxiliary_is_not_core_intertwiner": 3,
+    "matched_shifted_forcing_intertwiner": 3,
+    "exact_cyclotomic_alias_formula": 252,
+    "full_cell_two_contour_majorant": 35,
+    "actual_source_binomial_majorant": 45,
+    "source_zero_parameter_geometric_bound": 93
+  },
+  "total_regressions": 1007,
+  "correction": "Resolved in crosswalk a7536ede: the author changed exactly the auxiliary-intertwining paragraph, restricts the assertion to actual U,V and matched multipliers/indices, and includes the verified shifted-forcing example. The previous paragraph alone reconstructs the prior pinned hash.",
+  "scope": "Finite-type and normalization proof checks only; rank-one full-core source hypothesis retains its separate review status. No Fourier cutoff or coefficient is computed."
+}

@@ -1,0 +1,157 @@
+{
+  "all_checks_passed": true,
+  "records": [
+    {
+      "check": "supplied_hash_pin",
+      "passed": true,
+      "file": "CERTIFICATE.md",
+      "sha256": "b6137c05853c556066dcf0e1107401a4f185b439e3dbd11da2daa2bad38a93f6"
+    },
+    {
+      "check": "supplied_hash_pin",
+      "passed": true,
+      "file": "certificate-4096.json",
+      "sha256": "25d5fae2c33060982a96f6b5a2c7b4155baa102a91c88c67ec87396391a85855"
+    },
+    {
+      "check": "all_manifest_hashes",
+      "passed": true,
+      "count": 14
+    },
+    {
+      "check": "all_calculation_provenance_hashes",
+      "passed": true,
+      "count": 13
+    },
+    {
+      "check": "published_sibling_input_hashes",
+      "passed": true,
+      "count": 4
+    },
+    {
+      "check": "d8_reduced_denominator",
+      "passed": true
+    },
+    {
+      "check": "newton_root_list",
+      "passed": true
+    },
+    {
+      "check": "serialized_exact_basis",
+      "passed": true,
+      "determinant": "1",
+      "full_dimension": 63
+    },
+    {
+      "check": "exact_newton_polynomial_identity",
+      "passed": true
+    },
+    {
+      "check": "spectral_polynomial",
+      "passed": true
+    },
+    {
+      "check": "all_roots_simple_positive",
+      "passed": true
+    },
+    {
+      "check": "strictly_proper_resolvent",
+      "passed": true
+    },
+    {
+      "check": "exact_eigenvectors_and_projector",
+      "passed": true
+    },
+    {
+      "check": "generic_exact_residue_and_all_blocks",
+      "passed": true,
+      "blocks": 21
+    },
+    {
+      "check": "independent_laurent_group_inverse",
+      "passed": true
+    },
+    {
+      "check": "rank_one_residue_and_exceptional_scale",
+      "passed": true
+    },
+    {
+      "check": "all_exact_primal_and_adjoint_seed_coefficients",
+      "passed": true,
+      "scalar_coefficients": 378
+    },
+    {
+      "check": "canonical_leading_moment_normalization",
+      "passed": true
+    },
+    {
+      "check": "conserved_pairing_seed_identities",
+      "passed": true
+    },
+    {
+      "check": "full_exact_dyadic_balance",
+      "passed": true,
+      "min_power": -9,
+      "max_power": 6
+    },
+    {
+      "check": "stored_exact_dyadic_root_isolations",
+      "passed": true,
+      "bits": 4160
+    },
+    {
+      "check": "modal_matrix_invertible_at_all_real_roots",
+      "passed": true
+    },
+    {
+      "check": "frobenius_half_disk_free_of_other_poles",
+      "passed": true,
+      "saddle": 1,
+      "nearest_pole_lower": "[0.9999953018930090312024736163871589159093705556089084205083308505399340106496387386033878234678305706965561393160642183197678457033572305069334087607891004666682980068563082360173056427222793482800239294545926110059191074306029690781888574136571592563496423988501242417224871661663340236162644272753039351106 +/- 4.21e-308]"
+    },
+    {
+      "check": "frobenius_half_disk_free_of_other_poles",
+      "passed": true,
+      "saddle": 2,
+      "nearest_pole_lower": "1.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "check": "polygon_and_real_crossing_order",
+      "passed": true
+    },
+    {
+      "check": "B_analytic_crossing_inside_local_disk",
+      "passed": true
+    },
+    {
+      "check": "normalized_Taylor_convolution_recurrence",
+      "passed": true,
+      "degrees": 12
+    },
+    {
+      "check": "all_ordinary_Taylor_disks_and_exact_terminal_step",
+      "passed": true,
+      "steps": 79,
+      "terminal_steps": 1,
+      "minimum_distance_over_radius": "[2.0000005473069886661293702311761343095880840698563122151131138503663520494002197250545091285520175432473750166651286630907986334077112532133413385426857591506568994559815426733045586528491173608555110509265440106263137763343218916714518311836515065059549760980565327019489762436816058874228190356710795459372829063929472659455683250958692529948930718796470384655878555501748959673429242750858325661274010391382689134597332703366851253682617516748072885791537892110035816685585172875247599292055132420175779488702152441631224495862553353315216070928917492844687246360986941217668129108336645603525891192733642625845556749216855143045669954240008076013231611600076648646663587520746092640137610516191621932840737437111486976908081341642356019694356998863886703216605457308339173223571446500573842083701962181209948267321022460032490063232979150544394983863519161232088034035024109481771082426797380482531283666502030270132822449330936837903507296643347433046725950531687994649848188305378806554790535150706123718561050188917687184376823713594346226590997130731426425184367901927952260738358894527760106128685818224176506435187996002222225431557585753426028243090316916486647542698391227465358803993233823914116262382483597254954625933 +/- 7.42e-1233]"
+    },
+    {
+      "check": "saved_tail_denominators_strictly_positive",
+      "passed": true
+    },
+    {
+      "check": "saved_final_bracket",
+      "passed": true
+    },
+    {
+      "check": "saved_explicit_error_bound",
+      "passed": true
+    },
+    {
+      "check": "frozen_inputs_unchanged_after_checks",
+      "passed": true
+    }
+  ],
+  "independent_implementation": true,
+  "author_modules_imported": false
+}

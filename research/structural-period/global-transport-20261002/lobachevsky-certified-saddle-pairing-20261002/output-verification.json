@@ -1,0 +1,10 @@
+{
+  "saved_enclosure_excludes_zero": true,
+  "displayed_32_digit_bracket_verified": true,
+  "real_pairing_error_less_than_9.615e-474": true,
+  "both_frobenius_radius_half_disks_contain_no_other_pole": true,
+  "both_frobenius_tail_denominators_positive": true,
+  "real_path_order_and_endpoint_verified": true,
+  "all_logged_growth_factors_positive": true,
+  "step_count": 79
+}

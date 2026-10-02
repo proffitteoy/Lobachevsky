@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "Universal quotient algebra only; analytic dependencies not checked here",
+  "groups": 17,
+  "checks": [
+    "Tstar involution",
+    "shear 0 nilpotent",
+    "shear 0 inverse",
+    "commutator 0",
+    "saddle 0 preserves c",
+    "commutator 0 identity on c=0",
+    "shear 1 nilpotent",
+    "shear 1 inverse",
+    "commutator 1",
+    "saddle 1 preserves c",
+    "commutator 1 identity on c=0",
+    "shear 2 nilpotent",
+    "shear 2 inverse",
+    "commutator 2",
+    "saddle 2 preserves c",
+    "commutator 2 identity on c=0",
+    "Tstar identity on c=0"
+  ],
+  "manuscript_sha256": "f020e35c8781184f9527f783eca083a69f2b4fda17030d5d0613f23b2626463e"
+}

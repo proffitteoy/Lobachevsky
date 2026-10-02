@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "arithmetic": "exact integers, polynomial division, and fractions only",
+  "gram_moduli": {
+    "min": 3,
+    "max": 80
+  },
+  "gram_pair_checks": 21320,
+  "boundary_checks": 117,
+  "gamma_d_range": {
+    "min": 2,
+    "max": 100
+  },
+  "gamma_checks": 99,
+  "exponent_checks": 99,
+  "total_asserted_cases": 21635,
+  "helper_imports": "none from author or previous auditors",
+  "scope": "Finite regression checks; arbitrary-parameter theorem is proved in the audit report",
+  "checker_sha256": "e3381bb4c95ef5a073dc7205675df667c98601f9ed78468fc6d4b19de0636101"
+}

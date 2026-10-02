@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-02",
+  "status": "Independent PASS for the stated full-source closure theorem",
+  "inputs": [
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b"
+    },
+    {
+      "repository_path": "research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6"
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "sha256": "aaf6dfca18f4609fd95a51bd11a14ad0679727779ba69cd7fba357f10df3c937"
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+      "sha256": "318dd0996348df3bbe5f12bd04cb13ca1d60f6df47f54d76ad6ef54ccb889700",
+      "reviewed_snapshot_sha256": "eadbd668c5b3952e78640ce36bb29e6ccf627d60e7846be88fe66afe01ebac3a"
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/exact_transfer.json",
+      "sha256": "98eff1af39913c5ca53828d482264d5248a0ecb6edb9a69ed8b4d880654d0dbe"
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-independent-audit-20261002/AUDIT.md",
+      "sha256": "337e10e004d5657c30beb5cd7ac8a000577324b0fbe9106272126e807cff829a",
+      "reviewed_snapshot_sha256": "4e3c990a4ca4aa4a3e325b91ce60a2904c1d77688b5424f87a02b6c8968488bf"
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+      "sha256": "1ae31d6fd7e415bac8109cdb65686e4bee379f8ee32aa7a3976253ae89047f2b",
+      "reviewed_snapshot_sha256": "c262e403f96b546e00c6d2ea836b2bf2da92836457d70e9983c39f92cc0657ea"
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/SCALAR_LEADING_LOG_AND_CANONICAL_CORE_CROSSWALK.md",
+      "sha256": "74fbad5442decd5c6bde1f28ef81edac878c2a5dba2990ef5a60c9fc6718abbd",
+      "reviewed_snapshot_sha256": "a7536ede974d0353d65feed86fed1c2cba3e4d6ab360e96e5b70026438c9bd23"
+    }
+  ],
+  "outputs": {
+    "ACTUAL_FULL_SOURCE_CLOSURE.md": "c17b980726bbef479ee1a987510fa8c3e5432501cd47c82f08ea19d5c749ec31",
+    "B_d2_xi_one_third.txt": "f932c02497809e9418b30e1906d532236c5ee8d08eacabd3fcf62083613ee038",
+    "README.md": "f608842c67e59654f519c988f05cadee540085f82094d072814ae83fba206662",
+    "check_export_fuchsian.py": "8b9a2bb53710d55f03fff0c3eaf52a3499d5f062c11fc5fca3d2d6c03a957d12",
+    "check_source_closure.py": "e4ccf34cf79329ee9297ee784a9d15d938140fc9da88102dd1d08d00705151af",
+    "exact-check-results.json": "92fd751e56b06fbfbcec92423d5d6da23920595634fd75aada66dcc1049d019c",
+    "export-fuchsian-checks.json": "569446529195a20df8703e8746e672bec297c48808765f115fd280d3db353292",
+    "export_full_companion.py": "4c37696d74ebd8360a305d28d2d22e93d878c2fd44590f5a66b68592dd2f6c40",
+    "full-companion-M3-d2.json": "10b449ff349161c54b7777cd22b46805106a98698e47c8d0d53c79697b793c45",
+    "source_closure.py": "9b598c9ea2596c587a1400321f1c6262318e83963d2782161160c08f15f8044e",
+    "symbolic-ray-d2-xi-one-third.json": "5f7b74411eb4b28f080e34df1fbab843ff50a35b3800e4001f3799bd45cebf11"
+  },
+  "scope": "Actual finite source and Euler closure, ordinary sources at the saddles, unchanged-H Fuchsian realization and actual-germ matched-path comparison. No source pairing or integer word evaluated."
+}

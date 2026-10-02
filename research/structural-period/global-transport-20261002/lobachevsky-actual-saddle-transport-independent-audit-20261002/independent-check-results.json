@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "reported_groups": 26,
+  "records": [
+    {
+      "kind": "all_source_witness_hashes",
+      "files": 16
+    },
+    {
+      "kind": "rational_transfer_from_full_five_moment_identity"
+    },
+    {
+      "kind": "least_common_denominator"
+    },
+    {
+      "kind": "serialized_P0"
+    },
+    {
+      "kind": "Ainfinity_and_first_correction"
+    },
+    {
+      "kind": "simple_irreducible_cubic",
+      "cubic": "L**3 - 385277200*L**2 + 707092545536*L - 17592186044416"
+    },
+    {
+      "kind": "three_real_positive_root_isolators",
+      "intervals": [
+        [
+          25,
+          26
+        ],
+        [
+          1810,
+          1811
+        ],
+        [
+          385275364,
+          385275365
+        ]
+      ]
+    },
+    {
+      "kind": "trace_certificate"
+    },
+    {
+      "kind": "ordinary_at_source_point"
+    },
+    {
+      "kind": "restoration_limit_cubic"
+    },
+    {
+      "kind": "uniform_denominator_factor_witnesses"
+    },
+    {
+      "kind": "Ore_identity_regression",
+      "d": 2,
+      "H": 21,
+      "dimension": 63,
+      "eta": 0
+    },
+    {
+      "kind": "Ore_identity_regression",
+      "d": 3,
+      "H": 21,
+      "dimension": 63,
+      "eta": 2
+    },
+    {
+      "kind": "Ore_identity_regression",
+      "d": 4,
+      "H": 21,
+      "dimension": 63,
+      "eta": 4
+    },
+    {
+      "kind": "Ore_identity_regression",
+      "d": 8,
+      "H": 21,
+      "dimension": 63,
+      "eta": 12
+    },
+    {
+      "kind": "Ore_identity_regression",
+      "d": 9,
+      "H": 23,
+      "dimension": 69,
+      "eta": 12
+    },
+    {
+      "kind": "Ore_identity_regression",
+      "d": 12,
+      "H": 29,
+      "dimension": 87,
+      "eta": 12
+    },
+    {
+      "kind": "Ore_identity_regression",
+      "d": 27,
+      "H": 59,
+      "dimension": 177,
+      "eta": 12
+    },
+    {
+      "kind": "serialized_companion_coefficients",
+      "d": 2,
+      "dimension": 63
+    },
+    {
+      "kind": "serialized_companion_coefficients",
+      "d": 9,
+      "dimension": 69
+    },
+    {
+      "kind": "cubic_projector_and_group_inverse"
+    },
+    {
+      "kind": "independent_resonance_and_all_supplied_jets",
+      "d": 2,
+      "order": 21,
+      "dimension": 63,
+      "m": 14,
+      "first_image_derivative": 6,
+      "exact_vectors_checked": 6
+    },
+    {
+      "kind": "independent_resonance_and_all_supplied_jets",
+      "d": 8,
+      "order": 21,
+      "dimension": 63,
+      "m": 2,
+      "first_image_derivative": 18,
+      "exact_vectors_checked": 6
+    },
+    {
+      "kind": "independent_resonance_and_all_supplied_jets",
+      "d": 9,
+      "order": 23,
+      "dimension": 69,
+      "m": 2,
+      "first_image_derivative": 20,
+      "exact_vectors_checked": 6
+    },
+    {
+      "kind": "canonical_jet_intertwining",
+      "exact_coordinates": 162
+    },
+    {
+      "kind": "source_witnesses_unchanged",
+      "files": 16
+    }
+  ],
+  "scope": "Exact transfer/residue/jet checks; infinite and conditional analytic claims are audited in AUDIT.md, not inferred from finite tests."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "exact_jet_intertwining_checks": 162,
+  "d_pairs": [
+    [
+      8,
+      2
+    ],
+    [
+      9,
+      2
+    ]
+  ],
+  "scope": "Checks all directly represented derivatives through available three exact jets."
+}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "counts": {
+    "universal_A_reflection": 180,
+    "universal_G_shift_after_trigamma_recurrence": 180,
+    "actual_a_matches_original_functional": 120,
+    "actual_b_universal_scale": 120,
+    "density_excess": 15,
+    "source_normalized_density_moment": 105,
+    "shifted_beta_density_operator": 105,
+    "half_contour_obstruction_constant": 1
+  },
+  "total_checks": 826,
+  "input_helper_sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6",
+  "scope": "Exact coefficient identities, original-functional normalization and density-moment checks. Not a numerical monodromy computation or an independent analytic audit."
+}

@@ -1,0 +1,933 @@
+{
+  "date": "2026-10-02",
+  "repository": "proffitteoy/Lobachevsky",
+  "input_commit": "ecd18063bf47f8df2315ec02d84f171019ec5646",
+  "path_base": "repository root",
+  "global_boundary": "Original period independence, source c_i(q) pairings, simultaneous integer-word cancellation and global pullback/CDT costs remain open. Physical Xi_id relation only; original q-dependent admitted d retained.",
+  "accepted_source_closure_dependency": "The full-source independent PASS supplies the explicitly retained source-closure/ordinariness input. Other path, parameter and normalization hypotheses remain as stated.",
+  "proof_and_data_fingerprints": [
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/README.md",
+      "sha256": "1dde1769c35c3afe7b7c84eb48afa02c43aa6a3036aea351dee9273ea24cb08d",
+      "bytes": 6826
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+      "sha256": "f09d4ae65b8644f1c50fbaf7e4037e3923a8d413bd0f68861022a2c7ce0eacdb",
+      "bytes": 12627,
+      "reviewed_snapshot_sha256": "e1df2f38194078e2a54d8b70dc4ffe62afa2532d596d265538accac5df9350e3",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/PROVENANCE.json",
+      "sha256": "1e7f08c8d768d9fee76b5e97c3f2091d0e1ef13b2a49a5c160b83aafaceb3ed4",
+      "bytes": 2627,
+      "reviewed_snapshot_sha256": "d3ea447927ec8363a373cf984c5612eb345c2e27fe847730bea38db1aa88705f",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/README.md",
+      "sha256": "0c34c8136611e3c293fe6c84951ec0aa5959b4f5cd758926471af47b35bbbfb6",
+      "bytes": 1009,
+      "reviewed_snapshot_sha256": "5c537b2ffc8ddaa81bdda41d84f2a02c97167d879d69ee279a96e14e4b67b55a",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/SCALAR_LEADING_LOG_AND_CANONICAL_CORE_CROSSWALK.md",
+      "sha256": "74fbad5442decd5c6bde1f28ef81edac878c2a5dba2990ef5a60c9fc6718abbd",
+      "bytes": 5848,
+      "reviewed_snapshot_sha256": "a7536ede974d0353d65feed86fed1c2cba3e4d6ab360e96e5b70026438c9bd23",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+      "sha256": "1ae31d6fd7e415bac8109cdb65686e4bee379f8ee32aa7a3976253ae89047f2b",
+      "bytes": 15491,
+      "reviewed_snapshot_sha256": "c262e403f96b546e00c6d2ea836b2bf2da92836457d70e9983c39f92cc0657ea",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/check_universal_kernel.py",
+      "sha256": "a8f28067ab3b091dd9b51389062ed54a75553c1ac491b94ac688f6c6b3d5066c",
+      "bytes": 3821,
+      "reviewed_snapshot_sha256": "21a24a1fbc6f75649a75895bc32543a4c95c99f8d2b1017d37e7eabedb317368",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/exact-check-results.json",
+      "sha256": "d353edf4f9c872856ecd6c51b88072de58be6ce367a08ca9117dd7595323d5d8",
+      "bytes": 670,
+      "reviewed_snapshot_sha256": "d353edf4f9c872856ecd6c51b88072de58be6ce367a08ca9117dd7595323d5d8",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+      "sha256": "318dd0996348df3bbe5f12bd04cb13ca1d60f6df47f54d76ad6ef54ccb889700",
+      "bytes": 17701,
+      "reviewed_snapshot_sha256": "eadbd668c5b3952e78640ce36bb29e6ccf627d60e7846be88fe66afe01ebac3a",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/PROVENANCE.json",
+      "sha256": "d2b2a1d242f6dda9bbc95e9bfcfd7e004ae44415179b3979ee189f97dd44a7fb",
+      "bytes": 5117,
+      "reviewed_snapshot_sha256": "99fbd56bf7e78dd48820ec2c340123b9b65c57c743b29c9d88283ca246fa3a23",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/README.md",
+      "sha256": "b371893929e08b00fed3d7f26b1a1f11d019823cad06e45264b22c3734eb5b3d",
+      "bytes": 316,
+      "reviewed_snapshot_sha256": "b371893929e08b00fed3d7f26b1a1f11d019823cad06e45264b22c3734eb5b3d",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/build_connection.py",
+      "sha256": "fc18ef3f7217e58ca396f9fb2c836e8b751adc6e008eb559e2c61811e2d69028",
+      "bytes": 2531,
+      "reviewed_snapshot_sha256": "fc18ef3f7217e58ca396f9fb2c836e8b751adc6e008eb559e2c61811e2d69028",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/check_actual_transfer.py",
+      "sha256": "0745330a2afc427cf58108dafd1617e9d9b50aabb4ef207dcb44c2f73ce43cfe",
+      "bytes": 2717,
+      "reviewed_snapshot_sha256": "69e5c068ccca9edf29e053a40f93fce807e99cf63e51fa383aa3f08410b11b21",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/check_jet_intertwiner.py",
+      "sha256": "62e1ff4a15344ecebc28744a1743fbed8c8bce96e3e7784970e171295be612a5",
+      "bytes": 910,
+      "reviewed_snapshot_sha256": "62e1ff4a15344ecebc28744a1743fbed8c8bce96e3e7784970e171295be612a5",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/companion_d2.json",
+      "sha256": "bc404187b8e62ad056d34eb5f087933f0b93dcbc9d19830c420a799214c8a1b1",
+      "bytes": 6612,
+      "reviewed_snapshot_sha256": "bc404187b8e62ad056d34eb5f087933f0b93dcbc9d19830c420a799214c8a1b1",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/companion_d9.json",
+      "sha256": "77e20c180d153cba22e389072e3d15887fdeb22f0a77f8cfebe026b9d5220a0f",
+      "bytes": 7360,
+      "reviewed_snapshot_sha256": "77e20c180d153cba22e389072e3d15887fdeb22f0a77f8cfebe026b9d5220a0f",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/derive_transfer.py",
+      "sha256": "c9656914a686e47f4e3c2a1c8cef8d0170e99382fb513a31a7247848d7d4414d",
+      "bytes": 2355,
+      "reviewed_snapshot_sha256": "c9656914a686e47f4e3c2a1c8cef8d0170e99382fb513a31a7247848d7d4414d",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/exact-checks.json",
+      "sha256": "37b43b61feb3244ae7736487778f8ab67a8235dbb6f8eacd933878bcd155351e",
+      "bytes": 746,
+      "reviewed_snapshot_sha256": "37b43b61feb3244ae7736487778f8ab67a8235dbb6f8eacd933878bcd155351e",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/exact_transfer.json",
+      "sha256": "98eff1af39913c5ca53828d482264d5248a0ecb6edb9a69ed8b4d880654d0dbe",
+      "bytes": 5202,
+      "reviewed_snapshot_sha256": "98eff1af39913c5ca53828d482264d5248a0ecb6edb9a69ed8b4d880654d0dbe",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/jet-intertwiner-checks.json",
+      "sha256": "5f7a5f7b4a66251e2dbd0eb7cc59a0544f76fd37d22366935025755bf0cd93b3",
+      "bytes": 238,
+      "reviewed_snapshot_sha256": "5f7a5f7b4a66251e2dbd0eb7cc59a0544f76fd37d22366935025755bf0cd93b3",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/saddle_frobenius.py",
+      "sha256": "2ae3be79cd4d413c29017f1b2ba00c4d017cb69c20e8512fcd62438a563a3fa3",
+      "bytes": 6094,
+      "reviewed_snapshot_sha256": "2ae3be79cd4d413c29017f1b2ba00c4d017cb69c20e8512fcd62438a563a3fa3",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/saddle_jets_d2.json",
+      "sha256": "38054f44c0013b72092b791af315fec68c7ecfd40ca12ec4a29a7159cc9b15a0",
+      "bytes": 97780,
+      "reviewed_snapshot_sha256": "38054f44c0013b72092b791af315fec68c7ecfd40ca12ec4a29a7159cc9b15a0",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/saddle_jets_d8.json",
+      "sha256": "cfcc7086dea14c2f727bfe22a43081009ed02e18bc5e049282439e6ba5d7920a",
+      "bytes": 54021,
+      "reviewed_snapshot_sha256": "cfcc7086dea14c2f727bfe22a43081009ed02e18bc5e049282439e6ba5d7920a",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/saddle_jets_d9.json",
+      "sha256": "6a48f135cd165a8a922e747734f0648b28e7925f688870afd9d2651fcc046bf8",
+      "bytes": 58816,
+      "reviewed_snapshot_sha256": "6a48f135cd165a8a922e747734f0648b28e7925f688870afd9d2651fcc046bf8",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/transfer_expression.txt",
+      "sha256": "47c98b2535cd84738160cb00c4919b5b47738cd75638ec7e33ae9895b175a2ec",
+      "bytes": 2613,
+      "reviewed_snapshot_sha256": "47c98b2535cd84738160cb00c4919b5b47738cd75638ec7e33ae9895b175a2ec",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-independent-audit-20261002/AUDIT.md",
+      "sha256": "337e10e004d5657c30beb5cd7ac8a000577324b0fbe9106272126e807cff829a",
+      "bytes": 20830,
+      "reviewed_snapshot_sha256": "4e3c990a4ca4aa4a3e325b91ce60a2904c1d77688b5424f87a02b6c8968488bf",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-independent-audit-20261002/independent-check-results.json",
+      "sha256": "3c1dae6e2f9726f11a0b81966481de6073475e81a3858d38e42fb435fdc2f4f6",
+      "bytes": 3045,
+      "reviewed_snapshot_sha256": "9747276147bc178be1c6a32e216334f5279b2dc0acbc242305bd7c1356762f8f",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-independent-audit-20261002/independent_checks.py",
+      "sha256": "45664a757ca7ceaa2aedcc53a48e2ae69931004bde6cd7b5678d834d772d3c8d",
+      "bytes": 12572,
+      "reviewed_snapshot_sha256": "751c05014332567024f8c83c271ba8528cb206adcbae662ecf99caf5f420695e",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/CERTIFICATE.md",
+      "sha256": "b6137c05853c556066dcf0e1107401a4f185b439e3dbd11da2daa2bad38a93f6",
+      "bytes": 10923,
+      "reviewed_snapshot_sha256": "2f3a27e4dd4fd8fe28dd4a6a5416d7f781c0236e0c03ef2755cc1a73975a39f5",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/MANIFEST.sha256",
+      "sha256": "fbf5e7b06bfdff029b256dc0a5dd8bd26414c40ffc18632cc88a1ac9c9646215",
+      "bytes": 1191,
+      "reviewed_snapshot_sha256": "90713bdb6932679f02dc97683d00a65e2d58041894f4a5f2af8ecc93ebbcea27",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/PROVENANCE.json",
+      "sha256": "77dd1de86b64988ae2e7a3210217e8223828631a8089260b1146d77eba026a64",
+      "bytes": 3315,
+      "reviewed_snapshot_sha256": "a886e26616ad8431da75588b22317d4b2c143d4994a182ba18b1fab727645d03",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/README.md",
+      "sha256": "a4c53c9d571de510a7221731078dd4f6bfbffb88367112bb33dcfe1373b7cd34",
+      "bytes": 1087,
+      "reviewed_snapshot_sha256": "a81faba2f51092b15264cf53c85e908ce083ec268ed2078352bc144f1d2cac84",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/build_newton.py",
+      "sha256": "5cbe46817ed3c63a26c76c3a23cde907c5e749221aea6b32943160ba3c3e0830",
+      "bytes": 1050,
+      "reviewed_snapshot_sha256": "b1356d73957dc863289e4200d9977a693da62cc5a45cbc30beb76d05c7b3e40e",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/certificate-4096.json",
+      "sha256": "25d5fae2c33060982a96f6b5a2c7b4155baa102a91c88c67ec87396391a85855",
+      "bytes": 638612,
+      "reviewed_snapshot_sha256": "4fb0083d2d9a4efb21326165dabb91624a59628f83b6ab1e1d9e8d52260e3896",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/certify_pairing.py",
+      "sha256": "303016f82ebf63a5ba71c8272b529d1ab10adfe3304d0c1d4bf757e6e75c27c8",
+      "bytes": 8263,
+      "reviewed_snapshot_sha256": "439af1b275e3ba4a640f18ba614993dacbbf86f3c1e3bfd4359e7abe438b3f63",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/check_exact_basis.py",
+      "sha256": "156f1dcd9ae7f203840c4634d68378dec174b8409a2ab38cf6901e612f769a8b",
+      "bytes": 3280,
+      "reviewed_snapshot_sha256": "9c7078bf10e50393f1dc365193694eb9a8ea5be5f848f43e1a6e90619e344b4d",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/check_normalization.py",
+      "sha256": "9242fa481daba77f164e4292be727e583d587f64fc8335cac967b2c1709f0dfc",
+      "bytes": 2070,
+      "reviewed_snapshot_sha256": "6adaf9fc53a28c65b3605c41c23d1f3aa126fb98f88676b902ccecbadef694a8",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/exact-basis-checks.json",
+      "sha256": "f347e12b0ce8e291725e0992bb04796aae9df6547d8199c2fddf6813683eb717",
+      "bytes": 730,
+      "reviewed_snapshot_sha256": "d31741d40dce34f857e0efafd7dceef5b7de7545f9330eafcb357238f528ebb9",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/newton_d8.json",
+      "sha256": "e0d4a1b576c30bef80150f2196b61afda1a5bde521c39d326044579fa9b1140b",
+      "bytes": 11184,
+      "reviewed_snapshot_sha256": "e0d4a1b576c30bef80150f2196b61afda1a5bde521c39d326044579fa9b1140b",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/normalization-checks.json",
+      "sha256": "747bfa388c2a925acf190191af43797f2d827eb3c3bd91b9698a8fc0e0483758",
+      "bytes": 2567,
+      "reviewed_snapshot_sha256": "747bfa388c2a925acf190191af43797f2d827eb3c3bd91b9698a8fc0e0483758",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/output-verification.json",
+      "sha256": "17a4a7b344e9a999f8939cb8a9ad9ca81606ec0ceb3e3d0fd6817c541a0b0136",
+      "bytes": 375,
+      "reviewed_snapshot_sha256": "17a4a7b344e9a999f8939cb8a9ad9ca81606ec0ceb3e3d0fd6817c541a0b0136",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/path_balance.json",
+      "sha256": "81776dcbecad65d13d38a6b28fd45d804b9f9c23d1298503b92d3625c311d5cb",
+      "bytes": 864,
+      "reviewed_snapshot_sha256": "81776dcbecad65d13d38a6b28fd45d804b9f9c23d1298503b92d3625c311d5cb",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/verify_output.py",
+      "sha256": "a6c33ab57ae1e13550c2c68e9efcf30c329bf09ed587758ed75a6a95c4c7bad8",
+      "bytes": 1621,
+      "reviewed_snapshot_sha256": "4db0e29240a76359cb731dc8d084e29cfd84a6997e39024c40b921af00d4ffad",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/AUDIT.md",
+      "sha256": "c2b168647e8a8de64f7bb17e5f23b0c61f802aa5438db156eea2f9901b01b8e6",
+      "bytes": 15817,
+      "reviewed_snapshot_sha256": "127d95bc0e739340d2c26e0b9982ee6552a32cd6861b912e1b0417123492dcdc",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/independent-check-results.json",
+      "sha256": "c453b5602560ac48f2a39ab1f8e12c20089b72594253bda2a2d4908512d62d0c",
+      "bytes": 5373,
+      "reviewed_snapshot_sha256": "bdbe556bfe6ed674bc4b6863dcf99c805bd9cb7c275a155ba03ae308c98b5d69",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/independent-rerun-4096.json",
+      "sha256": "25d5fae2c33060982a96f6b5a2c7b4155baa102a91c88c67ec87396391a85855",
+      "bytes": 638612,
+      "reviewed_snapshot_sha256": "eca63637f511c74bdf868223ef2bf3c07de0ccc6b3f61dfdea3fe71528c03f88",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/independent_checks.py",
+      "sha256": "899539e6370e877cf01b95ba29a9b0116e558928566441e9f57021fcf3c78f01",
+      "bytes": 12409,
+      "reviewed_snapshot_sha256": "3e348e9a1b027e4d3ffd581f40a690a08f0981f93662d1d9dabc609e64f09ea9",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/rerun-verification.json",
+      "sha256": "eea57b469b5e4a5b155fced30d8fec06106de14ac3a59ca0b656900d18002561",
+      "bytes": 3254,
+      "reviewed_snapshot_sha256": "38a8f92e7f783e67ea59c4d33d87000b2cb72e9eb590f5a6670efb7b0847d8b2",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/verify_rerun.py",
+      "sha256": "5063a4403fc0465734d92d3ecd9bdd042aa1a187498fbd08584397cdae4dc0d8",
+      "bytes": 2289,
+      "reviewed_snapshot_sha256": "1cabff915839f3f8492ce1c9124a88813997b4ca3deffc863528f2d7daec845d",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-connection-geometry-independent-audit-20261002/ADDENDA_AUDIT.md",
+      "sha256": "2b59556d3f56d2f5ef473204fafc412d29b0ae47fc44c81368b50cb019b7eda0",
+      "bytes": 15236,
+      "reviewed_snapshot_sha256": "525944007b9e43c8ad5ec935f927478f98673444d251c44733c447d320e75e2d",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-connection-geometry-independent-audit-20261002/AUDIT.md",
+      "sha256": "197455c027d60e21d56ecb6948ed1bee4b0047065167d5d4ab7840d8b61ab4ef",
+      "bytes": 16998,
+      "reviewed_snapshot_sha256": "f0f069236f881ad19235e145f3a4b4b72eb31d351026cc008bc6443d8249aa3b",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-connection-geometry-independent-audit-20261002/addenda-results.json",
+      "sha256": "1c0186e7a4610d839526fb2a11279eb5302f495bbe4699eb17855ef0548363c7",
+      "bytes": 2088,
+      "reviewed_snapshot_sha256": "5cb3581fbcdc63cdd37d253c529f0f11e2f34db52b1e55d2f1d434ae7593bf66",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-connection-geometry-independent-audit-20261002/check_addenda.py",
+      "sha256": "80b0ca571273f3ef314d204ace2ad5ea8358a0957885a2966290924408778953",
+      "bytes": 7535,
+      "reviewed_snapshot_sha256": "85efe1040a2928b96deb2c5ef75480148e3bae87dda54f3bf350f3b9d021e4a1",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-connection-geometry-independent-audit-20261002/independent-results.json",
+      "sha256": "b0cc385d49b541d859cf942db6f1dea26ac48fa9950901d48ab86c1a85a3699a",
+      "bytes": 10612,
+      "reviewed_snapshot_sha256": "5c85a684b9510ba5f430b910d92a7da31d31eedeac117d5b661486e1336dbc7d",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-connection-geometry-independent-audit-20261002/independent_checks.py",
+      "sha256": "7fd4579a038c2761f23102fbc60da788167f71eb959df8ae3d93dce288ff899d",
+      "bytes": 10017,
+      "reviewed_snapshot_sha256": "f004e4b2a24e8098556d5930a5d19f82a5213ee6ce3296a4eeaa284e036e36ac",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-exact-coupling-20261002/FULL_STATE_HALF_INJECTIVITY.md",
+      "sha256": "9ae1ea5a68586b034a3d07b5f582fcb587cc0d3ba1c3b74276d4423e6d9f7fbd",
+      "bytes": 3304,
+      "reviewed_snapshot_sha256": "0a6cdbcbffd96582aadeb710303176a1ca4216f657841b64a648a0b908d994f1",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-exact-coupling-20261002/LOCAL_TO_GLOBAL_GAP.md",
+      "sha256": "f56a24bab649acafbc0d185118991f95c14e6589f4c2f8156fc444f3438bf090",
+      "bytes": 6434,
+      "reviewed_snapshot_sha256": "51f96308cfd5f7b0deddc9f63a7ecbe1ba0832dd2bfcf35f5754433fd5623871",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-fixed-saddle-subgroup-20261002/FIXED_SADDLE_SUBGROUP_BOUNDARY.md",
+      "sha256": "f020e35c8781184f9527f783eca083a69f2b4fda17030d5d0613f23b2626463e",
+      "bytes": 6642,
+      "reviewed_snapshot_sha256": "b62317db59073edad85852ba2e898a207e09ff49676b26f22ab328699ffc26fe",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-fixed-saddle-subgroup-20261002/check_subgroup_quotient.py",
+      "sha256": "5b1fa9d259c4a53b3afd8f6159a96cf6a33a28900802191dd140fece9aa4e1fe",
+      "bytes": 1459,
+      "reviewed_snapshot_sha256": "5b1fa9d259c4a53b3afd8f6159a96cf6a33a28900802191dd140fece9aa4e1fe",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-fixed-saddle-subgroup-20261002/exact-check-results.json",
+      "sha256": "b18ce81448f4728f33bc7f73174f9852c866eadc8d9ce0fa337d080aa3477e35",
+      "bytes": 683,
+      "reviewed_snapshot_sha256": "59e74be65c7cdde7d4bc0c932adacb6ea61ea47c560077db6cf3e8110b974833",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-fixed-subgroup-independent-audit-20261002/AUDIT.md",
+      "sha256": "b831fb614ba9aa2bccd789f32d3b1d6bb28ef0eea61bbde579025b193e063450",
+      "bytes": 9622,
+      "reviewed_snapshot_sha256": "a77ec8b1322b16c82c4e11ac780163bca3d828f7e46adbf7fe37676a280ddc8a",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-fixed-subgroup-independent-audit-20261002/independent-results.json",
+      "sha256": "463bdb031e15aeb4f79de0a789fc6c7d547d0d3fb90113636726113345c58043",
+      "bytes": 97329,
+      "reviewed_snapshot_sha256": "42a998fa3ef6431b77aed7d48ca68e3e07e466e645f09402567aa395973db7fa",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-fixed-subgroup-independent-audit-20261002/independent_checks.py",
+      "sha256": "84c524df219c57060ffecdd58f7c1d90317a3ef1b7f1e6602715294672a34893",
+      "bytes": 6454,
+      "reviewed_snapshot_sha256": "7ebbeed1d42999874c712e70afae0fa8e801c9fbf38074eb4dfe1efa2e8e1982",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-half-vector-independent-audit-20261002/INDEPENDENT_FULL_HALF_VECTOR_AUDIT.md",
+      "sha256": "671390a679584bdd1c1a73ec8a4affd93f2b11bad8d4c4f00595c997cfb79fca",
+      "bytes": 11189,
+      "reviewed_snapshot_sha256": "6dfe584a2a72f59d0c1b37eedfe2c93093ec8fafd63b9d348b3ef5d5eb200793",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-half-vector-independent-audit-20261002/README.md",
+      "sha256": "ea94327db3fd68e452c68bd833757873cb3411a70bddc8062d43dc6138447064",
+      "bytes": 1160,
+      "reviewed_snapshot_sha256": "1a57051d1289b1ee87f3d71cc7657c59b268619b7f3bac50c492d0e856b41908",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-half-vector-independent-audit-20261002/check_full_half_vector_independent.py",
+      "sha256": "e3381bb4c95ef5a073dc7205675df667c98601f9ed78468fc6d4b19de0636101",
+      "bytes": 3416,
+      "reviewed_snapshot_sha256": "e3381bb4c95ef5a073dc7205675df667c98601f9ed78468fc6d4b19de0636101",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-half-vector-independent-audit-20261002/independent-check-results.json",
+      "sha256": "32adf236ade406f170f8fc6b5759823cfbb420c54f579849f575b3f3086dc4ab",
+      "bytes": 587,
+      "reviewed_snapshot_sha256": "32adf236ade406f170f8fc6b5759823cfbb420c54f579849f575b3f3086dc4ab",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+      "sha256": "c17b980726bbef479ee1a987510fa8c3e5432501cd47c82f08ea19d5c749ec31",
+      "bytes": 25996,
+      "reviewed_snapshot_sha256": "97872486a4883443c60fb4d159266e18b56bc03dbc366f816c90d6cfb8611395",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/B_d2_xi_one_third.txt",
+      "sha256": "f932c02497809e9418b30e1906d532236c5ee8d08eacabd3fcf62083613ee038",
+      "bytes": 3496,
+      "reviewed_snapshot_sha256": "f932c02497809e9418b30e1906d532236c5ee8d08eacabd3fcf62083613ee038",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/PROVENANCE.json",
+      "sha256": "c4f330ae4275fb9ac452b685fef7a534be8e0c93af879b14ebbd270ea173c4c0",
+      "bytes": 3820,
+      "reviewed_snapshot_sha256": "835bff6f8c77d6acd1d24945b6a23f456142a901de8a4722cd86e946fa107da7",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/README.md",
+      "sha256": "f608842c67e59654f519c988f05cadee540085f82094d072814ae83fba206662",
+      "bytes": 1211,
+      "reviewed_snapshot_sha256": "d5f6275cd0c875ee338eba48adf4f4e51591233b06463b26e6bd85e809839380",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/check_export_fuchsian.py",
+      "sha256": "8b9a2bb53710d55f03fff0c3eaf52a3499d5f062c11fc5fca3d2d6c03a957d12",
+      "bytes": 1142,
+      "reviewed_snapshot_sha256": "8b9a2bb53710d55f03fff0c3eaf52a3499d5f062c11fc5fca3d2d6c03a957d12",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/check_source_closure.py",
+      "sha256": "e4ccf34cf79329ee9297ee784a9d15d938140fc9da88102dd1d08d00705151af",
+      "bytes": 5279,
+      "reviewed_snapshot_sha256": "e0671d286a03371f2b44ac0f205e2679dbfe96083afde92b3e90eb1a6fbc9eca",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/exact-check-results.json",
+      "sha256": "92fd751e56b06fbfbcec92423d5d6da23920595634fd75aada66dcc1049d019c",
+      "bytes": 1270,
+      "reviewed_snapshot_sha256": "4569d06ee670621fa0a03e8adc0b8ef750f92be3c90667ad971c62d910e9254c",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/export-fuchsian-checks.json",
+      "sha256": "569446529195a20df8703e8746e672bec297c48808765f115fd280d3db353292",
+      "bytes": 283,
+      "reviewed_snapshot_sha256": "569446529195a20df8703e8746e672bec297c48808765f115fd280d3db353292",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/export_full_companion.py",
+      "sha256": "4c37696d74ebd8360a305d28d2d22e93d878c2fd44590f5a66b68592dd2f6c40",
+      "bytes": 1176,
+      "reviewed_snapshot_sha256": "4c37696d74ebd8360a305d28d2d22e93d878c2fd44590f5a66b68592dd2f6c40",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/full-companion-M3-d2.json",
+      "sha256": "10b449ff349161c54b7777cd22b46805106a98698e47c8d0d53c79697b793c45",
+      "bytes": 124843,
+      "reviewed_snapshot_sha256": "10b449ff349161c54b7777cd22b46805106a98698e47c8d0d53c79697b793c45",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+      "sha256": "9b598c9ea2596c587a1400321f1c6262318e83963d2782161160c08f15f8044e",
+      "bytes": 9050,
+      "reviewed_snapshot_sha256": "32f41f9ef4c37646aa8397112968fd38e9c3a83e9f782f4a74ab9d5cad6023f7",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+      "sha256": "5f7b74411eb4b28f080e34df1fbab843ff50a35b3800e4001f3799bd45cebf11",
+      "bytes": 6753,
+      "reviewed_snapshot_sha256": "5f7b74411eb4b28f080e34df1fbab843ff50a35b3800e4001f3799bd45cebf11",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-independent-audit-20261002/AUDIT.md",
+      "sha256": "109ff55cfe99f0d44b50e7c5e958ae2f42a9d0e15c5f4871cc31fa50031f5cd7",
+      "bytes": 19299,
+      "reviewed_snapshot_sha256": "45f811aa650fb82e3ee58829de1758e95b59db2b21c40d4521f6f835694eb989",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-independent-audit-20261002/independent-check-results.json",
+      "sha256": "71b7d903a19b7bb1a40962772cb985cc40d30752a33cfc6c4d5302f59998a64a",
+      "bytes": 3292,
+      "reviewed_snapshot_sha256": "c13810fed07f58e24f0c07ebf018522a8c374b066e393357f9ded9b58df19775",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-independent-audit-20261002/independent_checks.py",
+      "sha256": "16f2aa3ee0dce9aff806983ecf368bfcd6cd4bdfc4a98a7374cf785b15a1cae6",
+      "bytes": 10482,
+      "reviewed_snapshot_sha256": "e063ef3c2bd38f58ae75e1d893896b313cc3dd3319eb3cad470665207f4baa2e",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-local-global-gap-independent-audit-20261002/INDEPENDENT_LOCAL_TO_GLOBAL_GAP_AUDIT.md",
+      "sha256": "bf0d8872c2a6b36035d6bf47f10f1e4837fe8806915448150428317e51b96218",
+      "bytes": 16152,
+      "reviewed_snapshot_sha256": "97bb4220e434cb7fe81a603386294b27472891893d9ded6ac2985e246034294b",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-20261002/LARGE_TWO_ODD_PRIME_THEOREM.md",
+      "sha256": "243e51f3539a09eaabd65d2f166baf85f1e391db089ac48d95725f13ebd9ebb7",
+      "bytes": 4784,
+      "reviewed_snapshot_sha256": "81c1f75eff9c6b06bd02fc360b1b60b06788c027778e22ae6b41932145ac5618",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-20261002/SHARP_CHANNEL_NORM_ADDENDUM.md",
+      "sha256": "b178202275ffd5b2396230d4d89bd48b61089ff8fe3739e9f2851ace330c969b",
+      "bytes": 2643,
+      "reviewed_snapshot_sha256": "d4bb398e241cef6ce70ff692f8a5d239826ca28e275b6e831a3ae0106ad518e8",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-20261002/check-results.json",
+      "sha256": "99ad6714115541631e8a0a98c22433668eeb4f638645a636e3f38709a3c916d4",
+      "bytes": 807,
+      "reviewed_snapshot_sha256": "99ad6714115541631e8a0a98c22433668eeb4f638645a636e3f38709a3c916d4",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-20261002/check_large_two_odd_prime_theorem.py",
+      "sha256": "fed5c5ad5e236380452813b42629c7d835e55ec6413a21de69410673cd09a490",
+      "bytes": 3839,
+      "reviewed_snapshot_sha256": "fed5c5ad5e236380452813b42629c7d835e55ec6413a21de69410673cd09a490",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-20261002/check_sharp_channel_norm.py",
+      "sha256": "ef45d240f521e0a38c03da2cc772c1d3410a1c80658b7d68873451827d487590",
+      "bytes": 1460,
+      "reviewed_snapshot_sha256": "ef45d240f521e0a38c03da2cc772c1d3410a1c80658b7d68873451827d487590",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-20261002/sharp-channel-check-results.json",
+      "sha256": "c821f226e6a274de63aa9eab231888cd3ef45d5e233f8ca9c47bf165a82f4781",
+      "bytes": 753,
+      "reviewed_snapshot_sha256": "c821f226e6a274de63aa9eab231888cd3ef45d5e233f8ca9c47bf165a82f4781",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-independent-audit-20261002/AUDIT.md",
+      "sha256": "3540cfde097417257036ff2d333c12ecf77bf01e9145250969429f42d92590c9",
+      "bytes": 12911,
+      "reviewed_snapshot_sha256": "a5c1a9df4fed3c19564fdf41b5dde12f815d20a07de68944a3a7d0b7bf298fb2",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-independent-audit-20261002/independent-check-results.json",
+      "sha256": "9239cf045616798cfbae22c6f743d950e3a7ef819e6ef747cb224fa0b6357f99",
+      "bytes": 5723,
+      "reviewed_snapshot_sha256": "f2b68aed97fdc2a975035899926492e7a430918f53224e004954198d2a7828e9",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-independent-audit-20261002/independent_checks.py",
+      "sha256": "56c80aa754c72034a42f13aeb4615c4ab4a28ecc6ebdcf61204a199a97f9c67e",
+      "bytes": 7552,
+      "reviewed_snapshot_sha256": "334facc2037b4b13cea703910cf270c8d1dd5408a685b575451f6bf80b5b6916",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-odd-pq-coupling-20261002/EVEN_ORDER_SQUAREFREE_THEOREM.md",
+      "sha256": "816a2262fc5952587b492c9f90b07253b7a621b6ea94f05f775bb86e75ad228c",
+      "bytes": 6671,
+      "reviewed_snapshot_sha256": "7d2240dca9819bce9bef903636b567c77e65c544b1cfeac1aa4d931968ac3c13",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-odd-pq-coupling-20261002/check_modular_face_determinant.py",
+      "sha256": "c3791b649e00cf04fab3a5692fbfff83dd1f2a91ebcd07dd1b3b00576c33ccad",
+      "bytes": 2696,
+      "reviewed_snapshot_sha256": "c3791b649e00cf04fab3a5692fbfff83dd1f2a91ebcd07dd1b3b00576c33ccad",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-odd-pq-coupling-20261002/modular-face-check-results.json",
+      "sha256": "cbf921e72ed5ed0f663219feb5abf8ad9d86e52426453aaf8257614d426a43f7",
+      "bytes": 1450,
+      "reviewed_snapshot_sha256": "cbf921e72ed5ed0f663219feb5abf8ad9d86e52426453aaf8257614d426a43f7",
+      "mathematics_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-odd-semiprime-independent-audit-20261002/AUDIT.md",
+      "sha256": "8f34b9756c8f7aba5d632e2621a355eb500d892b93aa234305838b281f021530",
+      "bytes": 12615,
+      "reviewed_snapshot_sha256": "5ca9a06a4aeb06d8b039925376b5f4222fd886c96f337597763705b3df0ffddd",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-odd-semiprime-independent-audit-20261002/independent-results.json",
+      "sha256": "280603dbb90bcd35a37696acfaf502e2e198749a4688d30a226fa2f5d858172d",
+      "bytes": 66607,
+      "reviewed_snapshot_sha256": "a64136b702f8deb28ee5f4ea9115f737396fcbd7262034d8bfa2d4d00a5fc283",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-odd-semiprime-independent-audit-20261002/independent_checks.py",
+      "sha256": "884b12f292e47b0a20bd5b3ed3cc14c38644b9f8da5a2dbe00c9d8b8da93e449",
+      "bytes": 12653,
+      "reviewed_snapshot_sha256": "7adf34602ffd8ca845d286c91073f9aa97fcb5b69191e5d8993a8749e25e9d5e",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-sharp-channel-independent-audit-20261002/AUDIT.md",
+      "sha256": "407358f4192aaf827dc03de9c195c13e4a6670ae45ed0d460f7a77372129f4cb",
+      "bytes": 9830,
+      "reviewed_snapshot_sha256": "ef01f15c8c6cb3f7fb1d6b7c3b83b015651edc814cab52377a13620740829b62",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-sharp-channel-independent-audit-20261002/independent-check-results.json",
+      "sha256": "d588da4abe5867bc840b623d5bead3b2a74288d337ba5b2528ef5c5d200f7615",
+      "bytes": 5129,
+      "reviewed_snapshot_sha256": "c52bce5b00264f3ff2150c345dc95c6e6e6ffc2df4bf8c3e405b05fdd92e7242",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-sharp-channel-independent-audit-20261002/independent_checks.py",
+      "sha256": "67e4accbf80f4c25f618a1ddb307c15bbb4402d6d929969b6a69a7fae8c750a3",
+      "bytes": 6786,
+      "reviewed_snapshot_sha256": "55fef6b82c5e9514fae90b7b2e4d4e1bd35e68dbba97cd5e6c13454b810c0a08",
+      "mathematics_unchanged": true,
+      "change_scope": "Introductory review status, scientific source navigation/provenance, reproducibility file/hash plumbing, or elapsed-time metadata only; mathematical statements, code assertions and numerical fields retained."
+    }
+  ],
+  "existing_helper": {
+    "repository_path": "research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+    "sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6",
+    "git_blob_sha": "32cc93533a10bc7f66e7ceed4134ba7407d8efb4"
+  },
+  "checks": [
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-20261002/check_large_two_odd_prime_theorem.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-20261002/check_sharp_channel_norm.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-odd-pq-coupling-20261002/check_modular_face_determinant.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-full-half-vector-independent-audit-20261002/check_full_half_vector_independent.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/check_actual_transfer.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/check_jet_intertwiner.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/check_universal_kernel.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-fixed-saddle-subgroup-20261002/check_subgroup_quotient.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-mixed-prime-contraction-independent-audit-20261002/independent_checks.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-sharp-channel-independent-audit-20261002/independent_checks.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-odd-semiprime-independent-audit-20261002/independent_checks.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-independent-audit-20261002/independent_checks.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-connection-geometry-independent-audit-20261002/independent_checks.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-connection-geometry-independent-audit-20261002/check_addenda.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-fixed-subgroup-independent-audit-20261002/independent_checks.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/check_universal_kernel.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/check_exact_basis.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/check_normalization.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/verify_output.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/independent_checks.py",
+      "status": "passed",
+      "reported_checks_groups_or_steps": 32
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/certify_pairing.py",
+      "status": "passed",
+      "reported_checks_groups_or_steps": 79,
+      "arguments": [
+        "--bits",
+        "4096",
+        "--order",
+        "4096",
+        "--output",
+        "../lobachevsky-certified-saddle-pairing-independent-audit-20261002/independent-rerun-4096.json"
+      ]
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/verify_rerun.py",
+      "status": "passed"
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/check_source_closure.py",
+      "status": "passed",
+      "reported_checks_groups_or_steps": 1665
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/check_export_fuchsian.py",
+      "status": "passed",
+      "reported_checks_groups_or_steps": 2565
+    },
+    {
+      "script": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-independent-audit-20261002/independent_checks.py",
+      "status": "passed",
+      "reported_checks_groups_or_steps": 27
+    }
+  ],
+  "result_comparisons": [
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/exact-check-results.json",
+      "mathematical_results_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/export-fuchsian-checks.json",
+      "mathematical_results_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/exact-basis-checks.json",
+      "mathematical_results_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/normalization-checks.json",
+      "mathematical_results_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/output-verification.json",
+      "mathematical_results_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-20261002/certificate-4096.json",
+      "every_numerical_field_unchanged": true
+    },
+    {
+      "repository_path": "research/structural-period/global-transport-20261002/lobachevsky-certified-saddle-pairing-independent-audit-20261002/independent-rerun-4096.json",
+      "every_numerical_field_unchanged": true
+    }
+  ],
+  "A1B_provenance_adaptation": "The historical independent audit had 36 groups, including archive and redundant-source-copy checks. The published checker has 32 groups: those packaging checks are replaced by current scientific-manifest and sibling-input checks; every mathematical assertion is unchanged. Both historical and published numerical certificates have identical numerical fields.",
+  "A1B_historical_archive_sha256": "1ec6dd163a09f6da576f8cede218900ff7be01de7e8f36539f6111da30ce1669"
+}

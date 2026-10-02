@@ -1,0 +1,34 @@
+{
+  "uniform_local_algebra": true,
+  "regressions": [
+    {
+      "M": 140,
+      "N": 280,
+      "primes": [
+        5,
+        7
+      ],
+      "contraction_factor": "55/12",
+      "covered": false,
+      "D": 16,
+      "delta": 45,
+      "max_exact_tail": "316391/26040",
+      "mixed_resolvent_verified": true
+    },
+    {
+      "M": 1054,
+      "N": 2108,
+      "primes": [
+        17,
+        31
+      ],
+      "contraction_factor": "47/48",
+      "covered": true,
+      "D": 16,
+      "delta": 40,
+      "max_exact_tail": "4365830841843521096013486677489068507303578036316388148083/1193933576963290039872661740701403504731856569036501301120",
+      "mixed_resolvent_verified": true
+    }
+  ],
+  "scope": "Exact implementation regressions; the accompanying symbolic norm proof supplies uniformity."
+}

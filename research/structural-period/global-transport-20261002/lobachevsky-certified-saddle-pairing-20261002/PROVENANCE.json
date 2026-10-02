@@ -1,0 +1,87 @@
+{
+  "date": "2026-10-02",
+  "scope": "Independently accepted actual normalized homogeneous Ahat_1B pairing on the specified upper path; no source c_B or integer word evaluated.",
+  "dependency_versions": {
+    "python": "3.12.14",
+    "python_flint": "0.9.0",
+    "FLINT": "3.6.0"
+  },
+  "run_bits": 4096,
+  "taylor_order": 4096,
+  "steps": 79,
+  "source_inputs": [
+    {
+      "file": "../lobachevsky-actual-saddle-transport-20261002/exact_transfer.json",
+      "sha256": "98eff1af39913c5ca53828d482264d5248a0ecb6edb9a69ed8b4d880654d0dbe"
+    },
+    {
+      "file": "../lobachevsky-actual-saddle-transport-20261002/saddle_jets_d8.json",
+      "sha256": "cfcc7086dea14c2f727bfe22a43081009ed02e18bc5e049282439e6ba5d7920a"
+    },
+    {
+      "file": "../lobachevsky-actual-saddle-transport-20261002/build_connection.py",
+      "sha256": "fc18ef3f7217e58ca396f9fb2c836e8b751adc6e008eb559e2c61811e2d69028"
+    },
+    {
+      "file": "../lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+      "sha256": "318dd0996348df3bbe5f12bd04cb13ca1d60f6df47f54d76ad6ef54ccb889700",
+      "reviewed_snapshot_sha256": "eadbd668c5b3952e78640ce36bb29e6ccf627d60e7846be88fe66afe01ebac3a"
+    }
+  ],
+  "calculation_files": [
+    {
+      "file": "CERTIFICATE.md",
+      "sha256": "b6137c05853c556066dcf0e1107401a4f185b439e3dbd11da2daa2bad38a93f6"
+    },
+    {
+      "file": "README.md",
+      "sha256": "a4c53c9d571de510a7221731078dd4f6bfbffb88367112bb33dcfe1373b7cd34"
+    },
+    {
+      "file": "build_newton.py",
+      "sha256": "5cbe46817ed3c63a26c76c3a23cde907c5e749221aea6b32943160ba3c3e0830"
+    },
+    {
+      "file": "certificate-4096.json",
+      "sha256": "25d5fae2c33060982a96f6b5a2c7b4155baa102a91c88c67ec87396391a85855"
+    },
+    {
+      "file": "certify_pairing.py",
+      "sha256": "303016f82ebf63a5ba71c8272b529d1ab10adfe3304d0c1d4bf757e6e75c27c8"
+    },
+    {
+      "file": "check_exact_basis.py",
+      "sha256": "156f1dcd9ae7f203840c4634d68378dec174b8409a2ab38cf6901e612f769a8b"
+    },
+    {
+      "file": "check_normalization.py",
+      "sha256": "9242fa481daba77f164e4292be727e583d587f64fc8335cac967b2c1709f0dfc"
+    },
+    {
+      "file": "exact-basis-checks.json",
+      "sha256": "f347e12b0ce8e291725e0992bb04796aae9df6547d8199c2fddf6813683eb717"
+    },
+    {
+      "file": "newton_d8.json",
+      "sha256": "e0d4a1b576c30bef80150f2196b61afda1a5bde521c39d326044579fa9b1140b"
+    },
+    {
+      "file": "normalization-checks.json",
+      "sha256": "747bfa388c2a925acf190191af43797f2d827eb3c3bd91b9698a8fc0e0483758"
+    },
+    {
+      "file": "output-verification.json",
+      "sha256": "17a4a7b344e9a999f8939cb8a9ad9ca81606ec0ceb3e3d0fd6817c541a0b0136"
+    },
+    {
+      "file": "path_balance.json",
+      "sha256": "81776dcbecad65d13d38a6b28fd45d804b9f9c23d1298503b92d3625c311d5cb"
+    },
+    {
+      "file": "verify_output.py",
+      "sha256": "a6c33ab57ae1e13550c2c68e9efcf30c329bf09ed587758ed75a6a95c4c7bad8"
+    }
+  ],
+  "historical_reviewed_archive_sha256": "1ec6dd163a09f6da576f8cede218900ff7be01de7e8f36539f6111da30ce1669",
+  "reviewed_snapshot_note": "The historical audit verified archive/copy provenance. This publication references sibling sources and includes the scientific subset; current hashes bind these bytes. Numerical/algebraic formulas are unchanged."
+}

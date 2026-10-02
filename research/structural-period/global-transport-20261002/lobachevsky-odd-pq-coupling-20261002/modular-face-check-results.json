@@ -1,0 +1,70 @@
+{
+  "modular_block_formula": "passed",
+  "cases": [
+    {
+      "p": 3,
+      "r": 5,
+      "order_r_mod_p": 2,
+      "det_mod_p": 2,
+      "lower_det_mod_p": 2,
+      "covered_by_this_orientation": true
+    },
+    {
+      "p": 3,
+      "r": 13,
+      "order_r_mod_p": 1,
+      "det_mod_p": 0,
+      "lower_det_mod_p": 0,
+      "covered_by_this_orientation": false
+    },
+    {
+      "p": 5,
+      "r": 11,
+      "order_r_mod_p": 1,
+      "det_mod_p": 0,
+      "lower_det_mod_p": 0,
+      "covered_by_this_orientation": false
+    },
+    {
+      "p": 5,
+      "r": 13,
+      "order_r_mod_p": 4,
+      "det_mod_p": 2,
+      "lower_det_mod_p": 2,
+      "covered_by_this_orientation": true
+    },
+    {
+      "p": 7,
+      "r": 19,
+      "order_r_mod_p": 6,
+      "det_mod_p": 5,
+      "lower_det_mod_p": 2,
+      "covered_by_this_orientation": true
+    },
+    {
+      "p": 7,
+      "r": 37,
+      "order_r_mod_p": 3,
+      "det_mod_p": 0,
+      "lower_det_mod_p": 0,
+      "covered_by_this_orientation": false
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order_r_mod_p": 10,
+      "det_mod_p": 2,
+      "lower_det_mod_p": 2,
+      "covered_by_this_orientation": true
+    },
+    {
+      "p": 13,
+      "r": 17,
+      "order_r_mod_p": 6,
+      "det_mod_p": 4,
+      "lower_det_mod_p": 4,
+      "covered_by_this_orientation": true
+    }
+  ],
+  "scope": "Exact implementation checks of the uniform modular proof; not a finite-modulus extrapolation."
+}

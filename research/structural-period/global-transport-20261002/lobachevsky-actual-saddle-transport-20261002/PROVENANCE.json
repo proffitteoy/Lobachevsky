@@ -1,0 +1,109 @@
+{
+  "date": "2026-10-02",
+  "status": "Independently audited scientific package; historical conditional scope retained in the manuscript and audit.",
+  "inputs": [
+    {
+      "path": "../../local-regularity-20261002/lobachevsky-global-monodromy-20261002/ACTUAL_SADDLE_COMMUTATOR_WORDS_ZH.md",
+      "reviewed_sha256": "f6a6521cb36efac2975a66b7db9f7131b53566a09d70b59845e9bc330cea3810"
+    },
+    {
+      "path": "../../local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "reviewed_sha256": "2800e63f89ad847de99e6d753fabe213cf2f93a74398c47cfeded6ecd7c4d923"
+    },
+    {
+      "path": "../../ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "reviewed_sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b"
+    },
+    {
+      "path": "../../pearson-fixed-system/check_pearson_system_independent.py",
+      "reviewed_sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6"
+    },
+    {
+      "path": "../../local-regularity-20261002/lobachevsky-actual-connection-refinement-20261002/REGULARITY_AND_NORMALIZED_CONNECTION_DATA.md",
+      "reviewed_sha256": "9fa0b5b16a1d336502ec91d071424ee25a25ec6b5e335e4312cfa5fcb1e7a699"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+      "sha256": "318dd0996348df3bbe5f12bd04cb13ca1d60f6df47f54d76ad6ef54ccb889700",
+      "reviewed_sha256": "eadbd668c5b3952e78640ce36bb29e6ccf627d60e7846be88fe66afe01ebac3a"
+    },
+    {
+      "file": "README.md",
+      "sha256": "b371893929e08b00fed3d7f26b1a1f11d019823cad06e45264b22c3734eb5b3d",
+      "reviewed_sha256": "b371893929e08b00fed3d7f26b1a1f11d019823cad06e45264b22c3734eb5b3d"
+    },
+    {
+      "file": "build_connection.py",
+      "sha256": "fc18ef3f7217e58ca396f9fb2c836e8b751adc6e008eb559e2c61811e2d69028",
+      "reviewed_sha256": "fc18ef3f7217e58ca396f9fb2c836e8b751adc6e008eb559e2c61811e2d69028"
+    },
+    {
+      "file": "check_actual_transfer.py",
+      "sha256": "0745330a2afc427cf58108dafd1617e9d9b50aabb4ef207dcb44c2f73ce43cfe",
+      "reviewed_sha256": "69e5c068ccca9edf29e053a40f93fce807e99cf63e51fa383aa3f08410b11b21"
+    },
+    {
+      "file": "check_jet_intertwiner.py",
+      "sha256": "62e1ff4a15344ecebc28744a1743fbed8c8bce96e3e7784970e171295be612a5",
+      "reviewed_sha256": "62e1ff4a15344ecebc28744a1743fbed8c8bce96e3e7784970e171295be612a5"
+    },
+    {
+      "file": "companion_d2.json",
+      "sha256": "bc404187b8e62ad056d34eb5f087933f0b93dcbc9d19830c420a799214c8a1b1",
+      "reviewed_sha256": "bc404187b8e62ad056d34eb5f087933f0b93dcbc9d19830c420a799214c8a1b1"
+    },
+    {
+      "file": "companion_d9.json",
+      "sha256": "77e20c180d153cba22e389072e3d15887fdeb22f0a77f8cfebe026b9d5220a0f",
+      "reviewed_sha256": "77e20c180d153cba22e389072e3d15887fdeb22f0a77f8cfebe026b9d5220a0f"
+    },
+    {
+      "file": "derive_transfer.py",
+      "sha256": "c9656914a686e47f4e3c2a1c8cef8d0170e99382fb513a31a7247848d7d4414d",
+      "reviewed_sha256": "c9656914a686e47f4e3c2a1c8cef8d0170e99382fb513a31a7247848d7d4414d"
+    },
+    {
+      "file": "exact-checks.json",
+      "sha256": "37b43b61feb3244ae7736487778f8ab67a8235dbb6f8eacd933878bcd155351e",
+      "reviewed_sha256": "37b43b61feb3244ae7736487778f8ab67a8235dbb6f8eacd933878bcd155351e"
+    },
+    {
+      "file": "exact_transfer.json",
+      "sha256": "98eff1af39913c5ca53828d482264d5248a0ecb6edb9a69ed8b4d880654d0dbe",
+      "reviewed_sha256": "98eff1af39913c5ca53828d482264d5248a0ecb6edb9a69ed8b4d880654d0dbe"
+    },
+    {
+      "file": "jet-intertwiner-checks.json",
+      "sha256": "5f7a5f7b4a66251e2dbd0eb7cc59a0544f76fd37d22366935025755bf0cd93b3",
+      "reviewed_sha256": "5f7a5f7b4a66251e2dbd0eb7cc59a0544f76fd37d22366935025755bf0cd93b3"
+    },
+    {
+      "file": "saddle_frobenius.py",
+      "sha256": "2ae3be79cd4d413c29017f1b2ba00c4d017cb69c20e8512fcd62438a563a3fa3",
+      "reviewed_sha256": "2ae3be79cd4d413c29017f1b2ba00c4d017cb69c20e8512fcd62438a563a3fa3"
+    },
+    {
+      "file": "saddle_jets_d2.json",
+      "sha256": "38054f44c0013b72092b791af315fec68c7ecfd40ca12ec4a29a7159cc9b15a0",
+      "reviewed_sha256": "38054f44c0013b72092b791af315fec68c7ecfd40ca12ec4a29a7159cc9b15a0"
+    },
+    {
+      "file": "saddle_jets_d8.json",
+      "sha256": "cfcc7086dea14c2f727bfe22a43081009ed02e18bc5e049282439e6ba5d7920a",
+      "reviewed_sha256": "cfcc7086dea14c2f727bfe22a43081009ed02e18bc5e049282439e6ba5d7920a"
+    },
+    {
+      "file": "saddle_jets_d9.json",
+      "sha256": "6a48f135cd165a8a922e747734f0648b28e7925f688870afd9d2651fcc046bf8",
+      "reviewed_sha256": "6a48f135cd165a8a922e747734f0648b28e7925f688870afd9d2651fcc046bf8"
+    },
+    {
+      "file": "transfer_expression.txt",
+      "sha256": "47c98b2535cd84738160cb00c4919b5b47738cd75638ec7e33ae9895b175a2ec",
+      "reviewed_sha256": "47c98b2535cd84738160cb00c4919b5b47738cd75638ec7e33ae9895b175a2ec"
+    }
+  ],
+  "fingerprint_scope": "Input sha256 values identify reviewed originals; outputs/files identify the current publication bytes. Root SOURCE_PROVENANCE.json records all byte transformations."
+}

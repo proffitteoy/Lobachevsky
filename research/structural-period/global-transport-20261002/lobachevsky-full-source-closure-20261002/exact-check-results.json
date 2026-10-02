@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "counts": {
+    "original_five_moment_columns_all_M": 1200,
+    "source_value_transfer": 48,
+    "source_derivative_transfer": 48,
+    "source_derivative_diagonal": 48,
+    "symbolic_homogeneous_block": 9,
+    "symbolic_source_decay_order": 6,
+    "source_denominator_splits_rationally": 38,
+    "source_denominator_root_nonpositive": 38,
+    "explicit_all_M_safe_clearer_witness": 25,
+    "safe_clearer_degree": 1,
+    "source_point_not_saddle": 1,
+    "source_orders": 5,
+    "source_leading_coefficients": 5,
+    "source_parameter_derivative_strictly_lower": 5,
+    "source_zero_boundary": 5,
+    "source_ratio_identity": 5,
+    "actual_source_coefficient_equation": 40,
+    "actual_parameter_derivative_equation": 40,
+    "J_block_explicit_denominator": 50,
+    "safe_Q_multiple_of_audited_Q": 12,
+    "safe_Q_degree_formula": 12,
+    "safe_Q_negative_exceptional_exponent": 12,
+    "safe_Q_retains_zero_boundary": 12
+  },
+  "total_checks": 1665,
+  "input_helper_sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6",
+  "chi_at_16": "-6377336274944",
+  "scope": "Author exact construction/regression and symbolic identities; all-parameter proofs are in ACTUAL_FULL_SOURCE_CLOSURE.md. No global pairing is evaluated."
+}

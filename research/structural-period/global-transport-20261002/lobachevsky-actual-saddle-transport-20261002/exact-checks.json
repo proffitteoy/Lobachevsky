@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "counts": {
+    "exact_denominator": 7,
+    "order_and_dimension": 7,
+    "no_homogeneous_boundary_polynomial": 7,
+    "base2_Ore_constant_part": 7,
+    "base2_Ore_z_part": 7,
+    "original_Pearson_free_state_column": 567,
+    "asymptotic_exponent_trace_identity": 3,
+    "cubic_irreducible": 1,
+    "eigenvector_moment_shape": 1,
+    "Pearson_cubic_for_moment_root": 1,
+    "moment_root_never_zero": 1,
+    "all_saddles_simple": 1,
+    "ordinary_at_16": 1
+  },
+  "total_checks": 611,
+  "input_helper_sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6",
+  "scope": "Exact finite parameter regression plus exact polynomial identities; not a numerical transport certificate or independent audit."
+}

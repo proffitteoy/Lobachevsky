@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-10-02T13:11:43Z",
+  "status": "Independently audited scientific package; historical conditional scope retained in the manuscript and audit.",
+  "files": {
+    "UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md": "1ae31d6fd7e415bac8109cdb65686e4bee379f8ee32aa7a3976253ae89047f2b",
+    "FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md": "f09d4ae65b8644f1c50fbaf7e4037e3923a8d413bd0f68861022a2c7ce0eacdb",
+    "SCALAR_LEADING_LOG_AND_CANONICAL_CORE_CROSSWALK.md": "74fbad5442decd5c6bde1f28ef81edac878c2a5dba2990ef5a60c9fc6718abbd",
+    "check_universal_kernel.py": "a8f28067ab3b091dd9b51389062ed54a75553c1ac491b94ac688f6c6b3d5066c",
+    "exact-check-results.json": "d353edf4f9c872856ecd6c51b88072de58be6ce367a08ca9117dd7595323d5d8"
+  },
+  "exact_checks": 826,
+  "limitations": [
+    "No saddle connection value or Fourier coefficient has been evaluated.",
+    "No explicit finite Fourier cutoff has been established.",
+    "The full-core crosswalk states its source-closure and rank-one dependencies.",
+    "No good-sheet integer word, global pullback, or original conjecture has been proved."
+  ],
+  "fingerprint_scope": "Input sha256 values identify reviewed originals; outputs/files identify the current publication bytes. Root SOURCE_PROVENANCE.json records all byte transformations.",
+  "reviewed_inputs": {
+    "../../ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b",
+    "../../ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md": "aaf6dfca18f4609fd95a51bd11a14ad0679727779ba69cd7fba357f10df3c937",
+    "../../local-regularity-20261002/lobachevsky-actual-connection-refinement-20261002/REGULARITY_AND_NORMALIZED_CONNECTION_DATA.md": "9fa0b5b16a1d336502ec91d071424ee25a25ec6b5e335e4312cfa5fcb1e7a699",
+    "../lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md": "eadbd668c5b3952e78640ce36bb29e6ccf627d60e7846be88fe66afe01ebac3a"
+  },
+  "reviewed_files": {
+    "UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md": "c262e403f96b546e00c6d2ea836b2bf2da92836457d70e9983c39f92cc0657ea",
+    "FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md": "e1df2f38194078e2a54d8b70dc4ffe62afa2532d596d265538accac5df9350e3",
+    "SCALAR_LEADING_LOG_AND_CANONICAL_CORE_CROSSWALK.md": "a7536ede974d0353d65feed86fed1c2cba3e4d6ab360e96e5b70026438c9bd23",
+    "check_universal_kernel.py": "21a24a1fbc6f75649a75895bc32543a4c95c99f8d2b1017d37e7eabedb317368",
+    "exact-check-results.json": "d353edf4f9c872856ecd6c51b88072de58be6ce367a08ca9117dd7595323d5d8"
+  }
+}

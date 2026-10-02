@@ -1,0 +1,17 @@
+{
+  "all_exact_checks_passed": true,
+  "order": 21,
+  "dimension": 63,
+  "newton_basis_determinant": "1",
+  "leading_determinant": "-17592186044416*z**3 + 707092545536*z**2 - 385277200*z + 1",
+  "cubic_discriminant": "70190557277879381841747937166381195198464",
+  "checks": [
+    "Exact d=8 Q(theta-1) factorization",
+    "Exact reconstruction P(theta)=sum Pnew_j N_j(theta)",
+    "Newton recurrence theta N_j=N_(j+1)+a_j N_j",
+    "Exact adjugate identity",
+    "All 21 lower-block residues in Q[L]/chi equal -Pi(L) Pnew_j/L",
+    "Resolvent strictly proper with only three simple poles; residue matching proves complete rational partial-fraction identity",
+    "Exact modal eigenvector, dual row, and projector identities"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "dimension": 188,
+  "nonzero_entries": 855,
+  "exact_assertions": 2565,
+  "finite_poles": "only 0, 1/16, and the three audited saddles; each entry has simple poles",
+  "infinity": "every entry is O(1/z), so infinity is regular singular in this same gauge"
+}

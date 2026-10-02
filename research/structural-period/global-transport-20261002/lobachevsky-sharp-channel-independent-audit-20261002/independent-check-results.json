@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "reported_groups": 22,
+  "records": [
+    {
+      "kind": "six_source_hashes_verified",
+      "hashes": {
+        "SHARP_CHANNEL_NORM_ADDENDUM.md": "b178202275ffd5b2396230d4d89bd48b61089ff8fe3739e9f2851ace330c969b",
+        "check_sharp_channel_norm.py": "ef45d240f521e0a38c03da2cc772c1d3410a1c80658b7d68873451827d487590",
+        "sharp-channel-check-results.json": "c821f226e6a274de63aa9eab231888cd3ef45d5e233f8ca9c47bf165a82f4781",
+        "LARGE_TWO_ODD_PRIME_THEOREM.md": "243e51f3539a09eaabd65d2f166baf85f1e391db089ac48d95725f13ebd9ebb7",
+        "check_large_two_odd_prime_theorem.py": "fed5c5ad5e236380452813b42629c7d835e55ec6413a21de69410673cd09a490",
+        "check-results.json": "99ad6714115541631e8a0a98c22433668eeb4f638645a636e3f38709a3c916d4"
+      }
+    },
+    {
+      "kind": "symbolic_identities_and_constants"
+    },
+    {
+      "kind": "double_missing_edge_geometry",
+      "prime_pairs": 66,
+      "deleted_edges": 132,
+      "maximum_prime": 43
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 35,
+      "D_squared": 1053,
+      "delta_squared": 7321,
+      "H_squared": 7321
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 55,
+      "D_squared": 1053,
+      "delta_squared": 7816,
+      "H_squared": 7816
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 70,
+      "D_squared": 1053,
+      "delta_squared": 8621,
+      "H_squared": 8621
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 175,
+      "D_squared": 1305,
+      "delta_squared": 8621,
+      "H_squared": 8621
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 245,
+      "D_squared": 1305,
+      "delta_squared": 8917,
+      "H_squared": 8917
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 299,
+      "D_squared": 1305,
+      "delta_squared": 8621,
+      "H_squared": 8621
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 319,
+      "D_squared": 1305,
+      "delta_squared": 8621,
+      "H_squared": 8621
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 323,
+      "D_squared": 1305,
+      "delta_squared": 8621,
+      "H_squared": 8621
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 598,
+      "D_squared": 1305,
+      "delta_squared": 9800,
+      "H_squared": 9800
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 638,
+      "D_squared": 1305,
+      "delta_squared": 9800,
+      "H_squared": 9800
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 1276,
+      "D_squared": 1305,
+      "delta_squared": 9800,
+      "H_squared": 9800
+    },
+    {
+      "kind": "complex_edgewise_norm",
+      "m": 3509,
+      "D_squared": 1305,
+      "delta_squared": 9800,
+      "H_squared": 9800
+    },
+    {
+      "kind": "nonunit_peak_stress_case",
+      "m": 35,
+      "delta": 27,
+      "Hnorm": 97,
+      "ratio": "97/27",
+      "odd_input": true
+    },
+    {
+      "kind": "full_corrected_new_family",
+      "M": 638,
+      "primes": [
+        11,
+        29
+      ],
+      "dyadic_exponent": 1,
+      "contraction_factor": "39/40",
+      "earlier_factor_10_covers": false,
+      "delta": 74,
+      "Hnorm": 74,
+      "tail": "4240565614179396514502154346408584762650227/505584693614699240731509872729482042306800",
+      "corrected_unit_norm": "13204568018112952684959006255691899104927879/168528231204899746910503290909827347435600",
+      "includes_nonprimitive": true,
+      "p2_verified": true
+    },
+    {
+      "kind": "full_corrected_new_family",
+      "M": 1276,
+      "primes": [
+        11,
+        29
+      ],
+      "dyadic_exponent": 2,
+      "contraction_factor": "39/40",
+      "earlier_factor_10_covers": false,
+      "delta": 70,
+      "Hnorm": 70,
+      "tail": "859412240213767808892551955698402920646177/91924489748127134678456340496269462237600",
+      "corrected_unit_norm": "7025996130980154772268393265831714864536527/91924489748127134678456340496269462237600",
+      "includes_nonprimitive": true,
+      "p2_verified": true
+    },
+    {
+      "kind": "full_corrected_new_family",
+      "M": 598,
+      "primes": [
+        13,
+        23
+      ],
+      "dyadic_exponent": 1,
+      "contraction_factor": "245/264",
+      "earlier_factor_10_covers": false,
+      "delta": 81,
+      "Hnorm": 81,
+      "tail": "6857445452789/935040205584",
+      "corrected_unit_norm": "72541640337595/935040205584",
+      "includes_nonprimitive": true,
+      "p2_verified": true
+    },
+    {
+      "kind": "full_corrected_new_family",
+      "M": 646,
+      "primes": [
+        17,
+        19
+      ],
+      "dyadic_exponent": 1,
+      "contraction_factor": "245/288",
+      "earlier_factor_10_covers": false,
+      "delta": 82,
+      "Hnorm": 82,
+      "tail": "345799747354315735669/62938896132798447120",
+      "corrected_unit_norm": "2153851026353011576981/25175558453119378848",
+      "includes_nonprimitive": true,
+      "p2_verified": true
+    },
+    {
+      "kind": "published_threshold_records_reproduced"
+    },
+    {
+      "kind": "six_source_hashes_unchanged"
+    }
+  ],
+  "scope": "Factor-7 uniform proof audited separately; exact regression evidence only."
+}

@@ -1,0 +1,46 @@
+{
+  "channel_algebra": "passed",
+  "cases": [
+    {
+      "primes": [
+        5,
+        7
+      ],
+      "contraction_factor": "77/24",
+      "covered": false
+    },
+    {
+      "primes": [
+        5,
+        11
+      ],
+      "contraction_factor": "21/8",
+      "covered": false
+    },
+    {
+      "primes": [
+        11,
+        29
+      ],
+      "contraction_factor": "39/40",
+      "covered": true
+    },
+    {
+      "primes": [
+        13,
+        23
+      ],
+      "contraction_factor": "245/264",
+      "covered": true
+    },
+    {
+      "primes": [
+        17,
+        19
+      ],
+      "contraction_factor": "245/288",
+      "covered": true
+    }
+  ],
+  "scope": "Finite implementation checks only; the addendum supplies the uniform proof."
+}
