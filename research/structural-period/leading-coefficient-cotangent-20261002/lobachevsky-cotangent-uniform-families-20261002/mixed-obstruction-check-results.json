@@ -1,0 +1,12 @@
+{
+  "checks_passed": 4,
+  "N45_unit_fiber_values": [
+    1,
+    0,
+    0
+  ],
+  "principal_block_singular_family": "every odd M divisible by 105",
+  "M105_actual_cotangent_remainder_nonzero": true,
+  "M105_remainder_degree": 46,
+  "scope": "Counterexamples to attempted intermediate lemmas only, not to actual sin^4 injectivity"
+}

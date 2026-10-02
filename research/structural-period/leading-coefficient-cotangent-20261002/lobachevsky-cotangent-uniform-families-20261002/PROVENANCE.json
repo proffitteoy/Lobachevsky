@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-02",
+  "path_base": "repository root",
+  "inputs": [
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md",
+      "sha256": "bb640ad7e7df7fb86605742d045d09c0a939971938f3e8d443b013cbf4dbf4b3",
+      "bytes": 12142,
+      "reviewed_snapshot_sha256": "946d792a85548ac817e18cde9e0d241bd6bf33ce1dc0a10316a9f3e3b2e2203d"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/INDEPENDENT_LEADING_HALF_AUDIT.md",
+      "sha256": "fb574b54aec6ef2148e9647770aeea7f01c2d0fae1e35a561464fca419338616",
+      "bytes": 13987,
+      "reviewed_snapshot_sha256": "3f3d17dfb56ce7e3e61c3d95d54c55760dd27b9f4aaf19f3676ab568d763e577"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/check_cyclotomic_criterion_independent.py",
+      "sha256": "8c61e8b361bd12b4e27d3ef2291640158becc0244e3908a6048e55207fa534c1",
+      "bytes": 2073
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-20261002/proof.md",
+      "sha256": "565b70aeadd00f85b54e4c0134f08e8fe21431b42daecc1959c21714383a4d6a",
+      "bytes": 9852
+    }
+  ],
+  "outputs": [
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md",
+      "sha256": "251f6c4fa4b8b99e77f77776ee5b5fea3fe45c930f34dae9655711a14a6749dd",
+      "bytes": 7168
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/README.md",
+      "sha256": "094a611133989056b7880d2f01e61fe76f03d8f1215e703079def634ade5746f",
+      "bytes": 1855
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/UNIFORM_FAMILIES_AND_OBSTRUCTION.md",
+      "sha256": "1adc19e4eb9fa76cb21769e4c213c09f5d81530d1965f561197f8195eb52de1a",
+      "bytes": 8050,
+      "reviewed_snapshot_sha256": "5d40c2a89bce3287b3492269958bb1b9c778db031a4ed25ecec5960a9afa7910"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/check_distribution_kernel.py",
+      "sha256": "fc4269f509a6eaa0b87d1d352e60472f2b6eb28a1035631bc46cef1be6f65969",
+      "bytes": 1553
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/check_mixed_obstructions.py",
+      "sha256": "0e34a8a6b44523e365ba41088ec6a143c2e9d035fda040b53938d829b5c2be2b",
+      "bytes": 1381
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/check_uniform_family_identities.py",
+      "sha256": "fb6444f146614181d7bd88d28c9fed8e27b075a25e424e5e80edd3ebe83d0166",
+      "bytes": 2956
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/distribution-kernel-check-results.json",
+      "sha256": "e10ac5c0dc376eadf0b48ce096475d437113e4ecc5bc68cac77b5c5998ef5f71",
+      "bytes": 1345
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/identity-check-results.json",
+      "sha256": "1a31a17caf142fc01786efd7f1f00933c69d3bfa17fea583a64cf51ec3a3cb64",
+      "bytes": 149
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/mixed-obstruction-check-results.json",
+      "sha256": "216494cfe902744e352c1b3048adf56f2a08b6dc97f8974853fd3184c1629ddc",
+      "bytes": 331
+    }
+  ],
+  "reviewed_snapshot_note": "Reviewed-snapshot hashes identify the versions read by the independent audits. Current sha256 fields identify repository-relative files. Only introductory metadata and source-navigation paths changed; all checker implementations are unchanged."
+}

@@ -1,0 +1,5 @@
+{
+  "checks_passed": 35,
+  "M3_remainder": "36*X - 18",
+  "verdict": "Exact criterion accepted; no uniform injectivity asserted."
+}

@@ -1,0 +1,47 @@
+BLOCH p=3: determinant=(7*lam**4 + 13*lam**2 + 7)/lam**2; lambda=1 gives 27
+BLOCH p=5: determinant=(lam**8 + 31*lam**6 + 61*lam**4 + 31*lam**2 + 1)/lam**4; lambda=1 gives 125
+BLOCH p=7: determinant=(3*lam**8 + 86*lam**6 + 165*lam**4 + 86*lam**2 + 3)/lam**4; lambda=1 gives 343
+BLOCH p=9: determinant=(7*lam**8 + 182*lam**6 + 351*lam**4 + 182*lam**2 + 7)/lam**4; lambda=1 gives 729
+BLOCH p=11: determinant=(13*lam**8 + 333*lam**6 + 639*lam**4 + 333*lam**2 + 13)/lam**4; lambda=1 gives 1331
+BLOCH p=13: determinant=(22*lam**8 + 549*lam**6 + 1055*lam**4 + 549*lam**2 + 22)/lam**4; lambda=1 gives 2197
+BLOCH p=17: determinant=(50*lam**8 + 1228*lam**6 + 2357*lam**4 + 1228*lam**2 + 50)/lam**4; lambda=1 gives 4913
+BLOCH p=19: determinant=(70*lam**8 + 1715*lam**6 + 3289*lam**4 + 1715*lam**2 + 70)/lam**4; lambda=1 gives 6859
+BLOCH p=23: determinant=(125*lam**8 + 3042*lam**6 + 5833*lam**4 + 3042*lam**2 + 125)/lam**4; lambda=1 gives 12167
+BLOCH p=31: determinant=(308*lam**8 + 7448*lam**6 + 14279*lam**4 + 7448*lam**2 + 308)/lam**4; lambda=1 gives 29791
+ORIGINAL-STENCIL identity: all upper-half indices, 3<=M<=24
+ORIGINAL M=3: exact rank 1/1
+ORIGINAL M=5: exact rank 2/2
+ORIGINAL M=7: exact rank 3/3
+ORIGINAL M=9: exact rank 3/3
+ORIGINAL M=11: exact rank 5/5
+ORIGINAL M=13: exact rank 6/6
+ORIGINAL M=17: exact rank 8/8
+ORIGINAL M=25: exact rank 10/10
+ORIGINAL M=27: exact rank 9/9
+ORIGINAL M=49: exact rank 21/21
+ORIGINAL M=81: exact rank 27/27
+ORIGINAL M=125: exact rank 50/50
+ORIGINAL M=6: exact rank 1/1
+ORIGINAL M=10: exact rank 2/2
+ORIGINAL M=14: exact rank 3/3
+ORIGINAL M=18: exact rank 3/3
+ORIGINAL M=22: exact rank 5/5
+ORIGINAL M=26: exact rank 6/6
+ORIGINAL M=50: exact rank 10/10
+ORIGINAL M=54: exact rank 9/9
+ORIGINAL M=98: exact rank 21/21
+ORIGINAL M=162: exact rank 27/27
+ORIGINAL M=250: exact rank 50/50
+ORIGINAL M=4: exact rank 1/1 (all upper-half a)
+ORIGINAL M=8: exact rank 3/3 (all upper-half a)
+ORIGINAL M=16: exact rank 7/7 (all upper-half a)
+ORIGINAL M=32: exact rank 15/15 (all upper-half a)
+ORIGINAL M=64: exact rank 31/31 (all upper-half a)
+ORIGINAL M=128: exact rank 63/63 (all upper-half a)
+COT-KERNEL M=9: dimension 1; every basis vector fiber-constant; distribution exact
+COT-KERNEL M=25: dimension 2; every basis vector fiber-constant; distribution exact
+COT-KERNEL M=27: dimension 4; every basis vector fiber-constant; distribution exact
+COT-KERNEL M=49: dimension 3; every basis vector fiber-constant; distribution exact
+COT-KERNEL M=81: dimension 13; every basis vector fiber-constant; distribution exact
+COT-KERNEL M=125: dimension 12; every basis vector fiber-constant; distribution exact
+PASS: all independent exact checks (7.75 seconds)

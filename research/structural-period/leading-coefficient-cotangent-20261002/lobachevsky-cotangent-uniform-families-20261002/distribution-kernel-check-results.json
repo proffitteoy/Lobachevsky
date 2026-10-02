@@ -1,0 +1,62 @@
+{
+  "checks_passed": 24,
+  "cases": [
+    {
+      "N": 9,
+      "odd_dimension": 4,
+      "primitive_dimension": 3,
+      "kernel_dimension": 1,
+      "row_spaces_equal": true
+    },
+    {
+      "N": 15,
+      "odd_dimension": 7,
+      "primitive_dimension": 4,
+      "kernel_dimension": 3,
+      "row_spaces_equal": true
+    },
+    {
+      "N": 16,
+      "odd_dimension": 7,
+      "primitive_dimension": 4,
+      "kernel_dimension": 3,
+      "row_spaces_equal": true
+    },
+    {
+      "N": 18,
+      "odd_dimension": 8,
+      "primitive_dimension": 3,
+      "kernel_dimension": 5,
+      "row_spaces_equal": true
+    },
+    {
+      "N": 21,
+      "odd_dimension": 10,
+      "primitive_dimension": 6,
+      "kernel_dimension": 4,
+      "row_spaces_equal": true
+    },
+    {
+      "N": 25,
+      "odd_dimension": 12,
+      "primitive_dimension": 10,
+      "kernel_dimension": 2,
+      "row_spaces_equal": true
+    },
+    {
+      "N": 30,
+      "odd_dimension": 14,
+      "primitive_dimension": 4,
+      "kernel_dimension": 10,
+      "row_spaces_equal": true
+    },
+    {
+      "N": 45,
+      "odd_dimension": 22,
+      "primitive_dimension": 12,
+      "kernel_dimension": 10,
+      "row_spaces_equal": true
+    }
+  ],
+  "verdict": "Exact row-space/kernel identities passed; the all-N statement is proved analytically in the companion theorem."
+}

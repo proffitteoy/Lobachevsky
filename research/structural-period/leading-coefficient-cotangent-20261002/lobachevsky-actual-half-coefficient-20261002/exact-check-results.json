@@ -1,0 +1,511 @@
+{
+  "status": "passed",
+  "counts": {
+    "limiting_Pearson_polynomial": 1,
+    "J_polynomial_quotient": 1,
+    "all_tested_restoration_cancellations": 29,
+    "J_source_symbol": 1,
+    "N_source_symbol": 1,
+    "actual_ray_A_infinity": 1,
+    "complete_ray_source_symbol": 1,
+    "source_diagonal_limit": 1,
+    "ordinary_determinant": 1,
+    "ordinary_gamma_factor": 399,
+    "full_restoration_common_factor": 19,
+    "restoration_final_exponent": 19,
+    "weighted_source_derivative_cancellation": 1,
+    "trigonometric_scalar_factor": 1,
+    "Laurent_product_coefficients": 1,
+    "direct_cyclotomic_columns": 22,
+    "finite_modular_rank_tests": 78,
+    "M3_nonzero_exact_test": 1,
+    "zero_q_exact_test": 1
+  },
+  "total_checks": 579,
+  "symbolic_ray_source_H_column": [
+    -1067544,
+    -4294416,
+    -17273992
+  ],
+  "finite_rank_results": [
+    {
+      "M": 3,
+      "directions": 1,
+      "rank_mod_1000000007": 1,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 4,
+      "directions": 1,
+      "rank_mod_1000000007": 1,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 5,
+      "directions": 2,
+      "rank_mod_1000000007": 2,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 6,
+      "directions": 1,
+      "rank_mod_1000000007": 1,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 7,
+      "directions": 3,
+      "rank_mod_1000000007": 3,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 8,
+      "directions": 2,
+      "rank_mod_1000000007": 2,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 9,
+      "directions": 3,
+      "rank_mod_1000000007": 3,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 10,
+      "directions": 2,
+      "rank_mod_1000000007": 2,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 11,
+      "directions": 5,
+      "rank_mod_1000000007": 5,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 12,
+      "directions": 2,
+      "rank_mod_1000000007": 2,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 13,
+      "directions": 6,
+      "rank_mod_1000000007": 6,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 14,
+      "directions": 3,
+      "rank_mod_1000000007": 3,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 15,
+      "directions": 4,
+      "rank_mod_1000000007": 4,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 16,
+      "directions": 4,
+      "rank_mod_1000000007": 4,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 17,
+      "directions": 8,
+      "rank_mod_1000000007": 8,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 18,
+      "directions": 3,
+      "rank_mod_1000000007": 3,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 19,
+      "directions": 9,
+      "rank_mod_1000000007": 9,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 20,
+      "directions": 4,
+      "rank_mod_1000000007": 4,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 21,
+      "directions": 6,
+      "rank_mod_1000000007": 6,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 22,
+      "directions": 5,
+      "rank_mod_1000000007": 5,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 23,
+      "directions": 11,
+      "rank_mod_1000000007": 11,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 24,
+      "directions": 4,
+      "rank_mod_1000000007": 4,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 25,
+      "directions": 10,
+      "rank_mod_1000000007": 10,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 26,
+      "directions": 6,
+      "rank_mod_1000000007": 6,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 27,
+      "directions": 9,
+      "rank_mod_1000000007": 9,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 28,
+      "directions": 6,
+      "rank_mod_1000000007": 6,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 29,
+      "directions": 14,
+      "rank_mod_1000000007": 14,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 30,
+      "directions": 4,
+      "rank_mod_1000000007": 4,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 31,
+      "directions": 15,
+      "rank_mod_1000000007": 15,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 32,
+      "directions": 8,
+      "rank_mod_1000000007": 8,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 33,
+      "directions": 10,
+      "rank_mod_1000000007": 10,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 34,
+      "directions": 8,
+      "rank_mod_1000000007": 8,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 35,
+      "directions": 12,
+      "rank_mod_1000000007": 12,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 36,
+      "directions": 6,
+      "rank_mod_1000000007": 6,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 37,
+      "directions": 18,
+      "rank_mod_1000000007": 18,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 38,
+      "directions": 9,
+      "rank_mod_1000000007": 9,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 39,
+      "directions": 12,
+      "rank_mod_1000000007": 12,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 40,
+      "directions": 8,
+      "rank_mod_1000000007": 8,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 41,
+      "directions": 20,
+      "rank_mod_1000000007": 20,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 42,
+      "directions": 6,
+      "rank_mod_1000000007": 6,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 43,
+      "directions": 21,
+      "rank_mod_1000000007": 21,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 44,
+      "directions": 10,
+      "rank_mod_1000000007": 10,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 45,
+      "directions": 12,
+      "rank_mod_1000000007": 12,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 46,
+      "directions": 11,
+      "rank_mod_1000000007": 11,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 47,
+      "directions": 23,
+      "rank_mod_1000000007": 23,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 48,
+      "directions": 8,
+      "rank_mod_1000000007": 8,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 49,
+      "directions": 21,
+      "rank_mod_1000000007": 21,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 50,
+      "directions": 10,
+      "rank_mod_1000000007": 10,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 51,
+      "directions": 16,
+      "rank_mod_1000000007": 16,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 52,
+      "directions": 12,
+      "rank_mod_1000000007": 12,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 53,
+      "directions": 26,
+      "rank_mod_1000000007": 26,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 54,
+      "directions": 9,
+      "rank_mod_1000000007": 9,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 55,
+      "directions": 20,
+      "rank_mod_1000000007": 20,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 56,
+      "directions": 12,
+      "rank_mod_1000000007": 12,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 57,
+      "directions": 18,
+      "rank_mod_1000000007": 18,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 58,
+      "directions": 14,
+      "rank_mod_1000000007": 14,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 59,
+      "directions": 29,
+      "rank_mod_1000000007": 29,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 60,
+      "directions": 8,
+      "rank_mod_1000000007": 8,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 61,
+      "directions": 30,
+      "rank_mod_1000000007": 30,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 62,
+      "directions": 15,
+      "rank_mod_1000000007": 15,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 63,
+      "directions": 18,
+      "rank_mod_1000000007": 18,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 64,
+      "directions": 16,
+      "rank_mod_1000000007": 16,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 65,
+      "directions": 24,
+      "rank_mod_1000000007": 24,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 66,
+      "directions": 10,
+      "rank_mod_1000000007": 10,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 67,
+      "directions": 33,
+      "rank_mod_1000000007": 33,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 68,
+      "directions": 16,
+      "rank_mod_1000000007": 16,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 69,
+      "directions": 22,
+      "rank_mod_1000000007": 22,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 70,
+      "directions": 12,
+      "rank_mod_1000000007": 12,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 71,
+      "directions": 35,
+      "rank_mod_1000000007": 35,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 72,
+      "directions": 12,
+      "rank_mod_1000000007": 12,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 73,
+      "directions": 36,
+      "rank_mod_1000000007": 36,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 74,
+      "directions": 18,
+      "rank_mod_1000000007": 18,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 75,
+      "directions": 20,
+      "rank_mod_1000000007": 20,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 76,
+      "directions": 18,
+      "rank_mod_1000000007": 18,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 77,
+      "directions": 30,
+      "rank_mod_1000000007": 30,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 78,
+      "directions": 12,
+      "rank_mod_1000000007": 12,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 79,
+      "directions": 39,
+      "rank_mod_1000000007": 39,
+      "Q_full_rank_certified": true
+    },
+    {
+      "M": 80,
+      "directions": 16,
+      "rank_mod_1000000007": 16,
+      "Q_full_rank_certified": true
+    }
+  ],
+  "finite_rank_boundary": "Full modular rank proves full Q-rank only for each displayed M. It is not a proof for untested M.",
+  "uniform_theory": "The manuscript proves B_d(0)=0 for d>=3 on every reachable branch and the displayed d=2 formula.",
+  "M3_q1_example": "B_2(0)=243*sqrt(2)/(2*pi^4)",
+  "no_claims": [
+    "uniform rational injectivity",
+    "first nonzero coefficient after cancellation",
+    "cross-saddle connection",
+    "global good sheet",
+    "original conjecture",
+    "CDT positive margin"
+  ]
+}

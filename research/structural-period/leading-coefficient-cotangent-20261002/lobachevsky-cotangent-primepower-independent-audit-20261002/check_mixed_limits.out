@@ -1,0 +1,5 @@
+N=45: distribution relation verified; unit fiber values [1,0,0] violate naive p=3 fiber constancy
+Formal identity wQ=14(X^3-X^-3)-2(X^5-X^-5)-11(X^7-X^-7)+5(X^9-X^-9) verified
+M=105 original 4*T_1+5*T_2 is nonzero: polynomial remainder coefficient of X^0 is 52
+M=105: (R_105 H)(1)=155605153/47829600, despite H vanishing at all unit indices
+PASS: mixed-modulus obstructions are exact and do not contradict actual injectivity

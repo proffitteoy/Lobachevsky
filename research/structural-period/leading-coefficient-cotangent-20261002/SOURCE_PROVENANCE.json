@@ -1,0 +1,201 @@
+{
+  "date": "2026-10-02",
+  "repository": "proffitteoy/Lobachevsky",
+  "input_commit": "93eb3979091fd188a7a0eb1062ef8a0ea9a0a0cf",
+  "path_base": "repository root",
+  "existing_inputs": [
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "git_blob_sha": "9ec6e8c3b23306c7ab5671853dd21b773e9f4ef1",
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b",
+      "bytes": 21788,
+      "source_commit": "93eb3979091fd188a7a0eb1062ef8a0ea9a0a0cf"
+    },
+    {
+      "repository_path": "research/structural-period/local-regularity-20261002/lobachevsky-actual-connection-refinement-20261002/REGULARITY_AND_NORMALIZED_CONNECTION_DATA.md",
+      "git_blob_sha": "a51b5cf6e66595063b44fb4460cabf10780a0aa3",
+      "sha256": "368ad49cec1ab8af8794ee33742b4359bcddb643da38f60e654fe55f0d6600f6",
+      "bytes": 19551,
+      "source_commit": "93eb3979091fd188a7a0eb1062ef8a0ea9a0a0cf"
+    },
+    {
+      "repository_path": "research/structural-period/local-regularity-20261002/lobachevsky-quadratic-regularity-audit-20261002/INDEPENDENT_QUADRATIC_COVER_REGULARITY_AUDIT.md",
+      "git_blob_sha": "6836a28a857f39af9c4ca7169b595552cde6b67f",
+      "sha256": "6e24893af54fde1832de333364b28e0ab779882820b238fc1ff572d270ed9a9c",
+      "bytes": 20481,
+      "source_commit": "93eb3979091fd188a7a0eb1062ef8a0ea9a0a0cf"
+    },
+    {
+      "repository_path": "research/structural-period/local-regularity-20261002/lobachevsky-actual-connection-refinement-20261002/PROVENANCE.json",
+      "git_blob_sha": "48cdcae3e760655bdaef0f51a4524da0d0c420ca",
+      "sha256": "3a82b8260f3b8777f43e7d634ed1a784730b73978f564e22fd7ba1579560ca27",
+      "bytes": 6920,
+      "source_commit": "93eb3979091fd188a7a0eb1062ef8a0ea9a0a0cf"
+    },
+    {
+      "repository_path": "research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "git_blob_sha": "2ffe30b6a1a303f5ddf28b1016e24426a31a5511",
+      "sha256": "1dfd8a73cf42011b44ff48c41408948213dfc8c3d318324b03d66285df3909b5",
+      "bytes": 13716,
+      "source_commit": "93eb3979091fd188a7a0eb1062ef8a0ea9a0a0cf"
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "git_blob_sha": "211bd7134a6a127b66c2a37ac12de514b7e3aa7e",
+      "sha256": "aaf6dfca18f4609fd95a51bd11a14ad0679727779ba69cd7fba357f10df3c937",
+      "bytes": 20715,
+      "source_commit": "93eb3979091fd188a7a0eb1062ef8a0ea9a0a0cf"
+    }
+  ],
+  "reviewed_to_current_changes": [
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md",
+      "reviewed_snapshot_sha256": "946d792a85548ac817e18cde9e0d241bd6bf33ce1dc0a10316a9f3e3b2e2203d",
+      "sha256": "bb640ad7e7df7fb86605742d045d09c0a939971938f3e8d443b013cbf4dbf4b3",
+      "change": "Introductory scope metadata only; mathematical body unchanged",
+      "unchanged_mathematical_body_sha256": "58bf2d043ece24d6e9ebcf80d34d1140ce32334e92175b2d3d2a4b1f0b6517f6"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/README.md",
+      "reviewed_snapshot_sha256": "6ac9993ff8130c5d84f79496c2fc40825aab68433e30dec624aed78ae0358e44",
+      "sha256": "441d943eb5ef9ccce66162f17b79ea3a455c96623b4d31c2f131497faa3701c7",
+      "change": "Introductory scope metadata only; mathematical body unchanged",
+      "unchanged_mathematical_body_sha256": "2e73bdd2a8d124457e9630d0f83e1e7de2e19e4ad8b6e76aad5e58208a9973ef"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/UNIFORM_FAMILIES_AND_OBSTRUCTION.md",
+      "reviewed_snapshot_sha256": "5d40c2a89bce3287b3492269958bb1b9c778db031a4ed25ecec5960a9afa7910",
+      "sha256": "1adc19e4eb9fa76cb21769e4c213c09f5d81530d1965f561197f8195eb52de1a",
+      "change": "Introductory scope metadata only; mathematical body unchanged",
+      "unchanged_mathematical_body_sha256": "e3571e3d6d987690f3ce309dac9a988b8c8f3e536619c074ffa6ebf5a92b6aad"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/INDEPENDENT_LEADING_HALF_AUDIT.md",
+      "reviewed_snapshot_sha256": "3f3d17dfb56ce7e3e61c3d95d54c55760dd27b9f4aaf19f3676ab568d763e577",
+      "sha256": "dce624fc96446605e2497f6575e878ff5caf3d049168f1cf207a349b8cce078c",
+      "change": "Introductory scope metadata only; mathematical body unchanged",
+      "unchanged_mathematical_body_sha256": "b2361d55625948d0ce02a27a4ee675bd8c63576a1da7d978b8d9b45a298be773"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/INDEPENDENT_LEADING_HALF_AUDIT.md",
+      "reviewed_snapshot_sha256": "dce624fc96446605e2497f6575e878ff5caf3d049168f1cf207a349b8cce078c",
+      "sha256": "fb574b54aec6ef2148e9647770aeea7f01c2d0fae1e35a561464fca419338616",
+      "change": "Source-navigation references only; mathematical assertions unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/PROVENANCE.json",
+      "reviewed_snapshot_sha256": "e260710363dcfa17d3ad4c5dcc5696dbe9f31885e66e2b1207e99e97a2944aad",
+      "sha256": "22cbee1fa24a1c4799ffbf2afe6ee550995eaed9084c583f745cf064886d252a",
+      "change": "Scientific provenance: repository-relative paths and separate reviewed/current fingerprints"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/PROVENANCE.json",
+      "reviewed_snapshot_sha256": "41dea4d9a35610bda850057b9596e509aff02ee0e89403797fcecfadb280b1f3",
+      "sha256": "d2306b95b6309ebc2ebb02333660dd6cf1875f0a814f8db54d0949b217d56d22",
+      "change": "Scientific provenance: repository-relative paths and separate reviewed/current fingerprints"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/PROVENANCE.json",
+      "reviewed_snapshot_sha256": "80b82446be08f0bc48c1be3885bc5aea0a893b89ad3b1d2d32698c197e4d930a",
+      "sha256": "72811583f38a2c73b5c919afb864e2f376330a977a230a1e8b2376a8734c095b",
+      "change": "Scientific provenance: repository-relative paths and separate reviewed/current fingerprints"
+    }
+  ],
+  "checker_code_unchanged": true,
+  "mathematical_boundary": "Local leading-coefficient theorem; prime-power, dyadic and odd-doubling injectivity; exact all-modulus distribution-kernel characterization and intermediate-lemma counterexamples. No all-modulus injectivity, original Milnor conjecture, cross-saddle connection, global good-sheet or positive CDT-margin claim.",
+  "exact_checks": [
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/check_actual_half_coefficient.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/exact-check-results.json",
+      "recorded_result_matched": true,
+      "script_sha256": "a9991dcecd1abab0ec3168743132e9f96a720f3a834a6f270c5816d2a4fed5ac"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/check_actual_half_coefficient.py",
+      "arguments": [
+        "--M",
+        "15",
+        "--q",
+        "1:1,2:-3/2"
+      ],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/example-M15-q.json",
+      "recorded_result_matched": true,
+      "script_sha256": "a9991dcecd1abab0ec3168743132e9f96a720f3a834a6f270c5816d2a4fed5ac"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/check_leading_half_independent.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/independent-check-results.json",
+      "recorded_result_matched": true,
+      "script_sha256": "debc0ac43832162708ce7c43397fbe12101889b8862cc9891e986d2ef97a731e"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/check_cyclotomic_criterion_independent.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-leading-half-independent-audit-20261002/cyclotomic-check-results.json",
+      "recorded_result_matched": true,
+      "script_sha256": "8c61e8b361bd12b4e27d3ef2291640158becc0244e3908a6048e55207fa534c1"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-20261002/check_exact.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": null,
+      "recorded_result_matched": false,
+      "script_sha256": "9b684d3c2dc50af79b65b58102e32e711736eb15a70711ef72428d330cd2bc5a"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/check_uniform_family_identities.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/identity-check-results.json",
+      "recorded_result_matched": true,
+      "script_sha256": "fb6444f146614181d7bd88d28c9fed8e27b075a25e424e5e80edd3ebe83d0166"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/check_distribution_kernel.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/distribution-kernel-check-results.json",
+      "recorded_result_matched": true,
+      "script_sha256": "fc4269f509a6eaa0b87d1d352e60472f2b6eb28a1035631bc46cef1be6f65969"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/check_mixed_obstructions.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/mixed-obstruction-check-results.json",
+      "recorded_result_matched": true,
+      "script_sha256": "0e34a8a6b44523e365ba41088ec6a143c2e9d035fda040b53938d829b5c2be2b"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-independent-audit-20261002/independent_checks.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-independent-audit-20261002/independent_checks.out",
+      "recorded_result_matched": true,
+      "script_sha256": "fd310db139433cc8ad8652c669b9c7731b6fb438909af59b5e74fcc028c0718e"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-independent-audit-20261002/check_all_modulus_map.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-independent-audit-20261002/check_all_modulus_map.out",
+      "recorded_result_matched": true,
+      "script_sha256": "235f77eccac87397202fdcaa176a2f2375442f80e78d6627826d60647a50782b"
+    },
+    {
+      "script": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-independent-audit-20261002/check_mixed_limits.py",
+      "arguments": [],
+      "status": "passed",
+      "recorded_result": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-independent-audit-20261002/check_mixed_limits.out",
+      "recorded_result_matched": true,
+      "script_sha256": "cc443441a430ed55385f54fbc9d6e054be95550c82bddab5a5e2d1c3aed00d8f"
+    }
+  ]
+}

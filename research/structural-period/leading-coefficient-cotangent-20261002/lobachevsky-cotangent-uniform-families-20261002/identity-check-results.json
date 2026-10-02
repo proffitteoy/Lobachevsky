@@ -1,0 +1,4 @@
+{
+  "checks_passed": 69,
+  "verdict": "Exact identity regressions passed. Uniform statements follow from the proofs, not the tested modulus list."
+}
