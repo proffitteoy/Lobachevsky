@@ -1,0 +1,141 @@
+{
+  "date_utc": "2026-10-02",
+  "status": "Scoped independent mathematical audit accepted; inherited saddle and arithmetic inputs retain their prior status",
+  "source_commit": "99b8396f970dfc50841b512b34f04c749e02f72c",
+  "reviewed_primary": {
+    "name": "EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+    "sha256": "2800e63f89ad847de99e6d753fabe213cf2f93a74398c47cfeded6ecd7c4d923"
+  },
+  "reviewed_optional_corollary": {
+    "name": "ACTUAL_SADDLE_COMMUTATOR_WORDS_ZH.md",
+    "sha256": "f6a6521cb36efac2975a66b7db9f7131b53566a09d70b59845e9bc330cea3810",
+    "status": "Algebra accepted conditionally on stated saddle rank-one-unipotent hypotheses"
+  },
+  "independent_assertions": 84,
+  "author_regression_assertions": 9278,
+  "author_regression_json_matches_author_output": true,
+  "software": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "source_snapshots": [
+    {
+      "path": "research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "git_blob_sha": "32cc93533a10bc7f66e7ceed4134ba7407d8efb4",
+      "bytes": 14233,
+      "sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/period-geometry/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "git_blob_sha": "c1133ccfcf6ab7f6d67749ef9376f5c01048e42c",
+      "bytes": 14786,
+      "sha256": "12b7e787595c895dd6f98e8cd9f7087cc49b79aee453efd8aa4ad47ba20b5a2d"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "git_blob_sha": "211bd7134a6a127b66c2a37ac12de514b7e3aa7e",
+      "bytes": 20715,
+      "sha256": "aaf6dfca18f4609fd95a51bd11a14ad0679727779ba69cd7fba357f10df3c937"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "git_blob_sha": "9ec6e8c3b23306c7ab5671853dd21b773e9f4ef1",
+      "bytes": 21788,
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/section9-review/SECTION9_FOCUSED_REVIEW.md",
+      "git_blob_sha": "066bac43c9fe4759bb222c260cfc7dca432b9e20",
+      "bytes": 10544,
+      "sha256": "54937256c73d6246c11cb83338bcf28659b981b335e68fb26103925be0696f94"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/sheet-access/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "git_blob_sha": "76c6fac0cfa1a746ae43068284a28fbdf018f787",
+      "bytes": 18815,
+      "sha256": "114fbd70c8f3b3448ad6da382530d481ad1423052c0fb9c36da85ca413d7864e"
+    }
+  ],
+  "unproved": [
+    "Saddle connection constants",
+    "Global good-sheet word",
+    "Full inherited arithmetic and trace inputs",
+    "Common admissible pullback",
+    "Positive CDT margin",
+    "Original conjecture"
+  ],
+  "local_regularities": {
+    "a_d": "Meromorphic after t=u^2; finite poles are not ruled out",
+    "b_d": "Holomorphic in t on every reachable branch"
+  },
+  "reviewed_version_artifacts": [
+    {
+      "path": "INDEPENDENT_FULL_EXTENSION_AUDIT.md",
+      "bytes": 26910,
+      "sha256": "5969ed991559b829eea22ffe6f3e1ea24adb5fe38b008fa85bc5eb48810af7f2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1712,
+      "sha256": "1ebb21cce3ddf0ab6841ccb27290268bd747c793713161f286ad7dae64d817f9"
+    },
+    {
+      "path": "author-regression-rerun.json",
+      "bytes": 1532,
+      "sha256": "b7d1a9f03f278fc28223e36634338dfea63c8c70a73bc5bef8cddebe3ed7cb52"
+    },
+    {
+      "path": "check_full_extension_independent.py",
+      "bytes": 7803,
+      "sha256": "59c40311a0194736e511648a2897975887f6526695fc5c4ebaf3ffc53f5776ca"
+    },
+    {
+      "path": "independent-exact-checks.json",
+      "bytes": 4137,
+      "sha256": "36e0ad3aad4d718c67f07cf283e0c6f4a96b445fe5c068e862863da9755a77eb"
+    },
+    {
+      "path": "public-tree-pins.json",
+      "bytes": 2335,
+      "sha256": "c6fa08735a6232afe98c01a9720e568b8adaccb162176212afd5f959d16c10ba"
+    }
+  ],
+  "publication_note": "Reviewed-version hashes identify the pre-publication review snapshots. PUBLICATION_PROVENANCE.json in the parent directory binds cosmetic header revisions to published bytes; mathematical bodies are unchanged.",
+  "publication_artifacts": [
+    {
+      "path": "INDEPENDENT_FULL_EXTENSION_AUDIT.md",
+      "bytes": 26867,
+      "sha256": "93044d2133113394a701c5a304e373b753c743fc3ed811205b91c1917fda7bb5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1712,
+      "sha256": "1ebb21cce3ddf0ab6841ccb27290268bd747c793713161f286ad7dae64d817f9"
+    },
+    {
+      "path": "author-regression-rerun.json",
+      "bytes": 1532,
+      "sha256": "b7d1a9f03f278fc28223e36634338dfea63c8c70a73bc5bef8cddebe3ed7cb52"
+    },
+    {
+      "path": "check_full_extension_independent.py",
+      "bytes": 7883,
+      "sha256": "2b6f149bd46ee0f84f06266a995dee2e6a1b8b7e5f4d131fedf19779f9196420"
+    },
+    {
+      "path": "independent-exact-checks.json",
+      "bytes": 4137,
+      "sha256": "36e0ad3aad4d718c67f07cf283e0c6f4a96b445fe5c068e862863da9755a77eb"
+    },
+    {
+      "path": "public-tree-pins.json",
+      "bytes": 2335,
+      "sha256": "c6fa08735a6232afe98c01a9720e568b8adaccb162176212afd5f959d16c10ba"
+    },
+    {
+      "path": "publication-check-results.json",
+      "bytes": 4137,
+      "sha256": "3466512a7b49dd92ca0e44b9282c6c38a98acab19e603b29e56d9447937bf090"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "independent_author_code_imports": false,
+  "total_checks": 84,
+  "counts": {
+    "public_tree_complete": 1,
+    "public_input_git_blob_identity": 6,
+    "public_input_byte_count": 6,
+    "all_six_public_inputs_present": 1,
+    "symbolic_J_B_even_degree_at_most_six": 1,
+    "symbolic_J_D2": 1,
+    "symbolic_J_Q2_exact_even_integral": 1,
+    "symbolic_J_full_high_quotient_relation": 1,
+    "symbolic_J_free_state_u2_identity": 1,
+    "symbolic_J_low_inputs_zero": 1,
+    "degree_drop_exception_at_a_equals_6b": 1,
+    "Pearson_x4_divisibility": 6,
+    "Pearson_high_coefficient": 6,
+    "Pearson_top_degree": 6,
+    "N_test_no_low_jet_input": 3,
+    "N_test_degree_requires_at_most_u10": 3,
+    "normalized_Pearson_limit": 1,
+    "normalized_reconstruction_denominator": 6,
+    "normalized_J_D2_limit": 1,
+    "Geronimus_denominator_invertible_mod_f": 1,
+    "independent_three_moment_limit": 1,
+    "independent_characteristic_polynomial": 1,
+    "independent_ordinary_determinant": 1,
+    "char_at_16_matches_determinant": 1,
+    "source_coefficient_ratio_all_k_xi": 1,
+    "source_constant_term": 1,
+    "source_excess_all_d_xi": 1,
+    "source_excess_xi_derivative": 1,
+    "source_companion_residue_constant": 1,
+    "source_residue_xi_derivative": 1,
+    "source_residue_d_derivative": 1,
+    "theta_highest_ordinary_coefficient": 8,
+    "commutator_rank_one_formula": 2,
+    "commutator_variation_nilpotent": 2,
+    "commutator_involution_conjugates_inverse": 2,
+    "all_commutator_cross_variations_zero": 4,
+    "two_commutators_commute": 1
+  },
+  "source_commit": "99b8396f970dfc50841b512b34f04c749e02f72c",
+  "input_pins": [
+    {
+      "path": "research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "git_blob_sha": "32cc93533a10bc7f66e7ceed4134ba7407d8efb4",
+      "bytes": 14233,
+      "sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/period-geometry/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "git_blob_sha": "c1133ccfcf6ab7f6d67749ef9376f5c01048e42c",
+      "bytes": 14786,
+      "sha256": "12b7e787595c895dd6f98e8cd9f7087cc49b79aee453efd8aa4ad47ba20b5a2d"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "git_blob_sha": "211bd7134a6a127b66c2a37ac12de514b7e3aa7e",
+      "bytes": 20715,
+      "sha256": "aaf6dfca18f4609fd95a51bd11a14ad0679727779ba69cd7fba357f10df3c937"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "git_blob_sha": "9ec6e8c3b23306c7ab5671853dd21b773e9f4ef1",
+      "bytes": 21788,
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/section9-review/SECTION9_FOCUSED_REVIEW.md",
+      "git_blob_sha": "066bac43c9fe4759bb222c260cfc7dca432b9e20",
+      "bytes": 10544,
+      "sha256": "54937256c73d6246c11cb83338bcf28659b981b335e68fb26103925be0696f94"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/sheet-access/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "git_blob_sha": "76c6fac0cfa1a746ae43068284a28fbdf018f787",
+      "bytes": 18815,
+      "sha256": "114fbd70c8f3b3448ad6da382530d481ad1423052c0fb9c36da85ca413d7864e"
+    }
+  ],
+  "audited_primary_sha256": "2800e63f89ad847de99e6d753fabe213cf2f93a74398c47cfeded6ecd7c4d923",
+  "audited_corollary_sha256": "f6a6521cb36efac2975a66b7db9f7131b53566a09d70b59845e9bc330cea3810",
+  "exact_determinant": "-1556966864",
+  "source_residue": "-33/2",
+  "A_infinity": [
+    [
+      2135104,
+      26151808,
+      17177664
+    ],
+    [
+      8588832,
+      105201088,
+      69095968
+    ],
+    [
+      34547984,
+      423164640,
+      277941008
+    ]
+  ],
+  "computation": "Exact symbolic polynomial/rational identities only; no numerical monodromy scan.",
+  "scope": "These checks support the written general proof; they do not prove global good-sheet availability."
+}

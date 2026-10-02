@@ -1,0 +1,150 @@
+{
+  "files": [
+    {
+      "path": "PUBLICATION_PROVENANCE.json",
+      "bytes": 10982,
+      "sha256": "23b845d765b017a1571c5068e669cf4d759aed23c8b83bdc60d78f206e21103c"
+    },
+    {
+      "path": "PUBLIC_INPUTS.json",
+      "bytes": 3637,
+      "sha256": "8f1eabb7cb664e3f5b03340992e848ea30cab6f0c60e074d76be12c59b0114e1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4434,
+      "sha256": "4b9da90aad94d0ce0630aee78d36ee4365f99f63f063e28f4e9e8da922131d18"
+    },
+    {
+      "path": "lobachevsky-actual-connection-refinement-20261002/PROVENANCE.json",
+      "bytes": 6920,
+      "sha256": "3a82b8260f3b8777f43e7d634ed1a784730b73978f564e22fd7ba1579560ca27"
+    },
+    {
+      "path": "lobachevsky-actual-connection-refinement-20261002/README.md",
+      "bytes": 1765,
+      "sha256": "ffd4920dde0f0102034acace66674efc6d52e9cca9fa764d4220ca4e41af2481"
+    },
+    {
+      "path": "lobachevsky-actual-connection-refinement-20261002/REGULARITY_AND_NORMALIZED_CONNECTION_DATA.md",
+      "bytes": 19551,
+      "sha256": "368ad49cec1ab8af8794ee33742b4359bcddb643da38f60e654fe55f0d6600f6"
+    },
+    {
+      "path": "lobachevsky-actual-connection-refinement-20261002/check_order_smoothing.py",
+      "bytes": 6210,
+      "sha256": "7b00ac05f310bdd51c5e06eaa0715da2205209b1bc1f05dfa5f92c0b2198959e"
+    },
+    {
+      "path": "lobachevsky-actual-connection-refinement-20261002/exact-order-checks.json",
+      "bytes": 1117,
+      "sha256": "8d327263183bb79662b66f103e6a2dc6c87b393c6923ecf229010f795ce6979d"
+    },
+    {
+      "path": "lobachevsky-actual-connection-refinement-20261002/publication-check-results.json",
+      "bytes": 1117,
+      "sha256": "9071e714af400f5cdde7bf8797d33ab9df9b5f1275d7369c502b9c72ba33b94c"
+    },
+    {
+      "path": "lobachevsky-full-extension-audit-20261002/INDEPENDENT_FULL_EXTENSION_AUDIT.md",
+      "bytes": 26867,
+      "sha256": "93044d2133113394a701c5a304e373b753c743fc3ed811205b91c1917fda7bb5"
+    },
+    {
+      "path": "lobachevsky-full-extension-audit-20261002/PROVENANCE.json",
+      "bytes": 5473,
+      "sha256": "bb8fae0042aa9941841c92b71f8164683278951683ac7bad5854ecbfb014b5ea"
+    },
+    {
+      "path": "lobachevsky-full-extension-audit-20261002/README.md",
+      "bytes": 1712,
+      "sha256": "1ebb21cce3ddf0ab6841ccb27290268bd747c793713161f286ad7dae64d817f9"
+    },
+    {
+      "path": "lobachevsky-full-extension-audit-20261002/author-regression-rerun.json",
+      "bytes": 1532,
+      "sha256": "b7d1a9f03f278fc28223e36634338dfea63c8c70a73bc5bef8cddebe3ed7cb52"
+    },
+    {
+      "path": "lobachevsky-full-extension-audit-20261002/check_full_extension_independent.py",
+      "bytes": 7883,
+      "sha256": "2b6f149bd46ee0f84f06266a995dee2e6a1b8b7e5f4d131fedf19779f9196420"
+    },
+    {
+      "path": "lobachevsky-full-extension-audit-20261002/independent-exact-checks.json",
+      "bytes": 4137,
+      "sha256": "36e0ad3aad4d718c67f07cf283e0c6f4a96b445fe5c068e862863da9755a77eb"
+    },
+    {
+      "path": "lobachevsky-full-extension-audit-20261002/public-tree-pins.json",
+      "bytes": 2335,
+      "sha256": "c6fa08735a6232afe98c01a9720e568b8adaccb162176212afd5f959d16c10ba"
+    },
+    {
+      "path": "lobachevsky-full-extension-audit-20261002/publication-check-results.json",
+      "bytes": 4137,
+      "sha256": "3466512a7b49dd92ca0e44b9282c6c38a98acab19e603b29e56d9447937bf090"
+    },
+    {
+      "path": "lobachevsky-global-monodromy-20261002/ACTUAL_SADDLE_COMMUTATOR_WORDS_ZH.md",
+      "bytes": 4498,
+      "sha256": "b6da469bcde8aa9034669496965ba904083be070d50f1d9760f4e0e3d1238cef"
+    },
+    {
+      "path": "lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "bytes": 13716,
+      "sha256": "1dfd8a73cf42011b44ff48c41408948213dfc8c3d318324b03d66285df3909b5"
+    },
+    {
+      "path": "lobachevsky-global-monodromy-20261002/PROVENANCE.json",
+      "bytes": 6804,
+      "sha256": "93c41dff1d8a1501c149507eae566bb592550a273fad64f161a60649dc43286a"
+    },
+    {
+      "path": "lobachevsky-global-monodromy-20261002/README.md",
+      "bytes": 1354,
+      "sha256": "5175d36de808757f9cedc03ba41b254f9412f32c3212e2051b714e27a7cc6c83"
+    },
+    {
+      "path": "lobachevsky-global-monodromy-20261002/check_three_moment_quotient.py",
+      "bytes": 5127,
+      "sha256": "11c023504141a42940451346b9813d1e4303dcec63deb5885cf66c2141bd7920"
+    },
+    {
+      "path": "lobachevsky-global-monodromy-20261002/exact-checks.json",
+      "bytes": 1532,
+      "sha256": "b7d1a9f03f278fc28223e36634338dfea63c8c70a73bc5bef8cddebe3ed7cb52"
+    },
+    {
+      "path": "lobachevsky-quadratic-regularity-audit-20261002/INDEPENDENT_QUADRATIC_COVER_REGULARITY_AUDIT.md",
+      "bytes": 20481,
+      "sha256": "6e24893af54fde1832de333364b28e0ab779882820b238fc1ff572d270ed9a9c"
+    },
+    {
+      "path": "lobachevsky-quadratic-regularity-audit-20261002/PROVENANCE.json",
+      "bytes": 2356,
+      "sha256": "08f16981e67b4cb6a957fc2fa55fc1d30df2c5b305c86010573d0fb032fe5d5e"
+    },
+    {
+      "path": "lobachevsky-quadratic-regularity-audit-20261002/README.md",
+      "bytes": 2012,
+      "sha256": "4615947f2adb73a66002d029e36d84975e8f6502e9dbefefa1fcb7ceda8d537f"
+    },
+    {
+      "path": "lobachevsky-quadratic-regularity-audit-20261002/check_quadratic_regularity_independent.py",
+      "bytes": 6570,
+      "sha256": "c4f0801a31831844d4942537a2ad3fe47e19e723982d6a73adb57435a6f95b9c"
+    },
+    {
+      "path": "lobachevsky-quadratic-regularity-audit-20261002/independent-check-results.json",
+      "bytes": 1623,
+      "sha256": "b963b4be55ecf41e352c3b7d5d6bf0390a52617e19888c011064afd7e366c9b4"
+    },
+    {
+      "path": "lobachevsky-quadratic-regularity-audit-20261002/publication-check-results.json",
+      "bytes": 1623,
+      "sha256": "b8170b557a28107f5115adc76dffecff2002ede9c953b717a4bb0aca8ba5fbd5"
+    }
+  ],
+  "self_hash_location": "../MANIFEST.sha256"
+}

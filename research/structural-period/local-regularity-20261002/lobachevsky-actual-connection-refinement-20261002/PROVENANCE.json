@@ -1,0 +1,141 @@
+{
+  "date_utc": "2026-10-02",
+  "source_commit": "99b8396f970dfc50841b512b34f04c749e02f72c",
+  "status": "Sections 1–5 independently accepted; a separately scoped supplement accepts only Section 6 formulas (10)–(11); Sections 7–8 remain unreviewed",
+  "source_snapshots": [
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "git_blob_sha": "9ec6e8c3b23306c7ab5671853dd21b773e9f4ef1",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "bytes": 21788,
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b"
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "git_blob_sha": "211bd7134a6a127b66c2a37ac12de514b7e3aa7e",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "bytes": 20715,
+      "sha256": "aaf6dfca18f4609fd95a51bd11a14ad0679727779ba69cd7fba357f10df3c937"
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/sheet-access/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "git_blob_sha": "76c6fac0cfa1a746ae43068284a28fbdf018f787",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/sheet-access/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "bytes": 18815,
+      "sha256": "114fbd70c8f3b3448ad6da382530d481ad1423052c0fb9c36da85ca413d7864e"
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/section9-review/SECTION9_FOCUSED_REVIEW.md",
+      "git_blob_sha": "066bac43c9fe4759bb222c260cfc7dca432b9e20",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/section9-review/SECTION9_FOCUSED_REVIEW.md",
+      "bytes": 10544,
+      "sha256": "54937256c73d6246c11cb83338bcf28659b981b335e68fb26103925be0696f94"
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/period-geometry/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "git_blob_sha": "c1133ccfcf6ab7f6d67749ef9376f5c01048e42c",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/period-geometry/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "bytes": 14786,
+      "sha256": "12b7e787595c895dd6f98e8cd9f7087cc49b79aee453efd8aa4ad47ba20b5a2d"
+    },
+    {
+      "repository_path": "research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "git_blob_sha": "32cc93533a10bc7f66e7ceed4134ba7407d8efb4",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "bytes": 14233,
+      "sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6"
+    }
+  ],
+  "reviewed_inputs": [
+    {
+      "name": "EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "bytes": 13623,
+      "sha256": "2800e63f89ad847de99e6d753fabe213cf2f93a74398c47cfeded6ecd7c4d923"
+    },
+    {
+      "name": "ACTUAL_SADDLE_COMMUTATOR_WORDS_ZH.md",
+      "bytes": 4451,
+      "sha256": "f6a6521cb36efac2975a66b7db9f7131b53566a09d70b59845e9bc330cea3810"
+    },
+    {
+      "name": "INDEPENDENT_FULL_EXTENSION_AUDIT.md",
+      "bytes": 26910,
+      "sha256": "5969ed991559b829eea22ffe6f3e1ea24adb5fe38b008fa85bc5eb48810af7f2"
+    }
+  ],
+  "scope": "Actual fixed-q ray; every fixed admitted d>=2; only physical Xi_id(q)=0 available later; no vanishing assumption is used in the new local theorem",
+  "new_local_theorem": "All reachable a_d branches are A(t)+t^(5/2)B(t), with A,B analytic, t=1-16z; quadratic pullback holomorphic at its center; all b_d branches analytic in t",
+  "fixed_parameter_warning": "No uniform-in-q or uniform-in-d growth bound is claimed",
+  "checks": "2539 exact regression assertions; no prior helper imports, floating point, numerical word scan, or inferred integer relations",
+  "primary_references": [
+    {
+      "title": "Beukers–Heckman, Inventiones 95 (1989), Section 2",
+      "url": "https://math.uchicago.edu/~drinfeld/Hypergeometric_motives/Beukers-Heckman.pdf"
+    },
+    {
+      "title": "DLMF gamma ratio asymptotic",
+      "url": "https://dlmf.nist.gov/5.11.E13"
+    },
+    {
+      "title": "DLMF gamma reflection formula",
+      "url": "https://dlmf.nist.gov/5.5.E3"
+    }
+  ],
+  "unproved": [
+    "Actual saddle connection equalities",
+    "A global permitted good-sheet word",
+    "Full inherited saddle, trace and arithmetic inputs",
+    "A common admissible pullback and positive CDT margin",
+    "Original Milnor rational independence conjecture"
+  ],
+  "reviewed_version_artifacts": [
+    {
+      "name": "README.md",
+      "bytes": 1697,
+      "sha256": "1fe86e1df2cb0b820912648f0ef16b1636e509e441822bb02b79c83ad418e2d3"
+    },
+    {
+      "name": "REGULARITY_AND_NORMALIZED_CONNECTION_DATA.md",
+      "bytes": 19401,
+      "sha256": "9fa0b5b16a1d336502ec91d071424ee25a25ec6b5e335e4312cfa5fcb1e7a699"
+    },
+    {
+      "name": "check_order_smoothing.py",
+      "bytes": 6203,
+      "sha256": "02e8ff3b8b694c2175b185cb7a16685de768936c396baed420e8d25f89ec1c3f"
+    },
+    {
+      "name": "exact-order-checks.json",
+      "bytes": 1117,
+      "sha256": "8d327263183bb79662b66f103e6a2dc6c87b393c6923ecf229010f795ce6979d"
+    }
+  ],
+  "publication_note": "Reviewed-version hashes identify the review snapshots. The parent PUBLICATION_PROVENANCE.json binds published bytes and the unchanged mathematical body.",
+  "publication_artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1765,
+      "sha256": "ffd4920dde0f0102034acace66674efc6d52e9cca9fa764d4220ca4e41af2481"
+    },
+    {
+      "path": "REGULARITY_AND_NORMALIZED_CONNECTION_DATA.md",
+      "bytes": 19551,
+      "sha256": "368ad49cec1ab8af8794ee33742b4359bcddb643da38f60e654fe55f0d6600f6"
+    },
+    {
+      "path": "check_order_smoothing.py",
+      "bytes": 6210,
+      "sha256": "7b00ac05f310bdd51c5e06eaa0715da2205209b1bc1f05dfa5f92c0b2198959e"
+    },
+    {
+      "path": "exact-order-checks.json",
+      "bytes": 1117,
+      "sha256": "8d327263183bb79662b66f103e6a2dc6c87b393c6923ecf229010f795ce6979d"
+    },
+    {
+      "path": "publication-check-results.json",
+      "bytes": 1117,
+      "sha256": "9071e714af400f5cdde7bf8797d33ab9df9b5f1275d7369c502b9c72ba33b94c"
+    }
+  ]
+}

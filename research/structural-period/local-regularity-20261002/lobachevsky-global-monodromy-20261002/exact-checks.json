@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "counts": {
+    "Geronimus_denominator_exact_value": 600,
+    "Geronimus_integer_even_quotient": 600,
+    "reduced_D2_value": 760,
+    "reduced_even_degree_four": 760,
+    "all_free_state_J_quotient": 600,
+    "low_jets_in_exact_transfer_kernel": 96,
+    "leading_coefficient_during_reconstruction": 2400,
+    "exact_x4_divisibility": 2752,
+    "all_free_state_N_quotient": 400,
+    "actual_full_ray_constant_or_period": 32,
+    "actual_target_d_recovery": 256,
+    "symbolic_B_D2": 1,
+    "symbolic_Q2": 1,
+    "symbolic_limit_strict_quotient": 1,
+    "exact_A_infinity": 1,
+    "three_saddle_characteristic": 1,
+    "ordinary_at_16_exact_determinant": 1,
+    "source_excess_constant_half_integer": 8,
+    "source_excess_parameter_derivative_zero": 8
+  },
+  "total_checks": 9278,
+  "resource_limit_bytes": 1073741824,
+  "computation_type": "Exact Fraction and small symbolic identities; no numerical period or word scans",
+  "independent_audit": false,
+  "reused_helpers": "Published Pearson independent audit, definitions only; source hash recorded",
+  "published_helper_sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6",
+  "ordinary_determinant": "-1556966864",
+  "A_infinity": [
+    [
+      2135104,
+      26151808,
+      17177664
+    ],
+    [
+      8588832,
+      105201088,
+      69095968
+    ],
+    [
+      34547984,
+      423164640,
+      277941008
+    ]
+  ],
+  "scope": "Regression checks only; all-parameter proof and ordinary analytic lifting are in the manuscript."
+}

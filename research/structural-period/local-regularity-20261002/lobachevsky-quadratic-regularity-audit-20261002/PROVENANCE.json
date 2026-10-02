@@ -1,0 +1,53 @@
+{
+  "status": "accepted",
+  "audited_manuscript": "REGULARITY_AND_NORMALIZED_CONNECTION_DATA.md",
+  "audited_manuscript_sha256": "9fa0b5b16a1d336502ec91d071424ee25a25ec6b5e335e4312cfa5fcb1e7a699",
+  "accepted_scope": [
+    "Sections 1–5: all-reachable-branch A+t^(5/2)B regularity and holomorphic quadratic lifting",
+    "Section 6 formulas (10)–(11): canonical original-source local normalization and parameter derivative, with original source weights"
+  ],
+  "not_certified": [
+    "Actual cross-saddle transport or connection values",
+    "Rank-one saddle hypotheses",
+    "Global good-sheet word or common pullback",
+    "Trace separation/independence and arithmetic/CDT costs",
+    "Original rational-independence conjecture"
+  ],
+  "independent_exact_checks": 453,
+  "regularity_checks": 411,
+  "supplemental_normalization_checks": 42,
+  "reviewed_version_files": {
+    "README.md": "13bd42cf12ecd398a42d9cf05aa383d78eb34bb3a5eafb458b9826096e9b9ae2",
+    "INDEPENDENT_QUADRATIC_COVER_REGULARITY_AUDIT.md": "6e24893af54fde1832de333364b28e0ab779882820b238fc1ff572d270ed9a9c",
+    "check_quadratic_regularity_independent.py": "526035b20c34028a66604e53c940a1147ba3489e7e030fd29fc318c66628b990",
+    "independent-check-results.json": "b963b4be55ecf41e352c3b7d5d6bf0390a52617e19888c011064afd7e366c9b4"
+  },
+  "publication_note": "Reviewed-version hashes identify the review snapshots. The parent PUBLICATION_PROVENANCE.json binds published bytes and the unchanged mathematical body.",
+  "publication_artifacts": [
+    {
+      "path": "INDEPENDENT_QUADRATIC_COVER_REGULARITY_AUDIT.md",
+      "bytes": 20481,
+      "sha256": "6e24893af54fde1832de333364b28e0ab779882820b238fc1ff572d270ed9a9c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2012,
+      "sha256": "4615947f2adb73a66002d029e36d84975e8f6502e9dbefefa1fcb7ceda8d537f"
+    },
+    {
+      "path": "check_quadratic_regularity_independent.py",
+      "bytes": 6570,
+      "sha256": "c4f0801a31831844d4942537a2ad3fe47e19e723982d6a73adb57435a6f95b9c"
+    },
+    {
+      "path": "independent-check-results.json",
+      "bytes": 1623,
+      "sha256": "b963b4be55ecf41e352c3b7d5d6bf0390a52617e19888c011064afd7e366c9b4"
+    },
+    {
+      "path": "publication-check-results.json",
+      "bytes": 1623,
+      "sha256": "b8170b557a28107f5115adc76dffecff2002ede9c953b717a4bb0aca8ba5fbd5"
+    }
+  ]
+}

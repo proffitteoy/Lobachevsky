@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "exact_assertions": 2539,
+  "max_source_test_n": 16,
+  "reconstruction_bounds": [
+    {
+      "N_offset": 0,
+      "J_offset": 0,
+      "d_tested_through": 21,
+      "homogeneous_growth_max": 0,
+      "source_growth_max": -4
+    },
+    {
+      "N_offset": 0,
+      "J_offset": 1,
+      "d_tested_through": 21,
+      "homogeneous_growth_max": 0,
+      "source_growth_max": -4
+    },
+    {
+      "N_offset": 0,
+      "J_offset": 2,
+      "d_tested_through": 21,
+      "homogeneous_growth_max": 0,
+      "source_growth_max": -4
+    },
+    {
+      "N_offset": 1,
+      "J_offset": 2,
+      "d_tested_through": 21,
+      "homogeneous_growth_max": 0,
+      "source_growth_max": -4
+    }
+  ],
+  "tested_d_exponent_accounting": [
+    2,
+    21,
+    50,
+    101,
+    1000
+  ],
+  "uses_floating_point": false,
+  "numeric_monodromy_or_word_scan": false,
+  "imports_previous_checker": false,
+  "manuscript_sha256": "9fa0b5b16a1d336502ec91d071424ee25a25ec6b5e335e4312cfa5fcb1e7a699",
+  "limits": "Finite exact regression and degree accounting; general proof in manuscript; no good-sheet or CDT proof."
+}

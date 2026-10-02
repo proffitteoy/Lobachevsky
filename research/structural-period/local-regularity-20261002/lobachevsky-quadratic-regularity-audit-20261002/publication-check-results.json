@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "independent_author_or_auditor_code_imports": false,
+  "total_checks": 453,
+  "counts": {
+    "normalized_high_coefficient": 9,
+    "exact_x4_divisibility": 9,
+    "source_epsilon_divisibility": 18,
+    "source_v_first_coefficient": 9,
+    "source_z_first_coefficient": 9,
+    "J_quotient_exact": 1,
+    "J_quotient_degree": 1,
+    "J_D_is_unit": 1,
+    "J_source_denominator_is_unit": 1,
+    "N_source_value_is_unit": 1,
+    "N_source_derivative_offdiagonal_order_two": 1,
+    "ordinary_determinant": 1,
+    "legal_Pearson_denominator": 144,
+    "legal_J_D": 24,
+    "legal_J_source_denominator": 90,
+    "moment_restoration_exponent": 1,
+    "direct_source_restoration_exponent": 1,
+    "edge_d_positive_final_exponent": 6,
+    "nonzero_half_integer_falling_factorial": 84,
+    "symbolic_half_gamma_recurrence": 1,
+    "symbolic_source_amplitude_derivative": 1,
+    "gamma_Abelian_normalization": 20,
+    "gamma_amplitude_sign_and_factor": 20
+  },
+  "input_sha256": {
+    "EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md": "1dfd8a73cf42011b44ff48c41408948213dfc8c3d318324b03d66285df3909b5",
+    "PEARSON_SOURCE_ORIGINAL.md": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b",
+    "INDEPENDENT_FULL_EXTENSION_AUDIT.md": "93044d2133113394a701c5a304e373b753c743fc3ed811205b91c1917fda7bb5",
+    "REGULARITY_AND_NORMALIZED_CONNECTION_DATA.md": "368ad49cec1ab8af8794ee33742b4359bcddb643da38f60e654fe55f0d6600f6"
+  },
+  "proof_boundary": "The written all-parameter degree, valuation and continuation arguments establish the theorem; finite checks only audit implementation."
+}

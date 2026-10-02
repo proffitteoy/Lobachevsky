@@ -1,0 +1,133 @@
+{
+  "date_utc": "2026-10-02",
+  "source_commit": "99b8396f970dfc50841b512b34f04c749e02f72c",
+  "status": "Scoped independent audit accepted for the exact three-moment quotient and full local monodromy; optional corollary retains stated saddle hypotheses",
+  "source_snapshots": [
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "local_path": "inputs/PEARSON_SOURCE_ORIGINAL.md",
+      "git_blob_sha": "9ec6e8c3b23306c7ab5671853dd21b773e9f4ef1",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "bytes": 21788,
+      "sha256": "c6daa03605ab7b11985d9d63f128b872f8328fd64379ee2eae81008defd3805b",
+      "git_blob_verified": true
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "local_path": "inputs/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "git_blob_sha": "211bd7134a6a127b66c2a37ac12de514b7e3aa7e",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "bytes": 20715,
+      "sha256": "aaf6dfca18f4609fd95a51bd11a14ad0679727779ba69cd7fba357f10df3c937",
+      "git_blob_verified": true
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/sheet-access/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "local_path": "inputs/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "git_blob_sha": "76c6fac0cfa1a746ae43068284a28fbdf018f787",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/sheet-access/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "bytes": 18815,
+      "sha256": "114fbd70c8f3b3448ad6da382530d481ad1423052c0fb9c36da85ca413d7864e",
+      "git_blob_verified": true
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/section9-review/SECTION9_FOCUSED_REVIEW.md",
+      "local_path": "inputs/SECTION9_FOCUSED_REVIEW.md",
+      "git_blob_sha": "066bac43c9fe4759bb222c260cfc7dca432b9e20",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/section9-review/SECTION9_FOCUSED_REVIEW.md",
+      "bytes": 10544,
+      "sha256": "54937256c73d6246c11cb83338bcf28659b981b335e68fb26103925be0696f94",
+      "git_blob_verified": true
+    },
+    {
+      "repository_path": "research/structural-period/ray-sheet-research/period-geometry/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "local_path": "inputs/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "git_blob_sha": "c1133ccfcf6ab7f6d67749ef9376f5c01048e42c",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/ray-sheet-research/period-geometry/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "bytes": 14786,
+      "sha256": "12b7e787595c895dd6f98e8cd9f7087cc49b79aee453efd8aa4ad47ba20b5a2d",
+      "git_blob_verified": true
+    },
+    {
+      "repository_path": "research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "local_path": "inputs/PUBLISHED_PEARSON_AUDIT_CHECKER.py",
+      "git_blob_sha": "32cc93533a10bc7f66e7ceed4134ba7407d8efb4",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/99b8396f970dfc50841b512b34f04c749e02f72c/research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "bytes": 14233,
+      "sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6",
+      "git_blob_verified": true
+    }
+  ],
+  "authorization_scope": "Original fixed-q Lobachevsky research only; no other repository writes",
+  "limits": "Sequential exact computation; 1 GiB memory cap; no numeric monodromy scan",
+  "primary_literature": [
+    {
+      "authors": "F. Beukers and G. Heckman",
+      "year": 1989,
+      "title": "Monodromy for the hypergeometric function nFn-1",
+      "used": "Local exponents (2.6)-(2.8) and Proposition 2.8; not the irreducible global classification",
+      "url": "https://math.uchicago.edu/~drinfeld/Hypergeometric_motives/Beukers-Heckman.pdf"
+    }
+  ],
+  "unproved": [
+    "Original conjecture",
+    "Actual good-sheet global word at a saddle",
+    "Winning complete CDT margin"
+  ],
+  "source_reconstruction_boundary": "The ray manuscript is explicitly reconstructed; no original byte-hash or full-audit status is inherited.",
+  "reviewed_version_artifacts": [
+    {
+      "path": "ACTUAL_SADDLE_COMMUTATOR_WORDS_ZH.md",
+      "bytes": 4451,
+      "sha256": "f6a6521cb36efac2975a66b7db9f7131b53566a09d70b59845e9bc330cea3810"
+    },
+    {
+      "path": "EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "bytes": 13623,
+      "sha256": "2800e63f89ad847de99e6d753fabe213cf2f93a74398c47cfeded6ecd7c4d923"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1180,
+      "sha256": "e4da2e3d5c9b83e7ace7de48e7a47047e386a38f9fc03db9e8633674e4fce872"
+    },
+    {
+      "path": "check_three_moment_quotient.py",
+      "bytes": 5011,
+      "sha256": "3b97f697ea967ea2f8a846dd3a78b2347c819ad3fbe030c2c04a88bd636c07dc"
+    },
+    {
+      "path": "exact-checks.json",
+      "bytes": 1532,
+      "sha256": "b7d1a9f03f278fc28223e36634338dfea63c8c70a73bc5bef8cddebe3ed7cb52"
+    }
+  ],
+  "publication_note": "Reviewed-version hashes identify the pre-publication review snapshots. PUBLICATION_PROVENANCE.json in the parent directory binds cosmetic header revisions to published bytes; mathematical bodies are unchanged.",
+  "publication_artifacts": [
+    {
+      "path": "ACTUAL_SADDLE_COMMUTATOR_WORDS_ZH.md",
+      "bytes": 4498,
+      "sha256": "b6da469bcde8aa9034669496965ba904083be070d50f1d9760f4e0e3d1238cef"
+    },
+    {
+      "path": "EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "bytes": 13716,
+      "sha256": "1dfd8a73cf42011b44ff48c41408948213dfc8c3d318324b03d66285df3909b5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1354,
+      "sha256": "5175d36de808757f9cedc03ba41b254f9412f32c3212e2051b714e27a7cc6c83"
+    },
+    {
+      "path": "check_three_moment_quotient.py",
+      "bytes": 5127,
+      "sha256": "11c023504141a42940451346b9813d1e4303dcec63deb5885cf66c2141bd7920"
+    },
+    {
+      "path": "exact-checks.json",
+      "bytes": 1532,
+      "sha256": "b7d1a9f03f278fc28223e36634338dfea63c8c70a73bc5bef8cddebe3ed7cb52"
+    }
+  ]
+}

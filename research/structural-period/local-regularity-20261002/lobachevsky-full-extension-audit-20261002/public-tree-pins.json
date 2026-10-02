@@ -1,0 +1,54 @@
+{
+  "source_commit": "99b8396f970dfc50841b512b34f04c749e02f72c",
+  "tree_truncated": false,
+  "entries": [
+    {
+      "path": "research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32cc93533a10bc7f66e7ceed4134ba7407d8efb4",
+      "size": 14233,
+      "url": "https://api.github.com/repos/proffitteoy/Lobachevsky/git/blobs/32cc93533a10bc7f66e7ceed4134ba7407d8efb4"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/period-geometry/EXACT_PERIOD_AND_SHEET_ACCESS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1133ccfcf6ab7f6d67749ef9376f5c01048e42c",
+      "size": 14786,
+      "url": "https://api.github.com/repos/proffitteoy/Lobachevsky/git/blobs/c1133ccfcf6ab7f6d67749ef9376f5c01048e42c"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "211bd7134a6a127b66c2a37ac12de514b7e3aa7e",
+      "size": 20715,
+      "url": "https://api.github.com/repos/proffitteoy/Lobachevsky/git/blobs/211bd7134a6a127b66c2a37ac12de514b7e3aa7e"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/ray-recovery/PEARSON_SOURCE_ORIGINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ec6e8c3b23306c7ab5671853dd21b773e9f4ef1",
+      "size": 21788,
+      "url": "https://api.github.com/repos/proffitteoy/Lobachevsky/git/blobs/9ec6e8c3b23306c7ab5671853dd21b773e9f4ef1"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/section9-review/SECTION9_FOCUSED_REVIEW.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "066bac43c9fe4759bb222c260cfc7dca432b9e20",
+      "size": 10544,
+      "url": "https://api.github.com/repos/proffitteoy/Lobachevsky/git/blobs/066bac43c9fe4759bb222c260cfc7dca432b9e20"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/sheet-access/ACTUAL_LOCAL_MONODROMY_AND_SHEET_ACCESS_ZH.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76c6fac0cfa1a746ae43068284a28fbdf018f787",
+      "size": 18815,
+      "url": "https://api.github.com/repos/proffitteoy/Lobachevsky/git/blobs/76c6fac0cfa1a746ae43068284a28fbdf018f787"
+    }
+  ]
+}
