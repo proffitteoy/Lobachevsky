@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-02",
+  "status": "Theorems A-B and upper-half corollaries passed independent mathematical review; producer portability-only checker replay passed",
+  "remote_writes": false,
+  "parent_supplied_repository": "proffitteoy/Lobachevsky",
+  "parent_supplied_latest_commit": "328787ec7bc334c05d4c9d6d586f9cf0f96aa500",
+  "commit_verification": "Reference provided by parent; this worker did not independently query remote state",
+  "inputs": [
+    {
+      "path": "/workspace/shared/bounded-row-content-20261002/BOUNDED_ROW_MOVING_PRIME_CONTENT_ZH.md",
+      "sha256": "2d9aa4b6ee9678943465a99cafad28a0c4ef89488c26a526a3ecdef78f9d680f"
+    },
+    {
+      "path": "/workspace/shared/jacobi-tail-arithmetic-20261002/ACTUAL_JACOBI_TAILS.md",
+      "sha256": "0b99401bbfb818016bbc3b3992c2a548875ec3883d7d19cf81a43b426e80e825"
+    }
+  ],
+  "primary_sources_opened": [
+    {
+      "author": "Doron Zeilberger",
+      "title": "A fast algorithm for proving terminating hypergeometric identities",
+      "url": "https://sites.math.rutgers.edu/~zeilberg/mamarimY/Zeilberger_y1990_p207.pdf",
+      "use": "Creative telescoping methodology; actual certificates directly checked"
+    },
+    {
+      "authors": "M. Z. Garaev, F. Luca, I. E. Shparlinski",
+      "title": "Exponential sums and congruences with factorials",
+      "url": "https://arxiv.org/pdf/math/0403424",
+      "use": "Applicability check only; no theorem imported for this family"
+    },
+    {
+      "author": "John Greene",
+      "title": "Hypergeometric functions over finite fields",
+      "url": "https://www.d.umn.edu/~jgreene/papers/Hypergeometric_Trans.pdf",
+      "use": "Prior representation applicability check; no mod-p\u00b2 lift or zero theorem assumed"
+    }
+  ],
+  "theorems_claimed": [
+    "For fixed even M>=6, sum_{m<=X,p in upper half} (1_{p|f0}+1_{p|f1}) log p = O_M(X^(7/4))",
+    "For every sufficiently large p, the actual swapped upper-half m interval has O_M(p/log p) zeros of either tail",
+    "Same weighted average bound controls truncated valuation differences and upper-half all-branch denominator term"
+  ],
+  "unproved_debts": [
+    "lower moving-prime bands",
+    "normalizer G1/G0",
+    "signed full content comparison at -log m scale",
+    "all conjugate absolute analytic budget",
+    "original conjecture"
+  ],
+  "reviewed_theorem_sha256": "46cf1c8ec99c94821dfb3938166d08ccfc7c7eabb5ffa9b23621366f75321050",
+  "independent_review_source": "/workspace/shared/audit-tail-average-20261002/AUDIT.md",
+  "publication_exclusions": [
+    "EARLY_REPORT.md: unreviewed M=4 extension and research-stage notes",
+    "derive_e1.log: redundant derivation log",
+    "__pycache__ and transient files",
+    "third-party article bodies or downloaded source documents"
+  ],
+  "final_producer_checkers_sha256": {
+    "derive_telescoper.py": "e9d81225d29bdbe862e8aa1532a330f94b6bc5bad6f874b2a0f5ec8bbe8b2aae",
+    "check_telescoper.py": "f444767578eef4a9780f1d2f3446c154de56c429104b67be6ed37c48b2423b52",
+    "check_modular_states.py": "12e3f579ec4d59ced38ca82421124cd21db46637b877fa8a08d31dfb19b2ae02"
+  }
+}

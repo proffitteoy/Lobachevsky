@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "counts": {
+    "symbolic_certificate_identities": 2,
+    "cancelled_support_point_checks": 888,
+    "exact_boundary_ratio_checks": 468,
+    "symbolic_generic_boundary_leading_coefficients": 2,
+    "limiting_eigenvectors": 3
+  },
+  "generic_boundary_leading_coefficients": [
+    {
+      "e": 0,
+      "mB_limit": "2921161*a/786432"
+    },
+    {
+      "e": 1,
+      "mB_limit": "2921161*a/786432 - 2921161/786432"
+    }
+  ],
+  "eigenbasis_determinant": "-545161671625/28311552",
+  "source_hashes": {
+    "AVERAGED_UPPER_HALF_THEOREM.md": "46cf1c8ec99c94821dfb3938166d08ccfc7c7eabb5ffa9b23621366f75321050",
+    "check_telescoper.py": "f444767578eef4a9780f1d2f3446c154de56c429104b67be6ed37c48b2423b52",
+    "telescoper_e0.json": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+    "telescoper_e1.json": "c4d71b2f2cc42fac49a707bd3c4b5224aa7f6c34e7416a1f764d4756f0ceca0c"
+  },
+  "proof_scope": "Exact identities and finite support/ratio replay only. The all-order root counting is independently justified in AUDIT.md."
+}

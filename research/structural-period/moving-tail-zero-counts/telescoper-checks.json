@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scope": "symbolic certificate identities and finite recurrence replay, not the counting theorem proof",
+  "counts": {
+    "symbolic_certificates": 2,
+    "integer_tail_recurrences": 1386,
+    "boundary_ratios": 1220,
+    "source_limits": 10
+  }
+}

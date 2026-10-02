@@ -1,0 +1,111 @@
+{
+  "status": "sealed after independent review and portable-checker replays",
+  "date": "2026-10-02",
+  "package_root": "/workspace/shared/moving-tail-zero-counts-publication-20261002",
+  "scope": "Authored proof, code, checks, audit and provenance only. Primary-source links are cited; no third-party article body is included.",
+  "theorem_scope": "Fixed even M>=6; actual upper-half weighted zero count O_M(X^(7/4)) and prime-uniform swapped zero count O_M(p/log p). Truncated all-branch upper-half denominator consequence only.",
+  "retained_unproved_costs": [
+    "lower moving-prime bands",
+    "normalizer numerator G1/G0",
+    "all conjugate absolute analytic costs",
+    "signed -log m row-comparison threshold",
+    "exceptional winning subsequences and original conjecture"
+  ],
+  "exclude_everything_not_listed": true,
+  "files": [
+    {
+      "relative_path": "AVERAGED_UPPER_HALF_THEOREM.md",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/AVERAGED_UPPER_HALF_THEOREM.md",
+      "sha256": "46cf1c8ec99c94821dfb3938166d08ccfc7c7eabb5ffa9b23621366f75321050",
+      "size_bytes": 18446
+    },
+    {
+      "relative_path": "PROVENANCE.json",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/PROVENANCE.json",
+      "sha256": "24d0d1d771d8d05ab9cd6fe994ae3f3f21a0d0d386cd0140b2047c3020364743",
+      "size_bytes": 3096
+    },
+    {
+      "relative_path": "README.md",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/README.md",
+      "sha256": "0edfc9ea18f247a077e4becc6611da3adf525bcdb0b42a657efb340e16857bf4",
+      "size_bytes": 2670
+    },
+    {
+      "relative_path": "check_modular_states.py",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/check_modular_states.py",
+      "sha256": "12e3f579ec4d59ced38ca82421124cd21db46637b877fa8a08d31dfb19b2ae02",
+      "size_bytes": 4887
+    },
+    {
+      "relative_path": "check_telescoper.py",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/check_telescoper.py",
+      "sha256": "f444767578eef4a9780f1d2f3446c154de56c429104b67be6ed37c48b2423b52",
+      "size_bytes": 2007
+    },
+    {
+      "relative_path": "derive_telescoper.py",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/derive_telescoper.py",
+      "sha256": "e9d81225d29bdbe862e8aa1532a330f94b6bc5bad6f874b2a0f5ec8bbe8b2aae",
+      "size_bytes": 1176
+    },
+    {
+      "relative_path": "independent_audit/AUDIT.md",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/independent_audit/AUDIT.md",
+      "sha256": "a5174c9e35c1f095a1ab8b34e13e3355244968e2c50d813f31123dce87cdb302",
+      "size_bytes": 16156
+    },
+    {
+      "relative_path": "independent_audit/PROVENANCE.json",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/independent_audit/PROVENANCE.json",
+      "sha256": "9010a2d6abe7a17eb4283b858e2454051c936ec5e3eb6d77609fbfcfb6696954",
+      "size_bytes": 2875
+    },
+    {
+      "relative_path": "independent_audit/SHA256SUMS",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/independent_audit/SHA256SUMS",
+      "sha256": "7abcca05e73bb33df42d6e55e1a8462c0eda5c306b3452f6443861e6d480cbd0",
+      "size_bytes": 334
+    },
+    {
+      "relative_path": "independent_audit/independent-checks.json",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/independent_audit/independent-checks.json",
+      "sha256": "9e89e791361ac2617f1cb92915184a93f34445640f58a032ac7d67c064bce3b3",
+      "size_bytes": 1062
+    },
+    {
+      "relative_path": "independent_audit/independent_check.py",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/independent_audit/independent_check.py",
+      "sha256": "928245d2c3dd9f240ea625ba90e52b08f92cfb17fd04f6c3dcd24b08df5a2bea",
+      "size_bytes": 3274
+    },
+    {
+      "relative_path": "modular-state-checks.json",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/modular-state-checks.json",
+      "sha256": "e158a69df10f121abe7fea69132a1dd2697cc66f5b84b53d8538f556b0801963",
+      "size_bytes": 411
+    },
+    {
+      "relative_path": "telescoper-checks.json",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/telescoper-checks.json",
+      "sha256": "20a52a2ba411e1d249b0242367db4a93496d9573ace29b60a39d496dc5c5ad68",
+      "size_bytes": 273
+    },
+    {
+      "relative_path": "telescoper_e0.json",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/telescoper_e0.json",
+      "sha256": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+      "size_bytes": 3063
+    },
+    {
+      "relative_path": "telescoper_e1.json",
+      "source_path": "/workspace/shared/moving-tail-zero-counts-publication-20261002/telescoper_e1.json",
+      "sha256": "c4d71b2f2cc42fac49a707bd3c4b5224aa7f6c34e7416a1f764d4756f0ceca0c",
+      "size_bytes": 3243
+    }
+  ],
+  "additional_manifest_files": [
+    "PUBLICATION_ALLOWLIST.json",
+    "SHA256SUMS"
+  ]
+}

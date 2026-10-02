@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "scope": "finite exact checks only; no extrapolated prime density",
+  "counts": {
+    "boundary_units": 50334,
+    "states": 50056,
+    "interval_equivalences": 27068,
+    "p2_domination": 25167,
+    "finite_transfer_determinants": 4284,
+    "limiting_determinants": 105,
+    "old_examples": 2
+  },
+  "conductors": [
+    6,
+    8,
+    12,
+    18,
+    24
+  ],
+  "prime_ceiling": 1200
+}
