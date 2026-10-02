@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "complete_truncation_correction": 452,
+    "endpoint_correction": 6,
+    "euler_polynomial": 346,
+    "forcing_polynomial": 492,
+    "fourier_p2": 1384,
+    "rational_3f2": 492,
+    "unit_block_terms": 34932
+  },
+  "scope": "finite verification only; proofs are separate",
+  "status": "passed"
+}

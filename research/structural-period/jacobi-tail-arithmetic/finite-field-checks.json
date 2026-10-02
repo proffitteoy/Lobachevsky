@@ -1,0 +1,189 @@
+{
+  "counts": {
+    "extension_fourier_p2": 106,
+    "extension_greene_tail_mod_p": 106,
+    "extension_teichmueller": 264
+  },
+  "extension_samples": [
+    {
+      "J": 1,
+      "Q": 25,
+      "e": 0,
+      "greene_lift_mod_p2": [
+        0,
+        0
+      ],
+      "m": 1,
+      "p": 5,
+      "tail_mod_p2": 0
+    },
+    {
+      "J": 1,
+      "Q": 25,
+      "e": 1,
+      "greene_lift_mod_p2": [
+        12,
+        0
+      ],
+      "m": 1,
+      "p": 5,
+      "tail_mod_p2": 12
+    },
+    {
+      "J": 2,
+      "Q": 25,
+      "e": 0,
+      "greene_lift_mod_p2": [
+        4,
+        0
+      ],
+      "m": 2,
+      "p": 5,
+      "tail_mod_p2": 24
+    },
+    {
+      "J": 2,
+      "Q": 25,
+      "e": 1,
+      "greene_lift_mod_p2": [
+        20,
+        0
+      ],
+      "m": 2,
+      "p": 5,
+      "tail_mod_p2": 0
+    },
+    {
+      "J": 3,
+      "Q": 49,
+      "e": 0,
+      "greene_lift_mod_p2": [
+        3,
+        0
+      ],
+      "m": 3,
+      "p": 7,
+      "tail_mod_p2": 3
+    },
+    {
+      "J": 3,
+      "Q": 49,
+      "e": 1,
+      "greene_lift_mod_p2": [
+        26,
+        0
+      ],
+      "m": 3,
+      "p": 7,
+      "tail_mod_p2": 19
+    },
+    {
+      "J": 4,
+      "Q": 49,
+      "e": 0,
+      "greene_lift_mod_p2": [
+        19,
+        0
+      ],
+      "m": 4,
+      "p": 7,
+      "tail_mod_p2": 33
+    },
+    {
+      "J": 4,
+      "Q": 49,
+      "e": 1,
+      "greene_lift_mod_p2": [
+        6,
+        0
+      ],
+      "m": 4,
+      "p": 7,
+      "tail_mod_p2": 6
+    },
+    {
+      "J": 6,
+      "Q": 121,
+      "e": 0,
+      "greene_lift_mod_p2": [
+        83,
+        0
+      ],
+      "m": 6,
+      "p": 11,
+      "tail_mod_p2": 83
+    },
+    {
+      "J": 6,
+      "Q": 121,
+      "e": 1,
+      "greene_lift_mod_p2": [
+        75,
+        0
+      ],
+      "m": 6,
+      "p": 11,
+      "tail_mod_p2": 31
+    }
+  ],
+  "matched_completion_examples": [
+    {
+      "J": 16,
+      "e": 0,
+      "extra_unit_block": 15,
+      "full_matched_3f2": 15,
+      "m": 7,
+      "normalized_tail": 0,
+      "p": 137
+    },
+    {
+      "J": 16,
+      "e": 1,
+      "extra_unit_block": 57,
+      "full_matched_3f2": 125,
+      "m": 7,
+      "normalized_tail": 68,
+      "p": 137
+    },
+    {
+      "J": 36,
+      "e": 0,
+      "extra_unit_block": 64,
+      "full_matched_3f2": 62,
+      "m": 24,
+      "normalized_tail": 357,
+      "p": 359
+    },
+    {
+      "J": 36,
+      "e": 1,
+      "extra_unit_block": 137,
+      "full_matched_3f2": 137,
+      "m": 24,
+      "normalized_tail": 0,
+      "p": 359
+    }
+  ],
+  "prime_field_failed_lift_examples": [
+    {
+      "J": 2,
+      "M": 8,
+      "e": 0,
+      "greene_lift_mod_p2": 51,
+      "m": 1,
+      "p": 11,
+      "tail_mod_p2": 95
+    },
+    {
+      "J": 2,
+      "M": 8,
+      "e": 1,
+      "greene_lift_mod_p2": 6,
+      "m": 1,
+      "p": 11,
+      "tail_mod_p2": 50
+    }
+  ],
+  "scope": "Finite verification, not a distribution theorem",
+  "status": "passed"
+}

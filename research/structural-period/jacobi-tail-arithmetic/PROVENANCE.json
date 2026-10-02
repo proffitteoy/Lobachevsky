@@ -1,0 +1,82 @@
+{
+  "date": "2026-10-02",
+  "title": "Actual moving Jacobi tails: finite-field representations and the precise Frobenius obstruction",
+  "status": "All-order identities with proofs; finite implementation checks passed; no distribution theorem or Milnor proof claimed",
+  "remote_writes": false,
+  "input_commit": "7d6d0aff6874970e4dd1c2956160ddc928ada9eb",
+  "inputs": [
+    {
+      "path": "/workspace/shared/bounded-row-content-20261002/BOUNDED_ROW_MOVING_PRIME_CONTENT_ZH.md",
+      "sha256": "2d9aa4b6ee9678943465a99cafad28a0c4ef89488c26a526a3ecdef78f9d680f"
+    },
+    {
+      "path": "/workspace/shared/audit-moving-prime-20261002/INDEPENDENT_REVIEW_ZH.md",
+      "sha256": "5f56e5b79e934dc2b169796707ccd97db67dbb1ebfa1adf0ca6c823d4d5e2f37"
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": "John Greene",
+      "title": "Hypergeometric functions over finite fields",
+      "year": 1987,
+      "url": "https://www.d.umn.edu/~jgreene/papers/Hypergeometric_Trans.pdf",
+      "checked": "Definitions 3.5, 3.10; Theorem 3.13",
+      "used_for": "Exact Euler normalization; not a zero-distribution theorem"
+    },
+    {
+      "authors": "Dermot McCarthy",
+      "title": "Extending Gaussian hypergeometric series to the p-adic setting",
+      "year": 2012,
+      "url": "https://arxiv.org/abs/1204.1574",
+      "version": "v1",
+      "checked": "Theorem 2.3",
+      "used_for": "Applicability boundary for mod-p² classical/finite-field comparisons"
+    },
+    {
+      "authors": "Frits Beukers, Masha Vlasenko",
+      "title": "Dwork Crystals I",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/1903.11155",
+      "version": "v4",
+      "checked": "Theorems 4.3 and 5.3",
+      "used_for": "Unit-root/Hasse-Witt invertibility hypotheses"
+    },
+    {
+      "authors": "Michael Allen, Brian Grove, Ling Long, Fang-Ting Tu",
+      "title": "The explicit hypergeometric-modularity method I",
+      "year": 2025,
+      "url": "https://www.math.lsu.edu/~llong/EHMM1.pdf",
+      "doi": "10.1016/j.aim.2025.110411",
+      "checked": "Section 2.1 primitive definition; Section 5.2 and Lemma 5.4",
+      "used_for": "General-lower-parameter Dwork hypotheses and ordinarity limitation"
+    },
+    {
+      "authors": "Neelam Saikia",
+      "title": "Zeros of hypergeometric functions in the p-adic setting",
+      "url": "https://arxiv.org/abs/2012.11173",
+      "version": "v2",
+      "checked": "Definition 1.1, prescribed parameter families, Theorem 2.1",
+      "used_for": "Actual zero theorems have parameter patterns not matched by our moving family"
+    },
+    {
+      "authors": "Eric Delaygue, Tanguy Rivoal, Julien Roques",
+      "title": "On Dwork's p-adic formal congruences theorem and hypergeometric mirror maps",
+      "url": "https://arxiv.org/abs/1309.5902",
+      "checked": "Theorem 4 in Section 5",
+      "used_for": "Formal sequence congruence hypotheses; no automatic cutoff or cross-prime conclusion"
+    }
+  ],
+  "verification_commands": [
+    "python check_tail_representations.py",
+    "python check_finite_field_normalization.py",
+    "python -m py_compile check_tail_representations.py check_finite_field_normalization.py"
+  ],
+  "methodology": "All new all-order assertions have direct coefficient, character-orthogonality, or Pochhammer valuation proofs. Numerical checks only verify examples and implementations. Source snapshots and full local artifact snapshots retained separately in functions.store.",
+  "independent_audit": {
+    "path": "AUDIT.md",
+    "scope": "Sections 3-5: prime-power finite-field identities, Greene normalization, mod-p² Fourier extraction, second unit block; broader literature survey excluded",
+    "verdict": "No required correction found; both checkers passed",
+    "manuscript_sha256": "0b99401bbfb818016bbc3b3992c2a548875ec3883d7d19cf81a43b426e80e825",
+    "audit_sha256": "8aa4452a2e81bf3b38d7f603fa8c1bbcfb02ce8e731aa1ac0c6330243ecb978f"
+  }
+}
