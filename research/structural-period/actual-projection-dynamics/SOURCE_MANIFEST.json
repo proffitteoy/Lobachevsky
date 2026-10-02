@@ -1,0 +1,50 @@
+[
+  {
+    "path": "proof/lemmas/02-algebraic-approximation.md",
+    "local_path": "sources/02-algebraic-approximation.md",
+    "url": "https://github.com/proffitteoy/Lobachevsky/blob/94fed8a6b46f5a982b58cf709dfa53c2b9529525/proof/lemmas/02-algebraic-approximation.md",
+    "git_blob_sha": "ca188b85a0e72b0b54eb151947fd6e5b6e8c81e6",
+    "sha256": "4b2057c82f05ed29f963557e3550dd7e04f15d0c3f41ff376ea099492d0642c7",
+    "bytes": 2257
+  },
+  {
+    "path": "proof/lemmas/03-rodrigues-family.md",
+    "local_path": "sources/03-rodrigues-family.md",
+    "url": "https://github.com/proffitteoy/Lobachevsky/blob/94fed8a6b46f5a982b58cf709dfa53c2b9529525/proof/lemmas/03-rodrigues-family.md",
+    "git_blob_sha": "2ee1765df41ab2fa6af053c1444b03784c6c4b27",
+    "sha256": "e30188c94594b5776b66d16b4df63c0f6356c22317756f77129d7ce099e8b90c",
+    "bytes": 5787
+  },
+  {
+    "path": "research/routes/rodrigues-arithmetic.md",
+    "local_path": "sources/rodrigues-arithmetic.md",
+    "url": "https://github.com/proffitteoy/Lobachevsky/blob/94fed8a6b46f5a982b58cf709dfa53c2b9529525/research/routes/rodrigues-arithmetic.md",
+    "git_blob_sha": "aaeb7d752dd8e2607ae8bf143918ea8b0fe82adc",
+    "sha256": "95968e8174b0754f8d3bce59d4f28024a5ef5e978cd9d7b641d2eedb82b6688d",
+    "bytes": 12804
+  },
+  {
+    "path": "research/structural-period/unit-directional-projection/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md",
+    "local_path": "sources/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md",
+    "url": "https://github.com/proffitteoy/Lobachevsky/blob/94fed8a6b46f5a982b58cf709dfa53c2b9529525/research/structural-period/unit-directional-projection/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md",
+    "git_blob_sha": "8f5a74a4bbc960a8e07b1ed4617b93ef693f522e",
+    "sha256": "d51e16367d8382a98078232c54601f0959e998925e7bb8f395d37b1c4a005b62",
+    "bytes": 14606
+  },
+  {
+    "path": "research/structural-period/unit-directional-projection/INDEPENDENT_UNIT_PROJECTION_REVIEW_ZH.md",
+    "local_path": "sources/INDEPENDENT_UNIT_PROJECTION_REVIEW_ZH.md",
+    "url": "https://github.com/proffitteoy/Lobachevsky/blob/94fed8a6b46f5a982b58cf709dfa53c2b9529525/research/structural-period/unit-directional-projection/INDEPENDENT_UNIT_PROJECTION_REVIEW_ZH.md",
+    "git_blob_sha": "c0f6b290619903d151d92f4752b737e4fef0214a",
+    "sha256": "fb987df5f2798a6b69d0c92646522f2b4de88c66a5410e49c759a6978a210d0b",
+    "bytes": 17740
+  },
+  {
+    "path": "research/structural-period/ray-sheet-research/ORIGINAL_TARGET_GAP_MAP_ZH.md",
+    "local_path": "sources/ORIGINAL_TARGET_GAP_MAP_ZH.md",
+    "url": "https://github.com/proffitteoy/Lobachevsky/blob/94fed8a6b46f5a982b58cf709dfa53c2b9529525/research/structural-period/ray-sheet-research/ORIGINAL_TARGET_GAP_MAP_ZH.md",
+    "git_blob_sha": "146bf4ad11195a4ac73367509c9b628bfe5d5955",
+    "sha256": "aa4bb3b28a869f4cdad5c4cdd203b5bcdee7e2299a9f6aeeedc3def1c7b05c20",
+    "bytes": 4268
+  }
+]
