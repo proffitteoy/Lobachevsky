@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-02",
+  "input_current_main_identifier_supplied_by_parent": "240b4ba75996e05bf32afcfe8ffc8dc0bce8b4be",
+  "input_snapshot_stated_base": "94fed8a6b46f5a982b58cf709dfa53c2b9529525",
+  "remote_verified_in_this_task": false,
+  "input_sha256": {
+    "actual-projection-dynamics/ACTUAL_RODRIGUES_UNIT_RETURN_AND_RECURRENCE_ZH.md": "ffcbbbe0406be18db457ea2baeca1967863d86ed4f0152c5bcd5482337738e2d",
+    "actual-projection-dynamics/sources/rodrigues-arithmetic.md": "95968e8174b0754f8d3bce59d4f28024a5ef5e978cd9d7b641d2eedb82b6688d",
+    "actual-projection-dynamics/sources/02-algebraic-approximation.md": "4b2057c82f05ed29f963557e3550dd7e04f15d0c3f41ff376ea099492d0642c7",
+    "actual-projection-dynamics/sources/03-rodrigues-family.md": "e30188c94594b5776b66d16b4df63c0f6356c22317756f77129d7ce099e8b90c",
+    "actual-projection-dynamics/sources/ORIGINAL_TARGET_GAP_MAP_ZH.md": "aa4bb3b28a869f4cdad5c4cdd203b5bcdee7e2299a9f6aeeedc3def1c7b05c20"
+  },
+  "command": "python check_scalar_content.py",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "status": "passed",
+  "audit_scope": "Independent algebra/analytic claims and explicit inert-prime counterexample reviewed; final assembled artifact read by author, not separately hash-bound by reviewer."
+}
