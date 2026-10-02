@@ -1,0 +1,32 @@
+{
+  "status": "author_checked_pending_independent_audit",
+  "date_utc": "2026-10-02",
+  "parent_supplied_published_input_commit": "3b16252c05259c5c96d6bdfaccf5dc8145ec0b9e",
+  "input_scope": [
+    "reviewed adaptive-two-row main/addendum/review read before execution environment reset",
+    "scalar-content-recurrence main and checker read before execution environment reset"
+  ],
+  "remote_writes": false,
+  "files": [
+    {
+      "path": "BOUNDED_ROW_MOVING_PRIME_CONTENT_ZH.md",
+      "bytes": 13819,
+      "sha256": "2d9aa4b6ee9678943465a99cafad28a0c4ef89488c26a526a3ecdef78f9d680f"
+    },
+    {
+      "path": "check_bounded_content.py",
+      "bytes": 8864,
+      "sha256": "eeb93f52f3d829b374933222503dab891b9897b6c2ea40ccaa762f8f791a6843"
+    },
+    {
+      "path": "exact-checks.json",
+      "bytes": 1181,
+      "sha256": "1928988abd83d8dec56003712066c4913092ac183ad903ba277da4968283fc46"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1091,
+      "sha256": "5dac0ada4f529e8cd0fc6af2178e1d033e87a1e340c190e87cb61f6cf0457e4a"
+    }
+  ]
+}

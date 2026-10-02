@@ -1,0 +1,127 @@
+{
+  "status": "passed_independent_mathematical_review_and_exact_replay",
+  "date_utc": "2026-10-02",
+  "review_scope": "New identities (1)-(13), exceptions, inherited-local-formula and budget compatibility; no favorable aggregate bound or conjecture proof",
+  "remote_writes": false,
+  "original_package_modified": false,
+  "input_package_files": [
+    {
+      "path": "BOUNDED_ROW_MOVING_PRIME_CONTENT_ZH.md",
+      "bytes": 13819,
+      "sha256": "2d9aa4b6ee9678943465a99cafad28a0c4ef89488c26a526a3ecdef78f9d680f"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 1054,
+      "sha256": "822f7fb20c8663eae1ffe689a7a9fea815cdf06ee19a74bc006ef3c4f6e857d4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1091,
+      "sha256": "5dac0ada4f529e8cd0fc6af2178e1d033e87a1e340c190e87cb61f6cf0457e4a"
+    },
+    {
+      "path": "SHA256SUMS",
+      "bytes": 438,
+      "sha256": "830984ef9f5b9284294c45ad7fd68f527e975d8a8b46e5349ab333d7e15bbf3a"
+    },
+    {
+      "path": "check_bounded_content.py",
+      "bytes": 8864,
+      "sha256": "eeb93f52f3d829b374933222503dab891b9897b6c2ea40ccaa762f8f791a6843"
+    },
+    {
+      "path": "exact-checks.json",
+      "bytes": 1181,
+      "sha256": "1928988abd83d8dec56003712066c4913092ac183ad903ba277da4968283fc46"
+    }
+  ],
+  "source_commit": "3b16252c05259c5c96d6bdfaccf5dc8145ec0b9e",
+  "sources": [
+    {
+      "path": "sources/adaptive-two-row/ADAPTIVE_TWO_ROW_CONTENT_AND_SIGNED_GAIN_ZH.md",
+      "bytes": 22459,
+      "sha256": "5585f7ea6e272cb9b9c6bb677a33e40fc08db98f56381228e072d9c82c214d4b",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/3b16252c05259c5c96d6bdfaccf5dc8145ec0b9e/research/structural-period/adaptive-two-row/ADAPTIVE_TWO_ROW_CONTENT_AND_SIGNED_GAIN_ZH.md",
+      "matches_remote_SHA256SUMS": true
+    },
+    {
+      "path": "sources/adaptive-two-row/Q_ADAPTIVE_AND_ACTUAL_CONTENT_ADDENDUM_ZH.md",
+      "bytes": 6137,
+      "sha256": "9322377134c9000d7162bb50ae66ede9aa2c1f089d287390337e3c91c89817f5",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/3b16252c05259c5c96d6bdfaccf5dc8145ec0b9e/research/structural-period/adaptive-two-row/Q_ADAPTIVE_AND_ACTUAL_CONTENT_ADDENDUM_ZH.md",
+      "matches_remote_SHA256SUMS": true
+    },
+    {
+      "path": "sources/adaptive-two-row/INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 12723,
+      "sha256": "eefe5804f36b3b0b3da05e951e365ba97e7d768f88570e37f5aa73cdc8bc4d1a",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/3b16252c05259c5c96d6bdfaccf5dc8145ec0b9e/research/structural-period/adaptive-two-row/INDEPENDENT_REVIEW_ZH.md",
+      "matches_remote_SHA256SUMS": true
+    },
+    {
+      "path": "sources/scalar-content-recurrence/SCALAR_CASORATIAN_CONTENT_RECURRENCE_ZH.md",
+      "bytes": 13289,
+      "sha256": "454a90f050205676b946298985c77bfe91ca5e7b6001da0107b00d49839329dc",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/3b16252c05259c5c96d6bdfaccf5dc8145ec0b9e/research/structural-period/scalar-content-recurrence/SCALAR_CASORATIAN_CONTENT_RECURRENCE_ZH.md",
+      "matches_remote_SHA256SUMS": true
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "sympy": "1.14.0"
+  },
+  "original_replay_output_byte_identical": true,
+  "enhanced_counts": {
+    "enhanced_global_decomposition_hnf_matrix_equalities": 502,
+    "enhanced_actual_content_hnf_matrix_equalities": 12910,
+    "enhanced_actual_denominator_hnf_matrix_equalities": 13816,
+    "enhanced_upper_half_scalar_ideal_matrix_equalities": 6816,
+    "coefficient_identity_and_exact_gcd": 100,
+    "complete_finite_sum_identity": 251,
+    "local_p2_all_branch_ideal_formula": 6455,
+    "upper_half_q_independence": 3408,
+    "unrestricted_large_prime_denominator_formula": 6908,
+    "global_numerator_denominator_decomposition": 251,
+    "small_prime_remainder_support_and_bound": 251,
+    "cyclotomic_automorphism_identity": 6908
+  },
+  "zero_numerator_edge_cases": 33,
+  "outputs": [
+    {
+      "path": "INDEPENDENT_REVIEW_ZH.md",
+      "bytes": 10717,
+      "sha256": "5f56e5b79e934dc2b169796707ccd97db67dbb1ebfa1adf0ca6c823d4d5e2f37"
+    },
+    {
+      "path": "check_enhanced_bounded_content.py",
+      "bytes": 3225,
+      "sha256": "aac7189327b9a9fc4d7cc36c176eb4d03f63880be03aea142e02b8c5cad647f3"
+    },
+    {
+      "path": "check_zero_numerator_edge.py",
+      "bytes": 1411,
+      "sha256": "b6bfd98694989ee52f98b89bc6e8ed88481135a6b013d38f4f836c3c04ab186d"
+    },
+    {
+      "path": "enhanced-checks.json",
+      "bytes": 1433,
+      "sha256": "7f2821fca5a68d38f726fb5093ed297b6d32d38342679d696ec58328b8e438ab"
+    },
+    {
+      "path": "exact-checks.json",
+      "bytes": 1181,
+      "sha256": "1928988abd83d8dec56003712066c4913092ac183ad903ba277da4968283fc46"
+    },
+    {
+      "path": "replay_check_bounded_content.py",
+      "bytes": 8864,
+      "sha256": "eeb93f52f3d829b374933222503dab891b9897b6c2ea40ccaa762f8f791a6843"
+    },
+    {
+      "path": "zero-numerator-edge-checks.json",
+      "bytes": 2139,
+      "sha256": "be5e2ee6f0ba47e487908c34314788f644b8461019ca2d8e1dd54a832bf2ec8c"
+    }
+  ]
+}

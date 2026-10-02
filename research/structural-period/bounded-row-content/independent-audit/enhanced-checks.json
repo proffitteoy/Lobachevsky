@@ -1,0 +1,52 @@
+{
+  "status": "pass",
+  "counts": {
+    "enhanced_global_decomposition_hnf_matrix_equalities": 502,
+    "enhanced_actual_content_hnf_matrix_equalities": 12910,
+    "enhanced_actual_denominator_hnf_matrix_equalities": 13816,
+    "enhanced_upper_half_scalar_ideal_matrix_equalities": 6816,
+    "coefficient_identity_and_exact_gcd": 100,
+    "complete_finite_sum_identity": 251,
+    "local_p2_all_branch_ideal_formula": 6455,
+    "upper_half_q_independence": 3408,
+    "unrestricted_large_prime_denominator_formula": 6908,
+    "global_numerator_denominator_decomposition": 251,
+    "small_prime_remainder_support_and_bound": 251,
+    "cyclotomic_automorphism_identity": 6908
+  },
+  "samples": [
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "m": 7,
+      "p": 137,
+      "T": 170,
+      "J": 16,
+      "A_mod_p": 32,
+      "Z_mod_p": 86,
+      "L0_mod_p2": 16851,
+      "L1_mod_p2": 12274,
+      "content_norm_ratio_p_valuation": -2
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        0
+      ],
+      "m": 24,
+      "p": 359,
+      "T": 578,
+      "J": 36,
+      "A_mod_p": 208,
+      "Z_mod_p": 260,
+      "L0_mod_p2": 552,
+      "L1_mod_p2": 7180,
+      "content_norm_ratio_p_valuation": 2
+    }
+  ],
+  "warning": "Finite conformance checks only. All-order local identities are proved in the report. No asymptotic content estimate, density, winning subsequence, or original conjecture is inferred."
+}
