@@ -1,0 +1,55 @@
+{"kind": "source_hashes_verified", "hashes": {"EVEN_SINGLE_ODD_PRIME_THEOREM.md": "989716a798b4d8ccf2018dc4eb9dd119c913f4a59037e62de662689e3c075c7c", "check_even_single_prime.py": "41b436bf5d222bc6c3595215217e106591e3412e0cf92019acfc26187f43d8a1"}}
+{"kind": "weight_factorization_exact", "bands": {"5": 1, "3": -3, "1": 2, "-1": 2, "-3": -3, "-5": 1}}
+{"kind": "stencil_and_range_identity", "tested_m": [3, 5, 6, 9, 10, 12, 15, 20, 27, 28, 33]}
+{"kind": "exceptional_bloch_determinant", "determinant": "3*(z**2 - 3*z + 1)*(z**2 + z + 1)/z", "dyadic_orders_through": 1024}
+{"kind": "rectangular_rank", "p": 3, "m": 3, "rank": 2}
+{"kind": "rectangular_rank", "p": 3, "m": 6, "rank": 5}
+{"kind": "rectangular_rank", "p": 3, "m": 9, "rank": 8}
+{"kind": "rectangular_rank", "p": 3, "m": 15, "rank": 14}
+{"kind": "rectangular_rank", "p": 3, "m": 24, "rank": 23}
+{"kind": "rectangular_rank", "p": 3, "m": 81, "rank": 80}
+{"kind": "rectangular_rank", "p": 5, "m": 5, "rank": 4}
+{"kind": "rectangular_rank", "p": 5, "m": 10, "rank": 9}
+{"kind": "rectangular_rank", "p": 5, "m": 25, "rank": 24}
+{"kind": "rectangular_rank", "p": 5, "m": 40, "rank": 39}
+{"kind": "rectangular_rank", "p": 7, "m": 7, "rank": 6}
+{"kind": "rectangular_rank", "p": 7, "m": 21, "rank": 20}
+{"kind": "rectangular_rank", "p": 7, "m": 56, "rank": 55}
+{"kind": "rectangular_rank", "p": 11, "m": 22, "rank": 21}
+{"kind": "rectangular_rank", "p": 13, "m": 39, "rank": 38}
+{"kind": "full_input_corrected_rectangular_map", "M": 6, "e": 1, "p": 3, "k": 1, "rows": 4, "columns": 2, "rank": 2, "tail_period": 4}
+{"kind": "full_input_corrected_rectangular_map", "M": 12, "e": 2, "p": 3, "k": 1, "rows": 8, "columns": 4, "rank": 4, "tail_period": 8}
+{"kind": "full_input_corrected_rectangular_map", "M": 24, "e": 3, "p": 3, "k": 1, "rows": 16, "columns": 8, "rank": 8, "tail_period": 16}
+{"kind": "full_input_corrected_rectangular_map", "M": 48, "e": 4, "p": 3, "k": 1, "rows": 32, "columns": 16, "rank": 16, "tail_period": 32}
+{"kind": "full_input_corrected_rectangular_map", "M": 18, "e": 1, "p": 3, "k": 2, "rows": 12, "columns": 6, "rank": 6, "tail_period": 12}
+{"kind": "full_input_corrected_rectangular_map", "M": 36, "e": 2, "p": 3, "k": 2, "rows": 24, "columns": 12, "rank": 12, "tail_period": 24}
+{"kind": "full_input_corrected_rectangular_map", "M": 54, "e": 1, "p": 3, "k": 3, "rows": 36, "columns": 18, "rank": 18, "tail_period": 36}
+{"kind": "full_input_corrected_rectangular_map", "M": 10, "e": 1, "p": 5, "k": 1, "rows": 8, "columns": 4, "rank": 4, "tail_period": 4}
+{"kind": "full_input_corrected_rectangular_map", "M": 20, "e": 2, "p": 5, "k": 1, "rows": 16, "columns": 8, "rank": 8, "tail_period": 8}
+{"kind": "full_input_corrected_rectangular_map", "M": 40, "e": 3, "p": 5, "k": 1, "rows": 32, "columns": 16, "rank": 16, "tail_period": 16}
+{"kind": "full_input_corrected_rectangular_map", "M": 50, "e": 1, "p": 5, "k": 2, "rows": 40, "columns": 20, "rank": 20, "tail_period": 20}
+{"kind": "full_input_corrected_rectangular_map", "M": 100, "e": 2, "p": 5, "k": 2, "rows": 80, "columns": 40, "rank": 40, "tail_period": 40}
+{"kind": "full_input_corrected_rectangular_map", "M": 14, "e": 1, "p": 7, "k": 1, "rows": 12, "columns": 6, "rank": 6, "tail_period": 4}
+{"kind": "full_input_corrected_rectangular_map", "M": 28, "e": 2, "p": 7, "k": 1, "rows": 24, "columns": 12, "rank": 12, "tail_period": 8}
+{"kind": "full_input_corrected_rectangular_map", "M": 98, "e": 1, "p": 7, "k": 2, "rows": 84, "columns": 42, "rank": 42, "tail_period": 28}
+{"kind": "full_input_corrected_rectangular_map", "M": 22, "e": 1, "p": 11, "k": 1, "rows": 20, "columns": 10, "rank": 10, "tail_period": 4}
+{"kind": "full_input_corrected_rectangular_map", "M": 52, "e": 2, "p": 13, "k": 1, "rows": 48, "columns": 24, "rank": 24, "tail_period": 8}
+{"kind": "original_product_full_rank", "M": 6, "field_degree": 4, "dimension": 1, "rank": 1, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 10, "field_degree": 8, "dimension": 2, "rank": 2, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 12, "field_degree": 8, "dimension": 2, "rank": 2, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 18, "field_degree": 12, "dimension": 3, "rank": 3, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 20, "field_degree": 16, "dimension": 4, "rank": 4, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 24, "field_degree": 16, "dimension": 4, "rank": 4, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 28, "field_degree": 24, "dimension": 6, "rank": 6, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 36, "field_degree": 24, "dimension": 6, "rank": 6, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 40, "field_degree": 32, "dimension": 8, "rank": 8, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 48, "field_degree": 32, "dimension": 8, "rank": 8, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 54, "field_degree": 36, "dimension": 9, "rank": 9, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 56, "field_degree": 48, "dimension": 12, "rank": 12, "covered_by_theorem": true, "cotangent_identity_via_polynomial_inverse": true}
+{"kind": "original_product_full_rank", "M": 72, "field_degree": 48, "dimension": 12, "rank": 12, "covered_by_theorem": true}
+{"kind": "original_product_full_rank", "M": 100, "field_degree": 80, "dimension": 20, "rank": 20, "covered_by_theorem": true}
+{"kind": "original_product_full_rank", "M": 108, "field_degree": 72, "dimension": 18, "rank": 18, "covered_by_theorem": true}
+{"kind": "original_product_full_rank", "M": 192, "field_degree": 128, "dimension": 32, "rank": 32, "covered_by_theorem": true}
+{"kind": "defect_residue_regressions", "primes": [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149]}
+{"kind": "source_hashes_unchanged"}
+{"status": "PASS", "checks": 54}

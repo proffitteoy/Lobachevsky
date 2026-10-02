@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-02",
+  "scope": "Independently accepted local d=2 rational coefficient injectivity for M=2^e p^k, e,k>=1, p odd prime. Together with earlier theorems: every M>=3 with at most one odd prime divisor.",
+  "path_base": "repository root",
+  "inputs": [
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md",
+      "sha256": "251f6c4fa4b8b99e77f77776ee5b5fea3fe45c930f34dae9655711a14a6749dd",
+      "git_blob_sha": "3762e76236960d9c3bea53a77eb0124495ba97c6",
+      "bytes": 7168,
+      "source_commit": "a31c272f7930e99728c074f1185f31b388ada9ae"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-independent-audit-20261002/AUDIT.md",
+      "sha256": "122569c61490e5fe0d21a096e8ebb13c6ecac80c8e7c8819ec74610d3618b1ad",
+      "git_blob_sha": "00eb644f6cd37a5a3dc27c20d4817f602d35d148",
+      "bytes": 15175,
+      "source_commit": "a31c272f7930e99728c074f1185f31b388ada9ae"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md",
+      "sha256": "bb640ad7e7df7fb86605742d045d09c0a939971938f3e8d443b013cbf4dbf4b3",
+      "git_blob_sha": "e01e77eb9e2d7b2c9ab178ed46292c1d9e966ecd",
+      "bytes": 12142,
+      "source_commit": "a31c272f7930e99728c074f1185f31b388ada9ae",
+      "reviewed_snapshot_sha256": "946d792a85548ac817e18cde9e0d241bd6bf33ce1dc0a10316a9f3e3b2e2203d"
+    }
+  ],
+  "outputs": [
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md",
+      "sha256": "989716a798b4d8ccf2018dc4eb9dd119c913f4a59037e62de662689e3c075c7c",
+      "bytes": 8609,
+      "reviewed_snapshot_sha256": "1442ce5b355223635fb076714e4e2a0976a4d41f8b0e4f00fdc8d0b8eb0c4c16"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/README.md",
+      "sha256": "69049ffdc5da687de7fc57b5fedc35792fd1cca0b8fba5a74d2e5a0cd68bc13c",
+      "bytes": 1409,
+      "reviewed_snapshot_sha256": "812c6952349fcd0fd43545a18e809d43ace5ef8db86c83b78f380534eaf93a74"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/check_even_single_prime.py",
+      "sha256": "41b436bf5d222bc6c3595215217e106591e3412e0cf92019acfc26187f43d8a1",
+      "bytes": 4206
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/exact-check-results.json",
+      "sha256": "154d37b8766c82465846f472840d58f263954ee419e8a1104afbd757c301ce35",
+      "bytes": 4501
+    }
+  ],
+  "independent_audit": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-independent-audit-20261002/AUDIT.md",
+  "limits": [
+    "Multiple distinct odd prime divisors remain unresolved",
+    "Original Milnor/Lobachevsky conjecture is not proved",
+    "No global connection or CDT arithmetic-cost result"
+  ]
+}

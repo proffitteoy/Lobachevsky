@@ -1,0 +1,269 @@
+{
+  "checks_passed": 52,
+  "p3_determinant": "3*(z**2 - 3*z + 1)*(z**2 + z + 1)/z",
+  "results": [
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 3,
+      "m": 3,
+      "rank": 2
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 3,
+      "m": 6,
+      "rank": 5
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 3,
+      "m": 9,
+      "rank": 8
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 3,
+      "m": 12,
+      "rank": 11
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 3,
+      "m": 27,
+      "rank": 26
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 5,
+      "m": 5,
+      "rank": 4
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 5,
+      "m": 10,
+      "rank": 9
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 5,
+      "m": 20,
+      "rank": 19
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 5,
+      "m": 25,
+      "rank": 24
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 7,
+      "m": 7,
+      "rank": 6
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 7,
+      "m": 14,
+      "rank": 13
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 7,
+      "m": 49,
+      "rank": 48
+    },
+    {
+      "kind": "rectangular_unique_up_to_constant",
+      "p": 11,
+      "m": 11,
+      "rank": 10
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 6,
+      "e": 1,
+      "p": 3,
+      "k": 1,
+      "shape": [
+        2,
+        1
+      ],
+      "rank": 1
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 12,
+      "e": 2,
+      "p": 3,
+      "k": 1,
+      "shape": [
+        4,
+        2
+      ],
+      "rank": 2
+    },
+    {
+      "kind": "original_product_equals_corrected_map",
+      "M": 12
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 24,
+      "e": 3,
+      "p": 3,
+      "k": 1,
+      "shape": [
+        8,
+        4
+      ],
+      "rank": 4
+    },
+    {
+      "kind": "original_product_equals_corrected_map",
+      "M": 24
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 48,
+      "e": 4,
+      "p": 3,
+      "k": 1,
+      "shape": [
+        16,
+        8
+      ],
+      "rank": 8
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 96,
+      "e": 5,
+      "p": 3,
+      "k": 1,
+      "shape": [
+        32,
+        16
+      ],
+      "rank": 16
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 36,
+      "e": 2,
+      "p": 3,
+      "k": 2,
+      "shape": [
+        12,
+        6
+      ],
+      "rank": 6
+    },
+    {
+      "kind": "original_product_equals_corrected_map",
+      "M": 36
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 72,
+      "e": 3,
+      "p": 3,
+      "k": 2,
+      "shape": [
+        24,
+        12
+      ],
+      "rank": 12
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 108,
+      "e": 2,
+      "p": 3,
+      "k": 3,
+      "shape": [
+        36,
+        18
+      ],
+      "rank": 18
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 20,
+      "e": 2,
+      "p": 5,
+      "k": 1,
+      "shape": [
+        8,
+        4
+      ],
+      "rank": 4
+    },
+    {
+      "kind": "original_product_equals_corrected_map",
+      "M": 20
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 40,
+      "e": 3,
+      "p": 5,
+      "k": 1,
+      "shape": [
+        16,
+        8
+      ],
+      "rank": 8
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 100,
+      "e": 2,
+      "p": 5,
+      "k": 2,
+      "shape": [
+        40,
+        20
+      ],
+      "rank": 20
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 28,
+      "e": 2,
+      "p": 7,
+      "k": 1,
+      "shape": [
+        12,
+        6
+      ],
+      "rank": 6
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 56,
+      "e": 3,
+      "p": 7,
+      "k": 1,
+      "shape": [
+        24,
+        12
+      ],
+      "rank": 12
+    },
+    {
+      "kind": "corrected_operator_full_rank",
+      "M": 196,
+      "e": 2,
+      "p": 7,
+      "k": 2,
+      "shape": [
+        84,
+        42
+      ],
+      "rank": 42
+    }
+  ],
+  "scope": "Exact regressions only. The all-e,k,p theorem rests on the written proof and requires independent audit."
+}

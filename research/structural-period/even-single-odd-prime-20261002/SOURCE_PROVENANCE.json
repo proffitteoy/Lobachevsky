@@ -1,0 +1,105 @@
+{
+  "date": "2026-10-02",
+  "repository": "proffitteoy/Lobachevsky",
+  "input_commit": "a31c272f7930e99728c074f1185f31b388ada9ae",
+  "path_base": "repository root",
+  "existing_inputs": [
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md",
+      "sha256": "251f6c4fa4b8b99e77f77776ee5b5fea3fe45c930f34dae9655711a14a6749dd",
+      "git_blob_sha": "3762e76236960d9c3bea53a77eb0124495ba97c6",
+      "bytes": 7168,
+      "source_commit": "a31c272f7930e99728c074f1185f31b388ada9ae"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-primepower-independent-audit-20261002/AUDIT.md",
+      "sha256": "122569c61490e5fe0d21a096e8ebb13c6ecac80c8e7c8819ec74610d3618b1ad",
+      "git_blob_sha": "00eb644f6cd37a5a3dc27c20d4817f602d35d148",
+      "bytes": 15175,
+      "source_commit": "a31c272f7930e99728c074f1185f31b388ada9ae"
+    },
+    {
+      "repository_path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md",
+      "sha256": "bb640ad7e7df7fb86605742d045d09c0a939971938f3e8d443b013cbf4dbf4b3",
+      "git_blob_sha": "e01e77eb9e2d7b2c9ab178ed46292c1d9e966ecd",
+      "bytes": 12142,
+      "source_commit": "a31c272f7930e99728c074f1185f31b388ada9ae",
+      "reviewed_snapshot_sha256": "946d792a85548ac817e18cde9e0d241bd6bf33ce1dc0a10316a9f3e3b2e2203d"
+    }
+  ],
+  "reviewed_to_current_changes": [
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md",
+      "reviewed_snapshot_sha256": "1442ce5b355223635fb076714e4e2a0976a4d41f8b0e4f00fdc8d0b8eb0c4c16",
+      "sha256": "66da1643255f7d833379b2cccb9b0f3a7837bc2590bb52ebcbff28c6fdbe8740",
+      "change": "Introductory review-status metadata only; mathematical body unchanged",
+      "unchanged_mathematical_body_sha256": "d982338f27aa87590c0ce82761d127eaa9ed436e336b25a66d4bbfa5ecf219df"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md",
+      "reviewed_snapshot_sha256": "66da1643255f7d833379b2cccb9b0f3a7837bc2590bb52ebcbff28c6fdbe8740",
+      "sha256": "6ad3e28e82c4cdfd99db83b5329ed6fd49f8f02e93f1c24e8f0ab66155f1e252",
+      "change": "Repository-relative source navigation only; mathematical assertions unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md",
+      "reviewed_snapshot_sha256": "6ad3e28e82c4cdfd99db83b5329ed6fd49f8f02e93f1c24e8f0ab66155f1e252",
+      "sha256": "989716a798b4d8ccf2018dc4eb9dd119c913f4a59037e62de662689e3c075c7c",
+      "change": "Repository-relative source navigation only; mathematical assertions unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/README.md",
+      "reviewed_snapshot_sha256": "812c6952349fcd0fd43545a18e809d43ace5ef8db86c83b78f380534eaf93a74",
+      "sha256": "69049ffdc5da687de7fc57b5fedc35792fd1cca0b8fba5a74d2e5a0cd68bc13c",
+      "change": "Review-status metadata only"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-independent-audit-20261002/AUDIT.md",
+      "reviewed_snapshot_sha256": "da035174b5164872fb2dbb7652ad8605eb9ed1b09f3304919ded1a3388027546",
+      "sha256": "60fc73b8dd530090dee84d00c0f15b3d8f54705c302ac049e07ed6da935a19f5",
+      "change": "Scientific provenance metadata only; reviewed proof sections unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-independent-audit-20261002/independent_checks.py",
+      "reviewed_snapshot_sha256": "cc8493566e4681e855cdda7c19a55166f13e11be379c34969f0b793775a2d029",
+      "sha256": "05de1e6f9375470d3696080d1991acf545f7a5f80db9402129f5de5f609a15e6",
+      "change": "Manuscript input fingerprint only; all mathematical checker logic unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/PROVENANCE.json",
+      "reviewed_snapshot_sha256": "cd84559ef3f9a116610974811fa078851f532a768bccfab2a1e09c54ef314e4e",
+      "sha256": "56187e26d3da26e04fcddb68384e239455237d44d190f9cb6225a50db7d28747",
+      "change": "Scientific provenance with existing repository-relative inputs, accepted scope, and separate reviewed/current fingerprints"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-independent-audit-20261002/independent-check-results.json",
+      "reviewed_snapshot_sha256": "a2808ccef7c637adf554d5bbc6d46200064258028080772c6725e0826ee34df4",
+      "sha256": "f6b92a955d0366c0daf62a6f76e595d31ac86bcde914c3074c700fbad8df30cb",
+      "change": "Rerun output changes only the input manuscript fingerprint; all mathematical checks and results unchanged"
+    },
+    {
+      "repository_path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-independent-audit-20261002/independent_checks.out",
+      "reviewed_snapshot_sha256": "348b14da8d069be9c3b6aede2636871b01e6681d895d47b3b63b7824a10933ad",
+      "sha256": "ac0f1479a943e890259b42186d4ac242a399f0e8608ccbd5fafa4d1d30160126",
+      "change": "Rerun output changes only the input manuscript fingerprint; all mathematical checks and results unchanged"
+    }
+  ],
+  "proof_mathematics_unchanged": true,
+  "checker_mathematics_unchanged": true,
+  "author_checker_byte_identical": true,
+  "exact_checks": [
+    {
+      "script": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/check_even_single_prime.py",
+      "checks": 52,
+      "status": "passed",
+      "result_difference": "None"
+    },
+    {
+      "script": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-independent-audit-20261002/independent_checks.py",
+      "checks": 54,
+      "status": "passed",
+      "result_difference": "Manuscript fingerprint only; mathematical records unchanged"
+    }
+  ],
+  "boundary": "Independently accepted local d=2 rational coefficient injectivity for M=2^e p^k, e,k>=1, p odd prime. Together with earlier theorems: every M>=3 with at most one odd prime divisor. Multiple distinct odd prime divisors remain unresolved; Original Milnor/Lobachevsky conjecture is not proved; No global connection or CDT arithmetic-cost result."
+}
