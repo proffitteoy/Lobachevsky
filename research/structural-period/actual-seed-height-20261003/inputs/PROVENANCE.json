@@ -1,0 +1,26 @@
+{
+  "original_recurrence_source_commit": "a02a963fd4e72d2c536c0224243d23797ac943ec",
+  "first_active_band_source_commit": "72c7d1ff055dff375b1ce4eb794d696a8a056c45",
+  "files": [
+    {
+      "path": "research/structural-period/moving-tail-zero-counts/AVERAGED_UPPER_HALF_THEOREM.md",
+      "git_blob_sha1": "a2d6d3c7bd7c282a6542e533dcdd926be547db97",
+      "sha256": "46cf1c8ec99c94821dfb3938166d08ccfc7c7eabb5ffa9b23621366f75321050",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/research/structural-period/moving-tail-zero-counts/AVERAGED_UPPER_HALF_THEOREM.md",
+      "local_path": "inputs/AVERAGED_UPPER_HALF_THEOREM.md"
+    },
+    {
+      "path": "research/structural-period/second-prime-band/telescoper_e0.json",
+      "git_blob_sha1": "6a7fe94958331cbc2c6867feeaff8904aab73bf5",
+      "sha256": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/research/structural-period/second-prime-band/telescoper_e0.json",
+      "local_path": "inputs/telescoper_e0.json"
+    },
+    {
+      "local_path": "inputs/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md",
+      "path": "research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md",
+      "sha256": "f1b1ba0872f4f568903f90addf159044bc992362367b4a5293a575cec19cab6c",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/72c7d1ff055dff375b1ce4eb794d696a8a056c45/research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md"
+    }
+  ]
+}

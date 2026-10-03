@@ -1,0 +1,23 @@
+{
+  "status": "Independently audited exact original-seed reduction, exponential height theorem, and limited recurrence-only pointwise obstruction; true diagonal divisibility and original sparse winning orders remain open",
+  "files": {
+    "ACTUAL_INITIAL_SEED_AND_SPARSE_OBSTRUCTION_ZH.md": "e9f9ba662c3b3dc9587c01b82928b0954a6fdf44221d2111529e4f3fb2e0dcd6",
+    "BALANCED_SEED_EXPONENTIAL_HEIGHT_ZH.md": "c02038d0ab7d7c0373a021191a5cf18f3fbc644e3af41f3cb6c5605d04871217",
+    "INDEPENDENT_EXPONENTIAL_HEIGHT_AUDIT_ZH.md": "6d4d6fe499e685943ad76e2e44a13767f6a5cfcbcb041ce4b87e57170923dfa1",
+    "INDEPENDENT_INITIAL_SEED_AND_SCOPE_AUDIT_ZH.md": "047834d2b9ac572575fcc7979a399e95b04bc3a4c7c6c20dcbac44aad632456e",
+    "README.md": "46631553a262bbe7cecdca027b3ebed235af3a8ac04dfb0274465a94e8bddbea",
+    "balanced-height-gate-results.json": "3a54b2abd800b7e56493f3b79581e354d279ae1e7d0c57857133577a70827135",
+    "check_balanced_height_gate.py": "917cdaaa789b2e73102ebb3d9c71d7c72c1d068a90bff58df812861ea3f91b27",
+    "check_exact_diagonal_seed.py": "9e5f504662734dc645a0ae993bbd4c33d9dd1395f8abf6607fce673cfe7bba10",
+    "check_prescribed_source_zero.py": "203484bfc78b688eea3d34ca06f175195ef8f9b497e0a7ba9232b092988c3197",
+    "exact-diagonal-seed-result.json": "d65f028b24a45f23fe9924a7653be54198118f759cb24c0c68a9780a614488b2",
+    "independent-seed-review-results.json": "a30491eb8ecbb03953e8edd441edffff9911b08e1e30d5e13dfb3c3251a00266",
+    "independent_seed_review.py": "4533cecb8a896939c6089aeac780b4c98e9d7edf8af0d5635d2fa48af1c18fc0",
+    "inputs/AVERAGED_UPPER_HALF_THEOREM.md": "46cf1c8ec99c94821dfb3938166d08ccfc7c7eabb5ffa9b23621366f75321050",
+    "inputs/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md": "f1b1ba0872f4f568903f90addf159044bc992362367b4a5293a575cec19cab6c",
+    "inputs/PROVENANCE.json": "9962aa0018650d44d270d03b4994156259a90800b7e0975a6ffea0e7a47dad4c",
+    "inputs/telescoper_e0.json": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+    "prescribed-source-zero-result.json": "d2454c340986d820b87a28a9b43fb0e697ee1fea1326cb33653ad657ae177343",
+    "requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+  }
+}

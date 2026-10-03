@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "counts": {
+    "reverse_factorial_identity": 2560,
+    "residue_class_identity": 2560,
+    "mod_p": 2560,
+    "mod_p2_finite_difference": 2560
+  },
+  "published_M18_seed_exact_match": true,
+  "published_M18_derivative_mod_p_match": true,
+  "method": "reverse-endpoint factorial ratios; p-step finite difference for second p-adic layer; original finite binomial tail",
+  "scope": "Finite exact verification plus independent proof review; not a horizontal defect bound."
+}

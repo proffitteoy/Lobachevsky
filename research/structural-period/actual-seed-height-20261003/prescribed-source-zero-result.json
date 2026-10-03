@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "source_sha256": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+  "parameters": {
+    "M": 18,
+    "first_active_index": 3,
+    "m": 19,
+    "p": 193,
+    "a": 64,
+    "modulus": 37249
+  },
+  "assertions": 13,
+  "rows": [
+    {
+      "m": 19,
+      "P_mod_p2": [
+        20025,
+        425,
+        26469
+      ],
+      "R_mod_p2": 36337,
+      "actual_boundary_term_mod_p2": 21201,
+      "common_inhomogeneous_rhs": 3081,
+      "actual_tail_mod_p2": 818,
+      "prescribed_tail_mod_p2": 0
+    },
+    {
+      "m": 20,
+      "P_mod_p2": [
+        2630,
+        37243,
+        8323
+      ],
+      "R_mod_p2": 13491,
+      "actual_boundary_term_mod_p2": 17972,
+      "common_inhomogeneous_rhs": 30738,
+      "actual_tail_mod_p2": 10467,
+      "prescribed_tail_mod_p2": 1
+    },
+    {
+      "m": 21,
+      "P_mod_p2": [
+        35447,
+        32657,
+        317
+      ],
+      "R_mod_p2": 26862,
+      "actual_boundary_term_mod_p2": 36669,
+      "common_inhomogeneous_rhs": 9878,
+      "actual_tail_mod_p2": 22678,
+      "prescribed_tail_mod_p2": 4782
+    },
+    {
+      "m": 22,
+      "P_mod_p2": [
+        28520,
+        9591,
+        16890
+      ],
+      "R_mod_p2": 10884,
+      "actual_boundary_term_mod_p2": 26563,
+      "common_inhomogeneous_rhs": 15046,
+      "actual_tail_mod_p2": 19582,
+      "prescribed_tail_mod_p2": 13818
+    }
+  ],
+  "actual_tail_sequence": [
+    818,
+    10467,
+    22678,
+    19582,
+    9330,
+    16322
+  ],
+  "prescribed_tail_sequence": [
+    0,
+    1,
+    4782,
+    13818,
+    16576,
+    25588
+  ],
+  "scope": "A different recurrence solution with the exact same original boundary source. It does not satisfy the defining terminal/finite-sum normalization and is not an actual anomaly claim."
+}

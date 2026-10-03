@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "fixed_residue_sequence_cases": 1120,
+  "exact_assertions": 2400,
+  "zero_values": 0,
+  "range": "even M=10,...,22; every residue class reachable by a unit modulo4h and1<=t<=r; ell=0,...,6",
+  "method": "reverse factorial ratios; direct product-rule differentiation; remove only denominator primes dividing4h; check remaining denominator divides L^7 or L^9 exactly",
+  "scope": "Finite checks of the proved common-denominator gate; not a height asymptotic proof or diagonal divisibility estimate."
+}
