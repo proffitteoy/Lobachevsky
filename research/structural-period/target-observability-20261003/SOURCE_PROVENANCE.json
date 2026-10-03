@@ -1,0 +1,56 @@
+{
+  "source_revision": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "inputs": [
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+      "git_blob_sha1": "cd9b505f92e7a7676edd3d14346f0d7601e28d5c",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+      "git_blob_sha1": "6286cd65ddb8160a2193a99b09d9feebe4b8af6a",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+      "git_blob_sha1": "31669df79412a80c8bb30c9023aa895e76d13bcd",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/SCALAR_LEADING_LOG_AND_CANONICAL_CORE_CROSSWALK.md",
+      "git_blob_sha1": "83d5ec08833e6845210a4456fc494eee7c87b783",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/SCALAR_LEADING_LOG_AND_CANONICAL_CORE_CROSSWALK.md"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-exact-coupling-20261002/LOCAL_TO_GLOBAL_GAP.md",
+      "git_blob_sha1": "061d452e5e88d4597720c8906ad097ec4e4a0b1e",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-exact-coupling-20261002/LOCAL_TO_GLOBAL_GAP.md"
+    },
+    {
+      "path": "research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/ACTUAL_SADDLE_COMMUTATOR_WORDS_ZH.md",
+      "git_blob_sha1": "03f50825ce0c6640f0fe45b330b73482a1fd600e",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/ACTUAL_SADDLE_COMMUTATOR_WORDS_ZH.md"
+    },
+    {
+      "path": "research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md",
+      "git_blob_sha1": "211bd7134a6a127b66c2a37ac12de514b7e3aa7e",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/ray-sheet-research/ray-recovery/ACTUAL_RAY_G_FUNCTION_AND_SINGLE_PERIOD_BRANCH_ZH_RECONSTRUCTED.md"
+    },
+    {
+      "path": "proof/MAIN.md",
+      "git_blob_sha1": "5926324cc740a1dc335e969c6d4b16a4cc166a4d",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/proof/MAIN.md"
+    },
+    {
+      "path": "proof/BLOCKER.md",
+      "git_blob_sha1": "c006f7e993ddb2c0a645f812c5238f8202dd3667",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/proof/BLOCKER.md"
+    }
+  ],
+  "scope": "Audited mathematical deductions with explicit published-input boundaries; original Milnor conjecture remains open.",
+  "checks": {
+    "period_row_assertions": 28,
+    "cyclotomic_orthogonality": 294,
+    "alias_and_blind_space": 537
+  }
+}

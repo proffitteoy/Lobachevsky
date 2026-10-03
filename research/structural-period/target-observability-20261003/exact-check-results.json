@@ -1,0 +1,162 @@
+{
+  "status": "PASS",
+  "cyclotomic_exact_sine_orthogonality_cases": 294,
+  "high_frequency_alias_zero_checks": 537,
+  "examples": [
+    {
+      "M": 7,
+      "N": 1,
+      "rational_blind_subspace_dimension": 2,
+      "explicit_blind_direction": 2,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 11,
+      "N": 1,
+      "rational_blind_subspace_dimension": 4,
+      "explicit_blind_direction": 2,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 11,
+      "N": 2,
+      "rational_blind_subspace_dimension": 3,
+      "explicit_blind_direction": 3,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 11,
+      "N": 3,
+      "rational_blind_subspace_dimension": 2,
+      "explicit_blind_direction": 4,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 17,
+      "N": 1,
+      "rational_blind_subspace_dimension": 7,
+      "explicit_blind_direction": 2,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 17,
+      "N": 2,
+      "rational_blind_subspace_dimension": 6,
+      "explicit_blind_direction": 3,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 17,
+      "N": 3,
+      "rational_blind_subspace_dimension": 5,
+      "explicit_blind_direction": 4,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 17,
+      "N": 4,
+      "rational_blind_subspace_dimension": 4,
+      "explicit_blind_direction": 5,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 17,
+      "N": 5,
+      "rational_blind_subspace_dimension": 3,
+      "explicit_blind_direction": 6,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 17,
+      "N": 6,
+      "rational_blind_subspace_dimension": 2,
+      "explicit_blind_direction": 7,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 1,
+      "rational_blind_subspace_dimension": 13,
+      "explicit_blind_direction": 2,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 2,
+      "rational_blind_subspace_dimension": 12,
+      "explicit_blind_direction": 3,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 3,
+      "rational_blind_subspace_dimension": 11,
+      "explicit_blind_direction": 4,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 4,
+      "rational_blind_subspace_dimension": 10,
+      "explicit_blind_direction": 5,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 5,
+      "rational_blind_subspace_dimension": 9,
+      "explicit_blind_direction": 6,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 6,
+      "rational_blind_subspace_dimension": 8,
+      "explicit_blind_direction": 7,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 7,
+      "rational_blind_subspace_dimension": 7,
+      "explicit_blind_direction": 8,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 8,
+      "rational_blind_subspace_dimension": 6,
+      "explicit_blind_direction": 9,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 9,
+      "rational_blind_subspace_dimension": 5,
+      "explicit_blind_direction": 10,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 10,
+      "rational_blind_subspace_dimension": 4,
+      "explicit_blind_direction": 11,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 11,
+      "rational_blind_subspace_dimension": 3,
+      "explicit_blind_direction": 12,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    },
+    {
+      "M": 29,
+      "N": 12,
+      "rational_blind_subspace_dimension": 2,
+      "explicit_blind_direction": 13,
+      "single_angle_is_strictly_between_0_and_pi_over_2": true
+    }
+  ],
+  "scope": "Exact finite regressions; no Fourier cutoff or coefficient, period value, integer word, or arithmetic budget has been computed. General theorem follows from the written alias proof."
+}

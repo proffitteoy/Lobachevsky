@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "exact_assertions": 28,
+  "scope": "Block-pattern all-word proof QA, formal integer-word countermodel and scalar sign; no original-period counterexample.",
+  "sympy": "1.14.0",
+  "script_sha256": "be253aac4b801b2c589cdb4a48c6ed040ec92a4ba72a70e9afa10df7fe6623fd"
+}
