@@ -1,0 +1,575 @@
+{
+  "status": "PASS",
+  "scope": "Five bounded original-object exact tests; no unknown period evaluated and no all-order joint-ideal bound claimed",
+  "rows": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 1,
+      "filter_m": 0,
+      "matrix_size": 4,
+      "interior_size": 1,
+      "boundary_size": 3,
+      "polynomial_weight_degree": 20,
+      "period_coefficient": "16",
+      "factor": "1",
+      "joint_cost": "5375250832322912056141354631514338848858699396453018285601215787045860325625000000000000",
+      "log_joint_cost": 202.00670832988553,
+      "log_W": 287.4291025409485,
+      "log_G": 1.750215254993499,
+      "log_certificate": 285.67888728595506,
+      "passes": false,
+      "all_entry_formula_checks": 16,
+      "cutoff": 21,
+      "outside_cutoff_cost_numerator": "1",
+      "outside_cutoff_ideal_credit_integer": "1",
+      "local_profiles": [
+        {
+          "p": 2,
+          "entry_clearing": 4,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 20,
+          "cost_exponent": 12
+        },
+        {
+          "p": 3,
+          "entry_clearing": 4,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 32
+        },
+        {
+          "p": 5,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 16
+        },
+        {
+          "p": 7,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 16
+        },
+        {
+          "p": 11,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 10,
+          "cost_exponent": 6
+        },
+        {
+          "p": 13,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 16
+        },
+        {
+          "p": 17,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 8,
+          "cost_exponent": 8
+        },
+        {
+          "p": 19,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 8,
+          "cost_exponent": 8
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 2,
+      "filter_m": 0,
+      "matrix_size": 9,
+      "interior_size": 4,
+      "boundary_size": 5,
+      "polynomial_weight_degree": 20,
+      "period_coefficient": "16",
+      "factor": "16777216",
+      "joint_cost": "53706904767656602303708065903575218737494096597006069024368946278046446341652444524009903218494522852696402858700587068720803433765588877137202072584788871106974223347518894037138293697602230318021581200322916224526779280389956366235334178322666463634126629629116320194470350986156902318505391648579647754379217467007221713598310221076913799631569190751179121434688568115234375/32768",
+      "log_joint_cost": 857.0557437380203,
+      "log_W": 1080.2667939976634,
+      "log_G": 36.58854540993592,
+      "log_certificate": 1043.6782485877275,
+      "passes": false,
+      "all_entry_formula_checks": 81,
+      "cutoff": 37,
+      "outside_cutoff_cost_numerator": "1",
+      "outside_cutoff_ideal_credit_integer": "1",
+      "local_profiles": [
+        {
+          "p": 2,
+          "entry_clearing": 4,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 87,
+          "cost_exponent": -15
+        },
+        {
+          "p": 3,
+          "entry_clearing": 6,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 24,
+          "cost_exponent": 84
+        },
+        {
+          "p": 5,
+          "entry_clearing": 4,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 20,
+          "cost_exponent": 52
+        },
+        {
+          "p": 7,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 3,
+          "cost_exponent": 33
+        },
+        {
+          "p": 11,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 13,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 17,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 19,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 23,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 12,
+          "cost_exponent": 24
+        },
+        {
+          "p": 29,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 12,
+          "cost_exponent": 24
+        },
+        {
+          "p": 31,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 24,
+          "cost_exponent": 12
+        },
+        {
+          "p": 37,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 24,
+          "cost_exponent": 12
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "filter_m": 0,
+      "matrix_size": 16,
+      "interior_size": 9,
+      "boundary_size": 7,
+      "polynomial_weight_degree": 20,
+      "period_coefficient": "16",
+      "factor": "1329227995784915872903807060280344576",
+      "joint_cost": "16126161066061756236616815108361979516946497662222832695307128771905542608147697307661794285821830088039635601725661166215810159448525293910327030311194438456976763297665220356645091354170084200667619318496449814080473932253016760173820815304587438542908464149644575433152298597708511679753711229170450699331039056243169052885751452229492017270996035657952005408166146310385729827090344427132292067808161422184949541432473004766196193557907476333946803061334903117794827838939514193383825549957200167727001026600449590640000010704931232214048506688014188746199401756539293786002464820576032744291794940458249173961284396834050717533071472942449249157838697471580436221180492752553698108553060582508502733219756991631163193122649160786362175611943467182500932434929615035044250244368354959094386932582223316892508694964628316698189341425563310116448570957965799945422816204080241937272286419844523513326194501036862972239654726420738931554063002284898590326766224946226198637923483249212441847930676885880529880523681640625/618970019642690137449562112",
+      "log_joint_cost": 2289.727138648278,
+      "log_W": 2690.5886897800074,
+      "log_G": 103.1289774974675,
+      "log_certificate": 2587.45971228254,
+      "passes": false,
+      "all_entry_formula_checks": 256,
+      "cutoff": 53,
+      "outside_cutoff_cost_numerator": "1",
+      "outside_cutoff_ideal_credit_integer": "1",
+      "local_profiles": [
+        {
+          "p": 2,
+          "entry_clearing": 4,
+          "retained_lower": 15,
+          "actual_scaled_joint_exponent": 217,
+          "cost_exponent": -89
+        },
+        {
+          "p": 3,
+          "entry_clearing": 6,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 192
+        },
+        {
+          "p": 5,
+          "entry_clearing": 4,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 128
+        },
+        {
+          "p": 7,
+          "entry_clearing": 3,
+          "retained_lower": 2,
+          "actual_scaled_joint_exponent": 30,
+          "cost_exponent": 66
+        },
+        {
+          "p": 11,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 64
+        },
+        {
+          "p": 13,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 64
+        },
+        {
+          "p": 17,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 64
+        },
+        {
+          "p": 19,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 64
+        },
+        {
+          "p": 23,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 64
+        },
+        {
+          "p": 29,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 64
+        },
+        {
+          "p": 31,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 16,
+          "cost_exponent": 48
+        },
+        {
+          "p": 37,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 16,
+          "cost_exponent": 48
+        },
+        {
+          "p": 41,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 32,
+          "cost_exponent": 32
+        },
+        {
+          "p": 43,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 32,
+          "cost_exponent": 32
+        },
+        {
+          "p": 47,
+          "entry_clearing": 2,
+          "retained_lower": 2,
+          "actual_scaled_joint_exponent": 48,
+          "cost_exponent": 16
+        },
+        {
+          "p": 53,
+          "entry_clearing": 2,
+          "retained_lower": 2,
+          "actual_scaled_joint_exponent": 48,
+          "cost_exponent": 16
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 1,
+      "filter_m": 0,
+      "matrix_size": 4,
+      "interior_size": 1,
+      "boundary_size": 3,
+      "polynomial_weight_degree": 28,
+      "period_coefficient": "24",
+      "factor": "1",
+      "joint_cost": "107241633599903139801938386850489118725258624217321609279907907718753163941267078649431547916947620090187232132020860580424948121600000000000000000000",
+      "log_joint_cost": 343.1550932164975,
+      "log_W": 448.17939204981826,
+      "log_G": 0.28848607567996964,
+      "log_certificate": 447.89090597413826,
+      "passes": false,
+      "all_entry_formula_checks": 16,
+      "cutoff": 29,
+      "outside_cutoff_cost_numerator": "1",
+      "outside_cutoff_ideal_credit_integer": "1",
+      "local_profiles": [
+        {
+          "p": 2,
+          "entry_clearing": 8,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 64
+        },
+        {
+          "p": 3,
+          "entry_clearing": 6,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 16,
+          "cost_exponent": 32
+        },
+        {
+          "p": 5,
+          "entry_clearing": 4,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 12,
+          "cost_exponent": 20
+        },
+        {
+          "p": 7,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 16
+        },
+        {
+          "p": 11,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 16
+        },
+        {
+          "p": 13,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 16
+        },
+        {
+          "p": 17,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 16
+        },
+        {
+          "p": 19,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 8,
+          "cost_exponent": 8
+        },
+        {
+          "p": 23,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 8,
+          "cost_exponent": 8
+        },
+        {
+          "p": 29,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 8,
+          "cost_exponent": 8
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 2,
+      "filter_m": 0,
+      "matrix_size": 9,
+      "interior_size": 4,
+      "boundary_size": 5,
+      "polynomial_weight_degree": 28,
+      "period_coefficient": "24",
+      "factor": "429981696",
+      "joint_cost": "625648561610206619525051621810944026511799409157524312342860926699418292059593228386025833790370642260986159671485513306205250594335785703281219082235161505487277267741489369259975113302142732129844936567874417659233784413221068993760337588027237600083127642128052055816067530779086492866871039466959247141660813130447563077248416871631250962048196270394666680503466701993537978319620394559739959071654832444589700534099434781922870541914513129241884328190165775148516410288753002278608546048937317834625424698769495197665700838212909551058944000000000000000000000000000000000000000000000000000000000000000000000000",
+      "log_joint_cost": 1415.6208657226316,
+      "log_W": 1669.4890764102765,
+      "log_G": 26.576092270441478,
+      "log_certificate": 1642.912984139835,
+      "passes": false,
+      "all_entry_formula_checks": 81,
+      "cutoff": 53,
+      "outside_cutoff_cost_numerator": "1",
+      "outside_cutoff_ideal_credit_integer": "1",
+      "local_profiles": [
+        {
+          "p": 2,
+          "entry_clearing": 8,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 14,
+          "cost_exponent": 130
+        },
+        {
+          "p": 3,
+          "entry_clearing": 6,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 108
+        },
+        {
+          "p": 5,
+          "entry_clearing": 4,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 72
+        },
+        {
+          "p": 7,
+          "entry_clearing": 4,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 32,
+          "cost_exponent": 40
+        },
+        {
+          "p": 11,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 2,
+          "cost_exponent": 34
+        },
+        {
+          "p": 13,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 17,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 19,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 23,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 29,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 0,
+          "cost_exponent": 36
+        },
+        {
+          "p": 31,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 12,
+          "cost_exponent": 24
+        },
+        {
+          "p": 37,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 12,
+          "cost_exponent": 24
+        },
+        {
+          "p": 41,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 12,
+          "cost_exponent": 24
+        },
+        {
+          "p": 43,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 24,
+          "cost_exponent": 12
+        },
+        {
+          "p": 47,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 24,
+          "cost_exponent": 12
+        },
+        {
+          "p": 53,
+          "entry_clearing": 2,
+          "retained_lower": 0,
+          "actual_scaled_joint_exponent": 24,
+          "cost_exponent": 12
+        }
+      ]
+    }
+  ]
+}

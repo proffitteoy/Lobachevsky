@@ -1,0 +1,282 @@
+{
+  "status": "PASS",
+  "scope": "Separate Schur-complement, true denominator ideal, determinant-shift, and boundary Hadamard checks on the five original field examples. No unknown period relation or asymptotic ideal estimate asserted.",
+  "input_hashes": {
+    "POSITIVE_REFERENCE_GRAM_CERTIFICATE_ZH.md": {
+      "sha256": "feea4f132e6f0a1509b8e2d37cde024dfafd2166dc2907b36565f7b21e2d9a10",
+      "git_blob_sha1": "c8497d4d1566931409424cdd146adec7ee6f0de6"
+    },
+    "check_mellin_m0_cauchy.py": {
+      "sha256": "cab4ab1883ba3cd632699d4f6bc90e7c991916238800cd1d2d71e335c1383f4a",
+      "git_blob_sha1": "b0724f5a6a90efa689906f16d368775f6d4eb256"
+    },
+    "check_mellin_gram_bounds.py": {
+      "sha256": "dd9196a767ec7fcaeeabc6952de266f55464ff7ab3c6e7a81009666395852ff9",
+      "git_blob_sha1": "c34f8091b7121284e5cba4be482171dfe4b29c1e"
+    },
+    "mellin-m0-exact-results.json": {
+      "sha256": "2c7ab2ff628eaa581861253ba5493ac35fd0bb75799895fff4a58f53194328bc",
+      "git_blob_sha1": "35c963182de2ba6dc25e591d5e38216c88cad6b3"
+    },
+    "mellin-gram-bound-results.json": {
+      "sha256": "652ad16e5b872a241d523e79da001034c6fe39a7c5a6028718f9549d539e5048",
+      "git_blob_sha1": "cf6a2e0d2d48d669dad9ca213a4273e2f9f19e6d"
+    },
+    "published/experiments/results/2026-09-30-arithmetic-integration/algorithms.py": {
+      "sha256": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+      "git_blob_sha1": "8fc3026465e9e61aaf05d087712c88540a410fd3"
+    },
+    "published/experiments/results/2026-09-30-pascal-mellin/core.py": {
+      "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+      "git_blob_sha1": "181f1486430594487b6a701b03030cbf928a2357"
+    },
+    "published/experiments/results/2026-09-30-pascal-mellin/verify_mellin.py": {
+      "sha256": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+      "git_blob_sha1": "0c708556df1c071070fd18d5f1bb6e3017a43d10"
+    },
+    "SCHUR_QUOTIENT_CERTIFICATE_ZH.md": {
+      "sha256": "a14de8c1fa549ed582360398269025bc37bd7acb578a15e1f56ce94ec4523d12",
+      "git_blob_sha1": "b6a5be13b2f42831cfb1066393c6a6c100791860"
+    },
+    "check_schur_gram_bounds.py": {
+      "sha256": "5141ad2965b66de738c64c9232e604672e50ae22cb90b941b269d428abe5ccac",
+      "git_blob_sha1": "91f2e5e293e854e55f81fd717d656d71ca195128"
+    },
+    "check_schur_determinant_bound.py": {
+      "sha256": "d2b803f320a39329acb4da73770af95f34d9c6839684f0d4f39e56850c2af363",
+      "git_blob_sha1": "01e69cbd987427c741e06d24d779a07d44f79687"
+    },
+    "mellin-schur-bound-results.json": {
+      "sha256": "643f4d8aa93581e84ba873ed3a2a3da1c394c0073b262e1d3d6b04489f85c123",
+      "git_blob_sha1": "423321170662f1e2f97c383b3fd30d0b662ea2de"
+    },
+    "mellin-schur-determinant-results.json": {
+      "sha256": "6834ca421640552985cf9c19f2ae6535671ac63908943e596a74623c62f2a694",
+      "git_blob_sha1": "74e4248c29978499cf0b7927c02986eb554a3b3c"
+    }
+  },
+  "jacobi_reference_cases": [
+    {
+      "M": 4,
+      "n": 1,
+      "jacobi_ratio": "32/45",
+      "detT": "74671875/2048",
+      "jacobi_T_lower": "1265625/64",
+      "hilbert_T_upper": "2562890625/65536",
+      "rodrigues_orthogonality_endpoints_and_christoffel_exact": true,
+      "both_loewner_differences_exact_positive": true
+    },
+    {
+      "M": 6,
+      "n": 2,
+      "jacobi_ratio": "15552/117325",
+      "detT": "1127978999208997049356284577705625/19499511680335872",
+      "jacobi_T_lower": "26960013434702951955625/429981696",
+      "hilbert_T_upper": "5108370118498372040142301470832306884765625/25153299310447884276596736",
+      "rodrigues_orthogonality_endpoints_and_christoffel_exact": true,
+      "both_loewner_differences_exact_positive": true
+    },
+    {
+      "M": 8,
+      "n": 3,
+      "jacobi_ratio": "4194304/249166225",
+      "detT": "144945933206392827506047002160634823488612065080899129077456891536712646484375/87112285931760246646623899502532662132736",
+      "jacobi_T_lower": "638189852972356749140580996908247470855712890625/295147905179352825856",
+      "hilbert_T_upper": "152716136853078177126934120437216745861231359976290866742785137807135479306452907621860504150390625/1606938044258990275541962092341162602522202993782792835301376",
+      "rodrigues_orthogonality_endpoints_and_christoffel_exact": true,
+      "both_loewner_differences_exact_positive": true
+    },
+    {
+      "M": 10,
+      "n": 2,
+      "jacobi_ratio": "40000/275807",
+      "detT": "434992990522375985035310378994508936479/320000000000000000000",
+      "jacobi_T_lower": "30708824724912883081984602921/16000000000000",
+      "hilbert_T_upper": "177698733802131813939249816155263548183038272362921/40960000000000000000000000000000",
+      "rodrigues_orthogonality_endpoints_and_christoffel_exact": true,
+      "both_loewner_differences_exact_positive": true
+    },
+    {
+      "M": 12,
+      "n": 3,
+      "jacobi_ratio": "429981696/24131060821",
+      "detT": "12310540916609850426496017835768386416977926390119097743652972214018461784010003281005859375/127974911484405231187419167934504838944288083483295744",
+      "jacobi_T_lower": "64176959632322037623629461133380276688334012373291015625/402452788967166148425547776",
+      "hilbert_T_upper": "12671779997182178783287111935749525367203038641020383760812168267714735439864383475846082090791103219782673633056640625/2543400496035807706105382871331004511593676214144971050871892390068787605405696",
+      "rodrigues_orthogonality_endpoints_and_christoffel_exact": true,
+      "both_loewner_differences_exact_positive": true
+    },
+    {
+      "M": 18,
+      "n": 2,
+      "jacobi_ratio": "1259712/8170525",
+      "detT": "5371240019003308022374799533313251098140635625/67990593154112416930332672",
+      "jacobi_T_lower": "30558224888846485164418868925625/228509902503936",
+      "hilbert_T_upper": "136184592427839798328639565442939668293681988875576416015625/575426807882629883016453875715639607296",
+      "rodrigues_orthogonality_endpoints_and_christoffel_exact": true,
+      "both_loewner_differences_exact_positive": true
+    },
+    {
+      "M": 30,
+      "n": 1,
+      "jacobi_ratio": "1800/1891",
+      "detT": "2182887191217661/121500000",
+      "jacobi_T_lower": "3302401197001/202500",
+      "hilbert_T_upper": "11808993694733132881/656100000000",
+      "rodrigues_orthogonality_endpoints_and_christoffel_exact": true,
+      "both_loewner_differences_exact_positive": true
+    }
+  ],
+  "field_cases": [
+    {
+      "M": 8,
+      "n": 1,
+      "q": [
+        1,
+        -2
+      ],
+      "schur": {
+        "det_reference_internal": "22912/23409",
+        "det_reference_schur": "131072/27491974371",
+        "det_Tsmall": "27491974371/131072",
+        "true_denominator_ideal_norm": "329295647045438981114868022854744018163782809589775943991784681455512695177698103500000000000",
+        "denominator_norm_checked_by_independent_smith_factors": true,
+        "positive_internal_and_upper_difference_both_embeddings": true,
+        "quotient_relation_bound": "31602299033878528/37711899",
+        "quotient_all_embedding_bound": "707235209609138500/37711899",
+        "log_quotient_certificate": 257.2307878474558,
+        "log_quotient_over_full_certificate": -10.800959730277668,
+        "quotient_passes": false,
+        "c0": "192",
+        "determinant_shift_all_embedding_bound": "97008351536939008/37711899",
+        "hadamard_boundary_all_embedding_bound": "197521567027200/289",
+        "log_determinant_shift_certificate": 255.2442216231446,
+        "log_boundary_hadamard_certificate": 260.82657658741283,
+        "determinant_shift_no_larger_than_trace": true,
+        "determinant_shift_no_larger_than_hadamard": true,
+        "exact_quotient_bound_both_embeddings": true,
+        "determinant_shift_passes": false
+      }
+    },
+    {
+      "M": 8,
+      "n": 2,
+      "q": [
+        1,
+        -2
+      ],
+      "schur": {
+        "det_reference_internal": "946470033473479890882789376/670845107120183787536773681640625",
+        "det_reference_schur": "18446744073709551616/5986311280463670133695185369176171875",
+        "det_Tsmall": "5986311280463670133695185369176171875/18446744073709551616",
+        "true_denominator_ideal_norm": "3462360653240725245557137519026102795806564791065671801176443829479126595760661623837777874569927275879460592121600469811625008364919698385003455972618552451265409334329452283566842569156762075216396531882033798845134118611305497623451582642502632600741705824687451742564456691427210082198673619556521668815476738491346962279254345413967370166193865174636732021612448120117187500000",
+        "denominator_norm_checked_by_independent_smith_factors": true,
+        "positive_internal_and_upper_difference_both_embeddings": true,
+        "quotient_relation_bound": "172293003695184771533113423354746896384/101378707183248998860187054296875",
+        "quotient_all_embedding_bound": "4431233665434331655852225854240451512921702151569447594258021957249/222934134713761141314173273419599052800000000",
+        "log_quotient_certificate": 944.2165589605373,
+        "log_quotient_over_full_certificate": -39.05339478743457,
+        "quotient_passes": false,
+        "c0": "192",
+        "determinant_shift_all_embedding_bound": "162894080008606730296801906823707536593518592/101378707183248998860187054296875",
+        "hadamard_boundary_all_embedding_bound": "85324310969155662643200/34969",
+        "log_determinant_shift_certificate": 920.977973280254,
+        "log_boundary_hadamard_certificate": 935.2112442099715,
+        "determinant_shift_no_larger_than_trace": true,
+        "determinant_shift_no_larger_than_hadamard": true,
+        "exact_quotient_bound_both_embeddings": true,
+        "determinant_shift_passes": false
+      }
+    },
+    {
+      "M": 8,
+      "n": 3,
+      "q": [
+        1,
+        -2
+      ],
+      "schur": {
+        "det_reference_internal": "5568975947101146121538520455320949177610988659057446269758426625827891414928778592256/73162658191736633619392585362304007560495160134175176349795067433301122589374303939999663271009922027587890625",
+        "det_reference_schur": "87112285931760246646623899502532662132736/144945933206392827506047002160634823488612065080899129077456891536712646484375",
+        "det_Tsmall": "144945933206392827506047002160634823488612065080899129077456891536712646484375/87112285931760246646623899502532662132736",
+        "true_denominator_ideal_norm": "1748657680420380359608922686755744635850028819630304284590208741745598439755776309287412536744250975535957251501607582902140772255956739309355624090395829224518551165301244491415872741700491193544053982985800728386836008173177248409526224833150565325656169911652659350056825180231536223008094818620935809362903542018762287570320951371211142653503376693056943241446963093306045752399738287781757435738108573561965136234853568268763070961772667569935820838027205664003860376782488376983206745717789255757547803851154182857234067815841133138744611967537711323718082046064761383281600662622193376494499620542690072146795901802113261987031266375039117273303598249435515637249462952476973666603360168218200086542143822454006588216731107357005669767490489060835355964837515658984109019140158378851525142674615138088446460545745000974716908039804318272352529501676046083596966576018413619494138258370538863161265318127667927050343805965365696426915553368498576479461714683338868780992925167083740234375",
+        "denominator_norm_checked_by_independent_smith_factors": true,
+        "positive_internal_and_upper_difference_both_embeddings": true,
+        "quotient_relation_bound": "2553004128163731070295741760002710022788607277523300739462697093955584/2454672106325133829633812632908852368179174331163933835923671722412109375",
+        "quotient_all_embedding_bound": "740074536752043913614965050841332105886454803578124031675420749920852274932682571677493195267351960573577412330740044460358141473308495815383/20511473965223827411534817326478460294726961587614044585537395953951047680000000000000000000000000000",
+        "log_quotient_certificate": 2373.5439531804964,
+        "log_quotient_over_full_certificate": -83.82732802255964,
+        "quotient_passes": false,
+        "c0": "192",
+        "determinant_shift_all_embedding_bound": "883700899636597879157039485637802883078790169293120129177542924529328098909093703450624/59870051373783751942288112997776887028760349540583752095699310302734375",
+        "hadamard_boundary_all_embedding_bound": "365213629128631325720820527923200/83960569",
+        "log_determinant_shift_certificate": 2317.3880867308926,
+        "log_boundary_hadamard_certificate": 2336.8895455099955,
+        "determinant_shift_no_larger_than_trace": true,
+        "determinant_shift_no_larger_than_hadamard": true,
+        "exact_quotient_bound_both_embeddings": true,
+        "determinant_shift_passes": false
+      }
+    },
+    {
+      "M": 12,
+      "n": 1,
+      "q": [
+        1,
+        -2
+      ],
+      "schur": {
+        "det_reference_internal": "104544/105625",
+        "det_reference_schur": "497664/365027430625",
+        "det_Tsmall": "365027430625/497664",
+        "true_denominator_ideal_norm": "1207785206165391174921935210004698589470578542773428414152006240396020981882194094468755831710671356721587575055123473049794479782144460156043264000000000000",
+        "denominator_norm_checked_by_independent_smith_factors": true,
+        "positive_internal_and_upper_difference_both_embeddings": true,
+        "quotient_relation_bound": "4644194261985406837850112/365027430625",
+        "quotient_all_embedding_bound": "7888391442400750490893356/365027430625",
+        "log_quotient_certificate": 420.27068069964434,
+        "log_quotient_over_full_certificate": -12.862442798714866,
+        "quotient_passes": false,
+        "c0": "432",
+        "determinant_shift_all_embedding_bound": "5551339954026856145762304/365027430625",
+        "hadamard_boundary_all_embedding_bound": "9429909829195009536/625",
+        "log_determinant_shift_certificate": 419.91932779030054,
+        "log_boundary_hadamard_certificate": 426.8191511254044,
+        "determinant_shift_no_larger_than_trace": true,
+        "determinant_shift_no_larger_than_hadamard": true,
+        "exact_quotient_bound_both_embeddings": true,
+        "determinant_shift_passes": false
+      }
+    },
+    {
+      "M": 12,
+      "n": 2,
+      "q": [
+        1,
+        -2
+      ],
+      "schur": {
+        "det_reference_internal": "1091277733970456636748780999278592/2520374056095336030049677099761962890625",
+        "det_reference_schur": "20446719959719867318272/94199086145445596686882962131500244140625",
+        "det_Tsmall": "94199086145445596686882962131500244140625/20446719959719867318272",
+        "true_denominator_ideal_norm": "513338761610999276319818715589630097484075621746442478890843208006029184824446343888664593264847712140671131317038598151298981917020246761157817430676723176444575335420488346744251784763658328319364334740746295408659563396287173307045361933799422803018236331581037225463109535347154663979185785183770896939574922678669647678707391202374386971092394821449874949052959648503544303935413698193725021485528257011548219013342791285211213251391486991451835959212697889984141787124303411837647166718966311075111963201567896550537802161070818537021339075390688595499235088821297367519503844586291200000000000000000000000000000000000000000000",
+        "denominator_norm_checked_by_independent_smith_factors": true,
+        "positive_internal_and_upper_difference_both_embeddings": true,
+        "quotient_relation_bound": "845760182114389801288487412987679792363371824576200704/94199086145445596686882962131500244140625",
+        "quotient_all_embedding_bound": "261460776412790631469106621153605584545761177947529468420057002436389352163843/147470136925184183279280736067788800000000000000000000",
+        "log_quotient_certificate": 1542.5300918656078,
+        "log_quotient_over_full_certificate": -45.926129729867625,
+        "quotient_passes": false,
+        "c0": "432",
+        "determinant_shift_all_embedding_bound": "1105212026076943598445983655898968404029981568266565320704/94199086145445596686882962131500244140625",
+        "hadamard_boundary_all_embedding_bound": "1705715023072759362790103678976/60025",
+        "log_determinant_shift_certificate": 1523.6965494387905,
+        "log_boundary_hadamard_certificate": 1545.304411809779,
+        "determinant_shift_no_larger_than_trace": true,
+        "determinant_shift_no_larger_than_hadamard": true,
+        "exact_quotient_bound_both_embeddings": true,
+        "determinant_shift_passes": false
+      }
+    }
+  ]
+}

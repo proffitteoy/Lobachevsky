@@ -1,0 +1,146 @@
+{
+  "schema": "scientific-publication-manifest-v1",
+  "title": "Original-field Bezout–Mellin m=0 Schur quotient certificate",
+  "source_commit": "e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3",
+  "mathematical_status": "Analytic bounds and exact finite checks independently reviewed; the all-order true denominator estimate and original conjecture remain open",
+  "files": [
+    {
+      "path": "INPUT_PROVENANCE.json",
+      "bytes": 1102,
+      "sha256": "3769c13c669b74ba14271015159f0cb9f2868dccf1234a526c1ec973444822da",
+      "git_blob_sha1": "6da2b2a1c0c21644c376d1f5ca409c243004b722"
+    },
+    {
+      "path": "POSITIVE_REFERENCE_GRAM_CERTIFICATE_ZH.md",
+      "bytes": 8853,
+      "sha256": "feea4f132e6f0a1509b8e2d37cde024dfafd2166dc2907b36565f7b21e2d9a10",
+      "git_blob_sha1": "c8497d4d1566931409424cdd146adec7ee6f0de6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3703,
+      "sha256": "dacaa024e911ef462aa053b5241262af08929a1271907b741cd7b514dc6b4f07",
+      "git_blob_sha1": "d0f5469f4cf0b11897e70e6c94dfb00a4cb7cd74"
+    },
+    {
+      "path": "SCHUR_QUOTIENT_CERTIFICATE_ZH.md",
+      "bytes": 7323,
+      "sha256": "a14de8c1fa549ed582360398269025bc37bd7acb578a15e1f56ce94ec4523d12",
+      "git_blob_sha1": "b6a5be13b2f42831cfb1066393c6a6c100791860"
+    },
+    {
+      "path": "audit/REVIEW_POSITIVE_REFERENCE_GRAM.md",
+      "bytes": 8544,
+      "sha256": "4143223c3a1e59de8b927583311ff8d888374e42f8a68e0caad9637ed5c3aa0b",
+      "git_blob_sha1": "1d2fef542499cc6b0ef8dd0654fb6a814c94bb98"
+    },
+    {
+      "path": "audit/REVIEW_SCHUR_QUOTIENT.md",
+      "bytes": 8801,
+      "sha256": "6b843e14ec1e3414297d5ec232a7c382e9bc9dea31b5e24bc81c05800ebbb672",
+      "git_blob_sha1": "7fc572655bb8f63215f2a612240e58997c19a6f6"
+    },
+    {
+      "path": "audit/audit_manifest.json",
+      "bytes": 1054,
+      "sha256": "cb28e2c6ff83f0d08a3f980cd9b6e116ff7a77aa6e50a6be61db0e934350ad15",
+      "git_blob_sha1": "3b599f1ddf18368310da21392bc043a8bed710ca"
+    },
+    {
+      "path": "audit/check_schur_corollary.py",
+      "bytes": 5801,
+      "sha256": "c6952bd08e27bf9c0175d4837e61b2ccae7ead8522162f739c2cfacc5661ec0e",
+      "git_blob_sha1": "cc6e44c25a99023124ab13f04cdeeb0f155df35b"
+    },
+    {
+      "path": "audit/independent_audit.py",
+      "bytes": 14572,
+      "sha256": "f530ca04b7e404e098586972602982f70894284614392a15866e619ca72570ce",
+      "git_blob_sha1": "478af46c823f0a3a080ec6ba0a026a481467970c"
+    },
+    {
+      "path": "audit/independent_audit_results.json",
+      "bytes": 17214,
+      "sha256": "f336116e6dd0d7579b7bd4079b41423e8a01cd8ded9d62f4124623d7cd7d259d",
+      "git_blob_sha1": "57e099aec1b1d4eaaf911674280e50a3cc12f668"
+    },
+    {
+      "path": "audit/schur_corollary_audit_results.json",
+      "bytes": 16603,
+      "sha256": "387193180f5856c4c0b400ff071032115be9237c3c77c403746bef987e88ae09",
+      "git_blob_sha1": "6a338089f362523e3c9f0e4a793a8c416f85b7a1"
+    },
+    {
+      "path": "check_mellin_gram_bounds.py",
+      "bytes": 3020,
+      "sha256": "dd9196a767ec7fcaeeabc6952de266f55464ff7ab3c6e7a81009666395852ff9",
+      "git_blob_sha1": "c34f8091b7121284e5cba4be482171dfe4b29c1e"
+    },
+    {
+      "path": "check_mellin_m0_cauchy.py",
+      "bytes": 5619,
+      "sha256": "cab4ab1883ba3cd632699d4f6bc90e7c991916238800cd1d2d71e335c1383f4a",
+      "git_blob_sha1": "b0724f5a6a90efa689906f16d368775f6d4eb256"
+    },
+    {
+      "path": "check_schur_determinant_bound.py",
+      "bytes": 3003,
+      "sha256": "d2b803f320a39329acb4da73770af95f34d9c6839684f0d4f39e56850c2af363",
+      "git_blob_sha1": "01e69cbd987427c741e06d24d779a07d44f79687"
+    },
+    {
+      "path": "check_schur_gram_bounds.py",
+      "bytes": 2933,
+      "sha256": "5141ad2965b66de738c64c9232e604672e50ae22cb90b941b269d428abe5ccac",
+      "git_blob_sha1": "91f2e5e293e854e55f81fd717d656d71ca195128"
+    },
+    {
+      "path": "mellin-gram-bound-results.json",
+      "bytes": 4559,
+      "sha256": "652ad16e5b872a241d523e79da001034c6fe39a7c5a6028718f9549d539e5048",
+      "git_blob_sha1": "cf6a2e0d2d48d669dad9ca213a4273e2f9f19e6d"
+    },
+    {
+      "path": "mellin-m0-exact-results.json",
+      "bytes": 16811,
+      "sha256": "2c7ab2ff628eaa581861253ba5493ac35fd0bb75799895fff4a58f53194328bc",
+      "git_blob_sha1": "35c963182de2ba6dc25e591d5e38216c88cad6b3"
+    },
+    {
+      "path": "mellin-schur-bound-results.json",
+      "bytes": 9196,
+      "sha256": "643f4d8aa93581e84ba873ed3a2a3da1c394c0073b262e1d3d6b04489f85c123",
+      "git_blob_sha1": "423321170662f1e2f97c383b3fd30d0b662ea2de"
+    },
+    {
+      "path": "mellin-schur-determinant-results.json",
+      "bytes": 6857,
+      "sha256": "6834ca421640552985cf9c19f2ae6535671ac63908943e596a74623c62f2a694",
+      "git_blob_sha1": "74e4248c29978499cf0b7927c02986eb554a3b3c"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-arithmetic-integration/algorithms.py",
+      "bytes": 13567,
+      "sha256": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+      "git_blob_sha1": "8fc3026465e9e61aaf05d087712c88540a410fd3"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-pascal-mellin/core.py",
+      "bytes": 9215,
+      "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+      "git_blob_sha1": "181f1486430594487b6a701b03030cbf928a2357"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-pascal-mellin/verify_mellin.py",
+      "bytes": 5016,
+      "sha256": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+      "git_blob_sha1": "0c708556df1c071070fd18d5f1bb6e3017a43d10"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "git_blob_sha1": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    }
+  ]
+}
