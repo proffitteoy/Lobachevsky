@@ -1,0 +1,133 @@
+{
+  "schema": "scientific-publication-manifest-v1",
+  "title": "Actual Mellin upper-half two-layer Smith recursion",
+  "mathematical_status": "Independently audited local theorem and exact bounded checks; the complete all-order denominator estimate and original conjecture remain open",
+  "files": [
+    {
+      "path": "ACTUAL_UPPER_HALF_TWO_LAYER_RECURSION_ZH.md",
+      "bytes": 9884,
+      "sha256": "362990d9c96e9281692233f11af957caafd532a933cc971e5494707d1e92c5d0",
+      "git_blob_sha1": "bd324aad4a35807ce540148b79d70e594c4bbaa9"
+    },
+    {
+      "path": "INPUT_PROVENANCE.json",
+      "bytes": 1699,
+      "sha256": "c4af922d8758380130f15e235afd718b7ff8abf3d8291b7ef61d9fbb3c3fd545",
+      "git_blob_sha1": "a7917b665e00c75c7ad652857c707592c8260261"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4277,
+      "sha256": "af6b4476bd3b7f1fd709e7212f9d8f8bd4afdc286ffd968c4c0e3ec2b015d896",
+      "git_blob_sha1": "f6a35430352a3758e85440fde764cd2b65954c26"
+    },
+    {
+      "path": "audit/INDEPENDENT_TWO_LAYER_REVIEW.md",
+      "bytes": 13609,
+      "sha256": "d16ded8f4a89fc4938a67fb0282139df495e3c2965107904226213f9a833bf17",
+      "git_blob_sha1": "d372e5305588278ddd5cb3a8c57e7737984b9024"
+    },
+    {
+      "path": "audit/audit_manifest.json",
+      "bytes": 3879,
+      "sha256": "e1920c8892beac9c0639f92b2d071211f8d4306fa7e11af7ed8f89090e4c0abc",
+      "git_blob_sha1": "d3bcbfc817e8b500c9f8c602928b6622e2935bd8"
+    },
+    {
+      "path": "audit/independent_two_layer_check.py",
+      "bytes": 11877,
+      "sha256": "a0e6bdb48e59fd209f75d5a65b47b599fb42166c1b5f73ca5bfa3c4cd121ceac",
+      "git_blob_sha1": "f51dd022665c3ef82477e1543dca230bb4392397"
+    },
+    {
+      "path": "audit/independent_two_layer_results.json",
+      "bytes": 7800,
+      "sha256": "fa134d6910680792ed92f20bdca6822179f595d410f0d917e87ad71951fcc582",
+      "git_blob_sha1": "2e9c05a4fd0ba1943be57344e0c67375f4b54e93"
+    },
+    {
+      "path": "check_existing_quotient_split.py",
+      "bytes": 2245,
+      "sha256": "c67d867db31b889ca6914bb8991d5ff919346ab478f893c85e4dc49689a13218",
+      "git_blob_sha1": "d13b536a6139e9bddfaaab944fe07b65468de73a"
+    },
+    {
+      "path": "check_upper_band.py",
+      "bytes": 3460,
+      "sha256": "9a7c5f9896504533b3551c58000bf5b1eadf1fcdf1485661a3b5fa8ac9084a49",
+      "git_blob_sha1": "8a4c780a5890f04be132d6e14c0ac7d7cb38c101"
+    },
+    {
+      "path": "check_upper_remainder.py",
+      "bytes": 2974,
+      "sha256": "ce5ed0930f4e5a91a0143365dc24dd6f9d56bde58964ad7179b12880f9da3b40",
+      "git_blob_sha1": "cfac968e3d324a9a40a992ddc4cdafdbe60e9ed3"
+    },
+    {
+      "path": "check_upper_second_layer.py",
+      "bytes": 1393,
+      "sha256": "f3f89f1be774de1089904a9d12cd8bb705616882143aa2d049f7701916659c82",
+      "git_blob_sha1": "bbe05ddf410d3412e460af12e51541701fea8fa1"
+    },
+    {
+      "path": "existing-quotient-input-certificate.json",
+      "bytes": 11268,
+      "sha256": "0881f5dc632c796edda6091d24f9225f42a19fbfa8c7480ff383409fb1da833b",
+      "git_blob_sha1": "ddd2f9810e25c9084069370086b03f5fdc5b62e3"
+    },
+    {
+      "path": "existing-quotient-prime-split.json",
+      "bytes": 9951,
+      "sha256": "7c4ebbc364678e4fc3963b9860632417c41fe0bd4e9d1878721e72ac27b64b28",
+      "git_blob_sha1": "3001b89ef7a3b94e0970cddeb263dc3aa1a534f3"
+    },
+    {
+      "path": "published/ARITHMETIC_INTEGRATION_REPORT_ZH.md",
+      "bytes": 18909,
+      "sha256": "9b465d0fd04fc90c917c1aa0708a1480299a5f3d3933582c17bed0d13c1a0e09",
+      "git_blob_sha1": "62d1b932b066cead9a5708ae66a9a6dffce1dafc"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-arithmetic-integration/algorithms.py",
+      "bytes": 13567,
+      "sha256": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+      "git_blob_sha1": "8fc3026465e9e61aaf05d087712c88540a410fd3"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-pascal-mellin/core.py",
+      "bytes": 9215,
+      "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+      "git_blob_sha1": "181f1486430594487b6a701b03030cbf928a2357"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-pascal-mellin/verify_mellin.py",
+      "bytes": 5016,
+      "sha256": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+      "git_blob_sha1": "0c708556df1c071070fd18d5f1bb6e3017a43d10"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "git_blob_sha1": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    },
+    {
+      "path": "upper-band-first-layer-results.json",
+      "bytes": 9670,
+      "sha256": "bd240e81520091e6900c463c787e6b5c3f03a6db526f99c19a3d212cfa72aa93",
+      "git_blob_sha1": "a73c704b15bc513800b6941df9ff062c3847a77a"
+    },
+    {
+      "path": "upper-band-remainder-results.json",
+      "bytes": 6526,
+      "sha256": "19e9885fd68a77fa4fe83563b77c1b58d0725dcb93ef56f562532aaa7f8d6b7f",
+      "git_blob_sha1": "e34eb61272a42b98993cd6a1644ff912d04e385a"
+    },
+    {
+      "path": "upper-band-second-layer-diagnostic.json",
+      "bytes": 9467,
+      "sha256": "f38d8f22fa2c876dc1d2cfe102d756825212c54048b40c3bf146f6e4e09b18ae",
+      "git_blob_sha1": "cea2ce9a9214ac222d63d41f82d1e7b0d9558316"
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "status": "PASS",
+  "scope": "Same34 original-prime cases; full cross-block Schur elimination modulo p^3, both integral remainders checked against the independently rebuilt smaller-order original pair modulo p; no equality at higher precision or global denominator estimate asserted",
+  "pairs": 34,
+  "entry_checks": 12232,
+  "rows": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 31,
+      "L": 3,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 37,
+      "L": 3,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 41,
+      "L": 2,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 43,
+      "L": 2,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 47,
+      "L": 1,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 53,
+      "L": 1,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 41,
+      "L": 4,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 43,
+      "L": 4,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 47,
+      "L": 3,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 53,
+      "L": 3,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 59,
+      "L": 2,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 61,
+      "L": 2,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 67,
+      "L": 1,
+      "reduced_order": 3,
+      "reduced_regular_entry_checks": 1348
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 29,
+      "L": 0,
+      "reduced_order": 3,
+      "reduced_regular_entry_checks": 1348
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 31,
+      "L": 0,
+      "reduced_order": 3,
+      "reduced_regular_entry_checks": 1348
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 37,
+      "L": 0,
+      "reduced_order": 3,
+      "reduced_regular_entry_checks": 1348
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 41,
+      "L": 0,
+      "reduced_order": 3,
+      "reduced_regular_entry_checks": 1348
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 43,
+      "L": 2,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 47,
+      "L": 0,
+      "reduced_order": 3,
+      "reduced_regular_entry_checks": 1348
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 43,
+      "L": 3,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 47,
+      "L": 3,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 53,
+      "L": 3,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 59,
+      "L": 2,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 61,
+      "L": 2,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 67,
+      "L": 1,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 71,
+      "L": 1,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 73,
+      "L": 1,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 37,
+      "L": 3,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 41,
+      "L": 3,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 43,
+      "L": 3,
+      "reduced_order": 0,
+      "reduced_regular_entry_checks": 4
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 47,
+      "L": 2,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 53,
+      "L": 2,
+      "reduced_order": 1,
+      "reduced_regular_entry_checks": 68
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 59,
+      "L": 1,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 61,
+      "L": 1,
+      "reduced_order": 2,
+      "reduced_regular_entry_checks": 388
+    }
+  ]
+}

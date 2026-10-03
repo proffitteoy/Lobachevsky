@@ -1,0 +1,382 @@
+{
+  "status": "PASS",
+  "scope": "Original matrices, full and internal p^-2 layers only; no higher-layer or complete denominator bound",
+  "rows": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "cutoff": 53,
+      "checked_primes": 6,
+      "entry_identities": 2022,
+      "fixed_width_or_bad_exclusions": 1,
+      "cases": [
+        {
+          "p": 31,
+          "residue": 6,
+          "coefficient_index": 3,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 37,
+          "residue": 4,
+          "coefficient_index": 4,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 41,
+          "residue": 0,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 43,
+          "residue": 2,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 47,
+          "residue": 6,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 2,
+          "actual_full_rank": 2,
+          "actual_internal_rank": 2
+        },
+        {
+          "p": 53,
+          "residue": 4,
+          "coefficient_index": 6,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 2,
+          "actual_full_rank": 2,
+          "actual_internal_rank": 2
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "cutoff": 69,
+      "checked_primes": 7,
+      "entry_identities": 6167,
+      "fixed_width_or_bad_exclusions": 1,
+      "cases": [
+        {
+          "p": 41,
+          "residue": 0,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 32,
+          "actual_full_rank": 32,
+          "actual_internal_rank": 32
+        },
+        {
+          "p": 43,
+          "residue": 2,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 32,
+          "actual_full_rank": 32,
+          "actual_internal_rank": 32
+        },
+        {
+          "p": 47,
+          "residue": 6,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 53,
+          "residue": 4,
+          "coefficient_index": 6,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 59,
+          "residue": 2,
+          "coefficient_index": 7,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 61,
+          "residue": 4,
+          "coefficient_index": 7,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 67,
+          "residue": 2,
+          "coefficient_index": 8,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 2,
+          "actual_full_rank": 2,
+          "actual_internal_rank": 2
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "cutoff": 51,
+      "checked_primes": 6,
+      "entry_identities": 2022,
+      "fixed_width_or_bad_exclusions": 0,
+      "cases": [
+        {
+          "p": 29,
+          "residue": 4,
+          "coefficient_index": 3,
+          "zero_residue_class": true,
+          "predicted_regular_rank": 0,
+          "actual_full_rank": 0,
+          "actual_internal_rank": 0
+        },
+        {
+          "p": 31,
+          "residue": 6,
+          "coefficient_index": 3,
+          "zero_residue_class": true,
+          "predicted_regular_rank": 0,
+          "actual_full_rank": 0,
+          "actual_internal_rank": 0
+        },
+        {
+          "p": 37,
+          "residue": 4,
+          "coefficient_index": 4,
+          "zero_residue_class": true,
+          "predicted_regular_rank": 0,
+          "actual_full_rank": 0,
+          "actual_internal_rank": 0
+        },
+        {
+          "p": 41,
+          "residue": 0,
+          "coefficient_index": 5,
+          "zero_residue_class": true,
+          "predicted_regular_rank": 0,
+          "actual_full_rank": 0,
+          "actual_internal_rank": 0
+        },
+        {
+          "p": 43,
+          "residue": 2,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 47,
+          "residue": 6,
+          "coefficient_index": 5,
+          "zero_residue_class": true,
+          "predicted_regular_rank": 0,
+          "actual_full_rank": 0,
+          "actual_internal_rank": 0
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "cutoff": 77,
+      "checked_primes": 8,
+      "entry_identities": 2696,
+      "fixed_width_or_bad_exclusions": 1,
+      "cases": [
+        {
+          "p": 43,
+          "residue": 6,
+          "coefficient_index": 3,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 47,
+          "residue": 10,
+          "coefficient_index": 3,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 53,
+          "residue": 4,
+          "coefficient_index": 4,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 59,
+          "residue": 10,
+          "coefficient_index": 4,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 61,
+          "residue": 0,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 67,
+          "residue": 6,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 2,
+          "actual_full_rank": 2,
+          "actual_internal_rank": 2
+        },
+        {
+          "p": 71,
+          "residue": 10,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 2,
+          "actual_full_rank": 2,
+          "actual_internal_rank": 2
+        },
+        {
+          "p": 73,
+          "residue": 0,
+          "coefficient_index": 6,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 2,
+          "actual_full_rank": 2,
+          "actual_internal_rank": 2
+        }
+      ]
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "cutoff": 65,
+      "checked_primes": 7,
+      "entry_identities": 2359,
+      "fixed_width_or_bad_exclusions": 0,
+      "cases": [
+        {
+          "p": 37,
+          "residue": 6,
+          "coefficient_index": 3,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 41,
+          "residue": 0,
+          "coefficient_index": 4,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 43,
+          "residue": 2,
+          "coefficient_index": 4,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 18,
+          "actual_full_rank": 18,
+          "actual_internal_rank": 18
+        },
+        {
+          "p": 47,
+          "residue": 6,
+          "coefficient_index": 4,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 53,
+          "residue": 2,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 8,
+          "actual_full_rank": 8,
+          "actual_internal_rank": 8
+        },
+        {
+          "p": 59,
+          "residue": 8,
+          "coefficient_index": 5,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 2,
+          "actual_full_rank": 2,
+          "actual_internal_rank": 2
+        },
+        {
+          "p": 61,
+          "residue": 0,
+          "coefficient_index": 6,
+          "zero_residue_class": false,
+          "predicted_regular_rank": 2,
+          "actual_full_rank": 2,
+          "actual_internal_rank": 2
+        }
+      ]
+    }
+  ]
+}

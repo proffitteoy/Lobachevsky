@@ -1,0 +1,267 @@
+{
+  "status": "PASS",
+  "scope": "Six selected cases already present in the supplied finite tests; no expanded scan. Original source and correction rebuilt from elementary quadratic densities. Every split prime ideal checked separately, inert ideals checked through degree-two integral representation.",
+  "input_sha256": {
+    "ACTUAL_UPPER_HALF_TWO_LAYER_RECURSION_ZH.md": "362990d9c96e9281692233f11af957caafd532a933cc971e5494707d1e92c5d0",
+    "check_upper_band.py": "9a7c5f9896504533b3551c58000bf5b1eadf1fcdf1485661a3b5fa8ac9084a49",
+    "check_upper_second_layer.py": "f3f89f1be774de1089904a9d12cd8bb705616882143aa2d049f7701916659c82",
+    "check_upper_remainder.py": "ce5ed0930f4e5a91a0143365dc24dd6f9d56bde58964ad7179b12880f9da3b40",
+    "upper-band-first-layer-results.json": "bd240e81520091e6900c463c787e6b5c3f03a6db526f99c19a3d212cfa72aa93",
+    "upper-band-second-layer-diagnostic.json": "f38d8f22fa2c876dc1d2cfe102d756825212c54048b40c3bf146f6e4e09b18ae",
+    "upper-band-remainder-results.json": "19e9885fd68a77fa4fe83563b77c1b58d0725dcb93ef56f562532aaa7f8d6b7f",
+    "published/ARITHMETIC_INTEGRATION_REPORT_ZH.md": "9b465d0fd04fc90c917c1aa0708a1480299a5f3d3933582c17bed0d13c1a0e09",
+    "published/experiments/results/2026-09-30-arithmetic-integration/algorithms.py": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+    "published/experiments/results/2026-09-30-pascal-mellin/core.py": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+    "published/experiments/results/2026-09-30-pascal-mellin/verify_mellin.py": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+    "check_existing_quotient_split.py": "c67d867db31b889ca6914bb8991d5ff919346ab478f893c85e4dc49689a13218",
+    "existing-quotient-input-certificate.json": "0881f5dc632c796edda6091d24f9225f42a19fbfa8c7480ff383409fb1da833b",
+    "existing-quotient-prime-split.json": "7c4ebbc364678e4fc3963b9860632417c41fe0bd4e9d1878721e72ac27b64b28"
+  },
+  "recorded_34_case_counts_verified": true,
+  "independent_remainder_coordinate_checks": 1650,
+  "rows": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 31,
+      "c": 6,
+      "J": 1,
+      "L": 3,
+      "reduced_order": 0,
+      "zero_residue_class": false,
+      "actual_source_p_minus_one_nonzero_entries": 120,
+      "laurent_integral_difference_entry_checks": 337,
+      "prime_ideal_checks": [
+        {
+          "prime_ideal": "split_8",
+          "residue_degree": 1,
+          "A": {
+            "minus_two_count": 9,
+            "minus_one_count": 6,
+            "remainder_dimension": 1
+          },
+          "D": {
+            "minus_two_count": 9,
+            "minus_one_count": 0,
+            "remainder_dimension": 0
+          },
+          "remainder_coordinate_checks": 1
+        },
+        {
+          "prime_ideal": "split_23",
+          "residue_degree": 1,
+          "A": {
+            "minus_two_count": 9,
+            "minus_one_count": 6,
+            "remainder_dimension": 1
+          },
+          "D": {
+            "minus_two_count": 9,
+            "minus_one_count": 0,
+            "remainder_dimension": 0
+          },
+          "remainder_coordinate_checks": 1
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 37,
+      "c": 4,
+      "J": 2,
+      "L": 3,
+      "reduced_order": 0,
+      "zero_residue_class": false,
+      "actual_source_p_minus_one_nonzero_entries": 78,
+      "laurent_integral_difference_entry_checks": 337,
+      "prime_ideal_checks": [
+        {
+          "prime_ideal": "inert",
+          "residue_degree": 2,
+          "A": {
+            "minus_two_count": 9,
+            "minus_one_count": 6,
+            "remainder_dimension": 1
+          },
+          "D": {
+            "minus_two_count": 9,
+            "minus_one_count": 0,
+            "remainder_dimension": 0
+          },
+          "remainder_coordinate_checks": 4
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 41,
+      "c": 0,
+      "J": 2,
+      "L": 2,
+      "reduced_order": 1,
+      "zero_residue_class": false,
+      "actual_source_p_minus_one_nonzero_entries": 30,
+      "laurent_integral_difference_entry_checks": 337,
+      "prime_ideal_checks": [
+        {
+          "prime_ideal": "split_17",
+          "residue_degree": 1,
+          "A": {
+            "minus_two_count": 4,
+            "minus_one_count": 8,
+            "remainder_dimension": 4
+          },
+          "D": {
+            "minus_two_count": 4,
+            "minus_one_count": 4,
+            "remainder_dimension": 1
+          },
+          "remainder_coordinate_checks": 17
+        },
+        {
+          "prime_ideal": "split_24",
+          "residue_degree": 1,
+          "A": {
+            "minus_two_count": 4,
+            "minus_one_count": 8,
+            "remainder_dimension": 4
+          },
+          "D": {
+            "minus_two_count": 4,
+            "minus_one_count": 4,
+            "remainder_dimension": 1
+          },
+          "remainder_coordinate_checks": 17
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 47,
+      "c": 6,
+      "J": 1,
+      "L": 1,
+      "reduced_order": 2,
+      "zero_residue_class": false,
+      "actual_source_p_minus_one_nonzero_entries": 30,
+      "laurent_integral_difference_entry_checks": 337,
+      "prime_ideal_checks": [
+        {
+          "prime_ideal": "split_7",
+          "residue_degree": 1,
+          "A": {
+            "minus_two_count": 1,
+            "minus_one_count": 6,
+            "remainder_dimension": 9
+          },
+          "D": {
+            "minus_two_count": 1,
+            "minus_one_count": 4,
+            "remainder_dimension": 4
+          },
+          "remainder_coordinate_checks": 97
+        },
+        {
+          "prime_ideal": "split_40",
+          "residue_degree": 1,
+          "A": {
+            "minus_two_count": 1,
+            "minus_one_count": 6,
+            "remainder_dimension": 9
+          },
+          "D": {
+            "minus_two_count": 1,
+            "minus_one_count": 4,
+            "remainder_dimension": 4
+          },
+          "remainder_coordinate_checks": 97
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 29,
+      "c": 4,
+      "J": null,
+      "L": 0,
+      "reduced_order": 3,
+      "zero_residue_class": true,
+      "actual_source_p_minus_one_nonzero_entries": 0,
+      "laurent_integral_difference_entry_checks": 0,
+      "prime_ideal_checks": [
+        {
+          "prime_ideal": "inert",
+          "residue_degree": 2,
+          "A": {
+            "minus_two_count": 0,
+            "minus_one_count": 0,
+            "remainder_dimension": 16
+          },
+          "D": {
+            "minus_two_count": 0,
+            "minus_one_count": 0,
+            "remainder_dimension": 9
+          },
+          "remainder_coordinate_checks": 1348
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 43,
+      "c": 2,
+      "J": 2,
+      "L": 2,
+      "reduced_order": 1,
+      "zero_residue_class": false,
+      "actual_source_p_minus_one_nonzero_entries": 0,
+      "laurent_integral_difference_entry_checks": 337,
+      "prime_ideal_checks": [
+        {
+          "prime_ideal": "inert",
+          "residue_degree": 2,
+          "A": {
+            "minus_two_count": 4,
+            "minus_one_count": 8,
+            "remainder_dimension": 4
+          },
+          "D": {
+            "minus_two_count": 4,
+            "minus_one_count": 4,
+            "remainder_dimension": 1
+          },
+          "remainder_coordinate_checks": 68
+        }
+      ]
+    }
+  ]
+}

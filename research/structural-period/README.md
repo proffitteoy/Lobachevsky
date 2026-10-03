@@ -518,3 +518,10 @@ py -3.12 -B research/structural-period/check_dense_full_fundamental.py
 ### 上述 Mellin 解析率的既有强结果与本批定位补充
 
 [既有精确率适用性对照](bezout-mellin-schur-20261003/PRIOR_SCHUR_RATE_COMPARISON_ZH.md)核实：2026-10-01 的 [完整 Schur rate](BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md) 已证明更强常数 C_*=4log(2)+16G_Cat/π≈7.437563，该结果覆盖本批实际 Bézout 权及参考权 rho=1。因此同一个有理 B_s 的最佳已知渐近主常数采用 C_*，完整 scalar 分母的充分目标提升为无界子列上的 (C_*−ε)n²。本批新增应限定为显式有理证书、同一个商的完整费用核算和独立原对象复算；一般二次衰减已有更强结果。有限处门槛仍未证明，旧 cofactor module 的费用未被移植为 scalar 分母。
+
+
+## 原 Mellin 上半素数带的真实两层递归（2026-10-03）
+
+[全参数证明、独立审查与原矩阵复算](mellin-upper-half-recursion-20261003/README.md)在同一个 m=0 Bézout–Mellin 商 Γ_n/Δ_n 上，明确计算满足固定坏素数排除及端点条件的上半素数带：完整矩阵与内部块各有 L² 个二重极点因子，一重层分别为 2L(n+1−L) 与 2L(n−L)；两次消元后的整余块模 p 返回同一构造的较小阶 n−L。
+
+因此真实商赋值为 −2L 加两个整余块行列式赋值之差。只有较小原 Γ 在该素理想处为单位时，才保证分母指数至少 2L；不能删除异常余块或 Delta 在显示 cutoff 外的新素数。34 个原素数例子和自足的六例独立复算通过，涵盖原源的一重项、零剩余类、分裂与惰性分支。完整二次分母预算及一般猜想仍开放；既有边界 Smith 保留界与首层 Hankel 分解不重新列为本批新结论。

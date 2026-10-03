@@ -1,0 +1,515 @@
+{
+  "scope": "Exactly the same34 primes as the first-layer checker, preserving full cross-block elimination; matching a candidate here proves no all-order or scalar determinant claim",
+  "rows": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 31,
+      "top_rank": 18,
+      "minus_one_full": 12,
+      "minus_one_internal": 0,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 37,
+      "top_rank": 18,
+      "minus_one_full": 12,
+      "minus_one_internal": 0,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 41,
+      "top_rank": 8,
+      "minus_one_full": 16,
+      "minus_one_internal": 8,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 43,
+      "top_rank": 8,
+      "minus_one_full": 16,
+      "minus_one_internal": 8,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 47,
+      "top_rank": 2,
+      "minus_one_full": 12,
+      "minus_one_internal": 8,
+      "minus_one_difference": 4,
+      "candidate_2rL": 4,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 53,
+      "top_rank": 2,
+      "minus_one_full": 12,
+      "minus_one_internal": 8,
+      "minus_one_difference": 4,
+      "candidate_2rL": 4,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 41,
+      "top_rank": 32,
+      "minus_one_full": 16,
+      "minus_one_internal": 0,
+      "minus_one_difference": 16,
+      "candidate_2rL": 16,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 43,
+      "top_rank": 32,
+      "minus_one_full": 16,
+      "minus_one_internal": 0,
+      "minus_one_difference": 16,
+      "candidate_2rL": 16,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 47,
+      "top_rank": 18,
+      "minus_one_full": 24,
+      "minus_one_internal": 12,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 53,
+      "top_rank": 18,
+      "minus_one_full": 24,
+      "minus_one_internal": 12,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 59,
+      "top_rank": 8,
+      "minus_one_full": 24,
+      "minus_one_internal": 16,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 61,
+      "top_rank": 8,
+      "minus_one_full": 24,
+      "minus_one_internal": 16,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 4,
+      "p": 67,
+      "top_rank": 2,
+      "minus_one_full": 16,
+      "minus_one_internal": 12,
+      "minus_one_difference": 4,
+      "candidate_2rL": 4,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 29,
+      "top_rank": 0,
+      "minus_one_full": 0,
+      "minus_one_internal": 0,
+      "minus_one_difference": 0,
+      "candidate_2rL": 0,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 31,
+      "top_rank": 0,
+      "minus_one_full": 0,
+      "minus_one_internal": 0,
+      "minus_one_difference": 0,
+      "candidate_2rL": 0,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 37,
+      "top_rank": 0,
+      "minus_one_full": 0,
+      "minus_one_internal": 0,
+      "minus_one_difference": 0,
+      "candidate_2rL": 0,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 41,
+      "top_rank": 0,
+      "minus_one_full": 0,
+      "minus_one_internal": 0,
+      "minus_one_difference": 0,
+      "candidate_2rL": 0,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 43,
+      "top_rank": 8,
+      "minus_one_full": 16,
+      "minus_one_internal": 8,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "n": 3,
+      "p": 47,
+      "top_rank": 0,
+      "minus_one_full": 0,
+      "minus_one_internal": 0,
+      "minus_one_difference": 0,
+      "candidate_2rL": 0,
+      "candidate_matches": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 43,
+      "top_rank": 18,
+      "minus_one_full": 12,
+      "minus_one_internal": 0,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 47,
+      "top_rank": 18,
+      "minus_one_full": 12,
+      "minus_one_internal": 0,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 53,
+      "top_rank": 18,
+      "minus_one_full": 12,
+      "minus_one_internal": 0,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 59,
+      "top_rank": 8,
+      "minus_one_full": 16,
+      "minus_one_internal": 8,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 61,
+      "top_rank": 8,
+      "minus_one_full": 16,
+      "minus_one_internal": 8,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 67,
+      "top_rank": 2,
+      "minus_one_full": 12,
+      "minus_one_internal": 8,
+      "minus_one_difference": 4,
+      "candidate_2rL": 4,
+      "candidate_matches": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 71,
+      "top_rank": 2,
+      "minus_one_full": 12,
+      "minus_one_internal": 8,
+      "minus_one_difference": 4,
+      "candidate_2rL": 4,
+      "candidate_matches": true
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 73,
+      "top_rank": 2,
+      "minus_one_full": 12,
+      "minus_one_internal": 8,
+      "minus_one_difference": 4,
+      "candidate_2rL": 4,
+      "candidate_matches": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 37,
+      "top_rank": 18,
+      "minus_one_full": 12,
+      "minus_one_internal": 0,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 41,
+      "top_rank": 18,
+      "minus_one_full": 12,
+      "minus_one_internal": 0,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 43,
+      "top_rank": 18,
+      "minus_one_full": 12,
+      "minus_one_internal": 0,
+      "minus_one_difference": 12,
+      "candidate_2rL": 12,
+      "candidate_matches": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 47,
+      "top_rank": 8,
+      "minus_one_full": 16,
+      "minus_one_internal": 8,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 53,
+      "top_rank": 8,
+      "minus_one_full": 16,
+      "minus_one_internal": 8,
+      "minus_one_difference": 8,
+      "candidate_2rL": 8,
+      "candidate_matches": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 59,
+      "top_rank": 2,
+      "minus_one_full": 12,
+      "minus_one_internal": 8,
+      "minus_one_difference": 4,
+      "candidate_2rL": 4,
+      "candidate_matches": true
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "n": 3,
+      "p": 61,
+      "top_rank": 2,
+      "minus_one_full": 12,
+      "minus_one_internal": 8,
+      "minus_one_difference": 4,
+      "candidate_2rL": 4,
+      "candidate_matches": true
+    }
+  ]
+}
