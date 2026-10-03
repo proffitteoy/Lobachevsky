@@ -1,0 +1,24 @@
+{
+  "published_source_commit": "e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3",
+  "files": [
+    {
+      "file": "inputs/ACTUAL_INITIAL_SEED_AND_SPARSE_OBSTRUCTION_ZH.md",
+      "sha256": "e9f9ba662c3b3dc9587c01b82928b0954a6fdf44221d2111529e4f3fb2e0dcd6",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3/research/structural-period/actual-seed-height-20261003/ACTUAL_INITIAL_SEED_AND_SPARSE_OBSTRUCTION_ZH.md"
+    },
+    {
+      "file": "inputs/BALANCED_SEED_EXPONENTIAL_HEIGHT_ZH.md",
+      "sha256": "c02038d0ab7d7c0373a021191a5cf18f3fbc644e3af41f3cb6c5605d04871217",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3/research/structural-period/actual-seed-height-20261003/BALANCED_SEED_EXPONENTIAL_HEIGHT_ZH.md"
+    },
+    {
+      "file": "inputs/check_balanced_height_gate.py",
+      "sha256": "917cdaaa789b2e73102ebb3d9c71d7c72c1d068a90bff58df812861ea3f91b27",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3/research/structural-period/actual-seed-height-20261003/check_balanced_height_gate.py"
+    }
+  ],
+  "literature": [
+    "https://numdam.org/articles/10.24033/asens.2392/",
+    "https://arxiv.org/abs/1310.8635"
+  ]
+}

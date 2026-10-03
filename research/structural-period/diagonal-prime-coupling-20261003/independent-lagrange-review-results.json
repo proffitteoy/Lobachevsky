@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "classes": 143,
+  "counts": {
+    "prefix_unit_values": 2066,
+    "prefix_unit_derivatives": 2066,
+    "mod_p": 334,
+    "mod_p2": 334,
+    "numerator_square_divisibility": 143,
+    "second_layer_gcd": 143
+  },
+  "method": "Lagrange basis values and derivative; reverse factorial seed values; original finite binomial tail; partial arithmetic derivative",
+  "scope": "Finite exact checks; no small anomaly constant or original conjecture proof."
+}

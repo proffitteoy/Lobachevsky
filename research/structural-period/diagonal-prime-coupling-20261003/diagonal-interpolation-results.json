@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "counts": {
+    "simultaneous_prefix_units": 1168,
+    "same_prime_value_coupling": 1168,
+    "second_layer_coupling": 1168,
+    "class_prime_product_divisibility": 559,
+    "exact_two_layer_radical_identity": 559
+  },
+  "bounded_M18_budget_diagnostic": [
+    {
+      "m": 16,
+      "L": 4,
+      "class_count": 4,
+      "log_interpolation_defect_upper_over_m": 177.3695258597241,
+      "first_band_growth_rate": 18.0,
+      "needed_defect_rate_below": 9.682233833280657,
+      "all_class_interpolants_nonzero": true
+    },
+    {
+      "m": 20,
+      "L": 5,
+      "class_count": 4,
+      "log_interpolation_defect_upper_over_m": 176.49708076382336,
+      "first_band_growth_rate": 18.0,
+      "needed_defect_rate_below": 9.682233833280657,
+      "all_class_interpolants_nonzero": true
+    },
+    {
+      "m": 24,
+      "L": 6,
+      "class_count": 4,
+      "log_interpolation_defect_upper_over_m": 174.56751764145557,
+      "first_band_growth_rate": 18.0,
+      "needed_defect_rate_below": 9.682233833280657,
+      "all_class_interpolants_nonzero": true
+    },
+    {
+      "m": 32,
+      "L": 8,
+      "class_count": 4,
+      "log_interpolation_defect_upper_over_m": 179.9154248908763,
+      "first_band_growth_rate": 18.0,
+      "needed_defect_rate_below": 9.682233833280657,
+      "all_class_interpolants_nonzero": true
+    }
+  ],
+  "scope": "Exact one-value diagonal coupling and conditional product divisibility; nonzero values and favorable linear constants are not proved uniformly.",
+  "classes_checked": 559,
+  "zero_interpolants": 0,
+  "full_rows_included": false,
+  "full_rows_regeneration": "python check_diagonal_interpolation.py --full"
+}

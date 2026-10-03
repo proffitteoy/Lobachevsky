@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "symbolic": {
+    "theta_degree": 32,
+    "theta32": "-150022909575682560000*(z + 432)*(27*z + 256)*(432*z - 1)",
+    "last_indicial_exponent": "-1/2",
+    "singularities": [
+      "1/432",
+      "-432",
+      "-256/27"
+    ],
+    "exact_symbolic_assertions": 7
+  },
+  "counts": {
+    "seed_sign": 2720,
+    "seed_rational_lower_bound": 2720,
+    "third_order_recurrence": 2080,
+    "forward_difference_sign_finite": 2720
+  },
+  "negative_seed_classes": 7,
+  "scope": "Exact finite signs and recurrence/indicial identities; eventual difference signs and extrapolant asymptotics rely on the general proof, not these samples."
+}

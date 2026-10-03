@@ -1,0 +1,16 @@
+{
+  "status": "Independently audited original-seed sign, nonzero dominant connection, eventual Newton extrapolant nonvanishing and exact growth rate; no selective prime-factor bound or original conjecture proof",
+  "input_commit": "e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3",
+  "files": {
+    "README.md": "c38c8c16fbf1701670c4479d6f0a354ccd477ec49886762009cd8937d320336a",
+    "ACTUAL_SEED_SIGN_AND_NEWTON_NONVANISHING_ZH.md": "efd57276a3268c5cb3212267f6c058dcb5df52ea79211a4d608ba1b2bf031ba3",
+    "check_seed_sign_and_operator.py": "d491a89f13e4ec9d475180d427c974ae46ca688c58a8143a444d519fa211003a",
+    "seed-sign-and-operator-results.json": "a50dd39f0a4dd42baf22a467867498db98619dbf317dc93955b9e1d0cf78b8d6",
+    "telescoper_e0.json": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+    "requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+    "INPUT_PROVENANCE.json": "fa7e765e46b13771cbba92fa27fa1356e93416ad5790fb314fe569e85937a864",
+    "audit/INDEPENDENT_ANALYTIC_NEWTON_AUDIT_ZH.md": "de6210961ce573cd4549e73f94b575f5f784474a21196b9880787d60a679cef7",
+    "audit/independent_top_two_coefficients.py": "6e24a57ce95c847547ff5835d9f91f89dc56d5dec0654c556f7addb65113490e",
+    "audit/independent-top-two-results.json": "e5a8cfb032f31110a2a45c09a795bb983ea80ac49df1e7d01739749f88129f5a"
+  }
+}

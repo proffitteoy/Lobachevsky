@@ -1,0 +1,19 @@
+{
+  "status": "Independently audited original-tail prime coupling and exact two-layer radical identity; companion theorem supplies eventual nonvanishing; full-height charging is quantitatively insufficient for the original M18 first-active band; selective band gcd and original sparse orders remain open",
+  "source_commit": "e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3",
+  "files": {
+    "DIAGONAL_PRIME_INTERPOLATION_COUPLING_ZH.md": "df78c7b901bd9d207f8d9fc1502a154c90f0a6210903c1d7737488ba102eabc3",
+    "FULL_NUMERATOR_HEIGHT_OBSTRUCTION_ZH.md": "6f728f7fda8aa50b8bf2cc62b71b813ee386d6eb6a7069911da85b6fbabb4871",
+    "INDEPENDENT_INTERPOLATION_AUDIT_ZH.md": "215118aac6d3d5701a00907e9423d57268efda8b1d1bd0f4c32d90ca3b81e4ed",
+    "README.md": "edbe4b483769c22f99e3031e08296ec28fb5263fde006658f6f6743e4df490b3",
+    "check_diagonal_interpolation.py": "ca67f7ca3386a76edaaebd9569b9adf54f8e5492e91f163b14916690b2374a64",
+    "diagonal-interpolation-results.json": "a9dc375a0f8ba436d226bc2a28ef75be4241cbe085687e0ef72180458e0ad265",
+    "independent-lagrange-review-results.json": "bd4b9fc3135fac1d0d66329fcc441f92560015fad024cff220bcdb72327c676f",
+    "independent_lagrange_review.py": "921ae0e3b86a3c701d763caa3b3eace31d0d9138847031e6293d7b68d6bfae44",
+    "inputs/ACTUAL_INITIAL_SEED_AND_SPARSE_OBSTRUCTION_ZH.md": "e9f9ba662c3b3dc9587c01b82928b0954a6fdf44221d2111529e4f3fb2e0dcd6",
+    "inputs/BALANCED_SEED_EXPONENTIAL_HEIGHT_ZH.md": "c02038d0ab7d7c0373a021191a5cf18f3fbc644e3af41f3cb6c5605d04871217",
+    "inputs/PROVENANCE.json": "f0d4129ed00d7985e6fe557cfa0e88a7cb1cad6f1bce34c8fa4508fe6ef01e1d",
+    "inputs/check_balanced_height_gate.py": "917cdaaa789b2e73102ebb3d9c71d7c72c1d068a90bff58df812861ea3f91b27",
+    "seed_exact.py": "a9e6aa14196fffcc015b28e619974adbecfa39665cc68c6a86ca5e2bbbe57192"
+  }
+}

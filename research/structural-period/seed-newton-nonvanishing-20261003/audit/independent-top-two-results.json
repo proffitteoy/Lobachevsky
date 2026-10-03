@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "method": "top two coefficients only, independently combined from original telescoper; no author module imported",
+  "source_sha256": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+  "top_theta_coefficient": "-150022909575682560000*(z + 432)*(27*z + 256)*(432*z - 1)",
+  "indicial_ratio": "63/2",
+  "noninteger_exponent": "-1/2",
+  "transformed_singularities": [
+    "1/431",
+    "-432/433",
+    "-256/283"
+  ],
+  "scope": "exact operator/Frobenius input checks; analytic continuation and dominance audited in the companion written report"
+}

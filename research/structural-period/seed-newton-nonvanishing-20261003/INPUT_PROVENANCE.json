@@ -1,0 +1,11 @@
+{
+  "repository": "proffitteoy/Lobachevsky",
+  "published_seed_commit": "e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3",
+  "seed_definition": "research/structural-period/actual-seed-height-20261003/ACTUAL_INITIAL_SEED_AND_SPARSE_OBSTRUCTION_ZH.md",
+  "exponential_height": "research/structural-period/actual-seed-height-20261003/BALANCED_SEED_EXPONENTIAL_HEIGHT_ZH.md",
+  "local_input": "telescoper_e0.json",
+  "input_source_path": "research/structural-period/actual-seed-height-20261003/inputs/telescoper_e0.json",
+  "input_sha256": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+  "coefficient_transfer_primary_source": "https://algo.inria.fr/flajolet/Publications/FlOd90b.pdf",
+  "source_scope": "Theorem 1 and Corollaries 2-3, exponent minus one-half; the actual differential operator supplies the required unique dominant singularity and complex continuation domain"
+}
