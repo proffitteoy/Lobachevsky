@@ -1,6 +1,6 @@
 # Rodrigues 完整和：局部算术与自动机接口
 
-更新：2026-09-30。本页维护原 [MAIN](../../proof/MAIN.md) 所用固定构造的算术工具；完整目标与量词见 [BLOCKER](../../proof/BLOCKER.md)。仍需对每个固定可能关系方向，在同一无限子列控制完整有限和的真实分母理想净量。
+更新：2026-10-03。本页维护原 [MAIN](../../proof/MAIN.md) 所用固定构造的算术工具；完整目标与量词见 [BLOCKER](../../proof/BLOCKER.md)。仍需对每个固定可能关系方向，在同一无限子列控制完整有限和的真实分母理想净量。
 
 ## 完整求和后的局部式
 
@@ -186,11 +186,39 @@ $$
 
 120 个有限配置的 3578 项精确断言通过；另 138 项只核对稳定子恒等式，不构成最小子域的完整识别。独立数学交叉审查见同目录。以上全阶恒等式均未证明 BLOCKER。
 
+## 首活跃带：获胜阶计数与同对归一化
+
+[首活跃带定理](../structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)继续使用同一个 $b_m(q)$、数域和原正误差证书。对固定偶数 $M\ge10$，首活跃权 $t_*=\min\{t\ge1:U_q(t)\ne0\}\le r$，并有
+
+$$
+\log N\mathfrak d(b_m)\ge C_{M,q}m+o(m)-Z_m,\qquad
+C_{M,q}=\frac{8rh}{t_*(t_*+1)}\ge\frac{80}{7}>\log4096,
+\qquad \sum_{m\le X}Z_m=O_{M,q}(X^{7/4}).
+$$
+
+因此原预算的 $\mathcal N_m(q)<1$ 阶数计数至多 $O_{M,q}(X^{3/4})$。定理不假定周期关系，不要求相关归一化因子为单位；原 BLOCKER 的无限稀疏子列仍开放。此前[上半带](../structural-period/moving-tail-zero-counts/README.md)、[第二带](../structural-period/second-prime-band/README.md)及新增[第三带](../structural-period/third-prime-band-20261003/ACTUAL_THIRD_PRIME_BAND_THEOREM_ZH.md)各自的平均差额范围不能替代完整费用。
+
+[归一化不变量](../structural-period/normalization-invariant-20261003/README.md)逐阶对原系数对 $A=A_m,B=A_mb_m$ 证明
+
+$$
+A\mathcal O_K+B\mathcal O_K=A\mathfrak d(b_m)^{-1}.
+$$
+
+同乘标量、准确保留共同理想并搬运原嵌入界，预算不变；实际整标量实现只会乘以一个整理想范数。该边界只限制同一系数对，不排除改分子、非比例新行、新辅助族或更强解析界。
+
+## 实际初值、斜线共同整数与选带算术
+
+[实际初值归约](../structural-period/actual-seed-height-20261003/README.md)把真实首活跃带尾和及其模平方修正化为固定有理序列与一阶导数，并证明全阶 $O_M(\ell+1)$ 对数高度及统一 LCM 九次方共同分母。[Newton 共同整数](../structural-period/diagonal-prime-coupling-20261003/README.md)在同一固定阶耦合实际异常素数，保留带内 radical／算术导数 gcd 的精确公式。
+
+[原初值非零性](../structural-period/seed-newton-nonvanishing-20261003/README.md)已证明实际平方根主连接非零、Newton 外插在充分大阶非零及准确指数率。最终非零输入已完成；允许改变初值的递推解族限制不作用于这个实际初值。
+
+当前应估计共同整数**在指定移动素数带内**的选择性 radical／gcd。整个整数高度收费过宽，不能直接给足够小的带质量；固定方向的[归一化分子约消渐近](../structural-period/normalizer-cancellation-20261003/README.md)也未证明。两者与其余有限处须作用于同一阶数、同一子列，见[原对象接口](../../docs/research-main-direction-action.md#actual-row-content)。
+
 ## 距离收尾仍差什么
 
 完整分子—归一化及素数幂相消已有有限算法。现在还需证明这些局部指数在同一无限子列上的统一总成本估计。标量归一化的模素数零集合不足以替代这一总量定理，也不能从若干固定素数推出全部移动素数的统一高度。
 
-增长尾段平方约消权重、归一化重叠以外的层及全部其他有限处仍须共同计入。有限对拍、固定尾段定理与必要密度式未证明 BLOCKER；也未排除该构造所有可能无限子列。
+增长尾段平方约消权重、归一化重叠以外的层及全部其他有限处仍须共同计入。有限对拍、固定尾段定理与获胜阶计数限制未证明 BLOCKER；也未排除该构造所有可能无限子列。
 
 闭合核查另外以原 R7/R8 误差证书与真实分母检查30个有限主判据，均未小于1，140位诊断仅检查误差界。有限结果不能排除真正关系方向或稀疏子列。将正成本基线减去共同理想收益的式子视为全局成本下界，同样不合法；其他有限处可能给负贡献，详见[二维路线的预算边界](mellin-constructions.md)。
 

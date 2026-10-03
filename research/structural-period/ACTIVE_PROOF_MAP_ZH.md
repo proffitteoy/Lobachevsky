@@ -1,18 +1,75 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-02；R36 阶段及后续远端材料已同步，最新材料基线 `b479de5`（2026-10-02）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
-## 后续研究的对象与停点
+## 阅读顺序
 
-后续 35 个研究提交全部保留。新有理增广 Padé、跨阶转移、signed Schur 核、定向投影及 ray／sheet 的来源见[主题目录](README.md)；[原目标缺口图](ray-sheet-research/ORIGINAL_TARGET_GAP_MAP_ZH.md)保留原单嵌入关系与范围明确的审查状态。原 Rodrigues 的[实际有界行内容](bounded-row-content/README.md)、[上半区间平均定理](moving-tail-zero-counts/README.md)和[第二区间全分支平均定理](second-prime-band/README.md)仍缺正常化分子及完整全素数净预算。
-
-这些原稿和审读以远端版本同步，本次未重新独立审定。下文按对象保留 R36 的详细接口；后续实际行内容的补充任务见[推进接口](../../docs/research-main-direction-action.md#actual-row-content)。
+当前三个具体对象是[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)与[全局 source transport](#transport)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
 
 ## 共同目标与证明协议
 
 从一个固定的非零有理方向出发，只假定其指定实周期为零。不同稿中的周期记号及归一化须依其定义核对；共同乘非零因子才保持同一有理关系。逼近阶数随构造增长，关系方向保持固定。
 
 要形成证明，必须在同一个全局代数对象上同时得到：目标周期保持、关系假设下非零、指定嵌入小量、其余嵌入界、完整有限处成本，以及非零整数范数小于一。局部算术、解析率和审读结论都保留原对象与参数范围。
+
+<a id="rodrigues"></a>
+
+## 原 Rodrigues：实际初值已补齐，获胜子列与真实约消仍开放
+
+固定 [MAIN](../../proof/MAIN.md) 的原域、非零整数方向、完整 $b_m(q)$ 和正误差证书。最新[首活跃带定理](third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)对固定偶数 $M\ge10$ 给出
+
+$$
+\#\{m\le X:\mathcal N_m(q)<1\}=O_{M,q}(X^{3/4}).
+$$
+
+该定理没有排除无限稀疏获胜子列。[第三素数带](third-prime-band-20261003/ACTUAL_THIRD_PRIME_BAND_THEOREM_ZH.md)及此前两个素数带各保留其明确参数范围，不能替代全素数绝对预算。
+
+[同一系数对归一化定理](normalization-invariant-20261003/README.md)令 $b=B/A\ne0$，证明共同分式理想满足 $A\mathcal O_K+B\mathcal O_K=A\mathfrak d(b)^{-1}$。同乘标量并准确计入理想、搬运原嵌入界，原预算不变；实际整标量实现的预算不小于原预算。它只限制同一系数对及原界，不排除非比例新行、新族或更强余项界。
+
+| 已有输入 | 可用结论 | 保留的边界 |
+|---|---|---|
+| [实际初值与高度](actual-seed-height-20261003/README.md) | 首活跃带尾和归为固定有理序列及导数；保留模平方；全阶对数高度线性、统一 LCM 九次方分母 | 可变初值解族的限制不作为原尾和反例；高度求和未控制带内质量 |
+| [斜线共同整数](diagonal-prime-coupling-20261003/README.md)、[实际非零性](seed-newton-nonvanishing-20261003/README.md) | 固定阶异常素数耦合到共同整数；原初值的平方根主连接及 Newton 外插最终非零、准确指数率已证 | 整个整数的高度收费过宽，仍需指定移动带的选择性 radical／gcd |
+| [真实归一化约消](normalizer-cancellation-20261003/README.md) | 分裂素数的尖锐局部界与原有限和的精确例子 | 固定方向渐近未证；不能抵消其他地方已有的负赋值 |
+
+现在缺的是[同一无限子列的完整成本](../../docs/research-main-direction-action.md#actual-row-content)，包括原分子、归一化、各素数层与全部嵌入。逐阶 Smith 与指定素数幂的精确局部等式继续可用，见[Rodrigues 算术](../routes/rodrigues-arithmetic.md)。
+
+<a id="mellin"></a>
+
+## 原域 Bézout–Mellin：同一商的强 Schur 衰减与完整分母
+
+本节专指原域正则化族的固定 $m=0$ 对象 $b_n=\Gamma_{n,0}/\Delta_{n,0}$。关系只在指定实嵌入成立，此时 $b_n>0$；其余嵌入保留原周期。一般 $m$ 及旧扩域族仍依各自证书，见[Mellin 路线](../routes/mellin-constructions.md)。
+
+[完整 Schur 证书](bezout-mellin-schur-20261003/SCHUR_QUOTIENT_CERTIFICATE_ZH.md)给出同一商的完全有理界 $B_s,C_s$，其中 $s=2n+1$。经[逐项适用性核对](bezout-mellin-schur-20261003/PRIOR_SCHUR_RATE_COMPARISON_ZH.md)，既有 M-step Schur 率适用于实际 Bézout 权及参考权 $\rho=1$：
+
+$$
+C_*=4\log2+\frac{16G_{\rm Cat}}\pi\approx7.4375631867,
+\qquad \log B_s=-C_*n^2+o(n^2),\qquad \log C_s=O_{M,q}(n).
+$$
+
+因此一个足够但未证的输入是：对每个固定可能关系方向，存在 $\varepsilon>0$ 与同一无界子列，满足 $\log N\mathfrak d_K(b_{n_j})\le(C_*-\varepsilon)n_j^2$。详细可核对公式见[专用接口](../../docs/research-main-direction-action.md#mellin-schur-interface)。这里只沿用了已经核实属于该对象的解析率，没有移植其他 Brown 共同模的有限处费用。
+
+完整成本始终为 $N\mathfrak d_K(\Gamma/\Delta)=|N\Delta|/N(\Gamma,\Delta)$。$\Delta$ 分子在显示 cutoff 外产生的新素数不能删除。[上半带两层递归](mellin-upper-half-recursion-20261003/README.md)保留两个实际整余块的行列式赋值差；较小原 $\Gamma$ 为单位才保证相应下界，异常余块、零类及更高层仍需核算。
+
+[平方压缩边界](mellin-compression-boundary-20261003/README.md)证明实际正权的平方压缩缺陷正定、满秩 $n^2$。参考 Cauchy 逆的分母只含 $M$ 的素因子，但这一性质不能传递给实际加权张量；参考 Jacobi 的线性秩修正不能原样移植。它不排除低位移秩、其他分解或真实约消，也不控制特征值大小。
+
+<a id="transport"></a>
+
+## 全局 transport：完整 source 闭合已证，实际配对尚缺
+
+[实际运输与完整 source](global-transport-20261002/README.md)已建立完整齐次 companion、Frobenius 初值、匹配路径上的参数不变性，以及 value／derivative source、截断边界和 inverse Euler 状态。三个 saddle 处 source 子系统 ordinary；历史稿中对应的 source-closure 依赖已补齐。
+
+一个经认证非零的齐次配对已经算出，但它不是原方向的 source 配对 $c_i(q)$。[source 原点 orbit](source-orbit-20261003/README.md)的十阶变分与维数下界也不计算 $c_B$，不证明 scalar 不可填。下一步仍是原规范 source 的实际配对、同时整数 word 消去、共同可用叶和全 CDT 费用，见[专用接口](../../docs/research-main-direction-action.md#transport-interface)。
+
+[恢复的局部系数定理](leading-coefficient-cotangent-20261002/README.md)还区分实际参数：允许的 $d\ge3$ 中，所有可达分支的 $t^{5/2}$ 系数均消失，局部形态提升为 $A(t)+t^{7/2}C(t)$，但没有证明 $C(0)\ne0$。下表的 injectivity 专指 $d=2$ 的原 source approach 系数；不能把它当作其他参数的首个非零系数。
+
+| 局部输入 | 已覆盖范围 | 不能由此推出 |
+|---|---|---|
+| [恢复的 leading coefficient 与 cotangent](leading-coefficient-cotangent-20261002/README.md)、[偶导子扩展](even-single-odd-prime-20261002/README.md) | 至多一个不同奇素因子的导子中，允许原方向的 $d=2$ 原 approach 系数有理 injectivity | 局部非零向量与 saddle row 的配对非零，或指定物理周期独立 |
+| [两素数 rectangular 唯一性](two-prime-rectangular-20261002/README.md) | 原稿的辅助矩形唯一性结论 | 所有导子的局部 injectivity；完整 corrected distribution coupling 仍缺 |
+| [原周期可观测性](target-observability-20261003/README.md) | 含 E 的全字词观测杀齐次模块；固定有限 half-probe 目录有原有理方向盲区 | 主猜想反例，或原规范初值的非线性算术不可能 |
+
+半投影与原周期的实际 crosswalk 已明确，仍需保留全部 source 与原参数的算术费用。两种盲区的量词分别是全字词和固定有限目录，不能合并成全局运输方法的失败。
 
 <a id="bisector-dense"></a>
 
@@ -69,7 +126,7 @@
 
 近素数递归依赖两个实际 moving determinants 为有限处单位；实正性不能替代这一条件，改变阶数的 look-ahead 不能使原阶数自动单位。对角局部成本也不能替代同一固定阶的全素数预算。
 
-需要控制真实共同模的所有地方费用及归一化成本，并与该矩阵自己的全部嵌入余项合账。[另一 M-step 矩阵的完整二次 Schur 率](BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md)保留为独立结果；未建立特殊化关系时，不能与双线性矩阵的共同模直接配对。旧高极点矩阵、单变量 bilinear 及新双变量矩阵同样分开。
+需要控制真实共同模的所有地方费用及归一化成本，并与该矩阵自己的全部嵌入余项合账。[M-step 矩阵的完整二次 Schur 率](BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md)保留为独立结果；未建立特殊化关系时，不能与双线性矩阵的共同模直接配对。该率现已核实适用于上文原域 Bézout m=0 商；这里双线性矩阵的共同模仍没有转为那个商的 scalar 分母。旧高极点矩阵、单变量 bilinear 及新双变量矩阵同样分开。
 
 <a id="retained"></a>
 
@@ -86,7 +143,7 @@
 
 ## 证据入口与维护
 
-[主题目录](README.md)列出全部正文、审读和代码；[R35 来源](R35_SOURCE_PROVENANCE.json)保存完整状态脚本的复算记录，[R36 来源](R36_SOURCE_PROVENANCE.json)保存最新十对稿件及 QA 指纹。使用某结论时，应连同对应审读范围核对。本次整理复用这些来源，没有新增独立数学审定。
+[主题目录](README.md)列出全部正文、审读和代码；[R35 来源](R35_SOURCE_PROVENANCE.json)保存完整状态脚本的复算记录，[R36 来源](R36_SOURCE_PROVENANCE.json)保存该阶段十对稿件及 QA 指纹；后续来源在对应包内。使用某结论时，应连同对应审读范围核对。本次整理复用这些来源，没有新增独立数学审定。
 
 具体贡献交付到[推进接口](../../docs/research-main-direction-action.md)。新结果进入相应方法段；按轮次描述的过程只进入历史，未闭合内容不改写为已证。
 

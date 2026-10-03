@@ -12,4 +12,4 @@
 
 ## 结构方法的历史发展
 
-[旧结构路线完整记录](../history/docs/structural-period-development-2026-10-01.md)与[截至 R36 的阶段接口](../history/docs/structural-period-proof-map-2026-10-01.md)保存历轮推导、纠正和当时的未证项。现行结论见[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)，正文、审读和代码见[主题目录](../research/structural-period/README.md)。
+[旧结构路线完整记录](../history/docs/structural-period-development-2026-10-01.md)与[截至 R36 的阶段接口](../history/docs/structural-period-proof-map-2026-10-01.md)保存历轮推导、纠正和当时的未证项。2026-10-03 的[目录追加阶段说明](../history/docs/structural-period-stage-notes-2026-10-03.md)保留最新整理前的阶段文字及强率纠正。现行结论见[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)，正文、审读和代码见[主题目录](../research/structural-period/README.md)。

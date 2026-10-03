@@ -1,6 +1,6 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-02；R36 阶段及后续材料同步至远端基线 `b479de5`（2026-10-02）。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
+整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
 
 ## 共同输入与验收规则
 
@@ -10,13 +10,27 @@
 
 <a id="actual-row-content"></a>
 
-## 后续原 Rodrigues 实际行内容接口
+## 原 Rodrigues：选带约消与稀疏获胜子列
 
-已同步[实际有界行内容](../research/structural-period/bounded-row-content/README.md)、[Jacobi 移动尾和](../research/structural-period/jacobi-tail-arithmetic/README.md)、[上半区间平均定理](../research/structural-period/moving-tail-zero-counts/README.md)与[第二区间全分支平均定理](../research/structural-period/second-prime-band/README.md)。保留各稿固定方向、导子、截断及素理想范围；没有将平均结论提升为逐阶完整估计。
+**输入。** 固定 MAIN 的原完整 $b_m(q)$、原域、原方向与原误差证书。每阶分母算法、指定素数幂局部等式、前三个素数带的范围明确平均界继续有效。[实际初值与高度](../research/structural-period/actual-seed-height-20261003/README.md)、[共同整数耦合](../research/structural-period/diagonal-prime-coupling-20261003/README.md)及[Newton 非零性](../research/structural-period/seed-newton-nonvanishing-20261003/README.md)已补齐固定原初值的主连接与最终非零输入，不再要求重证这一项。
 
-仍需在同一原方向及同一辅助数上控制实际正常化分子约消、其余素数区间和全部嵌入的绝对成本，证明真实净量获胜。新有理增广 Padé 与原固定 Rodrigues 属于不同构造；使用[跨阶转移](../research/structural-period/affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md)或[RH 接口](../research/structural-period/rh-interface/STAR_RH_NORMALITY_INDEPENDENT_REVIEW_ZH.md)时，还须核实际衰减子空间、连接泛函和该族的范数门槛，不能直接沿用原 BLOCKER。
+**需要输出。** 对原共同整数在指定移动素数带内证明选择性 radical／算术导数 gcd 估计，明确它如何改善原完整分子的真实模平方约消；再联合其余素数层、[归一化分子](../research/structural-period/normalizer-cancellation-20261003/README.md)、小素数及全部嵌入，在每个可能关系方向的同一子列取得下文原 Rodrigues 净量。整个整数的高度上界收费过宽，不能直接当作足够小的带内费用。
 
-## R36 结构方法接口
+**子列限制。** [首活跃带定理](../research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)对固定偶数 $M\ge10$ 已证 $\#\{m\le X:\mathcal N_m(q)<1\}=O_{M,q}(X^{3/4})$。一般完成命题仍须覆盖全部固定对象；该范围的原获胜子列必须稀疏，尚未被排除。[同对归一化不变量](../research/structural-period/normalization-invariant-20261003/README.md)只限制搬运原嵌入界的同一系数对：准确计入共同理想后，同乘标量不改善预算。非比例新行、新族或更强余项必须重新证明完整证书。
+
+新有理增广 Padé、[跨阶转移](../research/structural-period/affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md)和[RH 接口](../research/structural-period/rh-interface/STAR_RH_NORMALITY_INDEPENDENT_REVIEW_ZH.md)继续是不同构造；实际衰减子空间、连接泛函及各自范数门槛尚未闭合。
+
+<a id="transport-interface"></a>
+
+## 全局 source transport：原配对、整数 word 与 CDT 全费用
+
+**输入。** 使用[实际完整 source 系统](../research/structural-period/global-transport-20261002/README.md)的原 $q$、允许参数 $d$、全部齐次与 source 坐标及匹配路径。value／derivative source、逆 Euler 状态与三个 saddle 处 ordinary 已证；一个齐次配对非零也已认证。两项输入不等于实际 source 配对 $c_i(q)$ 非零。
+
+**需要输出。** 从原规范初值计算或严格控制 $c_i(q)$；给出同一全局整数 word 下所有 saddle 系数与周期行，证明所需同时消去只使用原指定关系。然后核每个嵌入的同一可用叶、原 normalization 的全部系数域和分母 profile，逐项满足所引用 pullback／CDT 定理及负预算。原允许 $d$ 保持固定，解析匹配不允许免费以参考数值参数代替其算术费用。
+
+**保留边界。** [source orbit](../research/structural-period/source-orbit-20261003/README.md)不计算 $c_B$；局部 injectivity 不保证实际 saddle 配对；[全字词与有限探针盲区](../research/structural-period/target-observability-20261003/README.md)有不同量词。若越过某项限制，应说明改变了哪项观测或使用了什么原规范算术信息，不能假设新增周期关系。两奇素数的 rectangular 输入还须补齐 corrected distribution coupling。
+
+## 保留的 dense、Euler 与 Brown 接口
 
 以下三条分别针对新辅助构造。原 Rodrigues 的命题不变；不同构造的余项与算术成本不可交叉配对。可用输入和审读范围在[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)，本节只维护需要交付的命题。
 
@@ -182,6 +196,48 @@ $$
 同一局部清分母规模 $p^\ell$ 下，内部 $n^2$ 阶块的有理整基 Smith 赋值最小 $r\max(0,n^2-2n-1)$ 项之和 $L_p$ 已给成本上界 $v_p(1/NI)\le r\ell(n+1)^2-L_p$。首极点层有一维 Hankel 分解，较高层须保留完整 Schur 耦合。
 
 **需要的新估计。** 内部较小 Smith 因子的全阶分布，联合全部小素数、分歧素数及移动素数求和；同时支付 $Z,\lambda$ 的嵌入高度。共同衰减、内部行列式总赋值或有限正保留量都不能独立验收。
+
+<a id="mellin-schur-interface"></a>
+
+### 固定 m=0 的原域 Mellin 商：强 Schur 率与 scalar 分母门槛
+
+**同一对象。** 固定上述 Bézout 正则化的 $K,M,q,Z,\lambda,Z_*$，取 $m=0$、$b_n=\Gamma_{n,0}/\Delta_{n,0}$。设 $s=2n+1$，定义
+
+$$
+C_n=\left(\frac1{1+M(i+j)}\right)_{0\le i,j\le n},\quad H_n=C_n\otimes C_n,
+\quad U_{(i,j),a}=1_{i-j=a},\quad T_n=U^tH_n^{-1}U,
+$$
+
+其中 $-n\le a\le n$，$T_n$ 是 $s$ 阶有理正定矩阵。令 $A=Z_*M^3Q/64$、$c_0=\lambda hQ$；[同对象 Schur 定理](../research/structural-period/bezout-mellin-schur-20261003/SCHUR_QUOTIENT_CERTIFICATE_ZH.md)给完全有理证书
+
+$$
+B_s=\frac{A^s}{\det T_n},\qquad
+C_s=\frac{\det(AI_s+c_0T_n)}{\det T_n},\qquad
+\mathcal Q_n=N\mathfrak d_K(b_n)B_sC_s^{r-1}.
+$$
+
+指定关系下 $b_n>0$ 且 $|b_n|\le B_s$；其余实嵌入满足 $|\sigma b_n|\le C_s$，不设其周期为零。[强率适用性核对](../research/structural-period/bezout-mellin-schur-20261003/PRIOR_SCHUR_RATE_COMPARISON_ZH.md)已把既有 M-step 结果接到实际 Bézout 权和参考权 $\rho=1$：
+
+$$
+C_*=4\log2+\frac{16G_{\rm Cat}}\pi\approx7.4375631867,\qquad
+\log B_s=-C_*n^2+o(n^2),\qquad \log C_s=O_{M,q}(n).
+$$
+
+**需要输出。** 对每个固定可能关系方向，证明同一无界子列的真实 $\mathcal Q_{n_j}\to0$。一个足够而尚未证明的算术输入是存在 $\varepsilon>0$ 使
+
+$$
+\log N\mathfrak d_K(b_{n_j})\le(C_*-\varepsilon)n_j^2.
+$$
+
+这条门槛只属于该 $m=0$ 商。一般 $m$、旧扩域族及 Brown 双线性共同模仍使用各自证书。
+
+**必须计入。** 精确式 $N\mathfrak d_K(\Gamma/\Delta)=|N\Delta|/N(\Gamma,\Delta)$ 中，$\Delta$ 分子的全部新素数，包括显示 cutoff 外素数；共同分式理想须逐素理想处理，不能用有理范数 gcd 代替。[上半带](../research/structural-period/mellin-upper-half-recursion-20261003/README.md)的真实式为
+
+$$
+v_{\mathfrak P}(b_n)=-2L+v_{\mathfrak P}\det E_A-v_{\mathfrak P}\det E_D.
+$$
+
+两整余块模素数返回同构造较小阶；只有较小实际 $\Gamma$ 为单位才保证分母指数至少 $2L$，其余素数、异常余块、高层和零类都保留。[实际平方压缩满秩](../research/structural-period/mellin-compression-boundary-20261003/README.md)不提供费用上界，也不排除低位移秩或真实约消。新贡献直接估计上述完整 scalar 分母，不移植另一 cofactor module 的费用。
 
 ### 可直接调用的有限算法
 

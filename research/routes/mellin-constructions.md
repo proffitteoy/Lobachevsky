@@ -1,6 +1,6 @@
 # 合流矩与二维 Mellin：构造、证书及剩余接口
 
-更新：2026-09-30。目标始终是一般有理角的 Milnor 猜想 B。固定偶分母 $M=2h$ 和不随逼近阶数改变的非零有理方向 $q$；$n,m$ 是辅助构造的阶数。以下族各有自己的有限和、误差和分母，原 [Rodrigues 主证明](../../proof/MAIN.md)的收尾仍见 [BLOCKER](../../proof/BLOCKER.md)。
+更新：2026-10-03。目标始终是一般有理角的 Milnor 猜想 B。固定偶分母 $M=2h$ 和不随逼近阶数改变的非零有理方向 $q$；$n,m$ 是辅助构造的阶数。以下族各有自己的有限和、误差和分母，原 [Rodrigues 主证明](../../proof/MAIN.md)的收尾仍见 [BLOCKER](../../proof/BLOCKER.md)。
 
 来源是[合流矩阅读版](../../history/submissions/2026-09-30/CONFLUENT_MELLIN_READABLE.md)、[无限阶续推原稿](../../experiments/results/2026-09-30-infinite-continuation/REPORT_ZH.md)及[二维 Mellin 原稿](../../experiments/results/2026-09-30-pascal-mellin/REPORT_ZH.md)。下述全阶结论属于提交稿推导；本机有限复算的范围单列于[实验索引](../../experiments/README.md)。
 
@@ -195,6 +195,38 @@ $$
 按指标差分组得到大小 $n,n-1,\ldots,1$ 的一维 Hankel 块，非零指标差的块出现两次。这使首层普通消元操作数由 $O(r^3n^6)$ 降到 $O(r^3n^4)$；没有墙钟性能结论。模 $p^2$ 及以上须回到完整 Schur 余块，跨块耦合不能丢失。
 
 直接计算接口见 [algorithms.py](../../experiments/results/2026-09-30-arithmetic-integration/algorithms.py)：`bezout_regularizer`、`make_mellin`、`joint_cost`、`high_prime_blocks`、`retained_smith_lower`。验收目标始终是同一无限子列上 $\mathcal Q\to0$，或 $-\log NI+r\log\mathcal C-G\to-\infty$。现有23个有限证书均未过关；新的全阶输入应控制保留因子分布、全部有限处及正则化高度。
+
+### 固定 m=0：直接对同一商取 Schur 证书
+
+最新[原域 Schur 定理](../structural-period/bezout-mellin-schur-20261003/README.md)固定本节实际 Bézout 正则化，取 $m=0$ 和 $b_n=\Gamma_{n,0}/\Delta_{n,0}$。内部块在所有实嵌入无条件正定；指定关系下 $b_n>0$。对同一双曲线基中的参考 $H=C_n\otimes C_n$、$U_{(i,j),a}=1_{i-j=a}$、$T_n=U^tH^{-1}U$，其中 $(C_n)_{ij}=1/(1+M(i+j))$，有完全有理界
+
+$$
+B_s=\frac{A^s}{\det T_n},\qquad C_s=\frac{\det(AI_s+c_0T_n)}{\det T_n},
+\quad A=Z_*M^3Q/64,\quad c_0=\lambda hQ,\quad s=2n+1.
+$$
+
+这里 $|b_n|\le B_s$ 在指定关系下成立；其他嵌入用 $C_s$，没有对其实周期作共轭零假设。完整证书直接为 $\mathcal Q_n=N\mathfrak d_K(b_n)B_sC_s^{r-1}$。
+
+既有[完整 M-step Schur 率](../structural-period/BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md)经[逐项适用性核对](../structural-period/bezout-mellin-schur-20261003/PRIOR_SCHUR_RATE_COMPARISON_ZH.md)适用于此实际权及参考权 $\rho=1$，因此采用
+
+$$
+C_*=4\log2+\frac{16G_{\rm Cat}}\pi\approx7.4375631867,
+\qquad \log B_s=-C_*n^2+o(n^2),\qquad \log C_s=O_{M,q}(n).
+$$
+
+一个足够而未证的算术输入是同一无界子列上 $\log N\mathfrak d_K(b_{n_j})\le(C_*-\varepsilon)n_j^2$，其中 $\varepsilon>0$ 可以依赖固定方向。较弱 $4\log2$ 门槛的初稿及定位纠正留在[历史记录](../../history/docs/structural-period-stage-notes-2026-10-03.md)。强率适用性不把 Brown 双线性共同模的费用变成这个 scalar 商的费用，也不自动覆盖一般 $m$。
+
+完整费用仍保留 $N\mathfrak d_K(\Gamma/\Delta)=|N\Delta|/N(\Gamma,\Delta)$，包括 $\Delta$ 分子在显示 cutoff 外产生的所有新素数。最新[上半素数带递归](../structural-period/mellin-upper-half-recursion-20261003/README.md)在原端点、坏素数条件下给
+
+$$
+v_{\mathfrak P}(b_n)=-2L+v_{\mathfrak P}\det E_A-v_{\mathfrak P}\det E_D.
+$$
+
+模素数的两个实际整余块返回同构造较小阶；只有较小原 $\Gamma$ 为单位才保证分母指数至少 $2L$。异常余块、零类、其他层和全部素数不能删去，局部下界也不是完整二次上界。
+
+[平方压缩边界](../structural-period/mellin-compression-boundary-20261003/README.md)证明参考 Cauchy 逆的最小共同分母仅含 $M$ 的素因子；实际正权的平方压缩缺陷则严格正定、满秩 $n^2$。参考 Jacobi 的线性秩边界修正不能原样用于实际 $\Delta$；低位移秩、其他分解、近似或真实约消仍开放。平方根矩没有被当成原域代数矩阵，该结果也不提供特征值大小或新素数总量界。
+
+专用量词与完整门槛维护在[推进接口](../../docs/research-main-direction-action.md#mellin-schur-interface)，不会覆盖上方旧族或一般滤波族的验收式。
 
 ### 正基线不能当作真实成本下界
 

@@ -1,6 +1,6 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-02；R36 阶段与后续材料同步至远端基线 `b479de5`（2026-10-02）。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
@@ -10,6 +10,7 @@
 
 ## 主题导航
 
+- [研究包：原 Rodrigues、Mellin、全局 source 及其他方法](#按方法查研究包)
 - [角平分线与 dense](#bisector-index)
 - [Euler 与下降](#euler-index)
 - [Brown 矩阵与算术](#brown-index)
@@ -445,90 +446,120 @@ py -3.12 -B research/structural-period/check_dense_full_fundamental.py
 | RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json | [RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json](RODRIGUES_RATIONAL_COMPLETION_PROVENANCE.json) |
 | 原 Q-germ 的 Rodrigues 转移：有理有限增广、真实 minor 证书与完整费用 | [RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md](RODRIGUES_RATIONAL_COMPLETION_TEST_ZH.md) |
 
+### 按方法查研究包
+
+每个目录入口继续指向原正文、审读、来源及复算命令。以下覆盖全部研究包；日期标识只用于来源定位。
+
+#### 原 Rodrigues、实际内容与素数带
+
 | 研究包 | 阅读与证据入口 |
 |---|---|
 | `actual-projection-dynamics`（17 文件） | [实际 Rodrigues 投影动力学](actual-projection-dynamics/README.md)；[PROVENANCE.json](actual-projection-dynamics/PROVENANCE.json)；[SOURCE_MANIFEST.json](actual-projection-dynamics/SOURCE_MANIFEST.json)；[SHA256SUMS](actual-projection-dynamics/SHA256SUMS) |
 | `adaptive-two-row`（13 文件） | [原两行自适应内容研究](adaptive-two-row/README.md)；[PROVENANCE.json](adaptive-two-row/PROVENANCE.json)；[SHA256SUMS](adaptive-two-row/SHA256SUMS) |
-| `affine-transfer`（3 文件） | [同一 Rodrigues 余项的全阶 n 连接：一次后向矩阵、单链幂零因子与 recessive 判据](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md)；[PROVENANCE.json](affine-transfer/PROVENANCE.json) |
-| `all-embedding-rate-bound`（13 文件） | [全嵌入的实际上率与当前 total-variation 证书的严格边界](all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md)；[PROVENANCE.json](all-embedding-rate-bound/PROVENANCE.json)；[AUDIT_PROVENANCE.json](all-embedding-rate-bound/AUDIT_PROVENANCE.json)；[SHA256SUMS](all-embedding-rate-bound/SHA256SUMS) |
 | `bounded-row-content`（21 文件） | [原有界行的实际移动素数内容](bounded-row-content/README.md)；[PROVENANCE.json](bounded-row-content/PROVENANCE.json)；[SHA256SUMS](bounded-row-content/SHA256SUMS) |
-| `checks`（7 文件） | [balanced_finite_part.py](checks/balanced_finite_part.py)；[balanced_finite_part_output.txt](checks/balanced_finite_part_output.txt) |
-| `cyclotomic-geometry-qa`（8 文件） | [一手来源版本](cyclotomic-geometry-qa/SOURCES.md) |
-| `eisenstein-cocycle-qa`（4 文件） | [blind_M5_r3_certificates.json](eisenstein-cocycle-qa/blind_M5_r3_certificates.json)；[blind_M5_r3_validation.json](eisenstein-cocycle-qa/blind_M5_r3_validation.json)；[euclidean_bernoulli.py](eisenstein-cocycle-qa/euclidean_bernoulli.py)；[symbolic_blind.py](eisenstein-cocycle-qa/symbolic_blind.py) |
-| `good-prime-actual-content`（9 文件） | [实际常数矩阵的平方节点内容与完整全局预算](good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md)；[PROVENANCE.json](good-prime-actual-content/PROVENANCE.json)；[AUDIT_PROVENANCE.json](good-prime-actual-content/AUDIT_PROVENANCE.json) |
-| `hankel-transfer`（5 文件） | [Fauzan 正矩与全素数泛函的固定方向迁移检验](hankel-transfer/FAUZAN_HANKEL_TRANSFER_TEST_ZH.md)；[SOURCE_MANIFEST.json](hankel-transfer/SOURCE_MANIFEST.json) |
-| `hermite-padic`（8 文件） | [Hermite L₂ 矩的有限处：兼容分布、一阶损失、统一坏素数 clearing 与真实 pole 边界](hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md)；[PROVENANCE.json](hermite-padic/PROVENANCE.json)；[AUDIT_PROVENANCE.json](hermite-padic/AUDIT_PROVENANCE.json) |
-| `hermite-weighted-poles`（5 文件） | [奇周期 L₂ 的 Hermite-compatible 平方极点泛函与付费增长次数正定化](hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md)；[PROVENANCE.json](hermite-weighted-poles/PROVENANCE.json) |
-| `inner-node-scattering`（13 文件） | [Bezout scattering 核与付费的内部负节点归约](inner-node-scattering/BEZOUT_SCATTERING_AND_PAID_INNER_NODE_REDUCTION_ZH.md)；[PROVENANCE.json](inner-node-scattering/PROVENANCE.json)；[AUDIT_PROVENANCE.json](inner-node-scattering/AUDIT_PROVENANCE.json)；[SHA256SUMS](inner-node-scattering/SHA256SUMS) |
 | `jacobi-tail-arithmetic`（10 文件） | [Moving Jacobi-tail research package](jacobi-tail-arithmetic/README.md)；[PROVENANCE.json](jacobi-tail-arithmetic/PROVENANCE.json)；[SHA256SUMS](jacobi-tail-arithmetic/SHA256SUMS) |
-| `mixed-conductor-pole-core`（10 文件） | [Mixed conductor 的精确 support 与实际常数矩阵的局部归约](mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md)；[PROVENANCE.json](mixed-conductor-pole-core/PROVENANCE.json)；[AUDIT_PROVENANCE.json](mixed-conductor-pole-core/AUDIT_PROVENANCE.json) |
 | `moving-tail-zero-counts`（17 文件） | [A proved average bound for actual upper-half Jacobi tails](moving-tail-zero-counts/README.md)；[PROVENANCE.json](moving-tail-zero-counts/PROVENANCE.json)；[SHA256SUMS](moving-tail-zero-counts/SHA256SUMS) |
-| `old-route-retests`（9 文件） | [回到原单关系之后：旧 Legendre、分母理想与算术 holonomy 的实际重测](old-route-retests/OLD_ROUTE_RETESTS_MINIMAL_RELATION_ZH.md)；[PROVENANCE.json](old-route-retests/PROVENANCE.json)；[AUDIT_PROVENANCE.json](old-route-retests/AUDIT_PROVENANCE.json) |
+| `scalar-content-recurrence`（7 文件） | [原 Rodrigues 标量内容与 Casoratian](scalar-content-recurrence/README.md)；[PROVENANCE.json](scalar-content-recurrence/PROVENANCE.json)；[SHA256SUMS](scalar-content-recurrence/SHA256SUMS) |
+| `second-prime-band`（20 文件） | [Actual second-prime-band denominator differences](second-prime-band/README.md)；[PROVENANCE.json](second-prime-band/PROVENANCE.json)；[SHA256SUMS](second-prime-band/SHA256SUMS) |
+| `third-prime-band-20261003` | [正文、审读与复算](third-prime-band-20261003/README.md)；[SOURCE_PROVENANCE.json](third-prime-band-20261003/SOURCE_PROVENANCE.json) |
+| `normalizer-cancellation-20261003` | [正文、审读与复算](normalizer-cancellation-20261003/README.md) |
+| `normalization-invariant-20261003` | [正文、审读与复算](normalization-invariant-20261003/README.md) |
+| `actual-seed-height-20261003` | [正文、审读与复算](actual-seed-height-20261003/README.md) |
+| `diagonal-prime-coupling-20261003` | [正文、审读与复算](diagonal-prime-coupling-20261003/README.md) |
+| `seed-newton-nonvanishing-20261003` | [正文、审读与复算](seed-newton-nonvanishing-20261003/README.md) |
+
+#### 原域 Mellin 与正矩阵
+
+| 研究包 | 阅读与证据入口 |
+|---|---|
+| `bezout-mellin-schur-20261003` | [正文、审读与复算](bezout-mellin-schur-20261003/README.md) |
+| `mellin-upper-half-recursion-20261003` | [正文、审读与复算](mellin-upper-half-recursion-20261003/README.md) |
+| `mellin-compression-boundary-20261003` | [正文、审读与复算](mellin-compression-boundary-20261003/README.md) |
+| `positive-schur-phase-front`（13 文件） | [实际 relative-Gram 相变与保正的 Schur 多尺度归约](positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md)；[PROVENANCE.json](positive-schur-phase-front/PROVENANCE.json)；[AUDIT_PROVENANCE.json](positive-schur-phase-front/AUDIT_PROVENANCE.json)；[SHA256SUMS](positive-schur-phase-front/SHA256SUMS) |
+| `vector-determinant`（10 文件） | [移动单极点 Hankel 的统一不定性，以及 Bezout 正矩回到同一 τ 的显式输入](vector-determinant/MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md)；[PROVENANCE.json](vector-determinant/PROVENANCE.json)；[AUDIT_PROVENANCE.json](vector-determinant/AUDIT_PROVENANCE.json) |
+| `hankel-transfer`（5 文件） | [Fauzan 正矩与全素数泛函的固定方向迁移检验](hankel-transfer/FAUZAN_HANKEL_TRANSFER_TEST_ZH.md)；[SOURCE_MANIFEST.json](hankel-transfer/SOURCE_MANIFEST.json) |
+
+#### 全局运输、source 与局部 leading coefficient
+
+| 研究包 | 阅读与证据入口 |
+|---|---|
+| `global-transport-20261002` | [正文、审读与复算](global-transport-20261002/README.md)；[SOURCE_PROVENANCE.json](global-transport-20261002/SOURCE_PROVENANCE.json) |
+| `source-orbit-20261003` | [正文、审读与复算](source-orbit-20261003/README.md)；[SOURCE_PROVENANCE.json](source-orbit-20261003/SOURCE_PROVENANCE.json) |
+| `target-observability-20261003` | [正文、审读与复算](target-observability-20261003/README.md)；[SOURCE_PROVENANCE.json](target-observability-20261003/SOURCE_PROVENANCE.json) |
+| `leading-coefficient-cotangent-20261002` | [正文、审读与复算](leading-coefficient-cotangent-20261002/README.md)；[SOURCE_PROVENANCE.json](leading-coefficient-cotangent-20261002/SOURCE_PROVENANCE.json) |
+| `even-single-odd-prime-20261002` | [正文、审读与复算](even-single-odd-prime-20261002/README.md)；[SOURCE_PROVENANCE.json](even-single-odd-prime-20261002/SOURCE_PROVENANCE.json) |
+| `two-prime-rectangular-20261002` | [正文、审读与复算](two-prime-rectangular-20261002/README.md)；[SOURCE_PROVENANCE.json](two-prime-rectangular-20261002/SOURCE_PROVENANCE.json) |
+| `local-regularity-20261002` | [完整源块的二次覆盖局部正则性及审读范围](local-regularity-20261002/README.md)；[发布来源](local-regularity-20261002/PUBLICATION_PROVENANCE.json) |
 | `pearson-fixed-system`（13 文件） | [原实际有理族的 Pearson 残数与固定维参数转移](pearson-fixed-system/ACTUAL_PEARSON_SOURCES_AND_FIXED_PARAMETER_SYSTEM_ZH.md)；[PROVENANCE.json](pearson-fixed-system/PROVENANCE.json)；[AUDIT_PROVENANCE.json](pearson-fixed-system/AUDIT_PROVENANCE.json)；[SHA256SUMS](pearson-fixed-system/SHA256SUMS) |
 | `periodic-functional`（5 文件） | [周期向量泛函：精确 translation 修复、全素数标签与最终单变量返回](periodic-functional/PERIODIC_VECTOR_FUNCTIONAL_AND_RETURN_LEMMA_ZH.md)；[PROVENANCE.json](periodic-functional/PROVENANCE.json) |
 | `periodic-square-seed`（13 文件） | [原周期系数的平方阶乘种子与实际有理泛函的精确差分返回](periodic-square-seed/PERIODIC_SQUARE_FACTORIAL_SEED_AND_EXACT_SHIFT_REDUCTION_ZH.md)；[PROVENANCE.json](periodic-square-seed/PROVENANCE.json)；[AUDIT_PROVENANCE.json](periodic-square-seed/AUDIT_PROVENANCE.json)；[SHA256SUMS](periodic-square-seed/SHA256SUMS) |
-| `positive-schur-phase-front`（13 文件） | [实际 relative-Gram 相变与保正的 Schur 多尺度归约](positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md)；[PROVENANCE.json](positive-schur-phase-front/PROVENANCE.json)；[AUDIT_PROVENANCE.json](positive-schur-phase-front/AUDIT_PROVENANCE.json)；[SHA256SUMS](positive-schur-phase-front/SHA256SUMS) |
-| `primitive-weight-qa`（5 文件） | [check_coefficients.py](primitive-weight-qa/check_coefficients.py)；[check_truncated_log.py](primitive-weight-qa/check_truncated_log.py)；[coefficient_checks.json](primitive-weight-qa/coefficient_checks.json)；[grid_checks.json](primitive-weight-qa/grid_checks.json)；[truncated_log_checks.json](primitive-weight-qa/truncated_log_checks.json) |
-| `pure-conductor-pole-bridge`（10 文件） | [Pure conductor 的可去 pole assignment 与实际常数矩阵的局部 clearing](pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md)；[PROVENANCE.json](pure-conductor-pole-bridge/PROVENANCE.json)；[AUDIT_PROVENANCE.json](pure-conductor-pole-bridge/AUDIT_PROVENANCE.json) |
-| `ray-sheet-research`（30 文件） | [Ray germs, pullback tests and sheet access: research status](ray-sheet-research/README.md) |
-| `residual-minor-constants`（10 文件） | [budget_constant_certificate.json](residual-minor-constants/budget_constant_certificate.json)；[constant_certificates.json](residual-minor-constants/constant_certificates.json)；[fixed_constants.json](residual-minor-constants/fixed_constants.json)；[matrix_dyadic_constant_certificate.json](residual-minor-constants/matrix_dyadic_constant_certificate.json)；[true_gcd_constant_certificate.json](residual-minor-constants/true_gcd_constant_certificate.json)；[verify_budget_constant.py](residual-minor-constants/verify_budget_constant.py)；[verify_constants.py](residual-minor-constants/verify_constants.py)；[verify_fixed_constants.py](residual-minor-constants/verify_fixed_constants.py)；[verify_matrix_dyadic_constant.py](residual-minor-constants/verify_matrix_dyadic_constant.py)；[verify_true_gcd_constant.py](residual-minor-constants/verify_true_gcd_constant.py) |
+
+#### 新有理完成族、signed 核与投影
+
+| 研究包 | 阅读与证据入口 |
+|---|---|
+| `affine-transfer`（3 文件） | [同一 Rodrigues 余项的全阶 n 连接：一次后向矩阵、单链幂零因子与 recessive 判据](affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md)；[PROVENANCE.json](affine-transfer/PROVENANCE.json) |
 | `rh-interface`（2 文件） | [固定完成族的星形轮廓 Riemann–Hilbert 首测](rh-interface/STAR_RH_NORMALITY_DRAFT_ZH.md) |
-| `scalar-content-recurrence`（7 文件） | [原 Rodrigues 标量内容与 Casoratian](scalar-content-recurrence/README.md)；[PROVENANCE.json](scalar-content-recurrence/PROVENANCE.json)；[SHA256SUMS](scalar-content-recurrence/SHA256SUMS) |
-| `second-prime-band`（20 文件） | [Actual second-prime-band denominator differences](second-prime-band/README.md)；[PROVENANCE.json](second-prime-band/PROVENANCE.json)；[SHA256SUMS](second-prime-band/SHA256SUMS) |
+| `ray-sheet-research`（30 文件） | [Ray germs, pullback tests and sheet access: research status](ray-sheet-research/README.md) |
+| `all-embedding-rate-bound`（13 文件） | [全嵌入的实际上率与当前 total-variation 证书的严格边界](all-embedding-rate-bound/ALL_EMBEDDING_UPPER_RATE_AND_TV_CERTIFICATE_OBSTRUCTION_ZH.md)；[PROVENANCE.json](all-embedding-rate-bound/PROVENANCE.json)；[AUDIT_PROVENANCE.json](all-embedding-rate-bound/AUDIT_PROVENANCE.json)；[SHA256SUMS](all-embedding-rate-bound/SHA256SUMS) |
 | `signed-dominance-recurrence`（16 文件） | [Actual signed 节点主导区与精确 displacement 递推](signed-dominance-recurrence/SIGNED_NODE_DOMINANCE_AND_EXACT_DISPLACEMENT_RECURRENCE_ZH.md)；[PROVENANCE.json](signed-dominance-recurrence/PROVENANCE.json)；[AUDIT_PROVENANCE.json](signed-dominance-recurrence/AUDIT_PROVENANCE.json)；[SHA256SUMS](signed-dominance-recurrence/SHA256SUMS) |
 | `signed-loewner-structure`（13 文件） | [实际 signed determinant 的 Loewner 结构与半秩相消账目](signed-loewner-structure/ACTUAL_SIGNED_LOEWNER_AND_HALF_RANK_CANCELLATION_ZH.md)；[PROVENANCE.json](signed-loewner-structure/PROVENANCE.json)；[AUDIT_PROVENANCE.json](signed-loewner-structure/AUDIT_PROVENANCE.json)；[SHA256SUMS](signed-loewner-structure/SHA256SUMS) |
+| `inner-node-scattering`（13 文件） | [Bezout scattering 核与付费的内部负节点归约](inner-node-scattering/BEZOUT_SCATTERING_AND_PAID_INNER_NODE_REDUCTION_ZH.md)；[PROVENANCE.json](inner-node-scattering/PROVENANCE.json)；[AUDIT_PROVENANCE.json](inner-node-scattering/AUDIT_PROVENANCE.json)；[SHA256SUMS](inner-node-scattering/SHA256SUMS) |
 | `unit-directional-projection`（9 文件） | [固定有理方向的单位各向异性投影](unit-directional-projection/UNIT_ANISOTROPIC_DIRECTIONAL_PROJECTION_ZH.md)；[AUDIT_PROVENANCE.json](unit-directional-projection/AUDIT_PROVENANCE.json) |
-| `vector-determinant`（10 文件） | [移动单极点 Hankel 的统一不定性，以及 Bezout 正矩回到同一 τ 的显式输入](vector-determinant/MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md)；[PROVENANCE.json](vector-determinant/PROVENANCE.json)；[AUDIT_PROVENANCE.json](vector-determinant/AUDIT_PROVENANCE.json) |
 
-| `local-regularity-20261002` | [完整源块的二次覆盖局部正则性及审读范围](local-regularity-20261002/README.md)；[发布来源](local-regularity-20261002/PUBLICATION_PROVENANCE.json) |
+#### Hermite、导子与旧路线迁移
 
+| 研究包 | 阅读与证据入口 |
+|---|---|
+| `good-prime-actual-content`（9 文件） | [实际常数矩阵的平方节点内容与完整全局预算](good-prime-actual-content/ACTUAL_SQUARE_BASIS_CONTENT_AND_GLOBAL_BUDGET_ZH.md)；[PROVENANCE.json](good-prime-actual-content/PROVENANCE.json)；[AUDIT_PROVENANCE.json](good-prime-actual-content/AUDIT_PROVENANCE.json) |
+| `hermite-padic`（8 文件） | [Hermite L₂ 矩的有限处：兼容分布、一阶损失、统一坏素数 clearing 与真实 pole 边界](hermite-padic/PADIC_HERMITE_MOMENTS_CONTENT_AND_POLE_BOUNDARY_ZH.md)；[PROVENANCE.json](hermite-padic/PROVENANCE.json)；[AUDIT_PROVENANCE.json](hermite-padic/AUDIT_PROVENANCE.json) |
+| `hermite-weighted-poles`（5 文件） | [奇周期 L₂ 的 Hermite-compatible 平方极点泛函与付费增长次数正定化](hermite-weighted-poles/HERMITE_COMPATIBLE_POLES_AND_PAID_GRAM_POSITIVITY_ZH.md)；[PROVENANCE.json](hermite-weighted-poles/PROVENANCE.json) |
+| `mixed-conductor-pole-core`（10 文件） | [Mixed conductor 的精确 support 与实际常数矩阵的局部归约](mixed-conductor-pole-core/MIXED_CONDUCTOR_SUPPORT_AND_ACTUAL_CONSTANT_CORE_ZH.md)；[PROVENANCE.json](mixed-conductor-pole-core/PROVENANCE.json)；[AUDIT_PROVENANCE.json](mixed-conductor-pole-core/AUDIT_PROVENANCE.json) |
+| `pure-conductor-pole-bridge`（10 文件） | [Pure conductor 的可去 pole assignment 与实际常数矩阵的局部 clearing](pure-conductor-pole-bridge/PURE_CONDUCTOR_POLE_ASSIGNMENT_AND_CONSTANT_CLEARING_ZH.md)；[PROVENANCE.json](pure-conductor-pole-bridge/PROVENANCE.json)；[AUDIT_PROVENANCE.json](pure-conductor-pole-bridge/AUDIT_PROVENANCE.json) |
+| `old-route-retests`（9 文件） | [回到原单关系之后：旧 Legendre、分母理想与算术 holonomy 的实际重测](old-route-retests/OLD_ROUTE_RETESTS_MINIMAL_RELATION_ZH.md)；[PROVENANCE.json](old-route-retests/PROVENANCE.json)；[AUDIT_PROVENANCE.json](old-route-retests/AUDIT_PROVENANCE.json) |
 
-## 原完整分母、规范化约消与目标可观测性
+#### 复核程序与常数证书
 
-- [原完整分母的首活跃带与第三素数区间](third-prime-band-20261003/README.md)：原 MAIN 固定预算的稀疏获胜阶限制及新增真实素数带平均界；无限稀疏子列与完整预算仍开放
-- [分裂素数处的真实规范化约消](normalizer-cancellation-20261003/README.md)：尖锐局部界和原有限和的精确例子；固定 q 的渐近未证明，不能抵消其它地方已存在的负赋值
-- [原周期行与半投影观测边界](target-observability-20261003/README.md)：实际 scalar crosswalk、全字词齐次消去子及固定 Fourier 目录的真实有理盲区；保留原规范算术信息
-- [实际 source 的原点循环空间](source-orbit-20261003/README.md)：精确十阶变分和对数系数；不是原周期的有理独立性结论
+| 研究包 | 阅读与证据入口 |
+|---|---|
+| `checks`（7 文件） | [balanced_finite_part.py](checks/balanced_finite_part.py)；[balanced_finite_part_output.txt](checks/balanced_finite_part_output.txt) |
+| `cyclotomic-geometry-qa`（8 文件） | [一手来源版本](cyclotomic-geometry-qa/SOURCES.md) |
+| `eisenstein-cocycle-qa`（4 文件） | [blind_M5_r3_certificates.json](eisenstein-cocycle-qa/blind_M5_r3_certificates.json)；[blind_M5_r3_validation.json](eisenstein-cocycle-qa/blind_M5_r3_validation.json)；[euclidean_bernoulli.py](eisenstein-cocycle-qa/euclidean_bernoulli.py)；[symbolic_blind.py](eisenstein-cocycle-qa/symbolic_blind.py) |
+| `primitive-weight-qa`（5 文件） | [check_coefficients.py](primitive-weight-qa/check_coefficients.py)；[check_truncated_log.py](primitive-weight-qa/check_truncated_log.py)；[coefficient_checks.json](primitive-weight-qa/coefficient_checks.json)；[grid_checks.json](primitive-weight-qa/grid_checks.json)；[truncated_log_checks.json](primitive-weight-qa/truncated_log_checks.json) |
+| `residual-minor-constants`（10 文件） | [budget_constant_certificate.json](residual-minor-constants/budget_constant_certificate.json)；[constant_certificates.json](residual-minor-constants/constant_certificates.json)；[fixed_constants.json](residual-minor-constants/fixed_constants.json)；[matrix_dyadic_constant_certificate.json](residual-minor-constants/matrix_dyadic_constant_certificate.json)；[true_gcd_constant_certificate.json](residual-minor-constants/true_gcd_constant_certificate.json)；[verify_budget_constant.py](residual-minor-constants/verify_budget_constant.py)；[verify_constants.py](residual-minor-constants/verify_constants.py)；[verify_fixed_constants.py](residual-minor-constants/verify_fixed_constants.py)；[verify_matrix_dyadic_constant.py](residual-minor-constants/verify_matrix_dyadic_constant.py)；[verify_true_gcd_constant.py](residual-minor-constants/verify_true_gcd_constant.py) |
 
+## 阶段说明的历史定位
 
-## 同一 Rodrigues 系数对的归一化不变量（2026-10-03）
+目录曾追加的阶段说明已移至[历史页](../../history/docs/structural-period-stage-notes-2026-10-03.md)。旧链接保留如下；其中开放状态以当前地图为准。
 
-[完整定理与独立复核](normalization-invariant-20261003/README.md)逐阶证明：准确保留共同系数理想后，同一系数对的任意标量／共同理想归一化保持原整数范数预算；实际整系数标量实现的预算不小于原预算。因此这些归一化不能改变原获胜阶集合，首活跃素数带所保留的无限稀疏子列问题仍开放。正文同时给出原 M=14 完整和的精确边界例子，区分只处理分子或改变系数对的情况；没有排除非比例新行、新辅助族或更紧的解析界。
+<a id="原完整分母规范化约消与目标可观测性"></a>
 
+- [历史：原完整分母、规范化约消与目标可观测性](../../history/docs/structural-period-stage-notes-2026-10-03.md#原完整分母规范化约消与目标可观测性)
 
-## 原尾和的实际初值、两层同余与指数高度（2026-10-03）
+<a id="同一-rodrigues-系数对的归一化不变量2026-10-03"></a>
 
-[初值归约与完整审查](actual-seed-height-20261003/README.md)把首活跃素数带的真实尾和精确化为有限多组固定有理序列，并由一阶导数保留模 p² 信息；[平衡乘积高度定理](actual-seed-height-20261003/BALANCED_SEED_EXPONENTIAL_HEIGHT_ZH.md)给这些序列及导数全阶 O_M(ℓ+1) 的对数高度和统一 LCM 九次方共同分母。实际固定阶的问题仍是这些序列沿指定斜线的素数整除分布，单独高度求和尚不足以控制线性带质量。另附的递推范围结论只针对允许改变局部初值的解族，不能当作原真实尾和或原猜想的反例；无限稀疏获胜子列仍开放。
+- [历史：同一 Rodrigues 系数对的归一化不变量（2026-10-03）](../../history/docs/structural-period-stage-notes-2026-10-03.md#同一-rodrigues-系数对的归一化不变量2026-10-03)
 
+<a id="原尾和的实际初值两层同余与指数高度2026-10-03"></a>
 
-## 原斜线共同整数与已补齐的外插非零性（2026-10-03）
+- [历史：原尾和的实际初值、两层同余与指数高度（2026-10-03）](../../history/docs/structural-period-stage-notes-2026-10-03.md#原尾和的实际初值两层同余与指数高度2026-10-03)
 
-[Newton共同整数耦合](diagonal-prime-coupling-20261003/README.md)证明整段插值前缀的同时 p 整性，把同一固定阶、同一剩余类中的原真实异常素数耦合到一个共同整数，并精确保留第二层的带内 radical／算术导数 gcd 公式。[原初值符号与外插非零性](seed-newton-nonvanishing-20261003/README.md)由原实际递推及初值证明非零平方根主连接，进而证明该外插值对每个固定参数在所有充分大阶非零，且给出准确指数率 γ_t；这补齐了共同整数公式的最终非零输入。
+<a id="原斜线共同整数与已补齐的外插非零性2026-10-03"></a>
 
-两份证明及其独立复算只作用于同一原尾和，没有对未知实周期关系取 Galois 共轭。完整分子高度收费仍过宽；其在原 M=18、t=3 方向的全阶常数障碍已明确证明。仍需估计共同整数在指定移动素数带内的选择性 radical／gcd，而非将整个整数的高度当作已经足够小的费用。原稀疏获胜子列与一般猜想仍开放。
+- [历史：原斜线共同整数与已补齐的外插非零性（2026-10-03）](../../history/docs/structural-period-stage-notes-2026-10-03.md#原斜线共同整数与已补齐的外插非零性2026-10-03)
 
+<a id="原域-bézoutmellin-的边界-schur-证书2026-10-03"></a>
 
-## 原域 Bézout–Mellin 的边界 Schur 证书（2026-10-03）
+- [历史：原域 Bézout–Mellin 的边界 Schur 证书（2026-10-03）](../../history/docs/structural-period-stage-notes-2026-10-03.md#原域-bézoutmellin-的边界-schur-证书2026-10-03)
 
-[完整证明、独立审查与精确核验](bezout-mellin-schur-20261003/README.md)在已发表的 m=0 原域正则化族上保留同一个商 Γ/Δ 和真实完整分母理想，新增正参考 Cauchy 张量、Schur 行列式移位界与 Jacobi 夹逼。在唯一假定的原始周期关系下，商的解析对数上界为 −4 log(2)n²+O(n log n)，其余实嵌入仅付 O(n)；所有 Δ 分子产生的大素数费用仍在完整分母中。
+<a id="上述-mellin-解析率的既有强结果与本批定位补充"></a>
 
-一条足够但尚未证明的算术命题是：对每个固定可能关系方向，存在 ε>0 与同一无界子列，使 log N d_K(Γ/Δ)≤(4 log(2)−ε)n²。五个原数域例子、450 个矩阵项及七组有理参考例子已独立精确复核；有限证书仍全部大于 1，不证明上述分母门槛或一般猜想。
+- [历史：上述 Mellin 解析率的既有强结果与本批定位补充](../../history/docs/structural-period-stage-notes-2026-10-03.md#上述-mellin-解析率的既有强结果与本批定位补充)
 
+<a id="原-mellin-上半素数带的真实两层递归2026-10-03"></a>
 
-### 上述 Mellin 解析率的既有强结果与本批定位补充
+- [历史：原 Mellin 上半素数带的真实两层递归（2026-10-03）](../../history/docs/structural-period-stage-notes-2026-10-03.md#原-mellin-上半素数带的真实两层递归2026-10-03)
 
-[既有精确率适用性对照](bezout-mellin-schur-20261003/PRIOR_SCHUR_RATE_COMPARISON_ZH.md)核实：2026-10-01 的 [完整 Schur rate](BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md) 已证明更强常数 C_*=4log(2)+16G_Cat/π≈7.437563，该结果覆盖本批实际 Bézout 权及参考权 rho=1。因此同一个有理 B_s 的最佳已知渐近主常数采用 C_*，完整 scalar 分母的充分目标提升为无界子列上的 (C_*−ε)n²。本批新增应限定为显式有理证书、同一个商的完整费用核算和独立原对象复算；一般二次衰减已有更强结果。有限处门槛仍未证明，旧 cofactor module 的费用未被移植为 scalar 分母。
+<a id="原-m-step-权的平方压缩边界与参考逆分母2026-10-03"></a>
 
-
-## 原 Mellin 上半素数带的真实两层递归（2026-10-03）
-
-[全参数证明、独立审查与原矩阵复算](mellin-upper-half-recursion-20261003/README.md)在同一个 m=0 Bézout–Mellin 商 Γ_n/Δ_n 上，明确计算满足固定坏素数排除及端点条件的上半素数带：完整矩阵与内部块各有 L² 个二重极点因子，一重层分别为 2L(n+1−L) 与 2L(n−L)；两次消元后的整余块模 p 返回同一构造的较小阶 n−L。
-
-因此真实商赋值为 −2L 加两个整余块行列式赋值之差。只有较小原 Γ 在该素理想处为单位时，才保证分母指数至少 2L；不能删除异常余块或 Delta 在显示 cutoff 外的新素数。34 个原素数例子和自足的六例独立复算通过，涵盖原源的一重项、零剩余类、分裂与惰性分支。完整二次分母预算及一般猜想仍开放；既有边界 Smith 保留界与首层 Hankel 分解不重新列为本批新结论。
-
-
-## 原 M-step 权的平方压缩边界与参考逆分母（2026-10-03）
-
-[完整证明、来源对照与独立审查](mellin-compression-boundary-20261003/README.md)证明：参考 Cauchy 逆的最小共同分母仅含 M 的素因子，精确为 M^(2n)(n!_(M))²；这条性质不传递给实际加权张量和。对每个非零原 q，任何保留非零原周期的多项式正则化都使实际 W 含非整 M 残数项，实际 sqrt(W) 乘法的平方压缩缺陷在 n² 维空间上严格正定、满秩 n²。
-
-因此不能将参考 Jacobi 的 O(n)-秩边界修正原样移植到实际 Delta。该结论只排除这一指定平方压缩捷径，不排除低位移秩、其他因式分解、近似或真实共同理想约消，也不给特征值大小或新 Delta 素数总量界。平方根矩不被冒充为原域代数矩阵；完整分母上界及原猜想仍开放。
+- [历史：原 M-step 权的平方压缩边界与参考逆分母（2026-10-03）](../../history/docs/structural-period-stage-notes-2026-10-03.md#原-m-step-权的平方压缩边界与参考逆分母2026-10-03)

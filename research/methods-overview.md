@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-02；R36 阶段与后续远端材料同步至 `b479de5`（2026-10-02）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -10,19 +10,23 @@
 
 所有路线共用这一验收原则：误差、非零性、全部有限处成本必须属于同一个全局代数数和同一子列。只有代数数为零才能传播其共轭；指定实周期关系不能自动传播。一般代数系数 Fourier 变换也不保持目标实数族的有理维数。
 
-## 后续材料的接续位置
+## 当前具体推进位置
 
-远端新增的实际 Rodrigues 行内容、移动素数平均定理、新有理增广 Padé、signed Schur、定向投影及 ray／sheet 已同步，入口见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)和[主题目录](structural-period/README.md)。其剩余任务保留在[实际行内容接口](../docs/research-main-direction-action.md#actual-row-content)及对应原目标缺口图；平均局部成本、新构造的闭合递推和受限审读均未完成一般证明。
+原 Rodrigues 已取得获胜阶稀疏限制与同对归一化不变量，实际初值及 Newton 非零性已经补齐；原域 Mellin m=0 商已有适用的强 Schur 率；全局 source closure 已完成。现在分别缺选带算术及完整子列费用、完整 scalar 分母门槛、实际 source 配对与 CDT 全费用。详细输入、范围和来源见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)，可交付命题见[推进接口](../docs/research-main-direction-action.md)。
+
+新有理增广 Padé、signed Schur、定向投影及 ray／sheet 仍按各自原目标与审读范围保留；它们的连接与获胜预算没有因本轮整理而完成。
 
 ## 当前可继续的对象
 
 | 构造 | 已提供的数学输出 | 待交付的内容 |
 |---|---|---|
+| [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 完整余项与局部算法；获胜阶计数限制、同对归一化不变量；原初值和 Newton 最终非零已证 | 指定素数带的选择性约消、原归一化渐近及同一无限子列完整成本 |
+| [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同一商的有理 Schur 证书、强二次率及其他嵌入线性高度；实际两层递归 | 真实 scalar 分母低于约 7.437563 的二次门槛，包含全部归一化新素数 |
+| [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 闭合、齐次运输与非零齐次配对；范围明确的局部 injectivity | 原 source 的实际配对、合法同时整数 word、共同叶及 CDT 全费用 |
 | [角平分线／dense](structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) | 同周期小量、完整五状态、基本解矩阵全素数粗界及实际 Frobenius 层 | 有净收益的周期分离行，移动极点与全嵌入成本 |
 | [Euler](structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) | 完整可填准则、剩余周期行、限定词族排除和实际字段门槛 | 新有效固定闭路及全部地方的曲面／能量预算 |
 | [Brown 双变量](structural-period/ACTIVE_PROOF_MAP_ZH.md#brown) | 周期闭合、双线性 Hilbert 补空间、共同模及条件 carry 层 | 同一固定阶的 weighted minors、共同模全素数费用与本族范数预算 |
 | [原 primitive／量子连接](structural-period/ACTIVE_PROOF_MAP_ZH.md#retained) | 指定范围的模块忠实、真实率及量子 Kummer 连接 | 原族的完整理想预算或真正次数下降 |
-| [固定 Rodrigues](../proof/MAIN.md) | 完整余项、最终非零、局部算法及指定轨道增长精度、首层非退化和局部分母等式 | 全部有限处的总成本使 BLOCKER 净量沿同一无限子列趋零 |
 | [带边框 Hankel](routes/combined-tail-hankel.md) | 符号变化满秩、秩一共轭项、单列归一化、全处两层 Smith 上界 | 归一化后的完整成本进入线性关系差额窗口 |
 | [显式合流矩](routes/mellin-constructions.md) | 无需逐阶求逆的整系数族、全阶矩消去、误差与统一非零 | 真实完整求和额外约消，或突破当前一致范数证书的余项 |
 | [二维 Mellin 边界块](routes/mellin-constructions.md) | 原域周期保持正则化、共同理想成本、内部因子保留界和首层 Hankel 分解 | 较小 Smith 因子的全阶分布、正则化高度与全部有限处共同扣账 |
@@ -68,6 +72,8 @@ Pascal 换基保持同一行列式及真实分母不变；Borchardt 必须逐个
 
 归一化成本现在可精确写为共同分式理想的倒范数：$N\mathfrak d(\Gamma/\Delta)/|N\Delta|=1/N(\Gamma,\Delta)$。内部 Smith 的较小因子给共同整理想保留下界；首极点层拆成一维 Hankel 块，较高层保留完整 Schur 耦合。剩余问题已具体到这些保留因子的全阶分布、全部有限处和高度的联合估计。恒等式与算法本身没有改善净预算，23个新族有限证书仍全部大于1。
 
+固定 $m=0$ 时，最新证书直接作用于同一商 $b_n=\Gamma/\Delta$：指定关系下 $\log B_s=-C_*n^2+o(n^2)$、其他嵌入 $\log C_s=O(n)$，其中 $C_*=4\log2+16G_{\rm Cat}/\pi\approx7.4375631867$。既有强率对这个实际 Bézout 权的适用性已核实；完整 scalar 分母低于 $(C_*-\varepsilon)n^2$ 的同子列上界仍未证明。一般滤波参数和旧扩域族继续使用上文成本差额，详见[专用接口](../docs/research-main-direction-action.md#mellin-schur-interface)。
+
 ## 原 Rodrigues 自动机与其他接法的边界
 
 原归一化因子有常数项表示
@@ -76,6 +82,12 @@ $A_m=\operatorname{CT}[x^{-3}(1+x)^4(x+2)^3]^m$。固定素数后的 Cartier 状
 新增 `rodrigues_local` 已从完整尾权重计算分子—归一化的素数幂约消，并用整基多层 Smith 精确恢复局部分母指数。每阶算法覆盖全部有限处支持，包括大于截断长度的归一化素因子。它尚未构造成有界状态自动机，也未提供移动素数的无限阶统一总成本定理。主证明的条件性链和最终缺口保持一致，新增算法已接到[分母理想引理](../proof/lemmas/05-denominator-ideal.md)。
 
 最新[素数幂结果](routes/rodrigues-arithmetic.md)进一步证明实际权重的逐系数增长精度同余；沿 $m=kp^s$ 扭转后的完整整分子具有稳定高精度展开。首层有限代数数在每个基阶都非退化，对一个明确有限坏集之外的素数，得到所有轨道层数的精确局部分母指数。这个结果超过逐个固定模数的有限检验，但仍只涉及指定轨道和一个素数；对数级的成本没有决定阶数级全局预算。固定平移的仿射消去限制也须保留其 $p$-整及总和一的条件。
+
+实际尾和的新结果已经补齐原初值主连接与 Newton 外插最终非零，并将同一固定阶异常素数耦合到共同整数。整个整数的高度收费过宽，接续工作是指定移动带的选择性 radical／gcd 和原归一化约消。首活跃带将原预算获胜阶计数限制为次线性，仍未排除无限稀疏子列；搬运原界的同一系数对归一化不改变预算。这些边界按同一对象使用，见[Rodrigues 算术](routes/rodrigues-arithmetic.md)。
+
+## 全局运输：source 闭合与实际配对分开验收
+
+完整 source 系统、三个 saddle 处 ordinary 和实际齐次运输已经建立；一个认证的非零齐次配对与原 source 的实际配对是不同对象。后者及同时整数 word、共同可用叶、CDT 全费用仍缺。局部 leading coefficient 的有理 injectivity 只覆盖原稿导子范围，两奇素数 rectangular 唯一性没有补齐 corrected distribution coupling。全字词齐次盲区与固定有限 half-probe 目录盲区各保留其量词，也保留使用原规范初值非线性算术的可能，见[当前 transport 地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)。
 
 ## 闭合核查：明确不能使用的桥接
 
