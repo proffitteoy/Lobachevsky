@@ -513,3 +513,8 @@ py -3.12 -B research/structural-period/check_dense_full_fundamental.py
 [完整证明、独立审查与精确核验](bezout-mellin-schur-20261003/README.md)在已发表的 m=0 原域正则化族上保留同一个商 Γ/Δ 和真实完整分母理想，新增正参考 Cauchy 张量、Schur 行列式移位界与 Jacobi 夹逼。在唯一假定的原始周期关系下，商的解析对数上界为 −4 log(2)n²+O(n log n)，其余实嵌入仅付 O(n)；所有 Δ 分子产生的大素数费用仍在完整分母中。
 
 一条足够但尚未证明的算术命题是：对每个固定可能关系方向，存在 ε>0 与同一无界子列，使 log N d_K(Γ/Δ)≤(4 log(2)−ε)n²。五个原数域例子、450 个矩阵项及七组有理参考例子已独立精确复核；有限证书仍全部大于 1，不证明上述分母门槛或一般猜想。
+
+
+### 上述 Mellin 解析率的既有强结果与本批定位补充
+
+[既有精确率适用性对照](bezout-mellin-schur-20261003/PRIOR_SCHUR_RATE_COMPARISON_ZH.md)核实：2026-10-01 的 [完整 Schur rate](BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md) 已证明更强常数 C_*=4log(2)+16G_Cat/π≈7.437563，该结果覆盖本批实际 Bézout 权及参考权 rho=1。因此同一个有理 B_s 的最佳已知渐近主常数采用 C_*，完整 scalar 分母的充分目标提升为无界子列上的 (C_*−ε)n²。本批新增应限定为显式有理证书、同一个商的完整费用核算和独立原对象复算；一般二次衰减已有更强结果。有限处门槛仍未证明，旧 cofactor module 的费用未被移植为 scalar 分母。

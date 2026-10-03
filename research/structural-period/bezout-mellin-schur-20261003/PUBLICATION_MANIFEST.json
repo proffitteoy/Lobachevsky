@@ -2,7 +2,7 @@
   "schema": "scientific-publication-manifest-v1",
   "title": "Original-field Bezout–Mellin m=0 Schur quotient certificate",
   "source_commit": "e9b60363cec45ff4c9b6d1b6e7bf1ea6f6bda0e3",
-  "mathematical_status": "Analytic bounds and exact finite checks independently reviewed; the all-order true denominator estimate and original conjecture remain open",
+  "mathematical_status": "Explicit rational certificate and original-object finite checks independently reviewed; the stronger existing Schur rate C*=4log2+16 Catalan/pi is applicable and cited; the complete denominator estimate and original conjecture remain open",
   "files": [
     {
       "path": "INPUT_PROVENANCE.json",
@@ -17,10 +17,16 @@
       "git_blob_sha1": "c8497d4d1566931409424cdd146adec7ee6f0de6"
     },
     {
+      "path": "PRIOR_SCHUR_RATE_COMPARISON_ZH.md",
+      "bytes": 5208,
+      "sha256": "4359271bfa22204c85d21efc10883571ba299dcc4e9443963275eba9d262837e",
+      "git_blob_sha1": "0bdc26bf0865f50f30c5062d103924c4a35d7db6"
+    },
+    {
       "path": "README.md",
-      "bytes": 3703,
-      "sha256": "dacaa024e911ef462aa053b5241262af08929a1271907b741cd7b514dc6b4f07",
-      "git_blob_sha1": "d0f5469f4cf0b11897e70e6c94dfb00a4cb7cd74"
+      "bytes": 4379,
+      "sha256": "3bc14d437ef9ad0458426ae01927492adec73cd4f87fcd0788964a6a9aaa6846",
+      "git_blob_sha1": "f9357abc9311b05957375c12d3bbea652731aa61"
     },
     {
       "path": "SCHUR_QUOTIENT_CERTIFICATE_ZH.md",
@@ -33,6 +39,12 @@
       "bytes": 8544,
       "sha256": "4143223c3a1e59de8b927583311ff8d888374e42f8a68e0caad9637ed5c3aa0b",
       "git_blob_sha1": "1d2fef542499cc6b0ef8dd0654fb6a814c94bb98"
+    },
+    {
+      "path": "audit/REVIEW_PRIOR_SCHUR_RATE_COMPARISON.md",
+      "bytes": 2038,
+      "sha256": "38a5cf9323e3136d3908559257a391408d114f61e85521ca2f1da946a1e90366",
+      "git_blob_sha1": "68cc198647fc81fe5cf37634f416c0e5bee75783"
     },
     {
       "path": "audit/REVIEW_SCHUR_QUOTIENT.md",
