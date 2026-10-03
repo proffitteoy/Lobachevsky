@@ -481,3 +481,11 @@ py -3.12 -B research/structural-period/check_dense_full_fundamental.py
 | `vector-determinant`（10 文件） | [移动单极点 Hankel 的统一不定性，以及 Bezout 正矩回到同一 τ 的显式输入](vector-determinant/MOVING_POLE_HANKEL_AND_BEZOUT_RETURN_ZH.md)；[PROVENANCE.json](vector-determinant/PROVENANCE.json)；[AUDIT_PROVENANCE.json](vector-determinant/AUDIT_PROVENANCE.json) |
 
 | `local-regularity-20261002` | [完整源块的二次覆盖局部正则性及审读范围](local-regularity-20261002/README.md)；[发布来源](local-regularity-20261002/PUBLICATION_PROVENANCE.json) |
+
+
+## 原完整分母、规范化约消与目标可观测性
+
+- [原完整分母的首活跃带与第三素数区间](third-prime-band-20261003/README.md)：原 MAIN 固定预算的稀疏获胜阶限制及新增真实素数带平均界；无限稀疏子列与完整预算仍开放
+- [分裂素数处的真实规范化约消](normalizer-cancellation-20261003/README.md)：尖锐局部界和原有限和的精确例子；固定 q 的渐近未证明，不能抵消其它地方已存在的负赋值
+- [原周期行与半投影观测边界](target-observability-20261003/README.md)：实际 scalar crosswalk、全字词齐次消去子及固定 Fourier 目录的真实有理盲区；保留原规范算术信息
+- [实际 source 的原点循环空间](source-orbit-20261003/README.md)：精确十阶变分和对数系数；不是原周期的有理独立性结论

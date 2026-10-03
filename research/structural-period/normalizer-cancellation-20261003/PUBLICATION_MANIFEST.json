@@ -1,0 +1,23 @@
+{
+  "source_commit": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "status": "Audited local theorem, determinant-budget bound and exact original examples; fixed-q asymptotic open",
+  "files": {
+    "MANIFEST.json": "292a975b3d777f26d4b65a35301cceb9de0e1a9240c8452efdc979aa8ca5a8b9",
+    "README.md": "d206c7b91aef634f3a819edf68ce242770cad4edb49cfd7b31d5aee0208b075b",
+    "SPLIT_NORMALIZER_CANCELLATION_MECHANISM_ZH.md": "83f23958dd2257e8ef62f43f4120a6b29f45164e068858b2af1b104bf5417e9c",
+    "audit/AUDIT_MANIFEST.json": "0fed77f4ebde50f9fbe6cb553d562de1ceec28ca143cdb40e35ba408a2fe44b3",
+    "audit/DETERMINANT_BUDGET_ADDENDUM_ZH.md": "7ce270385c1415cb640993015aa131352d3ce44427c44cbde3aa4dac4a5969bc",
+    "audit/INDEPENDENT_NORMALIZER_AUDIT_ZH.md": "8e109176e792bd5e5f005bca077948814d8cdb6877572502c66880049b69ab50",
+    "audit/inputs/MAIN.md": "25149092a3532a79b81e2dbdcfe7520b312c5033dad65e250c647cabdb7fc760",
+    "audit/inputs/SOURCE_PROVENANCE.json": "a4f6c6b30a8203b8e5e3392fb45091193477f387f344ab8229e9cd7b20c9c93e",
+    "audit/normalizer-independent-results.json": "26b29375407f3d3d9e37b8f7ad3bcd768bc52c01926f93ce33df35c8918af9b0",
+    "audit/verify_normalizer_independent.py": "08f61628bacb3707c447b65abe12bc5fc78c301f86db6ab2247f90ea961030e3",
+    "derive_split_prime_mechanism.py": "d272a992427f254dc0f7ba9f2a9eb1da67aa76881dbe8309a46cd24a03c975e3",
+    "exact-content-scan-summary.json": "36922cef845faa0406adff91eb90c63cbac15f5b7d79e1f18fec1bcb68ed48ba",
+    "exact_content_scan.py": "91efe8ef5f12bc08a767635ba8d4549ba3ca8a7866531330eee741e1701ebd18",
+    "inputs/PROVENANCE.json": "c84806163bb3e4fad8ea6f3f9c20f1270b119e1ed78964de97e4ababea21dd3d",
+    "inputs/core.py": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+    "requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+    "split-prime-mechanism.json": "9e558fdf3e3a1356e992eca67fc085a68ebaf8ed835c3b3207c113c09eb50941"
+  }
+}

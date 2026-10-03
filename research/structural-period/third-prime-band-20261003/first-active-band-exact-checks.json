@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "counts": {
+    "generic_Chebyshev_Vandermonde": 5,
+    "actual_even_degree_bound": 56,
+    "all_admissible_first_source_unit_margin": 733,
+    "original_full_norm_rate": 733,
+    "exact_first_band_swapped_endpoints": 99909,
+    "actual_first_band_cutoff": 32673,
+    "actual_first_band_factorial_units": 32673,
+    "distinct_starting_residues": 32673,
+    "p2_formula_hypothesis_retained": 32617,
+    "M18_first_active_weight": 1,
+    "M18_weight_norm": 1,
+    "protected_nonunit_normalizer_example": 1,
+    "original_complete_B19_mod_p2": 1,
+    "nonzero_full_ring_residue": 1,
+    "normalizer_cannot_remove_negative_valuation": 102
+  },
+  "exact_assertions": 232179,
+  "actual_normalizer_example": {
+    "M": 18,
+    "q": [
+      1,
+      -1,
+      1
+    ],
+    "m": 19,
+    "T": 687,
+    "first_active_index": 3,
+    "p": 193,
+    "cutoff": 64,
+    "tail_start": 45,
+    "v_p_A": 1,
+    "tail_mod_p": 46,
+    "tail_mod_p2": 818,
+    "weight_norm": -81,
+    "branch_denominator_exponent_B": 2,
+    "branch_denominator_exponent_b": 3
+  },
+  "scope": "Exact Vandermonde, conductor, first-band boundary and ORIGINAL full numerator checks; asymptotic statements follow from written proof and inherited positive certificate asymptotic.",
+  "sympy": "1.14.0",
+  "script_sha256": "4c2ebdb71a7fb2f561e86c56c05a8025796a28041c3de95b3280534a58111a7e"
+}

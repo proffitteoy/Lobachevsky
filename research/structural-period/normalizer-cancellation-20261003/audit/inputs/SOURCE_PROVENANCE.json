@@ -1,0 +1,12 @@
+{
+  "source_commit": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "files": [
+    {
+      "original_path": "proof/MAIN.md",
+      "local_path": "inputs/MAIN.md",
+      "sha256": "25149092a3532a79b81e2dbdcfe7520b312c5033dad65e250c647cabdb7fc760",
+      "git_blob_sha1": "5926324cc740a1dc335e969c6d4b16a4cc166a4d",
+      "verified_against_local_tree_snapshot": true
+    }
+  ]
+}

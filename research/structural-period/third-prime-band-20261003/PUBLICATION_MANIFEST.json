@@ -1,0 +1,111 @@
+{
+  "title": "Actual third prime band and original MAIN denominator density",
+  "source_revision": "a02a963fd4e72d2c536c0224243d23797ac943ec",
+  "files": [
+    {
+      "path": "ACTUAL_THIRD_PRIME_BAND_THEOREM_ZH.md",
+      "bytes": 13729,
+      "sha256": "3c6ca41445539a418cd92ce606d9e72368b5674757cc078e8ee867eb646ba463"
+    },
+    {
+      "path": "FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md",
+      "bytes": 10628,
+      "sha256": "f1b1ba0872f4f568903f90addf159044bc992362367b4a5293a575cec19cab6c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1795,
+      "sha256": "3e940abace9bac41cb0b20495ec6c892caaa0cb216b8d8980be49e587139480b"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 4360,
+      "sha256": "962c70bfb6f64a14c3e98fc8eff744559acd5ca784dce9736065670dca8c5a4a"
+    },
+    {
+      "path": "audit/FIRST_ACTIVE_BAND_MAIN_AUDIT.md",
+      "bytes": 18220,
+      "sha256": "b0010f09e578ac1195f550a46de8efb0362598511a5f280491aece2f9e1e8246"
+    },
+    {
+      "path": "audit/FULL_THIRD_BAND_AUDIT.md",
+      "bytes": 18994,
+      "sha256": "59fd603e9393d48843c456df28dfa5bd5bdf09e7c5c9425590e814ad8ce27694"
+    },
+    {
+      "path": "audit/TRIPLE_CONFLUENT_AUDIT.md",
+      "bytes": 14096,
+      "sha256": "c8aefa724ac733b7b187ff8c6be2e497a7e870bb1a4b2d08c92ad9b662c760b2"
+    },
+    {
+      "path": "audit/exact_check_results.txt",
+      "bytes": 355,
+      "sha256": "a5392aa6ad6e53f892acc40ed5a409e0a5e4e4e5250f3792dd77691de436d0ae"
+    },
+    {
+      "path": "audit/independent_M18_normalizer_example.json",
+      "bytes": 610,
+      "sha256": "d86d55e3df8de232f23396b5ac7450481041e7bd753f5f9b8fec7a852835775c"
+    },
+    {
+      "path": "audit/independent_M18_normalizer_example.py",
+      "bytes": 2438,
+      "sha256": "a481c21ce8b3588db6ac51ae4ddcd0c3c915f9faca38248b03eb0105ca7e463d"
+    },
+    {
+      "path": "audit/independent_certificate_leading_check.txt",
+      "bytes": 303,
+      "sha256": "00e848a767f4e7b1221b97a14c1a4ba9efb94f6d5f03863473cb91a36d5998dd"
+    },
+    {
+      "path": "audit/independent_full_check_results.json",
+      "bytes": 1737,
+      "sha256": "e3797fef3e718b34a97ab6574f43b23b32b7638ba53036657f286e455d3e0a28"
+    },
+    {
+      "path": "audit/independent_full_checks.py",
+      "bytes": 4641,
+      "sha256": "3173ebf07f5f265cfb386f309f95a5a91f128ecc22589fb3257b40d31b158c64"
+    },
+    {
+      "path": "audit/verify_triple_confluent.py",
+      "bytes": 4814,
+      "sha256": "424e5fba8b980693b3833ceaee52eefe42812e1205c8094827c73e46ba0e735e"
+    },
+    {
+      "path": "check_first_active_band.py",
+      "bytes": 4191,
+      "sha256": "4c2ebdb71a7fb2f561e86c56c05a8025796a28041c3de95b3280534a58111a7e"
+    },
+    {
+      "path": "check_third_band.py",
+      "bytes": 6984,
+      "sha256": "e5b21b6dd07e6d9604d69485a6c148fe0a70f03f4ca49fa7728728d7b5bf63ab"
+    },
+    {
+      "path": "first-active-band-exact-checks.json",
+      "bytes": 1369,
+      "sha256": "70f62214f4e8627054770dc593e80fa48eda0d3826993048493b390878469193"
+    },
+    {
+      "path": "input/telescoper_e0.json",
+      "bytes": 3063,
+      "sha256": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66"
+    },
+    {
+      "path": "input/telescoper_e1.json",
+      "bytes": 3243,
+      "sha256": "c4d71b2f2cc42fac49a707bd3c4b5224aa7f6c34e7416a1f764d4756f0ceca0c"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+    },
+    {
+      "path": "third-band-exact-checks.json",
+      "bytes": 1293,
+      "sha256": "8f4948326370e52812dec0c68445bf05d809ca353d63c991f7a60210d3c45328"
+    }
+  ]
+}

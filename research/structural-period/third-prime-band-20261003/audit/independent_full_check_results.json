@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "counts": {
+    "exact_interval": 8718,
+    "unique_upper_endpoint": 8718,
+    "band_prime_threshold": 14631,
+    "strict_cutoff_order": 14631,
+    "positions_distinct_mod_p": 14631,
+    "numerator_below_p": 12258,
+    "all_factorial_arguments": 73548,
+    "sine_period_18": 1,
+    "M18_exact_new_direction": 1,
+    "original_numerator_full_ring_mod_p2": 1080,
+    "retains_nonunit_normalizers": 40
+  },
+  "total_assertions": 148257,
+  "scope": "Independent interval/factorial checks for 94 conductors and primes below 502; original full M18 numerators modulo p^2 for m<=20 and four directions, in the full coefficient ring, including p dividing A or Z.",
+  "endpoint_examples": [
+    [
+      14,
+      17,
+      2,
+      [
+        2,
+        5,
+        7
+      ]
+    ],
+    [
+      14,
+      23,
+      3,
+      [
+        3,
+        7,
+        10
+      ]
+    ],
+    [
+      14,
+      29,
+      4,
+      [
+        4,
+        8,
+        12
+      ]
+    ],
+    [
+      14,
+      31,
+      4,
+      [
+        4,
+        9,
+        13
+      ]
+    ],
+    [
+      14,
+      37,
+      5,
+      [
+        5,
+        11,
+        16
+      ]
+    ],
+    [
+      14,
+      43,
+      6,
+      [
+        6,
+        12,
+        18
+      ]
+    ],
+    [
+      14,
+      59,
+      8,
+      [
+        8,
+        17,
+        25
+      ]
+    ],
+    [
+      14,
+      71,
+      10,
+      [
+        10,
+        20,
+        30
+      ]
+    ]
+  ],
+  "normalizer_examples_M18": [
+    [
+      6,
+      61,
+      54,
+      0
+    ],
+    [
+      11,
+      127,
+      21,
+      0
+    ],
+    [
+      17,
+      181,
+      90,
+      0
+    ],
+    [
+      19,
+      193,
+      0,
+      142
+    ],
+    [
+      20,
+      193,
+      77,
+      0
+    ]
+  ]
+}

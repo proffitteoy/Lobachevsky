@@ -1,0 +1,72 @@
+{
+  "source_revision": "a02a963fd4e72d2c536c0224243d23797ac943ec",
+  "status": "Independently audited arithmetic theorems; infinite sparse winning subsequences and original conjecture remain open",
+  "inputs": [
+    {
+      "path": "proof/MAIN.md",
+      "git_blob_sha1": "5926324cc740a1dc335e969c6d4b16a4cc166a4d",
+      "sha256": "25149092a3532a79b81e2dbdcfe7520b312c5033dad65e250c647cabdb7fc760",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/proof/MAIN.md"
+    },
+    {
+      "path": "proof/BLOCKER.md",
+      "git_blob_sha1": "c006f7e993ddb2c0a645f812c5238f8202dd3667",
+      "sha256": "54fa3d8ca4385de6c8caf6f7c83d565148ea838bf1feef75ac7c957807c13bb9",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/proof/BLOCKER.md"
+    },
+    {
+      "path": "proof/lemmas/06-sharp-rodrigues-certificate.md",
+      "git_blob_sha1": "46a9487240ceea8c753b2ff6be89d922cb4cb178",
+      "sha256": "824ea22db3e560ab727f4c56a3c7e74cc112530052820e46bf21af04655c6868",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/proof/lemmas/06-sharp-rodrigues-certificate.md"
+    },
+    {
+      "path": "research/structural-period/moving-tail-zero-counts/AVERAGED_UPPER_HALF_THEOREM.md",
+      "git_blob_sha1": "a2d6d3c7bd7c282a6542e533dcdd926be547db97",
+      "sha256": "46cf1c8ec99c94821dfb3938166d08ccfc7c7eabb5ffa9b23621366f75321050",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/research/structural-period/moving-tail-zero-counts/AVERAGED_UPPER_HALF_THEOREM.md"
+    },
+    {
+      "path": "research/structural-period/bounded-row-content/BOUNDED_ROW_MOVING_PRIME_CONTENT_ZH.md",
+      "git_blob_sha1": "96acda110eb018db94888dd85b3ff0b51ca476c2",
+      "sha256": "2d9aa4b6ee9678943465a99cafad28a0c4ef89488c26a526a3ecdef78f9d680f",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/research/structural-period/bounded-row-content/BOUNDED_ROW_MOVING_PRIME_CONTENT_ZH.md"
+    },
+    {
+      "path": "research/structural-period/second-prime-band/ACTUAL_SECOND_BAND_THEOREM.md",
+      "git_blob_sha1": "61ded806be76fcccad0e22259f8a79a9f64f4546",
+      "sha256": "f82f5434bc93254454d1e3c172d393bc442a6c4e6e3974bae019f3c288043efe",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/research/structural-period/second-prime-band/ACTUAL_SECOND_BAND_THEOREM.md"
+    },
+    {
+      "path": "research/structural-period/second-prime-band/telescoper_e0.json",
+      "git_blob_sha1": "6a7fe94958331cbc2c6867feeaff8904aab73bf5",
+      "sha256": "1c235531f126096b3a423d397f2fb8746b6d309848401441f97b01c1a5eceb66",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/research/structural-period/second-prime-band/telescoper_e0.json"
+    },
+    {
+      "path": "research/structural-period/second-prime-band/telescoper_e1.json",
+      "git_blob_sha1": "6622a7a9417931ce8f8bc6826c4b871a15a2fdb3",
+      "sha256": "c4d71b2f2cc42fac49a707bd3c4b5224aa7f6c34e7416a1f764d4756f0ceca0c",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/research/structural-period/second-prime-band/telescoper_e1.json"
+    },
+    {
+      "path": "research/structural-period/second-prime-band/confluent/confluent_short_gap_lemma.md",
+      "git_blob_sha1": "f8eab2ec93bdd00913feb73625d9ced263df79b9",
+      "sha256": "2218990a352d24d9e6498972594499266c805d001795ebc173de05bdfcdb6e9a",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a02a963fd4e72d2c536c0224243d23797ac943ec/research/structural-period/second-prime-band/confluent/confluent_short_gap_lemma.md"
+    }
+  ],
+  "external_mathematical_reference": {
+    "title": "NIST DLMF 27.12 Prime Number Theorem",
+    "url": "https://dlmf.nist.gov/27.12"
+  },
+  "verification": {
+    "author_third_band_assertions": 39149,
+    "independent_full_third_band_assertions": 148257,
+    "independent_confluent_product_checks": 60,
+    "independent_Schur_checks": 15,
+    "author_first_active_assertions": 232179,
+    "M18_normalizer_example": "Independent full sixth-degree cyclotomic reconstruction; all branch exponents B=2 and b=3"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "all_nonzero_harmonic_coefficients_are_units_for_first_q": true,
+  "harmonic_norms_first_q": [
+    {
+      "k": 1,
+      "norm": "-1"
+    },
+    {
+      "k": 2,
+      "norm": "1"
+    },
+    {
+      "k": 3,
+      "norm": "1"
+    },
+    {
+      "k": 4,
+      "norm": "1"
+    },
+    {
+      "k": 5,
+      "norm": "1"
+    },
+    {
+      "k": 6,
+      "norm": "-1"
+    },
+    {
+      "k": 7,
+      "norm": "0"
+    },
+    {
+      "k": 8,
+      "norm": "1"
+    },
+    {
+      "k": 9,
+      "norm": "-1"
+    },
+    {
+      "k": 10,
+      "norm": "-1"
+    },
+    {
+      "k": 11,
+      "norm": "-1"
+    },
+    {
+      "k": 12,
+      "norm": "-1"
+    },
+    {
+      "k": 13,
+      "norm": "1"
+    }
+  ],
+  "status": "PASS",
+  "M": 14,
+  "m": 1,
+  "p": 43,
+  "T": 31,
+  "A_m": 129,
+  "real_cyclotomic_polynomial": "x**3 - x**2 - 2*x + 1",
+  "roots_mod_p": [
+    24,
+    28,
+    35
+  ],
+  "branch_evaluation_matrix_mod_p": [
+    [
+      25,
+      32,
+      14
+    ],
+    [
+      40,
+      10,
+      13
+    ],
+    [
+      2,
+      26,
+      15
+    ]
+  ],
+  "matrix_determinant_mod_p": 27,
+  "examples": [
+    {
+      "q": [
+        1,
+        -1,
+        1
+      ],
+      "C_m": "43",
+      "branch_values": [
+        {
+          "root_mod43": 24,
+          "root_mod1849": 1615,
+          "B_mod1849": 824,
+          "valuation": 0
+        },
+        {
+          "root_mod43": 28,
+          "root_mod1849": 716,
+          "B_mod1849": 1032,
+          "valuation": 1
+        },
+        {
+          "root_mod43": 35,
+          "root_mod1849": 1368,
+          "B_mod1849": 765,
+          "valuation": 0
+        }
+      ],
+      "all_prime_denominator_identity": true
+    },
+    {
+      "q": [
+        1,
+        9,
+        -10
+      ],
+      "C_m": "1849",
+      "branch_values": [
+        {
+          "root_mod43": 24,
+          "root_mod1849": 1615,
+          "B_mod1849": 1764,
+          "valuation": 0
+        },
+        {
+          "root_mod43": 28,
+          "root_mod1849": 716,
+          "B_mod1849": 129,
+          "valuation": 1
+        },
+        {
+          "root_mod43": 35,
+          "root_mod1849": 1368,
+          "B_mod1849": 1333,
+          "valuation": 1
+        }
+      ],
+      "all_prime_denominator_identity": true
+    }
+  ],
+  "scope": "Exact one-order original-object mechanism and input for general local linear-algebra lemma. This is not a counterexample to log C_m=o(m) for a fixed q and does not prove an infinite cancellation subsequence."
+}

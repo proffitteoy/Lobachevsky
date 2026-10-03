@@ -1,0 +1,10 @@
+{
+  "files": {
+    "INDEPENDENT_NORMALIZER_AUDIT_ZH.md": "8e109176e792bd5e5f005bca077948814d8cdb6877572502c66880049b69ab50",
+    "DETERMINANT_BUDGET_ADDENDUM_ZH.md": "7ce270385c1415cb640993015aa131352d3ce44427c44cbde3aa4dac4a5969bc",
+    "verify_normalizer_independent.py": "08f61628bacb3707c447b65abe12bc5fc78c301f86db6ab2247f90ea961030e3",
+    "normalizer-independent-results.json": "26b29375407f3d3d9e37b8f7ad3bcd768bc52c01926f93ce33df35c8918af9b0",
+    "inputs/MAIN.md": "25149092a3532a79b81e2dbdcfe7520b312c5033dad65e250c647cabdb7fc760",
+    "inputs/SOURCE_PROVENANCE.json": "a4f6c6b30a8203b8e5e3392fb45091193477f387f344ab8229e9cd7b20c9c93e"
+  }
+}

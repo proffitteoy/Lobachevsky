@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "counts": {
+    "all_parameter_B_leading": 2,
+    "all_parameter_boundary_ratio": 2,
+    "distinct_nonresonant_cutoff_classes": 348,
+    "exact_cutoff_reduction": 348,
+    "exact_swapped_interval": 1983,
+    "only_one_upper_endpoint_exception": 348,
+    "second_power_exceeds_cutoff": 1299,
+    "three_interior_cutoffs": 1206,
+    "all_boundary_factorials_below_p": 1206,
+    "boundary_padic_unit": 7236,
+    "truncated_second_layer_support": 8442,
+    "actual_three_source_transfer": 15678,
+    "exact_circular_period": 4,
+    "unramified_branch": 79,
+    "exact_hensel_branch": 79,
+    "all_branches_retained": 47,
+    "actual_three_weight_frobenius": 406,
+    "all_branch_second_layer_support": 339,
+    "all_zero_weights_have_zero_cost": 96,
+    "new_actual_direction_at_third_band": 1
+  },
+  "exact_assertions": 39149,
+  "scope": "Exact actual third-band interval, source-transfer, circular-weight and p^2 branch checks; the infinite average is proved separately.",
+  "conductors": [
+    14,
+    16,
+    18,
+    20,
+    24,
+    30
+  ],
+  "prime_ceiling_transfer": 300,
+  "branch_conductors": [
+    14,
+    16,
+    18,
+    20
+  ],
+  "branch_m_ceiling": 5,
+  "sympy": "1.14.0",
+  "script_sha256": "e5b21b6dd07e6d9604d69485a6c148fe0a70f03f4ca49fa7728728d7b5bf63ab"
+}

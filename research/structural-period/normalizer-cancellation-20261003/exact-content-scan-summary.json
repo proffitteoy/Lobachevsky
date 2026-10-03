@@ -1,0 +1,18 @@
+{
+  "status": "bounded_exact_diagnostic",
+  "max_m": 20,
+  "conductors": "8,10,12,14,16,18,20,24",
+  "configurations": 2240,
+  "ideal_divisibility_assertions": 4480,
+  "scope": "No asymptotic bound or nonvanishing is inferred from this finite scan. Original A, full cutoff, actual integral basis and both HNF ideals are retained.",
+  "field_source_sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+  "raw_diagnostic_included": false,
+  "raw_diagnostic_sha256": "bbf1d71da2cfa9d024244ee82dcb07cd56c21d5cd9e234a18aa18276fe862aed",
+  "raw_diagnostic_bytes": 4353265,
+  "regeneration_command": "python exact_content_scan.py --max-m 20",
+  "aggregate_counts": {
+    "rows": 2240,
+    "nontrivial_C": 313,
+    "nontrivial_C_away_from_conductor": 6
+  }
+}

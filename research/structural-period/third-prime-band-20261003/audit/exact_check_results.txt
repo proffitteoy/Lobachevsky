@@ -1,0 +1,5 @@
+PASS: 60 exact observation determinant identities, through x^-3
+PASS: coefficients x^0, x^-1 and x^-2 all vanish
+PASS: arbitrary u/v coefficients through x^-3 and rho coefficients beyond beta cancel
+PASS: all 15 confluent Schur factorizations
+Minimal-gap coefficient per Vandermonde(beta): -76035170448936180645722878921875/158456325028528675187087900672

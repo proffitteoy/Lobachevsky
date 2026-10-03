@@ -1,0 +1,7 @@
+{
+  "source_commit": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "original_repository_path": "experiments/results/2026-09-30-pascal-mellin/core.py",
+  "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+  "description": "Unchanged original real-cyclotomic integral-basis arithmetic helper, copied for portable exact reproduction.",
+  "git_blob_sha1": "181f1486430594487b6a701b03030cbf928a2357"
+}

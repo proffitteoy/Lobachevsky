@@ -1,0 +1,14 @@
+{
+  "source_commit": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "files": {
+    "SPLIT_NORMALIZER_CANCELLATION_MECHANISM_ZH.md": "83f23958dd2257e8ef62f43f4120a6b29f45164e068858b2af1b104bf5417e9c",
+    "exact_content_scan.py": "91efe8ef5f12bc08a767635ba8d4549ba3ca8a7866531330eee741e1701ebd18",
+    "derive_split_prime_mechanism.py": "d272a992427f254dc0f7ba9f2a9eb1da67aa76881dbe8309a46cd24a03c975e3",
+    "split-prime-mechanism.json": "9e558fdf3e3a1356e992eca67fc085a68ebaf8ed835c3b3207c113c09eb50941",
+    "inputs/core.py": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+    "inputs/PROVENANCE.json": "c84806163bb3e4fad8ea6f3f9c20f1270b119e1ed78964de97e4ababea21dd3d",
+    "README.md": "d206c7b91aef634f3a819edf68ce242770cad4edb49cfd7b31d5aee0208b075b",
+    "requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+    "exact-content-scan-summary.json": "36922cef845faa0406adff91eb90c63cbac15f5b7d79e1f18fec1bcb68ed48ba"
+  }
+}

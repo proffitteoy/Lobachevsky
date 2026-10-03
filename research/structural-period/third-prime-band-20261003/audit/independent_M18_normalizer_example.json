@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "method": "Independent full-degree cyclotomic coefficient ring Q[w]/(w^6-w^3+1); complete original B19 reconstructed before reduction.",
+  "M": 18,
+  "q": [
+    1,
+    -1,
+    1
+  ],
+  "m": 19,
+  "p": 193,
+  "T": 687,
+  "a": 64,
+  "tail_start": 45,
+  "A_mod_p2": 28564,
+  "v_p_A": 1,
+  "f_mod_p": 46,
+  "f_mod_p2": 818,
+  "N_K_U3": -81,
+  "p2B_mod_p2_cyclotomic_basis": [
+    12689,
+    12689,
+    12689,
+    0,
+    24560,
+    0
+  ],
+  "S_mod_p2_cyclotomic_basis": [
+    12689,
+    12689,
+    12689,
+    0,
+    24560,
+    0
+  ],
+  "branch_valuation_B": -2,
+  "branch_valuation_b": -3
+}

@@ -71,3 +71,10 @@ $$
 
 新增[素数幂局部结果](../research/routes/rodrigues-arithmetic.md)控制指定轨道上的一个素数处，局部成本是对数尺度；它既未给其余有限处上界，也未排除本命题所有子列。固定精度自动性的一般桥接已被显式反例否定，实际构造的特殊无限阶预算仍开放。
 
+
+
+## 已审的首活跃素数带限制
+
+2026-10-03。对这里同一个固定数域 $K$、固定非零整数方向 $q$、同一个完整 $b_m(q)$ 及原正误差证书，已审[首活跃带定理](../research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)证明：对每个固定偶数 $M\ge10$，$\mathcal N_m(q)<1$ 的阶 $m\le X$ 至多为 $O_{M,q}(X^{3/4})$ 个；事实上原预算在该稀疏例外集之外指数增长。证明使用原 primitive 基的正弦 Vandermonde、实际整数尾和的单源零点平均，以及真实分母的全分支下界，不假设周期零关系，也不要求正规化数在相关素数处为单位。
+
+这项结果不排除无限稀疏获胜子列，不改变命题 B 的子列量词，也没有证明命题 B 为假或原猜想成立。它仅限制本固定构造可能成功的阶。新[第三素数区间定理](../research/structural-period/third-prime-band-20261003/ACTUAL_THIRD_PRIME_BAND_THEOREM_ZH.md)另对 $M\ge14$ 控制 $T_m/4<p\le T_m/3$ 的真实分母差额平均；该差额结果不等于完整规范化内容或绝对范数预算。
