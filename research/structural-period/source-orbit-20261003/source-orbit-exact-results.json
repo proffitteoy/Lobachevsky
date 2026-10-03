@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "published_revision": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "counts": {
+    "actual_spectral_polynomial_degrees": 1,
+    "Taylor_vector_fixed_by_B": 1,
+    "symbolic_reflection_orbit_identity": 1,
+    "identity_coefficient": 1,
+    "source_one_eigenvalue_is_separated": 1,
+    "resultant_Q_H": 1,
+    "resultant_Q_fixed_roots": 1,
+    "exact_exceptional_degree": 4,
+    "all_parameter_reduced_hypergeometric_ratio": 4,
+    "reduced_parameter_counts": 4,
+    "nonintegral_excess": 4,
+    "actual_d_intertwiner_coefficients": 378,
+    "source_coefficients_are_nonzero": 378
+  },
+  "exact_assertions": 779,
+  "symbolic_coefficient": "f(1)/2 = 128(1-c)^6 = 8192 sin(pi xi)^12",
+  "exceptional_cases": {
+    "xi=1/2": {
+      "gcd": "X**2 + 1",
+      "cyclic_dimension_lower_bound": 13
+    },
+    "xi=1/3 or 2/3": {
+      "gcd": "X**2 + X + 1",
+      "cyclic_dimension_lower_bound": 13
+    },
+    "xi=1/4 or 3/4": {
+      "gcd": "1",
+      "cyclic_dimension_lower_bound": 15
+    },
+    "xi=1/6 or 5/6": {
+      "gcd": "1",
+      "cyclic_dimension_lower_bound": 15
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "script_sha256": "977ad6baea38d8becb0b023f2831ad8e7b6c71e338ff388d01fc1ecb7b2be3a9",
+  "scope": "Exact algebra and coefficient QA. Actual analytic monodromy follows from the written rank-one proof; no source-to-saddle connection or conjecture proof is claimed."
+}

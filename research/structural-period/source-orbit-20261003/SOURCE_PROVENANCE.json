@@ -1,0 +1,73 @@
+{
+  "revision": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "scope": "Actual source-orbit theorem and exact source/Fuchsian reruns",
+  "input_verification": "All listed mathematical inputs verified byte-exact against the pinned Git tree",
+  "inputs": [
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+      "git_blob_sha1": "cd9b505f92e7a7676edd3d14346f0d7601e28d5c",
+      "sha256": "c17b980726bbef479ee1a987510fa8c3e5432501cd47c82f08ea19d5c749ec31",
+      "bytes": 25996,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+      "git_blob_sha1": "8196f2c8de2682442f4ead1bf0878363a0252b65",
+      "sha256": "9b598c9ea2596c587a1400321f1c6262318e83963d2782161160c08f15f8044e",
+      "bytes": 9050,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/check_source_closure.py",
+      "git_blob_sha1": "e3c54623d0f0d7de36f718b4b1e65870fa5325b7",
+      "sha256": "e4ccf34cf79329ee9297ee784a9d15d938140fc9da88102dd1d08d00705151af",
+      "bytes": 5279,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/check_source_closure.py"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/check_export_fuchsian.py",
+      "git_blob_sha1": "34de3bcf5616ec1e698a6f2affefbef4013d42e2",
+      "sha256": "8b9a2bb53710d55f03fff0c3eaf52a3499d5f062c11fc5fca3d2d6c03a957d12",
+      "bytes": 1142,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/check_export_fuchsian.py"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/full-companion-M3-d2.json",
+      "git_blob_sha1": "6ac088e55edb6a6c9c5005e9a40335ff25e50e36",
+      "sha256": "10b449ff349161c54b7777cd22b46805106a98698e47c8d0d53c79697b793c45",
+      "bytes": 124843,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/full-companion-M3-d2.json"
+    },
+    {
+      "path": "research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "git_blob_sha1": "2ffe30b6a1a303f5ddf28b1016e24426a31a5511",
+      "sha256": "1dfd8a73cf42011b44ff48c41408948213dfc8c3d318324b03d66285df3909b5",
+      "bytes": 13716,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md"
+    },
+    {
+      "path": "research/structural-period/pearson-fixed-system/check_pearson_system_independent.py",
+      "git_blob_sha1": "32cc93533a10bc7f66e7ceed4134ba7407d8efb4",
+      "sha256": "96fdfd3c5fb850d98fdcb5492760c6ac6d738b065b1fb5f532ff4b195ecdd6d6",
+      "bytes": 14233,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/research/structural-period/pearson-fixed-system/check_pearson_system_independent.py"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python -u check_source_closure.py",
+      "assertions": 1665,
+      "result": "published-source-closure-rerun.json"
+    },
+    {
+      "command": "python -u check_export_fuchsian.py",
+      "assertions": 2565,
+      "result": "published-fuchsian-rerun.json"
+    },
+    {
+      "command": "python -u check_source_orbit_exact.py",
+      "assertions": 779,
+      "result": "source-orbit-exact-results.json"
+    }
+  ]
+}

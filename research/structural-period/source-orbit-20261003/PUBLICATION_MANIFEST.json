@@ -1,0 +1,57 @@
+{
+  "title": "Actual source T0 orbit and tenth logarithmic coefficient",
+  "source_revision": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "mathematical_status": "Independent audit PASS; original Milnor conjecture remains open",
+  "files": [
+    {
+      "path": "ACTUAL_SOURCE_T0_ORBIT_THEOREM_ZH.md",
+      "bytes": 11887,
+      "sha256": "b0d2f8e900e709b6aff113f00fe39786e815ba548b210f105029208a0a38f931"
+    },
+    {
+      "path": "INDEPENDENT_SOURCE_ORBIT_AUDIT.md",
+      "bytes": 12763,
+      "sha256": "63f5495f0c2b87d1202b9f2146fc1a98b6be66604aeac2bac9d025faba5f289f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1192,
+      "sha256": "432141f7ea752be0a1a7f0646e89a58adbf57377901e546f6ecbaae1067b81ed"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 4508,
+      "sha256": "fe3074f012de1d9969711189c5b673d0f77ebefd98fbd0ae75f69aa66fdcbf24"
+    },
+    {
+      "path": "check_independent_rank_one.py",
+      "bytes": 3926,
+      "sha256": "7b60ecc87e648a0055a2c948e346e6d604e30dce720436a6e431ee2bc400ece7"
+    },
+    {
+      "path": "check_source_orbit_exact.py",
+      "bytes": 3872,
+      "sha256": "977ad6baea38d8becb0b023f2831ad8e7b6c71e338ff388d01fc1ecb7b2be3a9"
+    },
+    {
+      "path": "independent-rank-one-results.json",
+      "bytes": 1059,
+      "sha256": "0d107dce448325ffaa41fdcfcf02b23632c3241b9d9c241e83c16c84817d6ec8"
+    },
+    {
+      "path": "published-fuchsian-rerun.json",
+      "bytes": 283,
+      "sha256": "569446529195a20df8703e8746e672bec297c48808765f115fd280d3db353292"
+    },
+    {
+      "path": "published-source-closure-rerun.json",
+      "bytes": 1270,
+      "sha256": "92fd751e56b06fbfbcec92423d5d6da23920595634fd75aada66dcc1049d019c"
+    },
+    {
+      "path": "source-orbit-exact-results.json",
+      "bytes": 1439,
+      "sha256": "0d3054c3247d6bc354918e82cf9c988cbf27d977a7162817a3cadb653b97ef98"
+    }
+  ]
+}

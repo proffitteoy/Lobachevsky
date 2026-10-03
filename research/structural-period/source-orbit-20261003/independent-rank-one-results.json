@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "exact_assertions": 78,
+  "cases": [
+    {
+      "c": "-1/2",
+      "gcd": "X**2 + X + 1",
+      "source_identity_coefficient": "1458",
+      "test_model_cyclic_dimension": 13,
+      "proved_dimension_lower_bound": 13
+    },
+    {
+      "c": "-1",
+      "gcd": "X**2 + 1",
+      "source_identity_coefficient": "8192",
+      "test_model_cyclic_dimension": 13,
+      "proved_dimension_lower_bound": 13
+    },
+    {
+      "c": "0",
+      "gcd": "1",
+      "source_identity_coefficient": "128",
+      "test_model_cyclic_dimension": 15,
+      "proved_dimension_lower_bound": 15
+    },
+    {
+      "c": "1/3",
+      "gcd": "1",
+      "source_identity_coefficient": "8192/729",
+      "test_model_cyclic_dimension": 15,
+      "proved_dimension_lower_bound": 15
+    }
+  ],
+  "scope": "Independent exact model-matrix and logarithm QA, not an identification of actual resonant monodromy with companion matrices.",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "script_sha256": "7b60ecc87e648a0055a2c948e346e6d604e30dce720436a6e431ee2bc400ece7"
+}
