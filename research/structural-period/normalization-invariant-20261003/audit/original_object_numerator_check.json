@@ -1,0 +1,35 @@
+{
+  "B_power_basis": [
+    "523220307883751/2005929113760",
+    "208905481769146112254481387/1119891841476623680608000",
+    "-162734578352862589935983123/1119891841476623680608000"
+  ],
+  "alpha_one_over_B": {
+    "numerator_only_certificate_ratio": "1/19589106380463562346024776461035877875346314247252336938165038600992549808043",
+    "same_pair_ideal_certificate_ratio": "1",
+    "scaled_A": "1/b (nonintegral)",
+    "scaled_B": "1",
+    "scaled_coefficient_ideal_norm": "1/19589106380463562346024776461035877875346314247252336938165038600992549808043"
+  },
+  "denominator_ideal_norm": "5393684826089725885998018930071713843313744845558742081603632791552000000000",
+  "integral_basis_dependency": "O_K=Z[x] for x=2cos(pi/7), as independently established in frozen source audit",
+  "method": "independent SymPy polynomial recurrence and Rodrigues double sum; resultant norm; HNF ideal index",
+  "norm_b": "-19589106380463562346024776461035877875346314247252336938165038600992549808043/5393684826089725885998018930071713843313744845558742081603632791552000000000",
+  "numerator_digits": 77,
+  "numerator_ideal_norm": "19589106380463562346024776461035877875346314247252336938165038600992549808043",
+  "parameters": {
+    "A": 129,
+    "M": 14,
+    "m": 1,
+    "q": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "scope": "one original object; no asymptotic inference and no assumed relation established",
+  "source": "../inputs/normalizer-independent-results.json",
+  "source_sha256": "26b29375407f3d3d9e37b8f7ad3bcd768bc52c01926f93ce33df35c8918af9b0",
+  "status": "PASS",
+  "sympy_version": "1.14.0"
+}

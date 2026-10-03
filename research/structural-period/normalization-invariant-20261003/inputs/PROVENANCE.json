@@ -1,0 +1,26 @@
+{
+  "definition_source_commit": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "files": [
+    {
+      "file": "inputs/MAIN.md",
+      "sha256": "25149092a3532a79b81e2dbdcfe7520b312c5033dad65e250c647cabdb7fc760",
+      "published_commit": "a6de667a7dd06689197857a694dc3715f52d077e",
+      "repository_path": "proof/MAIN.md",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/a6de667a7dd06689197857a694dc3715f52d077e/proof/MAIN.md"
+    },
+    {
+      "file": "inputs/normalizer-independent-results.json",
+      "sha256": "26b29375407f3d3d9e37b8f7ad3bcd768bc52c01926f93ce33df35c8918af9b0",
+      "published_commit": "72c7d1ff055dff375b1ce4eb794d696a8a056c45",
+      "repository_path": "research/structural-period/normalizer-cancellation-20261003/audit/normalizer-independent-results.json",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/72c7d1ff055dff375b1ce4eb794d696a8a056c45/research/structural-period/normalizer-cancellation-20261003/audit/normalizer-independent-results.json"
+    },
+    {
+      "file": "inputs/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md",
+      "sha256": "f1b1ba0872f4f568903f90addf159044bc992362367b4a5293a575cec19cab6c",
+      "published_commit": "72c7d1ff055dff375b1ce4eb794d696a8a056c45",
+      "repository_path": "research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md",
+      "source_url": "https://github.com/proffitteoy/Lobachevsky/blob/72c7d1ff055dff375b1ce4eb794d696a8a056c45/research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md"
+    }
+  ]
+}

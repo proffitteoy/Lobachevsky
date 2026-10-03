@@ -1,0 +1,28 @@
+{
+  "arithmetic": "exact integers and Fraction",
+  "changed_quotient_cases": 7200,
+  "changed_quotient_example": {
+    "b": "2/3",
+    "eta": "3/2",
+    "eta_b": "1",
+    "true_denominator_certificate_ratio": "1/2"
+  },
+  "integral_pair_cases": 1432,
+  "local_valuation_cases": 845,
+  "named_examples": "passed",
+  "nonintegral_pair_example": {
+    "A": "6",
+    "B": "4",
+    "coefficient_ideal_norm": "1/2",
+    "ideal_certificate_ratio": "1",
+    "raw_certificate_ratio": "1/2",
+    "scalar": "1/4",
+    "scaled_pair": [
+      "3/2",
+      "1"
+    ]
+  },
+  "rational_pair_cases": 7200,
+  "scope": "finite consistency checks only; no asymptotic inference",
+  "status": "PASS"
+}

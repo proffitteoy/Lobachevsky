@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "date": "2026-10-03",
+  "path_base": "packet root (parent of audit/)",
+  "source_files": [
+    {
+      "path": "SAME_RODRIGUES_PAIR_NORMALIZATION_INVARIANT_ZH.md",
+      "sha256": "0c23f64e1a8997802c6bd8d5dacc627a0b1fab80d7ef49fa7f700898ba55083f"
+    },
+    {
+      "path": "inputs/MAIN.md",
+      "sha256": "25149092a3532a79b81e2dbdcfe7520b312c5033dad65e250c647cabdb7fc760"
+    },
+    {
+      "path": "inputs/normalizer-independent-results.json",
+      "sha256": "26b29375407f3d3d9e37b8f7ad3bcd768bc52c01926f93ce33df35c8918af9b0"
+    }
+  ],
+  "audit_files": [
+    {
+      "path": "audit/SCALAR_NORMALIZATION_INDEPENDENT_AUDIT.md",
+      "sha256": "923cd6995a6d50938d7f90386f27053381bcc66b4c2277533401af6fc182c2b2"
+    },
+    {
+      "path": "audit/scalar_normalization_regression.py",
+      "sha256": "965731e8ef99d9ac941ebbbc57c3cc08221487a2722f76abfd2e4eea96deec71"
+    },
+    {
+      "path": "audit/scalar_normalization_regression.json",
+      "sha256": "8862415a0fd536701dfe2eac959f606f4485c705c0e4f2b55d2e61e45923a2fa"
+    },
+    {
+      "path": "audit/original_object_numerator_check.py",
+      "sha256": "5e89a9498847096a95d44556add7e2f71f96fc2a7911dd0a620120cda4e088e8"
+    },
+    {
+      "path": "audit/original_object_numerator_check.json",
+      "sha256": "479968610122b140c3663276cd415062a5b44e057c81486bdfeb2b3c9582441b"
+    }
+  ],
+  "scope": "independent algebraic proof, exact finite regressions, and one exact original-object cross-check; no asymptotic conclusion",
+  "frozen_inputs_modified": false
+}

@@ -489,3 +489,8 @@ py -3.12 -B research/structural-period/check_dense_full_fundamental.py
 - [分裂素数处的真实规范化约消](normalizer-cancellation-20261003/README.md)：尖锐局部界和原有限和的精确例子；固定 q 的渐近未证明，不能抵消其它地方已存在的负赋值
 - [原周期行与半投影观测边界](target-observability-20261003/README.md)：实际 scalar crosswalk、全字词齐次消去子及固定 Fourier 目录的真实有理盲区；保留原规范算术信息
 - [实际 source 的原点循环空间](source-orbit-20261003/README.md)：精确十阶变分和对数系数；不是原周期的有理独立性结论
+
+
+## 同一 Rodrigues 系数对的归一化不变量（2026-10-03）
+
+[完整定理与独立复核](normalization-invariant-20261003/README.md)逐阶证明：准确保留共同系数理想后，同一系数对的任意标量／共同理想归一化保持原整数范数预算；实际整系数标量实现的预算不小于原预算。因此这些归一化不能改变原获胜阶集合，首活跃素数带所保留的无限稀疏子列问题仍开放。正文同时给出原 M=14 完整和的精确边界例子，区分只处理分子或改变系数对的情况；没有排除非比例新行、新辅助族或更紧的解析界。

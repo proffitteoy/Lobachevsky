@@ -1,0 +1,20 @@
+{
+  "status": "Independently audited exact same-pair normalization theorem, conditional density corollary, and exact scope counterexample; sparse-order arithmetic remains open",
+  "definition_source_commit": "a6de667a7dd06689197857a694dc3715f52d077e",
+  "published_input_commit": "72c7d1ff055dff375b1ce4eb794d696a8a056c45",
+  "files": {
+    "README.md": "5b2c2857233edbaabba6005496821e6640a402861925fca32e895f56f264a9ff",
+    "SAME_RODRIGUES_PAIR_NORMALIZATION_INVARIANT_ZH.md": "0c23f64e1a8997802c6bd8d5dacc627a0b1fab80d7ef49fa7f700898ba55083f",
+    "audit/SCALAR_AUDIT_MANIFEST.json": "bc578535b5e71b6125d681c65f75b7d72773cfd94853ce0eca6718a785397bd2",
+    "audit/SCALAR_NORMALIZATION_INDEPENDENT_AUDIT.md": "923cd6995a6d50938d7f90386f27053381bcc66b4c2277533401af6fc182c2b2",
+    "audit/original_object_numerator_check.json": "479968610122b140c3663276cd415062a5b44e057c81486bdfeb2b3c9582441b",
+    "audit/original_object_numerator_check.py": "5e89a9498847096a95d44556add7e2f71f96fc2a7911dd0a620120cda4e088e8",
+    "audit/scalar_normalization_regression.json": "8862415a0fd536701dfe2eac959f606f4485c705c0e4f2b55d2e61e45923a2fa",
+    "audit/scalar_normalization_regression.py": "965731e8ef99d9ac941ebbbc57c3cc08221487a2722f76abfd2e4eea96deec71",
+    "inputs/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md": "f1b1ba0872f4f568903f90addf159044bc992362367b4a5293a575cec19cab6c",
+    "inputs/MAIN.md": "25149092a3532a79b81e2dbdcfe7520b312c5033dad65e250c647cabdb7fc760",
+    "inputs/PROVENANCE.json": "e15a8bb64692d43aeaa0a4bfb62e8a787b918d1ef14c95dd0f1d8ec6406e1e4e",
+    "inputs/normalizer-independent-results.json": "26b29375407f3d3d9e37b8f7ad3bcd768bc52c01926f93ce33df35c8918af9b0",
+    "requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+  }
+}
