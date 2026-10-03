@@ -1,0 +1,218 @@
+{
+  "status": "PASS",
+  "scope": "35 bounded rational matrices; no actual weighted-inverse conclusion or global denominator estimate",
+  "inverse_entry_factorizations": 700,
+  "matrix_identity_entries": 700,
+  "rows": [
+    {
+      "M": 4,
+      "n": 0,
+      "exact_inverse_lcd": "1",
+      "tensor_inverse_lcd": "1"
+    },
+    {
+      "M": 4,
+      "n": 1,
+      "exact_inverse_lcd": "16",
+      "tensor_inverse_lcd": "256"
+    },
+    {
+      "M": 4,
+      "n": 2,
+      "exact_inverse_lcd": "1024",
+      "tensor_inverse_lcd": "1048576"
+    },
+    {
+      "M": 4,
+      "n": 3,
+      "exact_inverse_lcd": "16384",
+      "tensor_inverse_lcd": "268435456"
+    },
+    {
+      "M": 4,
+      "n": 4,
+      "exact_inverse_lcd": "4194304",
+      "tensor_inverse_lcd": "17592186044416"
+    },
+    {
+      "M": 4,
+      "n": 5,
+      "exact_inverse_lcd": "67108864",
+      "tensor_inverse_lcd": "4503599627370496"
+    },
+    {
+      "M": 4,
+      "n": 6,
+      "exact_inverse_lcd": "4294967296",
+      "tensor_inverse_lcd": "18446744073709551616"
+    },
+    {
+      "M": 6,
+      "n": 0,
+      "exact_inverse_lcd": "1",
+      "tensor_inverse_lcd": "1"
+    },
+    {
+      "M": 6,
+      "n": 1,
+      "exact_inverse_lcd": "36",
+      "tensor_inverse_lcd": "1296"
+    },
+    {
+      "M": 6,
+      "n": 2,
+      "exact_inverse_lcd": "5184",
+      "tensor_inverse_lcd": "26873856"
+    },
+    {
+      "M": 6,
+      "n": 3,
+      "exact_inverse_lcd": "1679616",
+      "tensor_inverse_lcd": "2821109907456"
+    },
+    {
+      "M": 6,
+      "n": 4,
+      "exact_inverse_lcd": "967458816",
+      "tensor_inverse_lcd": "935976560656121856"
+    },
+    {
+      "M": 6,
+      "n": 5,
+      "exact_inverse_lcd": "34828517376",
+      "tensor_inverse_lcd": "1213025622610333925376"
+    },
+    {
+      "M": 6,
+      "n": 6,
+      "exact_inverse_lcd": "45137758519296",
+      "tensor_inverse_lcd": "2037417244146278626404335616"
+    },
+    {
+      "M": 8,
+      "n": 0,
+      "exact_inverse_lcd": "1",
+      "tensor_inverse_lcd": "1"
+    },
+    {
+      "M": 8,
+      "n": 1,
+      "exact_inverse_lcd": "64",
+      "tensor_inverse_lcd": "4096"
+    },
+    {
+      "M": 8,
+      "n": 2,
+      "exact_inverse_lcd": "16384",
+      "tensor_inverse_lcd": "268435456"
+    },
+    {
+      "M": 8,
+      "n": 3,
+      "exact_inverse_lcd": "1048576",
+      "tensor_inverse_lcd": "1099511627776"
+    },
+    {
+      "M": 8,
+      "n": 4,
+      "exact_inverse_lcd": "1073741824",
+      "tensor_inverse_lcd": "1152921504606846976"
+    },
+    {
+      "M": 8,
+      "n": 5,
+      "exact_inverse_lcd": "68719476736",
+      "tensor_inverse_lcd": "4722366482869645213696"
+    },
+    {
+      "M": 8,
+      "n": 6,
+      "exact_inverse_lcd": "17592186044416",
+      "tensor_inverse_lcd": "309485009821345068724781056"
+    },
+    {
+      "M": 10,
+      "n": 0,
+      "exact_inverse_lcd": "1",
+      "tensor_inverse_lcd": "1"
+    },
+    {
+      "M": 10,
+      "n": 1,
+      "exact_inverse_lcd": "100",
+      "tensor_inverse_lcd": "10000"
+    },
+    {
+      "M": 10,
+      "n": 2,
+      "exact_inverse_lcd": "40000",
+      "tensor_inverse_lcd": "1600000000"
+    },
+    {
+      "M": 10,
+      "n": 3,
+      "exact_inverse_lcd": "4000000",
+      "tensor_inverse_lcd": "16000000000000"
+    },
+    {
+      "M": 10,
+      "n": 4,
+      "exact_inverse_lcd": "6400000000",
+      "tensor_inverse_lcd": "40960000000000000000"
+    },
+    {
+      "M": 10,
+      "n": 5,
+      "exact_inverse_lcd": "16000000000000",
+      "tensor_inverse_lcd": "256000000000000000000000000"
+    },
+    {
+      "M": 10,
+      "n": 6,
+      "exact_inverse_lcd": "6400000000000000",
+      "tensor_inverse_lcd": "40960000000000000000000000000000"
+    },
+    {
+      "M": 12,
+      "n": 0,
+      "exact_inverse_lcd": "1",
+      "tensor_inverse_lcd": "1"
+    },
+    {
+      "M": 12,
+      "n": 1,
+      "exact_inverse_lcd": "144",
+      "tensor_inverse_lcd": "20736"
+    },
+    {
+      "M": 12,
+      "n": 2,
+      "exact_inverse_lcd": "82944",
+      "tensor_inverse_lcd": "6879707136"
+    },
+    {
+      "M": 12,
+      "n": 3,
+      "exact_inverse_lcd": "107495424",
+      "tensor_inverse_lcd": "11555266180939776"
+    },
+    {
+      "M": 12,
+      "n": 4,
+      "exact_inverse_lcd": "247669456896",
+      "tensor_inverse_lcd": "61340159879159601954816"
+    },
+    {
+      "M": 12,
+      "n": 5,
+      "exact_inverse_lcd": "35664401793024",
+      "tensor_inverse_lcd": "1271949555254253506135064576"
+    },
+    {
+      "M": 12,
+      "n": 6,
+      "exact_inverse_lcd": "184884258895036416",
+      "tensor_inverse_lcd": "34182189187166852111368841966125056"
+    }
+  ]
+}

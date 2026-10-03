@@ -1,0 +1,109 @@
+{
+  "schema": "scientific-publication-manifest-v1",
+  "title": "Actual M-step full-rank square-compression defect and exact reference inverse denominators",
+  "mathematical_status": "Independently audited obstruction to the specific low-rank square-compression route; no bound for total new Delta primes or complete quotient denominators; original conjecture remains open",
+  "files": [
+    {
+      "path": "ACTUAL_MSTEP_FULL_RANK_COMPRESSION_DEFECT_ZH.md",
+      "bytes": 8237,
+      "sha256": "d2ee21deac97c8eb83c6fd9032072ba4aab51fcd516149cb0e0e0ce904899b5c",
+      "git_blob_sha1": "ea1919163fb54993979e622f42889b39b08ff2be"
+    },
+    {
+      "path": "INPUT_PROVENANCE.json",
+      "bytes": 1102,
+      "sha256": "3769c13c669b74ba14271015159f0cb9f2868dccf1234a526c1ec973444822da",
+      "git_blob_sha1": "6da2b2a1c0c21644c376d1f5ca409c243004b722"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2573,
+      "sha256": "987c7d9cdd74e3cddf5d279b22743587794997b5e543938e5bc12e0d4d45102d",
+      "git_blob_sha1": "7bc8ca6ce1dabf9feeb29860c7f91b1c4d3e98ea"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 2316,
+      "sha256": "193a5fe4d426a5a6580e31422db8d0145ec432452767f780f3558e73ddbee1a9",
+      "git_blob_sha1": "3df2fe0786967ee609396baabb5d760cd2fe5147"
+    },
+    {
+      "path": "actual-polynomial-leakage-results.json",
+      "bytes": 4774,
+      "sha256": "d5804379d8b726b2bb6e33a6e9a1264199a214b471ea259c6b503a0fa5c474ed",
+      "git_blob_sha1": "e8b4727b96749f6ec6c254e951221273cc9d1edd"
+    },
+    {
+      "path": "audit/AUTHOR_CHECKS_SHA256SUMS.txt",
+      "bytes": 416,
+      "sha256": "8849421aecdc672dc1d3f7a42b7a01b493065cfe7627cbf26c119d451af07606",
+      "git_blob_sha1": "8b89b440a652dfdb2379c0dcca9ebe60c508da12"
+    },
+    {
+      "path": "audit/INDEPENDENT_SCIENTIFIC_REVIEW_ZH.md",
+      "bytes": 8019,
+      "sha256": "5278a38a7dbf7b390300e1207ee9a00c371cee4c34c489a0753e6f43742a0084",
+      "git_blob_sha1": "0f35d9923f70d8816651d60cf62bde8b1c766171"
+    },
+    {
+      "path": "audit/SHA256SUMS.txt",
+      "bytes": 417,
+      "sha256": "515eae8b5952e64a9481dce4734d8f76290a56c10dca80dc8cef0fad549d8bcc",
+      "git_blob_sha1": "07e74c0f67960a100175df0e1e771a22e5699d49"
+    },
+    {
+      "path": "audit/check_reference_inverse_lcd.py",
+      "bytes": 4777,
+      "sha256": "ac926fbcc36e758db665c81ee0cc966212e70b092ad2a860991840b5b0efea41",
+      "git_blob_sha1": "413f2f87715994c88289b82307d53a260670de6f"
+    },
+    {
+      "path": "audit/reference_inverse_lcd_results.json",
+      "bytes": 3670,
+      "sha256": "5405b246bf4c73e31bdefccc3b405f39cef6f017b81e1afa23fb7986e4c3cb3e",
+      "git_blob_sha1": "f8796ab80e1e41c64ba4e0af869b9519f72f9995"
+    },
+    {
+      "path": "check_actual_polynomial_leakage.py",
+      "bytes": 2838,
+      "sha256": "96b4d8abc0170bbb402425f2b043334e29015a65dd308abfb498f12a33d16217",
+      "git_blob_sha1": "9d273239149fa37780b4fe384f19e5b613e18078"
+    },
+    {
+      "path": "check_reference_inverse_lcd.py",
+      "bytes": 1986,
+      "sha256": "b4048afa4935cd99d959109a1318c2220f3286b0790b8e9f82978e4ac0e9416c",
+      "git_blob_sha1": "842c1c8770f3abfe4b82ade6a71ffeb308494a05"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-arithmetic-integration/algorithms.py",
+      "bytes": 13567,
+      "sha256": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+      "git_blob_sha1": "8fc3026465e9e61aaf05d087712c88540a410fd3"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-pascal-mellin/core.py",
+      "bytes": 9215,
+      "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+      "git_blob_sha1": "181f1486430594487b6a701b03030cbf928a2357"
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-pascal-mellin/verify_mellin.py",
+      "bytes": 5016,
+      "sha256": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+      "git_blob_sha1": "0c708556df1c071070fd18d5f1bb6e3017a43d10"
+    },
+    {
+      "path": "reference-inverse-lcd-results.json",
+      "bytes": 4584,
+      "sha256": "14880a80a1c942f2461348e49dddc16b6fe88ec68daa895843e69002288e805f",
+      "git_blob_sha1": "6c9c46ca0777c5e37806115a0d0117408d308170"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "git_blob_sha1": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    }
+  ]
+}
