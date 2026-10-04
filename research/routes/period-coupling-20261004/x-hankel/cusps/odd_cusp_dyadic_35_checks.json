@@ -1,0 +1,32 @@
+{
+  "bernoulli_tables": "PASS",
+  "dyadic_matrix_identity": "PASS",
+  "c3_and_c5_repairs": "PASS",
+  "cases": [
+    {
+      "p": 7,
+      "N": 294,
+      "D": 128,
+      "k_mod_4": 3,
+      "sieve_primes": 24,
+      "all_checks": "PASS"
+    },
+    {
+      "p": 11,
+      "N": 726,
+      "D": 256,
+      "k_mod_4": 0,
+      "sieve_primes": 52,
+      "all_checks": "PASS"
+    },
+    {
+      "p": 13,
+      "N": 1014,
+      "D": 512,
+      "k_mod_4": 1,
+      "sieve_primes": 67,
+      "all_checks": "PASS"
+    }
+  ],
+  "standard_2364_triangular_repair": "PASS"
+}

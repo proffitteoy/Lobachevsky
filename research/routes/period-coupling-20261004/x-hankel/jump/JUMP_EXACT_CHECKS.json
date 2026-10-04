@@ -1,0 +1,185 @@
+{
+  "exact_checks_pass": true,
+  "exact_checks": [
+    "lambda derivative",
+    "lambda=2 quartic",
+    "logistic Taylor through t^5",
+    "one-witness C,S1,S3",
+    "inverse-log coefficient",
+    "L and kappa rational bounds",
+    "midpoint margin",
+    "uniform full-source midpoint error",
+    "S3 sign margin",
+    "exact one-border Hankel identity",
+    "TV saddle perfect-square inequality",
+    "Chebyshev determinant normalization",
+    "Chebyshev border-polynomial identity"
+  ],
+  "midpoint_margin": "166/1785",
+  "full_source_midpoint_error_bound": "8665580274997661924293869643/26739504848564213937821083238400",
+  "numerical_regression_is_not_the_proof": true,
+  "regression": [
+    {
+      "p": 5,
+      "y": "0.1",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "-0.008401865306291513458063",
+      "finite_normalized_density": "-0.005335778810391185596727",
+      "full_normalized_density_truncated": "-0.005335778603743649058633",
+      "full_tail_bound_before_gauge": "5.4697e-86"
+    },
+    {
+      "p": 5,
+      "y": "0.1",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "0.1081533544664062796092",
+      "finite_normalized_density": "0.1082637547801593211476",
+      "full_normalized_density_truncated": "0.1082637549866229632716",
+      "full_tail_bound_before_gauge": "5.4697e-86"
+    },
+    {
+      "p": 5,
+      "y": "1.0",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "0.1615221516691682778385",
+      "finite_normalized_density": "0.1615358717244946926486",
+      "full_normalized_density_truncated": "0.1615358717244946926486",
+      "full_tail_bound_before_gauge": "9.6941e-416"
+    },
+    {
+      "p": 5,
+      "y": "1.0",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "0.3198623280019440562221",
+      "finite_normalized_density": "0.3198796762543879382078",
+      "full_normalized_density_truncated": "0.3198796762543879382078",
+      "full_tail_bound_before_gauge": "9.6941e-416"
+    },
+    {
+      "p": 5,
+      "y": "3.0",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "-0.142804809768627386524",
+      "finite_normalized_density": "-0.1421735964411916363527",
+      "full_normalized_density_truncated": "-0.1421735964411916363527",
+      "full_tail_bound_before_gauge": "1.6255e-251"
+    },
+    {
+      "p": 5,
+      "y": "3.0",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "-2.466920187312879731496",
+      "finite_normalized_density": "-2.466813429028174110354",
+      "full_normalized_density_truncated": "-2.466813429028174110354",
+      "full_tail_bound_before_gauge": "1.6255e-251"
+    },
+    {
+      "p": 7,
+      "y": "0.1",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "-0.008401865306291513458063",
+      "finite_normalized_density": "-0.009469949741187316235709",
+      "full_normalized_density_truncated": "-0.00946994974118731724069",
+      "full_tail_bound_before_gauge": "5.4697e-86"
+    },
+    {
+      "p": 7,
+      "y": "0.1",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "0.1081533544664062796092",
+      "finite_normalized_density": "0.1080032361633665176888",
+      "full_normalized_density_truncated": "0.1080032361633665166839",
+      "full_tail_bound_before_gauge": "5.4697e-86"
+    },
+    {
+      "p": 7,
+      "y": "1.0",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "0.1615221516691682778385",
+      "finite_normalized_density": "0.1615224902654614987098",
+      "full_normalized_density_truncated": "0.1615224902654614987098",
+      "full_tail_bound_before_gauge": "9.6941e-416"
+    },
+    {
+      "p": 7,
+      "y": "1.0",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "0.3198623280019440562221",
+      "finite_normalized_density": "0.3198626741199403316349",
+      "full_normalized_density_truncated": "0.3198626741199403316349",
+      "full_tail_bound_before_gauge": "9.6941e-416"
+    },
+    {
+      "p": 7,
+      "y": "3.0",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "-0.142804809768627386524",
+      "finite_normalized_density": "-0.1428832126211640257327",
+      "full_normalized_density_truncated": "-0.1428832126211640257327",
+      "full_tail_bound_before_gauge": "1.6255e-251"
+    },
+    {
+      "p": 7,
+      "y": "3.0",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "-2.466920187312879731496",
+      "finite_normalized_density": "-2.466984993735688698026",
+      "full_normalized_density_truncated": "-2.466984993735688698026",
+      "full_tail_bound_before_gauge": "1.6255e-251"
+    },
+    {
+      "p": 11,
+      "y": "0.1",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "-0.008401865306291513458063",
+      "finite_normalized_density": "-0.00845910073941595732868",
+      "full_normalized_density_truncated": "-0.00845910073941595732868",
+      "full_tail_bound_before_gauge": "5.4697e-86"
+    },
+    {
+      "p": 11,
+      "y": "0.1",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "0.1081533544664062796092",
+      "finite_normalized_density": "0.1079906051103180010734",
+      "full_normalized_density_truncated": "0.1079906051103180010734",
+      "full_tail_bound_before_gauge": "5.4697e-86"
+    },
+    {
+      "p": 11,
+      "y": "1.0",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "0.1615221516691682778385",
+      "finite_normalized_density": "0.1615221519267687069804",
+      "full_normalized_density_truncated": "0.1615221519267687069804",
+      "full_tail_bound_before_gauge": "9.6941e-416"
+    },
+    {
+      "p": 11,
+      "y": "1.0",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "0.3198623280019440562221",
+      "finite_normalized_density": "0.3198623282621586732736",
+      "full_normalized_density_truncated": "0.3198623282621586732736",
+      "full_tail_bound_before_gauge": "9.6941e-416"
+    },
+    {
+      "p": 11,
+      "y": "3.0",
+      "embedding_sign": 1,
+      "baseline_normalized_density": "-0.142804809768627386524",
+      "finite_normalized_density": "-0.1428054999199639527685",
+      "full_normalized_density_truncated": "-0.1428054999199639527685",
+      "full_tail_bound_before_gauge": "1.6255e-251"
+    },
+    {
+      "p": 11,
+      "y": "3.0",
+      "embedding_sign": -1,
+      "baseline_normalized_density": "-2.466920187312879731496",
+      "finite_normalized_density": "-2.466920819479617215103",
+      "full_normalized_density_truncated": "-2.466920819479617215103",
+      "full_tail_bound_before_gauge": "1.6255e-251"
+    }
+  ]
+}
