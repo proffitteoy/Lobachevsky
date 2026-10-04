@@ -1,0 +1,52 @@
+{
+  "parameters": {
+    "M": 12,
+    "m": 5,
+    "r": 2,
+    "k": 7,
+    "p": 61,
+    "z": 8
+  },
+  "corner_monomials": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      12,
+      0
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      23,
+      11
+    ],
+    [
+      11,
+      23
+    ]
+  ],
+  "original_dimension": 603,
+  "full_Gram_or_inverse_constructed": false,
+  "cases": [
+    {
+      "A": 1,
+      "assertions": 3744,
+      "largest_sparse_response_support": 14,
+      "all_passed": true
+    },
+    {
+      "A": 7,
+      "assertions": 3744,
+      "largest_sparse_response_support": 12,
+      "all_passed": true
+    }
+  ]
+}

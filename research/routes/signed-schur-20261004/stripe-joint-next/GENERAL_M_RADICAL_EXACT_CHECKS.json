@@ -1,0 +1,51 @@
+{
+  "scope": "Two fixed non-N12 regressions of the general M>=6 proof, not a scan.",
+  "cases": [
+    {
+      "M": 6,
+      "k": 1,
+      "p": 7,
+      "z": 1,
+      "D": 9,
+      "first_unit": 7,
+      "first_radical": 2,
+      "second_unit": 0,
+      "second_radical": 2,
+      "remaining_pairing": [
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "pairing_det": 0,
+      "all_assertions_passed": true
+    },
+    {
+      "M": 8,
+      "k": 2,
+      "p": 17,
+      "z": 6,
+      "D": 37,
+      "first_unit": 27,
+      "first_radical": 10,
+      "second_unit": 8,
+      "second_radical": 2,
+      "remaining_pairing": [
+        [
+          13,
+          1
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      "pairing_det": 15,
+      "all_assertions_passed": true
+    }
+  ]
+}
