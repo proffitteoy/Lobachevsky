@@ -16,7 +16,8 @@
 | [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同一商非零、有理 Schur 证书；已核实强常数约 7.437563 的二次衰减适用，其余嵌入只付线性高度；实际上半带两层递归 | 完整 scalar 分母的二次上界仍缺；新增 prime-mass 必要二择要求小素数正 Smith 与 cutoff 外共同理想合计付出相应三次质量，不能删掉任一项 |
 | [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 本地组合稿给出原周期、关系下非零、继承 Schur 界与本商完整二次分母上界；有限接口重放通过 | 充分的真实共同理想约消或更强解析界；构造级推导尚无外部独立审定，不补原商分母缺口 |
 | [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 全 source 闭合与 saddle ordinary 已补齐；实际齐次运输及一个认证的非零齐次配对；局部 leading coefficient 的范围扩展 | 实际 source 配对、合法同时整数 word、共同可用叶与全部 CDT 条件；齐次配对不能替代 source 配对 |
-| [完整 Schur／Jacobi 算术](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部新商、Newton 最优统一理想、整数和 tensor 的真实共同因子与全素数二次上界；一般半周期源集构造 | 同一固定关系方向的额外共同理想约消；现有上界仍超各族门槛，部分结论只覆盖原稿指定源族 |
+| [辅助矩形与修正余切](routes/exact-continuation-20261004/README.md) | 矩形系统任意模数的完整核及有理基；m=105 核恰九维；实际 K21 无正定自伴内积的精确证书，K105 可逆 | 矩形自由分量与原方向的完整 corrected coupling；全模数实际系数单射性。辅助核不等于实际余切核，不排除非对称方法 |
+| [完整 Schur／Jacobi 算术](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部新商、Newton 最优统一理想、整数和 tensor 的真实共同因子与全素数二次上界；一般半周期源集构造；[同一 N12 tensor scalar 的完整分母精算](routes/exact-continuation-20261004/README.md)，保留归一化全部新素数 | 同一固定关系方向的额外共同理想约消；现有上界仍超各族门槛，部分结论只覆盖原稿指定源族。两个方向 k=2,…,8 的精算不提供无限阶估计 |
 | [共同周期／moving 辅助数](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同 Apéry 周期、多源 PV／Wronskian 独立性；trace 与低 type logs；精确 transport 费用；实际 x-Hankel 非零与完整整数化 | 原关系带来的全局解析优势、合法单值 maps 和能量；原十五行及明确稀疏单 period 族受同 rank 基线支配 |
 | [角平分线／dense](structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) | 同周期小量、完整五状态、基本解矩阵及实际 Frobenius 层 | 有净收益的周期分离行、移动极点与全域高度 |
 | [Euler](structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) | 完整原点条件、剩余周期行、受限词族排除和真实系数域门槛 | 新实际可填闭路及全地方曲面／能量费用 |
@@ -31,6 +32,8 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 ## 证据与限制
 
 方法融合稿及两个程序、冻结 JSON 已解包并逐字节保留；本次完整重放饱和 Schur 的因子化接口和有界 Rodrigues／Apéry 混合，两个完整 JSON 均与冻结结果一致，范围见[融合核验记录](../history/docs/method-fusion-intake-2026-10-04.md)。此前十五行费用、tensor 算例、发布清单及路径重组的检查保留在[五包核验记录](../history/docs/auxiliary-period-intake-2026-10-04.md)，没有本轮重跑。来源与复算命令见[结构目录](structural-period/README.md)和[实验入口](../experiments/README.md)；有限复算不独立审定全阶证明。
+
+[完整分母与矩形核续研](routes/exact-continuation-20261004/README.md)固定基线 `8a5ce1e`，实际通过 530 个直接多项式积分对照、30 个行列式对照、1,440 个 Smith 指数对照、180 个矩形精确秩及十个余切矩阵的双路径检验，并重放十四个完整辅助数哈希。全阶局部结论依赖正文证明，有限检查只核实现；未进行外部独立人类审稿，未重审全部继承的解析定理，未新增外部文献定理。
 
 - 有限核验、固定精度自动性、矩阵非退化和等价改写均不证明点值无关。
 - 指定实周期关系不能作 Galois 共轭，也不能免费运输成有限处零关系。
