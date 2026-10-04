@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "fixed_cauchy_degree": 3,
+  "lambda_fixed_degrees": [
+    2,
+    3
+  ],
+  "lambda_comparisons": 16,
+  "det_beta_change": "-8",
+  "cauchy_inverse_diagonals": [
+    "82174225/82944",
+    "249608401/20736",
+    "652190833/82944"
+  ],
+  "scope": "Exact fixed-degree indexing checks only; all-order and asymptotic claims are proved in the companion manuscript."
+}

@@ -1,0 +1,17 @@
+{
+  "all_assertions_passed": true,
+  "fixed_k": 3,
+  "fixed_r": 2,
+  "symbolic_weights": [
+    "wplus",
+    "wminus"
+  ],
+  "canonical_strip_identities": 21,
+  "low_to_all_same_sector_D_identities": 10,
+  "all_internal_to_all_X_boundary_E_identities": 21,
+  "no_prime_selection": true,
+  "no_prime_or_rank_scans": true,
+  "no_determinants_computed": true,
+  "cpu_affinity": "core3",
+  "seconds": 1.6743903160095215
+}

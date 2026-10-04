@@ -1,0 +1,25 @@
+{
+  "k1": {
+    "correction_rank_Q": 2,
+    "delta_correction_rank_Q": 0,
+    "g1": "(1+XY)(XY+3)/2"
+  },
+  "k2_p43": {
+    "anti_quotient_rank_Q": 2,
+    "anti_quotient_rank_mod_p": 1,
+    "first_anti_quotient_zero_mod_p": true
+  },
+  "k3_r2_p61": {
+    "anti_quotient_rank_Q": 3,
+    "anti_quotient_rank_mod_p": 3,
+    "low_anti_j": [
+      1
+    ],
+    "low_anti_per_variable_degrees": [
+      2,
+      2
+    ],
+    "bound": 2,
+    "reflection_and_boundary_commutation": true
+  }
+}

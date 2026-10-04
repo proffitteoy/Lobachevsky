@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": [
+    "formal boundary identity for r=0",
+    "formal boundary identity for r=1",
+    "formal boundary identity for r=2",
+    "formal boundary identity for r=3",
+    "r0 updated Cauchy factor identity",
+    "fixed k=2 actual polynomial: bare-P recurrence and exact boundary deletion"
+  ],
+  "scope": "Fixed symbolic regression; general-r proof is in the companion manuscript."
+}

@@ -1,0 +1,188 @@
+{
+  "scope": "five predeclared algebraic identities and exact integrals; no prime/rank/determinant scan",
+  "fixtures": [
+    {
+      "M": 6,
+      "p": 7,
+      "l_high": 4,
+      "l_low": 2,
+      "m_high": 2,
+      "m_low": 4,
+      "h": 1,
+      "branch": "p>M; both phi have valuation one",
+      "phi_valuations": [
+        1,
+        1
+      ],
+      "negative_parameter_ratio": "247/432",
+      "primitive_modp_ratio": 4,
+      "high_denominator": "576",
+      "high_removed_scalar": "1",
+      "low_denominator": "62208",
+      "low_removed_scalar": "1",
+      "raw_full_polynomial_congruence": true,
+      "both_raw_columns_p_primitive": true,
+      "post_scalar_shear_divided_by_p_is_integer": true,
+      "actual_sectors": [
+        {
+          "sector": "plus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        },
+        {
+          "sector": "minus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "p": 11,
+      "l_high": 6,
+      "l_low": 4,
+      "m_high": 0,
+      "m_low": 2,
+      "h": 9,
+      "branch": "p>M; p=5 mod6 unit-phi branch",
+      "phi_valuations": [
+        0,
+        0
+      ],
+      "negative_parameter_ratio": "7/72",
+      "primitive_modp_ratio": 9,
+      "high_denominator": "16",
+      "high_removed_scalar": "1",
+      "low_denominator": "576",
+      "low_removed_scalar": "1",
+      "raw_full_polynomial_congruence": true,
+      "both_raw_columns_p_primitive": true,
+      "post_scalar_shear_divided_by_p_is_integer": true,
+      "actual_sectors": [
+        {
+          "sector": "plus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        },
+        {
+          "sector": "minus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        }
+      ]
+    },
+    {
+      "M": 10,
+      "p": 19,
+      "l_high": 10,
+      "l_low": 8,
+      "m_high": 0,
+      "m_low": 2,
+      "h": 3,
+      "branch": "p>M; p=1 mod6 unit-phi branch",
+      "phi_valuations": [
+        0,
+        0
+      ],
+      "negative_parameter_ratio": "7/72",
+      "primitive_modp_ratio": 13,
+      "high_denominator": "256",
+      "high_removed_scalar": "1",
+      "low_denominator": "9216",
+      "low_removed_scalar": "1",
+      "raw_full_polynomial_congruence": true,
+      "both_raw_columns_p_primitive": true,
+      "post_scalar_shear_divided_by_p_is_integer": true,
+      "actual_sectors": [
+        {
+          "sector": "plus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        },
+        {
+          "sector": "minus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "p": 7,
+      "l_high": 4,
+      "l_low": 2,
+      "m_high": 4,
+      "m_low": 6,
+      "h": 1,
+      "branch": "p<M; both phi have valuation one",
+      "phi_valuations": [
+        1,
+        1
+      ],
+      "negative_parameter_ratio": "155/216",
+      "primitive_modp_ratio": 5,
+      "high_denominator": "248832",
+      "high_removed_scalar": "13",
+      "low_denominator": "13436928",
+      "low_removed_scalar": "1",
+      "raw_full_polynomial_congruence": true,
+      "both_raw_columns_p_primitive": true,
+      "post_scalar_shear_divided_by_p_is_integer": true,
+      "actual_sectors": [
+        {
+          "sector": "plus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        },
+        {
+          "sector": "minus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "p": 11,
+      "l_high": 6,
+      "l_low": 4,
+      "m_high": 6,
+      "m_low": 8,
+      "h": 9,
+      "branch": "p<M; both phi are units",
+      "phi_valuations": [
+        0,
+        0
+      ],
+      "negative_parameter_ratio": "1591/2016",
+      "primitive_modp_ratio": 4,
+      "high_denominator": "107495424",
+      "high_removed_scalar": "19",
+      "low_denominator": "15479341056",
+      "low_removed_scalar": "1",
+      "raw_full_polynomial_congruence": true,
+      "both_raw_columns_p_primitive": true,
+      "post_scalar_shear_divided_by_p_is_integer": true,
+      "actual_sectors": [
+        {
+          "sector": "plus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        },
+        {
+          "sector": "minus",
+          "actual_correction_and_quotient_integer": true,
+          "exact_shear_identity": true
+        }
+      ]
+    }
+  ],
+  "C_main": "167/231",
+  "C_extension": "107/442",
+  "C_all": "98531/102102",
+  "norm_saving_main": "668/231",
+  "norm_saving_all": "197062/51051",
+  "norm_saving_all_decimal": "3.860100683630095394801277154218330688919",
+  "native_upper_after_scalar_and_all_wedge": "334.9968363071427221129472115506664750450",
+  "elapsed_seconds": 2.2340292930603027
+}

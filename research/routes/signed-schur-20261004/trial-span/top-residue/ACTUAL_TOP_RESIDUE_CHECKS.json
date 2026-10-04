@@ -1,0 +1,51 @@
+{
+  "all_assertions_passed": true,
+  "fixed_k2_cases": [
+    {
+      "fixture": "odd_n_extra_clearing",
+      "p": 43,
+      "all_25_original_B0_entries_verified": true,
+      "all_25_actual_E_entries_verified": true,
+      "c_active_per_axis": [
+        1,
+        2
+      ],
+      "true_pole_active_per_axis": [
+        2
+      ]
+    },
+    {
+      "fixture": "odd_n_exact_clearing",
+      "p": 47,
+      "all_25_original_B0_entries_verified": true,
+      "all_25_actual_E_entries_verified": true,
+      "c_active_per_axis": [
+        2
+      ],
+      "true_pole_active_per_axis": [
+        2
+      ]
+    },
+    {
+      "fixture": "even_n_endpoint",
+      "p": 53,
+      "all_25_original_B0_entries_verified": true,
+      "all_25_actual_E_entries_verified": true,
+      "c_active_per_axis": [
+        2
+      ],
+      "true_pole_active_per_axis": [
+        2
+      ]
+    }
+  ],
+  "fixed_p43_unified_laurent_kernel_verified": true,
+  "formal_hankel_inverse_orientation_verified": true,
+  "all_order_endpoint_schur_factorization_verified": true,
+  "core_affinity": [
+    3
+  ],
+  "no_prime_search": true,
+  "no_rank_or_determinant_computed": true,
+  "seconds": 1.4739222526550293
+}
