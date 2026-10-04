@@ -21,6 +21,10 @@
 
 Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、量子及几何路线继续可复用，见[方法总览](methods-overview.md)。本轮没有更换 MAIN 的构造。
 
+## N12 的整数 tensor Jacobi 候选（2026-10-04）
+
+[全阶构造、逐行分母因子与复现](routes/tensor-jacobi-20261004/README.md)保留原 period，建立两层 tensor 余式同构、2k−3 维实际内部及完整代数 Schur 辅助数。在指定关系假设下，其精确衰减系数为 4log2+8G/π≈5.105076；全部有限处的安全分母 Norm 上界为 (240+16G/π)k²+o(k²)≈244.664974k²。逐行清整在同一完整 Z/U 上给出 logF=6k²+o(k²) 的显式共同因子，所有顶部和 detD 新素数均保留。**仍无正预算，不替换 MAIN，也不完成原猜想。** 新族的分母费用与解析门槛同时降低，不能单独按绝对常数比较证明距离。
+
 ## 后续贡献的交付位置
 
 在[推进接口](../docs/research-main-direction-action.md)选择固定对象。原 Rodrigues 接入完整子列估计；Mellin 接入同一 m=0 商的真实分母门槛；transport 接入原 source 的实际配对、word 和全费用。已补齐的非零性与 source closure 不再列为待证。

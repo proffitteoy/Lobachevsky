@@ -1,5 +1,7 @@
 # 文献导读与核查记录
 
+**2026-10-04 tensor Jacobi 核验：** [新辅助数正文与核验范围](../research/routes/tensor-jacobi-20261004/verification-summary.md)使用既有 NIST DLMF 条目的 [Table 18.3.1](https://dlmf.nist.gov/18.3) 与 [§18.9](https://dlmf.nist.gov/18.9)，核对 Jacobi/Legendre norm、首项系数及递推规范化；压缩 determinant、log 端点控制和完整分母因子在项目正文独立证明。未新增外部 PDF，未声称这些公式证明原猜想。
+
 **N=12 新报告对既有文献的使用：** [2026-09-23 接收记录](../history/docs/research-intake-n12-2026-09-23.md)引用现有 [SZ25] 的 Table 2／Guillera–Rogers 归一化及 [CDT25] Theorem 2.1 的条件。报告列明其核查范围；本轮整合没有把这些较广的核查声称追加为本仓库已独立审读的 PDF 范围，也没有新增外部文献条目。
 
 **2026-09-23 新增主线文献：** [SZ25] Zhi-Wei Sun、Yajun Zhou, *Fast converging irrational series for $L(2,(d/\cdot))$*, [arXiv:2506.01865v3](https://arxiv.org/abs/2506.01865v3)，首稿 2025-06-02，v3 2025-07-14。已保存 [20 页 PDF](sources/sun-zhou-2025-v3.pdf)，核对 Theorem 1.2(b) 与 (1.17)–(1.18)，PDF 第 3–4 页；它提供 $G$ 与 $L(2,\chi_{-3})$ 的共同级数表达，不证明其比值无理。[N=12 约化](../docs/N12_REDUCTION.md) 记载仓库推导。下文的“11 项、8 份 PDF”是 2026-09-22 首轮快照统计，不含本次新增。

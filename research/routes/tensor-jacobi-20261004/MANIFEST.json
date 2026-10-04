@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-04",
+  "repository": "proffitteoy/Lobachevsky",
+  "target_prefix": "research/routes/tensor-jacobi-20261004",
+  "status": "proved auxiliary construction; conjecture unresolved",
+  "files": [
+    {
+      "path": "research/routes/tensor-jacobi-20261004/README.md",
+      "bytes": 2284,
+      "sha256": "acade2954f30cb2177ee3c1dbda531769218c71c18e3ebfff88d48d7c8eeaefe"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/period-foundations.md",
+      "bytes": 2065,
+      "sha256": "1af2f8513f3732ae282dc08a443c83c536ba6f6e2415e26f3c3e7424464bd994"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/requirements.txt",
+      "bytes": 24,
+      "sha256": "85ec3a16e14a6f6a3ca8d8bc737f2d8b794b8f1ebca8cc3477ff66d2cdbe9224"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/row-sharp-common-factor.md",
+      "bytes": 3732,
+      "sha256": "555faa5aed1446cb88c042e2984fa203698ca30c374fbbe6f476a1f023fb3763"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/tensor-trace-and-budget.md",
+      "bytes": 14283,
+      "sha256": "db179fd88b3d78734cc851495c1653cf7415033d19fc72aa47a9e00962d357c7"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/verification-summary.md",
+      "bytes": 1082,
+      "sha256": "da50ff1e1b9d4cb4f5579b896d15285c69e8001dabcee50a95f97e9d356850de"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/verification_k2.json",
+      "bytes": 1500,
+      "sha256": "a74c602e18eed191c2e954bf1e2df82ac95dbe1ce1da3a73e75732aacd54ba88"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/verify_tensor_k2.py",
+      "bytes": 2083,
+      "sha256": "8503007d5ffe1dfdedf7e24875aa47e92a64dc2289b413b9bf4fd90e83a82a7f"
+    }
+  ]
+}
