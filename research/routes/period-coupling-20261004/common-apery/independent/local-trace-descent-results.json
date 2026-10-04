@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "method": "independent implicit differentiation and Legendre pullback",
+  "critical_x": "-96*u**2/19 - 72*u/19 + 21/19",
+  "obstruction_remainder": "-(81792*u**2 + 20532*u - 8335)/4332",
+  "gcd_with_Q": 1,
+  "scope": "Conditional on a nonzero homogeneous difference between continued germs; does not certify that path difference is nonzero"
+}

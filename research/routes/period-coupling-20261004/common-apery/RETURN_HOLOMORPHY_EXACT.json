@@ -1,0 +1,25 @@
+{
+  "PASS": true,
+  "full_transport": "F*t*(6*G - 6*L*k) + F*(G - 27*sqrt(3)*L/32) + U2*(-2*k + 27*sqrt(3)/16)",
+  "only_log_coefficient": "6*G - 6*L*k",
+  "return_value": "G - 27*sqrt(3)*L/32",
+  "original_target_value": "pi**2*(32*rho - 27)/576",
+  "Q_matrix": [
+    "-11",
+    "1",
+    "-144",
+    "13"
+  ],
+  "P4_cubed_P6_cusp_orders": [
+    0,
+    0,
+    3,
+    -2,
+    3,
+    -4,
+    0,
+    0
+  ],
+  "group_claim": "Schreier kernel T->0,P->1 in the free rank2 group G12; proof in manuscript",
+  "no_positive_budget_claim": true
+}

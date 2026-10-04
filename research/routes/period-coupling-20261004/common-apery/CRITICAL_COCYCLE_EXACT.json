@@ -1,0 +1,44 @@
+{
+  "C0": {
+    "D": 3,
+    "rational_angle": "6/23",
+    "coefficient": "28/207",
+    "basis": "i*sqrt(3)",
+    "PASS": true
+  },
+  "E0": {
+    "D": 4,
+    "rational_angle": "16/23",
+    "coefficient": "-1/23",
+    "basis": "i",
+    "PASS": true
+  },
+  "Ci": {
+    "D": 3,
+    "rational_angle": "11/42",
+    "coefficient": "8/63",
+    "basis": "i*sqrt(3)",
+    "PASS": true
+  },
+  "Ei": {
+    "D": 4,
+    "rational_angle": "39/56",
+    "coefficient": "-1/28",
+    "basis": "i",
+    "PASS": true
+  },
+  "C20": {
+    "D": 3,
+    "rational_angle": "3/23",
+    "coefficient": "-4/207",
+    "basis": "i*sqrt(3)",
+    "PASS": true
+  },
+  "C2i": {
+    "D": 3,
+    "rational_angle": "11/84",
+    "coefficient": "-1/63",
+    "basis": "i*sqrt(3)",
+    "PASS": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "PASS": true,
+  "x_next": "-w/2 - 3*x**2/2 + 1/2",
+  "h": "3*w/8 - 9*x**2/8 + 5/8",
+  "a=F_next/F": "(w*x + w + 3*x**3 - 5*x**2 + x + 1)/(2*(x - 1)**2*(3*x + 1))",
+  "r_next/r": "(3*w*x - w + 9*x**3 - 3*x**2 - 5*x - 1)/(2*(x - 1)*(3*x + 1))",
+  "s_next_squared": "-(9*w*x**2 - 5*w + 27*x**4 - 30*x**2 + 3)/2",
+  "J=F/F_next": "-(x - 1)*(-w*x - w + 3*x**3 - 5*x**2 + x + 1)/(8*x**3)",
+  "Landen_lambda_identity": true,
+  "same_monic_Legendre_operator": true
+}

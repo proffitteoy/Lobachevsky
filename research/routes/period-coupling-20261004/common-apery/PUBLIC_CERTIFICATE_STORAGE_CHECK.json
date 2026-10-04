@@ -1,0 +1,14 @@
+{
+  "certificate_storage": "losslessly split by ordered nodes/segments arrays",
+  "arrays": {
+    "nodes": 8,
+    "segments": 9
+  },
+  "original_bytes": 2382379,
+  "original_sha256": "177e1a9cc9bf8c0111b32f24afdd7923261e1980458fb4cd06fd7d3aed03ae1e",
+  "reconstructed_data_equal": true,
+  "reconstructed_bytes_equal": true,
+  "rouche_verifier_rerun": false,
+  "max_chunk_bytes": 139995,
+  "lp_certificate_scope": "Exact final 15-row record, unchanged; unused proposal families omitted."
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "Four exact root-of-unity boundary identities and affine cocycle algebra; use of modular Eichler transformation reviewed separately",
+  "rows": [
+    {
+      "label": "C0",
+      "cyclotomic_order": 15,
+      "reduced_g_minus_halfL_over_pi_squared": "8*z**5/45 + 4/45",
+      "target_verified": "8*z**5/45 + 4/45"
+    },
+    {
+      "label": "E0",
+      "cyclotomic_order": 20,
+      "reduced_g_minus_halfL_over_pi_squared": "-3*z**5/20",
+      "target_verified": "-3*z**5/20"
+    },
+    {
+      "label": "Ci",
+      "cyclotomic_order": 12,
+      "reduced_g_minus_halfL_over_pi_squared": "2*z**2/9 - 1/9",
+      "target_verified": "2*z**4/9 + 1/9"
+    },
+    {
+      "label": "Ei",
+      "cyclotomic_order": 8,
+      "reduced_g_minus_halfL_over_pi_squared": "-z**2/8",
+      "target_verified": "-z**2/8"
+    }
+  ],
+  "residual_jG_verified": true
+}

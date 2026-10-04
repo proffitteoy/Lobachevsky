@@ -1,0 +1,184 @@
+{
+  "format": "ordered-json-arrays-v1",
+  "original_name": "LAMBDA_PATH_CERTIFICATE_DATA.json",
+  "original_bytes": 2382379,
+  "original_sha256": "177e1a9cc9bf8c0111b32f24afdd7923261e1980458fb4cd06fd7d3aed03ae1e",
+  "serialization": {
+    "indent": 2,
+    "ensure_ascii": true,
+    "final_newline": true
+  },
+  "field_order": [
+    "b_center",
+    "b_radius",
+    "nodes",
+    "segments",
+    "endpoint_center",
+    "endpoint_radius",
+    "node_radius",
+    "initial_matrices",
+    "pair"
+  ],
+  "scalars": {
+    "b_center": [
+      "-922970051668260578678562327588052884459934289480289/5000000000000000000000000000000000000000000000000000",
+      "-4637988981575578044927996081518248556964770107126067/5000000000000000000000000000000000000000000000000000"
+    ],
+    "b_radius": "1/100000000000000000000000000000000000000000000000000",
+    "endpoint_center": [
+      "-128215392373105235873401577389172249/500000000000000000000000000000000000",
+      "-393161870014803667764853830683664911/1000000000000000000000000000000000000"
+    ],
+    "endpoint_radius": "1/100",
+    "node_radius": "1/1000000000000000000000000000000",
+    "initial_matrices": [
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        -2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ]
+    ],
+    "pair": [
+      1,
+      0
+    ]
+  },
+  "arrays": {
+    "nodes": [
+      {
+        "file": "nodes-000.json",
+        "start": 0,
+        "count": 215,
+        "bytes": 139359,
+        "sha256": "6d6055fcf02f5cd87311c2ae8a1795f4f8dc462ebb098117c4a7af66a8aac2ea"
+      },
+      {
+        "file": "nodes-001.json",
+        "start": 215,
+        "count": 216,
+        "bytes": 139669,
+        "sha256": "ef97d370389f9acab7ff41f2052745f84e3038b26007a90388ce3286e8310e45"
+      },
+      {
+        "file": "nodes-002.json",
+        "start": 431,
+        "count": 217,
+        "bytes": 139995,
+        "sha256": "76fb1b8ef21466156dd503e268a8a0196423dbd2c2620bea92a246882bc54a1d"
+      },
+      {
+        "file": "nodes-003.json",
+        "start": 648,
+        "count": 217,
+        "bytes": 139768,
+        "sha256": "e54d5185662c06c372d47ba54323b6a1b2cd2ea9174ccfcd4c4fd953dcf0081e"
+      },
+      {
+        "file": "nodes-004.json",
+        "start": 865,
+        "count": 217,
+        "bytes": 139974,
+        "sha256": "30e14eee10f722b129ed314932c4a9219c1aa365bafcfdba2db25f8a25f004fd"
+      },
+      {
+        "file": "nodes-005.json",
+        "start": 1082,
+        "count": 216,
+        "bytes": 139564,
+        "sha256": "87d60c51ec2fb53a44ff6ab94ff2cd9dbf3fd43b41f145edeb62c3727849c0a1"
+      },
+      {
+        "file": "nodes-006.json",
+        "start": 1298,
+        "count": 216,
+        "bytes": 139656,
+        "sha256": "96465b1a338374c15c9abdc710c5ed0616f30d31c5220c678562309c8db94ef0"
+      },
+      {
+        "file": "nodes-007.json",
+        "start": 1514,
+        "count": 111,
+        "bytes": 71754,
+        "sha256": "6d9468ac6d8ef8898e881db478385b01a1f6c67eb23a51315a61073b48588e3a"
+      }
+    ],
+    "segments": [
+      {
+        "file": "segments-000.json",
+        "start": 0,
+        "count": 186,
+        "bytes": 139816,
+        "sha256": "2d1481496790412a7e0e321047d1762a712228e4461511373c80842055a3ec35"
+      },
+      {
+        "file": "segments-001.json",
+        "start": 186,
+        "count": 187,
+        "bytes": 139445,
+        "sha256": "019565010963934321f25ea95ca1be658b1311b1fd1f978bbdce5da32f9fbb41"
+      },
+      {
+        "file": "segments-002.json",
+        "start": 373,
+        "count": 188,
+        "bytes": 139648,
+        "sha256": "74447cad41d68acfe80bb7d63a401802464d194289ba6ef5e2972be74b06e2cf"
+      },
+      {
+        "file": "segments-003.json",
+        "start": 561,
+        "count": 189,
+        "bytes": 139326,
+        "sha256": "fe507bae87f446720abe4903130130533d5ad1dbf76a2c881faae1ab214d28ee"
+      },
+      {
+        "file": "segments-004.json",
+        "start": 750,
+        "count": 188,
+        "bytes": 139276,
+        "sha256": "72e0b3d9098f19b79ed75739a219d8861a718d440222bf1869a37b1e90c1a0df"
+      },
+      {
+        "file": "segments-005.json",
+        "start": 938,
+        "count": 188,
+        "bytes": 139434,
+        "sha256": "f5247b623a2573039f0c985e138783ae431bc56f39f9bfb85537c8ed17171d30"
+      },
+      {
+        "file": "segments-006.json",
+        "start": 1126,
+        "count": 188,
+        "bytes": 139744,
+        "sha256": "ad91c983295ce213f782c51db7a7e4061737c1b3c942ba903f2a19fccbef8217"
+      },
+      {
+        "file": "segments-007.json",
+        "start": 1314,
+        "count": 187,
+        "bytes": 139537,
+        "sha256": "8e1baa1bb80a78c296c5b706c4bdecbd21776837ffe6ce90d5fb241a6762418c"
+      },
+      {
+        "file": "segments-008.json",
+        "start": 1501,
+        "count": 123,
+        "bytes": 92170,
+        "sha256": "5b7746bc7fa828dc923937706bec2cd08aae80f7491b8e52ed6f9d0ab2578363"
+      }
+    ]
+  }
+}
