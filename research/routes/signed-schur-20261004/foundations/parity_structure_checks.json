@@ -1,0 +1,77 @@
+{
+  "purpose": "Exact structural regression only; all-order claims are proved in notes.",
+  "checks": [
+    {
+      "n": 1,
+      "parity": 0,
+      "N": 2,
+      "period_rank": 1,
+      "internal": 1,
+      "basis_det": 1,
+      "status": "PASS"
+    },
+    {
+      "n": 1,
+      "parity": 1,
+      "N": 2,
+      "period_rank": 2,
+      "internal": 0,
+      "basis_det": 1,
+      "status": "PASS"
+    },
+    {
+      "n": 2,
+      "parity": 0,
+      "N": 5,
+      "period_rank": 3,
+      "internal": 2,
+      "basis_det": 1,
+      "status": "PASS"
+    },
+    {
+      "n": 2,
+      "parity": 1,
+      "N": 4,
+      "period_rank": 2,
+      "internal": 2,
+      "basis_det": 1,
+      "status": "PASS"
+    },
+    {
+      "n": 3,
+      "parity": 0,
+      "N": 8,
+      "period_rank": 3,
+      "internal": 5,
+      "basis_det": -1,
+      "status": "PASS"
+    },
+    {
+      "n": 3,
+      "parity": 1,
+      "N": 8,
+      "period_rank": 4,
+      "internal": 4,
+      "basis_det": 1,
+      "status": "PASS"
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "period_rank": 3,
+      "status": "PASS"
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "period_rank": 3,
+      "status": "PASS"
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "period_rank": 5,
+      "status": "PASS"
+    }
+  ]
+}

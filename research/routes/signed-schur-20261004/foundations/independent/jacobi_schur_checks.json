@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "Four Jacobi identities and two exact rho=1 reference Schur checks; no period relation or asymptotic scan",
+  "jacobi_norms": [
+    {
+      "m": 0,
+      "b": 0,
+      "h": "12",
+      "V": "1"
+    },
+    {
+      "m": 2,
+      "b": 0,
+      "h": "12/49",
+      "V": "397/72"
+    },
+    {
+      "m": 0,
+      "b": 4,
+      "h": "5971968/589225",
+      "V": "1"
+    },
+    {
+      "m": 2,
+      "b": 4,
+      "h": "17915904/53637605",
+      "V": "2029/72"
+    }
+  ],
+  "schur_checks": [
+    {
+      "k": 1,
+      "reference_h": 6,
+      "dimension": 5,
+      "boundary_det": "-2",
+      "det_S": "16486465683456/181980976508538488125",
+      "rational_bound": "1289945088/4550490988225",
+      "status": "PASS"
+    },
+    {
+      "k": 2,
+      "reference_h": 6,
+      "dimension": 13,
+      "boundary_det": "4",
+      "det_S": "57035301613053935566559073559269134928546636578445317470808553665354268672/90961435995878701254771933419092143219411422287356873461608648384810007601024246417522430419921875",
+      "rational_bound": "18689111938083476391890914344978874368/1146471187152997822285998243056605683813667713632959375",
+      "status": "PASS"
+    }
+  ],
+  "saddle_integrand_identity": true,
+  "exact_constant": "8*log(2)+2*pi"
+}

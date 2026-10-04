@@ -1,0 +1,260 @@
+{
+  "scope": "Published scientific source and fixed exact checks; original conjecture unresolved",
+  "files": [
+    {
+      "path": "BETA_SIGNED_SOURCE_REFINEMENT_ZH.md",
+      "bytes": 6305,
+      "sha256": "4702f57226b3c99dd7dfa1d530dbfad874108b8c422572d37d5f04300416d8a1"
+    },
+    {
+      "path": "MONOMIAL_SIGNED_KERNEL_ZH.md",
+      "bytes": 5733,
+      "sha256": "0c344423b3f7e5a8ffbf4abf17ef00d53cfcd9373d0abe5fec1218b15aa5241b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2310,
+      "sha256": "18778af0b37ec3d303f98f9de3fae7b9c97f4f37169ef589ccb17a70ca128689"
+    },
+    {
+      "path": "SIGNED_SOURCE_SCHUR_FAMILY_ZH.md",
+      "bytes": 6925,
+      "sha256": "f0b5a6d12b6ad13d0b6a44637daffd931b2bf2e15c2b38abf0c9ff5e5c9ec7e8"
+    },
+    {
+      "path": "beta_signed_source_checks.json",
+      "bytes": 1539,
+      "sha256": "03fa0465db0cfa46f2cd1ccbee98477f4ab30aea829708a9e9b0ccfbefe22719"
+    },
+    {
+      "path": "boundary-denominator/LOCAL_SCHUR_POLE_CERTIFICATE_ZH.md",
+      "bytes": 3558,
+      "sha256": "4fb820767c766c32290f759983d7ed22776c49803a8d1e47d95bd8ccabbf6cfa"
+    },
+    {
+      "path": "boundary-denominator/ROW_CLEARER_FIVE_M_THEOREM_ZH.md",
+      "bytes": 6630,
+      "sha256": "c26a78c7e9e3366852993a999202a6bc1265a765b9eacd2b9a2dc1a879095f15"
+    },
+    {
+      "path": "boundary-denominator/check_row_clearer.py",
+      "bytes": 1881,
+      "sha256": "783a34a6ee433a38a051a5ffec8466f2ace18dd1e0b2e2bf4442ad80811bbcd0"
+    },
+    {
+      "path": "boundary-denominator/local_schur_pole_certificate.json",
+      "bytes": 761,
+      "sha256": "62f6efa901ef7760936b3f12e11e65189cd5e1ca614972ac33a6714883430216"
+    },
+    {
+      "path": "boundary-denominator/probe_local_valuation.py",
+      "bytes": 3676,
+      "sha256": "2704d7e7faa95a334401823cd21d0e9e04a4cc74340a974879c496675ffd846a"
+    },
+    {
+      "path": "boundary-denominator/row_clearer_checks.json",
+      "bytes": 782,
+      "sha256": "3bb0ac0ba24b059acc6a15b03b51e3ace98db45a638983c9fbe3ba1ce8e2ed28"
+    },
+    {
+      "path": "check_beta_signed_sources.py",
+      "bytes": 2157,
+      "sha256": "83f0f19171e172b864067c2dfe83f8ee3bc71b4e4d4d98d2a85fd4eb6ae1b0ca"
+    },
+    {
+      "path": "check_monomial_sources.py",
+      "bytes": 2591,
+      "sha256": "e170d6b0c97a660fad0aa2b717f977a5ee7da87cb75e3a080c7ab037eef12858"
+    },
+    {
+      "path": "check_signed_sources.py",
+      "bytes": 3100,
+      "sha256": "17c95139408fa538b2f2824b5bca1f431bcf8b6475f4a1d54247e97800fa7b17"
+    },
+    {
+      "path": "foundations/DIRECT_SQUARE_LATTICE_CERTIFICATE_ZH.md",
+      "bytes": 12519,
+      "sha256": "0e30c7578af7da9d967b3c6b9f8771e067470bd00f93b9ca0936aad0ec1b9de6"
+    },
+    {
+      "path": "foundations/HALF_STEP_PARITY_LEGALITY_ZH.md",
+      "bytes": 7440,
+      "sha256": "ff889d80013c8a699df93085a8de8e97f68cde06270362158a288d20c6a84428"
+    },
+    {
+      "path": "foundations/PARITY_DIFFERENCE_CHEBYSHEV_SCHUR_GAIN_ZH.md",
+      "bytes": 8500,
+      "sha256": "3aecb8d692edbfa31aa41d8c047c7b98a70f7d073e50475df59721f4a03b36b3"
+    },
+    {
+      "path": "foundations/PARITY_HOMOGENIZED_JACOBI_SCHUR_GAIN_ZH.md",
+      "bytes": 9778,
+      "sha256": "20ff79b744230ada1c0aca06d9eb10418cb891806ecd510fdcd9df102ab06fc5"
+    },
+    {
+      "path": "foundations/TRIAL_GRAM_NORMALIZATION_CHECK_ZH.md",
+      "bytes": 3770,
+      "sha256": "e86d9391a8baea109dcfedd3a0e8a221542f0a24905d19ffc8ed00c4a980cce1"
+    },
+    {
+      "path": "foundations/actual-parity/actual_parity.py",
+      "bytes": 8941,
+      "sha256": "1489b2178ef10fd34c8cd90bfae8166f3f7cae56ab0f700dcdaec17ad9235aca"
+    },
+    {
+      "path": "foundations/actual-parity/actual_parity_m12_q1_minus2_k1.json",
+      "bytes": 12233,
+      "sha256": "df31c6bc7994074b40f4db40de4fa06bd3992dc2c9a290d4e3729767fcaecdff"
+    },
+    {
+      "path": "foundations/actual-parity/check_actual_parity.py",
+      "bytes": 5590,
+      "sha256": "a9559ffec6a8ae266215596a832dd62d5f9fadfe7cc3dc460cabb289f70994b1"
+    },
+    {
+      "path": "foundations/actual-parity/cyclotomic_core.py",
+      "bytes": 9215,
+      "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d"
+    },
+    {
+      "path": "foundations/check_parity_structure.py",
+      "bytes": 1789,
+      "sha256": "8aa7082b40dbbd28af0ddfc6af005c63290cb55b7cb873b314ddfb4f014cc9e3"
+    },
+    {
+      "path": "foundations/independent/check_jacobi_schur.py",
+      "bytes": 2900,
+      "sha256": "7d7472f66062812b2d4e841b682346ab371130b4fb1413d74f4663108a68d4f8"
+    },
+    {
+      "path": "foundations/independent/jacobi_schur_checks.json",
+      "bytes": 1266,
+      "sha256": "85436a1709363109e60db2b5164355e6a9f89280c91e2904106c66b84b957603"
+    },
+    {
+      "path": "foundations/parity_structure_checks.json",
+      "bytes": 1274,
+      "sha256": "003e1c70ad99a6cba781a34ce3785fee58da86d32e0940a9fb39546a4dda3661"
+    },
+    {
+      "path": "monomial_source_checks.json",
+      "bytes": 633,
+      "sha256": "0315c33d5b6d72e9fe84f8e580393486b1582e5d7f112a6850b1e952abbdfb6e"
+    },
+    {
+      "path": "norm-bound/COMBINED_ACTUAL_DENOMINATOR_UPPER_ZH.md",
+      "bytes": 3666,
+      "sha256": "5d18a031ba3e0cb81e783e9c528e261eb33beeb450ef3c551865a15542e71fd0"
+    },
+    {
+      "path": "norm-bound/CONJUGATE_ARCH_EXACT_CHECKS.json",
+      "bytes": 896,
+      "sha256": "0bfc7cfc7cbff8ad8d001c094e75ebe27b949b6e18d81b49504bddc28d54efd3"
+    },
+    {
+      "path": "norm-bound/CONJUGATE_CHRISTOFFEL_ARCH_GAIN_ZH.md",
+      "bytes": 6714,
+      "sha256": "c65452fa533ca132f3eee57e8adeb702c7e67ff7c2bae61ac5d46479c774f6fc"
+    },
+    {
+      "path": "norm-bound/check_conjugate_arch_gain.py",
+      "bytes": 1752,
+      "sha256": "233c9b9b0361f00d2b71ea01642797e52a94319dc3d50511c57bb6110af4c3d1"
+    },
+    {
+      "path": "quadratic-cancellation/EXACT_PROJECTION_LATTICE_FACTOR_ZH.md",
+      "bytes": 5537,
+      "sha256": "2ef2822f66b2524ea33c2a247fdeb1491c71184ced56347d2b4bddef7c560f55"
+    },
+    {
+      "path": "quadratic-cancellation/JOINT_FITTING_AND_HALF_PERIOD_DEFECT_ZH.md",
+      "bytes": 14807,
+      "sha256": "bd6693e3998d57fa1ee821b72733dd85878f1976e19935be4a5b04bbc57e3ecc"
+    },
+    {
+      "path": "quadratic-cancellation/check_exact_cancellation.py",
+      "bytes": 2905,
+      "sha256": "e3d1821543e1ee1c5d164717c6b8fc85ec1d7aa0725798f7aa4cabcd6dae0f59"
+    },
+    {
+      "path": "quadratic-cancellation/exact_checks.json",
+      "bytes": 816,
+      "sha256": "8487d8ace1f053a1889d3f09338c82837b792e9103d4db9b35dafb9e86bd05b8"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 24,
+      "sha256": "6527315c9d0f711d33595f610754fe527d91012111bb409e1e3992f0aed9b42f"
+    },
+    {
+      "path": "signed_source_checks.json",
+      "bytes": 547,
+      "sha256": "af283f03523b97f799f9e912fb1116843cdc0473333c09e56356a009d1561c31"
+    },
+    {
+      "path": "stripe-reference/MONIC_REMAINDER_EXACT_CHECK.json",
+      "bytes": 676,
+      "sha256": "0d21c5d082614c482ac2334b04221e3a0df6779a466c48112b176425afbcd276"
+    },
+    {
+      "path": "stripe-reference/MONIC_REMAINDER_PRESENTATION_AND_FULL_BORDER_ZH.md",
+      "bytes": 6372,
+      "sha256": "2fbfe8ddb698b535fb12db34077172189ea9b03601b78032452c2e39219e44c5"
+    },
+    {
+      "path": "stripe-reference/STRIPE_ARCH_NEGATIVE_SECTOR_BOUND_ZH.md",
+      "bytes": 8276,
+      "sha256": "9791bd8b00d49c878703a5551d010708be9983f5f3bc5d06a247ce25db761c30"
+    },
+    {
+      "path": "stripe-reference/STRIPE_ARCH_SECTOR_EXACT_CHECKS.json",
+      "bytes": 1269,
+      "sha256": "0114db595b3b4a4fc03ed43f393263287862979175a5f3539f7a5379b9bad6ea"
+    },
+    {
+      "path": "stripe-reference/STRIPE_REFERENCE_LATTICE_AND_ALL_PRIME_EDGE_ZH.md",
+      "bytes": 15690,
+      "sha256": "b30466f219a9c19367720ef38eed7604cb55c75da1585a329aa4bb9bdd7d00f1"
+    },
+    {
+      "path": "stripe-reference/check_monic_remainder_border.py",
+      "bytes": 3586,
+      "sha256": "028be79a0bb32daee773f3324df45c6395311509080f565e6772aaafaec2c408"
+    },
+    {
+      "path": "stripe-reference/check_stripe_arch_sector.py",
+      "bytes": 2256,
+      "sha256": "23a5fd641cea1a493e27104e67649bbbfd8c401e0cae8da1216e96e9ee53c6fa"
+    },
+    {
+      "path": "stripe-reference/check_stripe_minimal_certificate.py",
+      "bytes": 3052,
+      "sha256": "d379c56a40c1e9ab4acf370061da28f5c860ef29e1c1443af20c1134f47154d9"
+    },
+    {
+      "path": "stripe-reference/kernel-height/EXPLICIT_SAFE_UPPER_AND_UNRESOLVED_HEIGHT.md",
+      "bytes": 5601,
+      "sha256": "055754e919df6c2cdf5847e33152dc6315f7c28b57bdba7fe0e1a33d397e7428"
+    },
+    {
+      "path": "stripe-reference/local-cancellation/ACTUAL_STRIPE_LOCAL_LAYERS_AND_M12_OBSTRUCTION_ZH.md",
+      "bytes": 9957,
+      "sha256": "65ba8aabd0cf9bfd251c971229875914b2e46268ca3bab5cafa2d22732863049"
+    },
+    {
+      "path": "stripe-reference/local-cancellation/check_m12_fixed_local.py",
+      "bytes": 6317,
+      "sha256": "c626bf245e6fc0147cf513cbfdffa408756738784aaa6e94704ff286bbe3bc92"
+    },
+    {
+      "path": "stripe-reference/local-cancellation/m12_fixed_local_certificates.json",
+      "bytes": 3345,
+      "sha256": "f2318326d6f3a964bbe92810ca28ffa0aac46eee5bc61ebdbd72ba239f17d359"
+    },
+    {
+      "path": "stripe-reference/minimal_certificate.json",
+      "bytes": 1148,
+      "sha256": "f5b3889e909a9e44fbc8044a4fdbee79512e83d6e82b47271dc42a63f33d0676"
+    }
+  ]
+}
