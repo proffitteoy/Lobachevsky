@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "scope": "Shifted Rodrigues/column identity and N12 Beta signed period remainder only; no high-order determinant or successful budget claimed",
+  "expansion_checks": [
+    {
+      "A": 1,
+      "m": 0,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 1,
+      "m": 1,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 1,
+      "m": 3,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 1,
+      "m": 5,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 2,
+      "m": 0,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 2,
+      "m": 1,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 2,
+      "m": 3,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 2,
+      "m": 5,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 12,
+      "m": 0,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 12,
+      "m": 1,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 12,
+      "m": 3,
+      "single_binomial_expansion": true
+    },
+    {
+      "A": 12,
+      "m": 5,
+      "single_binomial_expansion": true
+    }
+  ],
+  "tail_column_checks": 15,
+  "N12_sources": [
+    {
+      "ti": "sqrt(3)",
+      "negative_period_remainder": "-2 + sqrt(3)",
+      "quotient_degree": 11,
+      "lambda_denominator_is_unit": true
+    },
+    {
+      "ti": "-sqrt(3)",
+      "negative_period_remainder": "-2 - sqrt(3)",
+      "quotient_degree": 11,
+      "lambda_denominator_is_unit": true
+    }
+  ]
+}

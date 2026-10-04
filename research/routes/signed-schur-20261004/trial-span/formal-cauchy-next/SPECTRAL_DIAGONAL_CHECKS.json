@@ -1,0 +1,13 @@
+{
+  "all_assertions_passed": true,
+  "symbolic_recurrence_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "symmetric_square_coefficient_identities": 3,
+  "highest_coefficient_r3": true,
+  "no_k_prime_or_rank_scan": true,
+  "seconds": 0.893090009689331
+}

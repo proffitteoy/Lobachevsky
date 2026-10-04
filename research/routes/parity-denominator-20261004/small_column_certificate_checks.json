@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "small exact proof checks, no asymptotic scan",
+  "checks": [
+    {
+      "test": "Legendre expansion identity",
+      "m": "0..6",
+      "status": "PASS"
+    },
+    {
+      "test": "Continuous W Kronecker and end-column certificate",
+      "n": 3,
+      "d": 2,
+      "weight": [
+        2,
+        1,
+        3
+      ],
+      "L": "280",
+      "E": "232218265089212416000000000000",
+      "Qdet": "552924308699053216893/117649000000000000",
+      "status": "PASS"
+    },
+    {
+      "test": "Matrix weight small-column certificate",
+      "n": 2,
+      "d": 1,
+      "components": 2,
+      "status": "PASS"
+    },
+    {
+      "test": "Sparse boundary cross projection single L clearing",
+      "h": 2,
+      "n": 5,
+      "Lmax": 6,
+      "status": "PASS"
+    }
+  ]
+}

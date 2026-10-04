@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "I1": "5/84",
+  "I5": "4/33",
+  "single_N2": "167/1848",
+  "two_k2": "167/231",
+  "norm_gain": "668/231",
+  "norm_gain_decimal": 2.8917748917748916,
+  "scope": "Exact rational integration only; no prime/rank scan. Branch identities are proved in the manuscript."
+}

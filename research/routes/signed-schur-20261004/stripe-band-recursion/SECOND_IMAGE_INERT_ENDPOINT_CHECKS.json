@@ -1,0 +1,84 @@
+{
+  "parameters": {
+    "p": 29,
+    "k": 3,
+    "L": 36,
+    "residue_degree": 2
+  },
+  "actual_dimension": 115,
+  "actual_Gram_built_modulo_p_squared": true,
+  "prime_scan": false,
+  "cases": [
+    {
+      "offset": 1,
+      "z_sign": 1,
+      "first_unit_rank": 85,
+      "second_unit_rank": 8,
+      "second_radical_dimension": 22,
+      "second_boundary_nonzero_entries": [
+        [
+          9,
+          2,
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          18,
+          4,
+          [
+            4,
+            0
+          ]
+        ]
+      ],
+      "second_image_holds": false
+    },
+    {
+      "offset": 1,
+      "z_sign": -1,
+      "first_unit_rank": 85,
+      "second_unit_rank": 8,
+      "second_radical_dimension": 22,
+      "second_boundary_nonzero_entries": [
+        [
+          9,
+          2,
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          18,
+          4,
+          [
+            4,
+            0
+          ]
+        ]
+      ],
+      "second_image_holds": false
+    },
+    {
+      "offset": 7,
+      "z_sign": 1,
+      "first_unit_rank": 75,
+      "second_unit_rank": 22,
+      "second_radical_dimension": 18,
+      "second_boundary_nonzero_entries": [],
+      "second_image_holds": true
+    },
+    {
+      "offset": 7,
+      "z_sign": -1,
+      "first_unit_rank": 75,
+      "second_unit_rank": 22,
+      "second_radical_dimension": 18,
+      "second_boundary_nonzero_entries": [],
+      "second_image_holds": true
+    }
+  ],
+  "scope": "One endpoint consistency check, no general second-image theorem"
+}

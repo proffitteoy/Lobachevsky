@@ -1,0 +1,68 @@
+{
+  "parameters": {
+    "M": 4,
+    "k": 1,
+    "A": 1
+  },
+  "basis_V": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "dimension": 7,
+  "external_count": 6,
+  "pencil_edge_columns": 4,
+  "all_prime_presentation_order": 10,
+  "det_H": "24673043/57892131675000000000000",
+  "det_H_numerator_factors": {
+    "23": 1,
+    "37": 1,
+    "79": 1,
+    "367": 1
+  },
+  "compressed_t_entry_row_constant_column_y4": "-111742261565/12087027689184",
+  "reference_moment_cutoff": 11,
+  "projection_index": "6044098280286528005415911424",
+  "projection_index_factors": {
+    "2": 14,
+    "3": 11,
+    "7": 8,
+    "11": 4,
+    "23": 1,
+    "37": 1,
+    "79": 1,
+    "367": 1
+  },
+  "projection_index_new_part": "24673043",
+  "primitive_kernel_verified": true,
+  "whole_polynomial_pencil_lift_verified": true,
+  "integer_small_presentation_verified": true,
+  "small_determinant_z0": "24145112024611493690433855488",
+  "U_z0": "24145112024611493690433855488",
+  "all_assertions_passed": true
+}

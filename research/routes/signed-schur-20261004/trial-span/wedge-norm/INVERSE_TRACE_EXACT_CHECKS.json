@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": [
+    "plus fixed-order recovery for arbitrary coefficients through degree 6",
+    "minus exact divided-difference identity on H0,H1,H2",
+    "complex recovery identity, N=2 and 4"
+  ],
+  "scope": "Small exact identity regression only; all-order norm proof is in the companion manuscript."
+}

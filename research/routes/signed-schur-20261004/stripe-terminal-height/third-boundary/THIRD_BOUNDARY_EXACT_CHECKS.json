@@ -1,0 +1,153 @@
+{
+  "scope": "Two existing fixed regressions only, actual modulo p^3 Schur, no new-prime scan",
+  "cases": [
+    {
+      "k": 1,
+      "p": 13,
+      "z": 4,
+      "H": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "Z": [
+        [
+          4,
+          12,
+          3
+        ],
+        [
+          3,
+          12,
+          4
+        ]
+      ],
+      "rawE": [
+        [
+          4,
+          9,
+          3
+        ],
+        [
+          3,
+          9,
+          4
+        ]
+      ],
+      "firstSchurZ": [
+        [
+          4,
+          12,
+          3
+        ],
+        [
+          3,
+          12,
+          4
+        ]
+      ],
+      "all_noncentral_columns_verified": true,
+      "true_hensel_lift": true
+    },
+    {
+      "k": 3,
+      "p": 37,
+      "z": 15,
+      "H": [
+        [
+          24,
+          28
+        ],
+        [
+          28,
+          24
+        ]
+      ],
+      "Z": [
+        [
+          28,
+          27,
+          18,
+          22,
+          8,
+          0,
+          8
+        ],
+        [
+          8,
+          0,
+          8,
+          22,
+          18,
+          27,
+          28
+        ]
+      ],
+      "rawE": [
+        [
+          6,
+          28,
+          5,
+          26,
+          21,
+          20,
+          9
+        ],
+        [
+          9,
+          20,
+          21,
+          26,
+          5,
+          28,
+          6
+        ]
+      ],
+      "firstSchurZ": [
+        [
+          6,
+          3,
+          13,
+          22,
+          10,
+          6,
+          9
+        ],
+        [
+          9,
+          6,
+          10,
+          22,
+          13,
+          3,
+          6
+        ]
+      ],
+      "all_noncentral_columns_verified": true,
+      "true_hensel_lift": true
+    }
+  ],
+  "constant_certificate": {
+    "symmetric_l1_l2": "-12692111/2344204800",
+    "antisymmetric_l1_l2": "-4729/2344204800",
+    "antisymmetric_l1_l3": "-531008419/354049939353600",
+    "exception4729_removed": true,
+    "p13_conjugate_H": [
+      [
+        8,
+        6
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "p13_conjugate_det": 2
+  },
+  "all_assertions_passed": true
+}

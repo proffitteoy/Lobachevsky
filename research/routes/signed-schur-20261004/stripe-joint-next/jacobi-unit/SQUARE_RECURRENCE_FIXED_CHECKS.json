@@ -1,0 +1,29 @@
+{
+  "scope": "Fixed symbolic k=1,2 and existing regression (k,p)=(1,13),(3,37); no prime scan",
+  "symbolic": [
+    {
+      "k": 1,
+      "jacobi_ode": true,
+      "square_moment_recurrence": true,
+      "norm_initial_values": true
+    },
+    {
+      "k": 2,
+      "jacobi_ode": true,
+      "square_moment_recurrence": true,
+      "norm_initial_values": true
+    }
+  ],
+  "pullbacks": [
+    {
+      "k": 1,
+      "p": 13,
+      "twelfth_pullback_ode": true
+    },
+    {
+      "k": 3,
+      "p": 37,
+      "twelfth_pullback_ode": true
+    }
+  ]
+}

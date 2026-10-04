@@ -1,0 +1,102 @@
+{
+  "fixture": {
+    "k": 3,
+    "r": 2,
+    "p": 61
+  },
+  "checks": {
+    "PDE_and_Y0_all_four_columns": true,
+    "full_degree_reflection_two_low_columns": true,
+    "actual_quotient_three_top_strips_p_divisible": true,
+    "actual_D_low_low_integral_and_low_high_at_most_simple_pole": [
+      {
+        "i": 0,
+        "j": 0,
+        "v_p": 0,
+        "proved_lower_bound": 0
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "v_p": 0,
+        "proved_lower_bound": 0
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "v_p": -1,
+        "proved_lower_bound": -1
+      },
+      {
+        "i": 0,
+        "j": 3,
+        "v_p": -1,
+        "proved_lower_bound": -1
+      },
+      {
+        "i": 1,
+        "j": 1,
+        "v_p": 0,
+        "proved_lower_bound": 0
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "v_p": -1,
+        "proved_lower_bound": -1
+      },
+      {
+        "i": 1,
+        "j": 3,
+        "v_p": -1,
+        "proved_lower_bound": -1
+      }
+    ],
+    "all_actual_E_low_integral": [
+      {
+        "i": 0,
+        "boundary_degree": 0,
+        "v_p": 0
+      },
+      {
+        "i": 0,
+        "boundary_degree": 2,
+        "v_p": 0
+      },
+      {
+        "i": 0,
+        "boundary_degree": 4,
+        "v_p": 0
+      },
+      {
+        "i": 0,
+        "boundary_degree": 6,
+        "v_p": 0
+      },
+      {
+        "i": 1,
+        "boundary_degree": 0,
+        "v_p": 0
+      },
+      {
+        "i": 1,
+        "boundary_degree": 2,
+        "v_p": 0
+      },
+      {
+        "i": 1,
+        "boundary_degree": 4,
+        "v_p": 0
+      },
+      {
+        "i": 1,
+        "boundary_degree": 6,
+        "v_p": 0
+      }
+    ],
+    "plus_actual_boundary_recovery_identity": true,
+    "minus_actual_boundary_recovery_identity": true
+  },
+  "no_rank_or_determinant_or_prime_scan": true,
+  "elapsed_seconds": 1.8990931510925293
+}

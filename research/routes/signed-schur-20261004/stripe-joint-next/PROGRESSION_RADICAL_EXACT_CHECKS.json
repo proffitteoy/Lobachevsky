@@ -1,0 +1,49 @@
+{
+  "scope": "One smallest actual example and one nontrivial Cauchy-arm example, solely regression of all-order identities.",
+  "cases": [
+    {
+      "k": 1,
+      "p": 13,
+      "z": 4,
+      "D": 15,
+      "first_unit": 13,
+      "first_radical": 2,
+      "second_unit": 0,
+      "second_radical": 2,
+      "remaining_pairing": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "pairing_det": 9,
+      "all_assertions_passed": true
+    },
+    {
+      "k": 3,
+      "p": 37,
+      "z": 15,
+      "D": 115,
+      "first_unit": 89,
+      "first_radical": 26,
+      "second_unit": 24,
+      "second_radical": 2,
+      "remaining_pairing": [
+        [
+          24,
+          28
+        ],
+        [
+          28,
+          24
+        ]
+      ],
+      "pairing_det": 14,
+      "all_assertions_passed": true
+    }
+  ]
+}

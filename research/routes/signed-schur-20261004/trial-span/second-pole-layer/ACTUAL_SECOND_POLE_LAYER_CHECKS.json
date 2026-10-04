@@ -1,0 +1,30 @@
+{
+  "all_assertions_passed": true,
+  "endpoint_checks": [
+    {
+      "case": "plus_terminal",
+      "p": 53,
+      "physical_degree": 2,
+      "actual_D_and_E_p_integral": true
+    },
+    {
+      "case": "minus_terminal",
+      "p": 53,
+      "physical_degree": 2,
+      "actual_D_and_E_p_integral": true
+    }
+  ],
+  "fixed_k2_p43_simple_residue_identities": true,
+  "boundary_obstruction": {
+    "k": 2,
+    "p": 43,
+    "plus_terminal_C": 0,
+    "plus_terminal_E_X4_x24": 13
+  },
+  "plus_terminal": "5*X**2/2 - 45*X*Y/14 + 5*Y**2/2 + 45/28",
+  "minus_terminal": "3*X**2/2 - 3*Y**2/2",
+  "cpu_affinity": "core3",
+  "no_prime_sweep": true,
+  "no_determinants_computed": true,
+  "seconds": 0.6922039985656738
+}

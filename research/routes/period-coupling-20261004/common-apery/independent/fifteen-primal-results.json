@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "pieces": 7,
+  "endpoint_nonnegative_checks": 320,
+  "tau_lower": "391/900",
+  "previous_independent_dual_upper": "391/900",
+  "tau_exact": "391/900",
+  "source_sha256": "03a53cea622f4b49c09fe3282e196ed8dcdd27ef7754192fde87b413eeb769bd",
+  "method": "Fractions only; no LP, no author validator imports"
+}

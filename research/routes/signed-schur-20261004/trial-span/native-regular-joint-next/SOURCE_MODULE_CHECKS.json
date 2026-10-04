@@ -1,0 +1,37 @@
+{
+  "ring": "Z[1/6,sqrt(3)][t]",
+  "Q_plus_Q_minus_resultant": "12",
+  "bezout_plus": "sqrt(3)*u/6 + 1/2",
+  "bezout_minus": "-sqrt(3)*u/6 + 1/2",
+  "checks": [
+    {
+      "source": "plus",
+      "degree": 2,
+      "division_relation_remainder": "-t - 1",
+      "unit_entries": 4,
+      "R_entries": 2,
+      "explicit_unit_basis_identity_verified": true
+    },
+    {
+      "source": "minus",
+      "degree": 2,
+      "division_relation_remainder": "-t - 1",
+      "unit_entries": 4,
+      "R_entries": 2,
+      "explicit_unit_basis_identity_verified": true
+    },
+    {
+      "source": "paired",
+      "degree": 4,
+      "division_relation_remainder": "-t - 1",
+      "unit_entries": 2,
+      "R_entries": 4,
+      "explicit_unit_basis_identity_verified": true
+    }
+  ],
+  "core_affinity": [
+    3
+  ],
+  "no_prime_or_rank_or_gram_scan": true,
+  "seconds": 0.24324679374694824
+}

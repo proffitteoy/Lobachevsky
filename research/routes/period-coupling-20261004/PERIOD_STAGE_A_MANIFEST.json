@@ -1,0 +1,406 @@
+{
+  "date": "2026-10-04",
+  "scope": "First compact stage: sharp holonomy cost, coupled Wronskians, moving sieve, actual x-Hankel and channel constructions. Common-Apery foundations follow in the next stage.",
+  "files": [
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/EXACT_REGRESSION.json",
+      "bytes": 3721,
+      "sha256": "36b09b44792b448f13f9478303a8c9c70e25f9f04112ed6e51dc5742b0c1acae"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/GENERAL_FACTORIAL_GERM_HEIGHT_ZH.md",
+      "bytes": 6902,
+      "sha256": "09d7c06cebd1eb0cb430b3c74a17ce9bc4d4d101c6e5d4cc424cadad4e70dd87"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/GENERAL_PROFILE_REGRESSION.json",
+      "bytes": 2579,
+      "sha256": "f227fc41944904f56f38338a502098a51100d0257c34c3b2152a474fa439d803"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/SHARP_GERM_DENOMINATOR_ZH.md",
+      "bytes": 16669,
+      "sha256": "a44ed5b888e76c0d29dc46a1a8c9fd4f89813e3e05c51477dc61e37c33a6eeb9"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/check_general_profile.py",
+      "bytes": 1705,
+      "sha256": "36cda84fbbb898824321bb6e1bd459c00e2dc16df990377cbb52494cb2ae327a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/check_sharp_germ_cost.py",
+      "bytes": 4156,
+      "sha256": "3a594309b8ff753511f0298a82a751de464143e79d9a6c9ade14038e37da5a90"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/independent/check_independent_identities.py",
+      "bytes": 1638,
+      "sha256": "95493d8cf79f2631df919284f4543d01e54b4114210a69c052d0337a71ba45d1"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/independent/independent-results.json",
+      "bytes": 468,
+      "sha256": "a41b58007864ed453ef37bdfc06f64f972a13410d2a8f8f132139cd1760473f2"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/ACTUAL_NONZERO_MOVING_HANKEL_AUXILIARY_ZH.md",
+      "bytes": 5542,
+      "sha256": "03a32f9ef29cbce19e1857ba24696bbf46884f7819977e33581a2c99d3f16940"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/ADDITIVE_SIEVE_AND_EXACT_LOCAL_RANK_ZH.md",
+      "bytes": 7164,
+      "sha256": "cfe89794a2559bf1f0b626f983f22663603082bc161ba7525d963e303cb2cf29"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/ALL_PRIME_DELAYED_PERIOD_REPAIR_ZH.md",
+      "bytes": 6449,
+      "sha256": "019f5455941da9da1ba0e88638e3fa856ecdd284153c34c7d12ca5306ed95451"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/APPENDIX_POSITIVE_SINGLE_ROW_MODEL_ZH.md",
+      "bytes": 6377,
+      "sha256": "9dd53b56fbbceec124e2a0729b2b4cac264c4e856f159869dcd91425f9db14a9"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/BLASCHKE_BUDGET_CHECKS.json",
+      "bytes": 6347,
+      "sha256": "93893359a5e4b0fd33cc2d47e6c0d24dbf7348b39079463e76f075914363d3d1"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/DELAYED_REPAIR_CHECKS.json",
+      "bytes": 1630,
+      "sha256": "d99ec13fd02691b54eacec0c3c21b1022798004a589cac711b9d157a81eb2580"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/FINAL_RESEARCH_ADDENDUM_ZH.md",
+      "bytes": 2715,
+      "sha256": "3f18ab81477476652b2cbd902095f97b9865d631be339a6e8b3e8900ea4cbb8c"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/FRICKE_ADDITIVE_CHECKS.json",
+      "bytes": 966,
+      "sha256": "2e96a63d4fa94e7c3c9754655f164fb89beea4cda6bd4e17a6f35248ac7fd529"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/MOVING_HANKEL_CHECKS.json",
+      "bytes": 906,
+      "sha256": "94e9cb91e1df44202738292554c93c41a91bc3127b52089e424f297da1aa355d"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/ONE_WITNESS_COMPRESSION_CHECKS.json",
+      "bytes": 1213,
+      "sha256": "99c298f0ef9380f24cfc15fd2ad571e0255062000d908c029c839f4c511755fe"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/ONE_WITNESS_PRIME_AND_EXACT_HANKEL_COMPRESSION_ZH.md",
+      "bytes": 6049,
+      "sha256": "78e40502c6e326176cae64014e5859951ec0e6a389c548037ffc202e6515094e"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/POSITIVE_SINGLE_ROW_MODEL_CHECKS.json",
+      "bytes": 1476,
+      "sha256": "390a7b8d175dcb6fcf4e42aa83a6f36f52c7919b85600524fd198b9801a30a55"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/UNIFORM_RAMIFICATION_ENERGY_AND_FINITE_JETS_ZH.md",
+      "bytes": 13557,
+      "sha256": "0eec936bf6f52956781bba411c0f3e2264b1c7eddf98427b1ad4eea5ca06011a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/arch/HANKEL_ARCH_EXACT_CHECKS.json",
+      "bytes": 1862,
+      "sha256": "5b66482989cc02d329fb7e7b98ea9f1d4f73017c2bd1abd8bed937343c130013"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/arch/HANKEL_CAPACITY_Q_MODEL_AND_RAMIFIED_COORDINATES_ZH.md",
+      "bytes": 11198,
+      "sha256": "7e424bee6505485a94fa43712c890a343bbc50c39802537d8bd9d7d413eda287"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/arch/check_hankel_arch_identities.py",
+      "bytes": 3533,
+      "sha256": "7096cdef7052f1de56421171aa6a9f1339bce76db8c80fad83cb89552a5c4d41"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/check_blaschke_budget.py",
+      "bytes": 2732,
+      "sha256": "195b804f54baedd10fe6021ba46be614db51b02c15d349569bf0b9f86978229f"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/check_delayed_repair.py",
+      "bytes": 1786,
+      "sha256": "51b427208fa1109d48aafceee1a43bd1a7c18402ac0d5812892090834fb18358"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/check_fricke_additive.py",
+      "bytes": 3278,
+      "sha256": "69c6a548b9984e40ffaadf701ac0f8e074859e97f8f8cff94c32493c08f883ff"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/check_moving_hankel.py",
+      "bytes": 1521,
+      "sha256": "0547ba76f7877c92de05000341d4336ebcd61cce1c1042d254ccd8bf31c4bb5e"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/check_one_witness_compression.py",
+      "bytes": 2469,
+      "sha256": "311c70c8f1e64eba32c33752e6a1c0d7ebf38159f4683e4e1ff306760849a3cf"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/check_positive_single_row_model.py",
+      "bytes": 2584,
+      "sha256": "ec44fbc7b6258ffc79d22e36882f14794c98a2842a85fb2c9157aa5ab262f16a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/fixed-block/EXACT_FIXED_BLOCK_Q_HANKEL_ZH.md",
+      "bytes": 10749,
+      "sha256": "2f83985227cd6d40c8f397c56241b31cce73cf2dc05ce8c7dec7860d64f5e08c"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/fixed-block/kernel_formula.py",
+      "bytes": 891,
+      "sha256": "0a43f8ccad5b3cbd684420e0e19ce6b2c2625454abd13c32f9b41e7eaf0fcebb"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/fixed-block/verify_fixed_blocks.py",
+      "bytes": 4991,
+      "sha256": "a4a493670ca554f3f0a23fa60b0cda5f3a36ddd587eb2ef4a73276f746a051c8"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/moving-sieve/fixed-block/verify_fixed_blocks_results.json",
+      "bytes": 1715,
+      "sha256": "01edace270bd9fddec8b0ed789f324ea7abd26a7c4b634c5d0ee2b334b784bc2"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/COUPLED_CUSP_CONSTRUCTIONS_ZH.md",
+      "bytes": 6406,
+      "sha256": "67874e95d3b51274ba1465fc26ce2c0866343a8504c85042a50de652394260d0"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/DYADIC_CONTENT_NORMALIZATION_ZH.md",
+      "bytes": 1279,
+      "sha256": "cd615ef5e0954af3cc782b59fbae5a48aaec468fe525b18b49aa5a5575fe0266"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/EULER_SIEVE_TARGET_CHECKS.json",
+      "bytes": 846,
+      "sha256": "64f2171253d4c238afa6c16dfb96bf61eee34a7a686dda0c30f09a7e0a57d585"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/EULER_SIEVE_TARGET_RAMIFICATION_ZH.md",
+      "bytes": 6568,
+      "sha256": "282ef340ad9d8110614609944987846a3b5b34e3cf2c734d07bbd1f4a75fc362"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/EXACT_WRONSKIAN_DIFFERENTIAL_ORDER_ZH.md",
+      "bytes": 3522,
+      "sha256": "157d269d9cd385c55cb464b155fec07e38e5bb393c5e50a518bf7325a2565abb"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/FOUR_CUSP_ETA_UNITS_CHECKS.json",
+      "bytes": 2906,
+      "sha256": "4a8cc48597c2ae13125c7514bf7ede10cdee77b7679ec4969592d3962d859c1a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/FOUR_CUSP_LEVEL48_ETA_SUBLATTICE_ZH.md",
+      "bytes": 5353,
+      "sha256": "aac1d36e759d5b16ca33394a2226b8f9fdc5654ec22f7436388f2a6bfd57072d"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/FROBENIUS_EULER_SIEVE_ZH.md",
+      "bytes": 5491,
+      "sha256": "cebe61477ccb3968833c0883d348d8aa9148ab0872ab8f0dd220b2d08d13d931"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/FROBENIUS_SIEVE_CONTENT_CHECKS.json",
+      "bytes": 634,
+      "sha256": "69fc42ebf1c1f80df8e5cf1d8fbf23a6ce13582860f8b483449493bfc9c121f5"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/FULL_PERIOD_PV_AND_WRONSKIAN_INDEPENDENCE_ZH.md",
+      "bytes": 6273,
+      "sha256": "b24dc4759277d2fa45b043a5f7fb5e629cbeb91a376b6b33fbb1154e5e7129e8"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/MIXED_PROFILE_PACKING_CHECK.json",
+      "bytes": 2113,
+      "sha256": "732752c6d35d221ba47d953b64fcafd2e4d294f15c2ae61f5a4640c50ca8b973"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/MIXED_WRONSKIAN_FAMILY_ZH.md",
+      "bytes": 3218,
+      "sha256": "5a49107c5418f4a4469bb6487df9f03f15c85c201056579f72465ef224691f67"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/MOBIUS_CUSP_INTERFACE_ZH.md",
+      "bytes": 2371,
+      "sha256": "e7cafc14d89bfcd20ed006bd6df9493bb6381bd4f55a72d4b91b93cbfe26f651"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/MOVING_WRONSKIAN_HEIGHT_ZH.md",
+      "bytes": 3619,
+      "sha256": "9906a2c256350f69eec698619a344e1cf0370ae38184aea3a593200c08808472"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/MULTIPERIOD_WRONSKIAN_ZH.md",
+      "bytes": 8394,
+      "sha256": "ef05795f6f8b89c1afb1ad63632fc699d69de17dfcfd553c926422773392f4fd"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/SHARP_WRONSKIAN_PREFIX_HEIGHT_ZH.md",
+      "bytes": 3789,
+      "sha256": "23891de9dab4b679f0b957bd1e16b44e39610089bad86de9819c9124d26992f4"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/SINGLE_WRONSKIAN_AND_A_SOURCE_ZH.md",
+      "bytes": 7425,
+      "sha256": "62066e6ded47e816f357a85614c7ed5de6e0357002e58c76a7c078c217959d96"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/WRONSKIAN_HEIGHT_CHECKS.json",
+      "bytes": 1438,
+      "sha256": "d5ef5e803f8dbfcbf955a85ba857f3c56a77ce13b5dde87015e4102123b7f43c"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/check_euler_sieve_target.py",
+      "bytes": 2579,
+      "sha256": "63d7fb92762e6d9e8fc4bc3a3fa52b202f54769f0f2f17e1294a116527538694"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/check_four_cusp_eta_units.py",
+      "bytes": 2493,
+      "sha256": "4a98d6d08c1464fe3c9deaff909a7d99e7de510f107ccbf6eb591e1a5b965a29"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/check_frobenius_sieve_content.py",
+      "bytes": 2409,
+      "sha256": "75965161f731aa8280ec36f9526f7c55209687b01e3e82ddcfa290e3cd680f7e"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/check_wronskian_height.py",
+      "bytes": 5242,
+      "sha256": "3b47bc1cb50271297cdc0aa3b19206829cdf11abc627e945964e5101ac5fd651"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/independent/arithmetic_and_cusp_checks.json",
+      "bytes": 1302,
+      "sha256": "25056110168143038c51dd6e112afe964ae324db19a5472a64de50696e13a11a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/independent/check_arithmetic_and_cusp.py",
+      "bytes": 3961,
+      "sha256": "d69fa236128c0619877a602ae89bd11799eff08213c364b90a3d2f6d559ab3da"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/FINITE_PREFIX_GLOBAL_MONODROMY_ZH.md",
+      "bytes": 6408,
+      "sha256": "8332aa8db01ef1523802e4ea8241984ba3dc2e04e2634b2d3aa3a99b5515f905"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/REPAIR_SPECTRAL_NULL_MOMENTS_ZH.md",
+      "bytes": 2143,
+      "sha256": "894c0d060fabad11036f5eb7607b6c993f374aa2efc8fcb44e8cfdc203f8d56f"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/BASELINE_CHANNEL_FRAME_AND_ANGLE_ZH.md",
+      "bytes": 13658,
+      "sha256": "a1429f27feab62b0c397fc46e793d29331c8448d62e6f070145df8e6cdfb431d"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/GAUGED_PARITY_PENCIL_AND_NORM_ZH.md",
+      "bytes": 10261,
+      "sha256": "108e7e6e8d9304b0d3be64c41b1e9d6090b09d4f4a0483add4335a658d59ba56"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/PARITY_TARGET_DOUBLE_LOG_APPENDIX_ZH.md",
+      "bytes": 6403,
+      "sha256": "7b682e210ba705fb9bfc112254f27d27903146c3af130ec78965f5eefa5078c2"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/TWISTED_PARITY_EXACT_CHECKS.json",
+      "bytes": 636,
+      "sha256": "8629576933091b8e9fe311046dbd48522a5761c2546a3ee78329b664d41b1d06"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/UNCONDITIONAL_COMPLETION_EXACT_CHECKS.json",
+      "bytes": 943,
+      "sha256": "c1b17b8dd33d336cb3050fb04185353b5bb9e5703e517f8a14a26b135e904454"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/UNCONDITIONAL_SAME_JET_TARGET_COMPLETION_ZH.md",
+      "bytes": 9211,
+      "sha256": "8887549807eccd5f4791940eba527d5801bcfc394cfef764be9eec9fedb7ef43"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/check_frame_identities.py",
+      "bytes": 1936,
+      "sha256": "b217fb9ef1757269294db54b6ea2023446738f24ef14ef7d59863f7a3a424379"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/check_twisted_parity.py",
+      "bytes": 2595,
+      "sha256": "beb0e12df74b9efab6c42bc4685bf98cad585acdbe815db1798e870a3eb6002c"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/channel-next/check_unconditional_completion.py",
+      "bytes": 2175,
+      "sha256": "0b72c392c73c9517199309f2600004c923abff40f5da8adff7f4055c8c20b4bd"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/cusps/ODD_CUSP_TATE_AND_DYADIC_35_REPAIR_ZH.md",
+      "bytes": 10718,
+      "sha256": "aaf0c75cef8a666b919f6e9f746aed202d0872166f5aec0130aa9cc908a6063a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/cusps/STANDARD_2364_AND_C5_TRIANGULAR_REPAIR_ZH.md",
+      "bytes": 9963,
+      "sha256": "1c54f9a8d59dd061958f2314beee8392b49086e15e89533ac50d5772bf84fc01"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/cusps/check_odd_cusp_dyadic_35.py",
+      "bytes": 4387,
+      "sha256": "c9b6272a01f99f5614968e13832eb9a30d4f324070424313e92c75bd550b0f39"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/cusps/odd_cusp_dyadic_35_checks.json",
+      "bytes": 561,
+      "sha256": "cd30cf54b05cc8f435112092a7d067086a0df4afe4ae25bc9fbd2eaff8e4f2e3"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/jump/GLOBAL_SHIFTED_SPECTRAL_TV_LEMMA_ZH.md",
+      "bytes": 11427,
+      "sha256": "15e198537c87fd0769c53777ec9852648136e65dd32a116d5293b822da94eec6"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/jump/JUMP_EXACT_CHECKS.json",
+      "bytes": 6550,
+      "sha256": "a724bf1eb1034d43e71f1e5e60a09730be761a38725e60abeff9d3889e29fadb"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/jump/REAL_CUT_JUMP_AND_SIGN_OBSTRUCTION_ZH.md",
+      "bytes": 12436,
+      "sha256": "4a63bd27cc2e237bf9709ec22e26f803ed7977ec2c8eb759899d5294d50fa8f8"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/jump/check_jump_identities.py",
+      "bytes": 5760,
+      "sha256": "df1d5fdfb207a39f4d27bfad7c1796d47861ea3ab9b922f9f22956d82e11d217"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/spectrum/BASELINE_GERONIMUS_FINITE_CHANNEL_ZH.md",
+      "bytes": 20177,
+      "sha256": "05aace325d91ad5965652af4baf014432a79bb66c113407aa203255b83707e6d"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/spectrum/check_finite_channel.py",
+      "bytes": 1818,
+      "sha256": "8a0f29e9539f0870d889c8b92bf9892741a64cb176e179161d1c48644b4ba89b"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/holonomy-cost/FIXED_RATIONAL_SPAN_STRONG_SIGMA_ZH.md",
+      "bytes": 1765,
+      "sha256": "9113ae51b8cc380d5079cae12ae4cf0b060d2555138582b763fc4f676ddaf2c5"
+    }
+  ]
+}

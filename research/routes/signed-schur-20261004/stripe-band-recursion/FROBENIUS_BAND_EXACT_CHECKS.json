@@ -1,0 +1,202 @@
+{
+  "pass": true,
+  "parameters": {
+    "M": 12,
+    "k": 4,
+    "m": 3,
+    "r": 1,
+    "p": 37
+  },
+  "largest_chain_matrix": 49,
+  "full_gram_constructed": false,
+  "low_corner_dimension": 12,
+  "integral_filter_pairwise_unimodular": true,
+  "source_embedding_cases": [
+    {
+      "z_mod_p": 15,
+      "a": 0,
+      "chains": [
+        {
+          "abs_chain": 0,
+          "size": 49,
+          "rank": 37,
+          "nullity": 12,
+          "boundary_in_image": true,
+          "first_schur_residue": 15
+        },
+        {
+          "abs_chain": 1,
+          "size": 37,
+          "rank": 37,
+          "nullity": 0,
+          "boundary_in_image": true,
+          "first_schur_residue": 15
+        },
+        {
+          "abs_chain": 2,
+          "size": 25,
+          "rank": 15,
+          "nullity": 10,
+          "boundary_in_image": true,
+          "first_schur_residue": 36
+        },
+        {
+          "abs_chain": 3,
+          "size": 13,
+          "rank": 1,
+          "nullity": 12,
+          "boundary_in_image": true,
+          "first_schur_residue": 36
+        },
+        {
+          "abs_chain": 4,
+          "size": 1,
+          "rank": 0,
+          "nullity": 1,
+          "boundary_in_image": true,
+          "first_schur_residue": 36
+        }
+      ]
+    },
+    {
+      "z_mod_p": 15,
+      "a": 6,
+      "chains": [
+        {
+          "abs_chain": 0,
+          "size": 49,
+          "rank": 37,
+          "nullity": 12,
+          "boundary_in_image": true,
+          "first_schur_residue": 22
+        },
+        {
+          "abs_chain": 1,
+          "size": 37,
+          "rank": 37,
+          "nullity": 0,
+          "boundary_in_image": true,
+          "first_schur_residue": 22
+        },
+        {
+          "abs_chain": 2,
+          "size": 25,
+          "rank": 15,
+          "nullity": 10,
+          "boundary_in_image": true,
+          "first_schur_residue": 1
+        },
+        {
+          "abs_chain": 3,
+          "size": 13,
+          "rank": 0,
+          "nullity": 13,
+          "boundary_in_image": true,
+          "first_schur_residue": 1
+        },
+        {
+          "abs_chain": 4,
+          "size": 1,
+          "rank": 0,
+          "nullity": 1,
+          "boundary_in_image": true,
+          "first_schur_residue": 1
+        }
+      ]
+    },
+    {
+      "z_mod_p": 22,
+      "a": 0,
+      "chains": [
+        {
+          "abs_chain": 0,
+          "size": 49,
+          "rank": 37,
+          "nullity": 12,
+          "boundary_in_image": true,
+          "first_schur_residue": 7
+        },
+        {
+          "abs_chain": 1,
+          "size": 37,
+          "rank": 37,
+          "nullity": 0,
+          "boundary_in_image": true,
+          "first_schur_residue": 7
+        },
+        {
+          "abs_chain": 2,
+          "size": 25,
+          "rank": 15,
+          "nullity": 10,
+          "boundary_in_image": true,
+          "first_schur_residue": 36
+        },
+        {
+          "abs_chain": 3,
+          "size": 13,
+          "rank": 1,
+          "nullity": 12,
+          "boundary_in_image": true,
+          "first_schur_residue": 36
+        },
+        {
+          "abs_chain": 4,
+          "size": 1,
+          "rank": 0,
+          "nullity": 1,
+          "boundary_in_image": true,
+          "first_schur_residue": 36
+        }
+      ]
+    },
+    {
+      "z_mod_p": 22,
+      "a": 6,
+      "chains": [
+        {
+          "abs_chain": 0,
+          "size": 49,
+          "rank": 37,
+          "nullity": 12,
+          "boundary_in_image": true,
+          "first_schur_residue": 30
+        },
+        {
+          "abs_chain": 1,
+          "size": 37,
+          "rank": 37,
+          "nullity": 0,
+          "boundary_in_image": true,
+          "first_schur_residue": 30
+        },
+        {
+          "abs_chain": 2,
+          "size": 25,
+          "rank": 15,
+          "nullity": 10,
+          "boundary_in_image": true,
+          "first_schur_residue": 1
+        },
+        {
+          "abs_chain": 3,
+          "size": 13,
+          "rank": 0,
+          "nullity": 13,
+          "boundary_in_image": true,
+          "first_schur_residue": 1
+        },
+        {
+          "abs_chain": 4,
+          "size": 1,
+          "rank": 0,
+          "nullity": 1,
+          "boundary_in_image": true,
+          "first_schur_residue": 1
+        }
+      ]
+    }
+  ],
+  "raw_pairing_assertions": 10224,
+  "scope": "single non-basecase; all-order actual local denominator theorem proved by integral unit elimination and rank-one determinant expansion; positive Smith mass still unbounded"
+}

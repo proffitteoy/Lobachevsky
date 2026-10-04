@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "M": 4,
+  "k": 1,
+  "A": 1,
+  "D": 7,
+  "old_all_prime_order": 10,
+  "new_all_prime_order": 6,
+  "boundary_dimension": 3,
+  "monic_lift_symbolic_verified": true,
+  "common_boundary_01_verified": true,
+  "integer_small_full_border_verified": true,
+  "inverse_border_identity_verified": true,
+  "same_actual_scalar_verified": true,
+  "delta": "6044098280286528005415911424",
+  "U": "24145112024611493690433855488",
+  "boundary_clearer": "191281778214912000000",
+  "small_full_numerator": "3552630792150993512378615733624523666877350674432",
+  "scope": "one actual stripe source; all-order identities proved by monic division and saturated-kernel exactness"
+}

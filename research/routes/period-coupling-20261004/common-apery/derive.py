@@ -1,0 +1,31 @@
+import sympy as s
+x,t=s.symbols('x t'); D=(1-x)**3*(1+3*x); lam=16*x**3/D
+# pulled monic Legendre p=(1-2l)/(l(1-l)); q=-1/(4l(1-l))
+p=s.factor((1-2*lam)/(lam*(1-lam))*s.diff(lam,x)-s.diff(lam,x,2)/s.diff(lam,x))
+q=s.factor(-s.diff(lam,x)**2/(4*lam*(1-lam)))
+print('D',s.expand(D),'lambda',s.factor(lam),'p',p,'q',q)
+# gauge u(x)=R(x)f(x²) with R²=D
+r=s.diff(D,x)/(2*D); rp=s.diff(r,x)
+pC=(1-20*t+27*t*t)/(t*(1-t)*(1-9*t)); qC=(9*t-3)/(t*(1-t)*(1-9*t))
+px=s.factor(pC.subs(t,x*x)*2*x-1/x); qx=s.factor(qC.subs(t,x*x)*4*x*x)
+print('C check p',s.factor(px-2*r-p),'q',s.factor(qx-px*r+r*r-rp-q))
+print('C forcing/R',s.factor(4*x*x/(x*x*(1-x*x)*(1-9*x*x))))
+# E check transform lambda=16t(1-4t)
+l=16*t*(1-4*t)
+pE=s.factor((1-2*l)/(l*(1-l))*s.diff(l,t)-s.diff(l,t,2)/s.diff(l,t))
+qE=s.factor(-s.diff(l,t)**2/(4*l*(1-l)))
+print('E',pE,qE)
+print('E check',s.factor(pE-(1-24*t+96*t*t)/(t*(1-4*t)*(1-8*t))),s.factor(qE-(32*t-4)/(t*(1-4*t)*(1-8*t))))
+# lambda derivative y'=lambda'/(16(1-8y)); source monic times y'^2
+# y(1-4y)=lam/16,1-8y=S=sqrt(1-lam)
+# y'^2/(y(1-4y)(1-8y))=lambda'^2/(16*lam*(1-lam)^(3/2))
+print('E forcing * (1-lam)^(3/2)',s.factor(s.diff(lam,x)**2/(16*lam)))
+print('lambda prime',s.factor(s.diff(lam,x)))
+print('forcing E squared/C squared',s.factor((s.diff(lam,x)**2/(16*lam))**2/(1-lam)**3 / (16*D/((1-x*x)**2*(1-9*x*x)**2))))
+# q modular formulas expansions for baseline
+a=s.factor(s.diff(D,x)/(2*D)-s.diff((1-x*x)*(1-9*x*x),x)/((1-x*x)*(1-9*x*x)))
+b=s.factor(2*s.diff(lam,x,2)/s.diff(lam,x)-s.diff(lam,x)/lam+s.Rational(3,2)*s.diff(lam,x)/(1-lam))
+M1=s.factor(-((s.diff(a,x)+a*a)-(s.diff(b,x)+b*b))/(a-b))
+M0=s.factor(-(s.diff(a,x)+a*a)-M1*a)
+print('alpha',a,'beta',b,'M1',M1,'M0',M0)
+print('a-b',s.factor(a-b))

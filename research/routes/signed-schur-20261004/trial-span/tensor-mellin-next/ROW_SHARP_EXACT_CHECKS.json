@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "scope": "Fixed degree and integer-LCM regressions only; all-order conclusion is a symbolic proof",
+  "dependencies": "Python standard library only",
+  "tensor_degree_fixtures": [
+    {
+      "k": 2,
+      "rows": [
+        {
+          "a": 1,
+          "b": 1,
+          "d": 1,
+          "U": 41,
+          "S": 58
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "rows": [
+        {
+          "a": 1,
+          "b": 3,
+          "d": 3,
+          "U": 89,
+          "S": 106
+        },
+        {
+          "a": 2,
+          "b": 2,
+          "d": 2,
+          "U": 77,
+          "S": 106
+        },
+        {
+          "a": 3,
+          "b": 1,
+          "d": 3,
+          "U": 89,
+          "S": 106
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "d": 2,
+          "U": 77,
+          "S": 106
+        },
+        {
+          "a": 2,
+          "b": 1,
+          "d": 2,
+          "U": 77,
+          "S": 106
+        }
+      ]
+    }
+  ],
+  "prime_power_sensitive_integer_fixtures": [
+    {
+      "A": 16,
+      "B": 8,
+      "U": 16,
+      "S": 24
+    },
+    {
+      "A": 25,
+      "B": 9,
+      "U": 25,
+      "S": 34
+    },
+    {
+      "A": 27,
+      "B": 16,
+      "U": 27,
+      "S": 43
+    },
+    {
+      "A": 32,
+      "B": 32,
+      "U": 32,
+      "S": 64
+    }
+  ],
+  "prime_scan": false,
+  "matrix_rank": false,
+  "determinant": false
+}

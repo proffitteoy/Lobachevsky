@@ -1,0 +1,50 @@
+{
+  "scope": "Proved auxiliary and necessary statements; no conjecture proof",
+  "files": [
+    {
+      "path": "check_exact_mass_partition.py",
+      "sha256": "38925b964d76a1fb9ddb0f220a3e6e0a692b5f93afa49d4b2c3d2a94542c8831",
+      "bytes": 3230
+    },
+    {
+      "path": "exact-mass-partition.json",
+      "sha256": "5839695c970290385a6f2adad9c578713b6c67b0c099266d168a33a6cfe26170",
+      "bytes": 5604
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "1420b4044628995562afcc71f18b3d9af0d10da0d6b6fcd7f98a5d7701faa027",
+      "bytes": 1875
+    },
+    {
+      "path": "NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md",
+      "sha256": "ebf28ed1a6133d059c57105661df5cfe743744cf94b82e98a65ece253af84085",
+      "bytes": 9782
+    },
+    {
+      "path": "README.md",
+      "sha256": "bf3bedd8dba19d5c1e6f87884b9c643e1d27225f586b84d567b545e9d790c678",
+      "bytes": 841
+    },
+    {
+      "path": "INPUT_PROVENANCE.json",
+      "sha256": "21be38104f03e3c0ef680e7bd6a0d16783a1d98fcddb7841ce759486776161c6",
+      "bytes": 1194
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-arithmetic-integration/algorithms.py",
+      "sha256": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+      "bytes": 13567
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-pascal-mellin/core.py",
+      "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+      "bytes": 9215
+    },
+    {
+      "path": "published/experiments/results/2026-09-30-pascal-mellin/verify_mellin.py",
+      "sha256": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+      "bytes": 5016
+    }
+  ]
+}

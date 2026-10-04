@@ -1,0 +1,162 @@
+{
+  "status": "PASS",
+  "recurrence_checks": [
+    {
+      "family": "C",
+      "p": 5,
+      "u_p_minus_1_mod_p": 4,
+      "p_squared_v_p_mod_p": 4
+    },
+    {
+      "family": "C",
+      "p": 7,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "C",
+      "p": 11,
+      "u_p_minus_1_mod_p": 10,
+      "p_squared_v_p_mod_p": 10
+    },
+    {
+      "family": "C",
+      "p": 13,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "C",
+      "p": 17,
+      "u_p_minus_1_mod_p": 16,
+      "p_squared_v_p_mod_p": 16
+    },
+    {
+      "family": "C",
+      "p": 19,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "C",
+      "p": 23,
+      "u_p_minus_1_mod_p": 22,
+      "p_squared_v_p_mod_p": 22
+    },
+    {
+      "family": "C",
+      "p": 29,
+      "u_p_minus_1_mod_p": 28,
+      "p_squared_v_p_mod_p": 28
+    },
+    {
+      "family": "C",
+      "p": 31,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "C",
+      "p": 37,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "C",
+      "p": 41,
+      "u_p_minus_1_mod_p": 40,
+      "p_squared_v_p_mod_p": 40
+    },
+    {
+      "family": "C",
+      "p": 43,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "E",
+      "p": 3,
+      "u_p_minus_1_mod_p": 2,
+      "p_squared_v_p_mod_p": 2
+    },
+    {
+      "family": "E",
+      "p": 5,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "E",
+      "p": 7,
+      "u_p_minus_1_mod_p": 6,
+      "p_squared_v_p_mod_p": 6
+    },
+    {
+      "family": "E",
+      "p": 11,
+      "u_p_minus_1_mod_p": 10,
+      "p_squared_v_p_mod_p": 10
+    },
+    {
+      "family": "E",
+      "p": 13,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "E",
+      "p": 17,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "E",
+      "p": 19,
+      "u_p_minus_1_mod_p": 18,
+      "p_squared_v_p_mod_p": 18
+    },
+    {
+      "family": "E",
+      "p": 23,
+      "u_p_minus_1_mod_p": 22,
+      "p_squared_v_p_mod_p": 22
+    },
+    {
+      "family": "E",
+      "p": 29,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "E",
+      "p": 31,
+      "u_p_minus_1_mod_p": 30,
+      "p_squared_v_p_mod_p": 30
+    },
+    {
+      "family": "E",
+      "p": 37,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "E",
+      "p": 41,
+      "u_p_minus_1_mod_p": 1,
+      "p_squared_v_p_mod_p": 1
+    },
+    {
+      "family": "E",
+      "p": 43,
+      "u_p_minus_1_mod_p": 42,
+      "p_squared_v_p_mod_p": 42
+    }
+  ],
+  "newton_leading_checks": [
+    5,
+    7,
+    11,
+    13
+  ],
+  "scope": "Exact regressions only; all-prime proof is in SHARP_TRACE_DENOMINATOR_ZH.md"
+}

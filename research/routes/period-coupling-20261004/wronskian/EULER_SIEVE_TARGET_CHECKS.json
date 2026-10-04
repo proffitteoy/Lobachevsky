@@ -1,0 +1,32 @@
+{
+  "Abel_source_a0": "2*rho - 3/4",
+  "H_target_t_linear": "1/2 - 4*rho/3",
+  "H_target_Q_linear": "1 - 8*rho/3",
+  "F_Frike_prefactor": "i/(6 tau)",
+  "A_Q": "4*q**8 + 4*q**4 + 4*q**2 + 1",
+  "x_Q": "8*q**10/3 - 4*q**8 + 4*q**6/3 + 4*q**4/3 - 4*q**2/3 + 1/3",
+  "t_Q": "19*q**7/8 - 5*q**5/4 - q**3 + 2*q",
+  "transformed_p_residue": 1,
+  "transformed_q_constant": -4,
+  "examples": [
+    {
+      "P": 1,
+      "q_star_linear_coefficient": "-(8*rho - 3)/3",
+      "constant": "C",
+      "actual_ramification": 2
+    },
+    {
+      "P": 11,
+      "q_star_linear_coefficient": "-(8*rho - 3)/33",
+      "constant": "12*C/11",
+      "actual_ramification": 22
+    },
+    {
+      "P": 143,
+      "q_star_linear_coefficient": "(8*rho - 3)/429",
+      "constant": "144*C/143",
+      "actual_ramification": 286
+    }
+  ],
+  "all_assertions_pass": true
+}

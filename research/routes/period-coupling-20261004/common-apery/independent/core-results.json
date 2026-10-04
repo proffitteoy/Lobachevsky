@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "scope": "Independent exact pullback algebra and 36-order regression; infinite integrality and rank argument reviewed in prose",
+  "operator_rational_identities": 5,
+  "series_cutoff": 36,
+  "common_period_identity": true,
+  "U_type_floor_n_over_2_squared": true,
+  "V_type_floor_n_over_3_squared": true,
+  "integer_branch_pullback_and_pole_clear_type": true,
+  "U_first_10": [
+    "0",
+    "0",
+    "1",
+    "0",
+    "11/4",
+    "4",
+    "13",
+    "35",
+    "1285/16",
+    "274"
+  ],
+  "V_first_10": [
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "6",
+    "3",
+    "39",
+    "36",
+    "2456/9"
+  ],
+  "sympy": "1.14.0"
+}

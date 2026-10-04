@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "function_count": 15,
+  "dual_certificates_verified": 45,
+  "tau_upper_exact": "391/900",
+  "full_budget_rhs": "391/60",
+  "scope": "Verifies a feasible dual upper bound, not independence or existence of holomorphic maps"
+}

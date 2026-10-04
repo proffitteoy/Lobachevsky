@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "One exact N12 k1 top-row regression; no n^2 inverse or finite-q scan",
+  "M": 12,
+  "k": 1,
+  "n": 13,
+  "clearers": [
+    "54192375991353600",
+    "16808036375598275808000",
+    "16808036375598275808000"
+  ],
+  "C": "15309892845401682843538285867375378405589068483716710400000000",
+  "old_a_power": "141673067811608771369523366247563742395978951152205567202966617390157824000000000000",
+  "universal_factor": "9253694277433182200625",
+  "checks": [
+    {
+      "t_sign": 1,
+      "shift": 0,
+      "boundary_entries": 9,
+      "cross_entries": 507
+    },
+    {
+      "t_sign": -1,
+      "shift": 6,
+      "boundary_entries": 9,
+      "cross_entries": 507
+    }
+  ],
+  "upper_band_clearer_valuations": {
+    "23": 2,
+    "29": 2,
+    "31": 2
+  }
+}

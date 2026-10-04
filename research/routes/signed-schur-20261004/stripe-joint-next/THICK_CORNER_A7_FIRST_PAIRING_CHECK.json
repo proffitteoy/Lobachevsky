@@ -1,0 +1,17 @@
+{
+  "M": 12,
+  "k": 4,
+  "m": 3,
+  "r": 1,
+  "p": 37,
+  "z": 15,
+  "A": 7,
+  "full_dimension": 201,
+  "first_unit_dimension": 141,
+  "corner_dimension": 12,
+  "explicit_unit_response_verified": true,
+  "corner_radical_cross_zero": true,
+  "effective_boundary_p_cross_zero": true,
+  "fixed_corner_correction_verified": true,
+  "all_assertions_passed": true
+}

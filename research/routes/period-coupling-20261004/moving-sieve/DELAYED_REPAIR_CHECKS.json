@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "N": 99,
+      "D": 64,
+      "repair_degree": 192,
+      "inert_primes": [
+        7,
+        17,
+        19,
+        29,
+        31
+      ],
+      "repair_denominator": 4131621304321,
+      "prefix_small_prime_clear": true,
+      "first_restoration_for_p_gt_2sqrtZ": true
+    },
+    {
+      "N": 180,
+      "D": 64,
+      "repair_degree": 192,
+      "inert_primes": [
+        17,
+        19,
+        29,
+        31,
+        41,
+        43,
+        53
+      ],
+      "repair_denominator": 736174537086627469009,
+      "prefix_small_prime_clear": true,
+      "first_restoration_for_p_gt_2sqrtZ": true
+    },
+    {
+      "N": 300,
+      "D": 128,
+      "repair_degree": 384,
+      "inert_primes": [
+        17,
+        19,
+        29,
+        31,
+        41,
+        43,
+        53,
+        67,
+        79,
+        89
+      ],
+      "repair_denominator": 163367097530486396175876931560361,
+      "prefix_small_prime_clear": true,
+      "first_restoration_for_p_gt_2sqrtZ": true
+    },
+    {
+      "N": 600,
+      "D": 256,
+      "repair_degree": 768,
+      "inert_primes": [
+        17,
+        19,
+        29,
+        31,
+        41,
+        43,
+        53,
+        67,
+        79,
+        89,
+        101,
+        103,
+        113,
+        127,
+        137,
+        139,
+        149,
+        151,
+        163,
+        173,
+        197,
+        199
+      ],
+      "repair_denominator": 816863151337505460784901947768587297594820788465356208856935956571034241190915456409,
+      "prefix_small_prime_clear": true,
+      "first_restoration_for_p_gt_2sqrtZ": true
+    }
+  ],
+  "all_assertions_pass": true
+}

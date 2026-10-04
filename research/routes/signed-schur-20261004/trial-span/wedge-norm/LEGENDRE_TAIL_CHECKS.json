@@ -1,0 +1,12 @@
+{
+  "scope": "symbolic identities and constant arithmetic only; no finite k or prime scan",
+  "cpu_affinity_requested": "core3 via taskset -c 3",
+  "ratio_identity": "(k + l)*(k + l - 1)/l**2",
+  "ratio_identity_exact": true,
+  "gram_transform_identity_exact": true,
+  "C_J": 11.82836275165915,
+  "eta": 5.545177444479562,
+  "new_actual_norm_detD_quadratic_upper": 18.111548058838736,
+  "original_denominator_budget_with_only_this_arch_improvement": 330.1115480588387,
+  "all_checks_passed": true
+}

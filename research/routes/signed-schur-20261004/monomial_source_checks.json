@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "scope": "One N12 k1 minimal-interior 5x5 block; not the n=13 analytic family",
+  "canonical_denominators": [
+    "1-sqrt(3)t+t^2",
+    "1+sqrt(3)t+t^2"
+  ],
+  "negative_half_period_shift": 6,
+  "reference_offsets": [
+    1,
+    7
+  ],
+  "internal_values": [
+    "10/9 - sqrt(3)/4",
+    "sqrt(3)/64 + 130/3969"
+  ],
+  "homogeneous_degree": 3,
+  "zero_direction": 0,
+  "block_identity": true,
+  "shifted_Rodrigues_checks": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      5
+    ]
+  ]
+}

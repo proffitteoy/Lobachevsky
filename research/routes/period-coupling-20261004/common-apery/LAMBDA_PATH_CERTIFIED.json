@@ -1,0 +1,178 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Fraction; floating point only proposes candidate boxes",
+  "segments": 1624,
+  "node_disks": 4875,
+  "cut_crossings": [
+    {
+      "cut": "positive",
+      "direction": "lower_to_upper",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 490,
+      "branch": 0,
+      "t_interval": [
+        "10644260015518956535551/50000000000000000000000",
+        "10722872356292834320551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "positive",
+      "direction": "lower_to_upper",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 533,
+      "branch": 2,
+      "t_interval": [
+        "14115939131817102315551/50000000000000000000000",
+        "14198526836623536040551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "positive",
+      "direction": "lower_to_upper",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 558,
+      "branch": 1,
+      "t_interval": [
+        "16201304038720889600551/50000000000000000000000",
+        "16285600631179940195551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "negative",
+      "direction": "upper_to_lower",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 600,
+      "branch": 0,
+      "t_interval": [
+        "19808059549132249375551/50000000000000000000000",
+        "19895883090256021655551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "positive",
+      "direction": "lower_to_upper",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 679,
+      "branch": 0,
+      "t_interval": [
+        "27271661388501211735551/50000000000000000000000",
+        "27376090396190801870551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "negative",
+      "direction": "upper_to_lower",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 786,
+      "branch": 0,
+      "t_interval": [
+        "36140220335002824350551/50000000000000000000000",
+        "36189596712597557380551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "negative",
+      "direction": "upper_to_lower",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 786,
+      "branch": 1,
+      "t_interval": [
+        "36140220335002824350551/50000000000000000000000",
+        "36189596712597557380551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "interval01",
+      "direction": "upper_to_lower",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 786,
+      "branch": 2,
+      "t_interval": [
+        "36140220335002824350551/50000000000000000000000",
+        "36189596712597557380551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "positive",
+      "direction": "lower_to_upper",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 1068,
+      "branch": 0,
+      "t_interval": [
+        "45385675164264535815551/50000000000000000000000",
+        "45417065661996122185551/50000000000000000000000"
+      ]
+    },
+    {
+      "cut": "interval01",
+      "direction": "lower_to_upper",
+      "box": [
+        "0",
+        "1"
+      ],
+      "segment": 1264,
+      "branch": 1,
+      "t_interval": [
+        "49605702116296784404551/50000000000000000000000",
+        "49613203223072818303051/50000000000000000000000"
+      ]
+    }
+  ],
+  "final_matrices": [
+    [
+      5,
+      -4,
+      -6,
+      5
+    ],
+    [
+      5,
+      8,
+      -2,
+      -3
+    ],
+    [
+      -3,
+      2,
+      -2,
+      1
+    ]
+  ],
+  "relative_matrix": [
+    73,
+    60,
+    -28,
+    -23
+  ],
+  "max_Rouche_lhs_over_rhs_upper_rounded": "161257/200000",
+  "min_puncture_margin_lower_rounded": "8051/1000000",
+  "b_root_disk_rouche_ratio_upper_rounded": "507/100000",
+  "runtime_seconds": 217.83
+}

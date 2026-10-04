@@ -1,0 +1,94 @@
+{
+  "pass": true,
+  "parameters": {
+    "p": 61,
+    "m": 5,
+    "r": 1,
+    "k": 6,
+    "z": 8
+  },
+  "cases": [
+    {
+      "a": 0,
+      "positive_corner_dimension": 12,
+      "corner_response_boundary_assertions": 5496
+    },
+    {
+      "a": 6,
+      "positive_corner_dimension": 12,
+      "corner_response_boundary_assertions": 5496,
+      "W_generator_terms": [
+        [
+          [
+            60,
+            36
+          ],
+          23
+        ],
+        [
+          [
+            72,
+            36
+          ],
+          24
+        ],
+        [
+          [
+            60,
+            24
+          ],
+          47
+        ],
+        [
+          [
+            72,
+            24
+          ],
+          57
+        ],
+        [
+          [
+            60,
+            12
+          ],
+          59
+        ],
+        [
+          [
+            72,
+            12
+          ],
+          43
+        ],
+        [
+          [
+            60,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            72,
+            0
+          ],
+          9
+        ]
+      ],
+      "W_formula_boundary_radical_assertions": 237,
+      "c_coefficients": [
+        23,
+        47,
+        59,
+        1
+      ],
+      "c_chain_indices": [
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "scope": "Same single previously fixed r1 case, both offsets; exact moment checks for all proposed corner and W response/boundary/radical identities; no prime scan"
+}

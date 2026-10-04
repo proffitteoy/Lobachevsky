@@ -21,6 +21,10 @@
 
 Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、量子及几何路线继续可复用，见[方法总览](methods-overview.md)。本轮没有更换 MAIN 的构造。
 
+## N12 的整数 tensor Jacobi 候选（2026-10-04）
+
+[全阶构造、逐行分母因子与复现](routes/tensor-jacobi-20261004/README.md)保留原 period，建立两层 tensor 余式同构、2k−3 维实际内部及完整代数 Schur 辅助数。在指定关系假设下，其精确衰减系数为 4log2+8G/π≈5.105076；全部有限处的安全分母 Norm 上界为 (240+16G/π)k²+o(k²)≈244.664974k²。逐行清整在同一完整 Z/U 上给出 logF=6k²+o(k²) 的显式共同因子，所有顶部和 detD 新素数均保留。**仍无正预算，不替换 MAIN，也不完成原猜想。** 新族的分母费用与解析门槛同时降低，不能单独按绝对常数比较证明距离。
+
 ## 后续贡献的交付位置
 
 在[推进接口](../docs/research-main-direction-action.md)选择固定对象。原 Rodrigues 接入完整子列估计；Mellin 接入同一 m=0 商的真实分母门槛；transport 接入原 source 的实际配对、word 和全费用。已补齐的非零性与 source closure 不再列为待证。
@@ -34,3 +38,17 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 - 原 Rodrigues 的稀疏获胜阶限制不排除无限稀疏子列；整个整数的高度收费未解决选带费用。
 - Mellin 的压缩满秩只限制参考 Jacobi 边界修正的直接移植；Brown cofactor module 的费用仍不能冒充该商的 scalar 分母。
 - 全字词的齐次盲区与固定有限探针目录的有理盲区有不同量词；均不是主猜想反例。两奇素数 rectangular 唯一性仍须保留 corrected distribution coupling。
+
+
+## 2026-10-04 已发布的完整辅助数研究
+
+本次候选统一收录于 `research/routes/`，源稿、固定精确检查、依赖和公开文件哈希随同提交。以下各项属于不同辅助数或不同条件接口，不能把常数或局部因子跨族相加。
+
+- [正核、stripe、terminal 与试探空间总入口](routes/signed-schur-20261004/README.md)：半周期正核、实际共同 border、全部有限处和符号嵌入接口
+- [素数分层和 trial 阶段索引](routes/signed-schur-20261004/TERMINAL_AND_TRIAL_STATUS.md)：逐项给出证明范围、prime 类、剩余高 Smith 层，以及 integer/native/tangential/general 各构造的依赖
+- [连续内部与真实分母理想](routes/parity-denominator-20261004/README_ZH.md)：q-free 内部、Newton 最小共同理想及 q=0 对统一估计的限制
+- [原商规范化 prime-mass 必要条件](routes/normalized-prime-mass-20261004/README.md)：N12 的 18n³ 二择只约束总抵扣需求，不提供所需分母上界
+- [共同周期、多源外积与 moving Hankel 总入口](routes/period-coupling-20261004/README.md)：共同 Apéry 模型、精确 type、PV 独立性、Frobenius 筛、实际非零 Hankel，以及全局解析和指定路线的精确边界；包含无损分片的完整路径证书
+- [张量 Jacobi 族](routes/tensor-jacobi-20261004/README.md)：实际全素数上界约244.665、条件解析率约5.105，完整逐行因子确实同时除分子和分母
+
+整数 Jacobi common-interior 族的完整上界约318.112，对应条件解析率约11.828；其真实内部 determinant 的 Arch 主率已确定。上述两条完整上界均未达到矛盾门槛。原猜想、N12 线性无关性与指定关系下的充分共同理想约消仍未证明。

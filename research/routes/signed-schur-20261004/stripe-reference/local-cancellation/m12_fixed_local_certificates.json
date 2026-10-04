@@ -1,0 +1,228 @@
+{
+  "scope": "Fixed M12 k1 p7 actual stripe source checks and one fixed p23 one-kick identity. No asymptotic inference.",
+  "source_checks": [
+    {
+      "residue_p2T_mod_p": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "response_integral": true,
+      "remaining_precision_exponent": 54,
+      "M": 12,
+      "k": 1,
+      "a": 0,
+      "p": 7,
+      "precision": 60,
+      "dimension": 15,
+      "D_pivots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "F_pivots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "b_valuation": -6,
+      "D_residue_rank": 9,
+      "F_residue_rank": 12
+    },
+    {
+      "residue_p2T_mod_p": [
+        [
+          [
+            5,
+            5
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "response_integral": true,
+      "remaining_precision_exponent": 60,
+      "M": 12,
+      "k": 1,
+      "a": 6,
+      "p": 7,
+      "precision": 60,
+      "dimension": 15,
+      "D_pivots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "F_pivots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "b_valuation": -6,
+      "D_residue_rank": 15,
+      "F_residue_rank": 18
+    }
+  ],
+  "one_kick_check": {
+    "M": 12,
+    "k": 2,
+    "p": 23,
+    "z_mod_p": 7,
+    "d": 12,
+    "blocks": [
+      {
+        "a": 0,
+        "c": 10,
+        "m": 12,
+        "unit_block_size": 11,
+        "remaining_chain_radical": 2,
+        "schur_residue": 1
+      },
+      {
+        "a": 6,
+        "c": 4,
+        "m": 12,
+        "unit_block_size": 5,
+        "remaining_chain_radical": 8,
+        "schur_residue": 22
+      }
+    ]
+  },
+  "joint_mixed_sign_result": {
+    "hypothesis": "q1*q5<0 and gcd(q1,q5)=1",
+    "b_valuation": -6,
+    "coefficient_map_determinants_mod7": [
+      6,
+      2,
+      2
+    ],
+    "q_scan_performed": false
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "fixture": {
+    "k": 2,
+    "r": 1,
+    "p": 43,
+    "D": 2,
+    "source_q": [
+      1,
+      -2
+    ],
+    "place": "inert; F_43[sqrt(3)]"
+  },
+  "basis": "1,sqrt(3)",
+  "B": [
+    [
+      [
+        31,
+        37
+      ],
+      [
+        12,
+        32
+      ]
+    ],
+    [
+      [
+        12,
+        32
+      ],
+      [
+        10,
+        5
+      ]
+    ]
+  ],
+  "E": [
+    [
+      [
+        29,
+        6
+      ],
+      [
+        5,
+        38
+      ]
+    ],
+    [
+      [
+        13,
+        30
+      ],
+      [
+        20,
+        20
+      ]
+    ]
+  ],
+  "G": [
+    [
+      [
+        30,
+        36
+      ],
+      [
+        6,
+        42
+      ]
+    ],
+    [
+      [
+        6,
+        42
+      ],
+      [
+        3,
+        10
+      ]
+    ]
+  ],
+  "G_inverse": [
+    [
+      [
+        24,
+        6
+      ],
+      [
+        24,
+        2
+      ]
+    ],
+    [
+      [
+        24,
+        2
+      ],
+      [
+        39,
+        3
+      ]
+    ]
+  ],
+  "boundary_Schur": [
+    [
+      [
+        35,
+        3
+      ],
+      [
+        2,
+        25
+      ]
+    ],
+    [
+      [
+        2,
+        25
+      ],
+      [
+        0,
+        20
+      ]
+    ]
+  ],
+  "boundary_Schur_inverse": [
+    [
+      [
+        9,
+        10
+      ],
+      [
+        20,
+        13
+      ]
+    ],
+    [
+      [
+        20,
+        13
+      ],
+      [
+        21,
+        39
+      ]
+    ]
+  ],
+  "active_boundary_R": [
+    9,
+    0
+  ],
+  "active_boundary_R_inverse": [
+    24,
+    0
+  ],
+  "high_H0": [
+    27,
+    0
+  ],
+  "high_H0_inverse": [
+    8,
+    0
+  ],
+  "full_border_factorization_verified": true,
+  "conclusion": "The true even-D regular border is a unit at the inert place. No parity/inert-place automatic next plus layer. No positive-density assertion.",
+  "largest_inverse_size": 2,
+  "no_prime_rank_or_determinant_scan": true,
+  "core_affinity": [
+    3
+  ],
+  "seconds": 0.3287332057952881
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "One M12 k1 signed (+,-) Schur identity with minimal one-dimensional internal block per source; not the n=15 analytic family and not an asymptotic test",
+  "degree_of_b": 3,
+  "dimensions": {
+    "boundary": 3,
+    "each_internal": 1,
+    "full": 5
+  },
+  "D_exact": [
+    "409/45 - 27*sqrt(3)/8",
+    "23*sqrt(3)/8 + 103/15"
+  ],
+  "b_zero_direction": 0,
+  "homogeneous_coefficient_count": 4,
+  "rational_field_only": true,
+  "source_quadratic_identity": true,
+  "nonsymmetric_block_determinant_identity": true
+}

@@ -1,0 +1,47 @@
+{
+  "point": {
+    "p": 37,
+    "m": 3,
+    "r": 1,
+    "k": 4
+  },
+  "no_matrix_determinants_computed": true,
+  "no_prime_scan": true,
+  "source_results": [
+    {
+      "A": 1,
+      "n": 201,
+      "terminal_count_each_embedding": 36,
+      "h1_count_each_embedding": 22,
+      "known_baseline_each_embedding": 94,
+      "row_clearer_product_bits": 42522,
+      "exact_height_upper_numerator_bits": 77667,
+      "exact_height_upper_denominator_bits": 1,
+      "log_height_upper": 53834.53999765501,
+      "log_reduced_upper": 53155.6874300779,
+      "uniform_bound_hmax_each_embedding": 14722,
+      "height_floor_certified_by_integer_comparison": true,
+      "all_p_unit_clearers_verified": true
+    },
+    {
+      "A": 7,
+      "n": 201,
+      "terminal_count_each_embedding": 38,
+      "h1_count_each_embedding": 22,
+      "known_baseline_each_embedding": 98,
+      "row_clearer_product_bits": 45829,
+      "exact_height_upper_numerator_bits": 83525,
+      "exact_height_upper_denominator_bits": 1,
+      "log_height_upper": 57894.65520453416,
+      "log_reduced_upper": 57186.91529365589,
+      "uniform_bound_hmax_each_embedding": 15839,
+      "height_floor_certified_by_integer_comparison": true,
+      "all_p_unit_clearers_verified": true
+    }
+  ],
+  "logical_countermodel": {
+    "H": 9,
+    "positive_schur": true,
+    "exact_schur_valuation": -5
+  }
+}

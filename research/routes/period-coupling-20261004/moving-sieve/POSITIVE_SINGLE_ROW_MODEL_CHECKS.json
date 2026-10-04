@@ -1,0 +1,29 @@
+{
+  "exact_rational_certificates": {
+    "y_star_open_interval": [
+      "1.4608377915650231317027569233603",
+      "1.4608377915650231317027569233604"
+    ],
+    "b_star_open_interval": [
+      "0.0538433925930442919676777703814",
+      "0.0538433925930442919676777703815"
+    ],
+    "sinh_over_y_lo_upper_lt_exp_one_third_lower": true,
+    "sinh_over_y_hi_lower_gt_exp_one_third_upper": true,
+    "b_lo_times_exp_2y_hi_upper_lt_one": true,
+    "b_hi_times_exp_2y_lo_lower_gt_one": true,
+    "exp_series_terms_0_through": 100,
+    "sinh_over_y_series_terms_0_through": 70
+  },
+  "illustrative_high_precision_values": {
+    "y_star": "1.4608377915650231317027569233603218152769271278076955268483605549",
+    "L_star": "2.9216755831300462634055138467206436305538542556153910536967211097",
+    "b_star": "0.053843392593044291967677770381410987528620622703956728308791706783",
+    "b_one_third_C2": "0.86602540378443864676372317075293618347140262690519031402790348973",
+    "b_one_third_C_infty": "0.82395921650108226854643392769189427848561791836706208880102075023",
+    "b_one_third_loss_infty": "0.049793208609191447545275170912419722966416825830462040239113488114",
+    "b_one_third_per_jet_margin_infty": "0.28354012472414188578805816242091361036691650750287129309421984522",
+    "b_one_third_P11_loss": "0.049377627117722360767518031005083880953826966783363509393211174686"
+  },
+  "scope": "single-row normalized model comparison; not CDT or a uniform auxiliary theorem"
+}

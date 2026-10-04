@@ -1,0 +1,23 @@
+{
+  "scope": "only existing K1/K2 degrees; no prime scan",
+  "cases": [
+    {
+      "K": 1,
+      "eigen_lattice_index": 1,
+      "dyadic_bound": 1,
+      "plus_recovery_det": 36,
+      "minus_recovery_absdet": 36,
+      "all_exact_identities_pass": true
+    },
+    {
+      "K": 2,
+      "eigen_lattice_index": 1,
+      "dyadic_bound": 1,
+      "plus_recovery_det": 8000,
+      "minus_recovery_absdet": 5600,
+      "all_exact_identities_pass": true
+    }
+  ],
+  "seconds": 0.26821160316467285,
+  "all_assertions_passed": true
+}

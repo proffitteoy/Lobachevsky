@@ -1,0 +1,526 @@
+{
+  "date": "2026-10-04",
+  "scope": "Common-Apery foundations, completed CDT proof certificates, and lossless rational path shards; follows stage A.",
+  "files": [
+    {
+      "path": "research/routes/period-coupling-20261004/README.md",
+      "bytes": 7032,
+      "sha256": "9be269a764af90c7676fb920a8abc1cd0894bbed3df7549849867ae833e2f3cc"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/C4_EXACT_CHECKS.json",
+      "bytes": 1136,
+      "sha256": "c14ef0dd5c07cf7b8d67d5b9aa6846c32f9c6f0fc6956c31e55abf7cd6eaa734"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/C4_LEVEL24_UPGRADE_ZH.md",
+      "bytes": 7043,
+      "sha256": "8752ab2b993882507d11d54adeb0174b85828faefd77298740965395c49c941b"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/COMMON_APERY_GERM_ZH.md",
+      "bytes": 11547,
+      "sha256": "f514661c95ace7af1954be88660227ec63f47108c8f27c7eb74789538c099fd6"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/CORE_PERIOD_AND_MONODROMY_LEMMAS_ZH.md",
+      "bytes": 5350,
+      "sha256": "a943f9ac8cf3b48818a5b8d69f0151987db6fdfe31da7b7418aa23d46dbee660"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/CRITICAL_COCYCLE_EXACT.json",
+      "bytes": 762,
+      "sha256": "ff140d7ae1f7b4c88411982e169a00dc6ea120525b3b4aaba2328ba574365163"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/ETA_UNIT_AUXILIARIES_ZH.md",
+      "bytes": 6125,
+      "sha256": "7e456d9ea4b012a1cc9622441d1f88b61417f640480b62cee9b559fdd8ca7745"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/EXACT_CHECKS.json",
+      "bytes": 2060,
+      "sha256": "7d0a3270f99bda29cad8efac0225d9c35e195b576a5789804de703336f3402c9"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/LAMBDA_PATH_CERTIFICATION_ZH.md",
+      "bytes": 7734,
+      "sha256": "65b24976b6abdcba990a48758b44d92e9b73f673bf5a3a05ac7f019ef59eb042"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/LAMBDA_PATH_CERTIFIED.json",
+      "bytes": 3735,
+      "sha256": "f4178dbc552589ab981d5628d0d4742f3d4dda6348106f0795a40c25b3b886a3"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/MIXED_LOG_INDEPENDENCE_ZH.md",
+      "bytes": 2927,
+      "sha256": "4be62f252fb9c554cc23061884a4d169995a8c750ecf1858f52b72337a5ecd2a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/ORDINARY_CRITICAL_TRACE_DIAGNOSTIC_ZH.md",
+      "bytes": 5800,
+      "sha256": "52918b0d2cc9991875aa20d913dc650d1e331ec39eddab8b19de6969517886bf"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/P3_COORDINATE_EXACT.json",
+      "bytes": 500,
+      "sha256": "135d03888aad6a3287fafaa5708387bb9e958b85b7b3dae19132c48417acffe7"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/P3_GLOBAL_CUBIC_COORDINATE_ZH.md",
+      "bytes": 6945,
+      "sha256": "181e099f9caddd4a426420257500f406cb0b6ff8f57c08f1e9c72ab349447c32"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/PUBLIC_CERTIFICATE_STORAGE_CHECK.json",
+      "bytes": 489,
+      "sha256": "39b09d6ea36485688cd2bffce8f4c6d53507b80b75a6d9e0195d8e10b9df6f71"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/RESOLVENT_SPHERE_GEOMETRY_ZH.md",
+      "bytes": 2792,
+      "sha256": "9ff6aaf526f15991dc07c8715c67b08116b0a4b6280ed9d22a5deb90d01c86f8"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/RETURN_CUSP_HOLOMORPHY_ZH.md",
+      "bytes": 5654,
+      "sha256": "1aebc183784659d0102983ed1c1b4c2b02a83549c2493496356deb45698980e9"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/RETURN_CUSP_PERIOD_OBSTRUCTION_ZH.md",
+      "bytes": 4694,
+      "sha256": "c6b6abc86b6fbaaefa33c96be900a0c14ac07e7043fea7e06449802e37c2afb1"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/RETURN_HOLOMORPHY_EXACT.json",
+      "bytes": 536,
+      "sha256": "6488e89d2a9a15e8daea1282e20b47b43ed3c29548b305ef8976fde85779dbfd"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/TRACE_PERIOD_REFINED.json",
+      "bytes": 2050,
+      "sha256": "34dcf6114ff32b66fc423555e993afbd2ba5c629ee138983cd5ae4a85132e401"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/certify_critical_cocycle.py",
+      "bytes": 2132,
+      "sha256": "2e83fa9b86bb0a53676b5259be7fef3ecb5a49a12233e3c14e0afacb9175d7a4"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/certify_lambda_path.py",
+      "bytes": 10616,
+      "sha256": "44ce099a2565852ef0c08b8773790289a94105da6e7bdd3810e63faf29e7f1b4"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/check_c4_series.py",
+      "bytes": 1434,
+      "sha256": "c1073b130de5bf86465aa28b377ca83ea9aa863ec84a39c09578e6d902e934b1"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/check_return_holomorphy.py",
+      "bytes": 1378,
+      "sha256": "b63d7b491e609b78046f400597652ab37de74aafc06ac9093996dd3442a8970f"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/check_return_transport.py",
+      "bytes": 1468,
+      "sha256": "83f35c0dc6261def88e907228ad2d54cc722430c651b6e5a85e8dae1a289181e"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/check_series.py",
+      "bytes": 2991,
+      "sha256": "18a67443f89243c980e4ef26116ac87a794d4cd83a0b7ba5334d153dfd11faff"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/cocycle.py",
+      "bytes": 1834,
+      "sha256": "3d0f8279b254e9c15ad0ba0bcb9f3df9fb4bf39074925714478ea57b27c61cc3"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/derive.py",
+      "bytes": 1729,
+      "sha256": "236a755e6468b011731999137a3c31d019bb85ce94d95f4d99ceebd07308478f"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/derive_c4.py",
+      "bytes": 1980,
+      "sha256": "9904c198e5ba0ee4940bdecbb65c7ae64c2115ccf86e5f70ab61cfb41e49b3b0"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/derive_eta_units.py",
+      "bytes": 1288,
+      "sha256": "b8d186a95a5c8f3afebde5032adaad37775081ee9ee655a42794c85872ead231"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/derive_p3_coordinate.py",
+      "bytes": 2479,
+      "sha256": "5d8b3f4d93969ef11526468a2fa6b5eb9db3dadb36218b47756a00d2ba6e51b7"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/eta_aux.py",
+      "bytes": 459,
+      "sha256": "75e97e201d4557c39d2da83da03254043b7f17594e589a9ed3e89e4ba36ae7a3"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/c4-operator-results.json",
+      "bytes": 310,
+      "sha256": "c368043952f2c1b86306756f37a445408d60f0f5a347b0c196f38168307d485a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_c4_operator.py",
+      "bytes": 1466,
+      "sha256": "27172284d920a24c2e06e60b5a6362f5d7f36cfe6484e4140a151722a8d297f5"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_cocycle_boundary.py",
+      "bytes": 1792,
+      "sha256": "f8e5459ef69d01257e57f553e56ea7e3bf1df25c33e705d61af466b2b5524caf"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_core.py",
+      "bytes": 2857,
+      "sha256": "8945f5962430b66826f69366248a7f53096cbc4419f6d2a8cd89c2da8fb716fb"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_cubic_resolvent.py",
+      "bytes": 1588,
+      "sha256": "76a684fe64b7a2bdbb49f7d6fe41c8de2c0d8b7d78c1a2aa077596c2df3f7eef"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_eta_units.py",
+      "bytes": 2475,
+      "sha256": "a7b9e2b6fc7916abdc667d58a2858a1ace6383c52205d3e9bf53d71320154096"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_fifteen_fee.py",
+      "bytes": 2392,
+      "sha256": "f473e3ab21093ec9ae63976734409c7f25b0c2e3df7eab4beef7831b48cb59ef"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_fifteen_primal.py",
+      "bytes": 2054,
+      "sha256": "20c2934caac06bf0687fc0dd7292e6533a51c7bcc790fd5619b2b23084bbe3d3"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_local_trace_descent.py",
+      "bytes": 1193,
+      "sha256": "4c3753e61d25d500498f85c5f30e40b2b769a0ebe7286f6596246ca2bc2b2c9f"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_rational_log_aux.py",
+      "bytes": 1219,
+      "sha256": "e8f5a1196c4a559e8f8430190e8a35d65a0ac3c3461ce52fdeb85da51c6220d2"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/check_trace_denominator.py",
+      "bytes": 1891,
+      "sha256": "ca3bd081c413318c3ece9c47b4e2f544223984ae24a7d5bb99123afa54549c70"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/cocycle-boundary-results.json",
+      "bytes": 881,
+      "sha256": "dcd5b8fc777f71bc758c98b54e0b741df2eb23e5999f99acb135505312e46892"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/core-results.json",
+      "bytes": 650,
+      "sha256": "ddb1a4377b5a6968d58f8d72e090fa995a8fc01571b32bee602b2296fcbd5505"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/cubic-resolvent-results.json",
+      "bytes": 677,
+      "sha256": "b3a85637a64acb7da99d8912c7999ddf983ad6b56a328304e970f2a24231bdff"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/eta-unit-results.json",
+      "bytes": 702,
+      "sha256": "281b3206a04aeb8b4891e2098048118e3079ace89ecdec71b6dc9873881a2c33"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/fifteen-fee-results.json",
+      "bytes": 905,
+      "sha256": "04d08d536825a6aa34c4197081605e426ebd8a22921c3bb6ef9d822f530b9d8e"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/fifteen-primal-results.json",
+      "bytes": 329,
+      "sha256": "b9ea2ffa9dc52d47d035397294b304edcdb77f56146d02513f016f95cdcfdac8"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/local-trace-descent-results.json",
+      "bytes": 367,
+      "sha256": "185dfe661a6712a4dff212c5fb907ad5932eb67abfeaaa48bb79875cd7f052fb"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/rational-log-aux-results.json",
+      "bytes": 321,
+      "sha256": "b5ea8c5f0beed59bcbfaf8eb3e4607a7331f57ef1a430621d45862591c265426"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/independent/trace-denominator-results.json",
+      "bytes": 2970,
+      "sha256": "29e7936416b893fa34feb10baa79ac66a9106f41d11aca25ca2486e7c28aa577"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/isogeny-tower/TOWER_ALGEBRA_EXACT.json",
+      "bytes": 463,
+      "sha256": "9c8d16b03b43ad0b68ed6a9e1eedb953d16b6115cba436ce067a70088aa95027"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/isogeny-tower/TOWER_CUSPS_EXACT.json",
+      "bytes": 26147,
+      "sha256": "59cc60b7e7f7ec4b325c99fc030ac6a5bf7b9bcac0d4291b18bd2993d0fed40e"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/isogeny-tower/TOWER_ENTRY_ZH.md",
+      "bytes": 9615,
+      "sha256": "c924e23d551f8da58b31ad35f967f578c80e6783f5b2980560951fa79cb4e34f"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/isogeny-tower/TOWER_SERIES_EXACT.json",
+      "bytes": 1977,
+      "sha256": "81c272a7223fecd48c39304cc46cbe5d05207a981efedf2f220c4de2d3893d0f"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/isogeny-tower/check_tower_algebra.py",
+      "bytes": 1563,
+      "sha256": "cf9a0e73c52fecd024bf405a2814e8b44066e32dbd645dbde05e86c4182612d2"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/isogeny-tower/check_tower_cusps.py",
+      "bytes": 1584,
+      "sha256": "a63288034f9bed3d007b6ad73df2703784c83899655f2556242517f74f18b44b"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/isogeny-tower/check_tower_series.py",
+      "bytes": 2602,
+      "sha256": "68bb7909677a4f46b0f79a843fc875ccb88df8075b6ce2b32a6cda16f1957da2"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/INDEX.json",
+      "bytes": 4956,
+      "sha256": "55b6a0a9281b1842ad1e7a26054a31aed3addb96f3d5ce72926f3ef06293d752"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/nodes-000.json",
+      "bytes": 139359,
+      "sha256": "6d6055fcf02f5cd87311c2ae8a1795f4f8dc462ebb098117c4a7af66a8aac2ea"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/nodes-001.json",
+      "bytes": 139669,
+      "sha256": "ef97d370389f9acab7ff41f2052745f84e3038b26007a90388ce3286e8310e45"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/nodes-002.json",
+      "bytes": 139995,
+      "sha256": "76fb1b8ef21466156dd503e268a8a0196423dbd2c2620bea92a246882bc54a1d"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/nodes-003.json",
+      "bytes": 139768,
+      "sha256": "e54d5185662c06c372d47ba54323b6a1b2cd2ea9174ccfcd4c4fd953dcf0081e"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/nodes-004.json",
+      "bytes": 139974,
+      "sha256": "30e14eee10f722b129ed314932c4a9219c1aa365bafcfdba2db25f8a25f004fd"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/nodes-005.json",
+      "bytes": 139564,
+      "sha256": "87d60c51ec2fb53a44ff6ab94ff2cd9dbf3fd43b41f145edeb62c3727849c0a1"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/nodes-006.json",
+      "bytes": 139656,
+      "sha256": "96465b1a338374c15c9abdc710c5ed0616f30d31c5220c678562309c8db94ef0"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/nodes-007.json",
+      "bytes": 71754,
+      "sha256": "6d9468ac6d8ef8898e881db478385b01a1f6c67eb23a51315a61073b48588e3a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-000.json",
+      "bytes": 139816,
+      "sha256": "2d1481496790412a7e0e321047d1762a712228e4461511373c80842055a3ec35"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-001.json",
+      "bytes": 139445,
+      "sha256": "019565010963934321f25ea95ca1be658b1311b1fd1f978bbdce5da32f9fbb41"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-002.json",
+      "bytes": 139648,
+      "sha256": "74447cad41d68acfe80bb7d63a401802464d194289ba6ef5e2972be74b06e2cf"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-003.json",
+      "bytes": 139326,
+      "sha256": "fe507bae87f446720abe4903130130533d5ad1dbf76a2c881faae1ab214d28ee"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-004.json",
+      "bytes": 139276,
+      "sha256": "72e0b3d9098f19b79ed75739a219d8861a718d440222bf1869a37b1e90c1a0df"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-005.json",
+      "bytes": 139434,
+      "sha256": "f5247b623a2573039f0c985e138783ae431bc56f39f9bfb85537c8ed17171d30"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-006.json",
+      "bytes": 139744,
+      "sha256": "ad91c983295ce213f782c51db7a7e4061737c1b3c942ba903f2a19fccbef8217"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-007.json",
+      "bytes": 139537,
+      "sha256": "8e1baa1bb80a78c296c5b706c4bdecbd21776837ffe6ce90d5fb241a6762418c"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda-certificate-data/segments-008.json",
+      "bytes": 92170,
+      "sha256": "5b7746bc7fa828dc923937706bec2cd08aae80f7491b8e52ed6f9d0ab2578363"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/lambda_certificate_data.py",
+      "bytes": 1327,
+      "sha256": "905275ad069dba2b241812d29c5eb2f3625dd546f6dac5c923b658a9c8e47b78"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/moving-family/FINITE_JET_SOURCE_FILTER_ZH.md",
+      "bytes": 4075,
+      "sha256": "368766e6db1efa77ae2ce4a9a019e39aae8c59ee1acf126a6fe22c031f0de6ed"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/C4_LOG_POWERS_REFINED.json",
+      "bytes": 25532,
+      "sha256": "f77eefb7d18eae98f25b37aeacd6b4c48c6a47027f17b5a56d5d0970b31b0c9b"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/EXACT_PRIMAL_OPTIMALITY.json",
+      "bytes": 8809,
+      "sha256": "03a53cea622f4b49c09fe3282e196ed8dcdd27ef7754192fde87b413eeb769bd"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/FEE_VERIFICATION.json",
+      "bytes": 248,
+      "sha256": "76641a012bc8ac7aeb93eca943b07343c50dbe35b4bc333732c4eefb5233c72e"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/FIFTEEN_FUNCTION_C4_BUDGET_ZH.md",
+      "bytes": 7918,
+      "sha256": "08e5ba8f9645d524ff46bffbcdf2116c7196cfa06545db99dcd37195d007d16a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/NUMBER_FIELD_RELAXED_CDT_ZH.md",
+      "bytes": 5002,
+      "sha256": "a0b8eba9bbf29ac0ede5893003d95dc84c9a0e4b573911376c1b5767362ed9c7"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/SAME_RANK_AUXILIARY_DOMINANCE_ZH.md",
+      "bytes": 2853,
+      "sha256": "c4483556b148b34bea878d066c73a82cd095e83dac05f95ef5b526ce49400871"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/SHARP_FIXED_FIFTEEN_PROFILES_ZH.md",
+      "bytes": 5098,
+      "sha256": "19c43ada20940abd70b92614e87a42a600d1de3d5f0030d5ec856fba314b4c52"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/certify_transport_optimality.py",
+      "bytes": 2397,
+      "sha256": "647886302f6461553b145c04c912a142a12e00e309df21539ed9283aa29c2679"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/verify_transport_certificate.py",
+      "bytes": 2264,
+      "sha256": "f096f6837fd8d0942e88c7f0a38952803b3d8f159363c0270d3702ed3eee053a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/ARITHMETIC_WINDOW_LOG_AUXILIARIES_ZH.md",
+      "bytes": 7014,
+      "sha256": "4a94a426830d17101729483f375cb17106602007969dfd0712a323cd2b70d59a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/RATIONAL_RESOLVENT_TRACE_ZH.md",
+      "bytes": 5460,
+      "sha256": "96d4aef7eaadced484be38c773eeac83d26c466c278ede0226869f81e7357206"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/SHARP_TRACE_DENOMINATOR_ZH.md",
+      "bytes": 4562,
+      "sha256": "bc5f1de9f6098db762d0fb49648572009838ab6cdbed12fbcb670bca55534071"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/TRACE_SERIES_EXACT.json",
+      "bytes": 4102,
+      "sha256": "89d1016c8551c448ee758751789d217a7513328210fad07ad0d949447356874b"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/check_norm_log.py",
+      "bytes": 640,
+      "sha256": "21183ed654bfd6ca0d8e6e2afcb15dcc0a329198531942b519249b5f6e303d4a"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/check_trace_series.py",
+      "bytes": 1222,
+      "sha256": "def4c8affd03613112f3a867ceaf4aa2d0310b35ae8b983a3eae50362618cc59"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/derive_resolvent_param.py",
+      "bytes": 686,
+      "sha256": "e06f321fbd9d74612b2124bbc935e08ba5d16a16f799b0eeffb77ef84c21d45d"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/derive_resolvent_param2.py",
+      "bytes": 850,
+      "sha256": "83b7a57660101b3cfce046e527588e04520b4035b2218512611c457dfdb6d760"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/prove_critical_jet_obstruction.py",
+      "bytes": 916,
+      "sha256": "a59d132da13ce8a00c2b5671c243ca1b83f8289f4eb286747f42f5499479dca6"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/sparse-period-family/M31_INDEPENDENT_VERIFICATION.json",
+      "bytes": 382,
+      "sha256": "db0445b75185b6445ec745b4f79e7fba8fc33e0b04ec7e6ccb280a0d86ad91e6"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/sparse-period-family/M31_SPARSE_FEE_CERTIFICATE.json",
+      "bytes": 106796,
+      "sha256": "6a97af38b9017f35221d22d7ecc7340de897f9c3ae7f17a20bc5441972714348"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/sparse-period-family/M31_SPARSE_PRIMAL.json",
+      "bytes": 87499,
+      "sha256": "7560da6956714b45b0300a8835d94d752f584c51df1a83cdb4ba0d5db43ac03f"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/sparse-period-family/SPARSE_PERIOD_ALL_M_DOMINANCE_ZH.md",
+      "bytes": 3458,
+      "sha256": "2f3baebbdf20c574a58ec81d9c8a352a90c5758f63efd11de28de9e2a38ef58d"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/sparse-period-family/certify_m31_primal.py",
+      "bytes": 2176,
+      "sha256": "48e4224899a709db04c3e8913aa38ff88cf7f9df2f7492786f0ec107dc9e2d51"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/sparse-period-family/check_m31_sparse_fee.py",
+      "bytes": 2788,
+      "sha256": "7643aa57d523d7e400922f1aa41d541ebc27b0e96e366310a35344469c6a54c2"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/sparse-period-family/verify_m31_certificate.py",
+      "bytes": 2919,
+      "sha256": "2afa3761f25f3eb1125f44d9873d220513a54a66008ea7cb665efac1401f1bfc"
+    }
+  ]
+}

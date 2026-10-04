@@ -1,0 +1,126 @@
+{
+  "fixture": {
+    "k": 3,
+    "r": 2,
+    "p": 61,
+    "source_q": [
+      1,
+      -2
+    ]
+  },
+  "B_II_pairs": [
+    [
+      [
+        60,
+        7
+      ],
+      [
+        59,
+        14
+      ]
+    ],
+    [
+      [
+        59,
+        14
+      ],
+      [
+        11,
+        32
+      ]
+    ]
+  ],
+  "W_pairs": [
+    [
+      [
+        35,
+        37
+      ],
+      [
+        8,
+        60
+      ]
+    ],
+    [
+      [
+        23,
+        49
+      ],
+      [
+        40,
+        12
+      ]
+    ]
+  ],
+  "two_named_embedding_inverse_checks": [
+    {
+      "sqrt3_root": 8,
+      "G_inverse": [
+        [
+          31,
+          8
+        ],
+        [
+          8,
+          45
+        ]
+      ],
+      "regular_boundary_Schur_residual": [
+        [
+          59,
+          0
+        ],
+        [
+          0,
+          48
+        ]
+      ],
+      "residual_inverse": [
+        [
+          30,
+          0
+        ],
+        [
+          0,
+          14
+        ]
+      ]
+    },
+    {
+      "sqrt3_root": -8,
+      "G_inverse": [
+        [
+          35,
+          28
+        ],
+        [
+          28,
+          16
+        ]
+      ],
+      "regular_boundary_Schur_residual": [
+        [
+          4,
+          11
+        ],
+        [
+          11,
+          6
+        ]
+      ],
+      "residual_inverse": [
+        [
+          10,
+          2
+        ],
+        [
+          2,
+          27
+        ]
+      ]
+    }
+  ],
+  "conclusion": "At this one existing proof fixture, the whole plus next-layer regular bordered block is invertible at both places. It supplies no additional factor beyond p^(2L). This is not a positive-length band theorem.",
+  "no_prime_or_rank_scan": true,
+  "largest_inverse_size": 2
+}

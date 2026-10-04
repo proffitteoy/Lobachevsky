@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "scope": "Exact quadratic-field ODE pullback, source coordinate equation, and h unit identity; no finite-series inference",
+  "C4_homogeneous_pullback_identity": true,
+  "z_integral_recursion_verified": true,
+  "h_integral_unit_recursion_verified": true,
+  "h_times_conjugate": "1/4"
+}

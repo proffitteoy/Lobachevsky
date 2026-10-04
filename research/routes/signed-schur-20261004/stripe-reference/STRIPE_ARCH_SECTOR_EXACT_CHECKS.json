@@ -1,0 +1,36 @@
+{
+  "pass": true,
+  "strict_rational_c12_lower": "648166100957684896960379203311493012872646843376970425946366686005890231848986119976934715117956654527753468555964817/4047304927066014911904061317733427866830096335407160397540371714429822624598674704681825881585255019144983184880435200",
+  "lower_exceeds_4_over_25": true,
+  "decimal_for_readability": 0.1601475828082851,
+  "pi_bound_certified_by_Machin": true,
+  "fractional_cases": [
+    {
+      "A": 1,
+      "n": 2,
+      "one_variable_defect": "12571/190512",
+      "tensor_defect": "5479409767/36294822144"
+    },
+    {
+      "A": 1,
+      "n": 3,
+      "one_variable_defect": "3295092925/56120262912",
+      "tensor_defect": "732976449707762464375/3149483909312002719744"
+    },
+    {
+      "A": 7,
+      "n": 2,
+      "one_variable_defect": "81724757/5839257600",
+      "tensor_defect": "1499403989433553351/34096929319157760000"
+    }
+  ],
+  "stripe_projection_case": {
+    "M": 4,
+    "k": 1,
+    "A": 1,
+    "trace_full_U_defect": "1536175/13660416",
+    "trace_U_to_V_complement": "8507864052683968075/152832632735789088768",
+    "stripe_defect_rank": 3
+  },
+  "scope": "exact finite checks for rational lower constant and projection identities; no limiting distribution inferred from numerical samples"
+}

@@ -1,0 +1,149 @@
+{
+  "parameters": {
+    "p": 29,
+    "k": 3,
+    "L": 36,
+    "H": 7,
+    "e": 5,
+    "residue_degree": 2
+  },
+  "original_dimension": 115,
+  "corner_dimension": 8,
+  "full_Gram_or_inverse_constructed": false,
+  "prime_scan": false,
+  "cases": [
+    {
+      "A": 1,
+      "z_sign": 1,
+      "assertions": 15146,
+      "chain_ranks": [
+        {
+          "j": 0,
+          "n": 37,
+          "rank": 29,
+          "nullity": 8
+        },
+        {
+          "j": 1,
+          "n": 25,
+          "rank": 23,
+          "nullity": 2
+        },
+        {
+          "j": 2,
+          "n": 13,
+          "rank": 5,
+          "nullity": 8
+        },
+        {
+          "j": 3,
+          "n": 1,
+          "rank": 0,
+          "nullity": 1
+        }
+      ],
+      "largest_sparse_response_support": 6,
+      "all_passed": true
+    },
+    {
+      "A": 1,
+      "z_sign": -1,
+      "assertions": 15146,
+      "chain_ranks": [
+        {
+          "j": 0,
+          "n": 37,
+          "rank": 29,
+          "nullity": 8
+        },
+        {
+          "j": 1,
+          "n": 25,
+          "rank": 23,
+          "nullity": 2
+        },
+        {
+          "j": 2,
+          "n": 13,
+          "rank": 5,
+          "nullity": 8
+        },
+        {
+          "j": 3,
+          "n": 1,
+          "rank": 0,
+          "nullity": 1
+        }
+      ],
+      "largest_sparse_response_support": 6,
+      "all_passed": true
+    },
+    {
+      "A": 7,
+      "z_sign": 1,
+      "assertions": 15146,
+      "chain_ranks": [
+        {
+          "j": 0,
+          "n": 37,
+          "rank": 29,
+          "nullity": 8
+        },
+        {
+          "j": 1,
+          "n": 25,
+          "rank": 23,
+          "nullity": 2
+        },
+        {
+          "j": 2,
+          "n": 13,
+          "rank": 0,
+          "nullity": 13
+        },
+        {
+          "j": 3,
+          "n": 1,
+          "rank": 0,
+          "nullity": 1
+        }
+      ],
+      "largest_sparse_response_support": 4,
+      "all_passed": true
+    },
+    {
+      "A": 7,
+      "z_sign": -1,
+      "assertions": 15146,
+      "chain_ranks": [
+        {
+          "j": 0,
+          "n": 37,
+          "rank": 29,
+          "nullity": 8
+        },
+        {
+          "j": 1,
+          "n": 25,
+          "rank": 23,
+          "nullity": 2
+        },
+        {
+          "j": 2,
+          "n": 13,
+          "rank": 0,
+          "nullity": 13
+        },
+        {
+          "j": 3,
+          "n": 1,
+          "rank": 0,
+          "nullity": 1
+        }
+      ],
+      "largest_sparse_response_support": 4,
+      "all_passed": true
+    }
+  ],
+  "total_assertions": 60584
+}

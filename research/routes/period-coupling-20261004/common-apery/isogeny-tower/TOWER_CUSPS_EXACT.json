@@ -1,0 +1,964 @@
+{
+  "PASS": true,
+  "levels": [
+    {
+      "k": 0,
+      "level": 24,
+      "degree_over_Qx": 4,
+      "genus_X0": 1,
+      "genus_full": 1,
+      "full_cusps": 16,
+      "next_cover_branch_points": 8,
+      "cusps": [
+        {
+          "denominator": 1,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 24,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 2,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 6,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 3,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 8,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 4,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 6,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 2,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 8,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 12,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 24,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        }
+      ]
+    },
+    {
+      "k": 1,
+      "level": 48,
+      "degree_over_Qx": 8,
+      "genus_X0": 3,
+      "genus_full": 5,
+      "full_cusps": 24,
+      "next_cover_branch_points": 16,
+      "cusps": [
+        {
+          "denominator": 1,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 48,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 2,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 12,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "2"
+        },
+        {
+          "denominator": 3,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 16,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 4,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 3,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "-1"
+        },
+        {
+          "denominator": 6,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 4,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "6"
+        },
+        {
+          "denominator": 8,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 12,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 1,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "-3"
+        },
+        {
+          "denominator": 16,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 24,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 48,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "0"
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "level": 96,
+      "degree_over_Qx": 16,
+      "genus_X0": 9,
+      "genus_full": 17,
+      "full_cusps": 32,
+      "next_cover_branch_points": 16,
+      "cusps": [
+        {
+          "denominator": 1,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 96,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 2,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 24,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "4"
+        },
+        {
+          "denominator": 3,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 32,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 4,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 6,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 6,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 8,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "12"
+        },
+        {
+          "denominator": 8,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "-2"
+        },
+        {
+          "denominator": 12,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 2,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 16,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 4,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 24,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "-6"
+        },
+        {
+          "denominator": 32,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 4,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 48,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 4,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 96,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 4,
+          "J_divisor_order": "0"
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "level": 192,
+      "degree_over_Qx": 32,
+      "genus_X0": 21,
+      "genus_full": 41,
+      "full_cusps": 48,
+      "next_cover_branch_points": 32,
+      "cusps": [
+        {
+          "denominator": 1,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 192,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 2,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 48,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "8"
+        },
+        {
+          "denominator": 3,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 64,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 4,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 12,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 6,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 16,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "24"
+        },
+        {
+          "denominator": 8,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 3,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 12,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 4,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 16,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 4,
+          "J_divisor_order": "-4"
+        },
+        {
+          "denominator": 24,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 1,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 32,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 8,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 48,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 4,
+          "J_divisor_order": "-12"
+        },
+        {
+          "denominator": 64,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 8,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 96,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 8,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 192,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 8,
+          "J_divisor_order": "0"
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "level": 384,
+      "degree_over_Qx": 64,
+      "genus_X0": 49,
+      "genus_full": 97,
+      "full_cusps": 64,
+      "next_cover_branch_points": 32,
+      "cusps": [
+        {
+          "denominator": 1,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 384,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 2,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 96,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "16"
+        },
+        {
+          "denominator": 3,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 128,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 4,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 24,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 6,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 32,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "48"
+        },
+        {
+          "denominator": 8,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 6,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 12,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 8,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 16,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 24,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 2,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 32,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 8,
+          "J_divisor_order": "-8"
+        },
+        {
+          "denominator": 48,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 64,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 16,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 96,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 8,
+          "J_divisor_order": "-24"
+        },
+        {
+          "denominator": 128,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 16,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 192,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 16,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 384,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 16,
+          "J_divisor_order": "0"
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "level": 768,
+      "degree_over_Qx": 128,
+      "genus_X0": 105,
+      "genus_full": 209,
+      "full_cusps": 96,
+      "next_cover_branch_points": 64,
+      "cusps": [
+        {
+          "denominator": 1,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 768,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 2,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 192,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "32"
+        },
+        {
+          "denominator": 3,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 256,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 4,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 48,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 6,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 64,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "96"
+        },
+        {
+          "denominator": 8,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 12,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 12,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 16,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 16,
+          "Gamma0_count": 8,
+          "full_curve_count": 16,
+          "width": 3,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 24,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 4,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 32,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 4,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 48,
+          "Gamma0_count": 8,
+          "full_curve_count": 16,
+          "width": 1,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 64,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 16,
+          "J_divisor_order": "-16"
+        },
+        {
+          "denominator": 96,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 4,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 128,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 32,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 192,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 16,
+          "J_divisor_order": "-48"
+        },
+        {
+          "denominator": 256,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 32,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 384,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 32,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 768,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 32,
+          "J_divisor_order": "0"
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "level": 1536,
+      "degree_over_Qx": 256,
+      "genus_X0": 225,
+      "genus_full": 449,
+      "full_cusps": 128,
+      "next_cover_branch_points": 64,
+      "cusps": [
+        {
+          "denominator": 1,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1536,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 2,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 384,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "64"
+        },
+        {
+          "denominator": 3,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 512,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 4,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 96,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 6,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 128,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "192"
+        },
+        {
+          "denominator": 8,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 24,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 12,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 32,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 16,
+          "Gamma0_count": 8,
+          "full_curve_count": 16,
+          "width": 6,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 24,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 8,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 32,
+          "Gamma0_count": 8,
+          "full_curve_count": 16,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 48,
+          "Gamma0_count": 8,
+          "full_curve_count": 16,
+          "width": 2,
+          "next_forgetful_ramification": 2,
+          "source_map_ramification": 1,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 64,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 8,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 96,
+          "Gamma0_count": 8,
+          "full_curve_count": 16,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 2,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 128,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 32,
+          "J_divisor_order": "-32"
+        },
+        {
+          "denominator": 192,
+          "Gamma0_count": 4,
+          "full_curve_count": 8,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 8,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 256,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 64,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 384,
+          "Gamma0_count": 2,
+          "full_curve_count": 4,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 32,
+          "J_divisor_order": "-96"
+        },
+        {
+          "denominator": 512,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 3,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 64,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 768,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 64,
+          "J_divisor_order": "0"
+        },
+        {
+          "denominator": 1536,
+          "Gamma0_count": 1,
+          "full_curve_count": 2,
+          "width": 1,
+          "next_forgetful_ramification": 1,
+          "source_map_ramification": 64,
+          "J_divisor_order": "0"
+        }
+      ]
+    }
+  ]
+}

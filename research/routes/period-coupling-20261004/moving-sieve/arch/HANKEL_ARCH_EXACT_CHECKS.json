@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "scope": "bounded exact regression; asymptotic singular-value and capacity proofs are in the accompanying note",
+  "q_prefix_checks": [
+    {
+      "p": 5,
+      "N": 150,
+      "q_hankel_size": 76,
+      "M": 2,
+      "p4_first_nonzero": 75,
+      "common_denominator_verified": true,
+      "tail_entry_divisor_bound_verified": true
+    },
+    {
+      "p": 7,
+      "N": 294,
+      "q_hankel_size": 148,
+      "M": 3,
+      "p4_first_nonzero": 147,
+      "common_denominator_verified": true,
+      "tail_entry_divisor_bound_verified": true
+    },
+    {
+      "p": 11,
+      "N": 726,
+      "q_hankel_size": 364,
+      "M": 3,
+      "p4_first_nonzero": 363,
+      "common_denominator_verified": true,
+      "tail_entry_divisor_bound_verified": true
+    }
+  ],
+  "coordinate_coefficient_identities": 132,
+  "factorial_leading_determinants": [
+    {
+      "r": 1,
+      "s": 2,
+      "degree": 0
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "degree": 3
+    },
+    {
+      "r": 1,
+      "s": 4,
+      "degree": 8
+    },
+    {
+      "r": 1,
+      "s": 5,
+      "degree": 15
+    },
+    {
+      "r": 2,
+      "s": 3,
+      "degree": 0
+    },
+    {
+      "r": 2,
+      "s": 4,
+      "degree": 4
+    },
+    {
+      "r": 2,
+      "s": 5,
+      "degree": 10
+    },
+    {
+      "r": 2,
+      "s": 6,
+      "degree": 18
+    },
+    {
+      "r": 3,
+      "s": 4,
+      "degree": 0
+    },
+    {
+      "r": 3,
+      "s": 5,
+      "degree": 5
+    },
+    {
+      "r": 3,
+      "s": 6,
+      "degree": 12
+    },
+    {
+      "r": 3,
+      "s": 7,
+      "degree": 21
+    },
+    {
+      "r": 4,
+      "s": 5,
+      "degree": 0
+    },
+    {
+      "r": 4,
+      "s": 6,
+      "degree": 6
+    },
+    {
+      "r": 4,
+      "s": 7,
+      "degree": 14
+    },
+    {
+      "r": 4,
+      "s": 8,
+      "degree": 24
+    }
+  ],
+  "ramified_critical_derivative": true
+}
