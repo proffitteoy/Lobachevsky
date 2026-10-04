@@ -1,0 +1,65 @@
+{
+  "scope": "Proved auxiliary and necessary statements; no conjecture proof",
+  "files": [
+    {
+      "path": "ACTUAL_CONTINUOUS_SCHUR_DENOMINATOR_ZH.md",
+      "sha256": "3686706a5d2c0ab399121805224a76da9188e33f553718812cbc51b1737b1b37",
+      "bytes": 4798
+    },
+    {
+      "path": "BORDER_DETERMINANT_IDEAL_CANCELLATION_ZH.md",
+      "sha256": "26e5bae55cebbfa0b25bf23d46aa3e2ae29ce8e1e365be0b80d5b45b0468b307",
+      "bytes": 2056
+    },
+    {
+      "path": "CONTINUOUS_HILBERT_SMALL_COLUMN_CERTIFICATE_ZH.md",
+      "sha256": "a7b51e7eebddc61218cd772ea1ff600cb33f4ed7e95b478079fafd01bace0783",
+      "bytes": 9917
+    },
+    {
+      "path": "NEWTON_UNIVERSAL_DENOMINATOR_CONTENT_ZH.md",
+      "sha256": "c840095923b00ed3804a40d85c73217a964b776fc1ac3b7c1410d2e93e706cdb",
+      "bytes": 8880
+    },
+    {
+      "path": "Q_FREE_VECTOR_DENSITY_LIFT_ZH.md",
+      "sha256": "11972893a060b03129106b231cb585e47e1c425e02497a7aa891a9c1c7526930",
+      "bytes": 6645
+    },
+    {
+      "path": "README_ZH.md",
+      "sha256": "3fb375e2e2c0bf074f049ae8956262d818089f5e926875813e4c7e4d1387bf46",
+      "bytes": 2379
+    },
+    {
+      "path": "check_newton_universal_denominator.py",
+      "sha256": "b6e2770c7b2134f0b25684dcd4f16592adb7fc6951db5c9f476c730470b513e9",
+      "bytes": 9777
+    },
+    {
+      "path": "check_small_column_certificate.py",
+      "sha256": "f1e4e9c6ab02228a5000bb2d639633db8218a790ec51445b2cbb6354835e5406",
+      "bytes": 2965
+    },
+    {
+      "path": "check_vector_density_lift.py",
+      "sha256": "20d3d2943c31c68929da1a50bda6d975cfc0c362d87e0fda4e5cf15ba8f37090",
+      "bytes": 2526
+    },
+    {
+      "path": "newton_universal_denominator_checks.json",
+      "sha256": "f7b5e25653f0dd5f7fc9649e9a53353bab62ec55a85f74259663666fcaa40133",
+      "bytes": 31276
+    },
+    {
+      "path": "small_column_certificate_checks.json",
+      "sha256": "af2bef4b2760165e63ceb462f821e8ada725a4c5dfa383ca83e086bd74a4420e",
+      "bytes": 803
+    },
+    {
+      "path": "vector_density_lift_checks.json",
+      "sha256": "aaea7ff4326fe0d15edb94d16d56e65483d5570396f47510f2c7ab16bec1c165",
+      "bytes": 715
+    }
+  ]
+}

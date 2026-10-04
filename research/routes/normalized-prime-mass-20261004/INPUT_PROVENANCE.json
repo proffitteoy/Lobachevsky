@@ -1,0 +1,17 @@
+{
+  "experiments/results/2026-09-30-arithmetic-integration/algorithms.py": {
+    "source": "https://github.com/proffitteoy/Lobachevsky/blob/e7ed25628343541007c72ca3508b27a79f1c2019/experiments/results/2026-09-30-arithmetic-integration/algorithms.py",
+    "sha256": "da13b5eb4afe8a92a3a9b889fc90d610e56ab0741ad859d4a28d2bce333cf93c",
+    "remote_verified_git_blob": "8fc3026465e9e61aaf05d087712c88540a410fd3"
+  },
+  "experiments/results/2026-09-30-pascal-mellin/core.py": {
+    "source": "https://github.com/proffitteoy/Lobachevsky/blob/e7ed25628343541007c72ca3508b27a79f1c2019/experiments/results/2026-09-30-pascal-mellin/core.py",
+    "sha256": "2a0bfb47af9324f08ef9fb8eae6925fa13e65e5a6998027db6dd0b992d3aba9d",
+    "remote_verified_git_blob": "181f1486430594487b6a701b03030cbf928a2357"
+  },
+  "experiments/results/2026-09-30-pascal-mellin/verify_mellin.py": {
+    "source": "https://github.com/proffitteoy/Lobachevsky/blob/e7ed25628343541007c72ca3508b27a79f1c2019/experiments/results/2026-09-30-pascal-mellin/verify_mellin.py",
+    "sha256": "a55f585014dfc600881af84e799d287e3a827e23f04f8f7ed7041ee583ecea6a",
+    "remote_verified_git_blob": "0c708556df1c071070fd18d5f1bb6e3017a43d10"
+  }
+}

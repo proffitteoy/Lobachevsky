@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "Fixed M4 k0 algebraic block identities only; no relation or asymptotic budget asserted",
+  "dimension": 19,
+  "fixed_clearer": "399903906513721626318366770324715931279687489964684927348251167593260981993414296130561086358793748480000000000000000000000",
+  "cases": [
+    {
+      "q": 1,
+      "b": "-230952800445590921459/126093671848130322975",
+      "degree_bound": 2,
+      "quotient_identity": true,
+      "fixed_clearer_divisibility": true
+    },
+    {
+      "q": -3,
+      "b": "36150692823888057198170752907756809810261/6576831547298206724128401646658360734275",
+      "degree_bound": 2,
+      "quotient_identity": true,
+      "fixed_clearer_divisibility": true
+    }
+  ]
+}
