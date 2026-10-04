@@ -1,0 +1,60 @@
+{
+  "all_assertions_passed": true,
+  "fixture": {
+    "k": 3,
+    "n": 7,
+    "p": 47,
+    "weights": [
+      13,
+      1
+    ],
+    "source_q": [
+      13,
+      -1
+    ]
+  },
+  "sectors": [
+    {
+      "sector": "plus",
+      "dimension": 4,
+      "det_at_13_1_mod47": 28,
+      "physical_double_residue_checked": true,
+      "bare_pencil_checked": true
+    },
+    {
+      "sector": "minus",
+      "dimension": 3,
+      "det_at_13_1_mod47": 0,
+      "physical_double_residue_checked": true,
+      "bare_pencil_checked": true
+    }
+  ],
+  "minus_leading_matrix_mod47": [
+    [
+      14,
+      28,
+      35
+    ],
+    [
+      28,
+      20,
+      0
+    ],
+    [
+      35,
+      0,
+      1
+    ]
+  ],
+  "minus_kernel_vector": [
+    5,
+    -7,
+    13
+  ],
+  "minus_nonzero_two_minor": 13,
+  "full_leading_nullity": 1,
+  "tridiagonal_commutant_and_trace_identities_checked": true,
+  "cpu_affinity": "core3",
+  "scope": "One fixed fixture. Symbolic determinants have sizes 3 and 4. No prime or weight sweep.",
+  "seconds": 4.757260322570801
+}

@@ -1,0 +1,73 @@
+{
+  "check_type": "three fixed polynomial identities and two fixed prime-power layers; no prime/rank/determinant scan",
+  "fixed_checks": [
+    {
+      "m": 2,
+      "b": 5,
+      "A": 7,
+      "target_prime": 7,
+      "radial_integerizer": "72",
+      "monomial_and_Bernstein_gcd": "7",
+      "target_prime_content_valuation": 1,
+      "layers": [
+        {
+          "q": 7,
+          "h_q": 1,
+          "d_q": 1,
+          "min_layer_valuation": 1
+        }
+      ],
+      "Jacobi_identity": true,
+      "integer_polynomial": "7 - 602*t + 2107*t^2"
+    },
+    {
+      "m": 6,
+      "b": 1,
+      "A": 7,
+      "target_prime": 7,
+      "radial_integerizer": "6718464",
+      "monomial_and_Bernstein_gcd": "7",
+      "target_prime_content_valuation": 1,
+      "layers": [
+        {
+          "q": 7,
+          "h_q": 1,
+          "d_q": 1,
+          "min_layer_valuation": 1
+        }
+      ],
+      "Jacobi_identity": true
+    },
+    {
+      "m": 12,
+      "b": 37,
+      "A": 49,
+      "target_prime": 7,
+      "radial_integerizer": "541653102231552",
+      "monomial_and_Bernstein_gcd": "2107",
+      "target_prime_content_valuation": 2,
+      "layers": [
+        {
+          "q": 7,
+          "h_q": 1,
+          "d_q": 1,
+          "min_layer_valuation": 1
+        },
+        {
+          "q": 49,
+          "h_q": 8,
+          "d_q": 1,
+          "min_layer_valuation": 1
+        }
+      ],
+      "Jacobi_identity": true
+    }
+  ],
+  "closed_form_identity_verified": true,
+  "C_1_6": "0.5118797933320960274196071826479698663651",
+  "C_5_6": "0.2564929230483745956432706411308287001480",
+  "C_odd": "0.7683727163804706230628778237787985665130",
+  "norm_saving_4C": "3.073490865521882492251511295115194266052",
+  "old_integerization_upper_cost": "29.81887979745600372275651375806654608958",
+  "remaining_integerization_upper_cost_after_scalar_removal": "26.74538893193412123050500246295135182353"
+}

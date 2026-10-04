@@ -1,0 +1,122 @@
+{
+  "fixture": {
+    "k": 3,
+    "r": 2,
+    "p": 61,
+    "source_q": [
+      1,
+      -2
+    ]
+  },
+  "A_mod_p": [
+    [
+      55,
+      14
+    ],
+    [
+      39,
+      6
+    ]
+  ],
+  "H0_mod_p": [
+    [
+      0,
+      23
+    ],
+    [
+      23,
+      0
+    ]
+  ],
+  "K_mod_p": [
+    [
+      13,
+      38
+    ],
+    [
+      23,
+      58
+    ]
+  ],
+  "G_mod_p_pairs_1_sqrt3": [
+    [
+      [
+        10,
+        53
+      ],
+      [
+        59,
+        35
+      ]
+    ],
+    [
+      [
+        59,
+        35
+      ],
+      [
+        57,
+        5
+      ]
+    ]
+  ],
+  "checks": {
+    "parameter_derivative_matches_actual_divided_difference": [
+      true,
+      true
+    ],
+    "full_high_high_lift_absorbed": true,
+    "all_four_Sylvester_identities": true,
+    "K_equals_AH_over_6": true,
+    "full_original_D_LL_equals_G_plus_AHA_over_36": true,
+    "transformed_D_LH_integral": true,
+    "transformed_D_LL_equals_actual_lower_degree_G": true,
+    "all_transformed_E_low_integral_and_inactive_E_equals_lower_degree": [
+      {
+        "i": 0,
+        "boundary_j": 0,
+        "valuation": 0
+      },
+      {
+        "i": 0,
+        "boundary_j": 1,
+        "valuation": 0
+      },
+      {
+        "i": 0,
+        "boundary_j": 2,
+        "valuation": 0
+      },
+      {
+        "i": 0,
+        "boundary_j": 3,
+        "valuation": 0
+      },
+      {
+        "i": 1,
+        "boundary_j": 0,
+        "valuation": 0
+      },
+      {
+        "i": 1,
+        "boundary_j": 1,
+        "valuation": 0
+      },
+      {
+        "i": 1,
+        "boundary_j": 2,
+        "valuation": 0
+      },
+      {
+        "i": 1,
+        "boundary_j": 3,
+        "valuation": 0
+      }
+    ]
+  },
+  "core_affinity": [
+    3
+  ],
+  "no_prime_or_rank_or_determinant_scan": true,
+  "seconds": 2.4788436889648438
+}

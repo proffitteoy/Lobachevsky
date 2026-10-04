@@ -1,0 +1,92 @@
+{
+  "polynomial_cases": [
+    {
+      "K": 1,
+      "legendre_content": 6,
+      "odd_content": 3,
+      "proved_plus_index": 18,
+      "product_coordinates": [
+        "1/4",
+        "-3/4"
+      ],
+      "even_lifts": [
+        6
+      ],
+      "old_plus_smith": [
+        1,
+        18
+      ],
+      "new_plus_smith": [
+        1,
+        1
+      ],
+      "new_p0": "1",
+      "plus_and_minus_recovery_determinants": [
+        36,
+        36
+      ],
+      "duffy_lattice_two_adic_index_bound": 1
+    },
+    {
+      "K": 2,
+      "legendre_content": 10,
+      "odd_content": 5,
+      "proved_plus_index": 50,
+      "product_coordinates": [
+        "9/64",
+        "-5/16",
+        "35/64"
+      ],
+      "even_lifts": [
+        20,
+        40
+      ],
+      "old_plus_smith": [
+        1,
+        1,
+        100
+      ],
+      "new_plus_smith": [
+        1,
+        1,
+        2
+      ],
+      "new_p0": "9*X**3*Y**3 - 16*X**3*Y + X**2*Y**2 + 40*X**2 - 16*X*Y**3 - 20*X*Y + 40*Y**2 + 6",
+      "full_original_k2_smith": [
+        1,
+        1,
+        1,
+        2,
+        900
+      ],
+      "safe_combined_index": 300,
+      "safe_new_full_k2_smith": [
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "plus_and_minus_recovery_determinants": [
+        5600,
+        5600
+      ],
+      "duffy_lattice_two_adic_index_bound": 1
+    }
+  ],
+  "actual_k1_block": {
+    "q": [
+      1,
+      -2
+    ],
+    "size": 5,
+    "old_to_new_basis_determinant": 18,
+    "common_integer_factor_in_cleared_Gamma_and_det_ell_D": 324,
+    "new_block_clears_in_O_K": true,
+    "matrix_congruences_exact": true,
+    "determinant_equalities_exact": true
+  },
+  "scope": "only K1,K2 and actual K1 block; no new degree/prime scans",
+  "seconds": 0.7469420433044434,
+  "all_assertions_passed": true
+}

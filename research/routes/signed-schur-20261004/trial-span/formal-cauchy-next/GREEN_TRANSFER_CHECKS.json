@@ -1,0 +1,23 @@
+{
+  "all_assertions_passed": true,
+  "fixed_k": 3,
+  "fixed_r": 2,
+  "symbolic_weights": [
+    "wplus",
+    "wminus"
+  ],
+  "actual_strip_identities": 21,
+  "green_low_to_all_identities": 10,
+  "actual_schur_low_to_all_identities": 10,
+  "unchanged_high_double_residue_identities": 10,
+  "fixed_symbolic_vandermonde_checks": 4,
+  "endpoint_jet_checks": 2,
+  "triangular_operator_checks": 7,
+  "closed_diagonal_checks": 7,
+  "fixed_hilbert_kernel_checks": 10,
+  "full_Q_unit_shear_checks_without_R_inverse": 2,
+  "no_prime_selection": true,
+  "no_rank_or_determinant_computation": true,
+  "cpu_affinity": "core3",
+  "seconds": 4.943695306777954
+}

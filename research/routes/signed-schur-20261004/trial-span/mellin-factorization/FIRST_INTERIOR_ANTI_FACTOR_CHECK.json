@@ -1,0 +1,10 @@
+{
+  "r": 13,
+  "p": 14779,
+  "k": 619,
+  "prime_certificate": "all integers 2..121 checked nondivisors",
+  "central_coefficient": 6464,
+  "anti_h1_value": 0,
+  "additional_common_p_layer": true,
+  "scope": "one structurally constructed parameter, no prime scan or large Gram matrix"
+}
