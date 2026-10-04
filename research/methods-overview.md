@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-04；材料基线 `9a36e5d`（2026-10-04）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-04；材料基线 `8a5ce1e` 加本地方法融合稿（2026-10-04）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -12,7 +12,7 @@
 
 ## 当前具体推进位置
 
-原 Rodrigues 已取得获胜阶稀疏限制与同对归一化不变量，实际初值及 Newton 非零性已经补齐；原域 Mellin m=0 商已有强 Schur 率和 prime-mass 必要二择；全局 source closure 已完成。新 Schur／Jacobi 族已给出完整分母上界，共同周期方法已推进到 trace／Wronskian 独立性和真实非零 moving x-Hankel。
+原 Rodrigues 已取得获胜阶稀疏限制与同对归一化不变量，实际初值及 Newton 非零性已经补齐；原域 Mellin m=0 商已有强 Schur 率和 prime-mass 必要二择；全局 source closure 已完成。饱和有理内部的新商已在同一对象上组合继承 Schur 界与完整二次分母上界，仍需本商的充分约消或解析改善。新 Schur／Jacobi 族已给出完整分母上界，共同周期方法已推进到 trace／Wronskian 独立性和真实非零 moving x-Hankel。
 
 原三路分别缺选带算术及完整子列费用、同一商的完整 scalar 分母门槛、实际 source 配对与 CDT 全费用；新 Schur／Jacobi 缺方向专属的充分约消，共同周期／moving 辅助数缺原关系专属的全局解析优势。详细输入、范围和来源见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)，可交付命题见[推进接口](../docs/research-main-direction-action.md)。
 
@@ -24,6 +24,7 @@
 |---|---|---|
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 完整余项与局部算法；获胜阶计数限制、同对归一化不变量；原初值和 Newton 最终非零已证 | 指定素数带的选择性约消、原归一化渐近及同一无限子列完整成本 |
 | [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同一商的有理 Schur 证书、强二次率及其他嵌入线性高度；实际两层递归 | 真实 scalar 分母低于约 7.437563 的二次门槛，包含全部归一化新素数 |
+| [饱和有理内部](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 本地组合推导把继承 Schur 界与完整二次分母放在同一新商上；有限接口已复算 | 本商的充分约消或更强解析界，并保留推导审读状态 |
 | [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 闭合、齐次运输与非零齐次配对；范围明确的局部 injectivity | 原 source 的实际配对、合法同时整数 word、共同叶及 CDT 全费用 |
 | [完整 Schur／Jacobi](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、逐行／whole-wedge 因子及新族完整二次上界 | 同一个最终辅助数的关系方向专属约消，包含全部新素数 |
 | [共同周期／trace／moving Hankel](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同源、PV 独立性、低 type logs、精确 transport 费用和实际非零 x-Hankel | 实际关系专属的全局单值 maps 与能量，或同辅助数的全嵌入小值 |
@@ -47,6 +48,14 @@
 [整数 Jacobi、native、tensor 及一般共同正密度](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur)各有自己的实际小内部、whole-wedge、逐行共同因子和所有嵌入界。原稿双嵌入整数 Jacobi 的完整上界约 318.111548、门槛约 11.828363；tensor 的上界约 244.664974、门槛约 5.105076。两者仍缺正预算，不能只比较分母绝对常数。一般正密度推广有明确半周期源条件及完整费用，不假设一般 conductor 已约化。
 
 原 $m=0$ Bézout–Mellin 商继续是另一对象。[prime-mass 定理](routes/normalized-prime-mass-20261004/README.md)已把成功二次分母子列的必要责任转为小素数正 Smith 与 cutoff 外实际共同理想合计的三次抵扣。这不是分母上界，也不是新素数单侧下界。
+
+## 构造级组合与同周期成品融合
+
+[饱和内部新族](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion)将原 Bézout 密度的交叉权与内部权约消为整多项式，再使用连续 Hilbert 的末列清整。扩大的内部保留原边界周期，并由 Schur 比较继承原衰减保证；新商自身取得完整二次分母上界。这是本地组合推导，有限接口核验已重放，尚无外部独立审定。后续可在同一个对象上研究真实共同理想与更强 Schur 衰减。
+
+[Rodrigues／Apéry 的直接整数混合](routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)已对齐原稿两嵌入目标，在指定 2322 个候选中未优于较好的单独方法。继续这条路需要新的系数选择或阶数规则；CRT 只给有限处同余解，所有嵌入的系数高度与放大后的误差都须合账。这个有限结果不排除其他融合，也没有把返回 cusp 的局部全纯性升级为全局 CDT 证书。
+
+完整的新商公式与交付条件见[饱和融合接口](../docs/research-main-direction-action.md#saturated-fusion-interface)，既有原商、连续 parity 和共同周期对象继续使用各自费用。
 
 ## 共同周期、trace 与 moving Hankel 的接续关系
 

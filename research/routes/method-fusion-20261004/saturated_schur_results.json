@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "scope": "factorized integrality and actual border check, not a determinant evaluation",
+  "M": 12,
+  "q": [
+    1,
+    -2
+  ],
+  "old_boundary_order": 1,
+  "boundary_dimension": 3,
+  "continuous_degree_cutoff": 19,
+  "internal_dimension": 361,
+  "full_dimension": 364,
+  "R": "-t**2 + 3*sqrt(3)*t - 1",
+  "D": "t**4 - t**2 + 1",
+  "S": "3*t**4 - 3*sqrt(3)*t**3 - 4*t**2 + 3*sqrt(3)*t + 5",
+  "lambda": 24,
+  "old_internal_polynomial_degree": 28,
+  "saturated_weight_degree": 8,
+  "old_internal_multiplier_degree": 10,
+  "one_variable_normalization_entries_checked": 3249,
+  "untruncated_projection_entries_checked": 2565,
+  "actual_cross_entries_cleared": 1083,
+  "actual_border_entries_cleared": 9,
+  "ell": "1644124663305244568448000",
+  "border_clearer": "28546916554875489385168794240000",
+  "border": [
+    [
+      {
+        "rational": "10052/225",
+        "sqrt3": "-417/16"
+      },
+      {
+        "rational": "1957156/765765",
+        "sqrt3": "-1599/2240"
+      },
+      {
+        "rational": "1957156/765765",
+        "sqrt3": "-1599/2240"
+      }
+    ],
+    [
+      {
+        "rational": "1957156/765765",
+        "sqrt3": "-1599/2240"
+      },
+      {
+        "rational": "620414653844/436704293025",
+        "sqrt3": "-16053/40040"
+      },
+      {
+        "rational": "5828150747852/195465345075",
+        "sqrt3": "-6661533/313600"
+      }
+    ],
+    [
+      {
+        "rational": "1957156/765765",
+        "sqrt3": "-1599/2240"
+      },
+      {
+        "rational": "5828150747852/195465345075",
+        "sqrt3": "-6661533/313600"
+      },
+      {
+        "rational": "620414653844/436704293025",
+        "sqrt3": "-16053/40040"
+      }
+    ]
+  ],
+  "upper_bound_S_all_embeddings": [
+    "5/4",
+    "7"
+  ],
+  "crude_complete_denominator_n2_coefficient": 7140.466538968386,
+  "inherited_analytic_n2_coefficient": 7.4375631867,
+  "passes_asymptotic_budget": false,
+  "no_claim_that_upper_bound_is_actual_denominator_growth": true
+}

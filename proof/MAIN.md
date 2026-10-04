@@ -4,7 +4,7 @@
 
 以下解析结论来自既有提交稿的全阶推导，本文重新组织其依赖，不将文档整理或有限计算视为独立审定全部证明。唯一保留的待证命题是 [B：完整分母理想的净量趋零](BLOCKER.md)。
 
-其他方法的阅读层已同步至 2026-10-04（材料基线 `9a36e5d`），涵盖原对象的稀疏阶限制、原域 Mellin 商、全局 source transport、新 Schur／Jacobi 完整算术以及共同周期与 moving 辅助数；其输入与开放接口见[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。这些构造尚未接通完整整数矛盾，本篇的数学对象、条件链与未证命题保持原式。
+其他方法的阅读层已同步至 2026-10-04（材料基线 `8a5ce1e` 加本地方法融合稿），涵盖原对象的稀疏阶限制、原域 Mellin 商、全局 source transport、新 Schur／Jacobi 完整算术以及共同周期、moving 辅助数及[饱和内部组合新商](../research/routes/mellin-constructions.md#saturated-interior)；其输入与开放接口见[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。这些构造尚未接通完整整数矛盾，本篇的数学对象、条件链与未证命题保持原式。
 
 ## 1. 目标与有理约化
 

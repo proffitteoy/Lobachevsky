@@ -53,6 +53,19 @@ R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的
 
 程序会重写副本里的结果，运行只在隔离目录进行。本机为 Python 3.12.0rc3，使用本机 SymPy／mpmath；原件保持签出字节。原稿全部全阶推导、其他 prime／rank 检查器、较长的路径 verifier 没有本轮重跑。完整来源、哈希和本次局限见[接入记录](../history/docs/auxiliary-period-intake-2026-10-04.md)。
 
+## 饱和内部与 Rodrigues／Apéry 融合的完整默认复算
+
+正文与冻结文件见[方法融合包](../research/routes/method-fusion-20261004/README.md)，当前数学对象见[Mellin 阅读页](../research/routes/mellin-constructions.md#saturated-interior)。在只含所需原脚本与输入的隔离副本运行：
+
+```powershell
+py -3.12 -B fusion_check.py
+py -3.12 -B saturated_schur_check.py
+```
+
+`fusion_check.py` 使用标准库，实际运行 18 组、2322 个整数候选；`saturated_schur_check.py` 另需 SymPy，核对多项式恒等式、3249 个一维归一化条目、2565 个未截断投影条目、1083 个交叉矩条目和9个边界条目。两个完整输出 JSON 均与冻结结果语义一致，无字段排除；本机为 Python 3.12.0rc3、SymPy 1.14.0，机器可读结果见[重放记录](../research/routes/method-fusion-20261004/REPLAY_REPORT.json)。
+
+脚本会覆盖同目录结果，所以复制解包文件后在隔离目录运行，保留原件。该结构程序不计算完整 364 阶行列式，也不测量真实 scalar 分母；混合结果只限于其固定原稿源、三方向、阶数和整数系数范围。报告另述的 36 个 100 位数值交叉检查没有随这两个程序重放，不计入本次复算。详见[范围及来源](../history/docs/method-fusion-intake-2026-10-04.md)。
+
 # 较早接收记录
 
 2026-09-28 [五路线与秩一原子](results/2026-09-28-all-routes/README_ZH.md)：原 ZIP 的 22 个条目经路径、CRC、大小及包内 SHA-256 清单核对；独立报告和包内报告逐字节一致。Python 3.12、SymPy 1.14.0、mpmath 1.3.0 的隔离副本运行六个验证器，11 个结果 JSON 剔除运行时间等环境字段后与冻结数据相同。903 个精确净范数证书中 0 个小于 1；522 个素数层、49,344 个数域元素同余通过。验证器会覆盖同目录结果，复算须复制整个解包目录。全阶数学推导仍属提交稿；[方法整理](../research/routes/combined-tail-hankel.md)说明与原主线及未证极限的关系。

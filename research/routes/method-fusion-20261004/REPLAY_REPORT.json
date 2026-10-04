@@ -1,0 +1,27 @@
+{
+  "schema": "research-scoped-replay/v1",
+  "source_base_sha": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+  "python": "3.12.0rc3 (tags/v3.12.0rc3:b973ab3, Sep 19 2023, 09:39:54) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "sympy": "1.14.0",
+  "checks": [
+    {
+      "result": "fusion_results.json",
+      "semantic_match": true,
+      "excluded_fields": [],
+      "source_sha256": "152431ee130538d6ee5a1bc63b1950a6b7c488d7bcc85a5219dbc4ec10ec23f7",
+      "replay_sha256": "8398dfa9e623af2bd2f8a3f005efbe53d815b739d3c98a33d6d40bfb3934e72a"
+    },
+    {
+      "result": "saturated_schur_results.json",
+      "semantic_match": true,
+      "excluded_fields": [],
+      "source_sha256": "3958eece4ee924acec167ee291d0826b00f4f5a8b0d7b13384d5fc1c7a33aef3",
+      "replay_sha256": "30b7688b46f95839b453370916bdb3f7323bdf515f5c497e1c78f22eaf165b73"
+    }
+  ],
+  "finite_integer_candidates": 2322,
+  "groups": 18,
+  "nontrivial_mixture_improvement_groups": 0,
+  "scope": "Replay of supplied default bounded exact fusion and factorized saturation checks; no full 364 by 364 determinant, infinite winning subsequence, external independent review, or separately claimed 36 high-precision cross-checks."
+}

@@ -4,12 +4,13 @@
 
 ## 当前与历史的分界（2026-10-04 整理）
 
-当前阅读层已同步至 2026-10-04（材料基线 `9a36e5d`）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
+当前阅读层已同步至 2026-10-04（材料基线 `8a5ce1e` 加本地方法融合稿）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
 
 - [结构方法的发展记录](docs/structural-period-development-2026-10-01.md)：保留旧结构路线的 §§1–27 及 R27–R36，含纠正与桥接边界。
 - [结构方法的阶段接口记录](docs/structural-period-proof-map-2026-10-01.md)：保留旧证明地图的全部数学内容和逐轮验收条件。
 - [2026-10-03 目录追加的阶段说明](docs/structural-period-stage-notes-2026-10-03.md)：保留原初值、归一化、素数带、Mellin Schur 及其强率定位等追加记录；当前页按对象维护。
 - [2026-10-04 辅助数算术与共同周期接入](docs/auxiliary-period-intake-2026-10-04.md)：保留旧状态页新增段落，并记录本批清单、路径重组与固定复算的实际范围。
+- [2026-10-04 方法融合接入](docs/method-fusion-intake-2026-10-04.md)：记录饱和有理内部组合、同周期成品融合的有限范围、六份必要原件及两程序重放。
 - [全部正文、审读与可运行证据](../research/structural-period/README.md)：文件继续保留既有路径，来源指纹不变。
 
 上述两页从提交 `87ca738` 的导航文字整理，增加历史标识、换算相对链接，并补齐两处会误作链接的公式分隔符；数学内容保留。旧 README 和状态页的重复摘要由这两份记录及原稿覆盖，不再重复保存为新的报告。

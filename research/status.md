@@ -1,6 +1,6 @@
 # 当前研究状态
 
-整理：2026-10-04；材料基线 `9a36e5d`（2026-10-04）。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
+整理：2026-10-04；材料基线 `8a5ce1e` 加本地方法融合稿（2026-10-04）。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
 
 ## 目标与原主证明
 
@@ -14,6 +14,7 @@
 |---|---|---|
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 每阶真实分母算法、指定素数幂局部等式；首活跃带使原预算的获胜阶计数为次线性；同对归一化不改善预算；实际初值及 Newton 外插最终非零已补齐 | 指定素数带内的选择性 radical／gcd、原分子与归一化的渐近约消、同一无限子列全费用；无限稀疏子列仍开放 |
 | [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同一商非零、有理 Schur 证书；已核实强常数约 7.437563 的二次衰减适用，其余嵌入只付线性高度；实际上半带两层递归 | 完整 scalar 分母的二次上界仍缺；新增 prime-mass 必要二择要求小素数正 Smith 与 cutoff 外共同理想合计付出相应三次质量，不能删掉任一项 |
+| [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 本地组合稿给出原周期、关系下非零、继承 Schur 界与本商完整二次分母上界；有限接口重放通过 | 充分的真实共同理想约消或更强解析界；构造级推导尚无外部独立审定，不补原商分母缺口 |
 | [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 全 source 闭合与 saddle ordinary 已补齐；实际齐次运输及一个认证的非零齐次配对；局部 leading coefficient 的范围扩展 | 实际 source 配对、合法同时整数 word、共同可用叶与全部 CDT 条件；齐次配对不能替代 source 配对 |
 | [完整 Schur／Jacobi 算术](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部新商、Newton 最优统一理想、整数和 tensor 的真实共同因子与全素数二次上界；一般半周期源集构造 | 同一固定关系方向的额外共同理想约消；现有上界仍超各族门槛，部分结论只覆盖原稿指定源族 |
 | [共同周期／moving 辅助数](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同 Apéry 周期、多源 PV／Wronskian 独立性；trace 与低 type logs；精确 transport 费用；实际 x-Hankel 非零与完整整数化 | 原关系带来的全局解析优势、合法单值 maps 和能量；原十五行及明确稀疏单 period 族受同 rank 基线支配 |
@@ -25,11 +26,11 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 
 ## 后续贡献的交付位置
 
-在[推进接口](../docs/research-main-direction-action.md)选择固定对象。原 Rodrigues 接入完整子列估计；Mellin 接入同一 m=0 商的真实分母门槛；新 Schur／Jacobi 接入方向专属共同理想；共同周期／Hankel 接入原关系专属全局解析优势；transport 接入原 source 的实际配对、word 和全费用。已补齐的非零性与 source closure 不再列为待证。
+在[推进接口](../docs/research-main-direction-action.md)选择固定对象。原 Rodrigues 接入完整子列估计；Mellin 接入同一 m=0 商的真实分母门槛；饱和新商接入本商约消及解析界；新 Schur／Jacobi 接入方向专属共同理想；共同周期／Hankel 接入原关系专属全局解析优势；transport 接入原 source 的实际配对、word 和全费用。已补齐的非零性与 source closure 不再列为待证。
 
 ## 证据与限制
 
-本次同步、整理原稿及已有独立审读，检查阅读层公式、链接和原件字节；实际重放了十五行 primal／dual 费用证书和 tensor 的一个符号算例，输出与冻结结果一致；没有重新运行全部研究包或重新审定全部历史证明。发布清单的 Git blob 哈希及路径分片重组通过，Windows CRLF 签出边界见[本批核验记录](../history/docs/auxiliary-period-intake-2026-10-04.md)。来源与复算命令见[结构目录](structural-period/README.md)和[实验入口](../experiments/README.md)。
+方法融合稿及两个程序、冻结 JSON 已解包并逐字节保留；本次完整重放饱和 Schur 的因子化接口和有界 Rodrigues／Apéry 混合，两个完整 JSON 均与冻结结果一致，范围见[融合核验记录](../history/docs/method-fusion-intake-2026-10-04.md)。此前十五行费用、tensor 算例、发布清单及路径重组的检查保留在[五包核验记录](../history/docs/auxiliary-period-intake-2026-10-04.md)，没有本轮重跑。来源与复算命令见[结构目录](structural-period/README.md)和[实验入口](../experiments/README.md)；有限复算不独立审定全阶证明。
 
 - 有限核验、固定精度自动性、矩阵非退化和等价改写均不证明点值无关。
 - 指定实周期关系不能作 Galois 共轭，也不能免费运输成有限处零关系。

@@ -1,10 +1,10 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-04；材料基线 `9a36e5d`（2026-10-04）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-04；材料基线 `8a5ce1e` 加本地方法融合稿（2026-10-04）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
 ## 阅读顺序
 
-当前对象包括[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)、[全局 source transport](#transport)、[完整 Schur／Jacobi 算术](#complete-schur)与[共同周期及 moving 辅助数](#period-coupling)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
+当前对象包括[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)、[饱和有理内部](#saturated-fusion)、[全局 source transport](#transport)、[完整 Schur／Jacobi 算术](#complete-schur)与[共同周期及 moving 辅助数](#period-coupling)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
 
 ## 共同目标与证明协议
 
@@ -54,6 +54,18 @@ $$
 [平方压缩边界](mellin-compression-boundary-20261003/README.md)证明实际正权的平方压缩缺陷正定、满秩 $n^2$。参考 Cauchy 逆的分母只含 $M$ 的素因子，但这一性质不能传递给实际加权张量；参考 Jacobi 的线性秩修正不能原样移植。它不排除低位移秩、其他分解或真实约消，也不控制特征值大小。
 
 [原商的 prime-mass 定理](../routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md)现在把成功子列的算术责任进一步分开：若同一非零原商的完整分母沿子列为 $O(n^2)$，则参考 Cauchy 左归一化内部的小素数正 Smith 质量与 cutoff 外实际共同理想抵扣之和至少为 $\kappa_{M,q}n^3+o(n^3)$。常数和完整定义见[专用接口](../../docs/research-main-direction-action.md#mellin-prime-mass-interface)。这是一条必要估计，不能删掉小素数项后宣称新素数自身有三次下界，也未证明该商失败。
+
+<a id="saturated-fusion"></a>
+
+## 饱和有理内部：同一个新商的 Schur 界与完整二次分母
+
+[方法融合稿 §§2–3](../routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)在既有 Bézout 正则化输入上给出一个构造级组合。固定原域、非零整数方向和原边界，把内部扩大为 $\mathcal I_n^{\rm sat}=(D(xy)/R(xy))K[x,y]_{\deg_x,\deg_y<d_n}$，其中 $d_n=Mn+O_{M,q}(1)$。交叉权与内部权分别约消为整多项式 $RS$、$DS$；$R$ 的实零点不造成这些内积发散。报告是本地组合推导，尚无外部独立审定；本次核对了其所用 Schur 比较和末列分母引理的适用条件，复算了有限接口。
+
+原内部包含于新内部，边界周期保持，关系下新商 $b_n^{\rm sat}>0$。扩大内部的 Schur 变分比较使它继承原 $B_s,C_s$，故指定嵌入有至少 $C_*=4\log2+16G_{\rm Cat}/\pi$ 的二次衰减保证，其他嵌入只付线性高度。固定宽度 Hilbert 末列清整又给本商的完整二次上界，包括归一化分子的新素数。
+
+这属于重新构造的商；原 $m=0$ Mellin 商的分母任务及 prime-mass 必要二择继续按原对象维护。新商的实际共同理想与全嵌入证书已经可在[同对象接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)合账。冻结算例的粗分母主系数约 $7140.466539$，继承衰减保证约 $7.437563$；上界尚不足以给整数矛盾，未给真实分母增长下界或新族的精确衰减常数。
+
+[Rodrigues／C/E Apéry 成品融合](../routes/method-fusion-20261004/fusion_results.json)则保持原稿同周期归一化，在 18 组、2322 个有界整数候选中未获非平凡混合收益。它只限制该网格；大系数或代数整数系数的 CRT 约消仍需支付全部嵌入的系数高度。具体参数与复算范围见[接入记录](../../history/docs/method-fusion-intake-2026-10-04.md)。
 
 <a id="transport"></a>
 

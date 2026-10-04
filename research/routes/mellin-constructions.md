@@ -244,6 +244,58 @@ $$
 
 各新族的可交付共同理想与范数公式维护在[完整 Schur 算术接口](../../docs/research-main-direction-action.md#complete-schur-interface)。上文旧扩域族、一般滤波参数、原 Bézout 商及新试探空间的对象继续分开。
 
+<a id="saturated-interior"></a>
+
+## 饱和有理内部：构造级组合及同对象完整证书
+
+来源为[方法融合原稿 §§2–3](method-fusion-20261004/INTEGRATION_REPORT_ZH.md)。这是基于既有输入的本地组合推导，尚无外部独立审定；本次接入核对所用引理的适用条件并重放有限程序。此节把参数、代数对象及未完成任务连成一条可接续的构造链。
+
+### 输入与内部扩张
+
+固定原 Bézout 正则化的偶 $M$、原实域 $K$、非零整数方向 $q$，满足 $G_q=R/D$、$RS\equiv\lambda\pmod D$。$R,D,S\in\mathcal O_K[t]$，$D$ 首一、次数为正、整除 $t^M-1$，全部实嵌入在 $[0,1]$ 有 $D>0$、$S\ge1$，$\lambda$ 为正整数。保留原密度 $\rho=R^2S/D$、边界 $(1,x^M,\ldots,x^{Mn},y^M,\ldots,y^{Mn})$ 和周期块 $\lambda\xi_qJ$，$s=2n+1$。
+
+令 $w=\deg(DS)$、$d_n=\max(Mn+\deg(RS)+1,w)$，定义
+
+$$
+\mathcal I_n^{\rm sat}=\frac{D(xy)}{R(xy)}K[x,y]_{\deg_x,\deg_y<d_n}.
+$$
+
+与边界相乘时 $\rho(D/R)=RS$，两内部相乘时 $\rho(D/R)^2=DS$，所以真实内积没有 $R$ 的零点极项，交叉矩和内部矩均为有限代数矩。由 $D\mid t^M-1$，旧内部的 $P=(t^M-1)R/D$ 为整多项式，且 $P(xy)x^{Mi}y^{Mj}$ 的次数落在新截断内，故原内部包含于新内部。
+
+若边界的组合 $B$ 属于新内部，则 $D(xy)\mid R(xy)B$。Bézout 恒等式使 $R,D$ 互素；在任一 $D$ 的根 $z$ 处令 $y=z/x$，得到互异幂次的 Laurent 多项式。因为 $z^M=1$，恒为零迫使所有边界系数为零。因此全部实嵌入的完整 Gram 正定。
+
+### 周期、非零性与继承解析界
+
+新有限矩阵由真实 Gram 去掉同一边界周期块得到，内部行列式无条件正。新商 $b_n^{\rm sat}=\Gamma_n^{\rm sat}/\Delta_n^{\rm sat}\in K$ 满足
+
+$$
+\sigma b_n^{\rm sat}=\det(S_{{\rm sat},\sigma}-\lambda\xi_{q,\sigma}J),
+\qquad 0<S_{{\rm sat},\sigma}\le S_{{\rm old},\sigma}.
+$$
+
+关系只在指定嵌入假定；该处 $b_n^{\rm sat}=\det S_{{\rm sat},{\rm id}}>0$。Schur 变分式和原有扰动界使本商继承原 $B_s,C_s$，因此 $\log|b_n^{\rm sat}|\le-C_*n^2+o(n^2)$、其他嵌入界的对数为 $O_{M,q}(n)$，其中 $C_*=4\log2+16G_{\rm Cat}/\pi$。这给至少此速度的衰减保证，未确定新族的精确衰减常数。
+
+### 完整二次分母及真正停点
+
+用连续 Hilbert 张量 $H$ 左归一化新内部矩；固定宽度末 $w$ 列清整。令 $a_n=\operatorname{lcm}(1,\ldots,2d_n-1)^2$。未截断交叉投影本来为整系数，$a_n$ 清掉全部上方 $s$ 行。真实整数行列式 $U_n,V_n$ 给出
+
+$$
+b_n^{\rm sat}=\frac{V_n}{a_n^sU_n},\qquad
+N\mathfrak d_K(b_n^{\rm sat})=
+\frac{|N_{K/\mathbb Q}(a_n^sU_n)|}
+{N(V_n\mathcal O_K+a_n^sU_n\mathcal O_K)}.
+$$
+
+$U_n$ 包含的新分子素数全部保留。若 $0<W_\sigma\le B_\sigma$、$W=DS$，固定 $r=[K:\mathbb Q]$ 后，完整上界的 $n^2$ 主系数可取
+
+$$
+C_{\rm arith}=8rM+4rwM^2\log2+M^2\sum_\sigma\log B_\sigma.
+$$
+
+它是本新商的上界，没有推出原冻结 Mellin 商的二次分母界。冻结算例中该粗系数约 $7140.466539$，继承解析保证约 $7.437563$；当前证书没有给矛盾。这两个数字分别是分母上界和衰减保证，不能反向推出真实分母下界或最强解析速度。
+
+接续工作须对同一 $V_n,a_n^sU_n$ 给足够强的实际共同理想约消，或给更强且与本成本合账的全嵌入解析界，达到[饱和融合接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。有限因子化核验未计算完整行列式或其真实最小分母，范围见[核验记录](../../history/docs/method-fusion-intake-2026-10-04.md)。
+
 ## 其他已审计的迁移接口
 
 无限阶续推稿还证明：原始尾项递推在无限多个移动素数处有不可消去的极项，故不能用固定有限局部化中的有限种子 Laurent 表示覆盖整个序列；自然镜像对数伴随及指定周期加权指数级数也有显式坏系数和公分母增长下界。这些结论只限制报告定义的接法。它们没有证明个别子式、子列或不同递推无法额外约消，更没有给出原 BLOCKER 的分母下界。

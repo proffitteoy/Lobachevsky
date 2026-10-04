@@ -1,0 +1,59 @@
+{
+  "schema": "research-source-intake/v1",
+  "source_name": "lobachevsky_method_fusion_20261004.zip",
+  "source_sha256": "4fcebf9c52040f3e58025898124933302b864fd2ef9dfff969893e24352fe4ed",
+  "source_base_sha": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+  "duplicate_root_report_identical": true,
+  "source_report_review_status": "local construction argument; no external independent review claimed",
+  "files": [
+    {
+      "archive_path": "lobachevsky_method_fusion/fusion_results.json",
+      "bytes": 87575,
+      "sha256": "152431ee130538d6ee5a1bc63b1950a6b7c488d7bcc85a5219dbc4ec10ec23f7",
+      "retained_path": "research/routes/method-fusion-20261004/fusion_results.json",
+      "selection_reason": "proof, reusable verifier, frozen output or original package guide"
+    },
+    {
+      "archive_path": "lobachevsky_method_fusion/README.md",
+      "bytes": 351,
+      "sha256": "fd16da9039d0deb2bd2214ac9834e44ccb3ec4be9901f2ab61fa4f8648661360",
+      "retained_path": "research/routes/method-fusion-20261004/README.md",
+      "selection_reason": "proof, reusable verifier, frozen output or original package guide"
+    },
+    {
+      "archive_path": "lobachevsky_method_fusion/saturated_schur_check.py",
+      "bytes": 4670,
+      "sha256": "c9742b93127ec716770fb109e2f2fb8a5a1cfb7331772eaae407a430d5040938",
+      "retained_path": "research/routes/method-fusion-20261004/saturated_schur_check.py",
+      "selection_reason": "proof, reusable verifier, frozen output or original package guide"
+    },
+    {
+      "archive_path": "lobachevsky_method_fusion/fusion_check.py",
+      "bytes": 6372,
+      "sha256": "83e2832f632904c7f53c256e3fd7213fecd24ad0ab490f7b68ec35131cbced62",
+      "retained_path": "research/routes/method-fusion-20261004/fusion_check.py",
+      "selection_reason": "proof, reusable verifier, frozen output or original package guide"
+    },
+    {
+      "archive_path": "lobachevsky_method_fusion/run.log",
+      "bytes": 847,
+      "sha256": "b685eed5a068a32fa983480741a12f3ccd143d1290bb9a5658ab06017d832d19",
+      "retained_path": null,
+      "selection_reason": "run.log only repeats display values retained in fusion_results.json"
+    },
+    {
+      "archive_path": "lobachevsky_method_fusion/saturated_schur_results.json",
+      "bytes": 1973,
+      "sha256": "3958eece4ee924acec167ee291d0826b00f4f5a8b0d7b13384d5fc1c7a33aef3",
+      "retained_path": "research/routes/method-fusion-20261004/saturated_schur_results.json",
+      "selection_reason": "proof, reusable verifier, frozen output or original package guide"
+    },
+    {
+      "archive_path": "lobachevsky_method_fusion/INTEGRATION_REPORT_ZH.md",
+      "bytes": 11724,
+      "sha256": "fb0fd87d96ddacc4025cba1b3d5daf6382a6ae3d7cd9c697fbbef5f2c689a963",
+      "retained_path": "research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md",
+      "selection_reason": "proof, reusable verifier, frozen output or original package guide"
+    }
+  ]
+}
