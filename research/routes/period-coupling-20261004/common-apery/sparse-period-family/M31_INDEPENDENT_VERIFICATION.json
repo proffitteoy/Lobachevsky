@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "method": "Fractions only, no optimization imports",
+  "m": 125,
+  "dual_inequalities": 50592,
+  "endpoint_flow_cells": 3024,
+  "tau_lower": "1716855680018779/2911361953500000",
+  "tau_upper": "1054233890932575299/1773019429681500000",
+  "pure_aux_tau_exact": "158814178895575933/270756661675500000",
+  "total_budget_penalty_lower": "401657531/1019466000"
+}
