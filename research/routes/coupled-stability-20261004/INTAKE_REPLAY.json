@@ -1,0 +1,114 @@
+{
+  "schema": "research-scoped-replay/v1",
+  "integration_base": "041f9e44857d0b8f89f792145f31c0c93b641e08",
+  "python": "3.12.0rc3 (tags/v3.12.0rc3:b973ab3, Sep 19 2023, 09:39:54) [MSC v.1935 64 bit (AMD64)]",
+  "sympy": "1.14.0",
+  "source_git_blobs_verified": [
+    {
+      "path": "proof/MAIN.md",
+      "base_commit": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+      "git_blob_sha1": "bcd36764efc932e65ca5bc290e7342c767541513"
+    },
+    {
+      "path": "proof/BLOCKER.md",
+      "base_commit": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+      "git_blob_sha1": "c77ef3c1a3fab4be08c9d46fdcc504a10fe7c51b"
+    },
+    {
+      "path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/TWO_PRIME_RECTANGULAR_LEMMA_AND_COUPLING_OBSTRUCTION.md",
+      "base_commit": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+      "git_blob_sha1": "a7f347ff3aa21530e542a88ae8cee24976b58381"
+    },
+    {
+      "path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md",
+      "base_commit": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+      "git_blob_sha1": "3762e76236960d9c3bea53a77eb0124495ba97c6"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/period-foundations.md",
+      "base_commit": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+      "git_blob_sha1": "324bb17779292e932bca4ee1e24654cc5bbe0912"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/tensor-trace-and-budget.md",
+      "base_commit": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+      "git_blob_sha1": "e0585d4fe7c7cc0b0aa980c5ca5eae48ae4c10ce"
+    },
+    {
+      "path": "research/routes/tensor-jacobi-20261004/row-sharp-common-factor.md",
+      "base_commit": "8a5ce1e77e1e89be3294218b4beb0b13a015d78c",
+      "git_blob_sha1": "aa524ea1d6bc3c07a498eb93d52d7a23b9b0a378"
+    },
+    {
+      "path": "research/structural-period/source-orbit-20261003/ACTUAL_SOURCE_T0_ORBIT_THEOREM_ZH.md",
+      "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+      "git_blob_sha1": "e795dad6fff4b55e3e0aef979c7269b7db9255b4"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+      "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+      "git_blob_sha1": "cd9b505f92e7a7676edd3d14346f0d7601e28d5c"
+    },
+    {
+      "path": "research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+      "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+      "git_blob_sha1": "cd7658fc26912b71da18ecd5ebe625c722d9dd5a"
+    },
+    {
+      "path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md",
+      "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+      "git_blob_sha1": "3762e76236960d9c3bea53a77eb0124495ba97c6"
+    },
+    {
+      "path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md",
+      "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+      "git_blob_sha1": "0876b28a7ab80576732837e7a4bfa3a05a25c367"
+    },
+    {
+      "path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md",
+      "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+      "git_blob_sha1": "e01e77eb9e2d7b2c9ab178ed46292c1d9e966ecd"
+    },
+    {
+      "path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/TWO_PRIME_RECTANGULAR_LEMMA_AND_COUPLING_OBSTRUCTION.md",
+      "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+      "git_blob_sha1": "a7f347ff3aa21530e542a88ae8cee24976b58381"
+    },
+    {
+      "path": "research/routes/exact-continuation-20261004/README.md",
+      "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+      "git_blob_sha1": "8462cf7630fdd561e4e9209a51071f74a70f8e41"
+    }
+  ],
+  "checks": [
+    {
+      "program": "exact-continuation-20261004/verify_recorded_results.py",
+      "status": "PASS",
+      "tensor_hashes": 14,
+      "auxiliary_nullity_105": 9,
+      "actual_determinant_checks": [
+        "K21=1653/14",
+        "K105=383377874079931951/10044216000"
+      ],
+      "scope": "default complete recorded-results checker; not full individual cross-route validators"
+    },
+    {
+      "program": "source-retraction-20261004/verify_source_retraction.py",
+      "status": "PASS",
+      "groups": 9,
+      "frozen_result_match": "all fields except python and payload_sha256; both payload hashes independently valid"
+    },
+    {
+      "program": "coupled-stability-20261004/check_symbolic_identities.py",
+      "status": "PASS",
+      "assertions": 34,
+      "frozen_result_match": "all fields except python"
+    }
+  ],
+  "isolated_patch_application": "All six targets agree with ZIP bytes after reversing core.autocrlf LF to CRLF checkout; original incoming bytes preserved directly. No patch applied to current status.",
+  "not_replayed": [
+    "all 530 integral cross-checks, 30 determinant cross-checks, 1440 Smith checks, 180 modulus checks and ten cotangent matrix cross-route comparisons",
+    "actual global saddle connection matrices or numerical analytic continuation",
+    "all-order proof review or external independent mathematical review"
+  ]
+}

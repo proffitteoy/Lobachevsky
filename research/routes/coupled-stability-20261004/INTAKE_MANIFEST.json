@@ -1,0 +1,100 @@
+{
+  "source_zip": "Lobachevsky_完整分布耦合_研究包.zip",
+  "source_zip_sha256": "5b113b82e09a790ba8488c42f04850a831063f9aa162179728fca87f168ef4b9",
+  "integration_base": "041f9e44857d0b8f89f792145f31c0c93b641e08",
+  "delivery_base": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+  "files": [
+    {
+      "archive_path": "research/routes/coupled-stability-20261004/SOURCE_PROVENANCE.json",
+      "bytes": 4042,
+      "sha256": "3918d7204c52f5b15aa52f4b5de5bdccbbfa9ae8cbe2202b58ee55520562a437",
+      "retained_path": "research/routes/coupled-stability-20261004/SOURCE_PROVENANCE.json",
+      "selection_reason": "complete proof, verifier, frozen certificate, package guide or provenance"
+    },
+    {
+      "archive_path": "research/routes/coupled-stability-20261004/symbolic_certificate.json",
+      "bytes": 2552,
+      "sha256": "fe9e46bf01523b98ca13bd104ae5ea7c47af7be47433ae35d74949b68b0b78c4",
+      "retained_path": "research/routes/coupled-stability-20261004/symbolic_certificate.json",
+      "selection_reason": "complete proof, verifier, frozen certificate, package guide or provenance"
+    },
+    {
+      "archive_path": "research/routes/coupled-stability-20261004/THEOREM_ZH.md",
+      "bytes": 12181,
+      "sha256": "2fbed79e2bb21a73021e5d996aeb45bbdf9b2c9a567ba3df6608762fe562104e",
+      "retained_path": "research/routes/coupled-stability-20261004/THEOREM_ZH.md",
+      "selection_reason": "complete proof, verifier, frozen certificate, package guide or provenance"
+    },
+    {
+      "archive_path": "research/routes/coupled-stability-20261004/check_symbolic_identities.py",
+      "bytes": 5377,
+      "sha256": "3a97f90eafb0fce7325b5d1a0a9124b33bc0b1f6ce49208cd9a0cfd6387a74aa",
+      "retained_path": "research/routes/coupled-stability-20261004/check_symbolic_identities.py",
+      "selection_reason": "complete proof, verifier, frozen certificate, package guide or provenance"
+    },
+    {
+      "archive_path": "research/routes/coupled-stability-20261004/README.md",
+      "bytes": 1559,
+      "sha256": "d3e220f512137fe11a22346f57d009c624559393566fa237e8351ee3419e3907",
+      "retained_path": "research/routes/coupled-stability-20261004/README.md",
+      "selection_reason": "complete proof, verifier, frozen certificate, package guide or provenance"
+    },
+    {
+      "archive_path": "research/status.md",
+      "bytes": 7439,
+      "sha256": "802e1b33fe7743ffc2179d2a8b85c20bf593937c99320a95d5eb692398733791",
+      "retained_path": "history/submissions/coupled-stability-20261004/status-at-delivery.txt",
+      "selection_reason": "original provisional status preserved as noncurrent source snapshot"
+    },
+    {
+      "archive_path": "DELIVERY_ZH.md",
+      "bytes": 2168,
+      "sha256": "7768eb2f9725dbfc80d5dccc719218c310a06942457cd7eb6ef9ee51cce56cac",
+      "retained_path": "history/submissions/coupled-stability-20261004/DELIVERY_ZH.md",
+      "selection_reason": "original delivery and patch-check scope"
+    },
+    {
+      "archive_path": "DELIVERY.json",
+      "bytes": 1426,
+      "sha256": "ac8db0ed7c3db73f8b195a3a5f803db0805bf17d8789d309212e55f2a2d18895",
+      "retained_path": "history/submissions/coupled-stability-20261004/DELIVERY.json",
+      "selection_reason": "original delivery and patch-check scope"
+    },
+    {
+      "archive_path": "Lobachevsky_结构性推进.patch",
+      "bytes": 33533,
+      "sha256": "70bf813039b9ff7992bfa3acb512d822c8063710453192a75a403f73d043a40a",
+      "retained_path": null,
+      "selection_reason": "patch representation duplicates five retained research files and retained delivered status; coverage checked in isolated patch application"
+    }
+  ],
+  "standalone_report": {
+    "original_path": "Lobachevsky_完整分布耦合_统一稳定性证明.md",
+    "retained_path": "history/submissions/coupled-stability-20261004/USER_REPORT_ZH.md",
+    "bytes": 12651,
+    "sha256": "38b8fd5a15fb1e692d3ac00cc1457d477b836bd24065632f466c0d5a104c0768",
+    "difference_from_package": "exactly five source links replaced by pinned remote URLs; no mathematical text difference",
+    "link_replacements": [
+      {
+        "relative": "../../structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md",
+        "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md"
+      },
+      {
+        "relative": "../../structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md",
+        "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md"
+      },
+      {
+        "relative": "../../structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md",
+        "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md"
+      },
+      {
+        "relative": "../../structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/TWO_PRIME_RECTANGULAR_LEMMA_AND_COUPLING_OBSTRUCTION.md",
+        "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/TWO_PRIME_RECTANGULAR_LEMMA_AND_COUPLING_OBSTRUCTION.md"
+      },
+      {
+        "relative": "../exact-continuation-20261004/README.md",
+        "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/routes/exact-continuation-20261004/README.md"
+      }
+    ]
+  }
+}

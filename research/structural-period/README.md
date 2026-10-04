@@ -1,6 +1,6 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-04；材料基线 `8a5ce1e` 加本地方法融合稿（2026-10-04）。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04）。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
@@ -29,6 +29,16 @@
 [方法融合包](../routes/method-fusion-20261004/README.md)保存饱和有理内部的本地组合推导，以及同周期成品融合的有界实验。完整[原稿](../routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)、[整数混合程序](../routes/method-fusion-20261004/fusion_check.py)、[结构核验程序](../routes/method-fusion-20261004/saturated_schur_check.py)、[来源清单](../routes/method-fusion-20261004/SOURCE_MANIFEST.json)、[冻结混合结果](../routes/method-fusion-20261004/fusion_results.json)、[冻结结构结果](../routes/method-fusion-20261004/saturated_schur_results.json)和[本机重放记录](../routes/method-fusion-20261004/REPLAY_REPORT.json)均为可追踪文件。当前构造链见[Mellin 阅读页](../routes/mellin-constructions.md#saturated-interior)，开放任务见[专用接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。
 
 两个程序完整重放，JSON 全字段一致；原稿未获外部独立审定，完整行列式和无限获胜子列仍未求得。来源容器与重复根报告经覆盖核对后退役，记录见[历史页](../../history/docs/method-fusion-intake-2026-10-04.md)。
+
+## Source 重构、完整耦合与精确续研
+
+| 方法与证明范围 | 原稿、程序和证据 |
+|---|---|
+| 统一规范 source 重构及周期敏感投影 | [完整证明](source-retraction-20261004/PROOF_ZH.md)、[作用空间与算术范围](source-retraction-20261004/SCOPE_AUDIT_ZH.md)、[包入口](source-retraction-20261004/README.md)、[来源](source-retraction-20261004/SOURCE_PROVENANCE.json)、[九组程序](source-retraction-20261004/verify_source_retraction.py)、[冻结结果](source-retraction-20261004/verification.json) |
+| 完整双素数分布稳定性及原局部单射 | [完整证明](../routes/coupled-stability-20261004/THEOREM_ZH.md)、[包入口](../routes/coupled-stability-20261004/README.md)、[34项程序](../routes/coupled-stability-20261004/check_symbolic_identities.py)、[冻结证书](../routes/coupled-stability-20261004/symbolic_certificate.json)、[来源](../routes/coupled-stability-20261004/SOURCE_PROVENANCE.json) |
+| 辅助矩形全核、实际余切与原 tensor 完整分母 | [全对象证明与复算](../routes/exact-continuation-20261004/README.md)、[确定性证据](../routes/exact-continuation-20261004/recorded_results.json)、[来源](../routes/exact-continuation-20261004/SOURCE_PROVENANCE.json)、[十四个原商重放](../routes/exact-continuation-20261004/verify_recorded_results.py) |
+
+当前推导和余下任务见[证明地图](ACTIVE_PROOF_MAP_ZH.md#transport)及[推进接口](../../docs/research-main-direction-action.md#source-retraction-interface)。[本批接入记录](../../history/docs/source-coupling-intake-2026-10-04.md)区分原作者的有限检查、本机选定重放、全参数推导和外部局部文献审读；源稿尚无外部独立数学审稿。
 
 ## 主题导航
 

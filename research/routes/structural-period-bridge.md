@@ -58,7 +58,7 @@ CGZ 在 Nahm 和中的下降依赖独立的模性。对这里的实际反对称�
 | 原 Rodrigues | [原对象的稀疏阶限制、实际初值与选带算术](../structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) |
 | 原域 Mellin 商 | [固定 m=0 的 Schur 率与完整分母](../structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) |
 | 饱和内部方法融合 | [同一新商的 Schur 界与完整分母、有限成品融合](../structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) |
-| 全局 transport | [source 闭合、实际配对与可观测性边界](../structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) |
+| 全局 transport | [source 重构、完整局部耦合及原周期行](../structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) |
 | 新 Schur／Jacobi | [全素数上界、统一理想与方向专属约消](../structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) |
 | 共同周期与 moving 辅助数 | [PV／trace 独立性与全局解析接口](../structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) |
 | 角平分线与 dense | [完整状态与实际分母](../structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) |

@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-04；材料基线 `8a5ce1e` 加本地方法融合稿（2026-10-04）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
 ## 阅读顺序
 
@@ -69,21 +69,54 @@ $$
 
 <a id="transport"></a>
 
-## 全局 transport：完整 source 闭合已证，实际配对尚缺
+## 全局 source：统一重构、完整耦合与实际周期行
 
-[实际运输与完整 source](global-transport-20261002/README.md)已建立完整齐次 companion、Frobenius 初值、匹配路径上的参数不变性，以及 value／derivative source、截断边界和 inverse Euler 状态。三个 saddle 处 source 子系统 ordinary；历史稿中对应的 source-closure 依赖已补齐。
+[完整 source 闭合](global-transport-20261002/README.md)给原 value／参数导数、常数边界和逆 Euler 坐标，三个实际 saddle 的齐次输入及一个非零齐次配对继续可用。新增[统一重构证明](source-retraction-20261004/PROOF_ZH.md)保留原规范源和完整耦合，产生周期敏感的基点分解；[完整分布稳定性](../routes/coupled-stability-20261004/THEOREM_ZH.md)在明确双素因子范围内补齐原局部系数单射性。两份新稿均为本地推导，尚无外部独立数学审稿。
 
-一个经认证非零的齐次配对已经算出，但它不是原方向的 source 配对 $c_i(q)$。[source 原点 orbit](source-orbit-20261003/README.md)的十阶变分与维数下界也不计算 $c_B$，不证明 scalar 不可填。下一步仍是原规范 source 的实际配对、同时整数 word 消去、共同可用叶和全 CDT 费用，见[专用接口](../../docs/research-main-direction-action.md#transport-interface)。
+### 原局部系数：耦合在明确范围内已经接通
 
-[恢复的局部系数定理](leading-coefficient-cotangent-20261002/README.md)还区分实际参数：允许的 $d\ge3$ 中，所有可达分支的 $t^{5/2}$ 系数均消失，局部形态提升为 $A(t)+t^{7/2}C(t)$，但没有证明 $C(0)\ne0$。下表的 injectivity 专指 $d=2$ 的原 source approach 系数；不能把它当作其他参数的首个非零系数。
+[恢复的局部系数](leading-coefficient-cotangent-20261002/README.md)仍按原参数维护：$d\ge3$ 的可达分支中 $t^{5/2}$ 系数消失，未证明更后项 $C(0)\ne0$。以下单射性专指 $d=2$ 的原 approach 系数，不能直接替代跨 saddle 配对。
 
-| 局部输入 | 已覆盖范围 | 不能由此推出 |
+| 输入 | 当前可用结论 | 范围与停点 |
 |---|---|---|
-| [恢复的 leading coefficient 与 cotangent](leading-coefficient-cotangent-20261002/README.md)、[偶导子扩展](even-single-odd-prime-20261002/README.md) | 至多一个不同奇素因子的导子中，允许原方向的 $d=2$ 原 approach 系数有理 injectivity | 局部非零向量与 saddle row 的配对非零，或指定物理周期独立 |
-| [两素数 rectangular 唯一性](two-prime-rectangular-20261002/README.md) | 原稿的辅助矩形唯一性结论 | 所有导子的局部 injectivity；完整 corrected distribution coupling 仍缺 |
-| [原周期可观测性](target-observability-20261003/README.md) | 含 E 的全字词观测杀齐次模块；固定有限 half-probe 目录有原有理方向盲区 | 主猜想反例，或原规范初值的非线性算术不可能 |
+| [原偶导子单奇素因子](even-single-odd-prime-20261002/README.md) | 原局部系数的全指数单射性 | 原稿的 $2^e p^a$ 范围 |
+| [双奇素因子完整稳定性](../routes/coupled-stability-20261004/THEOREM_ZH.md) | $h\le7\varepsilon$ 与完整 Neumann 尾质量联合，证明原 $T_M(q)=0\Rightarrow q=0$ | $M=2^e p^a r^b$，$e,a,b\ge1$，不同奇素数 $p,r\ge5$ 且 $(p-8)(r-8)>56$；原 $B_2(0)$ 对非零方向非零 |
+| [辅助矩形全核分类](../routes/exact-continuation-20261004/README.md) | 任意模数核由无锚路径恢复，$\dim\ker\mathcal R_m=1+t-\delta$；$m=105$ 有9维辅助核 | 自由辅助函数不是原 primitive 输入；不能从这个核推出周期关系 |
+| [实际修正余切算子](../routes/exact-continuation-20261004/README.md) | $K_{21}$ 有非实谱，排除该算子的正定自伴化；实际 $K_{105}$ 为24阶可逆矩阵 | 辅助矩形核与实际耦合核不同；有限可逆性不证明全模数结论 |
 
-半投影与原周期的实际 crosswalk 已明确，仍需保留全部 source 与原参数的算术费用。两种盲区的量词分别是全字词和固定有限目录，不能合并成全局运输方法的失败。
+双素数证明使用完整 $R_N=(I-P_p/p)^{-1}(I-P_r/r)^{-1}$，$N=2M$；奇数支撑使2因子确实为恒等作用。令 $h=\|H\|_\infty$、$\varepsilon=\|\pi_UH\|_\infty$、$\eta=\|\pi_UR_NH\|_\infty$。当 $1-7\delta_{p,r}>0$ 时，有
+
+$$
+\delta_{p,r}=\frac{p+r-1}{(p-1)(r-1)},\qquad
+h\le7\varepsilon,\qquad
+\varepsilon\le\eta+\delta_{p,r}h,\qquad
+h\le\frac{7\eta}{1-7\delta_{p,r}}.
+$$
+
+所有高幂及混合项已计入，严格余量使 $\eta=0$ 迫使原方向为零。两个奇素因子均不小于17的偶导子被覆盖；$p<r$、$p\ge11$ 时剩余六对，以及含3、5、7的双素数族仍开放，详见[专用接口](../../docs/research-main-direction-action.md#coupled-stability-interface)。常数7在偶 $m$ 的未加 primitive 限制矩形类中可取等；充分门槛失败不等于实际有核。
+
+### 全模数 source 重构与周期敏感分解
+
+固定原 $M$、原 $d$、同一基点和实际算子 $B=T_0$、$T=T_{16}$。令 $s=\lfloor(M-1)/2\rfloor$、$C_M=4(2M)^{10}$、$\alpha_r=2-\zeta_M^r-\zeta_M^{-r}$，原稿构造
+
+$$
+\Omega_M=(B^{2M}-I)^{10}(I-T),\qquad
+F_M(X)=\prod_{r=1}^{s}(X-C_M\alpha_r^5)\in\mathbb Z[X],
+\qquad D_M=F_M(0)^2.
+$$
+
+双重整除使 $F_M(\Omega_M)^2$ 消去全部规范 value／一阶参数导数源，并保留其非对角通道。在规范源逆像 $\mathcal W=\pi^{-1}(\mathcal C)$ 上，
+
+$$
+\Pi_0=\frac{F_M(\Omega_M)^2}{D_M},\quad \Pi_s=I-\Pi_0,
+\qquad v_a(q)=h_q+s_q,\quad h_q=\Pi_0v_a(q),\quad s_q=\Pi_sv_a(q).
+$$
+
+$\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直接覆盖 raw 源，任意原固定 $d\ge2$ 通过 $J_d=(\theta+1)^{2d-4}$ 的精确右因子交织覆盖同一源商。原 $d$、目标及 Euler 核保持。该返回不要求先完成全模数局部首系数单射性。
+
+原关系只能给 $\ell_B(h_q)+\ell_B(s_q)=0$。普通核含边界和 Euler 方向，不能缩成三维齐次模；投影未被证明与其他 saddle monodromy 交换。$D_M$ 只清群代数系数，$\|\Pi_s\|_{\ell^1}<2^{-19}$ 也只界定展开系数。[范围复核](source-retraction-20261004/SCOPE_AUDIT_ZH.md)明确：分量各自的原点全纯性、原 Taylor 算术域、真实连接矩阵尚未建立；群代数和也不是一个合法整数 continuation word。
+
+下一步是[保留原规范的周期行、投影算术及全费用接口](../../docs/research-main-direction-action.md#source-retraction-interface)。已有齐次盲区仍适用于 $\Pi_s$；$\Pi_0$ 的恒等项保留原周期敏感性，不与旧定理冲突。
 
 <a id="complete-schur"></a>
 
@@ -95,7 +128,7 @@ $$
 |---|---|---|
 | [连续内部商与 q-free 向量提升](../routes/parity-denominator-20261004/README_ZH.md) | Hilbert 左归一化只在固定宽度末列收费；真实 $b_q=Z(q)/(a^sU)$，含所有新素数的二次上界；向量版内部不依赖方向 | 常数仍过大；不是原冻结 parity 商的上界。全非零整数方向的最优统一理想也清零方向，不能直接压到单嵌入门槛 |
 | [整数 Jacobi 共同小内部](../routes/signed-schur-20261004/TERMINAL_AND_TRIAL_STATUS.md) | 真实 whole-wedge、反向恢复及次二次 primitive index；在原稿双嵌入模型中，完整上界约 $318.111548k^2$，解析衰减约 $11.828363k^2$ | 仍缺同一个最终辅助数的充分共同理想约消；clearer 或格的费用下限不等于最小 scalar 分母下界 |
-| [tensor Jacobi](../routes/tensor-jacobi-20261004/README.md) | 实际内部维数 $2k-3$；同一完整分子、分母的逐行公共因子满足 $\log F=6k^2+o(k^2)$；原稿双嵌入完整上界约 $244.664974k^2$ | 其解析衰减约 $5.105076k^2$，仍无正预算；不能只比较不同族的绝对分母常数 |
+| [tensor Jacobi](../routes/tensor-jacobi-20261004/README.md) | 实际内部维数 $2k-3$；同一完整分子、分母的逐行公共因子满足 $\log F=6k^2+o(k^2)$；原稿双嵌入完整上界约 $244.664974k^2$ | 同一原商已有[无截断精算](../routes/exact-continuation-20261004/README.md)；原解析率约 $5.105076k^2$，十四个有限样本不是无限费用估计 |
 | [一般共同正密度](../routes/signed-schur-20261004/trial-span/general-common-positive/GENERAL_SIGNED_CONSTANT_COMMON_INTERIOR_ZH.md) | 固定偶 $M\ge6$、全实域和满足半周期因子条件的源集；保留原周期，所有嵌入及全部有限处；安全上界 $d[25M/2+C_J-4\log2]k^2+o(k^2)$ | $d=[K:\mathbb Q]$，$C_J=8\log2+2\pi$；尚未证明任意原目标到该源集的合法有理约化，奇导子转换也不包含在该陈述内 |
 
 连续向量族的 [Newton content 定理](../routes/parity-denominator-20261004/NEWTON_UNIVERSAL_DENOMINATOR_CONTENT_ZH.md)给最小统一理想，而非有限方向猜测。零方向下限只限制全整数方向统一的费用；固定可能关系方向的额外约消仍可研究，primitive-only 统一性也不能免费沿用该定理。

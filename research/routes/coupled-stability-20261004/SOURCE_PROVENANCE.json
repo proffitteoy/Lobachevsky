@@ -1,0 +1,52 @@
+{
+  "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+  "hash_scope": "Git blob identifiers reported by the GitHub connector. Source bodies were read through the connector; they were not locally downloaded and rehashed in this continuation.",
+  "sources": [
+    {
+      "id": "S1",
+      "path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md",
+      "git_blob_sha1": "3762e76236960d9c3bea53a77eb0124495ba97c6",
+      "used_for": "Complete rational cotangent kernel and all-prime smooth-part operator",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-cotangent-uniform-families-20261002/FULL_DISTRIBUTION_KERNEL.md"
+    },
+    {
+      "id": "S2",
+      "path": "research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md",
+      "git_blob_sha1": "0876b28a7ab80576732837e7a4bfa3a05a25c367",
+      "used_for": "Original even-conductor input, exact two-channel range, and previous one-odd-prime scope",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/structural-period/even-single-odd-prime-20261002/lobachevsky-even-primepower-part-20261002/EVEN_SINGLE_ODD_PRIME_THEOREM.md"
+    },
+    {
+      "id": "S3",
+      "path": "research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md",
+      "git_blob_sha1": "e01e77eb9e2d7b2c9ab178ed46292c1d9e966ecd",
+      "used_for": "Original d=2 source coefficient with full normalization",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/structural-period/leading-coefficient-cotangent-20261002/lobachevsky-actual-half-coefficient-20261002/ACTUAL_LEADING_HALF_COEFFICIENT.md"
+    },
+    {
+      "id": "S4",
+      "path": "research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/TWO_PRIME_RECTANGULAR_LEMMA_AND_COUPLING_OBSTRUCTION.md",
+      "git_blob_sha1": "a7f347ff3aa21530e542a88ae8cee24976b58381",
+      "used_for": "Original rectangular problem and warning that free defects lose coupling",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/structural-period/two-prime-rectangular-20261002/lobachevsky-multiple-odd-prime-research-20261002/TWO_PRIME_RECTANGULAR_LEMMA_AND_COUPLING_OBSTRUCTION.md"
+    },
+    {
+      "id": "S5",
+      "path": "research/routes/exact-continuation-20261004/README.md",
+      "git_blob_sha1": "8462cf7630fdd561e4e9209a51071f74a70f8e41",
+      "used_for": "Preceding exact kernel classification and separation from actual corrected cotangent kernel",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/dafa42d3ed6d757fada98ab9fddf386875eb5b3b/research/routes/exact-continuation-20261004/README.md"
+    }
+  ],
+  "external_reference_check": {
+    "author": "Tadashige Okada",
+    "title": "On an extension of a theorem of S. Chowla",
+    "publisher_year": 1981,
+    "doi": "10.4064/aa-38-4-341-345",
+    "url": "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/38/44/103051/on-an-extension-of-a-theorem-of-s-chowla",
+    "scope": "Publisher bibliographic metadata only. No new PDF reading or external theorem verification is claimed. Mathematical use is inherited through S1."
+  },
+  "literature_index_and_bibliography": "No new external mathematical input is introduced. Existing literature reading claims and references.bib are not upgraded.",
+  "proof_status": "Complete local derivation supplied; not externally independently reviewed. Original conjecture remains unproved.",
+  "validation": "34 exact symbolic assertions actually executed; no approximant-order, modulus, or rank scan."
+}

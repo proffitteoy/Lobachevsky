@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-04；材料基线 `8a5ce1e` 加本地方法融合稿（2026-10-04）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -12,7 +12,7 @@
 
 ## 当前具体推进位置
 
-原 Rodrigues 已取得获胜阶稀疏限制与同对归一化不变量，实际初值及 Newton 非零性已经补齐；原域 Mellin m=0 商已有强 Schur 率和 prime-mass 必要二择；全局 source closure 已完成。饱和有理内部的新商已在同一对象上组合继承 Schur 界与完整二次分母上界，仍需本商的充分约消或解析改善。新 Schur／Jacobi 族已给出完整分母上界，共同周期方法已推进到 trace／Wronskian 独立性和真实非零 moving x-Hankel。
+原 Rodrigues 已取得获胜阶稀疏限制与同对归一化不变量，实际初值及 Newton 非零性已经补齐；原域 Mellin m=0 商已有强 Schur 率和 prime-mass 必要二择；全局 source closure 与规范源统一重构已完成；完整分布耦合在明确双奇素因子范围内给出原局部系数单射性。饱和有理内部的新商已在同一对象上组合继承 Schur 界与完整二次分母上界，仍需本商的充分约消或解析改善。新 Schur／Jacobi 族已给出完整分母上界，共同周期方法已推进到 trace／Wronskian 独立性和真实非零 moving x-Hankel。
 
 原三路分别缺选带算术及完整子列费用、同一商的完整 scalar 分母门槛、实际 source 配对与 CDT 全费用；新 Schur／Jacobi 缺方向专属的充分约消，共同周期／moving 辅助数缺原关系专属的全局解析优势。详细输入、范围和来源见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)，可交付命题见[推进接口](../docs/research-main-direction-action.md)。
 
@@ -25,8 +25,8 @@
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 完整余项与局部算法；获胜阶计数限制、同对归一化不变量；原初值和 Newton 最终非零已证 | 指定素数带的选择性约消、原归一化渐近及同一无限子列完整成本 |
 | [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同一商的有理 Schur 证书、强二次率及其他嵌入线性高度；实际两层递归 | 真实 scalar 分母低于约 7.437563 的二次门槛，包含全部归一化新素数 |
 | [饱和有理内部](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 本地组合推导把继承 Schur 界与完整二次分母放在同一新商上；有限接口已复算 | 本商的充分约消或更强解析界，并保留推导审读状态 |
-| [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 闭合、齐次运输与非零齐次配对；范围明确的局部 injectivity | 原 source 的实际配对、合法同时整数 word、共同叶及 CDT 全费用 |
-| [完整 Schur／Jacobi](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、逐行／whole-wedge 因子及新族完整二次上界 | 同一个最终辅助数的关系方向专属约消，包含全部新素数 |
+| [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 闭合、统一重构与周期敏感投影；完整耦合的局部单射范围 | 原周期行实际配对、分量算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
+| [完整 Schur／Jacobi](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、真实共同因子、完整二次上界及 tensor 原商精算 | 同一个最终辅助数的关系方向专属约消，包含全部新素数 |
 | [共同周期／trace／moving Hankel](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同源、PV 独立性、低 type logs、精确 transport 费用和实际非零 x-Hankel | 实际关系专属的全局单值 maps 与能量，或同辅助数的全嵌入小值 |
 | [角平分线／dense](structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) | 同周期小量、完整五状态、基本解矩阵全素数粗界及实际 Frobenius 层 | 有净收益的周期分离行，移动极点与全嵌入成本 |
 | [Euler](structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) | 完整可填准则、剩余周期行、限定词族排除和实际字段门槛 | 新有效固定闭路及全部地方的曲面／能量预算 |
@@ -56,6 +56,14 @@
 [Rodrigues／Apéry 的直接整数混合](routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)已对齐原稿两嵌入目标，在指定 2322 个候选中未优于较好的单独方法。继续这条路需要新的系数选择或阶数规则；CRT 只给有限处同余解，所有嵌入的系数高度与放大后的误差都须合账。这个有限结果不排除其他融合，也没有把返回 cusp 的局部全纯性升级为全局 CDT 证书。
 
 完整的新商公式与交付条件见[饱和融合接口](../docs/research-main-direction-action.md#saturated-fusion-interface)，既有原商、连续 parity 和共同周期对象继续使用各自费用。
+
+## 原 source 的两种进展及精确算术的作用
+
+[统一重构与周期敏感投影](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)恢复全部规范 value／参数导数源商，保留原齐次周期方向，给出了原状态的基点分解。它不依赖某个首系数先在全模数单射；相应算术 Taylor、跨 saddle 实际配对和单一合法换叶词仍需建立。
+
+[完整分布稳定性](routes/coupled-stability-20261004/THEOREM_ZH.md)则直接接回原 $d=2$ 局部系数：矩形单位输出以常数7控制完整输出，全部双素数幂反馈进入 Neumann 尾质量，严格余量覆盖写明的偶导子家族。它提供局部非零信息，没有把原周期关系变成该局部系数为零的假设。
+
+[辅助矩形全核与实际余切非自伴证书](routes/exact-continuation-20261004/README.md)限定自由矩形系统和正定自伴接法；实际 $K_{105}$ 可逆说明不能把辅助核当作实际核。同包的 tensor 算法已精算原商的全部有限处，后续任务是同数同子列的费用与解析证书；有限费用表不证明增长下界或所有关系方向失败。三个方法的实际连接与交付条件统一在[推进接口](../docs/research-main-direction-action.md#source-retraction-interface)。
 
 ## 共同周期、trace 与 moving Hankel 的接续关系
 
@@ -118,7 +126,7 @@ $A_m=\operatorname{CT}[x^{-3}(1+x)^4(x+2)^3]^m$。固定素数后的 Cartier 状
 
 ## 全局运输：source 闭合与实际配对分开验收
 
-完整 source 系统、三个 saddle 处 ordinary 和实际齐次运输已经建立；一个认证的非零齐次配对与原 source 的实际配对是不同对象。后者及同时整数 word、共同可用叶、CDT 全费用仍缺。局部 leading coefficient 的有理 injectivity 只覆盖原稿导子范围，两奇素数 rectangular 唯一性没有补齐 corrected distribution coupling。全字词齐次盲区与固定有限 half-probe 目录盲区各保留其量词，也保留使用原规范初值非线性算术的可能，见[当前 transport 地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)。
+完整 source 系统、三个 saddle 处 ordinary 和实际齐次运输已经建立；一个认证的非零齐次配对与原 source 的实际配对是不同对象。后者及同时整数 word、共同可用叶、CDT 全费用仍缺。局部 leading coefficient 的有理 injectivity 只覆盖原稿导子范围，双奇素因子的 corrected coupling 已在稳定性余量范围内接通；其他范围仍需完整修正。全字词齐次盲区与固定有限 half-probe 目录盲区各保留其量词，也保留使用原规范初值非线性算术的可能，见[当前 transport 地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)。
 
 ## 闭合核查：明确不能使用的桥接
 

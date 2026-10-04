@@ -1,0 +1,98 @@
+{
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "all_passed": true,
+  "assertion_count": 34,
+  "checks": [
+    "Laurent convolution in output coset 1",
+    "Laurent convolution in output coset 3",
+    "first gradient channel",
+    "second gradient channel",
+    "anchor inverse first row",
+    "anchor inverse second row",
+    "anchor inverse sup norm equals one half",
+    "bad-node unit certificate: -7 minus -1",
+    "bad-node unit certificate: -7 minus 1",
+    "bad-node unit certificate: -5 minus -1",
+    "bad-node unit certificate: -5 minus 1",
+    "bad-node unit certificate: -3 minus -1",
+    "bad-node unit certificate: -3 minus 1",
+    "bad-node unit certificate: 3 minus -1",
+    "bad-node unit certificate: 3 minus 1",
+    "bad-node unit certificate: 5 minus -1",
+    "bad-node unit certificate: 5 minus 1",
+    "bad-node unit certificate: 7 minus -1",
+    "bad-node unit certificate: 7 minus 1",
+    "distinct odd primes at opposite bad-node positions",
+    "missing first row equals minus three observed rows minus eight right gradients",
+    "missing second row equals minus three observed rows plus eight left gradients",
+    "bad-node gradient bound",
+    "complete output bound seven",
+    "good-good output bound two",
+    "sharpness local pattern good-good",
+    "sharpness local pattern bad-good",
+    "sharpness local pattern good-bad",
+    "sharp amplification ratio",
+    "complete two-prime Neumann-tail mass",
+    "uniform threshold identity",
+    "exact displayed margin 11,29",
+    "exact displayed margin 13,23",
+    "exact displayed margin 17,19"
+  ],
+  "sharpness_cases": [
+    {
+      "pattern": "good-good",
+      "gradient_pair": [
+        1,
+        -1
+      ],
+      "outputs": [
+        2,
+        2
+      ]
+    },
+    {
+      "pattern": "bad-good",
+      "gradient_pair": [
+        5,
+        -1
+      ],
+      "outputs": [
+        14,
+        -2
+      ]
+    },
+    {
+      "pattern": "good-bad",
+      "gradient_pair": [
+        1,
+        -5
+      ],
+      "outputs": [
+        -2,
+        14
+      ]
+    }
+  ],
+  "displayed_family_margins": [
+    {
+      "p": 11,
+      "r": 29,
+      "one_minus_seven_delta": "1/40"
+    },
+    {
+      "p": 13,
+      "r": 23,
+      "one_minus_seven_delta": "19/264"
+    },
+    {
+      "p": 17,
+      "r": 19,
+      "one_minus_seven_delta": "43/288"
+    }
+  ],
+  "scope": "Exact local symbolic identities only. Uniform conclusions rest on the written proof.",
+  "order_scan_performed": false,
+  "modulus_or_rank_scan_performed": false,
+  "tensor_approximants_computed": false
+}

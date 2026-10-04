@@ -1,6 +1,6 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-04；材料基线 `8a5ce1e` 加本地方法融合稿（2026-10-04）。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
+整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04）。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
 
 ## 共同输入与验收规则
 
@@ -28,7 +28,35 @@
 
 **需要输出。** 从原规范初值计算或严格控制 $c_i(q)$；给出同一全局整数 word 下所有 saddle 系数与周期行，证明所需同时消去只使用原指定关系。然后核每个嵌入的同一可用叶、原 normalization 的全部系数域和分母 profile，逐项满足所引用 pullback／CDT 定理及负预算。原允许 $d$ 保持固定，解析匹配不允许免费以参考数值参数代替其算术费用。
 
-**保留边界。** [source orbit](../research/structural-period/source-orbit-20261003/README.md)不计算 $c_B$；局部 injectivity 不保证实际 saddle 配对；[全字词与有限探针盲区](../research/structural-period/target-observability-20261003/README.md)有不同量词。若越过某项限制，应说明改变了哪项观测或使用了什么原规范算术信息，不能假设新增周期关系。两奇素数的 rectangular 输入还须补齐 corrected distribution coupling。
+**保留边界。** [source orbit](../research/structural-period/source-orbit-20261003/README.md)不计算 $c_B$；局部 injectivity 不保证实际 saddle 配对；[全字词与有限探针盲区](../research/structural-period/target-observability-20261003/README.md)有不同量词。若越过某项限制，应说明改变了哪项观测或使用了什么原规范算术信息，不能假设新增周期关系。完整 corrected coupling 已在[稳定性判据范围](#coupled-stability-interface)内接回原 $d=2$ 局部系数；其余范围仍需原输入的完整修正。
+
+<a id="coupled-stability-interface"></a>
+
+### 完整分布耦合：当前局部单射范围与可扩展部分
+
+**已完成范围。** [稳定性原稿](../research/routes/coupled-stability-20261004/THEOREM_ZH.md)证明：不同奇素数 $p,r\ge5$、$(p-8)(r-8)>56$ 时，所有 $M=2^e p^a r^b$、$e,a,b\ge1$ 的原 $T_M(q)$ 在有理方向上单射，原 $d=2$ 的 $B_2(0)$ 非零。它使用全部 $p^i r^j$ 耦合，没有截断无穷 Neumann 级数。
+
+**可交付扩展。** 对未覆盖的原 primitive 输入，建立严格稳定性余量，或用实际耦合结构直接证明单射。$p<r$、$p\ge11$ 的未覆盖对为 $(11,13),(11,17),(11,19),(11,23),(13,17),(13,19)$；含3、5、7以及更多奇素因子的家族另需估计。奇导子转换须另证。无 primitive 限制、偶 $m$ 的矩形 sup 常数7已可取等；更好的受限输入界须明确它使用的额外结构。$7\delta\ge1$ 只表示该充分估计未通过。
+
+**接回全局的责任。** $T_M(q)$ 是局部系数，原周期关系不是 $T_M(q)=0$ 的假设；还需原规范 source 的实际 saddle 配对、合法整数 word 和全 CDT 费用。无条件局部非零不允许把未知周期关系作 Galois 共轭。
+
+[全模数辅助矩形核分类](../research/routes/exact-continuation-20261004/README.md)的自由度与[实际非自伴余切矩阵](../research/routes/exact-continuation-20261004/README.md)分别限定不同对象。拟扩展论证须保留原 primitive 支撑、完整 $R_N$ 及反射条件，不能用自由辅助核冒充原关系。
+
+<a id="source-retraction-interface"></a>
+
+### 统一 source 投影：原周期行、算术 Taylor 与单一换叶词
+
+**固定输入。** 使用[完整证明](../research/structural-period/source-retraction-20261004/PROOF_ZH.md)的实际 $B,T,\Omega_M,F_M,D_M$、规范源逆像 $\mathcal W$、$\Pi_0,\Pi_s$ 和原 $v_a(q),v_b$。一般原固定 $d$ 的 Euler 右因子及完整核继续保留。不要把基点群代数投影当作整个微分模的水平分裂。
+
+已有 $h_q=\Pi_0v_a(q)$、$s_q=\Pi_sv_a(q)$、$\Pi_0v_b=v_b$、$\Pi_sv_b=0$；原周期行严格为
+
+$$
+\Xi(q)=-\frac{\ell_B(h_q)+\ell_B(s_q)}{\ell_B(v_b)}.
+$$
+
+**需要输出。** 控制原规范分量在同一实际路径上的周期行及 saddle 配对；若使用原关系，须只使用两项之和为零，不能单独将其一设零。还需建立实际采用的分量在原点全纯、其 Taylor 系数所在数域及真实分母 profile，必要扩域支付全部嵌入和新增有限处。
+
+最终给合法的同一整数 continuation word、全部函数的共同可用叶、全嵌入余项、实际换叶后完整分母及能量，满足所引用 CDT／整数范数判据。$D_M$ 只清群词前的有理系数；$\|\Pi_s\|_{\ell^1}<2^{-19}$ 不控制实际 monodromy 矩阵、解析小量或正预算。上述新增结构不自动填补这些输入。
 
 ## 保留的 dense、Euler 与 Brown 接口
 
@@ -324,6 +352,14 @@ $$
 $$
 
 如果本族已有 $\log B_{\mathrm{id},k}=-C_{\rm family}k^2+o(k^2)$ 且其余嵌入总费用为 $o(k^2)$，可交付充分输入 $\log N\mathfrak d_K(b_{k_j})\le(C_{\rm family}-\varepsilon)k_j^2$。原稿双嵌入整数 Jacobi 的门槛约 $11.828363$，tensor 门槛约 $5.105076$，不能混用。
+
+**Tensor 原商的精算接口。** [全阶算法](../research/routes/exact-continuation-20261004/README.md)固定原 tensor Jacobi 商及 $K=\mathbb Q(\sqrt3)$。以 $L_k=\operatorname{lcm}(1,\ldots,24k+6)^2$ 清整实际有限矩阵，再从 $b_k=Z_k/(U_kL_k^{2k+1})$ 得其 primitive 表示 $(A_k+B_k\sqrt3)/d_k$，$\gcd(A_k,B_k,d_k)=1$。同一个最终数的完整分母为
+
+$$
+N\mathfrak d_K(b_k)=\frac{d_k^2}{\gcd(d_k,A_k^2-3B_k^2)}.
+$$
+
+这已保留 $U_k$ 的全部新素数，不需要素数 cutoff 或整数分解。继续研究须把此真实量与本族完整全嵌入解析证书配对，在覆盖固定关系方向的同一子列获胜；两个方向 $k=2,\ldots,8$ 的费用对数及原渐近衰减率不构成有限阶范数证书。控制方向未被当作实际关系。
 
 **统一性边界。** 连续向量族中 $V_k=a^sU$ 不依赖 $q$，$Z_k(q)$ 为整系数多项式。其精确统一分母为 $(V_k)J_k^{-1}$，$J_k$ 由 $V_k$ 与全部非零整数方向的 Newton content 生成。这个理想同样清 $q=0$；无条件全正零方向强迫统一范数费用至少为 $rC_Jk^2+o(k^2)$，故该统一任务不能直接突破单关系嵌入门槛。新贡献可使用固定可能关系方向的额外共同理想；若只取 primitive 方向，须另证统一理想，不能套用全整数格证书。
 

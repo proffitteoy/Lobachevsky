@@ -66,6 +66,20 @@ py -3.12 -B saturated_schur_check.py
 
 脚本会覆盖同目录结果，所以复制解包文件后在隔离目录运行，保留原件。该结构程序不计算完整 364 阶行列式，也不测量真实 scalar 分母；混合结果只限于其固定原稿源、三方向、阶数和整数系数范围。报告另述的 36 个 100 位数值交叉检查没有随这两个程序重放，不计入本次复算。详见[范围及来源](../history/docs/method-fusion-intake-2026-10-04.md)。
 
+## 完整分布耦合、source 重构与 tensor 精算的选定重放
+
+本机在隔离 Git 原字节／原包副本上运行下列完整默认检查；科学原件和冻结结果未覆盖：
+
+| 程序 | 本机实际重放 |
+|---|---|
+| [verify_recorded_results.py](../research/routes/exact-continuation-20261004/verify_recorded_results.py) | 两个原稿方向、$k=2,\ldots,8$ 的十四个完整辅助数确定性哈希；$m=105$ 辅助核维数9；actual $K_{21},K_{105}$ 的精确行列式全部匹配 |
+| [verify_source_retraction.py](../research/structural-period/source-retraction-20261004/verify_source_retraction.py) | 九组结构符号／精确代数检查；除 Python 版本及由它改变的 payload SHA 外，全部字段与冻结结果一致，两个 payload SHA 各自重新核对 |
+| [check_symbolic_identities.py](../research/routes/coupled-stability-20261004/check_symbolic_identities.py) | 34项符号断言通过；只排除 Python 版本，全部其余字段与冻结结果一致 |
+
+本机 Python 3.12.0rc3、SymPy 1.14.0；原作者 Python 3.13.5。来源与机器可读[重放范围](../research/routes/coupled-stability-20261004/INTAKE_REPLAY.json)见[接入记录](../history/docs/source-coupling-intake-2026-10-04.md)。本次未重新执行530条积分、30个行列式算法对照、1440个 Smith、180模数及十个余切矩阵的全部双路径检查；其原证据仍保留。
+
+三个程序的数学范围不同：符号程序不替代稳定性无穷级数及最大值论证；重构的固定共振 jet 代数模型不是实际共振连接矩阵；tensor 有限哈希不是全阶或有限解析范数证书。复算时复制相应包及相对依赖到新的隔离目录，或先以 Git 原字节保存，使用各 README 命令；程序写 JSON 时只作用于隔离副本。
+
 # 较早接收记录
 
 2026-09-28 [五路线与秩一原子](results/2026-09-28-all-routes/README_ZH.md)：原 ZIP 的 22 个条目经路径、CRC、大小及包内 SHA-256 清单核对；独立报告和包内报告逐字节一致。Python 3.12、SymPy 1.14.0、mpmath 1.3.0 的隔离副本运行六个验证器，11 个结果 JSON 剔除运行时间等环境字段后与冻结数据相同。903 个精确净范数证书中 0 个小于 1；522 个素数层、49,344 个数域元素同余通过。验证器会覆盖同目录结果，复算须复制整个解包目录。全阶数学推导仍属提交稿；[方法整理](../research/routes/combined-tail-hankel.md)说明与原主线及未证极限的关系。

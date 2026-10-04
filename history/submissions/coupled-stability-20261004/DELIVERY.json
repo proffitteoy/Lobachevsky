@@ -1,0 +1,36 @@
+{
+  "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+  "remote_write_performed": false,
+  "patch_apply_check_passed": true,
+  "patch_applied_to_verified_baseline": true,
+  "symbolic_certificate_byte_replay_passed": true,
+  "symbolic_assertions": 34,
+  "no_approximant_order_or_modulus_scan": true,
+  "patch_sha256": "70bf813039b9ff7992bfa3acb512d822c8063710453192a75a403f73d043a40a",
+  "files": [
+    {
+      "path": "research/routes/coupled-stability-20261004/SOURCE_PROVENANCE.json",
+      "sha256": "3918d7204c52f5b15aa52f4b5de5bdccbbfa9ae8cbe2202b58ee55520562a437"
+    },
+    {
+      "path": "research/routes/coupled-stability-20261004/symbolic_certificate.json",
+      "sha256": "fe9e46bf01523b98ca13bd104ae5ea7c47af7be47433ae35d74949b68b0b78c4"
+    },
+    {
+      "path": "research/routes/coupled-stability-20261004/THEOREM_ZH.md",
+      "sha256": "2fbed79e2bb21a73021e5d996aeb45bbdf9b2c9a567ba3df6608762fe562104e"
+    },
+    {
+      "path": "research/routes/coupled-stability-20261004/check_symbolic_identities.py",
+      "sha256": "3a97f90eafb0fce7325b5d1a0a9124b33bc0b1f6ce49208cd9a0cfd6387a74aa"
+    },
+    {
+      "path": "research/routes/coupled-stability-20261004/README.md",
+      "sha256": "d3e220f512137fe11a22346f57d009c624559393566fa237e8351ee3419e3907"
+    },
+    {
+      "path": "research/status.md",
+      "sha256": "802e1b33fe7743ffc2179d2a8b85c20bf593937c99320a95d5eb692398733791"
+    }
+  ]
+}
