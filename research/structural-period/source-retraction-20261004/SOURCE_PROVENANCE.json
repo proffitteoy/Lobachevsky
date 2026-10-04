@@ -1,0 +1,39 @@
+{
+  "base_commit": "dafa42d3ed6d757fada98ab9fddf386875eb5b3b",
+  "repository": "proffitteoy/Lobachevsky",
+  "inputs": [
+    {
+      "path": "research/structural-period/source-orbit-20261003/ACTUAL_SOURCE_T0_ORBIT_THEOREM_ZH.md",
+      "git_blob": "e795dad6fff4b55e3e0aef979c7269b7db9255b4",
+      "used": "Actual source normalization, f/g spectra, rank-one source identity; scope d=2,...,5 retained."
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+      "git_blob": "cd9b505f92e7a7676edd3d14346f0d7601e28d5c",
+      "used": "Value/derivative source equations, full constants and inverse Euler states, moment block regularity at 1/16."
+    },
+    {
+      "path": "research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+      "git_blob": "cd7658fc26912b71da18ecd5ebe625c722d9dd5a",
+      "used": "Original period row and homogeneous invisibility; new Pi_0 retains that homogeneous direction."
+    }
+  ],
+  "external_review": {
+    "authors": "F. Beukers and G. Heckman",
+    "title": "Monodromy for the hypergeometric function nF(n-1)",
+    "journal": "Inventiones mathematicae",
+    "volume": 95,
+    "year": 1989,
+    "pages": "325-354",
+    "url": "https://math.uchicago.edu/~drinfeld/Hypergeometric_motives/Beukers-Heckman.pdf",
+    "read_scope": "Printed pp.327,329-330 (PDF pp.3,5-6), formulas (2.5)-(2.8), Proposition 2.8 and its proof. Rendered page images inspected.",
+    "not_used": "No irreducibility assumption or Levelt companion equivalence at resonant parameters; no whole-paper review claimed."
+  },
+  "review_status": "Local derivation with nine exact structural checks; no external independent mathematical audit.",
+  "arithmetic_boundary": "D_M only clears group-algebra coefficients, not branch-germ or final auxiliary-number denominators.",
+  "unchanged_proof_entries": [
+    "proof/MAIN.md",
+    "proof/BLOCKER.md"
+  ],
+  "bibliography": "External local input is the same Beukers-Heckman source already cited in the pinned source-orbit report. No new bibliography entry is claimed."
+}
