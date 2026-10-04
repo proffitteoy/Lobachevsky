@@ -48,6 +48,7 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 - [素数分层和 trial 阶段索引](routes/signed-schur-20261004/TERMINAL_AND_TRIAL_STATUS.md)：逐项给出证明范围、prime 类、剩余高 Smith 层，以及 integer/native/tangential/general 各构造的依赖
 - [连续内部与真实分母理想](routes/parity-denominator-20261004/README_ZH.md)：q-free 内部、Newton 最小共同理想及 q=0 对统一估计的限制
 - [原商规范化 prime-mass 必要条件](routes/normalized-prime-mass-20261004/README.md)：N12 的 18n³ 二择只约束总抵扣需求，不提供所需分母上界
+- [共同周期、多源外积与 moving Hankel 总入口](routes/period-coupling-20261004/README.md)：共同 Apéry 模型、精确 type、PV 独立性、Frobenius 筛、实际非零 Hankel，以及全局解析和指定路线的精确边界；包含无损分片的完整路径证书
 - [张量 Jacobi 族](routes/tensor-jacobi-20261004/README.md)：实际全素数上界约244.665、条件解析率约5.105，完整逐行因子确实同时除分子和分母
 
 整数 Jacobi common-interior 族的完整上界约318.112，对应条件解析率约11.828；其真实内部 determinant 的 Arch 主率已确定。上述两条完整上界均未达到矛盾门槛。原猜想、N12 线性无关性与指定关系下的充分共同理想约消仍未证明。
