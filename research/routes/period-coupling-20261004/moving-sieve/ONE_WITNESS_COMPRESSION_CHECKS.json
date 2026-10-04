@@ -1,0 +1,54 @@
+{
+  "nilpotent_inverse_identity": true,
+  "cases": [
+    {
+      "p": 5,
+      "large_size": 76,
+      "small_size": 43,
+      "finite_field": 101,
+      "kappa": 2,
+      "large_det_mod": 19,
+      "small_det_mod": 19,
+      "recurrence_factorization": true,
+      "sylvester_identity": true,
+      "degree_kappa_upper": 172
+    },
+    {
+      "p": 5,
+      "large_size": 76,
+      "small_size": 43,
+      "finite_field": 103,
+      "kappa": 3,
+      "large_det_mod": 101,
+      "small_det_mod": 101,
+      "recurrence_factorization": true,
+      "sylvester_identity": true,
+      "degree_kappa_upper": 172
+    },
+    {
+      "p": 7,
+      "large_size": 148,
+      "small_size": 57,
+      "finite_field": 101,
+      "kappa": 2,
+      "large_det_mod": 17,
+      "small_det_mod": 17,
+      "recurrence_factorization": true,
+      "sylvester_identity": true,
+      "degree_kappa_upper": 228
+    },
+    {
+      "p": 7,
+      "large_size": 148,
+      "small_size": 57,
+      "finite_field": 103,
+      "kappa": 3,
+      "large_det_mod": 70,
+      "small_det_mod": 70,
+      "recurrence_factorization": true,
+      "sylvester_identity": true,
+      "degree_kappa_upper": 228
+    }
+  ],
+  "all_assertions_pass": true
+}

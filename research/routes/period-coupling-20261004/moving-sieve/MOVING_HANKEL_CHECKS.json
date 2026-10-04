@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "p": 5,
+      "N": 150,
+      "minor_size": 76,
+      "first_mod_p_nonzero": 75,
+      "p4_anti_diagonal": [
+        1,
+        0
+      ],
+      "scaled_det_mod_p": 1,
+      "det_valuation_at_each_prime_over_p": -304,
+      "full_common_denominator_checked": true
+    },
+    {
+      "p": 7,
+      "N": 294,
+      "minor_size": 148,
+      "first_mod_p_nonzero": 147,
+      "p4_anti_diagonal": [
+        1,
+        0
+      ],
+      "scaled_det_mod_p": 1,
+      "det_valuation_at_each_prime_over_p": -592,
+      "full_common_denominator_checked": true
+    },
+    {
+      "p": 11,
+      "N": 726,
+      "minor_size": 364,
+      "first_mod_p_nonzero": 363,
+      "p4_anti_diagonal": [
+        1,
+        0
+      ],
+      "scaled_det_mod_p": 1,
+      "det_valuation_at_each_prime_over_p": -1456,
+      "full_common_denominator_checked": true
+    }
+  ],
+  "all_assertions_pass": true
+}

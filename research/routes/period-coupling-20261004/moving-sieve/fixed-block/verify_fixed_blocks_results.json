@@ -1,0 +1,90 @@
+[
+  {
+    "p": 5,
+    "kappa": 0,
+    "field": 101,
+    "entry_check": true,
+    "kernel_check": true,
+    "adjugate_check": true,
+    "full_det_check": true,
+    "alpha_mod_field": 87,
+    "delta_mod_field": 71
+  },
+  {
+    "p": 5,
+    "kappa": 1,
+    "field": 101,
+    "entry_check": true,
+    "kernel_check": true,
+    "adjugate_check": true,
+    "full_det_check": true,
+    "alpha_mod_field": 98,
+    "delta_mod_field": 56
+  },
+  {
+    "p": 5,
+    "kappa": 2,
+    "field": 101,
+    "entry_check": true,
+    "kernel_check": true,
+    "adjugate_check": true,
+    "full_det_check": true,
+    "alpha_mod_field": 19,
+    "delta_mod_field": 31
+  },
+  {
+    "p": 7,
+    "kappa": 1,
+    "field": 103,
+    "entry_check": true,
+    "kernel_check": true,
+    "adjugate_check": true,
+    "full_det_check": true,
+    "alpha_mod_field": 0,
+    "delta_mod_field": 67
+  },
+  {
+    "p": 7,
+    "kappa": 2,
+    "field": 103,
+    "entry_check": true,
+    "kernel_check": true,
+    "adjugate_check": true,
+    "full_det_check": true,
+    "alpha_mod_field": 27,
+    "delta_mod_field": 10
+  },
+  {
+    "p": 11,
+    "kappa": 2,
+    "field": 107,
+    "entry_check": true,
+    "kernel_check": true,
+    "adjugate_check": true,
+    "full_det_check": false,
+    "alpha_mod_field": 69,
+    "delta_mod_field": 89
+  },
+  {
+    "p": 5,
+    "kappa": 2,
+    "field": 5,
+    "entry_check": true,
+    "kernel_check": true,
+    "adjugate_check": true,
+    "full_det_check": true,
+    "alpha_mod_field": 1,
+    "delta_mod_field": 1
+  },
+  {
+    "p": 7,
+    "kappa": 3,
+    "field": 7,
+    "entry_check": true,
+    "kernel_check": true,
+    "adjugate_check": true,
+    "full_det_check": true,
+    "alpha_mod_field": 1,
+    "delta_mod_field": 1
+  }
+]

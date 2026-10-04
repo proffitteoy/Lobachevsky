@@ -1,0 +1,61 @@
+{
+  "target_coefficients": [
+    "1 - 8*rho/3",
+    "8*rho/3",
+    "-8*rho/27 - 8/9",
+    "-8*rho/3",
+    "64*rho/25 + 26/25",
+    "8*rho/27",
+    "-400*rho/147 - 48/49",
+    "8*rho/3"
+  ],
+  "ODE_first_two_coefficients": true,
+  "dual_Hecke_checks": 128,
+  "additive_prefix_examples": [
+    {
+      "N": 99,
+      "primes": [
+        11,
+        13,
+        23
+      ],
+      "P": 3289,
+      "monodromy_rank": 90,
+      "prefix_match": true
+    },
+    {
+      "N": 180,
+      "primes": [
+        11,
+        13,
+        23,
+        37,
+        47,
+        59
+      ],
+      "P": 337454689,
+      "monodromy_rank": 370,
+      "prefix_match": true
+    },
+    {
+      "N": 300,
+      "primes": [
+        11,
+        13,
+        23,
+        37,
+        47,
+        59,
+        61,
+        71,
+        73,
+        83,
+        97
+      ],
+      "P": 858966719735209657,
+      "monodromy_rank": 1130,
+      "prefix_match": true
+    }
+  ],
+  "all_assertions_pass": true
+}

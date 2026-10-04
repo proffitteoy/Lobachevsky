@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "Independently implemented bounded identity checks only; all-order proof reviewed separately",
+  "norms": {
+    "x1": -1728,
+    "x2": -5832,
+    "x1_minus_x2": 77976,
+    "B1": 1,
+    "A2": -1242,
+    "B2": -39
+  },
+  "symbolic_confluent_identities": 12,
+  "h_lcm_and_all_prime_valuation_checks_k": 150,
+  "reviewed_author_file_sha256_at_run": "956755411bfad380abf7294a114a74bc626d7223a70c25e83d967664b296b9b7",
+  "sympy": "1.14.0"
+}
