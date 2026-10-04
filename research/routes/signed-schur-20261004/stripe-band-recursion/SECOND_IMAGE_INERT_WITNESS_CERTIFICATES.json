@@ -1,0 +1,839 @@
+{
+  "p": 29,
+  "offset": 1,
+  "z_sign": 1,
+  "witness_count": 2,
+  "rank_second_boundary": 2,
+  "certificates": [
+    {
+      "v_support": [
+        {
+          "monomial": [
+            8,
+            32
+          ],
+          "coefficient": [
+            2,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            9,
+            33
+          ],
+          "coefficient": [
+            0,
+            1
+          ]
+        },
+        {
+          "monomial": [
+            10,
+            34
+          ],
+          "coefficient": [
+            1,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            8,
+            20
+          ],
+          "coefficient": [
+            696,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            9,
+            21
+          ],
+          "coefficient": [
+            0,
+            348
+          ]
+        },
+        {
+          "monomial": [
+            10,
+            22
+          ],
+          "coefficient": [
+            348,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            20,
+            32
+          ],
+          "coefficient": [
+            290,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            21,
+            33
+          ],
+          "coefficient": [
+            0,
+            145
+          ]
+        },
+        {
+          "monomial": [
+            22,
+            34
+          ],
+          "coefficient": [
+            145,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            3,
+            3
+          ],
+          "coefficient": [
+            667,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            4,
+            4
+          ],
+          "coefficient": [
+            0,
+            754
+          ]
+        },
+        {
+          "monomial": [
+            5,
+            5
+          ],
+          "coefficient": [
+            754,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            8,
+            8
+          ],
+          "coefficient": [
+            348,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            9,
+            9
+          ],
+          "coefficient": [
+            0,
+            174
+          ]
+        },
+        {
+          "monomial": [
+            10,
+            10
+          ],
+          "coefficient": [
+            174,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            12,
+            0
+          ],
+          "coefficient": [
+            116,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            13,
+            1
+          ],
+          "coefficient": [
+            0,
+            116
+          ]
+        },
+        {
+          "monomial": [
+            14,
+            2
+          ],
+          "coefficient": [
+            232,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            15,
+            3
+          ],
+          "coefficient": [
+            725,
+            116
+          ]
+        },
+        {
+          "monomial": [
+            16,
+            4
+          ],
+          "coefficient": [
+            116,
+            783
+          ]
+        },
+        {
+          "monomial": [
+            17,
+            5
+          ],
+          "coefficient": [
+            783,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            18,
+            6
+          ],
+          "coefficient": [
+            725,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            19,
+            7
+          ],
+          "coefficient": [
+            0,
+            725
+          ]
+        },
+        {
+          "monomial": [
+            20,
+            8
+          ],
+          "coefficient": [
+            609,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            21,
+            9
+          ],
+          "coefficient": [
+            0,
+            725
+          ]
+        },
+        {
+          "monomial": [
+            22,
+            10
+          ],
+          "coefficient": [
+            725,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            24,
+            12
+          ],
+          "coefficient": [
+            116,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            25,
+            13
+          ],
+          "coefficient": [
+            0,
+            116
+          ]
+        },
+        {
+          "monomial": [
+            26,
+            14
+          ],
+          "coefficient": [
+            232,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            27,
+            15
+          ],
+          "coefficient": [
+            0,
+            116
+          ]
+        },
+        {
+          "monomial": [
+            28,
+            16
+          ],
+          "coefficient": [
+            116,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            31,
+            19
+          ],
+          "coefficient": [
+            87,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            32,
+            20
+          ],
+          "coefficient": [
+            0,
+            464
+          ]
+        },
+        {
+          "monomial": [
+            33,
+            21
+          ],
+          "coefficient": [
+            464,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            35,
+            23
+          ],
+          "coefficient": [
+            377,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            36,
+            24
+          ],
+          "coefficient": [
+            0,
+            377
+          ]
+        },
+        {
+          "monomial": [
+            27,
+            3
+          ],
+          "coefficient": [
+            754,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            28,
+            4
+          ],
+          "coefficient": [
+            0,
+            377
+          ]
+        }
+      ],
+      "vA_mod_p_squared_is_zero": true,
+      "vY_div_p_mod_p": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "v_support": [
+        {
+          "monomial": [
+            3,
+            27
+          ],
+          "coefficient": [
+            754,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            4,
+            28
+          ],
+          "coefficient": [
+            0,
+            377
+          ]
+        },
+        {
+          "monomial": [
+            0,
+            12
+          ],
+          "coefficient": [
+            116,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            1,
+            13
+          ],
+          "coefficient": [
+            0,
+            116
+          ]
+        },
+        {
+          "monomial": [
+            2,
+            14
+          ],
+          "coefficient": [
+            232,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            3,
+            15
+          ],
+          "coefficient": [
+            725,
+            116
+          ]
+        },
+        {
+          "monomial": [
+            4,
+            16
+          ],
+          "coefficient": [
+            116,
+            783
+          ]
+        },
+        {
+          "monomial": [
+            5,
+            17
+          ],
+          "coefficient": [
+            783,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            6,
+            18
+          ],
+          "coefficient": [
+            725,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            7,
+            19
+          ],
+          "coefficient": [
+            0,
+            725
+          ]
+        },
+        {
+          "monomial": [
+            8,
+            20
+          ],
+          "coefficient": [
+            609,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            9,
+            21
+          ],
+          "coefficient": [
+            0,
+            725
+          ]
+        },
+        {
+          "monomial": [
+            10,
+            22
+          ],
+          "coefficient": [
+            725,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            12,
+            24
+          ],
+          "coefficient": [
+            116,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            13,
+            25
+          ],
+          "coefficient": [
+            0,
+            116
+          ]
+        },
+        {
+          "monomial": [
+            14,
+            26
+          ],
+          "coefficient": [
+            232,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            15,
+            27
+          ],
+          "coefficient": [
+            0,
+            116
+          ]
+        },
+        {
+          "monomial": [
+            16,
+            28
+          ],
+          "coefficient": [
+            116,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            19,
+            31
+          ],
+          "coefficient": [
+            87,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            20,
+            32
+          ],
+          "coefficient": [
+            0,
+            464
+          ]
+        },
+        {
+          "monomial": [
+            21,
+            33
+          ],
+          "coefficient": [
+            464,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            23,
+            35
+          ],
+          "coefficient": [
+            377,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            24,
+            36
+          ],
+          "coefficient": [
+            0,
+            377
+          ]
+        },
+        {
+          "monomial": [
+            3,
+            3
+          ],
+          "coefficient": [
+            667,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            4,
+            4
+          ],
+          "coefficient": [
+            0,
+            754
+          ]
+        },
+        {
+          "monomial": [
+            5,
+            5
+          ],
+          "coefficient": [
+            754,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            8,
+            8
+          ],
+          "coefficient": [
+            348,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            9,
+            9
+          ],
+          "coefficient": [
+            0,
+            174
+          ]
+        },
+        {
+          "monomial": [
+            10,
+            10
+          ],
+          "coefficient": [
+            174,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            20,
+            8
+          ],
+          "coefficient": [
+            696,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            21,
+            9
+          ],
+          "coefficient": [
+            0,
+            348
+          ]
+        },
+        {
+          "monomial": [
+            22,
+            10
+          ],
+          "coefficient": [
+            348,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            32,
+            20
+          ],
+          "coefficient": [
+            290,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            33,
+            21
+          ],
+          "coefficient": [
+            0,
+            145
+          ]
+        },
+        {
+          "monomial": [
+            34,
+            22
+          ],
+          "coefficient": [
+            145,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            32,
+            8
+          ],
+          "coefficient": [
+            2,
+            0
+          ]
+        },
+        {
+          "monomial": [
+            33,
+            9
+          ],
+          "coefficient": [
+            0,
+            1
+          ]
+        },
+        {
+          "monomial": [
+            34,
+            10
+          ],
+          "coefficient": [
+            1,
+            0
+          ]
+        }
+      ],
+      "vA_mod_p_squared_is_zero": true,
+      "vY_div_p_mod_p": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

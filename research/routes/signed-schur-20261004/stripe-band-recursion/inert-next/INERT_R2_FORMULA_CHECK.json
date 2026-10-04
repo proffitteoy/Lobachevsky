@@ -1,0 +1,29 @@
+{
+  "p": 53,
+  "k": 6,
+  "r": 2,
+  "L": 72,
+  "prime_scan": false,
+  "proposed_formula": "rank <=2",
+  "cases": [
+    {
+      "A": 1,
+      "arms": 100,
+      "rank": 30,
+      "nullity": 70,
+      "boundary_rank": 2,
+      "nonzero_boundary_columns": [
+        -2,
+        2
+      ]
+    },
+    {
+      "A": 7,
+      "arms": 110,
+      "rank": 44,
+      "nullity": 66,
+      "boundary_rank": 0,
+      "nonzero_boundary_columns": []
+    }
+  ]
+}

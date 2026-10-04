@@ -1,0 +1,26 @@
+{
+  "p": 67,
+  "k": 7,
+  "r": 2,
+  "L": 84,
+  "prime_scan": false,
+  "proposed_formula": "A1 residual boundary supported only on chains plus or minus r",
+  "cases": [
+    {
+      "A": 1,
+      "arms": 140,
+      "rank": 84,
+      "nullity": 56,
+      "boundary_rank": 0,
+      "nonzero_boundary_columns": []
+    },
+    {
+      "A": 7,
+      "arms": 164,
+      "rank": 114,
+      "nullity": 50,
+      "boundary_rank": 0,
+      "nonzero_boundary_columns": []
+    }
+  ]
+}

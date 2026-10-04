@@ -1,0 +1,33 @@
+{
+  "pass": true,
+  "parameters": {
+    "p": 61,
+    "m": 5,
+    "r": 1,
+    "k": 6,
+    "z": 8
+  },
+  "cases": [
+    {
+      "a": 0,
+      "arm_dimension": 94,
+      "rank": 70,
+      "nullity": 24,
+      "all_boundary_in_image": true
+    },
+    {
+      "a": 6,
+      "arm_dimension": 120,
+      "rank": 94,
+      "nullity": 26,
+      "all_boundary_in_image": true,
+      "beta_lift_assertions": 180,
+      "beta_mod_p": [
+        1,
+        9
+      ],
+      "sigma_mod_p": 22
+    }
+  ],
+  "scope": "One r1 case only; all actual arm and boundary coordinates; no prime scan; no higher Smith or height assertion"
+}
