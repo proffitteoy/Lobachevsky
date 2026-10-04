@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "scope": "Independent finite symbolic/series checks supporting the separately written all-order proofs; kappa values are diagnostics, not presumed period relations",
+  "wronskian_cases": [
+    {
+      "dyadic_content_exponent": 0,
+      "relative_prefix_checked": 30,
+      "r": 2,
+      "p": 11,
+      "diagnostic_kappa": 1,
+      "first_bad_index": 39,
+      "residue": 5,
+      "predicted": 5,
+      "prefix_type_checked": 39
+    },
+    {
+      "dyadic_content_exponent": 1,
+      "relative_prefix_checked": 30,
+      "r": 3,
+      "p": 11,
+      "diagnostic_kappa": 1,
+      "first_bad_index": 51,
+      "residue": 8,
+      "predicted": 8,
+      "prefix_type_checked": 51
+    },
+    {
+      "dyadic_content_exponent": 1,
+      "relative_prefix_checked": 36,
+      "r": 3,
+      "p": 13,
+      "diagnostic_kappa": -1,
+      "first_bad_index": 57,
+      "residue": 3,
+      "predicted": 3,
+      "prefix_type_checked": 57
+    }
+  ],
+  "bol_chain_identity": true,
+  "pole_cancellation_exact": true,
+  "level48_eta_orders": {
+    "1": "0",
+    "2": "0",
+    "3": "0",
+    "4": "0",
+    "6": "0",
+    "8": "-2",
+    "12": "0",
+    "16": "8",
+    "24": "-6",
+    "48": "0"
+  },
+  "surviving_eta_exponents": {
+    "8": -3,
+    "12": 4,
+    "16": 6,
+    "24": -9,
+    "48": 2
+  }
+}

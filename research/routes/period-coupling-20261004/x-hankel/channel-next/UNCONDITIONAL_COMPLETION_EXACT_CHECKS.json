@@ -1,0 +1,31 @@
+{
+  "pass": true,
+  "cases": [
+    {
+      "p": 5,
+      "character": 4,
+      "N": 150,
+      "checks": "full Euler = truncated Mobius = witness jets; P^2 source coefficients and totals integral"
+    },
+    {
+      "p": 5,
+      "character": 3,
+      "N": 150,
+      "checks": "full Euler = truncated Mobius = witness jets; P^2 source coefficients and totals integral"
+    },
+    {
+      "p": 7,
+      "character": 4,
+      "N": 294,
+      "checks": "full Euler = truncated Mobius = witness jets; P^2 source coefficients and totals integral"
+    },
+    {
+      "p": 7,
+      "character": 3,
+      "N": 294,
+      "checks": "full Euler = truncated Mobius = witness jets; P^2 source coefficients and totals integral"
+    }
+  ],
+  "target_checks": "L=lcm(P,2D)=PD; exact jet order P/2; formal constant cancellation and leading sign",
+  "scope": "exact small prefix and formal-identity regression; all-prime and Bol arguments are in the proof"
+}

@@ -1,0 +1,45 @@
+{
+  "PASS": true,
+  "N": 120,
+  "split_primes": [
+    11,
+    13,
+    23,
+    37
+  ],
+  "sieve": [
+    {
+      "character": 4,
+      "source_scale": 3,
+      "PASS": true
+    },
+    {
+      "character": 3,
+      "source_scale": 4,
+      "PASS": true
+    }
+  ],
+  "dyadic_content": [
+    {
+      "r": 2,
+      "A_r": 0,
+      "order": 9,
+      "normalized_leading": "3",
+      "PASS": true
+    },
+    {
+      "r": 3,
+      "A_r": 1,
+      "order": 21,
+      "normalized_leading": "81",
+      "PASS": true
+    },
+    {
+      "r": 4,
+      "A_r": 4,
+      "order": 45,
+      "normalized_leading": "45927",
+      "PASS": true
+    }
+  ]
+}

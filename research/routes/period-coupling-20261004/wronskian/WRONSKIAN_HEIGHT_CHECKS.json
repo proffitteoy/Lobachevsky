@@ -1,0 +1,86 @@
+{
+  "exact_operator_and_mu": true,
+  "checked_x_through": 59,
+  "JE": {
+    "3": "3",
+    "5": "18",
+    "6": "-6",
+    "7": "117",
+    "8": "-72",
+    "9": "824",
+    "10": "-684",
+    "11": "6111",
+    "12": "-6084"
+  },
+  "JC4": {
+    "4": "4",
+    "6": "32",
+    "8": "230",
+    "10": "1664",
+    "12": "12308"
+  },
+  "JA": {
+    "2": "2",
+    "4": "4",
+    "6": "38/3",
+    "8": "56",
+    "10": "1502/5",
+    "12": "5404/3"
+  },
+  "bilinear_BE": {
+    "5": "1",
+    "7": "49/4",
+    "8": "-4",
+    "9": "227/2",
+    "10": "-119/2",
+    "11": "141143/144",
+    "12": "-646"
+  },
+  "bilinear_Bkappa": {
+    "6": "-2",
+    "8": "-24",
+    "10": "-437/2",
+    "12": "-1843"
+  },
+  "tower": [
+    {
+      "r": 2,
+      "checked_through": 60,
+      "order": 9,
+      "leading_coefficient": 3,
+      "denominator_profile": [
+        3,
+        3,
+        9
+      ],
+      "fixed_clearer": 25,
+      "shifted_profile_checked": true
+    },
+    {
+      "r": 3,
+      "checked_through": 60,
+      "order": 21,
+      "leading_coefficient": 162,
+      "denominator_profile": [
+        3,
+        3,
+        9
+      ],
+      "fixed_clearer": 125,
+      "shifted_profile_checked": true
+    },
+    {
+      "r": 4,
+      "checked_through": 60,
+      "order": 45,
+      "leading_coefficient": 734832,
+      "denominator_profile": [
+        3,
+        3,
+        9
+      ],
+      "fixed_clearer": 625,
+      "shifted_profile_checked": true
+    }
+  ]
+}
