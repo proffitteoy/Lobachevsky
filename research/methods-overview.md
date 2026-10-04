@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-04；材料基线 `9a36e5d`（2026-10-04）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -12,7 +12,9 @@
 
 ## 当前具体推进位置
 
-原 Rodrigues 已取得获胜阶稀疏限制与同对归一化不变量，实际初值及 Newton 非零性已经补齐；原域 Mellin m=0 商已有适用的强 Schur 率；全局 source closure 已完成。现在分别缺选带算术及完整子列费用、完整 scalar 分母门槛、实际 source 配对与 CDT 全费用。详细输入、范围和来源见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)，可交付命题见[推进接口](../docs/research-main-direction-action.md)。
+原 Rodrigues 已取得获胜阶稀疏限制与同对归一化不变量，实际初值及 Newton 非零性已经补齐；原域 Mellin m=0 商已有强 Schur 率和 prime-mass 必要二择；全局 source closure 已完成。新 Schur／Jacobi 族已给出完整分母上界，共同周期方法已推进到 trace／Wronskian 独立性和真实非零 moving x-Hankel。
+
+原三路分别缺选带算术及完整子列费用、同一商的完整 scalar 分母门槛、实际 source 配对与 CDT 全费用；新 Schur／Jacobi 缺方向专属的充分约消，共同周期／moving 辅助数缺原关系专属的全局解析优势。详细输入、范围和来源见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)，可交付命题见[推进接口](../docs/research-main-direction-action.md)。
 
 新有理增广 Padé、signed Schur、定向投影及 ray／sheet 仍按各自原目标与审读范围保留；它们的连接与获胜预算没有因本轮整理而完成。
 
@@ -23,6 +25,8 @@
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 完整余项与局部算法；获胜阶计数限制、同对归一化不变量；原初值和 Newton 最终非零已证 | 指定素数带的选择性约消、原归一化渐近及同一无限子列完整成本 |
 | [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同一商的有理 Schur 证书、强二次率及其他嵌入线性高度；实际两层递归 | 真实 scalar 分母低于约 7.437563 的二次门槛，包含全部归一化新素数 |
 | [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 闭合、齐次运输与非零齐次配对；范围明确的局部 injectivity | 原 source 的实际配对、合法同时整数 word、共同叶及 CDT 全费用 |
+| [完整 Schur／Jacobi](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、逐行／whole-wedge 因子及新族完整二次上界 | 同一个最终辅助数的关系方向专属约消，包含全部新素数 |
+| [共同周期／trace／moving Hankel](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同源、PV 独立性、低 type logs、精确 transport 费用和实际非零 x-Hankel | 实际关系专属的全局单值 maps 与能量，或同辅助数的全嵌入小值 |
 | [角平分线／dense](structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) | 同周期小量、完整五状态、基本解矩阵全素数粗界及实际 Frobenius 层 | 有净收益的周期分离行，移动极点与全嵌入成本 |
 | [Euler](structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) | 完整可填准则、剩余周期行、限定词族排除和实际字段门槛 | 新有效固定闭路及全部地方的曲面／能量预算 |
 | [Brown 双变量](structural-period/ACTIVE_PROOF_MAP_ZH.md#brown) | 周期闭合、双线性 Hilbert 补空间、共同模及条件 carry 层 | 同一固定阶的 weighted minors、共同模全素数费用与本族范数预算 |
@@ -35,6 +39,24 @@
 各行的具体输入、输出公式、程序函数和验收量在[推进接口](../docs/research-main-direction-action.md)。结构方法的当前状态由[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)统一维护，逐轮变化见[历史记录](../history/docs/structural-period-proof-map-2026-10-01.md)。这些候选未替换 MAIN；各自对象不同，不能把某族的解析率与另一族的理想成本拼接。
 
 下文保留原 Hankel、Mellin、投影和 Rodrigues 的完整已建输入，方便复用。它们的局部结论没有因新结构方法出现而失效。
+
+## 新完整 Schur／Jacobi 与原 Mellin 商的区别
+
+[连续内部族](routes/parity-denominator-20261004/README_ZH.md)给真实 $b_q=Z(q)/(a^sU)$、固定宽度末列费用和包含所有新分子素数的二次上界。其 q-free 向量提升及最小统一理想已完成；统一理想同时清零方向，只限制全整数方向的一致费用，不排除固定关系方向的额外约消。
+
+[整数 Jacobi、native、tensor 及一般共同正密度](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur)各有自己的实际小内部、whole-wedge、逐行共同因子和所有嵌入界。原稿双嵌入整数 Jacobi 的完整上界约 318.111548、门槛约 11.828363；tensor 的上界约 244.664974、门槛约 5.105076。两者仍缺正预算，不能只比较分母绝对常数。一般正密度推广有明确半周期源条件及完整费用，不假设一般 conductor 已约化。
+
+原 $m=0$ Bézout–Mellin 商继续是另一对象。[prime-mass 定理](routes/normalized-prime-mass-20261004/README.md)已把成功二次分母子列的必要责任转为小素数正 Smith 与 cutoff 外实际共同理想合计的三次抵扣。这不是分母上界，也不是新素数单侧下界。
+
+## 共同周期、trace 与 moving Hankel 的接续关系
+
+[共同周期包](routes/period-coupling-20261004/README.md)已有原两源的合法 period 合并、条件 target 全阶全纯、全 PV 底场的多源独立性、Wronskian 前缀 content 和实际 scalar order。新 trace 与 type $1/3,1/5$ 的 logs 有算术窗口独立性；[指定返回 lift 的全阶全纯性](routes/period-coupling-20261004/common-apery/RETURN_CUSP_HOLOMORPHY_ZH.md)已证；全部候选基在同一 maps 上的单值全纯仍待建立。forcing germ 的尖锐前缀费用与 isogeny 塔的代数输入已接入[地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling)，各自的 whole-germ 范围及覆盖费用保留。有限代数 resolvent 尚不提供无限 period 单值性。
+
+原固定十五行的精确费用 $391/900$ 已被同 maps、同 rank 的 $211/900$ 无条件基线支配，明确稀疏单 period 族也不能靠增加 log 幂逃离这个指定比较。
+
+实际 moving x-Hankel 已非零且完整整数化，当前缺的是原关系专属的全局解析估计。纯 q 支线的固定小核正增长不适用于真实 x 对象；无条件 same-jet completion 保留已用的有限信息，因此下一步需找真正未被该 completion 保留的 global monodromy／覆盖／能量输入。源族结论的范围继续保留，不能直接宣称一般主猜想已经只剩这个实例。
+
+具体对象和新贡献的验收式分别见[完整算术接口](../docs/research-main-direction-action.md#complete-schur-interface)与[周期解析接口](../docs/research-main-direction-action.md#period-coupling-interface)。新结果没有替换 MAIN。
 
 ## Hankel：公共衰减与关系优势分开记账
 

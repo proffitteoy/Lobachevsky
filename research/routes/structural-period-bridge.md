@@ -1,6 +1,6 @@
 # 一般关系的结构性后果与跨实现桥梁
 
-整理：2026-10-03；基础推导保留 2026-09-30 的数学范围。目标始终是对所有分母排除非零有理关系。本文记录直接由假定关系产生的约束，以及已严格排除的接法；不再以改善误差或增加有限扫描作为主要研究输出。**主猜想未证明。** 原 [MAIN](../../proof/MAIN.md) 与 [BLOCKER](../../proof/BLOCKER.md) 保留其条件性状态，本路线没有替换它们为已闭合证明。
+整理：2026-10-04；基础推导保留 2026-09-30 的数学范围。目标始终是对所有分母排除非零有理关系。本文记录直接由假定关系产生的约束，以及已严格排除的接法；不再以改善误差或增加有限扫描作为主要研究输出。**主猜想未证明。** 原 [MAIN](../../proof/MAIN.md) 与 [BLOCKER](../../proof/BLOCKER.md) 保留其条件性状态，本路线没有替换它们为已闭合证明。
 
 ## 1. 真正从固定关系得到的全局后果
 
@@ -58,6 +58,8 @@ CGZ 在 Nahm 和中的下降依赖独立的模性。对这里的实际反对称�
 | 原 Rodrigues | [原对象的稀疏阶限制、实际初值与选带算术](../structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) |
 | 原域 Mellin 商 | [固定 m=0 的 Schur 率与完整分母](../structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) |
 | 全局 transport | [source 闭合、实际配对与可观测性边界](../structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) |
+| 新 Schur／Jacobi | [全素数上界、统一理想与方向专属约消](../structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) |
+| 共同周期与 moving 辅助数 | [PV／trace 独立性与全局解析接口](../structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) |
 | 角平分线与 dense | [完整状态与实际分母](../structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) |
 | Euler | [单一原关系、可填条件与字段门槛](../structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) |
 | Brown | [周期闭合、共同模及移动 minors](../structural-period/ACTIVE_PROOF_MAP_ZH.md#brown) |

@@ -1,6 +1,6 @@
 # 合流矩与二维 Mellin：构造、证书及剩余接口
 
-更新：2026-10-03。目标始终是一般有理角的 Milnor 猜想 B。固定偶分母 $M=2h$ 和不随逼近阶数改变的非零有理方向 $q$；$n,m$ 是辅助构造的阶数。以下族各有自己的有限和、误差和分母，原 [Rodrigues 主证明](../../proof/MAIN.md)的收尾仍见 [BLOCKER](../../proof/BLOCKER.md)。
+更新：2026-10-04。目标始终是一般有理角的 Milnor 猜想 B。固定偶分母 $M=2h$ 和不随逼近阶数改变的非零有理方向 $q$；$n,m$ 是辅助构造的阶数。以下族各有自己的有限和、误差和分母，原 [Rodrigues 主证明](../../proof/MAIN.md)的收尾仍见 [BLOCKER](../../proof/BLOCKER.md)。
 
 来源是[合流矩阅读版](../../history/submissions/2026-09-30/CONFLUENT_MELLIN_READABLE.md)、[无限阶续推原稿](../../experiments/results/2026-09-30-infinite-continuation/REPORT_ZH.md)及[二维 Mellin 原稿](../../experiments/results/2026-09-30-pascal-mellin/REPORT_ZH.md)。下述全阶结论属于提交稿推导；本机有限复算的范围单列于[实验索引](../../experiments/README.md)。
 
@@ -231,6 +231,18 @@ $$
 ### 正基线不能当作真实成本下界
 
 [素数幂续稿 §0](../../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md)明确撤回此前聊天中由正三次基线推断路线失败的说法。局部式 $v_p(1/NI)\le r\ell N-L_p$ 中，清分母正基线还须减去共同理想收益；只对正基线求和不能给真实成本下界。共同分式理想在其他有限处可以有正赋值，成本相应为负。一个素数窗口的正贡献不足以排除完整净证书趋零。原稿作为历史保留，当前路线继续开放。
+
+## 当前原商与新 Schur／Jacobi 族的算术位置
+
+原 $m=0$ Bézout 商现在有[prime-mass 必要定理](normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md)：若真实商分母在同一子列为二次量级，则参考 Cauchy 左归一化后的正 Smith 小素数质量加 cutoff 外共同理想抵扣至少为 $\kappa_{M,q}n^3+o(n^3)$。它保留全部分支，不能删掉小素数项而只给新素数下界。原商的强 Schur 门槛和完整有限处估计仍开放，定义见[接口](../../docs/research-main-direction-action.md#mellin-prime-mass-interface)。
+
+[连续内部新族](parity-denominator-20261004/README_ZH.md)已在自己的完整商上取得含全部新分子素数的二次上界；Hilbert 左归一化只收费固定宽度末列，完整代数式为 $b_q=Z(q)/(a^sU)$。q-free 向量提升把原方向移到边界，最优统一理想由 Newton content 精确给出。该统一理想也清无条件全正零方向，不能作为单嵌入获胜费用；固定方向额外共同因子仍可研究。它不是上方冻结 Bézout 商的算术上界。
+
+[整数 Jacobi、native 与 tensor](signed-schur-20261004/TERMINAL_AND_TRIAL_STATUS.md)分别提供自己的真实内部 determinant、整行清分母、whole-wedge／逐行共同因子。原稿双嵌入整数族上界约 318.111548、解析门槛约 11.828363；tensor 上界约 244.664974、门槛约 5.105076。新界均未达到对应门槛，也不是最小分母的下界。所有顶部、bottom lift、regular border、各素数类及新 numerator primes 继续保留，不把相交因子重复累计。
+
+[一般共同正密度](signed-schur-20261004/trial-span/general-common-positive/GENERAL_SIGNED_CONSTANT_COMMON_INTERIOR_ZH.md)覆盖写明的偶 $M\ge6$、全实域及半周期因子源条件，给安全上界 $d[25M/2+C_J-4\log2]k^2+o(k^2)$。仍需从原有理目标作合法约化；该条件构造不能直接扩大为所有 conductor 已完成。
+
+各新族的可交付共同理想与范数公式维护在[完整 Schur 算术接口](../../docs/research-main-direction-action.md#complete-schur-interface)。上文旧扩域族、一般滤波参数、原 Bézout 商及新试探空间的对象继续分开。
 
 ## 其他已审计的迁移接口
 

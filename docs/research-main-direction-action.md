@@ -1,6 +1,6 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
+整理：2026-10-04；材料基线 `9a36e5d`（2026-10-04）。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
 
 ## 共同输入与验收规则
 
@@ -239,6 +239,35 @@ $$
 
 两整余块模素数返回同构造较小阶；只有较小实际 $\Gamma$ 为单位才保证分母指数至少 $2L$，其余素数、异常余块、高层和零类都保留。[实际平方压缩满秩](../research/structural-period/mellin-compression-boundary-20261003/README.md)不提供费用上界，也不排除低位移秩或真实约消。新贡献直接估计上述完整 scalar 分母，不移植另一 cofactor module 的费用。
 
+<a id="mellin-prime-mass-interface"></a>
+
+### 原商的 prime-mass 必要二择
+
+仍取同一 $m=0$ Bézout–Mellin 商。为核算设原 $n^2$ 阶内部为 $D_n$，参考 $H_n=C_n\otimes C_n$，这里 $(C_n)_{ij}=1/[1+M(i+j)]$、$0\le i,j<n$；归一化内部 $Q_n=H_n^{-1}D_n$ 的局部 Smith 指数 $e_{\mathfrak p,i}$ 可以为负。选原显示分母 cutoff $T_n=2Mn+O_{M,q}(1)$，定义
+
+$$
+P_{\le T}(n)=\sum_{p\le T_n}\sum_{\mathfrak p\mid p}f_{\mathfrak p}
+\sum_i\max(e_{\mathfrak p,i},0)\log p,
+\qquad
+G_{>T}(n)=\sum_{p>T_n}\sum_{\mathfrak p\mid p}f_{\mathfrak p}
+\min(v_{\mathfrak p}\Gamma_n,v_{\mathfrak p}\Delta_n)\log p.
+$$
+
+$f_{\mathfrak p}$ 是剩余次数。按原内部权 $W(t)=\sum_aw_at^a$ 设 $W_c(z)=\sum_jw_{c+Mj}z^j$，
+
+$$
+\mathcal A_q=\{a\in(\mathbb Z/M\mathbb Z)^\times:W_{a-1}\ne0,\ a\ne1\},
+\qquad \kappa_{M,q}=\frac{rM|\mathcal A_q|}{\varphi(M)}.
+$$
+
+[原对象定理](../research/routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md)已证：若同一无界子列 $\Gamma_{n_j}\ne0$ 且 $\log N\mathfrak d_K(\Gamma_{n_j}/\Delta_{n_j})=O(n_j^2)$，则
+
+$$
+P_{\le T}(n_j)+G_{>T}(n_j)\ge\kappa_{M,q}n_j^3+o(n_j^3).
+$$
+
+**贡献责任。** 这是达到上文二次门槛的必要输入结构，不是足够预算。新估计必须说明三次抵扣由小素数正 Smith、cutoff 外真实共同理想或二者共同提供，并实际回到完整 scalar 分母上界。不能删除 $P_{\le T}$ 而把 $G_{>T}$ 单独写成三次下界；也不把 $\det Q_n$ 换成新辅助数或将此必要二择记为原商失败。
+
 ### 可直接调用的有限算法
 
 实现与完整证明来源为 [algorithms.py](../experiments/results/2026-09-30-arithmetic-integration/algorithms.py)及[原报告](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)。$C$ 为提供真正整基的实圆分域对象。
@@ -260,6 +289,61 @@ $g_m(q)=N(D_m\mathcal O_K+D_m\widetilde b_m(q)\mathcal O_K)$。
 
 **需要输出。** 在已有解析误差可忽略的同一子列证明
 $D_m^{r-1}\rho_m/g_m(q)\to0$，并核对实际分母理想。单独的有界投影距离或充分大阶非零性尚不够。
+
+<a id="complete-schur-interface"></a>
+
+## 新 Schur／Jacobi：同一完整分子分母的方向专属约消
+
+**选择一个对象。** [连续内部与向量提升](../research/routes/parity-denominator-20261004/README_ZH.md)、[整数 Jacobi／native 等族](../research/routes/signed-schur-20261004/TERMINAL_AND_TRIAL_STATUS.md)、[tensor Jacobi](../research/routes/tensor-jacobi-20261004/README.md)已分别给出实际有限代数数及全素数二次上界。不要再把这些新族的完整算术表示登记为缺失；上界仍未小于各自的解析门槛。
+
+固定原稿允许的系数域、源集、方向、period 边界及阶数，取同一非零商 $b_k=Z_k/V_k$，$Z_k,V_k\in\mathcal O_K$。设本族指定关系嵌入的界为 $B_{\mathrm{id},k}$，其他嵌入为 $B_{\sigma,k}$。需要输出同一子列上
+
+$$
+\frac{|N_{K/\mathbb Q}V_k|}{N(Z_k\mathcal O_K+V_k\mathcal O_K)}
+\prod_\sigma B_{\sigma,k}\longrightarrow0.
+$$
+
+如果本族已有 $\log B_{\mathrm{id},k}=-C_{\rm family}k^2+o(k^2)$ 且其余嵌入总费用为 $o(k^2)$，可交付充分输入 $\log N\mathfrak d_K(b_{k_j})\le(C_{\rm family}-\varepsilon)k_j^2$。原稿双嵌入整数 Jacobi 的门槛约 $11.828363$，tensor 门槛约 $5.105076$，不能混用。
+
+**统一性边界。** 连续向量族中 $V_k=a^sU$ 不依赖 $q$，$Z_k(q)$ 为整系数多项式。其精确统一分母为 $(V_k)J_k^{-1}$，$J_k$ 由 $V_k$ 与全部非零整数方向的 Newton content 生成。这个理想同样清 $q=0$；无条件全正零方向强迫统一范数费用至少为 $rC_Jk^2+o(k^2)$，故该统一任务不能直接突破单关系嵌入门槛。新贡献可使用固定可能关系方向的额外共同理想；若只取 primitive 方向，须另证统一理想，不能套用全整数格证书。
+
+**一般源条件。** [共同正密度推广](../research/routes/signed-schur-20261004/trial-span/general-common-positive/GENERAL_SIGNED_CONSTANT_COMMON_INTERIOR_ZH.md)要求固定偶 $M\ge6$、全实 $K$、$G_i=a_i/(1-z_it+t^2)$，其中 $a_i,z_i\in\mathcal O_K$，各实嵌入满足 $|\sigma z_i|<2$，且分母整除 $1+t^{M/2}$。正化密度 $\rho_q=\sum_i|q_i|C_i+\sum_iq_iG_i$ 对 $q\ne0$ 严格正，零方向退化，避免上面的无条件零方向对象。仍须明确把原有理关系送入该源模型的合法有理约化或共同非零缩放；不预设任意 conductor 已完成该转换。
+
+stripe 的 residue 类、实际 Frobenius、positive Smith 尾、共同 border 新素数与 native regular lift 全部按原稿保留。已证 overlapping 因子不重复收费；displayed clearer、primitive 格或 whole-germ 的下限不自动成为最终商的真实分母下界。
+
+<a id="period-coupling-interface"></a>
+
+## 共同周期／trace／moving Hankel：原关系专属的全局解析输入
+
+**固定范围。** [共同 Apéry 包](../research/routes/period-coupling-20261004/README.md)已经在原稿两源与共同代数曲线上建立 period 合并、原 target 的条件全阶全纯、多 period PV／Wronskian 独立性和实际 moving 辅助数。原稿有理归约的范围继续保留；一般主猜想还需要覆盖任意固定目标方向的构造，不能从这两个源直接扩大其结论。[指定返回 lift 的原 $H_{\rm rep}$ 全阶全纯性](../research/routes/period-coupling-20261004/common-apery/RETURN_CUSP_HOLOMORPHY_ZH.md)已经由 exact transport 补齐；其返回值含未知 period 不妨碍这一结论。全部候选基及实际 maps 的单值全纯性仍需分别证明。
+
+### 函数族与 CDT
+
+[数域纯 LCM relaxed 判据](../research/routes/period-coupling-20261004/common-apery/new-budget/NUMBER_FIELD_RELAXED_CDT_ZH.md)要求一个固定数域中 $m$ 个 holonomic germs 在 $K(x)$ 上线性无关，各行具有自己的全素数 LCM array。对每个嵌入，须给出使**全部同一函数族**单值全纯的 map $\phi_\sigma$，$\phi_\sigma(0)=0$、$\phi'_\sigma(0)\ne0$。采用原文度量，令
+
+$$
+S=\frac1{[K:\mathbb Q]}\sum_\sigma\log|\phi'_\sigma(0)|,
+\qquad
+E=\frac1{[K:\mathbb Q]}\sum_\sigma\iint
+\log|\phi_\sigma(z)-\phi_\sigma(w)|\,d\mu(z)\,d\mu(w),
+\qquad \tau=\tau^{\flat\flat}(\boldsymbol b).
+$$
+
+**需要输出。** 证明原指定关系使这组实际 maps 合法，并给 $S>\tau$ 与 $m(S-\tau)>E$ 的严格预算。判据只在源稿证明的纯 LCM 型 $e_i=0$ 范围使用；这里按数域平均规范化，没有额外乘一次域次数。代数覆盖次数、moving normalizer、全部有限处和实际 level 均须按本族计入。
+
+原固定十五行的精确 $\tau=391/900$ 与同 maps、同 rank 无条件辅助族 $211/900$ 已核准，不能继续靠压低同一纯 LCM profiles 验收。明确稀疏单 period 加纯 log 幂族的全幂数支配定理也保留其范围，不排除非矩形多 period 或新算术机制。
+
+[新有理坐标的 trace 与 logs](../research/routes/period-coupling-20261004/common-apery/new-coordinate/ARITHMETIC_WINDOW_LOG_AUXILIARIES_ZH.md)已有算术窗口独立性和低 type profiles；原 trace 前缀共同理想的主率 $2[K:\mathbb Q]n+o(n)$ 已证，不能当成尚未估计的可免费消去量。下一步须核 trace 的无限 period monodromy、全部 logs 的 divisor 与同一 maps 的能量，不能只用有限 resolvent 或一个 source 的可填性替代。
+
+[forcing germ 的尖锐前缀成本](../research/routes/period-coupling-20261004/holonomy-cost/SHARP_GERM_DENOMINATOR_ZH.md)为 $\log N\mathfrak D_n(g)=13n+o(n)$，范围为原两点模型及稿内本原方向／滤波条件。采用固定或亚线性阶同源滤波时，不能声称这一 whole-germ 费用降低；若最终求和另有共同理想约消，须对该最终对象证明。该前缀结论不提供最终 scalar 分母下界。[二次 isogeny 塔](../research/routes/period-coupling-20261004/common-apery/isogeny-tower/TOWER_ENTRY_ZH.md)已给每级代数和局部分歧输入；使用它缩小 type 时，须同时重算实际次数、亏格、解析域与全部 CDT 费用。
+
+### 实际 x-Hankel 与有限窗口的边界
+
+原 one-witness 构造在 $N=6p^2$、$s=3p^2+1$ 下给 $\Delta_N^x\ne0$，每个 $\mathfrak p\mid p$ 的赋值为 $-4s$；固定 $B$ 的 $(Bp^4)^s\Delta_N^x$ 是非零代数整数，完整整数化对数范数为 $2N\log N+O_B(N)$。这些不是待补的非零性或分母输入。
+
+**需要输出。** 对同一真实 x-Hankel，使用原关系带来的全局解析结构，建立全部嵌入的可核界 $A_{\sigma,N}$，使同一完整清分母量 $L_N$ 满足 $|NL_N|\prod_\sigma A_{\sigma,N}<1$ 于一个已证非零的阶，或沿同一子列趋零。须处理真实单值覆盖、global monodromy、分歧和能量；标准 cut 容量的上界不能反用为 determinant 下界。
+
+纯 q-Hankel 的固定小核公式及正增长只作用于未乘真实周期的支线。[无条件 same-jet completion](../research/routes/period-coupling-20261004/x-hankel/channel-next/UNCONDITIONAL_SAME_JET_TARGET_COMPLETION_ZH.md)保留原 determinant 使用的有限 jets 和现有局部信息，因此新证明必须指出哪项真正依赖原关系的全局输入越过这条边界。它不否定全部 Hankel 方法。
 
 ## 贡献的保存与状态更新
 

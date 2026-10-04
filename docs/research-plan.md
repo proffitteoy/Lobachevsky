@@ -1,10 +1,10 @@
 # 研究计划与文档归属
 
-整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。目标始终是一般有理角的 Milnor 猜想，尚未证明。分母固定目标，阶数控制辅助构造；具体数值实例不组织主目标。
+整理：2026-10-04；材料基线 `9a36e5d`（2026-10-04）。目标始终是一般有理角的 Milnor 猜想，尚未证明。分母固定目标，阶数控制辅助构造；具体数值实例不组织主目标。
 
 ## 接续研究
 
-先读[当前状态](../research/status.md)和[方法总览](../research/methods-overview.md)，在[推进接口](research-main-direction-action.md)选择一个固定对象。当前具体接口是原 Rodrigues 的选带约消与稀疏获胜子列、原域 Mellin m=0 商的完整分母门槛、全局 source 的实际配对与 CDT 全费用。实际初值非零和全 source 闭合已补齐；dense 周期分离、Euler 实际可填闭路、Brown 同阶共同模预算继续保留。
+先读[当前状态](../research/status.md)和[方法总览](../research/methods-overview.md)，在[推进接口](research-main-direction-action.md)选择一个固定对象。当前具体接口是原 Rodrigues 的选带约消与稀疏获胜子列、原域 Mellin m=0 商的完整分母门槛、新 Schur／Jacobi 的方向专属共同理想、共同周期及 moving Hankel 的全局解析优势、全局 source 的实际配对与 CDT 全费用。实际初值非零和全 source 闭合已补齐；dense 周期分离、Euler 实际可填闭路、Brown 同阶共同模预算继续保留。
 
 接口选择不自动更换主证明。若新构造真正接通周期、非零性、全部嵌入、真实有限处成本和整数矛盾，再明确替代关系并同步 MAIN、BLOCKER 与状态。
 

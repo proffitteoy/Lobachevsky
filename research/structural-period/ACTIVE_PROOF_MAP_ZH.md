@@ -1,10 +1,10 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-04；材料基线 `9a36e5d`（2026-10-04）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
 ## 阅读顺序
 
-当前三个具体对象是[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)与[全局 source transport](#transport)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
+当前对象包括[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)、[全局 source transport](#transport)、[完整 Schur／Jacobi 算术](#complete-schur)与[共同周期及 moving 辅助数](#period-coupling)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
 
 ## 共同目标与证明协议
 
@@ -53,6 +53,8 @@ $$
 
 [平方压缩边界](mellin-compression-boundary-20261003/README.md)证明实际正权的平方压缩缺陷正定、满秩 $n^2$。参考 Cauchy 逆的分母只含 $M$ 的素因子，但这一性质不能传递给实际加权张量；参考 Jacobi 的线性秩修正不能原样移植。它不排除低位移秩、其他分解或真实约消，也不控制特征值大小。
 
+[原商的 prime-mass 定理](../routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md)现在把成功子列的算术责任进一步分开：若同一非零原商的完整分母沿子列为 $O(n^2)$，则参考 Cauchy 左归一化内部的小素数正 Smith 质量与 cutoff 外实际共同理想抵扣之和至少为 $\kappa_{M,q}n^3+o(n^3)$。常数和完整定义见[专用接口](../../docs/research-main-direction-action.md#mellin-prime-mass-interface)。这是一条必要估计，不能删掉小素数项后宣称新素数自身有三次下界，也未证明该商失败。
+
 <a id="transport"></a>
 
 ## 全局 transport：完整 source 闭合已证，实际配对尚缺
@@ -70,6 +72,44 @@ $$
 | [原周期可观测性](target-observability-20261003/README.md) | 含 E 的全字词观测杀齐次模块；固定有限 half-probe 目录有原有理方向盲区 | 主猜想反例，或原规范初值的非线性算术不可能 |
 
 半投影与原周期的实际 crosswalk 已明确，仍需保留全部 source 与原参数的算术费用。两种盲区的量词分别是全字词和固定有限目录，不能合并成全局运输方法的失败。
+
+<a id="complete-schur"></a>
+
+## 完整 Schur／Jacobi 辅助数：全素数上界已建，方向专属约消仍缺
+
+新材料已经给出若干包含归一化分子新素数的完整上界，不能继续把所有新族都记作“尚无完整分母公式”。它们仍是不同辅助数，且当前上界均未达到自己的解析门槛；MAIN 的原对象保持不变。
+
+| 固定构造 | 已完成的完整算术 | 当前限制 |
+|---|---|---|
+| [连续内部商与 q-free 向量提升](../routes/parity-denominator-20261004/README_ZH.md) | Hilbert 左归一化只在固定宽度末列收费；真实 $b_q=Z(q)/(a^sU)$，含所有新素数的二次上界；向量版内部不依赖方向 | 常数仍过大；不是原冻结 parity 商的上界。全非零整数方向的最优统一理想也清零方向，不能直接压到单嵌入门槛 |
+| [整数 Jacobi 共同小内部](../routes/signed-schur-20261004/TERMINAL_AND_TRIAL_STATUS.md) | 真实 whole-wedge、反向恢复及次二次 primitive index；在原稿双嵌入模型中，完整上界约 $318.111548k^2$，解析衰减约 $11.828363k^2$ | 仍缺同一个最终辅助数的充分共同理想约消；clearer 或格的费用下限不等于最小 scalar 分母下界 |
+| [tensor Jacobi](../routes/tensor-jacobi-20261004/README.md) | 实际内部维数 $2k-3$；同一完整分子、分母的逐行公共因子满足 $\log F=6k^2+o(k^2)$；原稿双嵌入完整上界约 $244.664974k^2$ | 其解析衰减约 $5.105076k^2$，仍无正预算；不能只比较不同族的绝对分母常数 |
+| [一般共同正密度](../routes/signed-schur-20261004/trial-span/general-common-positive/GENERAL_SIGNED_CONSTANT_COMMON_INTERIOR_ZH.md) | 固定偶 $M\ge6$、全实域和满足半周期因子条件的源集；保留原周期，所有嵌入及全部有限处；安全上界 $d[25M/2+C_J-4\log2]k^2+o(k^2)$ | $d=[K:\mathbb Q]$，$C_J=8\log2+2\pi$；尚未证明任意原目标到该源集的合法有理约化，奇导子转换也不包含在该陈述内 |
+
+连续向量族的 [Newton content 定理](../routes/parity-denominator-20261004/NEWTON_UNIVERSAL_DENOMINATOR_CONTENT_ZH.md)给最小统一理想，而非有限方向猜测。零方向下限只限制全整数方向统一的费用；固定可能关系方向的额外约消仍可研究，primitive-only 统一性也不能免费沿用该定理。
+
+[stripe、terminal 与 native 索引](../routes/signed-schur-20261004/TERMINAL_AND_TRIAL_STATUS.md)保留全部 residue 类、实际 Frobenius 共轭、source 分离、第二 image、真实 regular border 与高 Smith 层。native 的相容组合上界约 $334.9968363$；dual-plus、tangential 和 tensor 是各自重建的新族，不把旧 minus 性质、相交素数带或重复因子累计为收益。下一贡献应接入[同对象全费用接口](../../docs/research-main-direction-action.md#complete-schur-interface)。
+
+<a id="period-coupling"></a>
+
+## 共同周期与 moving 辅助数：独立性和非零性已建，全局解析责任已明确
+
+[共同 Apéry／Legendre 周期包](../routes/period-coupling-20261004/README.md)在原稿固定的两个源及共同代数曲线上合并周期；原关系使指定 target cusp 的函数全阶全纯，并已由[精确 transport](../routes/period-coupling-20261004/common-apery/RETURN_CUSP_HOLOMORPHY_ZH.md)证明原 $H_{\rm rep}$ 在指定返回 lift 全阶全纯。返回值含未知 period 不妨碍全纯，也无需先证明它属于系数数域。该源族目前的有理约化只在原稿目标范围内成立，不能当作一般导子的统一构造。目标函数可填、候选基全部可填、覆盖上可填与原变量平面上单值是不同条件。
+
+| 方法输入 | 已完成 | 真正停点 |
+|---|---|---|
+| [多 period Wronskian](../routes/period-coupling-20261004/wronskian/FULL_PERIOD_PV_AND_WRONSKIAN_INDEPENDENCE_ZH.md) | 完整齐次 PV 底场独立性、外积三角独立性、cusp 耦合与真实前缀 content；共同代数域上的最小 scalar order 为 $\binom{r+2}{2}$ | 回到原变量需支付代数域次数；moving 阶数的归一化、分母、真实分歧与全局能量仍联合收费 |
+| [三次 trace 与低 type logs](../routes/period-coupling-20261004/common-apery/new-coordinate/ARITHMETIC_WINDOW_LOG_AUXILIARIES_ZH.md) | 原始 trace 的前缀分母理想对数范数为 $4n+o(n)$；真实 log 辅助 type 为 $1/3,1/5$；固定 shift 的算术窗口证明 trace 与两个 logs 的代数独立 | 必须建立实际 trace 和全部 logs 在同一组 maps 上单值全纯，并核 finer transport 费用与数域平均能量 |
+| [原固定十五行](../routes/period-coupling-20261004/common-apery/new-budget/SHARP_FIXED_FIFTEEN_PROFILES_ZH.md) | 精确费用 $391/900$ 与固定 pure-LCM profiles 锐性；同 maps、同 rank 的合法纯辅助族费用 $211/900$ | 已被指定基线严格支配，继续优化同一行阵列不能闭合；稀疏单 period 加纯 log 幂的明确全幂数族也受支配，仍未排除其他新函数族 |
+| [实际 moving x-Hankel](../routes/period-coupling-20261004/moving-sieve/ACTUAL_NONZERO_MOVING_HANKEL_AUXILIARY_ZH.md) | one-witness 素数给精确非零性和完整整数化；全有限处收费包含延迟 period 修复及 level | 需要真正依赖原关系的全局解析估计；标准 cut 的容量界只是上界，不能当作 determinant 下界 |
+
+[原 Sun–Zhou 两点 forcing germ](../routes/period-coupling-20261004/holonomy-cost/SHARP_GERM_DENOMINATOR_ZH.md)在 $K=\mathbb Q(\sqrt3)$ 的真实前缀共同分母满足 $\log N\mathfrak D_n(g)=13n+o(n)$。所述本原整数方向、固定微分多项式及系数理想为单位的 $o(n)$ 阶滤波保留该斜率。这只约束 whole-germ／prefix 成本，不是最终 Padé 或 Hankel 最小分母的下界。
+
+[二次 isogeny 塔](../routes/period-coupling-20261004/common-apery/isogeny-tower/TOWER_ENTRY_ZH.md)每级的函数域、整数 germs、共同 Legendre 方程及 cusp 分歧已经建立；type 缩小时，覆盖次数、亏格和实际解析域同步改变，当前仍没有正 CDT 预算。
+
+纯 q-Hankel 支线已有固定小矩阵公式与无条件正增长；它不适用于乘真实齐次周期后的 x-Hankel。[无条件 same-jet completion](../routes/period-coupling-20261004/x-hankel/channel-next/UNCONDITIONAL_SAME_JET_TARGET_COMPLETION_ZH.md)又证明指定有限 origin／target 窗口及现有局部信息尚未向这个实际 determinant 传入原关系的额外优势。这不排除整个 Hankel 方法，接续工作须使用不被该 completion 保留的全局输入，见[周期与解析接口](../../docs/research-main-direction-action.md#period-coupling-interface)。
+
+路径的 exact Rouché／Bernstein 证书及 rational transport 验证器已经发布；证书重组完整性、固定费用复算与数学全阶审读分别登记在[接入记录](../../history/docs/auxiliary-period-intake-2026-10-04.md)。三次代数坐标或有限 resolvent 并未支付无限 period monodromy。
 
 <a id="bisector-dense"></a>
 

@@ -1,12 +1,28 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-03；材料基线 `e7ed256`（2026-10-03）。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-04；材料基线 `9a36e5d`（2026-10-04）。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
 正文、审读、来源清单和脚本保留原路径。下列审读链接是已有报告的定位；本次整理没有重新独立审定其数学。使用前须核对对象、冻结版本及适用范围。
 
 [后续原稿与研究包](#后续原稿与研究包)列出已同步的新增材料及所有子目录。
+
+<a id="auxiliary-package-index"></a>
+
+## 完整辅助数算术与共同周期研究包
+
+这五包保留发布原路径、程序、JSON 和清单；范围与当前接口在[证明地图](ACTIVE_PROOF_MAP_ZH.md#complete-schur)及[推进接口](../../docs/research-main-direction-action.md#period-coupling-interface)维护。原稿中的特定源族与导子说明是定理条件，当前目标仍是一般主猜想。
+
+| 对象 | 完整正文、依赖与证据 |
+|---|---|
+| 原 Bézout 商 prime-mass 必要二择 | [正文入口](../routes/normalized-prime-mass-20261004/README.md)、[发布清单](../routes/normalized-prime-mass-20261004/PUBLICATION_MANIFEST.json) |
+| 连续内部、q-free 向量与统一理想 | [正文入口](../routes/parity-denominator-20261004/README_ZH.md)、[发布清单](../routes/parity-denominator-20261004/PUBLICATION_MANIFEST.json) |
+| signed Schur、stripe、terminal、整数与 native trial | [基础与依赖](../routes/signed-schur-20261004/README.md)、[完整后续索引](../routes/signed-schur-20261004/TERMINAL_AND_TRIAL_STATUS.md)、[基础清单](../routes/signed-schur-20261004/STAGE1_MANIFEST.json)、[后续清单](../routes/signed-schur-20261004/TERMINAL_TRIAL_RELEASE_MANIFEST.json) |
+| tensor Jacobi 与真实逐行因子 | [正文入口](../routes/tensor-jacobi-20261004/README.md)、[发布清单](../routes/tensor-jacobi-20261004/MANIFEST.json) |
+| 共同 Apéry、Wronskian、trace、低 type 与 moving Hankel | [完整方法链](../routes/period-coupling-20261004/README.md)、[完整发布清单](../routes/period-coupling-20261004/PERIOD_COUPLING_RELEASE_MANIFEST.json) |
+
+[本次接入记录](../../history/docs/auxiliary-period-intake-2026-10-04.md)分别记载发布字节校验、路径分片重组和三个选定固定程序的复算；不是全部科学证明的新审定。
 
 ## 主题导航
 

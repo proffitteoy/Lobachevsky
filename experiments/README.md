@@ -2,7 +2,7 @@
 
 ## 当前证据入口
 
-本目录保存冻结实验；最新结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)，没有为了分类重复复制。当前阅读层同步至 2026-10-03，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
+本目录保存冻结实验；最新结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)，没有为了分类重复复制。当前阅读层同步至 2026-10-04，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
 
 R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的代码区](../research/structural-period/README.md#code-evidence)及[R35 来源](../research/structural-period/R35_SOURCE_PROVENANCE.json)。R36 的补充 QA 与实际正文范围见[R36 来源](../research/structural-period/R36_SOURCE_PROVENANCE.json)。本次整理未覆盖或重跑这些冻结结果。2026-10-02／03 新包的独立审读、程序与来源继续由[研究包分类目录](../research/structural-period/README.md#按方法查研究包)定位；本轮未重新执行全部科学验证器。
 
@@ -37,6 +37,21 @@ R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的
 2. 复制 `results/2026-09-30-closure-review/`；在工作副本的 `dependencies/` 下按同样目录名放入上述两个依赖目录。运行 `py -3.12 -B check_bridge_countermodel.py`、`py -3.12 -B check_main_budget.py`；它们会覆盖副本内JSON，不能在冻结目录运行。
 
 三个验证器已在此布局完整重跑。Python 3.12.0rc3、SymPy 1.14.0、mpmath 1.3.0下，三份结果JSON排除Python版本及运行时间后所有字段与冻结结果相同，包括全部精确整数、有理数和诊断字段。提交者使用Python 3.13.5。有限复算不独立审定全阶论证；指定轨道局部等式和抽象反例的无限结论仍依据报告正文。原压缩包与独立报告经完整核验后退役，来源哈希见[历史记录](../history/README.md)。
+
+## 完整 Schur／Jacobi 与共同周期包的选定复算
+
+本批源稿、依赖、清单及冻结 JSON 在[研究包目录](../research/structural-period/README.md#auxiliary-package-index)，本次读取基线为 `9a36e5d`。完整数学证明来自正文；本次只复用源稿所列独立审读范围，执行下列选定检查。
+
+| 检查 | 隔离副本中的实际结果 |
+|---|---|
+| `period-coupling-20261004/common-apery/independent/check_fifteen_fee.py` | 45 个 dual、2700 条有理不等式通过，费用上界 391/900 |
+| 同目录 `check_fifteen_primal.py` | 7 个区间、320 条端点非负断言通过，费用下界 391/900；与上界相等，两个完整输出均与冻结 JSON 一致 |
+| `tensor-jacobi-20261004/verify_tensor_k2.py` | 唯一符号 k=2 核验通过，完整 JSON 与冻结结果一致，没有参数扫描 |
+| `common-apery/lambda_certificate_data.py` | 全分片顺序、长度及哈希重组通过，原证书 2,382,379 字节和 SHA-256 一致；未重跑 Rouché 路径判定 |
+
+六份最终发布清单覆盖的 422 个文件与 Git 原 blob 的字节及 SHA-256 一致。Windows `core.autocrlf=true` 的签出会将 LF 转为 CRLF，直接用工作副本做严格分片长度或哈希核验会失败。复算时在新的隔离目录按 Git 原字节保存所需脚本、JSON 和相对依赖；例如 Python 用 `subprocess.check_output(['git','show','9a36e5d:仓库相对路径'])` 得到原字节，再用 `Path(...).write_bytes(...)` 保存，避免文本管道重编码。不要改写清单或冻结文件来消除差异。
+
+程序会重写副本里的结果，运行只在隔离目录进行。本机为 Python 3.12.0rc3，使用本机 SymPy／mpmath；原件保持签出字节。原稿全部全阶推导、其他 prime／rank 检查器、较长的路径 verifier 没有本轮重跑。完整来源、哈希和本次局限见[接入记录](../history/docs/auxiliary-period-intake-2026-10-04.md)。
 
 # 较早接收记录
 
