@@ -4,7 +4,7 @@
 
 以下解析结论来自既有提交稿的全阶推导，本文重新组织其依赖，不将文档整理或有限计算视为独立审定全部证明。唯一保留的待证命题是 [B：完整分母理想的净量趋零](BLOCKER.md)。
 
-其他方法的阅读层已同步至 2026-10-05（既有材料基线 `995355a`，新增[五路线续推](../research/routes/five-routes-20261005/REPORT_READABLE_ZH.md)及[双变量界与完整饱和商精算](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md)），涵盖原对象的稀疏阶限制、原域 Mellin 商、全局 source transport、新 Schur／Jacobi 完整算术、规范 source 重构与扩大范围的完整局部耦合、N=12 平方约消质量门槛、饱和商直接解析界，以及共同周期、moving 辅助数及[饱和内部组合新商](../research/routes/mellin-constructions.md#saturated-interior)；其输入与开放接口见[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。这些构造尚未接通完整整数矛盾，本篇的数学对象、条件链与未证命题保持原式。
+其他方法的阅读层已同步至 2026-10-05（接入前项目基线 `a3ad423`，新增[五路线续推](../research/routes/five-routes-20261005/REPORT_READABLE_ZH.md)、[双变量界与完整饱和商精算](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md)及[同商核心算术](../research/routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md)），涵盖原对象的稀疏阶限制、原域 Mellin 商、全局 source transport、新 Schur／Jacobi 完整算术、规范 source 重构与扩大范围的完整局部耦合、N=12 平方约消质量门槛、饱和商直接解析界，以及共同周期、moving 辅助数及[饱和内部组合新商](../research/routes/mellin-constructions.md#saturated-interior)；其输入与开放接口见[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。这些构造尚未接通完整整数矛盾，本篇的数学对象、条件链与未证命题保持原式。
 
 ## 1. 目标与有理约化
 

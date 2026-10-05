@@ -1,6 +1,6 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-05；既有材料基线 `995355a`，已接入五路线续推、双变量解析界、完整饱和商精算及隔离复算。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-05；接入前项目基线 `a3ad423`，饱和商质量必要条件、完整费用与截断缺陷已接入并隔离复算。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
@@ -53,6 +53,12 @@
 [本轮完整阅读版](../routes/continuation-20261005/REPORT_READABLE_ZH.md)保留任意固定偶分母的解析定理、固定旧模型精算、全有理融合及 source 接法的证明和边界。[原稿](../routes/continuation-20261005/REPORT_ZH.md)、[原包说明](../routes/continuation-20261005/README.md)、[来源](../routes/continuation-20261005/PROVENANCE.json)及[覆盖／重放收据](../routes/continuation-20261005/INTAKE_REPLAY.json)保持可追踪。十五份新原件保留原字节，七个ZIP成员按哈希复用前包已有输入，不保留永久重复副本。
 
 [矩阵生成器](../routes/continuation-20261005/build_saturated.py)、[两分块验证器](../routes/continuation-20261005/verify_saturated.py)、[符号与有理检查](../routes/continuation-20261005/checks_continuation.py)、[完整精算结果](../routes/continuation-20261005/saturated_exact_results.json)和[续推结果](../routes/continuation-20261005/continuation_checks.json)已隔离重放；两个矩阵的全部整数条目相同，1102个整数残差全零，精确输出一致。运行布局按[接入／复算记录](../../history/docs/continuation-intake-2026-10-05.md)恢复；根报告、ZIP及临时重复稿在覆盖和核验后退役。固定阶净证书仍大于1，未重跑 C++／CRT，未作外部独立数学审定。
+
+## 饱和商的核心算术与截断缺陷证据
+
+[完整阅读版](../routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md)、[原稿](../routes/core-arithmetic-20261005/REPORT_ZH.md)、[原包说明](../routes/core-arithmetic-20261005/README.md)、[来源](../routes/core-arithmetic-20261005/PROVENANCE.json)和[接入收据](../routes/core-arithmetic-20261005/INTAKE_REPLAY.json)保存全阶质量必要条件、真正共同理想、全部有限处账本及压缩乘法缺陷。29份新原件保持字节，21项旧输入按哈希复用前包；[复算布局](../../history/docs/core-arithmetic-intake-2026-10-05.md#replay-layout)说明如何恢复运行目录。
+
+[核心验证器](../routes/core-arithmetic-20261005/core_checks.py)、[上半带两层](../routes/core-arithmetic-20261005/local_mass_check.py)、[小素数层程序](../routes/core-arithmetic-20261005/small_prime_audit.py)、[整数乘积核验](../routes/core-arithmetic-20261005/verify_ledger.py)、[Python 全量行列式验证器](../routes/core-arithmetic-20261005/verify_determinants.py)、[核心结果](../routes/core-arithmetic-20261005/core_results.json)及[完整账本](../routes/core-arithmetic-20261005/mass_ledger.json)均可追踪。当前结论按[Mellin 方法页](../routes/mellin-constructions.md#saturated-arithmetic-mass)维护，过程、编译环境限制及复算边界见[接入历史](../../history/docs/core-arithmetic-intake-2026-10-05.md)。未获得全阶充分分母上界，未作外部独立数学审稿。
 
 ## 主题导航
 

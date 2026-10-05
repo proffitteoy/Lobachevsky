@@ -96,6 +96,14 @@ py -3.12 -B saturated_schur_check.py
 
 有限范围始终是旧 $q=(1,-2),n=1,d=19$ 的364维构造及六组原融合配比；完整分母范数6467位，净证书严格大于1，cutoff45外分块无跨块约消。任意偶分母解析定理与全部有理系数的量词由正文证明给出，不能由本机有限计算推出。source 比较例不是实际系统反例，全阶分母和实际全局连接未完成。
 
+## 饱和商核心算术的完整固定阶复算
+
+[本轮阅读版](../research/routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md)、[覆盖／重放收据](../research/routes/core-arithmetic-20261005/INTAKE_REPLAY.json)及[恢复布局步骤](../history/docs/core-arithmetic-intake-2026-10-05.md#replay-layout)连接29份新原件与21项复用旧输入。程序会刷新结果，先复制到新的项目外目录，再运行 `core_checks.py`、`local_mass_check.py`、全部14个素数的 `small_prime_audit.py` 和 `verify_ledger.py`；冻结项目目录不运行这些写结果脚本。
+
+Python 3.12.0rc3、NumPy 2.4.6、SymPy 1.14.0、mpmath 1.3.0。16个输出JSON的整数、字符串和断言全字段一致，展示浮点差按绝对误差 $10^{-9}$ 核对，不参与乘积公式验收。账本的原14行完全一致；正小素数因子为 $2^{70}5^{12}11\cdot13^7\cdot23^4$，大素数共同理想为1，实际乘法缺陷精确秩136。核心程序再验收原解1102个整数方程及12项模素数 determinant 交叉检查；全阶量词依报告证明，而非有限表。
+
+现有 g++ 缺少 `gmpxx.h`，原 C++重编译未成功。另保存[Python 验证器](../research/routes/core-arithmetic-20261005/verify_determinants.py)，以 Python 大整数全量重建两个内部 determinant，逐项验收精确整除并与冻结 `.det` 比较，无需安装 GMP；实际执行结果见收据。此前双变量常数与矩阵重建不重复执行。全部证据只对旧 $n=1,d=19,q=(1,-2),S_0+3D$ 的同一对象完整核验，不外推全阶，也不混用全 N12 规范的费用。
+
 # 较早接收记录
 
 2026-09-28 [五路线与秩一原子](results/2026-09-28-all-routes/README_ZH.md)：原 ZIP 的 22 个条目经路径、CRC、大小及包内 SHA-256 清单核对；独立报告和包内报告逐字节一致。Python 3.12、SymPy 1.14.0、mpmath 1.3.0 的隔离副本运行六个验证器，11 个结果 JSON 剔除运行时间等环境字段后与冻结数据相同。903 个精确净范数证书中 0 个小于 1；522 个素数层、49,344 个数域元素同余通过。验证器会覆盖同目录结果，复算须复制整个解包目录。全阶数学推导仍属提交稿；[方法整理](../research/routes/combined-tail-hankel.md)说明与原主线及未证极限的关系。

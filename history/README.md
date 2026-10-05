@@ -6,7 +6,7 @@
 
 ## 当前与历史的分界（2026-10-05 整理）
 
-当前阅读层已同步至 2026-10-05（既有材料基线 `995355a`，新增五路线续推与完整饱和商精算）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
+当前阅读层已同步至 2026-10-05（接入前项目基线 `a3ad423`，新增饱和商质量、完整费用与截断缺陷）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
 
 - [结构方法的发展记录](docs/structural-period-development-2026-10-01.md)：保留旧结构路线的 §§1–27 及 R27–R36，含纠正与桥接边界。
 - [结构方法的阶段接口记录](docs/structural-period-proof-map-2026-10-01.md)：保留旧证明地图的全部数学内容和逐轮验收条件。
@@ -16,6 +16,7 @@
 - [2026-10-04 source、精算与完整耦合接入](docs/source-coupling-intake-2026-10-04.md)：保留原 remote 状态段落、用户两版稿件和本机选定重放范围。
 - [2026-10-05 五路线续推接入](docs/five-routes-intake-2026-10-05.md)：记录新旧数学对象关系、原件哈希、六组完整程序重放及全参数推导的审定边界。
 - [2026-10-05 双变量解析界与完整饱和商精算接入](docs/continuation-intake-2026-10-05.md)：记录22项输入覆盖、矩阵重建、1102个整数残差、全有理融合及重复容器退役。
+- [2026-10-05 饱和商核心算术接入](docs/core-arithmetic-intake-2026-10-05.md)：记录50项输入覆盖、质量必要条件、完整账本、截断缺陷与行列式精确核验。
 - [全部正文、审读与可运行证据](../research/structural-period/README.md)：文件继续保留既有路径，来源指纹不变。
 
 上述两页从提交 `87ca738` 的导航文字整理，增加历史标识、换算相对链接，并补齐两处会误作链接的公式分隔符；数学内容保留。旧 README 和状态页的重复摘要由这两份记录及原稿覆盖，不再重复保存为新的报告。

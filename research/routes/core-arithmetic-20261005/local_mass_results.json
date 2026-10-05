@@ -1,0 +1,50 @@
+{
+  "fixed_d": 19,
+  "fixed_n": 1,
+  "p": 37,
+  "rows": [
+    {
+      "sqrt3_mod_p2": 829,
+      "weighted": {
+        "minus_two": 81,
+        "minus_one": 180,
+        "negative_mass": 342
+      },
+      "reference": {
+        "minus_two": 1,
+        "minus_one": 36,
+        "negative_mass": 38
+      },
+      "normalized": {
+        "minus_two": 64,
+        "minus_one": 176,
+        "negative_mass": 304
+      },
+      "guaranteed_normalized_negative_mass": 304
+    },
+    {
+      "sqrt3_mod_p2": 540,
+      "weighted": {
+        "minus_two": 81,
+        "minus_one": 180,
+        "negative_mass": 342
+      },
+      "reference": {
+        "minus_two": 1,
+        "minus_one": 36,
+        "negative_mass": 38
+      },
+      "normalized": {
+        "minus_two": 64,
+        "minus_one": 176,
+        "negative_mass": 304
+      },
+      "guaranteed_normalized_negative_mass": 304
+    }
+  ],
+  "C12": 31.025517096814283,
+  "fixed_old_regularizer_mass_constant": 4589.41290591238,
+  "all_possible_q_uniform_mass_constant": 4525.147563133887,
+  "all_possible_q_required_compensation": 4494.122046037073,
+  "all_assertions_passed": true
+}

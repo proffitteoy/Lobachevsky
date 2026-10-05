@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-05；既有材料基线 `995355a`，已接入五路线续推、双变量解析界、完整饱和商精算及隔离复算。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-05；接入前项目基线 `a3ad423`，饱和商质量必要条件、完整费用与截断缺陷已接入并隔离复算。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
 ## 阅读顺序
 
@@ -77,6 +77,10 @@ $$
 对每个 $\varepsilon>0$，关系下 $\log b_n^{\rm sat}\le-(\mathscr C_M-\varepsilon)n^2+O_{M,q,\varepsilon}(n)$，其余嵌入保持线性对数高度。临界处只用 limsup／任意 $\varepsilon$，不声称真实渐近率。$N=12$ 的域内安全率约30.444272、极限保证率约31.025517；每个可能关系有显式 $S=S_0+4QD$ 的合法输入。
 
 固定旧模型 $q=(1,-2),S=S_0+3D$ 的[有理证书](../routes/continuation-20261005/REPORT_READABLE_ZH.md#n12-certificates)取旧一变量与新双变量上界的较小值，保留 $C_n=433^{2n+1}$。[完整 $n=1,d=19$ 精算](../routes/mellin-constructions.md#saturated-exact-certificate)已得到364维原构造的商：$b_1=b_+b_-/4$，全部1102个整数残差为零；真实分母范数6467位，$\log N\mathfrak d_K(b_1)\approx14889.780630$，$\log\mathcal Q_1^{\rm sat}\approx14878.401709>0$。cutoff45外费用约14585.207900，两分块该部分互素。粗全阶上界约7140.466539仍未达门槛，固定阶精算不提供增长下界。原 $m=0$ 商、Jacobi/tensor 各自核算；接续责任见[同对象接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。
+
+[同商算术质量定理](../routes/mellin-constructions.md#saturated-arithmetic-mass)现将责任明确为 $H_{\mathrm{fin},n}+P_n+G_n\ge(2rw+\sum_\sigma\log c_\sigma)d_n^2+o(d_n^2)$：$P_n$ 为小素数正 Smith 质量，$G_n$ 为原完整行列式的大素数共同理想。全 N12 规范若达到临界解析率减去 $\eta>0$ 的分母目标，必须有 $P_n+G_n\ge(4494.122046\ldots+\eta)n^2+o_q(n^2)$。两项都保留，这是必要条件而非已获得抵扣；旧 $S_0+3D$ 对象另需约4558.387389的补偿系数。
+
+[固定实例完整账本](../routes/mellin-constructions.md#saturated-complete-ledger)补齐两个内部 determinant 及真正共同理想：$p>45$ 的共同理想恰为单位，全部新素理想存活；$P_{\le45}=\log(2^{70}5^{12}11\cdot13^7\cdot23^4)\approx100.728075$。14个小素数包括分歧处，乘积公式由整数恒等式验收，不外推到全阶。[实际压缩缺陷](../routes/mellin-constructions.md#saturated-compression-defect)满足 $96n+8\le\operatorname{rank}E_{d_n}\le96n+40$，旧 $n=1$ 精确秩136；不能免费消公共 $S$，也不能用秩不超过 $2n+1$ 的内部修正覆盖整个缺陷。该秩不提供分母增长下界。
 
 [Rodrigues／C/E Apéry 的有理融合引理](../routes/continuation-20261005/REPORT_READABLE_ZH.md#rational-fusion)将六组原配比 $m=1,\ldots,6$、$n_C=4m,n_E=12m$ 的限制扩展到全部非退化整数方向与全部 $t\in\mathbb Q$：原绝对误差证书均有 $\Theta_t(q)\ge L_m>1$。两个退化方向由正性及分布排除。该证明不排除其他阶数、代数无理系数或有符号余项新证书；[旧整数结果](../routes/five-routes-20261005/REPORT_READABLE_ZH.md#route5-fusion)与[旧网格](../routes/method-fusion-20261004/fusion_results.json)作为发展证据保留。
 

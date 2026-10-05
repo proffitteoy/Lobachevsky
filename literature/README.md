@@ -1,5 +1,7 @@
 # 文献导读与核查记录
 
+**2026-10-05 饱和商核心算术来源：** [新阅读版来源](../research/routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md#sources)使用普通素数定理并定位 [DLMF §27.12](https://dlmf.nist.gov/27.12)，局部两层、同商质量组合及截断缺陷证明在提交正文。原作者另查 Ariznabarreta–Mañas 论文 [arXiv:1503.04786](https://arxiv.org/abs/1503.04786) 的元数据与摘要，未引用未审全文定理。本机审读提交证明并重放计算，没有新增外部全文审读或优先权调查；引用数据库、PDF 清单及外部文献审定状态保持。详见[接入记录](../history/docs/core-arithmetic-intake-2026-10-05.md)。
+
 **2026-10-05 双变量与精算续推来源：** [新阅读版](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md#evidence)仍引用既有 [DLMF §18.12](https://dlmf.nist.gov/18.12) 的生成约定；乘积域几何、双变量截断、全有理格引理和整数证书由提交正文提供。来源 Git blob 与包内哈希已核对，未新增外部文献全文审读或优先权调查；不升级引用数据库和 PDF 清单的审定状态。详见[接入记录](../history/docs/continuation-intake-2026-10-05.md)。
 
 **2026-10-05 五路线续推来源：** [阅读版 §4](../research/routes/five-routes-20261005/REPORT_READABLE_ZH.md#route4-saturated)引用既有 NIST DLMF 的 [18.12.7](https://dlmf.nist.gov/18.12.E7) 作为 Chebyshev 生成公式来源；尾界、试探空间、Schur 证书与分母接法由提交正文推导。本机只审读报告并重放其有理核恒等式及有限证书，没有独立审读该网页全文或调查优先权，不扩充已核实 PDF 清单或升级文献审读状态。具体边界见[接入记录](../history/docs/five-routes-intake-2026-10-05.md)。

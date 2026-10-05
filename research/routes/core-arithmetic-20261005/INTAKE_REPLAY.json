@@ -1,0 +1,646 @@
+{
+  "date": "2026-10-05",
+  "local_intake_baseline": "a3ad423a0effd5605406fdc253aa9de6959f8678",
+  "inherited_mathematical_baseline": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "zip_sha256": "26d8d8da6eb3be08738eca593cddb45ca9fb904eb7cc4883fa5829f60e8193e3",
+  "standalone_report_sha256": "d32d6e1f41d1f81f06ff8bef21c6ac5fe9e510d0cdda65ef25fac2f2e5e6e2a3",
+  "archive_root_prefix": "Lobachevsky_core_arithmetic_20261005/",
+  "archive_path_scope": "relative to archive_root_prefix; restored directly under the replay root",
+  "zip_crc_passed": true,
+  "sha256sums_entries_passed": 49,
+  "all_archive_members_covered": [
+    {
+      "archive_path": "PROVENANCE.json",
+      "project_path": "research/routes/core-arithmetic-20261005/PROVENANCE.json",
+      "sha256": "d5177c3a6ba681e523e2298f6c91ce9954bf88b05daf7f426c1f1adb0b92fec9",
+      "bytes": 908,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "det_quadratic.cpp",
+      "project_path": "research/routes/core-arithmetic-20261005/det_quadratic.cpp",
+      "sha256": "3516310056ebd3a854372530a5c1a25554ed041bcfb5e9cae58b6f89c9f07975",
+      "bytes": 2189,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "minus.det",
+      "project_path": "research/routes/core-arithmetic-20261005/minus.det",
+      "sha256": "d938d666f2fd0fa7ea60371282e1251644898e09a69b1328da3c28dc07a3a3e9",
+      "bytes": 6071,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "local_mass_check.py",
+      "project_path": "research/routes/core-arithmetic-20261005/local_mass_check.py",
+      "sha256": "32b638f85863bf7641282b61d335fa7330b3d3cfbf8e58feb5ffe3883fdc6da4",
+      "bytes": 2970,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "README.md",
+      "project_path": "research/routes/core-arithmetic-20261005/README.md",
+      "sha256": "d33def53de38ed397a563f616f538cecd0c430c568058fdb018f1725091692da",
+      "bytes": 934,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "core_checks.py",
+      "project_path": "research/routes/core-arithmetic-20261005/core_checks.py",
+      "sha256": "e48c9805c10b7b42f2938f4946eb9c01bf7ae2133ca96825ac166c3782392524",
+      "bytes": 5865,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/core-arithmetic-20261005/REPORT_ZH.md",
+      "sha256": "d32d6e1f41d1f81f06ff8bef21c6ac5fe9e510d0cdda65ef25fac2f2e5e6e2a3",
+      "bytes": 17611,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "local_mass_results.json",
+      "project_path": "research/routes/core-arithmetic-20261005/local_mass_results.json",
+      "sha256": "623c68b998eb9e9e2277ec0d5dd341760920613edcc923e984623416631a124f",
+      "bytes": 1138,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_audit.py",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_audit.py",
+      "sha256": "865166531fe95368cf8a9424e4678e25a87077d31726f640ae0613ca23c089ff",
+      "bytes": 2750,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "plus.det",
+      "project_path": "research/routes/core-arithmetic-20261005/plus.det",
+      "sha256": "f1dbb1e4c052e3ea41c0f0edc7ac12faf5e39d41171dbc78bc95e063a8acaada",
+      "bytes": 6728,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "verify_ledger.py",
+      "project_path": "research/routes/core-arithmetic-20261005/verify_ledger.py",
+      "sha256": "2697ec8dc0369cc81ae8852712df30b55f3c7e15c0d59aed87f18e31edc0508f",
+      "bytes": 815,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "mass_ledger.json",
+      "project_path": "research/routes/core-arithmetic-20261005/mass_ledger.json",
+      "sha256": "ca2dfa0f90eab4b5490de6e235ace3974a1874e94174c6eb940312a72e8ce07b",
+      "bytes": 3690,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "core_results.json",
+      "project_path": "research/routes/core-arithmetic-20261005/core_results.json",
+      "sha256": "69ff0238aec1abf60cdd913310b0958607cb5316f189e6b87792c828dbabefe5",
+      "bytes": 61896,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "requirements.txt",
+      "project_path": "research/routes/core-arithmetic-20261005/requirements.txt",
+      "sha256": "6023d480f929cdfa4e2f35e361eea003451cd6695af806935a32038b0115abb5",
+      "bytes": 12,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/43.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/43.json",
+      "sha256": "319b5f85a384a42ce579f734d92948f52a0805f95d6722e04eaae05b87204ca6",
+      "bytes": 182,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/23.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/23.json",
+      "sha256": "acbe6d280d4636e7e44251b22a546711927b2913471b84af12b637dbc36173b5",
+      "bytes": 182,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/31.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/31.json",
+      "sha256": "5c2ec62a832c5b5331097ecb9f7f501d5954c63fae7e2f742b1b8153425ccd13",
+      "bytes": 183,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/13.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/13.json",
+      "sha256": "425d06c3639321b4af14ff822c3c0fefe5b96abfe5e0624334057967a6cedd01",
+      "bytes": 182,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/3.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/3.json",
+      "sha256": "ff8a04c02ad6b2ee426bd9a775e44bb14919607b9d52b92e352f1687f55983d1",
+      "bytes": 234,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/29.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/29.json",
+      "sha256": "26cc876acc1fdb1d75c8dbb5ed4f0b220aa43fd1a82f720a42d87e731360f6bc",
+      "bytes": 183,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/37.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/37.json",
+      "sha256": "554a4d0d220d511a658242bf6662ea86012c5a9770e1165ff110caec85d87e19",
+      "bytes": 183,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/5.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/5.json",
+      "sha256": "c7f08ebce81e80fd65c10800f46f224bbf71109bbcf1d91e5ff219444d1404c2",
+      "bytes": 210,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/2.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/2.json",
+      "sha256": "f1331a2f8cd3e35fe8f03c7aaadfed3e3bb1fbfcaf03d57206e452141ec7764b",
+      "bytes": 292,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/11.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/11.json",
+      "sha256": "b159079c2d708c108b0f9db12af917a8b9d77b2ffff6a9397c82549107ee2d65",
+      "bytes": 182,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/41.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/41.json",
+      "sha256": "05578b272080669ccf2465bbdbf57d1769f1bce48d0115c7b2311fea9e954e3e",
+      "bytes": 182,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/17.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/17.json",
+      "sha256": "5acdea0a9c37a46ed2a8946d0cb269d40f71035afaae17debd38c963004b6e90",
+      "bytes": 174,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/19.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/19.json",
+      "sha256": "57d5153e20f0b9f7ddfd5d4d75389d763428fa5513eb01a884cafd2e6201fa9c",
+      "bytes": 174,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "small_prime_layers/7.json",
+      "project_path": "research/routes/core-arithmetic-20261005/small_prime_layers/7.json",
+      "sha256": "8ebab0e4de136353efef38deaa7f3ebcf61651952c1c450598a04b7874159c9f",
+      "bytes": 180,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/PROVENANCE.json",
+      "project_path": "research/routes/continuation-20261005/PROVENANCE.json",
+      "sha256": "31ab27c9ee7805e3fafa6fd25a74af9b5560e83b0f27789649cf2c430074e625",
+      "bytes": 3354,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/minus.matrix",
+      "project_path": "research/routes/continuation-20261005/minus.matrix",
+      "sha256": "80b0f98474b958defc44a1b2d0bcc79268bcf2a7bf4154ec475f516e35bdb95e",
+      "bytes": 2140693,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/checks_continuation.py",
+      "project_path": "research/routes/continuation-20261005/checks_continuation.py",
+      "sha256": "514dc640835adfea0e4ce56005c64817fbb8c6280b4512b748e106fa404740c0",
+      "bytes": 5910,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/verify_saturated.py",
+      "project_path": "research/routes/continuation-20261005/verify_saturated.py",
+      "sha256": "b09c1177a5a3e7be68f6554fbd86d46520e5d0c08ddaf967e601c63d39983213",
+      "bytes": 7328,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/exact_solve.cpp",
+      "project_path": "research/routes/continuation-20261005/exact_solve.cpp",
+      "sha256": "7b5c6c1f2c24f104a003d369adf6b5b3dc305a24b474bb95a5dbe108e884f901",
+      "bytes": 5427,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/saturated_exact_results.json",
+      "project_path": "research/routes/continuation-20261005/saturated_exact_results.json",
+      "sha256": "784a6210b63c98bad036b55aaba0c6bd0ead44fb8b462387017b47fe310b8f95",
+      "bytes": 139951,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/plus.matrix",
+      "project_path": "research/routes/continuation-20261005/plus.matrix",
+      "sha256": "e922a9000629d5562d6bba4c7121d837c92784e45c51183f990fa3fc98a5e736",
+      "bytes": 2745276,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/README.md",
+      "project_path": "research/routes/continuation-20261005/README.md",
+      "sha256": "96db85d6a6ae5840a2ad54a9ef7d21fbc5fcfd073d235bc82c40c0f606651d1e",
+      "bytes": 3668,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/REPORT_ZH.md",
+      "project_path": "research/routes/continuation-20261005/REPORT_ZH.md",
+      "sha256": "650a6449b090d684969b3df179211bc1ac32b6749fd8c6270243b5f5f4a52bb7",
+      "bytes": 22299,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/saturated_input.json",
+      "project_path": "research/routes/continuation-20261005/saturated_input.json",
+      "sha256": "ee20232c081ec29f78af11031d37b49fb9e8a7a691e5245898155cb47f4ff72a",
+      "bytes": 1153,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/build_saturated.py",
+      "project_path": "research/routes/continuation-20261005/build_saturated.py",
+      "sha256": "2efca6d985f5d173c177f063eafcf66366067d61678bda17748bbaf0f5600950",
+      "bytes": 2601,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/plus.solution",
+      "project_path": "research/routes/continuation-20261005/plus.solution",
+      "sha256": "0eff30a7ee3c66a2d93edcc5ee46b0b54ac56103a9c8577936297ada0c4b8da5",
+      "bytes": 2547502,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/requirements.txt",
+      "project_path": "research/routes/five-routes-20261005/requirements.txt",
+      "sha256": "85ec3a16e14a6f6a3ca8d8bc737f2d8b794b8f1ebca8cc3477ff66d2cdbe9224",
+      "bytes": 24,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/minus.solution",
+      "project_path": "research/routes/continuation-20261005/minus.solution",
+      "sha256": "ddcafb114e1b1dceb87b2708d028978cbeed9ff40f855761b2a00b515d452ddd",
+      "bytes": 1032746,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/continuation_checks.json",
+      "project_path": "research/routes/continuation-20261005/continuation_checks.json",
+      "sha256": "6a09bd9fdea102df7ae4485b32d0724e00dc6d3cdf97b450a1acdf9ff58a313b",
+      "bytes": 3767,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/input/Lobachevsky_five_routes_20261005/PROVENANCE.json",
+      "project_path": "research/routes/five-routes-20261005/PROVENANCE.json",
+      "sha256": "d4fac06ba9286edf7a785b9a02f309555c89abf7538bff30f825c93599939d25",
+      "bytes": 2734,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/input/Lobachevsky_five_routes_20261005/results.json",
+      "project_path": "research/routes/five-routes-20261005/results.json",
+      "sha256": "0e2a53ef7e71f976ddef26b0ba8aa30bf9c86b0cad355bed267aa1aded0ce9e6",
+      "bytes": 47091,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/input/Lobachevsky_five_routes_20261005/checks.py",
+      "project_path": "research/routes/five-routes-20261005/checks.py",
+      "sha256": "f3a78e1c0345c731f919e628383b0f893d314348ad1e66c1e7fd1bd54a0ac540",
+      "bytes": 16157,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/input/Lobachevsky_five_routes_20261005/README.md",
+      "project_path": "research/routes/five-routes-20261005/README.md",
+      "sha256": "c76a45acafa1eafe88135fd71a1b528257aaf0ca270f8e408e8b91ffbd48d330",
+      "bytes": 629,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/input/Lobachevsky_five_routes_20261005/REPORT_ZH.md",
+      "project_path": "research/routes/five-routes-20261005/REPORT_ZH.md",
+      "sha256": "c98f4c31a3399fa212b9ed416b0782341a7c72568c24c170eaf8288e62c217a8",
+      "bytes": 24096,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/Lobachevsky_continuation_20261005/input/Lobachevsky_five_routes_20261005/requirements.txt",
+      "project_path": "research/routes/five-routes-20261005/requirements.txt",
+      "sha256": "85ec3a16e14a6f6a3ca8d8bc737f2d8b794b8f1ebca8cc3477ff66d2cdbe9224",
+      "bytes": 24,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "SHA256SUMS",
+      "project_path": "research/routes/core-arithmetic-20261005/SHA256SUMS",
+      "sha256": "0d7d766219e91cd2c50a98fe0e8e5aa075054187fa07e2f94cdeafc55b392e18",
+      "bytes": 5249,
+      "selection": "new_original"
+    }
+  ],
+  "frozen_sources": [
+    {
+      "path": "research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md",
+      "git_blob_sha1": "1ffd778c60a08680adcd648a5c5111b8cd5df1dd",
+      "sha256": "fb0fd87d96ddacc4025cba1b3d5daf6382a6ae3d7cd9c697fbbef5f2c689a963"
+    },
+    {
+      "path": "research/routes/parity-denominator-20261004/BORDER_DETERMINANT_IDEAL_CANCELLATION_ZH.md",
+      "git_blob_sha1": "47a2253363852325207947597bd39334ee8a3b54",
+      "sha256": "26e5bae55cebbfa0b25bf23d46aa3e2ae29ce8e1e365be0b80d5b45b0468b307"
+    }
+  ],
+  "new_original_files": 29,
+  "reused_archive_members": 21,
+  "prior_container_sha256_matches": true,
+  "replay": {
+    "status": "passed",
+    "environment": {
+      "python": "3.12.0rc3",
+      "numpy": "2.4.6",
+      "sympy": "1.14.0",
+      "mpmath": "1.3.0"
+    },
+    "core_checks": {
+      "exit_code": 0,
+      "all_exact_fields_equal": true,
+      "residual_integer_equations": 1102,
+      "modular_determinant_cross_checks": 12,
+      "defect_exact_rank": 136
+    },
+    "local_mass_check": {
+      "exit_code": 0,
+      "all_exact_fields_equal": true,
+      "prime": 37,
+      "branches": 2
+    },
+    "small_prime_audit": {
+      "exit_code": 0,
+      "primes": 14,
+      "restriction_of_scalars_dimension": 722,
+      "all_frozen_layer_fields_equal": true
+    },
+    "verify_ledger": {
+      "exit_code": 0,
+      "full_product_formula_exact_integer_equality": true,
+      "frozen_ledger_rows_equal": true,
+      "positive_small_factorization": "2^70 * 5^12 * 11 * 13^7 * 23^4",
+      "large_common_ideal_norm": 1
+    },
+    "float_display_comparisons": {
+      "absolute_tolerance": 1e-09,
+      "fields": [
+        {
+          "path": "core_results.json/blocks/minus/log_high_internal_norm",
+          "absolute_delta": 0.0
+        },
+        {
+          "path": "core_results.json/blocks/minus/log_high_denominator_norm",
+          "absolute_delta": 0.0
+        },
+        {
+          "path": "core_results.json/blocks/plus/log_high_internal_norm",
+          "absolute_delta": 0.0
+        },
+        {
+          "path": "core_results.json/blocks/plus/log_high_denominator_norm",
+          "absolute_delta": 0.0
+        },
+        {
+          "path": "core_results.json/full/log_high_internal_norm",
+          "absolute_delta": 0.0
+        },
+        {
+          "path": "local_mass_results.json/C12",
+          "absolute_delta": 0.0
+        },
+        {
+          "path": "local_mass_results.json/fixed_old_regularizer_mass_constant",
+          "absolute_delta": 0.0
+        },
+        {
+          "path": "local_mass_results.json/all_possible_q_uniform_mass_constant",
+          "absolute_delta": 0.0
+        },
+        {
+          "path": "local_mass_results.json/all_possible_q_required_compensation",
+          "absolute_delta": 0.0
+        }
+      ]
+    },
+    "cpp_rebuild": {
+      "attempted": true,
+      "compiled": false,
+      "limitation": "existing g++ lacks gmpxx.h; no installation or environment change"
+    },
+    "frozen_originals_overwritten": false,
+    "exact_determinants": {
+      "exit_code": 0,
+      "method": "symmetric fraction-free Bareiss in Z[sqrt(3)] with Python integers",
+      "blocks": {
+        "minus": {
+          "internal_dimension": 171,
+          "all_frozen_integer_tokens_equal": true,
+          "exact_quadratic_divisions": 818805,
+          "exact_integer_divisions": 1637610,
+          "elapsed_seconds": 291.0447688000004
+        },
+        "plus": {
+          "internal_dimension": 190,
+          "all_frozen_integer_tokens_equal": true,
+          "exact_quadratic_divisions": 1125180,
+          "exact_integer_divisions": 2250360,
+          "elapsed_seconds": 477.2832386000009
+        }
+      },
+      "exact_quadratic_divisions": 1943985,
+      "exact_integer_divisions": 3887970,
+      "all_frozen_integer_tokens_equal": true,
+      "combined_elapsed_seconds": 768.3280074000013,
+      "verifier_project_path": "research/routes/core-arithmetic-20261005/verify_determinants.py",
+      "verifier_sha256": "d39032e0658e0e0a747e747ff3f6f4aeed948f7628d5cdcf0067672ffee54067",
+      "no_gmp_required": true
+    },
+    "retained_output_checksums": {
+      "core_results.json": {
+        "sha256": "a8f610eeffd5fd4736c9964ed54de18dac5b987cc73223080983067574d071ab",
+        "bytes": 62161
+      },
+      "local_mass_results.json": {
+        "sha256": "bb40608b93c4c4f2af7800d931dce031fdfeecdc544dccdf2786f72bc03f35ea",
+        "bytes": 1188
+      },
+      "small_prime_layers/2.json": {
+        "sha256": "95a425bccdb446c6c49fd946fe966f2dd7b1699d4bbb16fc2134b7d46acd31cd",
+        "bytes": 311
+      },
+      "small_prime_layers/3.json": {
+        "sha256": "eebb7657b2646989cc85740116de7ea87601e1b29be6d6b99ffeef333c99e497",
+        "bytes": 249
+      },
+      "small_prime_layers/5.json": {
+        "sha256": "37aac1646139259f7a54b4b364d986c064750bdfd6e438100c8d8132cc8bbfb5",
+        "bytes": 223
+      },
+      "small_prime_layers/7.json": {
+        "sha256": "722b939b407c08b937c875a9169218fa1845cc20bc1d9ae033786cd6dfc0225a",
+        "bytes": 191
+      },
+      "small_prime_layers/11.json": {
+        "sha256": "11a2ddc8d363f46339a3b9ff5b1a787d32f88b3f869c25838e70b3779eb41563",
+        "bytes": 193
+      },
+      "small_prime_layers/13.json": {
+        "sha256": "2b880df0c9a6a927d4032da95419670ff395d0d1cbcea350a2979a1d93450e8a",
+        "bytes": 193
+      },
+      "small_prime_layers/17.json": {
+        "sha256": "fa418e5e99577e2982cacf9dcca2ed1e5d488edf712cf0ebc52b302a71c98b3c",
+        "bytes": 185
+      },
+      "small_prime_layers/19.json": {
+        "sha256": "44a948dbfcfaac2e1d550c9a7ec35e5c1f49b732e76122ce47457fba867bc680",
+        "bytes": 185
+      },
+      "small_prime_layers/23.json": {
+        "sha256": "2a4d043edbc9771706619fac0bda8c1ade6f51dcb4b665630bd1173834a53d75",
+        "bytes": 193
+      },
+      "small_prime_layers/29.json": {
+        "sha256": "e65915eb65d7a5376dfa5f622c1e53d489703f827eefc02885ca08f19edc9bb3",
+        "bytes": 194
+      },
+      "small_prime_layers/31.json": {
+        "sha256": "2bca584063fb3bb30df2fbcde1a7bcfa21d20c28920206252ce8a4df078ba564",
+        "bytes": 194
+      },
+      "small_prime_layers/37.json": {
+        "sha256": "8f3c5a193809ab8f5474df2f35a0f2769d34f5ac83012e799c4dfacf5d241e4c",
+        "bytes": 194
+      },
+      "small_prime_layers/41.json": {
+        "sha256": "4ff9e9f0ad7e83bdc24b4dc072fc3a2600d26b7b0d8fc20db4e68e66965ec9bc",
+        "bytes": 193
+      },
+      "small_prime_layers/43.json": {
+        "sha256": "ba2602afcd279141ed71da68ceb231783c931080b18a57c20f1f03d42586a8af",
+        "bytes": 193
+      }
+    },
+    "project_layout_restored": {
+      "archive_members_copied_and_hash_verified": 50,
+      "maintainer_verifier_copied_and_hash_verified": true,
+      "original_zip_not_needed": true,
+      "all_original_inputs_reused_or_retained": true
+    },
+    "temporary_replay_copies_retired_after_capture": true,
+    "replay_outputs_retained_as_matching_frozen_results_and_receipt": true,
+    "whole_repository_replay_performed": false,
+    "all_order_mathematical_proof_independently_reviewed": false
+  },
+  "external_replay_directory": "C:\\Users\\84025\\.codex\\visualizations\\2026\\10\\05\\01a10b34-14f0-7063-a1da-b103ca78fddc\\core-arithmetic-replay",
+  "project_added_replay_files": [
+    {
+      "path": "verify_determinants.py",
+      "project_path": "research/routes/core-arithmetic-20261005/verify_determinants.py",
+      "bytes": 2365,
+      "sha256": "d39032e0658e0e0a747e747ff3f6f4aeed948f7628d5cdcf0067672ffee54067",
+      "purpose": "exact determinant recomputation with Python integers; no GMP needed"
+    }
+  ],
+  "reading_validation": {
+    "markdown_files_checked": 13,
+    "markdown_files": [
+      "README.md",
+      "docs/research-main-direction-action.md",
+      "experiments/README.md",
+      "history/README.md",
+      "literature/README.md",
+      "proof/MAIN.md",
+      "research/methods-overview.md",
+      "research/routes/mellin-constructions.md",
+      "research/status.md",
+      "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+      "research/structural-period/README.md",
+      "history/docs/core-arithmetic-intake-2026-10-05.md",
+      "research/routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md"
+    ],
+    "math_checks": [
+      "OK: README.md (0 display pairs, 0 inline pairs)",
+      "OK: docs\\research-main-direction-action.md (32 display pairs, 298 inline pairs)",
+      "OK: experiments\\README.md (0 display pairs, 18 inline pairs)",
+      "OK: history\\README.md (0 display pairs, 14 inline pairs)",
+      "OK: literature\\README.md (0 display pairs, 12 inline pairs)",
+      "OK: proof\\MAIN.md (16 display pairs, 53 inline pairs)",
+      "OK: research\\methods-overview.md (1 display pairs, 53 inline pairs)",
+      "OK: research\\routes\\mellin-constructions.md (45 display pairs, 326 inline pairs)",
+      "OK: research\\status.md (0 display pairs, 0 inline pairs)",
+      "OK: research\\structural-period\\ACTIVE_PROOF_MAP_ZH.md (7 display pairs, 143 inline pairs)",
+      "OK: research\\structural-period\\README.md (0 display pairs, 0 inline pairs)",
+      "OK: history\\docs\\core-arithmetic-intake-2026-10-05.md (0 display pairs, 27 inline pairs)",
+      "OK: research\\routes\\core-arithmetic-20261005\\REPORT_READABLE_ZH.md (39 display pairs, 14 inline pairs)"
+    ],
+    "readable_report_display_pairs": 39,
+    "readable_report_inline_pairs": 14,
+    "original_inline_pairs_preserved": 0,
+    "display_math_bodies_equal": true,
+    "links_checked": 1675,
+    "new_link_errors": [],
+    "preexisting_link_errors": [],
+    "removed_original_anchors": [],
+    "all_50_archive_members_byte_identical_before_retirement": true,
+    "all_49_sha256sums_passed": true,
+    "frozen_source_blobs_verified": true,
+    "blocker_unchanged": true,
+    "main_mathematical_body_unchanged": true,
+    "original_conjecture_unchanged": true,
+    "all_affected_files_not_ignored": true,
+    "frozen_new_originals_git_text_unset": true,
+    "git_diff_check_passed": true,
+    "browser_visual_check_performed": false,
+    "post_retirement_original_hashes_verified": true
+  },
+  "root_input_retirement": {
+    "date": "2026-10-05",
+    "full_coverage_and_replay_before_deletion": true,
+    "deleted_duplicates": [
+      {
+        "path": "REPORT_ZH(20261005-101612).md",
+        "sha256": "d32d6e1f41d1f81f06ff8bef21c6ac5fe9e510d0cdda65ef25fac2f2e5e6e2a3",
+        "removed": true
+      },
+      {
+        "path": "Lobachevsky_core_arithmetic_20261005.zip",
+        "sha256": "26d8d8da6eb3be08738eca593cddb45ca9fb904eb7cc4883fa5829f60e8193e3",
+        "removed": true
+      }
+    ],
+    "only_required_evidence_retained": true
+  },
+  "local_only": {
+    "committed": false,
+    "pushed": false
+  }
+}

@@ -1,6 +1,6 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-05；既有材料基线 `995355a`，已接入五路线续推、双变量解析界、完整饱和商精算及隔离复算。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
+整理：2026-10-05；接入前项目基线 `a3ad423`，饱和商质量必要条件、完整费用与截断缺陷已接入并隔离复算。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
 
 ## 共同输入与验收规则
 
@@ -361,6 +361,18 @@ C_n=433^{2n+1},\qquad
 $$
 
 [完整364维原构造精算](../research/routes/mellin-constructions.md#saturated-exact-certificate)已完成 $n=1$ 商的计算，方法为对称分块及精确 Schur 求解；两种分母公式一致，1102个整数残差全零。$\log N\mathfrak d_K(b_1)\approx14889.780630$，用较小旧证书得 $\log\mathcal Q_1^{\rm sat}\approx14878.401709>0$；cutoff45外两分块无跨块约消。新贡献仍须给同一个 $V_n,a_n^sU_n$ 的真实共同理想约消及无限子列门槛。粗上界约7140.466539未过关；固定阶大费用不是全阶下界，原 $4\times4$ 商不能配用这里的解析率。
+
+**新增质量责任。** [同商全阶必要条件](../research/routes/mellin-constructions.md#saturated-arithmetic-mass)固定原 $\Gamma_n,\Delta_n$、$\mathscr A_d=H_d^{-1}G_d$ 及 cutoff $T_n=2d_n+w-1$。全 N12 规范达到上式临界门槛的子列必须满足
+
+$$
+P_{n_j}+G_{n_j}\ge(4494.122046037073\ldots+\eta)n_j^2+o_q(n_j^2).
+$$
+
+新贡献须控制小素数正 Smith 质量 $P_n$ 和大素数真正共同理想 $G_n$ 的可用范围，并回到同一 $H_{\mathrm{fin},n}$ 的充分上界；不能删除一项后把另一项当作单独下界，也不能把达到必要质量记为范数证书已通过。旧固定 $S_0+3D$ 对象另需约4558.387389的系数，常数不与一般规范混用。
+
+[完整原实例](../research/routes/mellin-constructions.md#saturated-complete-ledger)在 $p>45$ 的真正共同理想为1，14个小素数正质量精确为 $\log(2^{70}5^{12}11\cdot13^7\cdot23^4)$；既有边界阶引理在该实例的大素数处没有额外削费。固定 $n=1$ 结果不证明所有阶如此，也不把显示舍入的费用差用于验收。
+
+**公共多项式的真实缺陷。** [压缩乘法定理](../research/routes/mellin-constructions.md#saturated-compression-defect)要求保留 $M_{DS}=M_SM_D+E_d$。全 N12 方向下 $96n+8\le\operatorname{rank}E_d\le96n+40$，原固定实例精确秩136，不能将它当成秩 $\le2n+1$ 的边界修正。新的分解须处理整个余项以及 $M_S^{-1}$ 的分母；秩非零不能被写成共同理想或费用下界。更大空间及不同结构仍可研究。
 
 **成品融合的单独接口。** 对 $b_t=t b_R+(1-t)b_A$，各嵌入误差按 $|\sigma t|\varepsilon_{R,\sigma}+|1-\sigma t|\varepsilon_{A,\sigma}$ 计入，再与同一个非零 $b_t$ 的完整分母合账；选择系数须写明系数域及全部高度。
 

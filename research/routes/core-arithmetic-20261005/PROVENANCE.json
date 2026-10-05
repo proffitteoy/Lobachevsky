@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-05",
+  "repository_baseline": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "remote_modified": false,
+  "derivations": [
+    "same-saturated-quotient quadratic arithmetic mass necessity",
+    "full-degree finite-section product defect rank"
+  ],
+  "new_exact_computations": [
+    "190 and 171 internal determinants in Z[sqrt(3)]",
+    "actual common ideal at every prime above 45",
+    "all 14 small-prime positive Smith masses",
+    "exact global product formula"
+  ],
+  "fixed_order": {
+    "n": 1,
+    "d": 19,
+    "q": [
+      1,
+      -2
+    ]
+  },
+  "theorems_not_replaced_by_finite_checks": true,
+  "external_independent_review": false,
+  "not_proved": [
+    "sufficient full denominator upper bound",
+    "general Milnor conjecture",
+    "all-direction N=12 period independence"
+  ],
+  "source_bundle_sha256": "d9e773f5159190594418b78d1d38be62e9bdd661d4e6cc6068ffce516ed3e93e"
+}

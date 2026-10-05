@@ -1,0 +1,179 @@
+{
+  "P_small": 100.7280752271511,
+  "E_minus_all": 13654.986477371494,
+  "log_abs_norm_det_Q": 1030.949497596739,
+  "G_large": 0,
+  "F_large": 14585.20789974108,
+  "rows": [
+    {
+      "p": 2,
+      "precision": 10,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-10": 0,
+        "-9": 0,
+        "-8": 2,
+        "-7": 0,
+        "-6": 8,
+        "-5": 20,
+        "-4": 48,
+        "-3": 44,
+        "-2": 130,
+        "-1": 192
+      },
+      "E_minus": 940,
+      "valuation_norm_det_Q": -870,
+      "E_plus": 70
+    },
+    {
+      "p": 3,
+      "precision": 6,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-6": 0,
+        "-5": 2,
+        "-4": 0,
+        "-3": 28,
+        "-2": 94,
+        "-1": 260
+      },
+      "E_minus": 542,
+      "valuation_norm_det_Q": -542,
+      "E_plus": 0
+    },
+    {
+      "p": 5,
+      "precision": 4,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-4": 2,
+        "-3": 20,
+        "-2": 102,
+        "-1": 252
+      },
+      "E_minus": 524,
+      "valuation_norm_det_Q": -512,
+      "E_plus": 12
+    },
+    {
+      "p": 7,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 8,
+        "-1": 136
+      },
+      "E_minus": 152,
+      "valuation_norm_det_Q": -152,
+      "E_plus": 0
+    },
+    {
+      "p": 11,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 18,
+        "-1": 192
+      },
+      "E_minus": 228,
+      "valuation_norm_det_Q": -227,
+      "E_plus": 1
+    },
+    {
+      "p": 13,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 72,
+        "-1": 312
+      },
+      "E_minus": 456,
+      "valuation_norm_det_Q": -449,
+      "E_plus": 7
+    },
+    {
+      "p": 17,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 0,
+        "-1": 0
+      },
+      "E_minus": 0,
+      "valuation_norm_det_Q": 0,
+      "E_plus": 0
+    },
+    {
+      "p": 19,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 0,
+        "-1": 0
+      },
+      "E_minus": 0,
+      "valuation_norm_det_Q": 0,
+      "E_plus": 0
+    },
+    {
+      "p": 23,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 32,
+        "-1": 240
+      },
+      "E_minus": 304,
+      "valuation_norm_det_Q": -300,
+      "E_plus": 4
+    },
+    {
+      "p": 29,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 128,
+        "-1": 352
+      },
+      "E_minus": 608,
+      "valuation_norm_det_Q": -608,
+      "E_plus": 0
+    },
+    {
+      "p": 31,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 128,
+        "-1": 352
+      },
+      "E_minus": 608,
+      "valuation_norm_det_Q": -608,
+      "E_plus": 0
+    },
+    {
+      "p": 37,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 128,
+        "-1": 352
+      },
+      "E_minus": 608,
+      "valuation_norm_det_Q": -608,
+      "E_plus": 0
+    },
+    {
+      "p": 41,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 50,
+        "-1": 280
+      },
+      "E_minus": 380,
+      "valuation_norm_det_Q": -380,
+      "E_plus": 0
+    },
+    {
+      "p": 43,
+      "precision": 2,
+      "negative_smith_counts_restriction_of_scalars": {
+        "-2": 18,
+        "-1": 192
+      },
+      "E_minus": 228,
+      "valuation_norm_det_Q": -228,
+      "E_plus": 0
+    }
+  ],
+  "balance_residual": -1.8189894035458565e-12,
+  "product_formula_checked_as_integer_identity": true
+}

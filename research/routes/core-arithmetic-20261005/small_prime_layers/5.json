@@ -1,0 +1,13 @@
+{
+  "p": 5,
+  "precision": 4,
+  "negative_smith_counts_restriction_of_scalars": {
+    "-4": 2,
+    "-3": 20,
+    "-2": 102,
+    "-1": 252
+  },
+  "E_minus": 524,
+  "valuation_norm_det_Q": -512,
+  "E_plus": 12
+}

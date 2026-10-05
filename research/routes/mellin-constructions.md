@@ -395,7 +395,90 @@ $$
 
 它是本新商的上界，没有推出原冻结 Mellin 商的二次分母界。冻结算例中该粗系数约 $7140.466539$；同一饱和商的双变量安全率约 $30.444272$、临界 limsup 保证率约 $31.025517$，已强于一变量保证率约 $23.472852$ 与继承率约 $7.437563$，但当前粗分母上界仍没有给矛盾。上述算术常数是分母上界，解析常数是衰减保证，不能反向推出真实分母下界或最强解析速度。
 
-接续工作须对同一 $V_n,a_n^sU_n$ 给足够强的实际共同理想约消，与已补齐的本商直接解析界合账；也可继续提高全嵌入界，达到[饱和融合接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。旧结构核验的有限边界见[原核验记录](../../history/docs/method-fusion-intake-2026-10-04.md)；上节已补齐完整 $n=1$ 商的真实分母，下一步仍须给无限子列估计。
+接续工作须对同一 $V_n,a_n^sU_n$ 给足够强的实际共同理想约消，与已补齐的本商直接解析界合账；也可继续提高全嵌入界，达到[饱和融合接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。旧结构核验的有限边界见[原核验记录](../../history/docs/method-fusion-intake-2026-10-04.md)；完整 $n=1$ 商的真实分母已补齐；下节进一步给质量责任和完整费用账本，下一步仍须给无限子列的充分分母估计。
+
+<a id="saturated-arithmetic-mass"></a>
+
+### 同一饱和商的全阶算术质量必要条件
+
+[核心算术稿 §§1–3](core-arithmetic-20261005/REPORT_READABLE_ZH.md#arithmetic-mass)固定上述同一个 $b_n=\Gamma_n/\Delta_n$。令 $G_d$ 为真实内部、$H_d=C_d\otimes C_d$ 为连续 Hilbert 参考矩阵、$\mathscr A_d=H_d^{-1}G_d$，$d=d_n$、$w=\deg(DS)$、$T_n=2d_n+w-1$。左归一化只跟踪原矩阵，不另造辅助数。定义
+
+$$
+P_n=\sum_{p\le T_n}\sum_{\mathfrak P\mid p}f_{\mathfrak P}
+\sum_i\max(e_{\mathfrak P,i}(\mathscr A_d),0)\log p,\qquad
+G_n=\sum_{p>T_n}\sum_{\mathfrak P\mid p}f_{\mathfrak P}
+\min(v_{\mathfrak P}\Gamma_n,v_{\mathfrak P}\Delta_n)\log p,
+$$
+
+$$
+H_{\mathrm{fin},n}=\log N\mathfrak d_K(b_n).
+$$
+
+$P_n$ 是小素数正 Smith 质量，$G_n$ 是原两行列式的大素数共同理想；不将前者换成小素数 gcd。$n$ 充分大时 $T_n$ 覆盖所有显示分母；$G_n$ 要求 $\Gamma_n\ne0$，在原关系假设下由已有 Gram 正定性保证。
+
+避开固定分歧素数及最高系数范数的素因子，对 $d+w<p<2d$，实际内部的负 Smith 指数恰有 $l^2$ 个 $-2$、$2l(d-l)$ 个 $-1$，$l=2d-p+w$，其余指数非负。参考矩阵负质量为 $2d(2d-p)$；负质量次可加性给 $E_{-,\mathfrak P}(\mathscr A_d)\ge2wd$。保留全部正层和其他素数，再由 Gram 下界、精确乘积公式及普通素数定理得到
+
+$$
+H_{\mathrm{fin},n}+P_n+G_n\ge
+\left(2rw+\sum_\sigma\log c_\sigma\right)d_n^2+o(d_n^2),
+\qquad \sigma(DS)\ge c_\sigma>0.
+$$
+
+正文还给以 $2rwd\sum_{d+w<p<2d,\ p\notin\mathcal S}\log p+d^2\sum_\sigma\log c_\sigma$ 为右端的有限形式，$\mathcal S$ 为固定坏集。这是本饱和商的二次必要条件，与原 M-step 商的三次 prime-mass 定理分别核算；没有得到真实分母下界或充分约消。
+
+在全 N12 方向规范 $S=S_0+4QD$ 中，$r=2,w=8,d_n=12n+7$，两嵌入 $DS\ge Q/4$、可能关系 $Q\ge3$，所以
+
+$$
+H_{\mathrm{fin},n}+P_n+G_n\ge
+[4608+288\log(Q/4)]n^2+o_q(n^2).
+$$
+
+若同一子列达到 $H_{\mathrm{fin},n_j}\le(\mathscr C_{12}-\eta)n_j^2$、$\eta>0$，则必须支付
+
+$$
+P_{n_j}+G_{n_j}\ge(4494.122046037073\ldots+\eta)n_j^2+o_q(n_j^2).
+$$
+
+两项均不可删除，达此必要门槛仍不保证赢得原范数证书。旧 $q=(1,-2),S=S_0+3D$ 对象的质量常数为4589.412905912380，需补偿约4558.387388815566；不能与一般规范的分母或常数混用。
+
+<a id="saturated-complete-ledger"></a>
+
+### 固定原实例的真正共同理想与全部有限处账本
+
+[精确共同理想与小素数表 §§4–5](core-arithmetic-20261005/REPORT_READABLE_ZH.md#actual-common-ideal)补齐对称190维、反对称171维内部行列式及完整分子。对整元素 $x=A+B\sqrt3,y=C+E\sqrt3$，横拼两个乘法矩阵的最大子式给
+
+$$
+N(x,y)=\gcd(|A^2-3B^2|,|C^2-3E^2|,|AE-BC|,|AC-3BE|).
+$$
+
+这是真正的共同理想范数，不是一般的 $\gcd(Nx,Ny)$。在 $p>45$，原整数化和换基的因子均为单位，两分块及原完整 $(\Gamma,\Delta)$ 的共同理想部分恰为1；全部内部新素理想存活到最终分母，费用对数14585.207899741081，未分解巨整数。反对称内部在这些地方亏秩恰1、边界耦合非零，对称亏秩至多2；[既有边界阶 Smith 引理](parity-denominator-20261004/BORDER_DETERMINANT_IDEAL_CANCELLATION_ZH.md)只保留最后 $s$ 个因子，在该实例这些地方没有额外削费。
+
+全部14个 $p\le45$ 用722维限制标量矩阵，精度 $2\lfloor\log_p45\rfloor$ 精确确定负层，包括分裂、惰性及分歧处；正质量由真实 determinant 范数赋值恢复，不用有限精度猜高正层。结果为
+
+$$
+P_{\le45}=\log(2^{70}5^{12}11\cdot13^7\cdot23^4)
+\approx100.7280752271511,\qquad G_{>45}=0.
+$$
+
+全部有限处的 $E_+-E_-=\log|N\det\mathscr A_d|$ 已按整数乘积恒等式验收。原矩阵的两层 $p=37$ 两分支、原解1102个整数方程、12个模素数 determinant 交叉检查及完整缺陷秩均已本机重放；两内部 determinant 的全量精确重算范围见[接入记录](../../history/docs/core-arithmetic-intake-2026-10-05.md)。该表仅属原固定 $n=1$，不将 $G_{>45}=0$ 或小素数质量外推到所有阶，也不把渐近常数删去低阶项套给 $n=1$。
+
+<a id="saturated-compression-defect"></a>
+
+### 压缩乘法不能免费消去公共多项式
+
+[截断缺陷定理 §6](core-arithmetic-20261005/REPORT_READABLE_ZH.md#compression-defect)令 $V_d$ 为完整矩形多项式空间、$P_d$ 为标准 $L^2$ 正交投影、$Q_d=I-P_d$、$M_F=P_d\mu_F|_{V_d}$。真实左归一化满足
+
+$$
+M_{DS}=M_SM_D+E_d,\qquad E_d=P_d\mu_SQ_d\mu_D|_{V_d}.
+$$
+
+原交叉列为 $M_Sf$，实际方程是 $(M_SM_D+E_d)x=M_Sf$，不能改成 $M_Dx=f$；使用 $M_S^{-1}$ 仍须付其全部算术成本。若 $\deg D=\deg S=a,d\ge a$，则
+
+$$
+\max(0,2ad-3a^2)\le\operatorname{rank}E_d\le2ad-a^2.
+$$
+
+全 N12 规范及旧固定模型都有 $a=4,d=12n+7$，对每个 $n\ge1$ 得 $96n+8\le\operatorname{rank}E_{d_n}\le96n+40$。原 $n=1$ 在合法模1009分支得秩136，等于特征零上界；225个内部输入列为零，其余136个方向活跃。该结果排除把整个缺陷当作秩不超过原边界 $2n+1$ 的修正，不排除更大空间或其他结构；秩本身不提供共同理想大小或分母增长下界。
 
 ## 其他已审计的迁移接口
 
