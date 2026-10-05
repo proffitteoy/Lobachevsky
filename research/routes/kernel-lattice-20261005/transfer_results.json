@@ -1,0 +1,69 @@
+{
+  "fixed_n": 1,
+  "d": 19,
+  "w": 8,
+  "checks": [
+    {
+      "p": 1009,
+      "sqrt3": 149,
+      "original_dimension": 361,
+      "terminal_dimension": 152,
+      "state_dimension_bound": 304,
+      "det_original": 429,
+      "det_terminal": 205,
+      "det_eliminated_pivots": 71,
+      "determinant_identity": true,
+      "projection_entries_cross_checked": 3249,
+      "same_original_source_coordinates_cross_checked": 1083,
+      "old_exact_determinants_checked_mod_p": true,
+      "all_assertions_passed": true
+    },
+    {
+      "p": 1009,
+      "sqrt3": 860,
+      "original_dimension": 361,
+      "terminal_dimension": 152,
+      "state_dimension_bound": 304,
+      "det_original": 891,
+      "det_terminal": 581,
+      "det_eliminated_pivots": 71,
+      "determinant_identity": true,
+      "projection_entries_cross_checked": 3249,
+      "same_original_source_coordinates_cross_checked": 1083,
+      "old_exact_determinants_checked_mod_p": true,
+      "all_assertions_passed": true
+    },
+    {
+      "p": 1069,
+      "sqrt3": 317,
+      "original_dimension": 361,
+      "terminal_dimension": 152,
+      "state_dimension_bound": 304,
+      "det_original": 137,
+      "det_terminal": 608,
+      "det_eliminated_pivots": 540,
+      "determinant_identity": true,
+      "projection_entries_cross_checked": 3249,
+      "same_original_source_coordinates_cross_checked": 1083,
+      "old_exact_determinants_checked_mod_p": true,
+      "all_assertions_passed": true
+    },
+    {
+      "p": 1069,
+      "sqrt3": 752,
+      "original_dimension": 361,
+      "terminal_dimension": 152,
+      "state_dimension_bound": 304,
+      "det_original": 809,
+      "det_terminal": 633,
+      "det_eliminated_pivots": 540,
+      "determinant_identity": true,
+      "projection_entries_cross_checked": 3249,
+      "same_original_source_coordinates_cross_checked": 1083,
+      "old_exact_determinants_checked_mod_p": true,
+      "all_assertions_passed": true
+    }
+  ],
+  "scope": "finite exact modular checks; all-degree theorem is proved separately",
+  "all_assertions_passed": true
+}

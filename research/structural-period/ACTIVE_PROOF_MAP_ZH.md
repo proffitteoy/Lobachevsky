@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-05；接入前项目基线 `1320d39`，饱和商全阶条带压缩、整数行替换与有限矩形 CRT 已接入并隔离复算。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-05；接入前项目基线 `57073ba`，饱和商公共行核格、整基边界理想和原内部块递推已接入并隔离复算。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
 ## 阅读顺序
 
@@ -85,6 +85,10 @@ $$
 [全阶条带压缩](../routes/mellin-constructions.md#strip-compression)在同一个 $V_d$ 中仅消去 $W V_{d-w}$ 的实际未截断列，得到 $k=2wd-w^2$ 维方程。原右端 $RSB$ 的除法商为零，低次数解完整重构；[整数行替换](../routes/mellin-constructions.md#strip-integer-row-replacement)将同一 $b_n$ 写成两张共享前 $k-s$ 行的整数矩阵比，保留 $(-\beta/L)^s$ 及全部有限处。N12 两块尺寸为 $96n+28$、$96n+20$，替换行数为 $n+1$、$n$，原 $4^{-n}$ 因子保持。
 
 [有限矩形 CRT](../routes/mellin-constructions.md#strip-finite-crt)在 $D,S$ 互素时单射，余维 $2\deg D\deg S=32$。平方坐标变化仅有固定素数支撑和线性费用；右端分别为 $\lambda B$ 与零，内部仍含全部 $S$ 方程及角落相容条件。固定 $n=1$ 压缩至124／116维后，完整数与真实分母逐项保持；新整数表示没有新增共同理想抵扣或改善全阶分母上界。
+
+[公共行核格](../routes/mellin-constructions.md#kernel-lattice-boundary)现给原条带矩阵对的完整理想身份：公共行最大子式理想乘以限制在饱和核上的边界行列式理想。两块核秩为1／2，真正的整基及单位约化已由双向生成式验收；固定旧实例降至1×1／2×2边界，公共行与剩余共同理想均不含 $p>45$ 因子，全部大素数费用仍为14585.207899741081。固定原条带系数坐标的完整 Gram 比较给任意整基1509／843位下界，交付基1510／844位；不外推全阶或任意环境换基。
+
+[原内部的精确块递推](../routes/mellin-constructions.md#kernel-block-transfer)使用无限 Jacobi 路径投影，保留全部原截断；N12 末端 $wd=96n+56$ 维，状态上界 $2wd$ 随阶增长。推进主元的范围外费用集中于末端行列式，仍须计入原完整商。四个模分支验证361→152维 determinant 身份及原源解推进；没有重构 K 上152维的完整巨大有理矩阵。提交正文的全阶身份、默认证书验收和提交者未完成的额外重建分别记账。
 
 [Rodrigues／C/E Apéry 的有理融合引理](../routes/continuation-20261005/REPORT_READABLE_ZH.md#rational-fusion)将六组原配比 $m=1,\ldots,6$、$n_C=4m,n_E=12m$ 的限制扩展到全部非退化整数方向与全部 $t\in\mathbb Q$：原绝对误差证书均有 $\Theta_t(q)\ge L_m>1$。两个退化方向由正性及分布排除。该证明不排除其他阶数、代数无理系数或有符号余项新证书；[旧整数结果](../routes/five-routes-20261005/REPORT_READABLE_ZH.md#route5-fusion)与[旧网格](../routes/method-fusion-20261004/fusion_results.json)作为发展证据保留。
 

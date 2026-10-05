@@ -112,6 +112,14 @@ Python 3.12.0rc3、NumPy 2.4.6、SymPy 1.14.0、mpmath 1.3.0。16个输出JSON�
 
 新矩阵 determinant 整数对由全阶身份、已验收原det和精确 Schur 运算恢复，另有48项直接模素数交叉检查；本轮没有独立重算新矩阵的全部大整数行列式，也没有重复前轮原det验收。实际 CRT 单射、源身份与复合秩通过，全阶量词依正文。条带规模下降、CRT 坐标的线性费用均未降低原分母，全部 $S$ 方程和32个相容条件继续保留。
 
+## 公共行核格与块递推的默认重放
+
+[完整阅读版](../research/routes/kernel-lattice-20261005/REPORT_READABLE_ZH.md)、[接入收据](../research/routes/kernel-lattice-20261005/INTAKE_REPLAY.json)和[恢复步骤](../history/docs/kernel-lattice-intake-2026-10-05.md#replay-layout)覆盖38个原 ZIP 成员：27份新原件、11项旧输入精确复用。按映射在项目外恢复原布局，再执行 `py -3.12 -B reproduce.py`；它只在副本的 `recomputed/` 内写入结果。默认不执行 `--rebuild`，不要启用 `-O`。
+
+本机 Python 3.12.0rc3、SymPy 1.14.0、NumPy 2.4.6，NumPy 与原包严格要求2.3.5不同，环境未修改。两次默认路径均退出0，七份 JSON 的3477个精确叶字段匹配，18项展示浮点按绝对差 $10^{-9}$ 检查且实际相同。饱和核子式 gcd、平方根整数作用、整基双向生成式、约化单位、完整 Gram 比较、原 K 标量与所有有限处分母通过；默认验收不能登记为重新生成 HNF、Euclidean 基或全部约化过程。
+
+两个素数各两个分支，共四项递推检查，每分支核对3249个投影条目、361→152维 determinant 身份及1083个原源坐标。未重构 K 上完整152维末端矩阵。本机不重复已验收的原大整数 determinant；提交者未完成的额外重建记录及现有 GMP 环境边界见[接入历史](../history/docs/kernel-lattice-intake-2026-10-05.md)。
+
 # 较早接收记录
 
 2026-09-28 [五路线与秩一原子](results/2026-09-28-all-routes/README_ZH.md)：原 ZIP 的 22 个条目经路径、CRC、大小及包内 SHA-256 清单核对；独立报告和包内报告逐字节一致。Python 3.12、SymPy 1.14.0、mpmath 1.3.0 的隔离副本运行六个验证器，11 个结果 JSON 剔除运行时间等环境字段后与冻结数据相同。903 个精确净范数证书中 0 个小于 1；522 个素数层、49,344 个数域元素同余通过。验证器会覆盖同目录结果，复算须复制整个解包目录。全阶数学推导仍属提交稿；[方法整理](../research/routes/combined-tail-hankel.md)说明与原主线及未证极限的关系。

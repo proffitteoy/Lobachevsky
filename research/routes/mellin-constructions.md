@@ -540,6 +540,76 @@ $$
 
 实际源的两个分量严格为 $RSB\bmod D=\lambda B$、$RSB\bmod S=0$；全部 $S$ 方程和32个角落约束继续保留，内部算子仍有真实截断与耦合。再对这些方程求核或作 Schur 消元，须另付完整新分母。固定实例的124→70+70及116→66+66单射、源身份与实际复合秩已复算，余维各16；全阶单射性仍来自正文证明。后续任务是同一原辅助数的充分共同理想约消，接入[原预算接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。
 
+<a id="kernel-lattice-boundary"></a>
+
+### 公共行核格与边界行列式理想：所有有限处保持原商
+
+[核格定理 §§2–4](kernel-lattice-20261005/REPORT_READABLE_ZH.md#kernel-theorem)取原整数矩阵对 $A_*=(C;R_A)$、$B_*=(C;R_B)$，$C$ 为公共的前 $k-s$ 行。核格 $\mathcal L=\ker(C:\mathcal O_K^k\to\mathcal O_K^{k-s})$ 饱和且秩为 $s$；若 $\mathcal S$ 为 $C$ 行模的饱和，则准确关系为 $(\mathcal O_K^k)^*/\mathcal S\simeq\mathcal L^*$。一般 Dedekind 域只保证局部自由，须使用局部基或伪基，不能自动假定全局自由。
+
+令 $\mathfrak i(C)$ 为公共行最大子式理想，$\mathfrak a_A,\mathfrak a_B$ 为 $R_A(\mathcal L),R_B(\mathcal L)$ 的行列式理想。提交正文逐处补核基为整可逆列变换，给出
+
+$$
+(\det A_*)=\mathfrak i(C)\mathfrak a_A,\qquad
+(\det B_*)=\mathfrak i(C)\mathfrak a_B,\qquad
+(\det A_*,\det B_*)=\mathfrak i(C)(\mathfrak a_A+\mathfrak a_B).
+$$
+
+保持原 $b=(-\beta/L_0)^s\det B_*/\det A_*$，真实分母恰为
+
+$$
+\mathfrak d_K(b)=(L_0^s)\mathfrak a_A
+\big((L_0^s)\mathfrak a_A+((-\beta)^s)\mathfrak a_B\big)^{-1}.
+$$
+
+这里 $L_0$ 是前轮整数化参数。域上任意核基 $N$ 给 $\det B_*/\det A_*=\det(R_BN)/\det(R_AN)$；它本身没有整性或高度上界。公共行因子已包含在原完整共同理想中，只能扣一次。
+
+固定旧 $n=1,d=19,q=(1,-2),S=S_0+3D$ 的公共行尺寸为115×116、122×124，核秩为1、2。12／26个最大子式 gcd=1 精确证书验收饱和整数核；$\sqrt3$ 的整数作用平方为 $3I$；两向整生成式验收真正的 $\mathbb Z[\sqrt3]$ 基。单位换基的行列式范数绝对值为1，实际边界矩阵为1×1／2×2。完整 K 标量交叉相乘与所有有限处分母均通过，原完整商仍为 $b_+b_-/4$。公共行理想范数由上述身份与已验收原 determinant 恢复，没有穷举公共行全部最大子式。
+
+两个公共行理想及剩余边界共同理想范数都完全支持于 $p\le45$，原大素数费用仍为6908.288293683455、7676.919606057626，总14585.207899741081。完整分母未改善；该固定结论不证明全阶互素或所有无限子列失败。
+
+[固定坐标高度证书 §5](kernel-lattice-20261005/REPORT_READABLE_ZH.md#height)在原条带整数系数坐标中，以完整 Gram 行列式和 Hadamard 不等式给
+
+$$
+\operatorname{covol}(\mathcal L)^2\le(20k^2)^sH^{4s}.
+$$
+
+整数比较严格给反对称／对称核的任意整基至少1509／843位系数，交付约化基为1510／844位。该结论不外推全阶增长，也不对任意环境坐标变化声称不变；换基及逆的实际费用仍须计算。
+
+<a id="kernel-block-transfer"></a>
+
+### 原内部的精确块递推与增长的末端矩阵
+
+[递推推导 §6](kernel-lattice-20261005/REPORT_READABLE_ZH.md#transfer)使用 shifted Legendre 基。$K_a^{(d)}$ 是无限 Jacobi 乘法矩阵 $J^a$ 的前 $d$ 阶块，计算前 $d+w$ 层已足够；不能用 $J_d^a$ 代替它，因为路径可以越过截断再返回。原内部左归一化矩阵与最外块（$0\le i<d-w$）为
+
+$$
+\mathcal M_d=\sum_{a=0}^wW_aK_a^{(d)}\otimes K_a^{(d)},\qquad
+M_{i,i+w}=W_w\theta_iK_w^{(d)},\qquad
+\theta_i=\prod_{j=i+1}^{i+w}\frac{j}{2(2j+1)}.
+$$
+
+Cauchy 行列式给
+
+$$
+\det K_w^{(d)}=\prod_{i,j=0}^{d-1}\frac{i+j+1}{i+j+w+1}.
+$$
+
+故推进主元及其逆的坏素数只在 $p\le2d+w-1$ 或固定首系数 $W_w$ 的支持内。前 $d-w$ 个块行从最初 $w$ 个 $d$ 维块推进，末 $w$ 个块行形成 $wd$ 阶条件 $\mathcal E_d$（区别于上文压缩缺陷的 $E_d$），并严格满足
+
+$$
+\det\mathcal M_d=(-1)^{w(d-w)d^2}
+\left[\prod_{i=0}^{d-w-1}\det(W_w\theta_iK_w^{(d)})\right]\det\mathcal E_d.
+$$
+
+齐次初值映射 $U_d$、初值为零的特解 $u^p$ 和末端右端 $r_d$ 保持同一个完整 Schur 商：
+
+$$
+b=\det\left(A_B-Vu^p-(VU_d)\mathcal E_d^{-1}r_d\right).
+$$
+
+它也可写为 $wd+s$ 阶带边界矩阵除以 $wd$ 阶末端矩阵的 determinant 比。范围外整可逆推进保持原真实共同理想，大素数费用集中到末端 determinant，所有小素数仍须收费。N12 的 $w=8,d=12n+7$ 给 $wd=96n+56$，状态至多 $2wd$；块阶数固定而块大小增长，不能据此声称最终分母对数为 $O(n)$。
+
+[本机证书核验](../../history/docs/kernel-lattice-intake-2026-10-05.md)默认验收交付 HNF、整基与约化证书，未从零生成全部基。1009、1069的两个平方根分支各核对3249个投影条目、361→152维 determinant 身份及1083个原源解坐标。未重构 K 上152维全部有理条目；模素数数据不是末端矩阵的完整分母测量。全阶充分共同理想估计仍开放。
+
 ## 其他已审计的迁移接口
 
 无限阶续推稿还证明：原始尾项递推在无限多个移动素数处有不可消去的极项，故不能用固定有限局部化中的有限种子 Laurent 表示覆盖整个序列；自然镜像对数伴随及指定周期加权指数级数也有显式坏系数和公分母增长下界。这些结论只限制报告定义的接法。它们没有证明个别子式、子列或不同递推无法额外约消，更没有给出原 BLOCKER 的分母下界。

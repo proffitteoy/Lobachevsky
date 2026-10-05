@@ -1,0 +1,30 @@
+{
+  "repository_baseline": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "source_artifact": "Lobachevsky_strip_reduction_20261005.zip",
+  "fixed_n": 1,
+  "fixed_d": 19,
+  "fixed_q": [
+    1,
+    -2
+  ],
+  "fixed_S": "S0+3D",
+  "original_inputs_modified": false,
+  "remote_modified": false,
+  "python_version": "3.13.5",
+  "sympy": "1.14.0",
+  "numpy": "2.3.5",
+  "input_sha256": {
+    "input/minus.det": "d938d666f2fd0fa7ea60371282e1251644898e09a69b1328da3c28dc07a3a3e9",
+    "input/minus.row-base": "53d8d747d0e84ab4e6672a6a4738fddee22480cdeae0e91637d7f2130bbc4d1e",
+    "input/minus.row-replacement": "6a995a5c4ea2e520149f708d87daa68cdb17b8233167554b10bb45f035944336",
+    "input/minus.shell-solution": "b9f874cdbcc67c8d7dc61ba28fc8d81ac4afac60d54ebb82e98459ccb8bf0940",
+    "input/minus.solution": "ddcafb114e1b1dceb87b2708d028978cbeed9ff40f855761b2a00b515d452ddd",
+    "input/plus.det": "f1dbb1e4c052e3ea41c0f0edc7ac12faf5e39d41171dbc78bc95e063a8acaada",
+    "input/plus.row-base": "36f573efc26fd5fe77ed612819dac5614eee1ca2eaf47963775fd68b7d018188",
+    "input/plus.row-replacement": "7f7b0835c7c00291aa357d77549fc530c320a96bd0ec8f81ac6841276c4ec680",
+    "input/plus.shell-solution": "878753ca3693100f7e570044d64f24e5a7ae620c1b095ed8cf76d549b48801cc",
+    "input/plus.solution": "0eff30a7ee3c66a2d93edcc5ee46b0b54ac56103a9c8577936297ada0c4b8da5",
+    "input/strip_results.json": "44d717d8c5227db4caa89cb09a96607cc65f3e2ad09dbcf6fdadf57cba0af6d8"
+  },
+  "scope": "All-order proofs are in REPORT_ZH.md. Finite exact lattice certificates are for the fixed original model. Transfer checks are exact finite-field checks, not a measurement of its complete rational denominator."
+}

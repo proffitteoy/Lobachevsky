@@ -7,3 +7,4 @@
 /research/routes/continuation-20261005/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/core-arithmetic-20261005/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/strip-reduction-20261005/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/kernel-lattice-20261005/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,5 +1,7 @@
 # 文献导读与核查记录
 
+**2026-10-05 核格与块递推来源：** [完整稿来源](../research/routes/kernel-lattice-20261005/REPORT_READABLE_ZH.md#sources)定位 Stacks Project [Lemma 15.22.11 (0AUW)](https://stacks.math.columbia.edu/tag/0AUW) 的 Dedekind 无挠模局部自由性、[DLMF §18.9](https://dlmf.nist.gov/18.9) 的 Legendre 三项关系及 [SymPy normal forms](https://docs.sympy.org/latest/modules/matrices/normalforms.html) 文档。公共行行列式理想身份和末端递推由本稿直接推导，不将其归于上述外部条目。本机审读提交内容及重放有限证书，未新增外部全文审读、优先权核查或引用数据库条目；[接入记录](../history/docs/kernel-lattice-intake-2026-10-05.md)说明实际验证范围。
+
 **2026-10-05 条带压缩与 CRT 来源：** [完整稿来源](../research/routes/strip-reduction-20261005/REPORT_READABLE_ZH.md#sources)及[接入记录](../history/docs/strip-reduction-intake-2026-10-05.md)区分本稿的条带、整数行替换和有限矩形 CRT 推导，与继承的连续 Hilbert 清分母方法。原作者只查阅 Ariznabarreta–Mañas 的 [arXiv:1503.04786](https://arxiv.org/abs/1503.04786) 摘要，未援引未审正文定理，不宣称文献优先权。本机审读提交内容并复算有限证据，未新增外部全文审读或引用数据库条目。
 
 **2026-10-05 饱和商核心算术来源：** [新阅读版来源](../research/routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md#sources)使用普通素数定理并定位 [DLMF §27.12](https://dlmf.nist.gov/27.12)，局部两层、同商质量组合及截断缺陷证明在提交正文。原作者另查 Ariznabarreta–Mañas 论文 [arXiv:1503.04786](https://arxiv.org/abs/1503.04786) 的元数据与摘要，未引用未审全文定理。本机审读提交证明并重放计算，没有新增外部全文审读或优先权调查；引用数据库、PDF 清单及外部文献审定状态保持。详见[接入记录](../history/docs/core-arithmetic-intake-2026-10-05.md)。

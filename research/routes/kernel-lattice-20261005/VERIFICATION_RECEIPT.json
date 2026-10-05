@@ -1,0 +1,20 @@
+{
+  "all_exact_fields_match": true,
+  "certificate_files": [
+    "minus.kernel.json",
+    "minus.ok_verified.json",
+    "minus.reduced_verified.json",
+    "plus.kernel.json",
+    "plus.ok_verified.json",
+    "plus.reduced_verified.json",
+    "transfer_results.json"
+  ],
+  "rebuilt_bases": false,
+  "additional_rebuild_attempt": {
+    "completed": false,
+    "stopped_at": "plus O-basis unimodular reduction",
+    "reason": "per-command execution limit",
+    "frozen_certificates_changed": false,
+    "default_verification_rerun_afterwards": true
+  }
+}

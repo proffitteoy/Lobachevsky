@@ -1,0 +1,547 @@
+{
+  "date": "2026-10-05",
+  "local_intake_baseline": "57073babe99129350e72eed95d9c0a4e9d0f4d26",
+  "inherited_mathematical_baseline": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "prior_round_in_working_tree_preserved": true,
+  "zip_sha256": "e8fb3a7c96fef6e8de2ee67f36a9899ee6ffcb288071fa60cfedf52d0490124c",
+  "standalone_report_sha256": "627ee81ee7a46284c5b084b14f7dd7358ddd9fd60bed2be77aaeccc47a1694ca",
+  "archive_root_prefix": "Lobachevsky_kernel_lattice_20261005/",
+  "archive_path_scope": "relative to archive_root_prefix; restored directly under the replay root",
+  "zip_crc_passed": true,
+  "sha256sums_entries_passed": 37,
+  "all_archive_members_covered": [
+    {
+      "archive_path": "PROVENANCE.json",
+      "project_path": "research/routes/kernel-lattice-20261005/PROVENANCE.json",
+      "sha256": "ef7da4e02898194a27dd8daa148a12c952f64175116611cf4479bb56170abd15",
+      "bytes": 1680,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "README.md",
+      "project_path": "research/routes/kernel-lattice-20261005/README.md",
+      "sha256": "4d4fc7be9bd090f598d76f3c7c486d4ae06a157d4ea52be1a73126f7d76db224",
+      "bytes": 874,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/kernel-lattice-20261005/REPORT_ZH.md",
+      "sha256": "627ee81ee7a46284c5b084b14f7dd7358ddd9fd60bed2be77aaeccc47a1694ca",
+      "bytes": 18059,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "SHA256SUMS",
+      "project_path": "research/routes/kernel-lattice-20261005/SHA256SUMS",
+      "sha256": "81a1409f75bfc12da538fed839008d2d5d072eed707a4b533a461573884620f1",
+      "bytes": 3137,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "VERIFICATION_RECEIPT.json",
+      "project_path": "research/routes/kernel-lattice-20261005/VERIFICATION_RECEIPT.json",
+      "sha256": "cad3cba8e4eca40580a9d54ae2a8cc6c2318f72546b40075e2eeea6809c21063",
+      "bytes": 553,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "input/minus.det",
+      "project_path": "research/routes/core-arithmetic-20261005/minus.det",
+      "sha256": "d938d666f2fd0fa7ea60371282e1251644898e09a69b1328da3c28dc07a3a3e9",
+      "bytes": 6071,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/minus.row-base",
+      "project_path": "research/routes/strip-reduction-20261005/minus.row-base",
+      "sha256": "53d8d747d0e84ab4e6672a6a4738fddee22480cdeae0e91637d7f2130bbc4d1e",
+      "bytes": 810548,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/minus.row-replacement",
+      "project_path": "research/routes/strip-reduction-20261005/minus.row-replacement",
+      "sha256": "6a995a5c4ea2e520149f708d87daa68cdb17b8233167554b10bb45f035944336",
+      "bytes": 826146,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/minus.shell-solution",
+      "project_path": "research/routes/strip-reduction-20261005/minus.shell-solution",
+      "sha256": "b9f874cdbcc67c8d7dc61ba28fc8d81ac4afac60d54ebb82e98459ccb8bf0940",
+      "bytes": 701987,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/minus.solution",
+      "project_path": "research/routes/continuation-20261005/minus.solution",
+      "sha256": "ddcafb114e1b1dceb87b2708d028978cbeed9ff40f855761b2a00b515d452ddd",
+      "bytes": 1032746,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/plus.det",
+      "project_path": "research/routes/core-arithmetic-20261005/plus.det",
+      "sha256": "f1dbb1e4c052e3ea41c0f0edc7ac12faf5e39d41171dbc78bc95e063a8acaada",
+      "bytes": 6728,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/plus.row-base",
+      "project_path": "research/routes/strip-reduction-20261005/plus.row-base",
+      "sha256": "36f573efc26fd5fe77ed612819dac5614eee1ca2eaf47963775fd68b7d018188",
+      "bytes": 976210,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/plus.row-replacement",
+      "project_path": "research/routes/strip-reduction-20261005/plus.row-replacement",
+      "sha256": "7f7b0835c7c00291aa357d77549fc530c320a96bd0ec8f81ac6841276c4ec680",
+      "bytes": 1006595,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/plus.shell-solution",
+      "project_path": "research/routes/strip-reduction-20261005/plus.shell-solution",
+      "sha256": "878753ca3693100f7e570044d64f24e5a7ae620c1b095ed8cf76d549b48801cc",
+      "bytes": 1664730,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/plus.solution",
+      "project_path": "research/routes/continuation-20261005/plus.solution",
+      "sha256": "0eff30a7ee3c66a2d93edcc5ee46b0b54ac56103a9c8577936297ada0c4b8da5",
+      "bytes": 2547502,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "input/strip_results.json",
+      "project_path": "research/routes/strip-reduction-20261005/strip_results.json",
+      "sha256": "44d717d8c5227db4caa89cb09a96607cc65f3e2ad09dbcf6fdadf57cba0af6d8",
+      "bytes": 191478,
+      "selection": "reuse_exact_prior_file"
+    },
+    {
+      "archive_path": "kernel_lattice.py",
+      "project_path": "research/routes/kernel-lattice-20261005/kernel_lattice.py",
+      "sha256": "1a14bf740c9b3c82f440de4a13373f9a04d74043c685c99e2720c99ccfc8eedb",
+      "bytes": 8010,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "minus.hnf",
+      "project_path": "research/routes/kernel-lattice-20261005/minus.hnf",
+      "sha256": "88f8a1e62e09ef5a9bb35e4a318aa4baa999efa4993557c31c19d698c6d2e223",
+      "bytes": 6028,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "minus.kernel.json",
+      "project_path": "research/routes/kernel-lattice-20261005/minus.kernel.json",
+      "sha256": "37b0c638062a2ffbd41bddd6968fa64788ab97d7f147ad53b52d7d520d1329f6",
+      "bytes": 1509305,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "minus.o-basis",
+      "project_path": "research/routes/kernel-lattice-20261005/minus.o-basis",
+      "sha256": "39cfb1a4c2f7457a1094607b090dec53f65491cf9bdddf348f42607994253161",
+      "bytes": 361914,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "minus.ok_verified.json",
+      "project_path": "research/routes/kernel-lattice-20261005/minus.ok_verified.json",
+      "sha256": "0d2fe3257f50617973be25cc981ae4f57c465da1589004dde979877a4d23e390",
+      "bytes": 384728,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "minus.reduced-o-basis",
+      "project_path": "research/routes/kernel-lattice-20261005/minus.reduced-o-basis",
+      "sha256": "446e84ad77d3f367ea0a3d98fac7e385c71d3f5e5e0d8dbb17b3777df2e04113",
+      "bytes": 349889,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "minus.reduced_verified.json",
+      "project_path": "research/routes/kernel-lattice-20261005/minus.reduced_verified.json",
+      "sha256": "9540ed8ca3a01b07433d001d02b96a1250a6b388cebc3f341ac0278e49723078",
+      "bytes": 374861,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "ok_basis.cpp",
+      "project_path": "research/routes/kernel-lattice-20261005/ok_basis.cpp",
+      "sha256": "1c70caf57f818ffba80124000f3ce80856fa49d6952bbb2957abf965e1806ef6",
+      "bytes": 4226,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "plus.hnf",
+      "project_path": "research/routes/kernel-lattice-20261005/plus.hnf",
+      "sha256": "f52e4070ab89fa9d6c97847cd89fef7b26bd67f216c2c37738e943831f4ffb66",
+      "bytes": 23433,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "plus.kernel.json",
+      "project_path": "research/routes/kernel-lattice-20261005/plus.kernel.json",
+      "sha256": "264700139a3ad63ea5338310d070d42b84d7ed4838deb9c3a33e925f7c74cd19",
+      "bytes": 3557611,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "plus.o-basis",
+      "project_path": "research/routes/kernel-lattice-20261005/plus.o-basis",
+      "sha256": "3ecffec4fbed1b77e6300d36d35810a74d8fda1f6a2408d7c37746518396b868",
+      "bytes": 1321317,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "plus.ok_verified.json",
+      "project_path": "research/routes/kernel-lattice-20261005/plus.ok_verified.json",
+      "sha256": "956a98d806ae9cc85310653f0aefbe886919e804c3a96125f2f933f17ab8b41b",
+      "bytes": 1385852,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "plus.reduced-o-basis",
+      "project_path": "research/routes/kernel-lattice-20261005/plus.reduced-o-basis",
+      "sha256": "bfc7e759efc94bef09e79e09a8a0427d0fcc566969cef11cc7552aef19db83e8",
+      "bytes": 430685,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "plus.reduced_verified.json",
+      "project_path": "research/routes/kernel-lattice-20261005/plus.reduced_verified.json",
+      "sha256": "55c519d7446b0a520e66c68542ee7c78931c12bb853fda083dd982e6ffcec7ca",
+      "bytes": 470791,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "reduce_ok.cpp",
+      "project_path": "research/routes/kernel-lattice-20261005/reduce_ok.cpp",
+      "sha256": "e3a13f110627a5a1451616203590dd5f46e4ebc3bf542c742d9885799c3be50c",
+      "bytes": 2521,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "reproduce.py",
+      "project_path": "research/routes/kernel-lattice-20261005/reproduce.py",
+      "sha256": "212155cf8d09cdc0a4b0c25cca11f972d8d2facf85a2ffb2e98bd026284e6390",
+      "bytes": 3492,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "requirements.txt",
+      "project_path": "research/routes/kernel-lattice-20261005/requirements.txt",
+      "sha256": "c19638f75b5d9984b795de3647c23101b5617f90a74148a809ec49eaf92b21d2",
+      "bytes": 27,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "row_hnf.cpp",
+      "project_path": "research/routes/kernel-lattice-20261005/row_hnf.cpp",
+      "sha256": "808a798f11a677bafa267314136fc9ae486759f49e44c2a1a494510a256963f8",
+      "bytes": 1790,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "transfer_check.py",
+      "project_path": "research/routes/kernel-lattice-20261005/transfer_check.py",
+      "sha256": "dd163eff923cdace3f2ff0abc540b2d27b4c085449b773ab0861e12e890be707",
+      "bytes": 5489,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "transfer_results.json",
+      "project_path": "research/routes/kernel-lattice-20261005/transfer_results.json",
+      "sha256": "5cb6adf2179f9e44b0956c50435fd41b5aab1fd1fec1a8d9f8f727634770167f",
+      "bytes": 2076,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "verify_ok.py",
+      "project_path": "research/routes/kernel-lattice-20261005/verify_ok.py",
+      "sha256": "05f02f2ddf1963976bd0a7b41994047a1a15df35f67b543d12b8510167adbf67",
+      "bytes": 3962,
+      "selection": "new_original"
+    },
+    {
+      "archive_path": "verify_reduction.py",
+      "project_path": "research/routes/kernel-lattice-20261005/verify_reduction.py",
+      "sha256": "2da15e27245a13fb30f902120a78e6f8895e3222f67f82980169049609d9b568",
+      "bytes": 2799,
+      "selection": "new_original"
+    }
+  ],
+  "new_original_files": 27,
+  "reused_archive_members": 11,
+  "provenance_input_hashes_verified": 11,
+  "manifest_unlisted_but_covered_members": [
+    "SHA256SUMS"
+  ],
+  "external_replay_directory": "C:\\Users\\84025\\.codex\\visualizations\\2026\\10\\05\\01a10b34-14f0-7063-a1da-b103ca78fddc\\kernel-lattice-replay",
+  "inherited_exact_determinant_replay": {
+    "receipt": "research/routes/core-arithmetic-20261005/INTAKE_REPLAY.json",
+    "same_original_det_hashes_verified": true,
+    "not_repeated": true
+  },
+  "replay": {
+    "status": "passed",
+    "command": "py -3.12 -B reproduce.py",
+    "mode": "default frozen-certificate verification; no --rebuild",
+    "exit_code": 0,
+    "environment": {
+      "python": "3.12.0rc3",
+      "sympy": "1.14.0",
+      "numpy": "2.4.6"
+    },
+    "declared_submitter_environment": {
+      "python": "3.13.5",
+      "sympy": "1.14.0",
+      "numpy": "2.3.5"
+    },
+    "environment_difference": "Local NumPy 2.4.6 differs from frozen requirements numpy==2.3.5; no dependencies installed or changed.",
+    "certificate_files": [
+      "minus.kernel.json",
+      "minus.ok_verified.json",
+      "minus.reduced_verified.json",
+      "plus.kernel.json",
+      "plus.ok_verified.json",
+      "plus.reduced_verified.json",
+      "transfer_results.json"
+    ],
+    "all_exact_fields_match": true,
+    "exact_leaf_fields_compared": 3477,
+    "display_float_absolute_tolerance": 1E-09,
+    "display_float_fields": [
+      {
+        "field": "minus.kernel.json.log_A_ideal_norm",
+        "frozen": 7086.604457004387,
+        "local": 7086.604457004387,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "minus.kernel.json.log_B_ideal_norm",
+        "frozen": 7266.716003960269,
+        "local": 7266.716003960269,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "minus.kernel.json.log_common_norm",
+        "frozen": 169.31346231373385,
+        "local": 169.31346231373385,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "minus.kernel.json.log_denominator",
+        "frozen": 7016.116704403689,
+        "local": 7016.116704403689,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "minus.kernel.json.log_forced_common_norm",
+        "frozen": 15337.890599045415,
+        "local": 15337.890599045415,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "minus.kernel.json.log_high_denominator",
+        "frozen": 6908.288293683455,
+        "local": 6908.288293683455,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "minus.kernel.json.log_covolume",
+        "frozen": 6954.722446069342,
+        "local": 6954.722446069342,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "minus.kernel.json.universal_Z_basis_max_coordinate_log10_lower",
+        "frozen": 1509.016046755855,
+        "local": 1509.016046755855,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "minus.ok_verified.json.every_O_basis_lower_log10_display",
+        "frozen": 1508.8413042547709,
+        "local": 1508.8413042547709,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.kernel.json.log_A_ideal_norm",
+        "frozen": 8025.56083260397,
+        "local": 8025.56083260397,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.kernel.json.log_B_ideal_norm",
+        "frozen": 8384.397632154614,
+        "local": 8384.397632154614,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.kernel.json.log_common_norm",
+        "frozen": 337.2406302663478,
+        "local": 337.2406302663478,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.kernel.json.log_denominator",
+        "frozen": 7870.891337230469,
+        "local": 7870.891337230469,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.kernel.json.log_forced_common_norm",
+        "frozen": 15948.11684499701,
+        "local": 15948.11684499701,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.kernel.json.log_high_denominator",
+        "frozen": 7676.919606057626,
+        "local": 7676.919606057626,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.kernel.json.log_covolume",
+        "frozen": 7773.020496672157,
+        "local": 7773.020496672157,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.kernel.json.universal_Z_basis_max_coordinate_log10_lower",
+        "frozen": 842.7477515159846,
+        "local": 842.7477515159846,
+        "absolute_difference": 0.0
+      },
+      {
+        "field": "plus.ok_verified.json.every_O_basis_lower_log10_display",
+        "frozen": 842.5730090149007,
+        "local": 842.5730090149007,
+        "absolute_difference": 0.0
+      }
+    ],
+    "inputs_and_frozen_certificates_unchanged": true,
+    "kernel_verification": {
+      "saturation_minor_counts": [
+        12,
+        26
+      ],
+      "sqrt3_action_squared": "3I",
+      "O_basis_bidirectional_generation": true,
+      "reduction_determinant_absolute_norm": 1,
+      "boundary_shapes": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "all_places_denominators_and_K_scalar_ratio": true,
+      "any_O_basis_decimal_digit_lower_bounds": [
+        1509,
+        843
+      ],
+      "delivered_reduced_basis_max_digits": [
+        1510,
+        844
+      ],
+      "height_scope": "fixed n=1 original strip coefficient coordinates; exact Gram determinant comparisons"
+    },
+    "common_row_and_boundary_common_ideal_norms_supported_at_p_le_45": true,
+    "outside45_product_denominator_log": 14585.20789974108,
+    "transfer": {
+      "prime_branches": [
+        [
+          1009,
+          149
+        ],
+        [
+          1009,
+          860
+        ],
+        [
+          1069,
+          317
+        ],
+        [
+          1069,
+          752
+        ]
+      ],
+      "per_branch_projection_entries": 3249,
+      "per_branch_original_source_coordinates": 1083,
+      "dimension_reduction": [
+        361,
+        152
+      ],
+      "state_dimension_bound": 304,
+      "exact_modular_checks": true,
+      "full_K_terminal_matrix_reconstructed": false
+    },
+    "construction_scope": "Reconstruct N_Z from supplied HNF and verify saturation; verify supplied O bases and reduced bases. No independent local HNF, Euclidean basis or reduction regeneration.",
+    "submitter_rebuild_scope": "Frozen VERIFICATION_RECEIPT.json records partial --rebuild ending during plus reduction, followed by successful default verification.",
+    "general_theorems": "Maintainer source review of stated identities and assumptions; finite replay does not independently establish all-order estimates or the conjecture."
+  },
+  "recovery_without_zip": {
+    "restored_members": 38,
+    "all_hashes_match": true,
+    "default_replay_status": "passed",
+    "exit_code": 0,
+    "all_seven_full_jsons_match_first_replay": true
+  },
+  "reading_layer_validation": {
+    "all_38_member_bytes_and_hashes_match": true,
+    "all_37_manifest_entries_match": true,
+    "all_11_provenance_inputs_match": true,
+    "readable_display_formula_pairs": 18,
+    "readable_full_body_preserved_except_delimiters_and_added_anchors": true,
+    "old_formula_groups_and_explicit_anchors_preserved": true,
+    "main_mathematical_body_blocker_and_user_original_unchanged": true,
+    "index_unchanged": true,
+    "new_local_links_and_anchors_checked": 51,
+    "affected_markdown_math_checks_passed": 13,
+    "git_diff_check_passed": true,
+    "all_new_evidence_git_trackable": true,
+    "scope": "new intake and affected reading links; no full-history integrity audit or browser visual verification"
+  },
+  "retired_root_inputs": [
+    {
+      "all_content_covered": true,
+      "path": "REPORT_ZH(20261005-113952).md",
+      "sha256": "627ee81ee7a46284c5b084b14f7dd7358ddd9fd60bed2be77aaeccc47a1694ca",
+      "removed": true
+    },
+    {
+      "all_content_covered": true,
+      "path": "Lobachevsky_kernel_lattice_20261005.zip",
+      "sha256": "e8fb3a7c96fef6e8de2ee67f36a9899ee6ffcb288071fa60cfedf52d0490124c",
+      "removed": true
+    }
+  ],
+  "cleanup": {
+    "root_duplicates_removed": true,
+    "frozen_originals_and_mapped_inputs_preserved": true,
+    "owned_replay_and_restored_directories_removed": true,
+    "owned_one_time_helpers_and_snapshot_removed": true,
+    "diagnostic_workflow_session_retained_outside_project": true
+  },
+  "completion": {
+    "index_unchanged": true,
+    "date": "2026-10-05",
+    "general_conjecture_proved": false,
+    "post_root_retirement_validation_passed": true,
+    "committed": false,
+    "local_only": true,
+    "pushed": false
+  }
+}

@@ -6,7 +6,7 @@
 
 ## 当前与历史的分界（2026-10-05 整理）
 
-当前阅读层已同步至 2026-10-05（接入前项目基线 `1320d39`，新增同商条带、整数行替换与有限矩形 CRT）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
+当前阅读层已同步至 2026-10-05（接入前项目基线 `57073ba`，新增公共行核格、整基边界理想与原内部块递推）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
 
 - [结构方法的发展记录](docs/structural-period-development-2026-10-01.md)：保留旧结构路线的 §§1–27 及 R27–R36，含纠正与桥接边界。
 - [结构方法的阶段接口记录](docs/structural-period-proof-map-2026-10-01.md)：保留旧证明地图的全部数学内容和逐轮验收条件。
@@ -18,6 +18,7 @@
 - [2026-10-05 双变量解析界与完整饱和商精算接入](docs/continuation-intake-2026-10-05.md)：记录22项输入覆盖、矩阵重建、1102个整数残差、全有理融合及重复容器退役。
 - [2026-10-05 饱和商核心算术接入](docs/core-arithmetic-intake-2026-10-05.md)：记录50项输入覆盖、质量必要条件、完整账本、截断缺陷与行列式精确核验。
 - [2026-10-05 条带压缩与 CRT 接入](docs/strip-reduction-intake-2026-10-05.md)：记录同一辅助数的线性整数表示、所有有限处边界、67项覆盖及两个程序的精确重放。
+- [2026-10-05 核格与块递推接入](docs/kernel-lattice-intake-2026-10-05.md)：记录38项覆盖、默认整基证书验收、边界理想、固定坐标高度、四个模分支及未完成重建的确切边界。
 - [全部正文、审读与可运行证据](../research/structural-period/README.md)：文件继续保留既有路径，来源指纹不变。
 
 上述两页从提交 `87ca738` 的导航文字整理，增加历史标识、换算相对链接，并补齐两处会误作链接的公式分隔符；数学内容保留。旧 README 和状态页的重复摘要由这两份记录及原稿覆盖，不再重复保存为新的报告。
