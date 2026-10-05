@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-05；接入前项目基线 `a3ad423`，饱和商质量必要条件、完整费用与截断缺陷已接入并隔离复算。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-05；接入前项目基线 `1320d39`，饱和商全阶条带压缩、整数行替换与有限矩形 CRT 已接入并隔离复算。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
 ## 阅读顺序
 
@@ -81,6 +81,10 @@ $$
 [同商算术质量定理](../routes/mellin-constructions.md#saturated-arithmetic-mass)现将责任明确为 $H_{\mathrm{fin},n}+P_n+G_n\ge(2rw+\sum_\sigma\log c_\sigma)d_n^2+o(d_n^2)$：$P_n$ 为小素数正 Smith 质量，$G_n$ 为原完整行列式的大素数共同理想。全 N12 规范若达到临界解析率减去 $\eta>0$ 的分母目标，必须有 $P_n+G_n\ge(4494.122046\ldots+\eta)n^2+o_q(n^2)$。两项都保留，这是必要条件而非已获得抵扣；旧 $S_0+3D$ 对象另需约4558.387389的补偿系数。
 
 [固定实例完整账本](../routes/mellin-constructions.md#saturated-complete-ledger)补齐两个内部 determinant 及真正共同理想：$p>45$ 的共同理想恰为单位，全部新素理想存活；$P_{\le45}=\log(2^{70}5^{12}11\cdot13^7\cdot23^4)\approx100.728075$。14个小素数包括分歧处，乘积公式由整数恒等式验收，不外推到全阶。[实际压缩缺陷](../routes/mellin-constructions.md#saturated-compression-defect)满足 $96n+8\le\operatorname{rank}E_{d_n}\le96n+40$，旧 $n=1$ 精确秩136；不能免费消公共 $S$，也不能用秩不超过 $2n+1$ 的内部修正覆盖整个缺陷。该秩不提供分母增长下界。
+
+[全阶条带压缩](../routes/mellin-constructions.md#strip-compression)在同一个 $V_d$ 中仅消去 $W V_{d-w}$ 的实际未截断列，得到 $k=2wd-w^2$ 维方程。原右端 $RSB$ 的除法商为零，低次数解完整重构；[整数行替换](../routes/mellin-constructions.md#strip-integer-row-replacement)将同一 $b_n$ 写成两张共享前 $k-s$ 行的整数矩阵比，保留 $(-\beta/L)^s$ 及全部有限处。N12 两块尺寸为 $96n+28$、$96n+20$，替换行数为 $n+1$、$n$，原 $4^{-n}$ 因子保持。
+
+[有限矩形 CRT](../routes/mellin-constructions.md#strip-finite-crt)在 $D,S$ 互素时单射，余维 $2\deg D\deg S=32$。平方坐标变化仅有固定素数支撑和线性费用；右端分别为 $\lambda B$ 与零，内部仍含全部 $S$ 方程及角落相容条件。固定 $n=1$ 压缩至124／116维后，完整数与真实分母逐项保持；新整数表示没有新增共同理想抵扣或改善全阶分母上界。
 
 [Rodrigues／C/E Apéry 的有理融合引理](../routes/continuation-20261005/REPORT_READABLE_ZH.md#rational-fusion)将六组原配比 $m=1,\ldots,6$、$n_C=4m,n_E=12m$ 的限制扩展到全部非退化整数方向与全部 $t\in\mathbb Q$：原绝对误差证书均有 $\Theta_t(q)\ge L_m>1$。两个退化方向由正性及分布排除。该证明不排除其他阶数、代数无理系数或有符号余项新证书；[旧整数结果](../routes/five-routes-20261005/REPORT_READABLE_ZH.md#route5-fusion)与[旧网格](../routes/method-fusion-20261004/fusion_results.json)作为发展证据保留。
 

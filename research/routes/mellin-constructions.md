@@ -480,6 +480,66 @@ $$
 
 全 N12 规范及旧固定模型都有 $a=4,d=12n+7$，对每个 $n\ge1$ 得 $96n+8\le\operatorname{rank}E_{d_n}\le96n+40$。原 $n=1$ 在合法模1009分支得秩136，等于特征零上界；225个内部输入列为零，其余136个方向活跃。该结果排除把整个缺陷当作秩不超过原边界 $2n+1$ 的修正，不排除更大空间或其他结构；秩本身不提供共同理想大小或分母增长下界。
 
+<a id="strip-compression"></a>
+
+### 同一辅助数的全阶条带压缩
+
+[条带稿 §§2–3](strip-reduction-20261005/REPORT_READABLE_ZH.md#polynomial-strip)固定原 $W=DS$、$Z=RS$、$V_d$ 与 $M_W=P_d\mu_W|_{V_d}$，$w=\deg W$、$d\ge w$。沿指数差作一变量除法，得到
+
+$$
+f=WQ_Wf+R_Wf,\qquad Q_Wf\in V_{d-w},\qquad
+R_Wf\in N_{d,w},\quad
+N_{d,w}=\operatorname{span}\{x^iy^j:\min(i,j)<w\}.
+$$
+
+未知量的上边缘条带 $U_{d,w}$ 由 $\max(i,j)\ge d-w$ 的单项式组成；它与余式条带是不同坐标空间，维数均为 $k=2wd-w^2$。本文将报告中的条带矩阵 $C_d,X_d$ 记为 $\mathcal C_d,\mathcal X_d$。由于 $WV_{d-w}\subset V_d$，这些被消去的列没有投影截断，完整实际变换为
+
+$$
+\begin{pmatrix}Q_W\\R_W\end{pmatrix}
+M_W\begin{pmatrix}\iota_{V_{d-w}}&\iota_{U_{d,w}}\end{pmatrix}
+=\begin{pmatrix}I&\mathcal X_d\\0&\mathcal C_d\end{pmatrix}.
+$$
+
+在原 $d>Mn+\deg Z$ 下，交叉右端 $F=ZB$ 属于 $V_d$；$\deg Z<w$ 又使 $Q_WF=0$、$R_WF=F$。所以原完整方程等价于 $\mathcal C_dx_1=F$、$x_0=-\mathcal X_dx_1$。边界块保持，低次数解对交叉行的贡献完整进入重构。该消元与上一节的非零截断缺陷相容，没有假定一般压缩乘法可交换。
+
+<a id="strip-integer-row-replacement"></a>
+
+### 仅替换原边界数量的整数行
+
+[整数化与源主元 §§3–4](strip-reduction-20261005/REPORT_READABLE_ZH.md#row-replacement)保留原 $L$，用固定首系数素数支撑的整数 $\delta$ 清多项式除法分母，$E=L\delta$。原源列在互异指数差的最高次单项式行上有 $F_I=\beta I_s$，$\beta$ 为 $RS$ 的首系数。这给出实际 $k$ 阶整数矩阵 $A_*,B_*$，前 $k-s$ 行逐项相同，仅末 $s$ 行不同，并严格满足
+
+$$
+b_n=\left(-\frac{\beta}{L}\right)^s\frac{\det B_*}{\det A_*},\qquad
+\mathfrak d_K(b_n)
+=(L^s\det A_*)\bigl(L^s\det A_*,(-\beta)^s\det B_*\bigr)^{-1}.
+$$
+
+负号、$L^s$、$\beta^s$ 与 $\delta$ 在两张矩阵内的费用均保留。对 cutoff 外且避开固定首系数及源系数坏集的素理想，局部整可逆变换严格保持原 $(\Gamma_n,\Delta_n)$ 的共同理想；小素数继续由上述完整理想公式收费。这是原 gcd 问题的整数表示，没有制造有利共同因子。
+
+N12 原截断 $d=12n+7,w=8,s=2n+1$ 给 $k=192n+48$；交换对称两块的尺寸为 $96n+28$、$96n+20$，替换行数分别为 $n+1$、$n$，原完整商的 $4^{-n}$ 因子保持。固定旧 $n=1$ 将190／171维内部压缩到124／116维；1102个条带／重构整数等式和另外1102个原矩阵等式均已本机验收，八份新整数数据全部复算一致。新矩阵的 determinant 整数对由全阶身份和上一轮全量验收的原det恢复，再以48项直接模素数检查核对，没有重新独立做新矩阵的完整 Bareiss 消元。原完整数、6467位分母范数及 cutoff45外费用均不变。
+
+<a id="strip-finite-crt"></a>
+
+### 有限矩形 CRT 的角落约束与坐标费用
+
+[CRT 稿 §5](strip-reduction-20261005/REPORT_READABLE_ZH.md#finite-crt)要求 $RS\equiv\lambda\pmod D$、$\lambda\ne0$，从而 $D,S$ 互素。令 $a=\deg D,b=\deg S$，对 $d\ge a+b$ 有自然单射
+
+$$
+\mathcal Q_d(DS)\longrightarrow\mathcal Q_d(D)\oplus\mathcal Q_d(S),
+\qquad \mathcal Q_d(P)=V_d/P(xy)V_{d-\deg P},
+\qquad \dim\operatorname{coker}=2ab.
+$$
+
+沿指数差，长度至少 $a+b$ 的对角线使用同一个固定一变量 CRT；较短的有限角落保留原坐标。由此形成方形坐标变换，条目及逆来自固定有限目录，
+
+$$
+\det T_d=\pm(\det T_{\rm CRT})^{2(d-a-b)+1}.
+$$
+
+该坐标变化仅有固定素数支撑，所有附加高度与分母对数费用为 $O_{K,q}(d)$；原条带矩阵的费用继续保留。N12 有 $a=b=4$、32个相容条件；$\det T_{\rm CRT}=\lambda^2/c^4$，坏素数支撑来自固定 $\lambda c$。旧 $c=3,\lambda=24$ 实际det为 $64/9$，矩阵及逆的分母仅含2、3。
+
+实际源的两个分量严格为 $RSB\bmod D=\lambda B$、$RSB\bmod S=0$；全部 $S$ 方程和32个角落约束继续保留，内部算子仍有真实截断与耦合。再对这些方程求核或作 Schur 消元，须另付完整新分母。固定实例的124→70+70及116→66+66单射、源身份与实际复合秩已复算，余维各16；全阶单射性仍来自正文证明。后续任务是同一原辅助数的充分共同理想约消，接入[原预算接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。
+
 ## 其他已审计的迁移接口
 
 无限阶续推稿还证明：原始尾项递推在无限多个移动素数处有不可消去的极项，故不能用固定有限局部化中的有限种子 Laurent 表示覆盖整个序列；自然镜像对数伴随及指定周期加权指数级数也有显式坏系数和公分母增长下界。这些结论只限制报告定义的接法。它们没有证明个别子式、子列或不同递推无法额外约消，更没有给出原 BLOCKER 的分母下界。

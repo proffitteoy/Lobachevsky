@@ -1,0 +1,221 @@
+{
+  "general": {
+    "R_S_mod_D": "3(v^2-u^2)",
+    "resultant_D_R": "9*(u - v)**2*(u + v)**2",
+    "resultant_D_S": "9*(u - v)**2*(u + v)**2",
+    "all_direction_CRT_determinant": "lambda^2/c^4",
+    "CRT_bad_prime_support": "divisors of lambda*c",
+    "N12_strip_dimension": "192*n+48",
+    "N12_component_dimensions": "96*n+40 each",
+    "CRT_image_codimension": 32,
+    "full_CRT_block_count": "24*n-1",
+    "square_CRT_determinant_up_to_row_order": "(lambda^2/c^4)^(24*n-1)",
+    "degree_n_arithmetic_cost_only": true,
+    "same_scalar_and_no_new_gcd_claim": true
+  },
+  "fixed_CRT": {
+    "matrix": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "-5/3",
+        "-5*sqrt(3)/3",
+        "-65/9",
+        "-70*sqrt(3)/9"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "-sqrt(3)",
+        "-14/3",
+        "-6*sqrt(3)",
+        "-191/9"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "4/3",
+        "sqrt(3)/3",
+        "10/9",
+        "2*sqrt(3)/9"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "sqrt(3)",
+        "13/3",
+        "14*sqrt(3)/3",
+        "136/9"
+      ]
+    ],
+    "inverse": [
+      [
+        "-5/24",
+        "0",
+        "5/24",
+        "-5*sqrt(3)/8",
+        "29/24",
+        "0",
+        "-5/24",
+        "5*sqrt(3)/8"
+      ],
+      [
+        "sqrt(3)/2",
+        "-5/24",
+        "sqrt(3)/8",
+        "-11/12",
+        "-sqrt(3)/2",
+        "29/24",
+        "-sqrt(3)/8",
+        "11/12"
+      ],
+      [
+        "13/12",
+        "sqrt(3)/2",
+        "-7/12",
+        "5*sqrt(3)/4",
+        "-13/12",
+        "-sqrt(3)/2",
+        "19/12",
+        "-5*sqrt(3)/4"
+      ],
+      [
+        "-sqrt(3)/2",
+        "13/12",
+        "sqrt(3)/4",
+        "5/3",
+        "sqrt(3)/2",
+        "-13/12",
+        "-sqrt(3)/4",
+        "-2/3"
+      ],
+      [
+        "-13/12",
+        "-sqrt(3)/2",
+        "19/12",
+        "-5*sqrt(3)/4",
+        "13/12",
+        "sqrt(3)/2",
+        "-19/12",
+        "5*sqrt(3)/4"
+      ],
+      [
+        "sqrt(3)/2",
+        "-13/12",
+        "-sqrt(3)/4",
+        "-2/3",
+        "-sqrt(3)/2",
+        "13/12",
+        "sqrt(3)/4",
+        "2/3"
+      ],
+      [
+        "-1/8",
+        "sqrt(3)/2",
+        "-11/8",
+        "5*sqrt(3)/8",
+        "1/8",
+        "-sqrt(3)/2",
+        "11/8",
+        "-5*sqrt(3)/8"
+      ],
+      [
+        "0",
+        "-1/8",
+        "3*sqrt(3)/8",
+        "-1/4",
+        "0",
+        "1/8",
+        "-3*sqrt(3)/8",
+        "1/4"
+      ]
+    ],
+    "determinant": "64/9",
+    "all_denominator_primes_in_T_and_inverse_are_2_or_3": true
+  },
+  "actual": {
+    "plus": {
+      "domain_dimension": 124,
+      "D_remainder_dimension": 70,
+      "S_remainder_dimension": 70,
+      "finite_CRT_codimension": 16,
+      "actual_source_identity": true,
+      "modular_injection_check": {
+        "p": 1009,
+        "sqrt3": 149,
+        "rank_crt": 124,
+        "rank_composed_strip": 124
+      },
+      "number_of_full_8_by_8_CRT_blocks": 12,
+      "square_CRT_determinant": "4722366482869645213696/282429536481",
+      "short_corner_dimension": 28,
+      "S_equations_NOT_removed": true
+    },
+    "minus": {
+      "domain_dimension": 116,
+      "D_remainder_dimension": 66,
+      "S_remainder_dimension": 66,
+      "finite_CRT_codimension": 16,
+      "actual_source_identity": true,
+      "modular_injection_check": {
+        "p": 1009,
+        "sqrt3": 149,
+        "rank_crt": 116,
+        "rank_composed_strip": 116
+      },
+      "number_of_full_8_by_8_CRT_blocks": 11,
+      "square_CRT_determinant": "73786976294838206464/31381059609",
+      "short_corner_dimension": 28,
+      "S_equations_NOT_removed": true
+    }
+  },
+  "all_assertions_passed": true
+}

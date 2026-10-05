@@ -1,6 +1,6 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-05；接入前项目基线 `a3ad423`，饱和商质量必要条件、完整费用与截断缺陷已接入并隔离复算。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-05；接入前项目基线 `1320d39`，饱和商条带压缩、整数行替换与有限矩形 CRT 已接入并隔离复算。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
@@ -59,6 +59,12 @@
 [完整阅读版](../routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md)、[原稿](../routes/core-arithmetic-20261005/REPORT_ZH.md)、[原包说明](../routes/core-arithmetic-20261005/README.md)、[来源](../routes/core-arithmetic-20261005/PROVENANCE.json)和[接入收据](../routes/core-arithmetic-20261005/INTAKE_REPLAY.json)保存全阶质量必要条件、真正共同理想、全部有限处账本及压缩乘法缺陷。29份新原件保持字节，21项旧输入按哈希复用前包；[复算布局](../../history/docs/core-arithmetic-intake-2026-10-05.md#replay-layout)说明如何恢复运行目录。
 
 [核心验证器](../routes/core-arithmetic-20261005/core_checks.py)、[上半带两层](../routes/core-arithmetic-20261005/local_mass_check.py)、[小素数层程序](../routes/core-arithmetic-20261005/small_prime_audit.py)、[整数乘积核验](../routes/core-arithmetic-20261005/verify_ledger.py)、[Python 全量行列式验证器](../routes/core-arithmetic-20261005/verify_determinants.py)、[核心结果](../routes/core-arithmetic-20261005/core_results.json)及[完整账本](../routes/core-arithmetic-20261005/mass_ledger.json)均可追踪。当前结论按[Mellin 方法页](../routes/mellin-constructions.md#saturated-arithmetic-mass)维护，过程、编译环境限制及复算边界见[接入历史](../../history/docs/core-arithmetic-intake-2026-10-05.md)。未获得全阶充分分母上界，未作外部独立数学审稿。
+
+## 同一饱和商的整数条带与 CRT 证据
+
+[完整阅读版](../routes/strip-reduction-20261005/REPORT_READABLE_ZH.md)、[原稿](../routes/strip-reduction-20261005/REPORT_ZH.md)、[原包说明](../routes/strip-reduction-20261005/README.md)、[来源](../routes/strip-reduction-20261005/PROVENANCE.json)和[收据](../routes/strip-reduction-20261005/INTAKE_REPLAY.json)连接17份新原件与50项继承输入。完整证明保留；[条带程序](../routes/strip-reduction-20261005/strip_compression.py)、[CRT 程序](../routes/strip-reduction-20261005/crt_structure.py)、[精确条带结果](../routes/strip-reduction-20261005/strip_results.json)与[CRT 结果](../routes/strip-reduction-20261005/crt_results.json)已在项目外重放。
+
+八份实际矩阵／解保留原字节：两块的条带文件、共享前缀行基、末行替换矩阵和条带解。程序重建的全部整数一致，Windows 换行造成的输出哈希差异单独记录。1102个条带／重构整数等式及另1102个原矩阵等式通过，原辅助数、真实分母与全部 cutoff 外费用保持。[恢复布局](../../history/docs/strip-reduction-intake-2026-10-05.md#replay-layout)无需原 ZIP；全阶单射性和行替换公式依提交正文，CRT 的全部 $S$ 方程和32个角落约束保留。没有新充分分母上界或外部独立数学审稿。
 
 ## 主题导航
 

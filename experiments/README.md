@@ -104,6 +104,14 @@ Python 3.12.0rc3、NumPy 2.4.6、SymPy 1.14.0、mpmath 1.3.0。16个输出JSON�
 
 现有 g++ 缺少 `gmpxx.h`，原 C++重编译未成功。另保存[Python 验证器](../research/routes/core-arithmetic-20261005/verify_determinants.py)，以 Python 大整数全量重建两个内部 determinant，逐项验收精确整除并与冻结 `.det` 比较，无需安装 GMP；实际执行结果见收据。此前双变量常数与矩阵重建不重复执行。全部证据只对旧 $n=1,d=19,q=(1,-2),S_0+3D$ 的同一对象完整核验，不外推全阶，也不混用全 N12 规范的费用。
 
+## 同一饱和商的条带压缩与 CRT 重放
+
+[完整阅读版](../research/routes/strip-reduction-20261005/REPORT_READABLE_ZH.md)、[收据](../research/routes/strip-reduction-20261005/INTAKE_REPLAY.json)和[恢复步骤](../history/docs/strip-reduction-intake-2026-10-05.md#replay-layout)覆盖67个原 ZIP 成员，17份新原件保存、50项输入复用。只在恢复的项目外副本运行 `strip_compression.py` 与 `crt_structure.py`；两程序会重写八份矩阵／解和两个结果 JSON。
+
+本机两程序退出0，1102个条带／重构整数等式及另1102个原矩阵等式成立，完整辅助数与真实分母逐项保持。两份 JSON 精确字段一致，展示浮点按绝对差 $10^{-9}$ 核对；八份输出的全部整数及换行归一化后的文本相同。原件哈希未改；Windows CRLF 导致重放文件和结果内嵌哈希不同，实际差异见收据。
+
+新矩阵 determinant 整数对由全阶身份、已验收原det和精确 Schur 运算恢复，另有48项直接模素数交叉检查；本轮没有独立重算新矩阵的全部大整数行列式，也没有重复前轮原det验收。实际 CRT 单射、源身份与复合秩通过，全阶量词依正文。条带规模下降、CRT 坐标的线性费用均未降低原分母，全部 $S$ 方程和32个相容条件继续保留。
+
 # 较早接收记录
 
 2026-09-28 [五路线与秩一原子](results/2026-09-28-all-routes/README_ZH.md)：原 ZIP 的 22 个条目经路径、CRC、大小及包内 SHA-256 清单核对；独立报告和包内报告逐字节一致。Python 3.12、SymPy 1.14.0、mpmath 1.3.0 的隔离副本运行六个验证器，11 个结果 JSON 剔除运行时间等环境字段后与冻结数据相同。903 个精确净范数证书中 0 个小于 1；522 个素数层、49,344 个数域元素同余通过。验证器会覆盖同目录结果，复算须复制整个解包目录。全阶数学推导仍属提交稿；[方法整理](../research/routes/combined-tail-hankel.md)说明与原主线及未证极限的关系。

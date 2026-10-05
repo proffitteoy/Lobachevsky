@@ -1,6 +1,6 @@
 # 当前研究状态
 
-整理：2026-10-05；接入前项目基线 `a3ad423`，饱和商核心算术材料已核对原件并隔离重放。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
+整理：2026-10-05；接入前项目基线 `1320d39`，饱和商条带压缩与 CRT 材料已核对原件并隔离重放。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
 
 ## 目标与原主证明
 
@@ -14,7 +14,7 @@
 |---|---|---|
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 原初值、最终非零、局部算法、稀疏获胜阶限制；N=12 带内一重／二重约消质量必须至少约82.67%／65.34% | 这些渐近必要条件未排除无限稀疏子列；仍需同阶全部有限处及归一化成本 |
 | [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商强 Schur 率约7.437563；原 n=1 实例精确识别 cutoff 29 外全部分母范数，局部边界耦合判据 | 全阶 scalar 二次分母仍缺；必要 prime-mass 二择和所有新素数费用继续保留 |
-| [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 双变量界；全阶算术质量必要条件；完整固定商、真正共同理想与14个小素数账本；截断缺陷秩界 | N12 成功子列须支付约4494.122046的二次补偿；固定 n=1 净证书仍大于1，缺同商无限子列充分约消 |
+| [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 双变量界与质量必要条件；线性规模整数条带、末行替换及 CRT；固定商完整账本 | N12 成功子列须支付约4494.122046的二次补偿；固定 n=1 净证书仍大于1，缺同商无限子列充分约消 |
 | [全局 source 与局部耦合](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | source 闭合、统一重构与投影；新事件判据覆盖原范围及 (11,23)、(13,17)、(13,19) 全指数家族 | 原周期行与 saddle 配对、算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
 | [辅助矩形与修正余切](routes/exact-continuation-20261004/README.md) | 矩形系统任意模数的完整核及有理基；m=105 核恰九维；实际 K21 无正定自伴内积的精确证书，K105 可逆 | 稳定性判据未覆盖范围的完整 corrected coupling；全模数实际系数单射性。辅助核不等于实际余切核，不排除非对称方法 |
 | [完整 Schur／Jacobi 算术](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、真实共同因子；tensor 同一原商的无截断精算与完整分母公式 | 固定关系方向的足够约消与本族全嵌入证书；十四个有限精算样本不提供无限估计 |
@@ -31,12 +31,12 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 
 ## 证据与限制
 
-本轮[五路线验证器](routes/five-routes-20261005/checks.py)的六组检查已在外部隔离副本完整重放，除 Python 版本外全部结果字段一致；原件哈希、五个冻结来源及量词限制见[接入记录](../history/docs/five-routes-intake-2026-10-05.md)。后续[双变量与精算包](routes/continuation-20261005/REPORT_READABLE_ZH.md)的两个验证器及矩阵重建也已通过，1102个整数残差全零，精确结果与冻结记录一致；[新接入记录](../history/docs/continuation-intake-2026-10-05.md)保存来源及可复算布局。融合限制已覆盖六组固定阶数的全部整数方向与全部有理系数，未覆盖所有阶数或代数无理系数。[核心算术核验](../history/docs/core-arithmetic-intake-2026-10-05.md)另复算完整费用、14个小素数层、实际缺陷秩136及精确乘积公式；两个内部行列式也已全量精确重算并与冻结证书一致，原始输入按哈希复用。一般质量与秩界仍按提交正文的全阶推导及其条件使用。之前的[source／tensor](../history/docs/source-coupling-intake-2026-10-04.md)、[方法融合](../history/docs/method-fusion-intake-2026-10-04.md)和[五包核验](../history/docs/auxiliary-period-intake-2026-10-04.md)保留原证据，不重复执行。本地复算不独立审定全阶数学。
+本轮[五路线验证器](routes/five-routes-20261005/checks.py)的六组检查已在外部隔离副本完整重放，除 Python 版本外全部结果字段一致；原件哈希、五个冻结来源及量词限制见[接入记录](../history/docs/five-routes-intake-2026-10-05.md)。后续[双变量与精算包](routes/continuation-20261005/REPORT_READABLE_ZH.md)的两个验证器及矩阵重建也已通过，1102个整数残差全零，精确结果与冻结记录一致；[新接入记录](../history/docs/continuation-intake-2026-10-05.md)保存来源及可复算布局。融合限制已覆盖六组固定阶数的全部整数方向与全部有理系数，未覆盖所有阶数或代数无理系数。[核心算术核验](../history/docs/core-arithmetic-intake-2026-10-05.md)另复算完整费用、14个小素数层、实际缺陷秩136及精确乘积公式；两个内部行列式也已全量精确重算并与冻结证书一致，原始输入按哈希复用。[条带与 CRT 核验](../history/docs/strip-reduction-intake-2026-10-05.md)另验证1102个条带／重构整数等式及1102个原矩阵等式，重建八份整数数据，48项模素数行列式交叉检查通过，原完整辅助数和全部真实分母保持。新条带行列式由全阶身份与已验收原det恢复，没有重新独立做大整数行列式计算。一般量词仍按提交正文的推导及其条件使用。之前的[source／tensor](../history/docs/source-coupling-intake-2026-10-04.md)、[方法融合](../history/docs/method-fusion-intake-2026-10-04.md)和[五包核验](../history/docs/auxiliary-period-intake-2026-10-04.md)保留原证据，不重复执行。本地复算不独立审定全阶数学。
 
 - 有限核验、固定精度自动性、矩阵非退化和等价改写均不证明点值无关。
 - 指定实周期关系不能作 Galois 共轭，也不能免费运输成有限处零关系。
 - 原 Rodrigues 的稀疏获胜阶限制与平方约消质量门槛均不排除无限稀疏子列；整个整数的高度收费未解决选带费用。
-- 饱和商解析界的提升属于同一新商；固定模型常数及原六组融合限制不外推到其他对象或全部阶数；质量必要条件不能倒读为已获得约消，固定阶共同理想为单位和非零缺陷秩也不证明全阶分母下界。
+- 饱和商解析界的提升属于同一新商；固定模型常数及原六组融合限制不外推到其他对象或全部阶数；质量必要条件不能倒读为已获得约消，固定阶共同理想为单位和非零缺陷秩也不证明全阶分母下界；条带维数下降和 CRT 坐标的线性费用也不降低已知真实分母，全部 S 方程与32个角落约束继续保留。
 - Mellin 的压缩满秩只限制参考 Jacobi 边界修正的直接移植；Brown cofactor module 的费用仍不能冒充该商的 scalar 分母。
 - 全字词的齐次盲区与固定有限探针目录的有理盲区有不同量词；均不是主猜想反例。双奇素因子稳定性在写明范围内已接通 corrected coupling；其余范围及全局配对仍开放。
 - 新 Pi_s 仍杀掉齐次周期方向；Pi_0 保留它。群代数重构不等于单一合法 continuation word，系数范数不等于解析或能量界；实际展开 word 的范数下界943717.4也不是 CDT 能量下界，比较反例不是实际 source 反例。

@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-05；接入前项目基线 `a3ad423`，饱和商质量必要条件、完整费用与截断缺陷已接入并隔离复算。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-05；接入前项目基线 `1320d39`，饱和商全阶条带压缩、整数行替换与有限矩形 CRT 已接入并隔离复算。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -51,7 +51,7 @@
 
 ## 构造级组合与同周期成品融合
 
-[饱和内部新族](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion)保持原域和边界，交叉权与内部权约消为整多项式。新[双变量界](routes/continuation-20261005/REPORT_READABLE_ZH.md#saturated-bivariate)直接用原完整内部，对每个固定偶 $M\ge4$ 给任意 $\varepsilon$ 的二次衰减保证；$N=12$ 安全率约30.444272、极限 limsup 率约31.025517，其他嵌入仍付线性高度。[完整364维固定商](routes/continuation-20261005/REPORT_READABLE_ZH.md#saturated-exact)已通过精确分块求解及1102个整数残差验收，真实分母范数6467位，但净证书仍大于1。一般方向正则化 $S_0+4QD$ 与固定精算旧 $S_0+3D$ 的商分别核算。[同商质量必要条件](routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md#arithmetic-mass)要求全 N12 规范达到解析门槛的子列由小素数正 Smith 与大素数共同理想合计补偿至少约4494.122046的二次系数，不能删除其中任何通道。旧固定实例的大素数共同理想精确为1，小素数正质量约100.728075，完整乘积公式按整数验收。[截断乘法缺陷](routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md#compression-defect)的秩在 $96n+8$ 与 $96n+40$ 之间，旧 $n=1$ 为136，排除免费消 $S$ 和过小内部修正。全阶充分约消仍开放；必要质量、固定阶费用及非零秩均不构成全阶失败定理。
+[饱和内部新族](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion)保持原域和边界，交叉权与内部权约消为整多项式。新[双变量界](routes/continuation-20261005/REPORT_READABLE_ZH.md#saturated-bivariate)直接用原完整内部，对每个固定偶 $M\ge4$ 给任意 $\varepsilon$ 的二次衰减保证；$N=12$ 安全率约30.444272、极限 limsup 率约31.025517，其他嵌入仍付线性高度。[完整364维固定商](routes/continuation-20261005/REPORT_READABLE_ZH.md#saturated-exact)已通过精确分块求解及1102个整数残差验收，真实分母范数6467位，但净证书仍大于1。一般方向正则化 $S_0+4QD$ 与固定精算旧 $S_0+3D$ 的商分别核算。[同商质量必要条件](routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md#arithmetic-mass)要求全 N12 规范达到解析门槛的子列由小素数正 Smith 与大素数共同理想合计补偿至少约4494.122046的二次系数，不能删除其中任何通道。旧固定实例的大素数共同理想精确为1，小素数正质量约100.728075，完整乘积公式按整数验收。[截断乘法缺陷](routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md#compression-defect)的秩在 $96n+8$ 与 $96n+40$ 之间，旧 $n=1$ 为136，排除免费消 $S$ 和过小内部修正。[全阶条带与整数行替换](routes/mellin-constructions.md#strip-integer-row-replacement)现将同一个辅助数写为两张线性规模整数矩阵的行列式比，前缀行相同，只替换原边界数量的末行；所有有限处仍含原清分母与固定源系数。[有限矩形 CRT](routes/mellin-constructions.md#strip-finite-crt)有32个相容条件，坐标变化费用仅为线性，全部 S 方程继续保留。全阶充分约消仍开放；维数下降、必要质量、固定阶费用及非零秩均不构成分母改善或全阶失败定理。
 
 [Rodrigues／Apéry 的有理融合限制](routes/continuation-20261005/REPORT_READABLE_ZH.md#rational-fusion)覆盖原六组 $m=1,\ldots,6$、$n_C=4m,n_E=12m$ 的全部非退化整数方向及全部 $t\in\mathbb Q$，原绝对误差范数证书均大于1。该全参数结论由本原格的伴随矩阵整除证明，固定有理数检查只是交叉核验。继续扩大有理搜索不能改善这些原证书；其他阶数、代数无理系数及实际余项相消机制仍开放。
 

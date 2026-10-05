@@ -1,6 +1,6 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-05；接入前项目基线 `a3ad423`，饱和商质量必要条件、完整费用与截断缺陷已接入并隔离复算。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
+整理：2026-10-05；接入前项目基线 `1320d39`，饱和商全阶条带压缩、整数行替换与有限矩形 CRT 已接入并隔离复算。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
 
 ## 共同输入与验收规则
 
@@ -373,6 +373,17 @@ $$
 [完整原实例](../research/routes/mellin-constructions.md#saturated-complete-ledger)在 $p>45$ 的真正共同理想为1，14个小素数正质量精确为 $\log(2^{70}5^{12}11\cdot13^7\cdot23^4)$；既有边界阶引理在该实例的大素数处没有额外削费。固定 $n=1$ 结果不证明所有阶如此，也不把显示舍入的费用差用于验收。
 
 **公共多项式的真实缺陷。** [压缩乘法定理](../research/routes/mellin-constructions.md#saturated-compression-defect)要求保留 $M_{DS}=M_SM_D+E_d$。全 N12 方向下 $96n+8\le\operatorname{rank}E_d\le96n+40$，原固定实例精确秩136，不能将它当成秩 $\le2n+1$ 的边界修正。新的分解须处理整个余项以及 $M_S^{-1}$ 的分母；秩非零不能被写成共同理想或费用下界。更大空间及不同结构仍可研究。
+
+**同一辅助数的线性整数表示。** [条带／行替换公式](../research/routes/mellin-constructions.md#strip-integer-row-replacement)已将原商写为
+
+$$
+b_n=(-\beta/L)^s\frac{\det B_*}{\det A_*},\qquad
+\mathfrak d_K(b_n)=(L^s\det A_*)\bigl(L^s\det A_*,(-\beta)^s\det B_*\bigr)^{-1}.
+$$
+
+两矩阵前 $k-s$ 行相同，$k=2wd-w^2$；N12 为 $k=192n+48$，交换两块尺寸为 $96n+28$ 和 $96n+20$。新的算术贡献可直接在这个实际矩阵对上研究共同理想，但须保留全部小素数、$L^s$、源主元 $\beta$ 与原 $4^{-n}$ 因子，最终回到上述同子列充分门槛。cutoff 外的共同理想在避开固定首系数和源系数坏集后与原对象完全相同，坐标变化不会制造抵扣。
+
+**CRT 分解的可用边界。** [有限矩形 CRT](../research/routes/mellin-constructions.md#strip-finite-crt)要求 $RS\equiv\lambda\pmod D$、$\lambda\ne0$，平方坐标变换仅付 $O_{K,q}(n)$ 的附加费用。N12 必须保留全部 $S$ 方程和32个角落约束；若继续对其求核或作 Schur 消元，须核对对象身份并计算这一步的全部新分母。原右端化为 $\lambda B$ 与零，不给原内部的免费算子分裂。
 
 **成品融合的单独接口。** 对 $b_t=t b_R+(1-t)b_A$，各嵌入误差按 $|\sigma t|\varepsilon_{R,\sigma}+|1-\sigma t|\varepsilon_{A,\sigma}$ 计入，再与同一个非零 $b_t$ 的完整分母合账；选择系数须写明系数域及全部高度。
 
