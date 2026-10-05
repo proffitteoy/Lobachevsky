@@ -206,6 +206,37 @@ $$
 
 同乘标量、准确保留共同理想并搬运原嵌入界，预算不变；实际整标量实现只会乘以一个整理想范数。该边界只限制同一系数对，不排除改分子、非比例新行、新辅助族或更强解析界。
 
+<a id="n12-square-cancellation"></a>
+
+### N=12：无界获胜子列的平方约消质量
+
+[五路线续稿 §3](five-routes-20261005/REPORT_READABLE_ZH.md#route3-rodrigues)继续使用原完整和与固定误差证书。对 $q=(q_1,q_5)$，若 $q_1+q_5=0$ 且 $q\ne0$，二倍分布给 $\xi_q=2q_1\Lambda(\pi/6)\ne0$。因此每个可能关系方向都有首活跃权 $t_*=1$。
+
+令 $T_m=24m+2$，只在移动带 $T_m/2<p\le T_m$ 内求和，剔除依赖固定方向的有限坏素数；充分大阶时它们已离开该带。原完整整数尾和为
+
+$$
+a_p=\left\lceil\frac{p-2}{6}\right\rceil,\qquad
+F_{m,p}=\sum_{j=\max(0,a_p-m)}^{3m}
+\binom{3m}{j}\binom{4m+j}{3m}.
+$$
+
+置 $\tau_p=\min(v_p(F_{m,p}),2)$，并分别记带内的总对数质量、一重约消质量与二重约消质量为
+
+$$
+S_m=\sum_{T_m/2<p\le T_m}\log p,\qquad
+S_{1,m}=\sum_{\substack{T_m/2<p\le T_m\\p\mid F_{m,p}}}\log p,\qquad
+S_{2,m}=\sum_{\substack{T_m/2<p\le T_m\\p^2\mid F_{m,p}}}\log p.
+$$
+
+逐素理想下界给 $\log N\mathfrak d(b_m)\ge4S_m-2(S_{1,m}+S_{2,m})$，不要求 $p\nmid A_m$。结合 $S_m=12m+o(m)$ 与原固定证书的双边渐近，沿任一无界获胜子列必须有
+
+$$
+\liminf\frac{S_{1,m}}{S_m}\ge1-\frac{\log2}{4}\approx0.8267132049,\qquad
+\liminf\frac{S_{2,m}}{S_m}\ge1-\frac{\log2}{2}\approx0.6534264097.
+$$
+
+这是按 $\log p$ 加权的渐近必要条件，不是每个小阶的精确门槛。旧六阶 $m=1,\ldots,6$ 的完整尾和复算中，仅 $m=1$ 的 $p=19$ 有一重约消，均无二重约消；它们不排除无限稀疏子列。下一步需要控制同一移动带中的平方约消质量，并与其余全部有限处合账。
+
 ## 实际初值、斜线共同整数与选带算术
 
 [实际初值归约](../structural-period/actual-seed-height-20261003/README.md)把真实首活跃带尾和及其模平方修正化为固定有理序列与一阶导数，并证明全阶 $O_M(\ell+1)$ 对数高度及统一 LCM 九次方共同分母。[Newton 共同整数](../structural-period/diagonal-prime-coupling-20261003/README.md)在同一固定阶耦合实际异常素数，保留带内 radical／算术导数 gcd 的精确公式。

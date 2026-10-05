@@ -2,7 +2,7 @@
 
 ## 当前证据入口
 
-本目录保存冻结实验；最新结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)，没有为了分类重复复制。当前阅读层同步至 2026-10-04，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
+本目录保存冻结实验；最新结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)，没有为了分类重复复制。当前阅读层同步至 2026-10-05，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
 
 R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的代码区](../research/structural-period/README.md#code-evidence)及[R35 来源](../research/structural-period/R35_SOURCE_PROVENANCE.json)。R36 的补充 QA 与实际正文范围见[R36 来源](../research/structural-period/R36_SOURCE_PROVENANCE.json)。本次整理未覆盖或重跑这些冻结结果。2026-10-02／03 新包的独立审读、程序与来源继续由[研究包分类目录](../research/structural-period/README.md#按方法查研究包)定位；本轮未重新执行全部科学验证器。
 
@@ -79,6 +79,22 @@ py -3.12 -B saturated_schur_check.py
 本机 Python 3.12.0rc3、SymPy 1.14.0；原作者 Python 3.13.5。来源与机器可读[重放范围](../research/routes/coupled-stability-20261004/INTAKE_REPLAY.json)见[接入记录](../history/docs/source-coupling-intake-2026-10-04.md)。本次未重新执行530条积分、30个行列式算法对照、1440个 Smith、180模数及十个余切矩阵的全部双路径检查；其原证据仍保留。
 
 三个程序的数学范围不同：符号程序不替代稳定性无穷级数及最大值论证；重构的固定共振 jet 代数模型不是实际共振连接矩阵；tensor 有限哈希不是全阶或有限解析范数证书。复算时复制相应包及相对依赖到新的隔离目录，或先以 Git 原字节保存，使用各 README 命令；程序写 JSON 时只作用于隔离副本。
+
+## 五路线续推的隔离重放（2026-10-05）
+
+[阅读版](../research/routes/five-routes-20261005/REPORT_READABLE_ZH.md)、[原验证器](../research/routes/five-routes-20261005/checks.py)、[冻结输出](../research/routes/five-routes-20261005/results.json)、[原来源](../research/routes/five-routes-20261005/PROVENANCE.json)和[本机收据](../research/routes/five-routes-20261005/INTAKE_REPLAY.json)均可追踪。输入固定于 `995355a9c74885918bfaeea7ea8a495dbc952b1f`，五个 Git blob 已核对。
+
+在新的项目外临时目录复制该包六份原件，依照 `requirements.txt` 使用 SymPy 与 mpmath，再运行 `py -3.12 -B checks.py`。程序会重写副本的 `results.json`，不能在冻结包内直接运行。此次环境为 Python 3.12.0rc3、SymPy 1.14.0、mpmath 1.3.0；提交版 Python 为3.13.5，除该字段外全部输出一致。
+
+六组检查包括六对耦合常数与完整剩余类事件分类、饱和解析恒等式及有理证书、18组固定方向的全整数混合下界、六组固定阶数的全方向下界、旧六阶素数带、原内部4×4商的两种行列式计算及全部 cutoff 外新素数成本。有限复算没有检查全阶数学证明、364×364饱和行列式或完整全局 source 连接；详细量词见[接入记录](../history/docs/five-routes-intake-2026-10-05.md)。
+
+## 双变量续推与完整饱和商精算
+
+[本轮阅读版](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md)、[覆盖收据](../research/routes/continuation-20261005/INTAKE_REPLAY.json)、[矩阵生成器](../research/routes/continuation-20261005/build_saturated.py)、[完整商验证器](../research/routes/continuation-20261005/verify_saturated.py)与[符号／有理验证器](../research/routes/continuation-20261005/checks_continuation.py)保存必要证据。项目包按哈希复用旧输入，先按[复算步骤](../history/docs/continuation-intake-2026-10-05.md#replay-layout)恢复到新项目外目录，再运行两个验证器；不要在冻结目录运行生成器。
+
+本机 Python 3.12.0rc3、SymPy 1.14.0、mpmath 1.3.0，解析展示精度70位；两验证器全部精确字段与冻结结果一致，展示小数不承担相等验收。另从定义重建对称／反对称矩阵，所有整数 token 及输入元数据相同，矩阵哈希差异仅来自 CRLF/LF。提供解的551个二次域方程／1102个整数残差全零，无需重跑 C++／CRT；CRT 生成记录保留为原作者来源。
+
+有限范围始终是旧 $q=(1,-2),n=1,d=19$ 的364维构造及六组原融合配比；完整分母范数6467位，净证书严格大于1，cutoff45外分块无跨块约消。任意偶分母解析定理与全部有理系数的量词由正文证明给出，不能由本机有限计算推出。source 比较例不是实际系统反例，全阶分母和实际全局连接未完成。
 
 # 较早接收记录
 

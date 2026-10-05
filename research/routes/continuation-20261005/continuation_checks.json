@@ -1,0 +1,70 @@
+{
+  "analytic": {
+    "general_rate": "C_M = 2 M log(rho_M^2/a_M), gamma_M=1+2 sin(pi/(2M)), rho_M=gamma_M+sqrt(gamma_M^2-1), a_M=(gamma_M+1)/2",
+    "scope": "every fixed even M>=4 with the original saturated input; no Galois propagation of the period relation",
+    "N12_rho_product_critical": "2.029331706237891642027410229176384039500149880116252761943810631242785",
+    "N12_safe_rho2_rate": "30.44427181112417194309608320269995434598046934773865681121627312460751",
+    "N12_critical_limsup_rate": "31.02551709681429159935389431846770794717172991197514510806523666489025",
+    "N12_fixed_model_K": "46976204800000000000000",
+    "root_separation_margin": "7/18000",
+    "fixed_model_sup_R_bound": "37873/4096",
+    "N12_Bnew_n1": "496220560832995995260004352883406054660405106483949566609226167201995849609375/348449143727040986586495598010130648530944",
+    "N12_Bold_n1": "122161384953110116016972627968/867361737988403547205962240695953369140625",
+    "finite_n1_keeps_old_smaller_certificate": true,
+    "Bezout_identity_verified": true,
+    "all_symbolic_and_rational_checks_passed": true
+  },
+  "rational_fusion": [
+    {
+      "m": 1,
+      "lower_bound_exact": "611914101561/111355690000",
+      "log_lower_bound": 1.7038624232023807,
+      "scope": "all rational t and all integer q with (q1+q5)(q1-q5)!=0; fixed original order pair",
+      "all_rational_t_certificate_strictly_above_one": true
+    },
+    {
+      "m": 2,
+      "lower_bound_exact": "54062928050456255364660791565/1309492655968336723984",
+      "log_lower_bound": 17.53601948364303,
+      "scope": "all rational t and all integer q with (q1+q5)(q1-q5)!=0; fixed original order pair",
+      "all_rational_t_certificate_strictly_above_one": true
+    },
+    {
+      "m": 3,
+      "lower_bound_exact": "75235924628736262152229657819211682311271641889/1509054749299014627439258454081525200",
+      "log_lower_bound": 24.63241121398744,
+      "scope": "all rational t and all integer q with (q1+q5)(q1-q5)!=0; fixed original order pair",
+      "all_rational_t_certificate_strictly_above_one": true
+    },
+    {
+      "m": 4,
+      "lower_bound_exact": "1314702526153787780530792907433318702505756596151217229948167231219025/287149871015122605788357624841868903366865734576",
+      "log_lower_bound": 49.87564837792323,
+      "scope": "all rational t and all integer q with (q1+q5)(q1-q5)!=0; fixed original order pair",
+      "all_rational_t_certificate_strictly_above_one": true
+    },
+    {
+      "m": 5,
+      "lower_bound_exact": "50656960215214062699845972604512558093389782250423697586845200270675181847545980875/58937653038518624878845382833252302672337489768470348464198544",
+      "log_lower_bound": 48.20288343498646,
+      "scope": "all rational t and all integer q with (q1+q5)(q1-q5)!=0; fixed original order pair",
+      "all_rational_t_certificate_strictly_above_one": true
+    },
+    {
+      "m": 6,
+      "lower_bound_exact": "32325699073235883339468351631500832433206247259546895934385269843389772930028239783825017624812196780203/133092218168535116250103337246781539224191463302907578980722884566063650000",
+      "log_lower_bound": 67.66237308300069,
+      "scope": "all rational t and all integer q with (q1+q5)(q1-q5)!=0; fixed original order pair",
+      "all_rational_t_certificate_strictly_above_one": true
+    }
+  ],
+  "source_gate": {
+    "actual_projection_word_norm_lower_bound": "4718587/5",
+    "comparison_example_original_coefficients": "binomial(2k,k)/(4^k*k), k>=1",
+    "comparison_example_projected_part": "log(4)-log(z)",
+    "comparison_example_is_not_the_repository_source": true,
+    "actual_saddle_pairing_or_arithmetic_Taylor_not_proved": true,
+    "symbolic_derivative_and_projection_identities_passed": true
+  },
+  "all_assertions_passed": true
+}

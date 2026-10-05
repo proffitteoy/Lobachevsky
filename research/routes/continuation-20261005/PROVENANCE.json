@@ -1,0 +1,74 @@
+{
+  "date": "2026-10-05",
+  "repository": "proffitteoy/Lobachevsky",
+  "read_main_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "remote_modified": false,
+  "general_conjecture_proved": false,
+  "externally_independently_reviewed": false,
+  "parent_attachment": {
+    "filename": "Lobachevsky_five_routes_20261005.zip",
+    "sha256": "517365b452940ee3f1cc34346367f12a684ea250a95fe952338c12294b4bba92"
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0"
+  },
+  "actual_validations": {
+    "prior_checks_replayed": true,
+    "new_exact_checks_passed": true,
+    "saturated_fixed_n": 1,
+    "saturated_d": 19,
+    "fixed_q": [
+      1,
+      -2
+    ],
+    "internal_block_dimensions": [
+      190,
+      171
+    ],
+    "full_dimension": 364,
+    "quadratic_equations_checked": 551,
+    "integer_equalities_checked": 1102,
+    "Cplusplus_exact_residual_passed": true,
+    "independent_Python_integer_residual_passed": true,
+    "two_denominator_ideal_formulas_equal": true,
+    "integer_norm_identity_passed": true,
+    "large_prime_parts_coprime_and_product_equal": true,
+    "fusion_fixed_m_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fusion_unbounded_rational_t_quantifier_source": "proof by adjugate divisibility, not numerical scanning",
+    "analytic_fixed_even_M_quantifier_source": "product ellipse geometry and tensor Cauchy bounds, not finite scanning"
+  },
+  "proof_scope_limits": [
+    "No infinite-order denominator estimate proved.",
+    "No actual source saddle pairing, Taylor arithmetic or CDT budget established.",
+    "N12 exact denominator data applies only to the fixed saturated quotient with n=1 and old S=S0+3D.",
+    "Source logarithmic example is a comparison system, not the repository source.",
+    "No new all-order Rodrigues result or original M-step Mellin denominator bound.",
+    "No literature priority claim."
+  ],
+  "critical_file_sha256": {
+    "REPORT_ZH.md": "650a6449b090d684969b3df179211bc1ac32b6749fd8c6270243b5f5f4a52bb7",
+    "plus.matrix": "e922a9000629d5562d6bba4c7121d837c92784e45c51183f990fa3fc98a5e736",
+    "minus.matrix": "80b0f98474b958defc44a1b2d0bcc79268bcf2a7bf4154ec475f516e35bdb95e",
+    "plus.solution": "0eff30a7ee3c66a2d93edcc5ee46b0b54ac56103a9c8577936297ada0c4b8da5",
+    "minus.solution": "ddcafb114e1b1dceb87b2708d028978cbeed9ff40f855761b2a00b515d452ddd",
+    "saturated_exact_results.json": "784a6210b63c98bad036b55aaba0c6bd0ead44fb8b462387017b47fe310b8f95",
+    "continuation_checks.json": "6a09bd9fdea102df7ae4485b32d0724e00dc6d3cdf97b450a1acdf9ff58a313b"
+  },
+  "source_paths": [
+    "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md",
+    "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/source-retraction-20261004/PROOF_ZH.md",
+    "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+    "https://dlmf.nist.gov/18.12"
+  ]
+}

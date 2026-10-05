@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04）。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-05；既有材料基线 `995355a`，已接入五路线续推、双变量解析界、完整饱和商精算及隔离复算。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -22,9 +22,9 @@
 
 | 构造 | 已提供的数学输出 | 待交付的内容 |
 |---|---|---|
-| [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 完整余项与局部算法；获胜阶计数限制、同对归一化不变量；原初值和 Newton 最终非零已证 | 指定素数带的选择性约消、原归一化渐近及同一无限子列完整成本 |
-| [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同一商的有理 Schur 证书、强二次率及其他嵌入线性高度；实际两层递归 | 真实 scalar 分母低于约 7.437563 的二次门槛，包含全部归一化新素数 |
-| [饱和有理内部](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 本地组合推导把继承 Schur 界与完整二次分母放在同一新商上；有限接口已复算 | 本商的充分约消或更强解析界，并保留推导审读状态 |
+| [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 完整余项、初值、局部算法与稀疏阶限制；N=12 平方约消质量的渐近必要门槛 | 带内选择性平方约消、归一化及同一无限子列全部成本 |
+| [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商强 Schur 界与实际上半带递归；固定原内部商新素数成本及局部耦合判据 | 全阶真实 scalar 分母低于约7.437563的二次门槛，保留所有新素数 |
+| [饱和有理内部](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 每个固定偶 M 的双变量界；N=12 安全率约30.444272、limsup 保证率约31.025517；完整 n=1 商真实分母已精算 | 同商无限子列共同理想约消；固定阶净证书仍大于1，不给全阶下界 |
 | [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 闭合、统一重构与周期敏感投影；完整耦合的局部单射范围 | 原周期行实际配对、分量算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
 | [完整 Schur／Jacobi](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、真实共同因子、完整二次上界及 tensor 原商精算 | 同一个最终辅助数的关系方向专属约消，包含全部新素数 |
 | [共同周期／trace／moving Hankel](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同源、PV 独立性、低 type logs、精确 transport 费用和实际非零 x-Hankel | 实际关系专属的全局单值 maps 与能量，或同辅助数的全嵌入小值 |
@@ -51,17 +51,17 @@
 
 ## 构造级组合与同周期成品融合
 
-[饱和内部新族](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion)将原 Bézout 密度的交叉权与内部权约消为整多项式，再使用连续 Hilbert 的末列清整。扩大的内部保留原边界周期，并由 Schur 比较继承原衰减保证；新商自身取得完整二次分母上界。这是本地组合推导，有限接口核验已重放，尚无外部独立审定。后续可在同一个对象上研究真实共同理想与更强 Schur 衰减。
+[饱和内部新族](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion)保持原域和边界，交叉权与内部权约消为整多项式。新[双变量界](routes/continuation-20261005/REPORT_READABLE_ZH.md#saturated-bivariate)直接用原完整内部，对每个固定偶 $M\ge4$ 给任意 $\varepsilon$ 的二次衰减保证；$N=12$ 安全率约30.444272、极限 limsup 率约31.025517，其他嵌入仍付线性高度。[完整364维固定商](routes/continuation-20261005/REPORT_READABLE_ZH.md#saturated-exact)已通过精确分块求解及1102个整数残差验收，真实分母范数6467位，但净证书仍大于1。一般方向正则化 $S_0+4QD$ 与固定精算旧 $S_0+3D$ 的商分别核算。全阶共同理想约消仍开放，固定阶费用不作为增长下界。
 
-[Rodrigues／Apéry 的直接整数混合](routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)已对齐原稿两嵌入目标，在指定 2322 个候选中未优于较好的单独方法。继续这条路需要新的系数选择或阶数规则；CRT 只给有限处同余解，所有嵌入的系数高度与放大后的误差都须合账。这个有限结果不排除其他融合，也没有把返回 cusp 的局部全纯性升级为全局 CDT 证书。
+[Rodrigues／Apéry 的有理融合限制](routes/continuation-20261005/REPORT_READABLE_ZH.md#rational-fusion)覆盖原六组 $m=1,\ldots,6$、$n_C=4m,n_E=12m$ 的全部非退化整数方向及全部 $t\in\mathbb Q$，原绝对误差范数证书均大于1。该全参数结论由本原格的伴随矩阵整除证明，固定有理数检查只是交叉核验。继续扩大有理搜索不能改善这些原证书；其他阶数、代数无理系数及实际余项相消机制仍开放。
 
 完整的新商公式与交付条件见[饱和融合接口](../docs/research-main-direction-action.md#saturated-fusion-interface)，既有原商、连续 parity 和共同周期对象继续使用各自费用。
 
 ## 原 source 的两种进展及精确算术的作用
 
-[统一重构与周期敏感投影](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)恢复全部规范 value／参数导数源商，保留原齐次周期方向，给出了原状态的基点分解。它不依赖某个首系数先在全模数单射；相应算术 Taylor、跨 saddle 实际配对和单一合法换叶词仍需建立。
+[统一重构与周期敏感投影](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)恢复全部规范 value／参数导数源商，保留原齐次周期方向，给出了原状态的基点分解。它不依赖某个首系数先在全模数单射；相应算术 Taylor、跨 saddle 实际配对和单一合法换叶词仍需建立。[全局接法核对](routes/continuation-20261005/REPORT_READABLE_ZH.md#source-gate)给实际展开 word 的范数下界943717.4及一般投影全纯性接法的比较反例；前者不是能量界，后者不是实际系统反例。
 
-[完整分布稳定性](routes/coupled-stability-20261004/THEOREM_ZH.md)则直接接回原 $d=2$ 局部系数：矩形单位输出以常数7控制完整输出，全部双素数幂反馈进入 Neumann 尾质量，严格余量覆盖写明的偶导子家族。它提供局部非零信息，没有把原周期关系变成该局部系数为零的假设。
+[完整分布稳定性](routes/coupled-stability-20261004/THEOREM_ZH.md)则直接接回原 $d=2$ 局部系数：矩形单位输出以常数7控制完整输出，全部双素数幂反馈进入 Neumann 尾质量，严格余量覆盖写明的偶导子家族。[坏节点事件分离](routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling)已保留旧范围并新增 $(11,23),(13,17),(13,19)$ 的全部指数家族；在 $p<r,p\ge11$ 中原六对只剩前三对未覆盖。它提供局部非零信息，没有把原周期关系变成该局部系数为零的假设。
 
 [辅助矩形全核与实际余切非自伴证书](routes/exact-continuation-20261004/README.md)限定自由矩形系统和正定自伴接法；实际 $K_{105}$ 可逆说明不能把辅助核当作实际核。同包的 tensor 算法已精算原商的全部有限处，后续任务是同数同子列的费用与解析证书；有限费用表不证明增长下界或所有关系方向失败。三个方法的实际连接与交付条件统一在[推进接口](../docs/research-main-direction-action.md#source-retraction-interface)。
 

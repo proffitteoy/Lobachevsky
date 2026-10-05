@@ -1,0 +1,117 @@
+{
+  "date": "2026-10-05",
+  "source_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "input_zip_sha256": "517365b452940ee3f1cc34346367f12a684ea250a95fe952338c12294b4bba92",
+  "standalone_report_sha256": "c98f4c31a3399fa212b9ed416b0782341a7c72568c24c170eaf8288e62c217a8",
+  "standalone_report_matches_packaged_report": true,
+  "zip_crc_verified": true,
+  "artifact_hashes_verified": {
+    "README.md": "c76a45acafa1eafe88135fd71a1b528257aaf0ca270f8e408e8b91ffbd48d330",
+    "REPORT_ZH.md": "c98f4c31a3399fa212b9ed416b0782341a7c72568c24c170eaf8288e62c217a8",
+    "requirements.txt": "85ec3a16e14a6f6a3ca8d8bc737f2d8b794b8f1ebca8cc3477ff66d2cdbe9224",
+    "checks.py": "f3a78e1c0345c731f919e628383b0f893d314348ad1e66c1e7fd1bd54a0ac540",
+    "results.json": "0e2a53ef7e71f976ddef26b0ba8aa30bf9c86b0cad355bed267aa1aded0ce9e6"
+  },
+  "frozen_sources": [
+    {
+      "path": "research/routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md",
+      "git_blob_sha1": "a730fa35c269450bb8f392aa6974ca895ebecda8",
+      "sha256": "ebf28ed1a6133d059c57105661df5cfe743744cf94b82e98a65ece253af84085",
+      "worktree_matches_after_newline_normalization": true
+    },
+    {
+      "path": "research/routes/coupled-stability-20261004/THEOREM_ZH.md",
+      "git_blob_sha1": "b761317191fec4f2bca7a68bff0f37e1442ae62e",
+      "sha256": "2fbed79e2bb21a73021e5d996aeb45bbdf9b2c9a567ba3df6608762fe562104e",
+      "worktree_matches_after_newline_normalization": true
+    },
+    {
+      "path": "research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md",
+      "git_blob_sha1": "81d3b55487251ebec2c34edba4a53c097b2386b8",
+      "sha256": "f1b1ba0872f4f568903f90addf159044bc992362367b4a5293a575cec19cab6c",
+      "worktree_matches_after_newline_normalization": true
+    },
+    {
+      "path": "research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md",
+      "git_blob_sha1": "1ffd778c60a08680adcd648a5c5111b8cd5df1dd",
+      "sha256": "fb0fd87d96ddacc4025cba1b3d5daf6382a6ae3d7cd9c697fbbef5f2c689a963",
+      "worktree_matches_after_newline_normalization": true
+    },
+    {
+      "path": "research/routes/method-fusion-20261004/fusion_check.py",
+      "git_blob_sha1": "a79afe8215866c0b62419bba645d6d8c96b99657",
+      "sha256": "83e2832f632904c7f53c256e3fd7213fecd24ad0ab490f7b68ec35131cbced62",
+      "worktree_matches_after_newline_normalization": true
+    }
+  ],
+  "replay": {
+    "command": [
+      "py",
+      "-3.12",
+      "-B",
+      "checks.py"
+    ],
+    "isolation": "external disposable copy; original package bytes were not modified",
+    "exit_code": 0,
+    "python": "3.12.0rc3",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "all_assertions_passed": true,
+    "all_results_except_python_match": true,
+    "differences": [
+      {
+        "field": "python",
+        "submitted": "3.13.5",
+        "replay": "3.12.0rc3"
+      }
+    ],
+    "groups": [
+      "route2_coupling",
+      "route4_saturated_rate",
+      "route5_all_integer_fusion",
+      "route5_all_directions",
+      "route3_prime_band",
+      "route1_mellin"
+    ]
+  },
+  "assurance": "Package integrity and finite replay only; no external independent mathematical review, no full-history audit, no infinite denominator estimate.",
+  "readable_derivative": {
+    "path": "REPORT_READABLE_ZH.md",
+    "edits": [
+      "Restored three broken prime-band summation subscripts.",
+      "Made both cancellation sums explicitly range over that same band.",
+      "Added navigable source and current-method links.",
+      "Added explicit section anchors for stable current-method links."
+    ]
+  },
+  "provenance_sha256": "d4fac06ba9286edf7a785b9a02f309555c89abf7538bff30f825c93599939d25",
+  "reading_validation": {
+    "markdown_files_checked": 14,
+    "links_checked": 1636,
+    "new_link_errors": [],
+    "preexisting_link_errors": [],
+    "removed_anchors": [],
+    "all_6_package_files_byte_identical": true,
+    "root_user_report_and_zip_unchanged": true,
+    "blocker_unchanged": true,
+    "main_mathematical_body_unchanged": true,
+    "original_conjecture_unchanged": true,
+    "modified_reading_files_not_ignored": true,
+    "display_pairs_checked": 165,
+    "inline_pairs_checked": 906,
+    "readable_report_display_pairs": 60,
+    "git_diff_check_passed": true,
+    "performed_before_root_retirement": true
+  },
+  "root_input_retirement": {
+    "date": "2026-10-05",
+    "reason": "user-requested existing convention after exact coverage and replay",
+    "removed_duplicate_paths": [
+      "REPORT_ZH(20261005-082639).md",
+      "Lobachevsky_five_routes_20261005.zip"
+    ],
+    "old_alias_zip": "removed or replaced by user; not needed after original coverage",
+    "required_originals_retained": true,
+    "note": "original reading_validation.root_user_report_and_zip_unchanged describes the pre-retirement validation snapshot"
+  }
+}

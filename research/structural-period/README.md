@@ -1,6 +1,6 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04）。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-05；既有材料基线 `995355a`，已接入五路线续推、双变量解析界、完整饱和商精算及隔离复算。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
@@ -28,7 +28,7 @@
 
 [方法融合包](../routes/method-fusion-20261004/README.md)保存饱和有理内部的本地组合推导，以及同周期成品融合的有界实验。完整[原稿](../routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)、[整数混合程序](../routes/method-fusion-20261004/fusion_check.py)、[结构核验程序](../routes/method-fusion-20261004/saturated_schur_check.py)、[来源清单](../routes/method-fusion-20261004/SOURCE_MANIFEST.json)、[冻结混合结果](../routes/method-fusion-20261004/fusion_results.json)、[冻结结构结果](../routes/method-fusion-20261004/saturated_schur_results.json)和[本机重放记录](../routes/method-fusion-20261004/REPLAY_REPORT.json)均为可追踪文件。当前构造链见[Mellin 阅读页](../routes/mellin-constructions.md#saturated-interior)，开放任务见[专用接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。
 
-两个程序完整重放，JSON 全字段一致；原稿未获外部独立审定，完整行列式和无限获胜子列仍未求得。来源容器与重复根报告经覆盖核对后退役，记录见[历史页](../../history/docs/method-fusion-intake-2026-10-04.md)。
+两个程序完整重放，JSON 全字段一致；原稿未获外部独立审定，该旧程序不求完整商；后续已完成固定 n=1 的完整饱和商精算，见下方新证据。无限获胜子列仍未求得。来源容器与重复根报告经覆盖核对后退役，记录见[历史页](../../history/docs/method-fusion-intake-2026-10-04.md)。
 
 ## Source 重构、完整耦合与精确续研
 
@@ -39,6 +39,20 @@
 | 辅助矩形全核、实际余切与原 tensor 完整分母 | [全对象证明与复算](../routes/exact-continuation-20261004/README.md)、[确定性证据](../routes/exact-continuation-20261004/recorded_results.json)、[来源](../routes/exact-continuation-20261004/SOURCE_PROVENANCE.json)、[十四个原商重放](../routes/exact-continuation-20261004/verify_recorded_results.py) |
 
 当前推导和余下任务见[证明地图](ACTIVE_PROOF_MAP_ZH.md#transport)及[推进接口](../../docs/research-main-direction-action.md#source-retraction-interface)。[本批接入记录](../../history/docs/source-coupling-intake-2026-10-04.md)区分原作者的有限检查、本机选定重放、全参数推导和外部局部文献审读；源稿尚无外部独立数学审稿。
+
+## 五路线续推：同对象解析界与适用边界
+
+[完整阅读版](../routes/five-routes-20261005/REPORT_READABLE_ZH.md)按五个对象保留证明、常数、证书和限制；[原稿](../routes/five-routes-20261005/REPORT_ZH.md)、[原包说明](../routes/five-routes-20261005/README.md)、[程序](../routes/five-routes-20261005/checks.py)、[依赖](../routes/five-routes-20261005/requirements.txt)、[冻结结果](../routes/five-routes-20261005/results.json)及[来源](../routes/five-routes-20261005/PROVENANCE.json)保持原字节。
+
+两项正向结构改进是完整耦合新增三组全指数家族、饱和内部本商的直接解析界与有理证书；其余为原 Mellin 新素数实例、Rodrigues 平方约消必要质量、六组原阶数下全整数方向／全整数混合系数的证书限制。当前方法段已经更新，不将其列成完成五条证明。
+
+六组程序检查在外部隔离副本通过，除 Python 版本外结果全字段一致；[本机记录](../routes/five-routes-20261005/INTAKE_REPLAY.json)与[接入历史](../../history/docs/five-routes-intake-2026-10-05.md)区分原作者推导、有限复算和未审范围。主猜想及 N=12 完整无关性仍未证明。
+
+## 双变量解析界、完整饱和商与有理融合证据
+
+[本轮完整阅读版](../routes/continuation-20261005/REPORT_READABLE_ZH.md)保留任意固定偶分母的解析定理、固定旧模型精算、全有理融合及 source 接法的证明和边界。[原稿](../routes/continuation-20261005/REPORT_ZH.md)、[原包说明](../routes/continuation-20261005/README.md)、[来源](../routes/continuation-20261005/PROVENANCE.json)及[覆盖／重放收据](../routes/continuation-20261005/INTAKE_REPLAY.json)保持可追踪。十五份新原件保留原字节，七个ZIP成员按哈希复用前包已有输入，不保留永久重复副本。
+
+[矩阵生成器](../routes/continuation-20261005/build_saturated.py)、[两分块验证器](../routes/continuation-20261005/verify_saturated.py)、[符号与有理检查](../routes/continuation-20261005/checks_continuation.py)、[完整精算结果](../routes/continuation-20261005/saturated_exact_results.json)和[续推结果](../routes/continuation-20261005/continuation_checks.json)已隔离重放；两个矩阵的全部整数条目相同，1102个整数残差全零，精确输出一致。运行布局按[接入／复算记录](../../history/docs/continuation-intake-2026-10-05.md)恢复；根报告、ZIP及临时重复稿在覆盖和核验后退役。固定阶净证书仍大于1，未重跑 C++／CRT，未作外部独立数学审定。
 
 ## 主题导航
 

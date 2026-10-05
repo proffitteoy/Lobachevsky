@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04）。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-05；既有材料基线 `995355a`，已接入五路线续推、双变量解析界、完整饱和商精算及隔离复算。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
 ## 阅读顺序
 
@@ -32,6 +32,8 @@ $$
 | [斜线共同整数](diagonal-prime-coupling-20261003/README.md)、[实际非零性](seed-newton-nonvanishing-20261003/README.md) | 固定阶异常素数耦合到共同整数；原初值的平方根主连接及 Newton 外插最终非零、准确指数率已证 | 整个整数的高度收费过宽，仍需指定移动带的选择性 radical／gcd |
 | [真实归一化约消](normalizer-cancellation-20261003/README.md) | 分裂素数的尖锐局部界与原有限和的精确例子 | 固定方向渐近未证；不能抵消其他地方已有的负赋值 |
 
+对 $N=12$ 的可能关系方向，[平方约消门槛](../routes/rodrigues-arithmetic.md#n12-square-cancellation)进一步要求：在 $T_m/2<p\le T_m$、$T_m=24m+2$ 的同一移动带中，沿无界获胜子列的一重及二重约消对数质量比例分别至少为 $1-\log2/4\approx82.67\%$ 与 $1-\log2/2\approx65.34\%$。这是渐近必要条件；旧六阶复算均无二重约消，不外推到所有阶。
+
 现在缺的是[同一无限子列的完整成本](../../docs/research-main-direction-action.md#actual-row-content)，包括原分子、归一化、各素数层与全部嵌入。逐阶 Smith 与指定素数幂的精确局部等式继续可用，见[Rodrigues 算术](../routes/rodrigues-arithmetic.md)。
 
 <a id="mellin"></a>
@@ -55,17 +57,28 @@ $$
 
 [原商的 prime-mass 定理](../routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md)现在把成功子列的算术责任进一步分开：若同一非零原商的完整分母沿子列为 $O(n^2)$，则参考 Cauchy 左归一化内部的小素数正 Smith 质量与 cutoff 外实际共同理想抵扣之和至少为 $\kappa_{M,q}n^3+o(n^3)$。常数和完整定义见[专用接口](../../docs/research-main-direction-action.md#mellin-prime-mass-interface)。这是一条必要估计，不能删掉小素数项后宣称新素数自身有三次下界，也未证明该商失败。
 
+[固定原商的新素数实例及局部耦合判据](../routes/mellin-constructions.md#mellin-new-prime-coupling)已经补齐：$M=12,q=(1,-2),n=1,m=0$ 的原 $4\times4$ 商在显示 cutoff 29 外，真实分母范数恰为 $150819738738130948176790998711171766745102395667$。该合数的全部新素数都未与分子约消；这是有限同对象证据，不是全阶增长下界。内部非单位 Smith 因子还须检查边界对其局部核的实际耦合。
+
 <a id="saturated-fusion"></a>
 
 ## 饱和有理内部：同一个新商的 Schur 界与完整二次分母
 
 [方法融合稿 §§2–3](../routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)在既有 Bézout 正则化输入上给出一个构造级组合。固定原域、非零整数方向和原边界，把内部扩大为 $\mathcal I_n^{\rm sat}=(D(xy)/R(xy))K[x,y]_{\deg_x,\deg_y<d_n}$，其中 $d_n=Mn+O_{M,q}(1)$。交叉权与内部权分别约消为整多项式 $RS$、$DS$；$R$ 的实零点不造成这些内积发散。报告是本地组合推导，尚无外部独立审定；本次核对了其所用 Schur 比较和末列分母引理的适用条件，复算了有限接口。
 
-原内部包含于新内部，边界周期保持，关系下新商 $b_n^{\rm sat}>0$。扩大内部的 Schur 变分比较使它继承原 $B_s,C_s$，故指定嵌入有至少 $C_*=4\log2+16G_{\rm Cat}/\pi$ 的二次衰减保证，其他嵌入只付线性高度。固定宽度 Hilbert 末列清整又给本商的完整二次上界，包括归一化分子的新素数。
+原内部包含于新内部，边界周期保持，关系下新商 $b_n^{\rm sat}>0$，继承的原 $B_s,C_s$ 继续有效。[同商双变量定理](../routes/mellin-constructions.md#saturated-bivariate-certificate)已覆盖每个固定偶 $M\ge4$ 与合法固定方向。定义
 
-这属于重新构造的商；原 $m=0$ Mellin 商的分母任务及 prime-mass 必要二择继续按原对象维护。新商的实际共同理想与全嵌入证书已经可在[同对象接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)合账。冻结算例的粗分母主系数约 $7140.466539$，继承衰减保证约 $7.437563$；上界尚不足以给整数矛盾，未给真实分母增长下界或新族的精确衰减常数。
+$$
+\gamma_M=1+2\sin\frac\pi{2M},\quad
+\varrho_M=\gamma_M+\sqrt{\gamma_M^2-1},\quad
+\alpha_M=(\gamma_M+1)/2,\quad
+\mathscr C_M=2M\log(\varrho_M^2/\alpha_M).
+$$
 
-[Rodrigues／C/E Apéry 成品融合](../routes/method-fusion-20261004/fusion_results.json)则保持原稿同周期归一化，在 18 组、2322 个有界整数候选中未获非平凡混合收益。它只限制该网格；大系数或代数整数系数的 CRT 约消仍需支付全部嵌入的系数高度。具体参数与复算范围见[接入记录](../../history/docs/method-fusion-intake-2026-10-04.md)。
+对每个 $\varepsilon>0$，关系下 $\log b_n^{\rm sat}\le-(\mathscr C_M-\varepsilon)n^2+O_{M,q,\varepsilon}(n)$，其余嵌入保持线性对数高度。临界处只用 limsup／任意 $\varepsilon$，不声称真实渐近率。$N=12$ 的域内安全率约30.444272、极限保证率约31.025517；每个可能关系有显式 $S=S_0+4QD$ 的合法输入。
+
+固定旧模型 $q=(1,-2),S=S_0+3D$ 的[有理证书](../routes/continuation-20261005/REPORT_READABLE_ZH.md#n12-certificates)取旧一变量与新双变量上界的较小值，保留 $C_n=433^{2n+1}$。[完整 $n=1,d=19$ 精算](../routes/mellin-constructions.md#saturated-exact-certificate)已得到364维原构造的商：$b_1=b_+b_-/4$，全部1102个整数残差为零；真实分母范数6467位，$\log N\mathfrak d_K(b_1)\approx14889.780630$，$\log\mathcal Q_1^{\rm sat}\approx14878.401709>0$。cutoff45外费用约14585.207900，两分块该部分互素。粗全阶上界约7140.466539仍未达门槛，固定阶精算不提供增长下界。原 $m=0$ 商、Jacobi/tensor 各自核算；接续责任见[同对象接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。
+
+[Rodrigues／C/E Apéry 的有理融合引理](../routes/continuation-20261005/REPORT_READABLE_ZH.md#rational-fusion)将六组原配比 $m=1,\ldots,6$、$n_C=4m,n_E=12m$ 的限制扩展到全部非退化整数方向与全部 $t\in\mathbb Q$：原绝对误差证书均有 $\Theta_t(q)\ge L_m>1$。两个退化方向由正性及分布排除。该证明不排除其他阶数、代数无理系数或有符号余项新证书；[旧整数结果](../routes/five-routes-20261005/REPORT_READABLE_ZH.md#route5-fusion)与[旧网格](../routes/method-fusion-20261004/fusion_results.json)作为发展证据保留。
 
 <a id="transport"></a>
 
@@ -80,7 +93,7 @@ $$
 | 输入 | 当前可用结论 | 范围与停点 |
 |---|---|---|
 | [原偶导子单奇素因子](even-single-odd-prime-20261002/README.md) | 原局部系数的全指数单射性 | 原稿的 $2^e p^a$ 范围 |
-| [双奇素因子完整稳定性](../routes/coupled-stability-20261004/THEOREM_ZH.md) | $h\le7\varepsilon$ 与完整 Neumann 尾质量联合，证明原 $T_M(q)=0\Rightarrow q=0$ | $M=2^e p^a r^b$，$e,a,b\ge1$，不同奇素数 $p,r\ge5$ 且 $(p-8)(r-8)>56$；原 $B_2(0)$ 对非零方向非零 |
+| [双奇素因子完整稳定性及事件分离](../routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling) | 原矩形界与全部素数幂反馈联合，$\beta_{p,r}<1$ 时原 $T_M(q)=0\Rightarrow q=0$ | $M=2^e p^a r^b$，$e,a,b\ge1$，不同奇素数 $p,r\ge5$；保留旧范围，新增 $(11,23),(13,17),(13,19)$ 全指数家族 |
 | [辅助矩形全核分类](../routes/exact-continuation-20261004/README.md) | 任意模数核由无锚路径恢复，$\dim\ker\mathcal R_m=1+t-\delta$；$m=105$ 有9维辅助核 | 自由辅助函数不是原 primitive 输入；不能从这个核推出周期关系 |
 | [实际修正余切算子](../routes/exact-continuation-20261004/README.md) | $K_{21}$ 有非实谱，排除该算子的正定自伴化；实际 $K_{105}$ 为24阶可逆矩阵 | 辅助矩形核与实际耦合核不同；有限可逆性不证明全模数结论 |
 
@@ -93,7 +106,16 @@ h\le7\varepsilon,\qquad
 h\le\frac{7\eta}{1-7\delta_{p,r}}.
 $$
 
-所有高幂及混合项已计入，严格余量使 $\eta=0$ 迫使原方向为零。两个奇素因子均不小于17的偶导子被覆盖；$p<r$、$p\ge11$ 时剩余六对，以及含3、5、7的双素数族仍开放，详见[专用接口](../../docs/research-main-direction-action.md#coupled-stability-interface)。常数7在偶 $m$ 的未加 primitive 限制矩形类中可取等；充分门槛失败不等于实际有核。
+旧统一估计将全部反馈按7收费。新[事件分离证明 §2](../routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling)将普通非单位位置按2收费，只对纯素数轨道的坏节点事件追加5。令 $\chi_4(u)=1$ 或 $-1$ 分别对应 $u\equiv1$ 或 $3\pmod4$，并置
+
+$$
+L_p=\mathrm{ord}_r(\chi_4(p)p),\quad L_r=\mathrm{ord}_p(\chi_4(r)r),\qquad
+\beta_{p,r}=2\delta_{p,r}+5\left(\frac1{p(1-p^{-L_p})}+\frac1{r(1-r^{-L_r})}\right).
+$$
+
+完整无穷反馈满足 $\|\pi_U(R_N-I)H\|_\infty\le\beta_{p,r}\varepsilon$；$\beta<1$ 给 $h\le7\eta/(1-\beta)$，原有理余切核等价与反射条件使 $\eta=0\Rightarrow q=0$。因 $\beta\le7\delta$，旧范围全部保留。新增三对的简单有理上界依次为 $859/880,62/63,709/756<1$，覆盖 $(11,23),(13,17),(13,19)$ 的全部指数。
+
+在 $p<r,p\ge11$ 中剩余 $(11,13),(11,17),(11,19)$；含3、5、7、更多奇素因子和奇导子仍不被此证明覆盖。常数7在原未加 primitive 限制矩形类中可取等，事件分离没有改变它。判据失败不等于实际有核，局部单射也不替代原周期行和 saddle 配对。详见[专用接口](../../docs/research-main-direction-action.md#coupled-stability-interface)。
 
 ### 全模数 source 重构与周期敏感分解
 
@@ -115,6 +137,8 @@ $$
 $\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直接覆盖 raw 源，任意原固定 $d\ge2$ 通过 $J_d=(\theta+1)^{2d-4}$ 的精确右因子交织覆盖同一源商。原 $d$、目标及 Euler 核保持。该返回不要求先完成全模数局部首系数单射性。
 
 原关系只能给 $\ell_B(h_q)+\ell_B(s_q)=0$。普通核含边界和 Euler 方向，不能缩成三维齐次模；投影未被证明与其他 saddle monodromy 交换。$D_M$ 只清群代数系数，$\|\Pi_s\|_{\ell^1}<2^{-19}$ 也只界定展开系数。[范围复核](source-retraction-20261004/SCOPE_AUDIT_ZH.md)明确：分量各自的原点全纯性、原 Taylor 算术域、真实连接矩阵尚未建立；群代数和也不是一个合法整数 continuation word。
+
+[全局接法核对](../routes/continuation-20261005/REPORT_READABLE_ZH.md#source-gate)进一步给实际投影展开支持中某个 word 的必要范数下界 $\|\rho(g)\|\ge4718587/5=943717.4$；它不是 CDT 能量下界。对原规范全纯状态 $Bv=v$，应核对 $(B-I)\Pi_0v=[B,\Pi_0]v$ 并排除负幂项，再证明 Taylor 算术及分母。报告的比较 Fuchsian 系统投影为 $\log4-\log z$，说明一般投影原理不足；它不是实际 source 的反例，实际交换子及 saddle 配对尚未算出。
 
 下一步是[保留原规范的周期行、投影算术及全费用接口](../../docs/research-main-direction-action.md#source-retraction-interface)。已有齐次盲区仍适用于 $\Pi_s$；$\Pi_0$ 的恒等项保留原周期敏感性，不与旧定理冲突。
 

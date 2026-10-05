@@ -2,9 +2,11 @@
 
 这里保存阶段性整理和用户提交正文；**一般 $N$ 的当前证明链以[proof/MAIN.md](../proof/MAIN.md)为准；特殊分母有[独立专题](../docs/N12_PROOF_WITH_GAP.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。分类导航见 [archive/](../archive/README.md)；`docs/` 保留问题、特例与兼容入口；可复算的解包材料留在 `experiments/results/`，不改清单受控内容。原 ZIP 经逐项覆盖审计后退役，其 SHA-256 记在下方。
 
-## 当前与历史的分界（2026-10-04 整理）
+<a id="当前与历史的分界2026-10-04-整理"></a>
 
-当前阅读层已同步至 2026-10-04（材料基线 `041f9e4` 加本地完整耦合稿）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
+## 当前与历史的分界（2026-10-05 整理）
+
+当前阅读层已同步至 2026-10-05（既有材料基线 `995355a`，新增五路线续推与完整饱和商精算）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
 
 - [结构方法的发展记录](docs/structural-period-development-2026-10-01.md)：保留旧结构路线的 §§1–27 及 R27–R36，含纠正与桥接边界。
 - [结构方法的阶段接口记录](docs/structural-period-proof-map-2026-10-01.md)：保留旧证明地图的全部数学内容和逐轮验收条件。
@@ -12,6 +14,8 @@
 - [2026-10-04 辅助数算术与共同周期接入](docs/auxiliary-period-intake-2026-10-04.md)：保留旧状态页新增段落，并记录本批清单、路径重组与固定复算的实际范围。
 - [2026-10-04 方法融合接入](docs/method-fusion-intake-2026-10-04.md)：记录饱和有理内部组合、同周期成品融合的有限范围、六份必要原件及两程序重放。
 - [2026-10-04 source、精算与完整耦合接入](docs/source-coupling-intake-2026-10-04.md)：保留原 remote 状态段落、用户两版稿件和本机选定重放范围。
+- [2026-10-05 五路线续推接入](docs/five-routes-intake-2026-10-05.md)：记录新旧数学对象关系、原件哈希、六组完整程序重放及全参数推导的审定边界。
+- [2026-10-05 双变量解析界与完整饱和商精算接入](docs/continuation-intake-2026-10-05.md)：记录22项输入覆盖、矩阵重建、1102个整数残差、全有理融合及重复容器退役。
 - [全部正文、审读与可运行证据](../research/structural-period/README.md)：文件继续保留既有路径，来源指纹不变。
 
 上述两页从提交 `87ca738` 的导航文字整理，增加历史标识、换算相对链接，并补齐两处会误作链接的公式分隔符；数学内容保留。旧 README 和状态页的重复摘要由这两份记录及原稿覆盖，不再重复保存为新的报告。

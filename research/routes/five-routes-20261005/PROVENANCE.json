@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-05",
+  "source_repository": "proffitteoy/Lobachevsky",
+  "source_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "sources": [
+    {
+      "path": "research/routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md",
+      "observed_blob_sha": null,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md"
+    },
+    {
+      "path": "research/routes/coupled-stability-20261004/THEOREM_ZH.md",
+      "observed_blob_sha": "b761317191fec4f2bca7a68bff0f37e1442ae62e",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/routes/coupled-stability-20261004/THEOREM_ZH.md"
+    },
+    {
+      "path": "research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md",
+      "observed_blob_sha": null,
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md"
+    },
+    {
+      "path": "research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md",
+      "observed_blob_sha": "1ffd778c60a08680adcd648a5c5111b8cd5df1dd",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md"
+    },
+    {
+      "path": "research/routes/method-fusion-20261004/fusion_check.py",
+      "observed_blob_sha": "a79afe8215866c0b62419bba645d6d8c96b99657",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/routes/method-fusion-20261004/fusion_check.py"
+    }
+  ],
+  "external_reference": {
+    "title": "NIST DLMF 18.12.7",
+    "url": "https://dlmf.nist.gov/18.12.E7"
+  },
+  "claim_status": "local_derivations_with_proofs_and_exact_checks_not_external_review",
+  "main_conjecture_proved": false,
+  "N12_independence_proved": false,
+  "remote_repository_modified": false,
+  "code_provenance": "checks.py reimplements finite source formulas and adds new tests; not a byte-for-byte copy of source scripts",
+  "artifacts_sha256": {
+    "README.md": "c76a45acafa1eafe88135fd71a1b528257aaf0ca270f8e408e8b91ffbd48d330",
+    "REPORT_ZH.md": "c98f4c31a3399fa212b9ed416b0782341a7c72568c24c170eaf8288e62c217a8",
+    "requirements.txt": "85ec3a16e14a6f6a3ca8d8bc737f2d8b794b8f1ebca8cc3477ff66d2cdbe9224",
+    "checks.py": "f3a78e1c0345c731f919e628383b0f893d314348ad1e66c1e7fd1bd54a0ac540",
+    "results.json": "0e2a53ef7e71f976ddef26b0ba8aa30bf9c86b0cad355bed267aa1aded0ce9e6"
+  }
+}

@@ -1,6 +1,6 @@
 # 当前研究状态
 
-整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04），源重构推导基于 `dafa42d`、接入基线 `df5a77f`。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
+整理：2026-10-05；既有材料基线 `995355a`，五路线续推及后续精算已核对原件并隔离重放。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
 
 ## 目标与原主证明
 
@@ -12,10 +12,10 @@
 
 | 同一对象 | 当前可用的输出 | 尚未完成 |
 |---|---|---|
-| [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 每阶真实分母算法、指定素数幂局部等式；首活跃带使原预算的获胜阶计数为次线性；同对归一化不改善预算；实际初值及 Newton 外插最终非零已补齐 | 指定素数带内的选择性 radical／gcd、原分子与归一化的渐近约消、同一无限子列全费用；无限稀疏子列仍开放 |
-| [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同一商非零、有理 Schur 证书；已核实强常数约 7.437563 的二次衰减适用，其余嵌入只付线性高度；实际上半带两层递归 | 完整 scalar 分母的二次上界仍缺；新增 prime-mass 必要二择要求小素数正 Smith 与 cutoff 外共同理想合计付出相应三次质量，不能删掉任一项 |
-| [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 本地组合稿给出原周期、关系下非零、继承 Schur 界与本商完整二次分母上界；有限接口重放通过 | 充分的真实共同理想约消或更强解析界；构造级推导尚无外部独立审定，不补原商分母缺口 |
-| [全局 source 与局部耦合](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 闭合与统一规范源重构；周期敏感基点投影；明确双奇素因子范围内原 d=2 局部系数单射 | 原规范周期行与 saddle 配对、分量算术 Taylor、单一整数 word、共同可用叶及全部 CDT 费用；局部系数与原周期关系保持区分 |
+| [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 原初值、最终非零、局部算法、稀疏获胜阶限制；N=12 带内一重／二重约消质量必须至少约82.67%／65.34% | 这些渐近必要条件未排除无限稀疏子列；仍需同阶全部有限处及归一化成本 |
+| [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商强 Schur 率约7.437563；原 n=1 实例精确识别 cutoff 29 外全部分母范数，局部边界耦合判据 | 全阶 scalar 二次分母仍缺；必要 prime-mass 二择和所有新素数费用继续保留 |
+| [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 每个固定偶 M 的双变量界；N=12 安全率约30.444272、极限保证率约31.025517；完整364维固定商精算已完成 | 固定 n=1 净证书对数约14878.401709>0；仍需同商无限子列真实约消，不补原商或 Jacobi/tensor 缺口 |
+| [全局 source 与局部耦合](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | source 闭合、统一重构与投影；新事件判据覆盖原范围及 (11,23)、(13,17)、(13,19) 全指数家族 | 原周期行与 saddle 配对、算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
 | [辅助矩形与修正余切](routes/exact-continuation-20261004/README.md) | 矩形系统任意模数的完整核及有理基；m=105 核恰九维；实际 K21 无正定自伴内积的精确证书，K105 可逆 | 稳定性判据未覆盖范围的完整 corrected coupling；全模数实际系数单射性。辅助核不等于实际余切核，不排除非对称方法 |
 | [完整 Schur／Jacobi 算术](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、真实共同因子；tensor 同一原商的无截断精算与完整分母公式 | 固定关系方向的足够约消与本族全嵌入证书；十四个有限精算样本不提供无限估计 |
 | [共同周期／moving 辅助数](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同 Apéry 周期、多源 PV／Wronskian 独立性；trace 与低 type logs；精确 transport 费用；实际 x-Hankel 非零与完整整数化 | 原关系带来的全局解析优势、合法单值 maps 和能量；原十五行及明确稀疏单 period 族受同 rank 基线支配 |
@@ -31,14 +31,15 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 
 ## 证据与限制
 
-本次重放十四个完整 tensor 辅助数哈希、实际余切两项行列式、source 重构九组核验及耦合34项符号断言；环境差异与未重放范围见[本批记录](../history/docs/source-coupling-intake-2026-10-04.md)。之前[方法融合](../history/docs/method-fusion-intake-2026-10-04.md)与[五包核验](../history/docs/auxiliary-period-intake-2026-10-04.md)不再重复执行。原稿、程序、冻结证据和来源保留原路径；本地复算不独立审定全阶数学。
+本轮[五路线验证器](routes/five-routes-20261005/checks.py)的六组检查已在外部隔离副本完整重放，除 Python 版本外全部结果字段一致；原件哈希、五个冻结来源及量词限制见[接入记录](../history/docs/five-routes-intake-2026-10-05.md)。后续[双变量与精算包](routes/continuation-20261005/REPORT_READABLE_ZH.md)的两个验证器及矩阵重建也已通过，1102个整数残差全零，精确结果与冻结记录一致；[新接入记录](../history/docs/continuation-intake-2026-10-05.md)保存来源及可复算布局。融合限制已覆盖六组固定阶数的全部整数方向与全部有理系数，未覆盖所有阶数或代数无理系数。之前的[source／tensor](../history/docs/source-coupling-intake-2026-10-04.md)、[方法融合](../history/docs/method-fusion-intake-2026-10-04.md)和[五包核验](../history/docs/auxiliary-period-intake-2026-10-04.md)保留原证据，不重复执行。本地复算不独立审定全阶数学。
 
 - 有限核验、固定精度自动性、矩阵非退化和等价改写均不证明点值无关。
 - 指定实周期关系不能作 Galois 共轭，也不能免费运输成有限处零关系。
-- 原 Rodrigues 的稀疏获胜阶限制不排除无限稀疏子列；整个整数的高度收费未解决选带费用。
+- 原 Rodrigues 的稀疏获胜阶限制与平方约消质量门槛均不排除无限稀疏子列；整个整数的高度收费未解决选带费用。
+- 饱和商解析界的提升属于同一新商；固定模型常数及原六组融合限制不外推到其他对象或全部阶数。
 - Mellin 的压缩满秩只限制参考 Jacobi 边界修正的直接移植；Brown cofactor module 的费用仍不能冒充该商的 scalar 分母。
 - 全字词的齐次盲区与固定有限探针目录的有理盲区有不同量词；均不是主猜想反例。双奇素因子稳定性在写明范围内已接通 corrected coupling；其余范围及全局配对仍开放。
-- 新 Pi_s 仍杀掉齐次周期方向；Pi_0 保留它。群代数重构不等于单一合法 continuation word，系数范数不等于解析或能量界。
+- 新 Pi_s 仍杀掉齐次周期方向；Pi_0 保留它。群代数重构不等于单一合法 continuation word，系数范数不等于解析或能量界；实际展开 word 的范数下界943717.4也不是 CDT 能量下界，比较反例不是实际 source 反例。
 
 ## 原追加节的历史位置
 

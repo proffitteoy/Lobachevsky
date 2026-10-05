@@ -1,5 +1,9 @@
 # 文献导读与核查记录
 
+**2026-10-05 双变量与精算续推来源：** [新阅读版](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md#evidence)仍引用既有 [DLMF §18.12](https://dlmf.nist.gov/18.12) 的生成约定；乘积域几何、双变量截断、全有理格引理和整数证书由提交正文提供。来源 Git blob 与包内哈希已核对，未新增外部文献全文审读或优先权调查；不升级引用数据库和 PDF 清单的审定状态。详见[接入记录](../history/docs/continuation-intake-2026-10-05.md)。
+
+**2026-10-05 五路线续推来源：** [阅读版 §4](../research/routes/five-routes-20261005/REPORT_READABLE_ZH.md#route4-saturated)引用既有 NIST DLMF 的 [18.12.7](https://dlmf.nist.gov/18.12.E7) 作为 Chebyshev 生成公式来源；尾界、试探空间、Schur 证书与分母接法由提交正文推导。本机只审读报告并重放其有理核恒等式及有限证书，没有独立审读该网页全文或调查优先权，不扩充已核实 PDF 清单或升级文献审读状态。具体边界见[接入记录](../history/docs/five-routes-intake-2026-10-05.md)。
+
 **2026-10-04 tensor Jacobi 核验：** [新辅助数正文与核验范围](../research/routes/tensor-jacobi-20261004/verification-summary.md)使用既有 NIST DLMF 条目的 [Table 18.3.1](https://dlmf.nist.gov/18.3) 与 [§18.9](https://dlmf.nist.gov/18.9)，核对 Jacobi/Legendre norm、首项系数及递推规范化；压缩 determinant、log 端点控制和完整分母因子在项目正文独立证明。未新增外部 PDF，未声称这些公式证明原猜想。
 
 **N=12 新报告对既有文献的使用：** [2026-09-23 接收记录](../history/docs/research-intake-n12-2026-09-23.md)引用现有 [SZ25] 的 Table 2／Guillera–Rogers 归一化及 [CDT25] Theorem 2.1 的条件。报告列明其核查范围；本轮整合没有把这些较广的核查声称追加为本仓库已独立审读的 PDF 范围，也没有新增外部文献条目。

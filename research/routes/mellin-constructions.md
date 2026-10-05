@@ -1,6 +1,6 @@
 # 合流矩与二维 Mellin：构造、证书及剩余接口
 
-更新：2026-10-04。目标始终是一般有理角的 Milnor 猜想 B。固定偶分母 $M=2h$ 和不随逼近阶数改变的非零有理方向 $q$；$n,m$ 是辅助构造的阶数。以下族各有自己的有限和、误差和分母，原 [Rodrigues 主证明](../../proof/MAIN.md)的收尾仍见 [BLOCKER](../../proof/BLOCKER.md)。
+更新：2026-10-05。目标始终是一般有理角的 Milnor 猜想 B。固定偶分母 $M=2h$ 和不随逼近阶数改变的非零有理方向 $q$；$n,m$ 是辅助构造的阶数。以下族各有自己的有限和、误差和分母，原 [Rodrigues 主证明](../../proof/MAIN.md)的收尾仍见 [BLOCKER](../../proof/BLOCKER.md)。
 
 来源是[合流矩阅读版](../../history/submissions/2026-09-30/CONFLUENT_MELLIN_READABLE.md)、[无限阶续推原稿](../../experiments/results/2026-09-30-infinite-continuation/REPORT_ZH.md)及[二维 Mellin 原稿](../../experiments/results/2026-09-30-pascal-mellin/REPORT_ZH.md)。下述全阶结论属于提交稿推导；本机有限复算的范围单列于[实验索引](../../experiments/README.md)。
 
@@ -226,6 +226,25 @@ $$
 
 [平方压缩边界](../structural-period/mellin-compression-boundary-20261003/README.md)证明参考 Cauchy 逆的最小共同分母仅含 $M$ 的素因子；实际正权的平方压缩缺陷则严格正定、满秩 $n^2$。参考 Jacobi 的线性秩边界修正不能原样用于实际 $\Delta$；低位移秩、其他分解、近似或真实约消仍开放。平方根矩没有被当成原域代数矩阵，该结果也不提供特征值大小或新素数总量界。
 
+<a id="mellin-new-prime-coupling"></a>
+
+[五路线续稿 §1](five-routes-20261005/REPORT_READABLE_ZH.md#route1-mellin)在 $K=\mathbb Q(\sqrt3)$、$M=12$、$q=(1,-2)$、原内部 $n=1,m=0$ 上给出精确实例。固定与融合稿相同的 $R=-1+3\sqrt3t-t^2$、$D=t^4-t^2+1$、$S=2+3\sqrt3t-t^2-3\sqrt3t^3+3D$，有 $RS\equiv24\pmod D$。完整 $4\times4$ 有限矩阵及一维内部给同一原商 $b=\Gamma/\Delta$；显示分母的素数均不超过29，但其真实分母范数在 $p>29$ 的全部部分恰为
+
+$$
+R_{\rm new}=150819738738130948176790998711171766745102395667,
+\qquad \log R_{\rm new}\approx108.6324145.
+$$
+
+精确整数 gcd 核验表明该数与显示小素数及 $N\Gamma$ 的最简分子均互素，坐标分母也互素；无需分解该合数。这里用范数互素作为无共同素理想的充分证书，没有把一般有理范数 gcd 当作共同理想范数。实例仅否定归一化新素数会自动消失的接法，不给全阶下界。
+
+一般固定阶在离散赋值环中，若内部具有单位补块、剩余非单位标量为 $d$，完整边界耦合为 $E,u,v$，则
+
+$$
+b=\det E-\frac{v^t\operatorname{adj}(E)u}{d}.
+$$
+
+若所有边界数据整且耦合量为单位，真实极点阶恰为 $v(d)$；若 $v(d)=1$ 且耦合量模最大理想为零，则该处分母消失。内部 Smith 赋值必须与边界对实际局部核的耦合一起检查。
+
 专用量词与完整门槛维护在[推进接口](../../docs/research-main-direction-action.md#mellin-schur-interface)，不会覆盖上方旧族或一般滤波族的验收式。
 
 ### 正基线不能当作真实成本下界
@@ -275,6 +294,88 @@ $$
 
 关系只在指定嵌入假定；该处 $b_n^{\rm sat}=\det S_{{\rm sat},{\rm id}}>0$。Schur 变分式和原有扰动界使本商继承原 $B_s,C_s$，因此 $\log|b_n^{\rm sat}|\le-C_*n^2+o(n^2)$、其他嵌入界的对数为 $O_{M,q}(n)$，其中 $C_*=4\log2+16G_{\rm Cat}/\pi$。这给至少此速度的衰减保证，未确定新族的精确衰减常数。
 
+<a id="saturated-direct-certificate"></a>
+
+### 同一饱和商的直接 Chebyshev 界与有理证书
+
+[五路线续稿 §4](five-routes-20261005/REPORT_READABLE_ZH.md#route4-saturated)使用本节原有截断和同一个 $b_n^{\rm sat}$。对每个 $D$ 的根 $z$，选择 $w_z=2z-1+\sqrt{(2z-1)^2-1}$ 的 $|w_z|>1$ 分支，并令 $\rho_*=\min_z|w_z|>1$。Chebyshev 尾界给次数 $\ell$ 的实试探多项式，误差不超过 $C_F\rho_*^{-(\ell+1)}$。其系数仅用于 Hilbert 空间估计，不进入辅助数或改变原系数域。
+
+对边界 $x^{Mj}$ 选 $\ell_j=d_n-1-Mj$，$y$ 边界对称，常数边界用 $\ell_0=d_n-1$。加权误差变为 $DS\,x^{2Mj}(R/D-P_{\ell_j})^2$；Schur 比较与 Hadamard 界给
+
+$$
+\det S_n\le K_0^{2n+1}\rho_*^{-2[(2n+1)d_n-Mn(n+1)]},
+\qquad \log b_n^{\rm sat}\le-2M\log\rho_*\,n^2+O_{M,q}(n)
+\quad(\xi_q=0).
+$$
+
+这是本商的衰减保证，未证明它是精确渐近率。对上述固定 $M=12,q=(1,-2)$ 模型，$d_n=12n+7$，$\rho_*\approx2.65922705863510$，保证率由继承的约7.437563提高到 $24\log\rho_*\approx23.47285202656$。
+
+在这个固定模型取保守 $\rho=5/2$，两实嵌入都有 $0<DS\le7$、$C_F<65$，可用 $K_0=29575$。由完全有理的椭圆外和 Schur trace 证书，关系嵌入及另一嵌入分别满足
+
+$$
+0<b_n^{\rm sat}\le B_n:=29575^{2n+1}(2/5)^{24n^2+28n+14},\qquad
+|\sigma b_n^{\rm sat}|\le C_n:=433^{2n+1}.
+$$
+
+因此可直接核验同对象净量 $\mathcal Q_n^{\rm sat}=N\mathfrak d_K(b_n^{\rm sat})B_nC_n$。保守二次率为 $24\log(5/2)\approx21.990977565$；真实分母若使某阶净量小于1，即可反证这个固定关系方向。该一变量证书继续有效；下节补齐同一饱和商的双变量界及完整 $n=1$ 精算。上方原内部的 $4\times4$ 分母不能替代新商的分母；这些有理常数依赖本模型，不能用于其他方向或 Jacobi/tensor 辅助数。
+
+<a id="saturated-bivariate-certificate"></a>
+
+### 同一商的双变量解析界：任意固定偶分母
+
+[续推定理 §2](continuation-20261005/REPORT_READABLE_ZH.md#saturated-bivariate)直接使用本节完整双变量内部。固定偶 $M\ge4$、原域和合法非零方向，在闭乘积 Bernstein 椭圆 $E_\varrho^2$ 上逼近 $R(xy)/D(xy)$。定义
+
+$$
+\gamma_M=1+2\sin\frac\pi{2M},\qquad
+\varrho_M=\gamma_M+\sqrt{\gamma_M^2-1},\qquad
+\alpha_M=\frac{\gamma_M+1}{2},\qquad
+\mathscr C_M=2M\log\frac{\varrho_M^2}{\alpha_M}.
+$$
+
+每个 $1<\varrho<\varrho_M$ 的闭乘积域都避开 $D(xy)$ 的全部单位根极点。双变量矩形截断属于原允许空间；加权误差仍精确变为 $DS(BR/D-P)^2$。令 $a_\varrho=(\varrho+\varrho^{-1}+2)/4$，Schur 比较和 Hadamard 给
+
+$$
+\det S_{n,\sigma}\le K_\varrho^{2n+1}
+\varrho^{-2(2n+1)d_n}a_\varrho^{2Mn(n+1)}.
+$$
+
+因此指定关系嵌入中，对每个 $\varepsilon>0$，
+
+$$
+\log b_n^{\rm sat}\le-(\mathscr C_M-\varepsilon)n^2+O_{M,q,\varepsilon}(n),
+\qquad \limsup_{n\to\infty}n^{-2}\log b_n^{\rm sat}\le-\mathscr C_M.
+$$
+
+这是保证上界；临界域可能触及极点，不能声称边界处固定 $O(n)$ 界或真实渐近常数。其余嵌入保留周期残差，仍只付 $O_{M,q}(n)$ 的对数高度。实试探系数不进入代数辅助数，未扩展系数域。
+
+对 $N=12$，取合法域内部的 $\varrho=2$，安全二次率为 $24\log(32/9)\approx30.4442718111$；极限保证率约 $31.0255170968$。该安全率适用每个合法固定方向。[显式输入 §3.2](continuation-20261005/REPORT_READABLE_ZH.md#n12-certificates)对可能关系 $q=(a,b)$、$Q=|a|+|b|$ 给 $S=S_0+4QD$ 和 $d_n=12n+7$。下节精算仍使用旧 $q=(1,-2),S=S_0+3D$；两个正则化的商分别核算。
+
+固定旧模型另有完全有理证书
+
+$$
+K=46976204800000000000000,\qquad
+B_n^{(2)}=K^{2n+1}2^{-(48n^2+52n+14)}(9/8)^{24n^2+24n},
+$$
+
+$$
+B_n^{(1)}=29575^{2n+1}(2/5)^{24n^2+28n+14},\qquad
+C_n=433^{2n+1},\qquad
+\mathcal Q_n^{\rm sat}=N\mathfrak d_K(b_n^{\rm sat})
+\min(B_n^{(1)},B_n^{(2)})C_n.
+$$
+
+两种解析证书均控制同一个旧商；大常数只影响线性项及小阶，$n=1$ 仍采用较小的旧证书。
+
+<a id="saturated-exact-certificate"></a>
+
+### 完整 364 维构造的固定阶真实分母
+
+[完整精算 §4](continuation-20261005/REPORT_READABLE_ZH.md#saturated-exact)固定旧 $q=(1,-2)$、$S=S_0+3D$、$n=1,d=19$。内部361维、边界3维，交换对称内部190维、反对称内部171维。边界换基行列式平方为4，内部因子抵消，所以原完整商恰为 $b_1=b_+b_-/4$。用精确线性方程求 Schur 商，无需直接展开大行列式。
+
+本机从定义重建两个整数矩阵，全部整数条目与冻结证据相同；551个二次域方程的1102个整数残差均为零，完整商非零。二次域本原坐标的分母理想公式与 Smith 公式一致。完整真实分母范数有6467位，$\log N\mathfrak d_K(b_1)=14889.7806303564$；较小的旧证书给 $\log\mathcal Q_1^{\rm sat}=14878.4017093032>0$，严格大于1由整数比较验收，尚无矛盾。
+
+剔除全部 $p\le45$ 后，完整分母范数的对数仍为 $14585.2078997411$；两分块的大素数部分互素，乘积精确等于完整商该部分，没有跨分块约消。完整坐标、矩阵、解和验证器见[证据收据](continuation-20261005/INTAKE_REPLAY.json)和[接入／复算记录](../../history/docs/continuation-intake-2026-10-05.md)。这只是固定阶、固定方向结果，不是全阶下界，不排除无限稀疏获胜子列。
+
 ### 完整二次分母及真正停点
 
 用连续 Hilbert 张量 $H$ 左归一化新内部矩；固定宽度末 $w$ 列清整。令 $a_n=\operatorname{lcm}(1,\ldots,2d_n-1)^2$。未截断交叉投影本来为整系数，$a_n$ 清掉全部上方 $s$ 行。真实整数行列式 $U_n,V_n$ 给出
@@ -292,9 +393,9 @@ $$
 C_{\rm arith}=8rM+4rwM^2\log2+M^2\sum_\sigma\log B_\sigma.
 $$
 
-它是本新商的上界，没有推出原冻结 Mellin 商的二次分母界。冻结算例中该粗系数约 $7140.466539$，继承解析保证约 $7.437563$；当前证书没有给矛盾。这两个数字分别是分母上界和衰减保证，不能反向推出真实分母下界或最强解析速度。
+它是本新商的上界，没有推出原冻结 Mellin 商的二次分母界。冻结算例中该粗系数约 $7140.466539$；同一饱和商的双变量安全率约 $30.444272$、临界 limsup 保证率约 $31.025517$，已强于一变量保证率约 $23.472852$ 与继承率约 $7.437563$，但当前粗分母上界仍没有给矛盾。上述算术常数是分母上界，解析常数是衰减保证，不能反向推出真实分母下界或最强解析速度。
 
-接续工作须对同一 $V_n,a_n^sU_n$ 给足够强的实际共同理想约消，或给更强且与本成本合账的全嵌入解析界，达到[饱和融合接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。有限因子化核验未计算完整行列式或其真实最小分母，范围见[核验记录](../../history/docs/method-fusion-intake-2026-10-04.md)。
+接续工作须对同一 $V_n,a_n^sU_n$ 给足够强的实际共同理想约消，与已补齐的本商直接解析界合账；也可继续提高全嵌入界，达到[饱和融合接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。旧结构核验的有限边界见[原核验记录](../../history/docs/method-fusion-intake-2026-10-04.md)；上节已补齐完整 $n=1$ 商的真实分母，下一步仍须给无限子列估计。
 
 ## 其他已审计的迁移接口
 

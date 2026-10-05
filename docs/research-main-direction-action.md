@@ -1,6 +1,6 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-04；材料基线 `041f9e4` 加本地完整耦合稿（2026-10-04）。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
+整理：2026-10-05；既有材料基线 `995355a`，已接入五路线续推、双变量解析界、完整饱和商精算及隔离复算。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
 
 ## 共同输入与验收规则
 
@@ -17,6 +17,15 @@
 **需要输出。** 对原共同整数在指定移动素数带内证明选择性 radical／算术导数 gcd 估计，明确它如何改善原完整分子的真实模平方约消；再联合其余素数层、[归一化分子](../research/structural-period/normalizer-cancellation-20261003/README.md)、小素数及全部嵌入，在每个可能关系方向的同一子列取得下文原 Rodrigues 净量。整个整数的高度上界收费过宽，不能直接当作足够小的带内费用。
 
 **子列限制。** [首活跃带定理](../research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)对固定偶数 $M\ge10$ 已证 $\#\{m\le X:\mathcal N_m(q)<1\}=O_{M,q}(X^{3/4})$。一般完成命题仍须覆盖全部固定对象；该范围的原获胜子列必须稀疏，尚未被排除。[同对归一化不变量](../research/structural-period/normalization-invariant-20261003/README.md)只限制搬运原嵌入界的同一系数对：准确计入共同理想后，同乘标量不改善预算。非比例新行、新族或更强余项必须重新证明完整证书。
+
+**N=12 的必要质量门槛。** [原完整尾和的平方约消结果](../research/routes/rodrigues-arithmetic.md#n12-square-cancellation)将可能关系方向的首活跃权固定为1。沿无界获胜子列，在 $T_m/2<p\le T_m$、$T_m=24m+2$ 中定义总质量 $S_m$、$p\mid F_{m,p}$ 的质量 $S_{1,m}$、$p^2\mid F_{m,p}$ 的质量 $S_{2,m}$，均按 $\log p$ 加权，必须满足
+
+$$
+\liminf S_{1,m}/S_m\ge1-\log2/4,\qquad
+\liminf S_{2,m}/S_m\ge1-\log2/2.
+$$
+
+新贡献若要排除原证书的全部无界子列，须对所有充分大阶或所有候选子列严格阻断这些必要条件；若构造获胜子列，则满足它们仍须核算其余全部有限处。旧六阶无平方约消仅是有限核对。
 
 新有理增广 Padé、[跨阶转移](../research/structural-period/affine-transfer/AFFINE_N_TRANSFER_AND_RECESSIVE_TEST_ZH.md)和[RH 接口](../research/structural-period/rh-interface/STAR_RH_NORMALITY_INDEPENDENT_REVIEW_ZH.md)继续是不同构造；实际衰减子空间、连接泛函及各自范数门槛尚未闭合。
 
@@ -36,7 +45,16 @@
 
 **已完成范围。** [稳定性原稿](../research/routes/coupled-stability-20261004/THEOREM_ZH.md)证明：不同奇素数 $p,r\ge5$、$(p-8)(r-8)>56$ 时，所有 $M=2^e p^a r^b$、$e,a,b\ge1$ 的原 $T_M(q)$ 在有理方向上单射，原 $d=2$ 的 $B_2(0)$ 非零。它使用全部 $p^i r^j$ 耦合，没有截断无穷 Neumann 级数。
 
-**可交付扩展。** 对未覆盖的原 primitive 输入，建立严格稳定性余量，或用实际耦合结构直接证明单射。$p<r$、$p\ge11$ 的未覆盖对为 $(11,13),(11,17),(11,19),(11,23),(13,17),(13,19)$；含3、5、7以及更多奇素因子的家族另需估计。奇导子转换须另证。无 primitive 限制、偶 $m$ 的矩形 sup 常数7已可取等；更好的受限输入界须明确它使用的额外结构。$7\delta\ge1$ 只表示该充分估计未通过。
+**新增已完成范围。** [坏节点事件分离 §2](../research/routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling)保留同一 $T_M$、原反射条件和全部无穷反馈。定义 $\chi_4(u)=(-1)^{(u-1)/2}$、$L_p=\mathrm{ord}_r(\chi_4(p)p)$、$L_r=\mathrm{ord}_p(\chi_4(r)r)$，有
+
+$$
+\beta_{p,r}=2\frac{p+r-1}{(p-1)(r-1)}+
+5\left(\frac1{p(1-p^{-L_p})}+\frac1{r(1-r^{-L_r})}\right).
+$$
+
+$\beta<1$ 即给同一全指数单射性，且 $\beta\le7\delta$ 保留旧范围。$(11,23),(13,17),(13,19)$ 的有理上界依次为 $859/880,62/63,709/756<1$，三组家族不再列为待证。
+
+**可交付扩展。** 对未覆盖的原 primitive 输入建立严格余量或直接结构证明。$p<r,p\ge11$ 仍未覆盖 $(11,13),(11,17),(11,19)$；含3、5、7、更多奇素因子以及奇导子另需论证。常数7本身没有改善，事件分类利用了反馈位置和相位；$\beta\ge1$ 仅表示这条充分估计未通过。
 
 **接回全局的责任。** $T_M(q)$ 是局部系数，原周期关系不是 $T_M(q)=0$ 的假设；还需原规范 source 的实际 saddle 配对、合法整数 word 和全 CDT 费用。无条件局部非零不允许把未知周期关系作 Galois 共轭。
 
@@ -56,7 +74,7 @@ $$
 
 **需要输出。** 控制原规范分量在同一实际路径上的周期行及 saddle 配对；若使用原关系，须只使用两项之和为零，不能单独将其一设零。还需建立实际采用的分量在原点全纯、其 Taylor 系数所在数域及真实分母 profile，必要扩域支付全部嵌入和新增有限处。
 
-最终给合法的同一整数 continuation word、全部函数的共同可用叶、全嵌入余项、实际换叶后完整分母及能量，满足所引用 CDT／整数范数判据。$D_M$ 只清群词前的有理系数；$\|\Pi_s\|_{\ell^1}<2^{-19}$ 不控制实际 monodromy 矩阵、解析小量或正预算。上述新增结构不自动填补这些输入。
+最终给合法的同一整数 continuation word、全部函数的共同可用叶、全嵌入余项、实际换叶后完整分母及能量，满足所引用 CDT／整数范数判据。$D_M$ 只清群词前的有理系数；$\|\Pi_s\|_{\ell^1}<2^{-19}$ 不控制实际 monodromy 矩阵、解析小量或正预算。[本轮实际投影检查](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md#source-gate)证明某个实际展开 word 满足 $\|\rho(g)\|\ge4718587/5$，未给 CDT 能量下界。先核对 $(B-I)\Pi_0v=[B,\Pi_0]v$、负幂及 Taylor 算术；实际高三矩交换子尚未计算。比较系统的投影为 $\log4-\log z$，只否定一般投影自动保全纯的接法，不是实际 source 反例。
 
 ## 保留的 dense、Euler 与 Brown 接口
 
@@ -259,6 +277,8 @@ $$
 
 这条门槛只属于该 $m=0$ 商。一般 $m$、旧扩域族及 Brown 双线性共同模仍使用各自证书。
 
+**新素数及实际耦合。** [固定 $n=1$ 原商](../research/routes/mellin-constructions.md#mellin-new-prime-coupling)已精确保留 cutoff 29 外的全部分母范数；它们没有自动约消。若通过内部 Smith 核研究收益，须在每个相关离散赋值环检查边界耦合量 $v^t\operatorname{adj}(E)u$，与内部非单位标量 $d$ 一起决定 $b=\det E-v^t\operatorname{adj}(E)u/d$ 的真实极点。该有限实例不能转为全阶下界，内部总赋值或正定性也不替代耦合检查。
+
 **必须计入。** 精确式 $N\mathfrak d_K(\Gamma/\Delta)=|N\Delta|/N(\Gamma,\Delta)$ 中，$\Delta$ 分子的全部新素数，包括显示 cutoff 外素数；共同分式理想须逐素理想处理，不能用有理范数 gcd 代替。[上半带](../research/structural-period/mellin-upper-half-recursion-20261003/README.md)的真实式为
 
 $$
@@ -302,7 +322,7 @@ $$
 
 **固定对象。** 使用[饱和构造的完整输入](../research/routes/mellin-constructions.md#saturated-interior)，保持原域、固定非零方向、原边界周期；取本稿的 $d_n$、$U_n,V_n,a_n$ 及 $b_n^{\rm sat}=V_n/(a_n^sU_n)$。报告给出关系下严格正性、继承的原 $B_s,C_s$ 及本商完整二次分母上界；构造级组合尚无外部独立审定，有限接口已重放。
 
-**需要输出。** 对每个固定可能关系方向，在同一无界子列证明
+**需要输出。** 使用下式继承证书或下文适用的本商直接证书，对每个固定可能关系方向，在同一无界子列证明
 
 $$
 \frac{|N_{K/\mathbb Q}(a_n^sU_n)|}
@@ -310,9 +330,41 @@ $$
 B_sC_s^{r-1}\longrightarrow0.
 $$
 
-沿用继承的 $C_*$ 时，充分输入为同一子列 $\log N\mathfrak d_K(b_n^{\rm sat})\le(C_*-\varepsilon)n^2$；也可提供更强的实际 Schur 界，同时保留其他嵌入及全部有限处。当前粗上界未达到该门槛。原商 prime-mass 定理的内部和分子分母未改，不自动迁移到本新商。
+**已补齐的直接解析输入。** [同商双变量定理](../research/routes/mellin-constructions.md#saturated-bivariate-certificate)对每个固定偶 $M\ge4$、原域及合法固定方向给
 
-**成品融合的单独接口。** 原稿给 Rodrigues 和 C/E Apéry 两个成品的同周期归一化。对 $b_t=t b_R+(1-t)b_A$、$t\in\mathcal O_K$，各嵌入误差必须按 $|\sigma t|\varepsilon_{R,\sigma}+|1-\sigma t|\varepsilon_{A,\sigma}$ 计入，再与同一个非零 $b_t$ 的完整分母理想合账。原稿有界整数网格只提供有限比较；它没有证明全阶失败。
+$$
+\mathscr C_M=2M\log(\varrho_M^2/\alpha_M),\quad
+\varrho_M=\gamma_M+\sqrt{\gamma_M^2-1},\quad
+\gamma_M=1+2\sin\frac\pi{2M},\quad\alpha_M=(\gamma_M+1)/2,
+$$
+
+$$
+\log b_n^{\rm sat}\le-(\mathscr C_M-\varepsilon)n^2+O_{M,q,\varepsilon}(n)
+\quad\text{对每个 }\varepsilon>0.
+$$
+
+其他嵌入仍为线性对数高度。新贡献若在同一无界子列给 $\log N\mathfrak d_K(b_{n_j}^{\rm sat})\le(\mathscr C_M-\eta)n_j^2$、固定 $\eta>0$，即可用 $\varepsilon<\eta$ 合账。边界处只采用 limsup／任意 $\varepsilon$，不直接使用固定边界 $O(n)$ 界。原商 prime-mass 定理不自动迁移。
+
+$N=12$ 在合法乘积域内取 $\varrho=2$，安全率 $24\log(32/9)\approx30.444272$，临界保证率约31.025517；适用所有合法固定方向。可能关系 $q=(a,b)$ 取 $S=S_0+4QD$，$Q=|a|+|b|$，得 $d_n=12n+7$；下述固定旧模型仍取 $S=S_0+3D$，不能混用真实分母。
+
+固定旧 $q=(1,-2)$ 模型有可立即使用的完全有理证书
+
+$$
+K=46976204800000000000000,\quad
+B_n^{(1)}=29575^{2n+1}(2/5)^{24n^2+28n+14},\quad
+B_n^{(2)}=K^{2n+1}2^{-(48n^2+52n+14)}(9/8)^{24n^2+24n},
+$$
+
+$$
+C_n=433^{2n+1},\qquad
+\mathcal Q_n^{\rm sat}=N\mathfrak d_K(b_n^{\rm sat})\min(B_n^{(1)},B_n^{(2)})C_n.
+$$
+
+[完整364维原构造精算](../research/routes/mellin-constructions.md#saturated-exact-certificate)已完成 $n=1$ 商的计算，方法为对称分块及精确 Schur 求解；两种分母公式一致，1102个整数残差全零。$\log N\mathfrak d_K(b_1)\approx14889.780630$，用较小旧证书得 $\log\mathcal Q_1^{\rm sat}\approx14878.401709>0$；cutoff45外两分块无跨块约消。新贡献仍须给同一个 $V_n,a_n^sU_n$ 的真实共同理想约消及无限子列门槛。粗上界约7140.466539未过关；固定阶大费用不是全阶下界，原 $4\times4$ 商不能配用这里的解析率。
+
+**成品融合的单独接口。** 对 $b_t=t b_R+(1-t)b_A$，各嵌入误差按 $|\sigma t|\varepsilon_{R,\sigma}+|1-\sigma t|\varepsilon_{A,\sigma}$ 计入，再与同一个非零 $b_t$ 的完整分母合账；选择系数须写明系数域及全部高度。
+
+**六组原配比的全有理限制。** [有理融合引理 §5](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md#rational-fusion)对 $m=1,\ldots,6$、$n_C=4m,n_E=12m$，在全部 $(q_1+q_5)(q_1-q_5)\ne0$ 的整数方向与全部 $t=u/v\in\mathbb Q$ 上证明 $\Theta_t(q)\ge L_m>1$。本原系数 $(u,v-u)$ 的伴随矩阵整除给 $N\mathfrak d(z_t)\ge vD/\gcd(vD,R)\ge D/\gcd(D,R)$；方向高度由分母与误差下界抵消，未扩大扫描。两个退化方向已有正性／分布排除。继续增加这六组的有理 $q,t$ 搜索范围不能改善原证书；新输入须改变阶数、使用代数无理系数并完整收费，或给实际有符号余项相消的新证书。不覆盖全部 $m$。
 
 在离散赋值环中，令 $y=b_A$、$\delta=b_R-b_A$。若 $v(y)<0$ 且 $v(\delta)>v(y)$，所有整 $t$ 都不能消掉这个主极点；可消处的有限 CRT 同余解仍须控制全部嵌入的系数高度。新贡献应给新的系数与阶数选择规则及完整获胜证书，不能只扩大原小网格。
 
