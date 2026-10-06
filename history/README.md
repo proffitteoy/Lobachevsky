@@ -4,10 +4,11 @@
 
 <a id="当前与历史的分界2026-10-04-整理"></a>
 
-## 当前与历史的分界（2026-10-05 整理）
+## 当前与历史的分界（2026-10-06 整理）
 
-当前阅读层已同步至 2026-10-05（接入前项目基线 `57073ba`，新增公共行核格、整基边界理想与原内部块递推）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
+当前阅读层已同步至 2026-10-06（接入前项目基线 `45c04b0`，新增原 source 返回、无损共振滤波、完整 B 配对公式及限定输入评价，核格与块递推结果保持）；现行结论按方法维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文的“当前”“下一步”均属于相应历史阶段。
 
+- [2026-10-06 source 三轮接入](docs/source-three-intake-2026-10-06.md)：必要前置、完整返回、滤波与完整 B 公式、限定输入评价；来源、719项精确检查和重复容器退役。
 - [结构方法的发展记录](docs/structural-period-development-2026-10-01.md)：保留旧结构路线的 §§1–27 及 R27–R36，含纠正与桥接边界。
 - [结构方法的阶段接口记录](docs/structural-period-proof-map-2026-10-01.md)：保留旧证明地图的全部数学内容和逐轮验收条件。
 - [2026-10-03 目录追加的阶段说明](docs/structural-period-stage-notes-2026-10-03.md)：保留原初值、归一化、素数带、Mellin Schur 及其强率定位等追加记录；当前页按对象维护。

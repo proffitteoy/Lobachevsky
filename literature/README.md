@@ -1,5 +1,8 @@
 # 文献导读与核查记录
 
+**2026-10-06 本地 source 三轮贡献：** [前置连接](../research/routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#sources)、[完整返回](../research/routes/full-source-return-20261006/REPORT_READABLE_ZH.md#sources)、[滤波与有限部公式](../research/routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#sources)和[限定输入评价](../research/routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md#sources)继承固定提交 `995355a` 的原核、source 更新、三矩实现及 adjoint 规范。七份前置仓库来源与固定提交一致（仅工作区换行不同），手工 witness 的完整3×5原块经符号比较。DLMF §§5.4、5.5、5.11、5.15、16.8及24.4是原稿背景来源；本轮未新增外部全文审读、独立优先权调查或 BibTeX 条目。新增公式的证明归属提交正文，有限重跑只覆盖所列程序范围；详情见[接入记录](../history/docs/source-three-intake-2026-10-06.md)。
+
+
 **2026-10-05 核格与块递推来源：** [完整稿来源](../research/routes/kernel-lattice-20261005/REPORT_READABLE_ZH.md#sources)定位 Stacks Project [Lemma 15.22.11 (0AUW)](https://stacks.math.columbia.edu/tag/0AUW) 的 Dedekind 无挠模局部自由性、[DLMF §18.9](https://dlmf.nist.gov/18.9) 的 Legendre 三项关系及 [SymPy normal forms](https://docs.sympy.org/latest/modules/matrices/normalforms.html) 文档。公共行行列式理想身份和末端递推由本稿直接推导，不将其归于上述外部条目。本机审读提交内容及重放有限证书，未新增外部全文审读、优先权核查或引用数据库条目；[接入记录](../history/docs/kernel-lattice-intake-2026-10-05.md)说明实际验证范围。
 
 **2026-10-05 条带压缩与 CRT 来源：** [完整稿来源](../research/routes/strip-reduction-20261005/REPORT_READABLE_ZH.md#sources)及[接入记录](../history/docs/strip-reduction-intake-2026-10-05.md)区分本稿的条带、整数行替换和有限矩形 CRT 推导，与继承的连续 Hilbert 清分母方法。原作者只查阅 Ariznabarreta–Mañas 的 [arXiv:1503.04786](https://arxiv.org/abs/1503.04786) 摘要，未援引未审正文定理，不宣称文献优先权。本机审读提交内容并复算有限证据，未新增外部全文审读或引用数据库条目。

@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-05；接入前项目基线 `57073ba`，饱和商公共行核格、整基边界理想和原内部块递推已接入并隔离复算。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-06；接入前项目基线 `45c04b0`，原 source 返回、无损滤波、完整 B 配对公式及限定输入评价已接入，核格与块递推结果继续有效。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -25,7 +25,7 @@
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 完整余项、初值、局部算法与稀疏阶限制；N=12 平方约消质量的渐近必要门槛 | 带内选择性平方约消、归一化及同一无限子列全部成本 |
 | [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商强 Schur 界与实际上半带递归；固定原内部商新素数成本及局部耦合判据 | 全阶真实 scalar 分母低于约7.437563的二次门槛，保留所有新素数 |
 | [饱和有理内部](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 同商双变量界、安全率约30.444272及质量必要条件；公共行核格、边界理想与块递推；完整 n=1 商及全部有限处账本 | 同子列充分约消；N12 必须支付约4494.122046的二次补偿，固定阶净证书仍大于1，不给全阶下界 |
-| [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 闭合、统一重构与周期敏感投影；完整耦合的局部单射范围 | 原周期行实际配对、分量算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
+| [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整返回、无损共振滤波与完整 B 有限部公式；单反射对非区间评价及原局部单射范围 | 一般原方向配对及认证、分量算术 Taylor、合法整数 word、共同叶和 CDT 全费用 |
 | [完整 Schur／Jacobi](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、真实共同因子、完整二次上界及 tensor 原商精算 | 同一个最终辅助数的关系方向专属约消，包含全部新素数 |
 | [共同周期／trace／moving Hankel](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同源、PV 独立性、低 type logs、精确 transport 费用和实际非零 x-Hankel | 实际关系专属的全局单值 maps 与能量，或同辅助数的全嵌入小值 |
 | [角平分线／dense](structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) | 同周期小量、完整五状态、基本解矩阵全素数粗界及实际 Frobenius 层 | 有净收益的周期分离行，移动极点与全嵌入成本 |
@@ -59,13 +59,15 @@
 
 完整的新商公式与交付条件见[饱和融合接口](../docs/research-main-direction-action.md#saturated-fusion-interface)，既有原商、连续 parity 和共同周期对象继续使用各自费用。
 
-## 原 source 的两种进展及精确算术的作用
+<a id="原-source-的两种进展及精确算术的作用"></a>
 
-[统一重构与周期敏感投影](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)恢复全部规范 value／参数导数源商，保留原齐次周期方向，给出了原状态的基点分解。它不依赖某个首系数先在全模数单射；相应算术 Taylor、跨 saddle 实际配对和单一合法换叶词仍需建立。[全局接法核对](routes/continuation-20261005/REPORT_READABLE_ZH.md#source-gate)给实际展开 word 的范数下界943717.4及一般投影全纯性接法的比较反例；前者不是能量界，后者不是实际系统反例。
+## 原 source 的返回、完整配对与局部耦合
 
-[完整分布稳定性](routes/coupled-stability-20261004/THEOREM_ZH.md)则直接接回原 $d=2$ 局部系数：矩形单位输出以常数7控制完整输出，全部双素数幂反馈进入 Neumann 尾质量，严格余量覆盖写明的偶导子家族。[坏节点事件分离](routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling)已保留旧范围并新增 $(11,23),(13,17),(13,19)$ 的全部指数家族；在 $p<r,p\ge11$ 中原六对只剩前三对未覆盖。它提供局部非零信息，没有把原周期关系变成该局部系数为零的假设。
+[统一重构与周期敏感投影](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)恢复原规范 value／参数导数源商，保留齐次周期方向。新增[前置 B 行](routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#b-row)只评价三维齐次 Taylor 扇区；[完整返回](routes/full-source-return-20261006/REPORT_READABLE_ZH.md)明确全部 source 分量并保留一般原 $d$ 的 Euler 核；[反射与无损滤波](routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#resonance-filter)在原 $\xi=2/3$ 通道消掉共振 Gamma／log 块，保持驱动、初值、高三矩与 scalar，滤后常数继续收费。
 
-[辅助矩形全核与实际余切非自伴证书](routes/exact-continuation-20261004/README.md)限定自由矩形系统和正定自伴接法；实际 $K_{105}$ 可逆说明不能把辅助核当作实际核。同包的 tensor 算法已精算原商的全部有限处，后续任务是同数同子列的费用与解析证书；有限费用表不证明增长下界或所有关系方向失败。三个方法的实际连接与交付条件统一在[推进接口](../docs/research-main-direction-action.md#source-retraction-interface)。
+[完整 B 有限部公式](routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#full-pairing)已经接通原 source 与实际目标行。[数值评价](routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md#scope)只覆盖 raw 单源及 $1/3,2/3$ 反射对，N12 的其余输入未评价。规范配对的实际 $d$ 交织不替换原 Taylor 阵列或 CDT 费用；设置间一致没有区间认证。一般方向的全局评价、算术 Taylor、合法整数 word 和负预算仍缺。
+
+[完整分布稳定性](routes/coupled-stability-20261004/THEOREM_ZH.md)及[事件分离](routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling)继续提供原 $d=2$ 局部首系数在明确双奇素因子范围内的全指数单射性。局部单射与上述全局配对承担不同责任，不能互相替代。饱和路线、完整理想及其固定实例费用不因这次连接进展失效。
 
 ## 共同周期、trace 与 moving Hankel 的接续关系
 

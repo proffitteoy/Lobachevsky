@@ -35,9 +35,13 @@ $$
 
 **输入。** 使用[实际完整 source 系统](../research/structural-period/global-transport-20261002/README.md)的原 $q$、允许参数 $d$、全部齐次与 source 坐标及匹配路径。value／derivative source、逆 Euler 状态与三个 saddle 处 ordinary 已证；一个齐次配对非零也已认证。两项输入不等于实际 source 配对 $c_i(q)$ 非零。
 
-**需要输出。** 从原规范初值计算或严格控制 $c_i(q)$；给出同一全局整数 word 下所有 saddle 系数与周期行，证明所需同时消去只使用原指定关系。然后核每个嵌入的同一可用叶、原 normalization 的全部系数域和分母 profile，逐项满足所引用 pullback／CDT 定理及负预算。原允许 $d$ 保持固定，解析匹配不允许免费以参考数值参数代替其算术费用。
+**需要输出。** 使用已求出的原 source 返回及[完整 B 有限部公式](../research/routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#full-pairing)，从原规范初值评价或严格控制全部原方向的 $c_i(q)$；给出同一全局整数 word 下所有 saddle 系数与周期行，证明所需同时消去只使用原指定关系。然后核每个嵌入的同一可用叶、原 normalization 的全部系数域和分母 profile，逐项满足所引用 pullback／CDT 定理及负预算。原允许 $d$ 保持固定，解析匹配不允许免费以参考数值参数代替其算术费用。
 
 **保留边界。** [source orbit](../research/structural-period/source-orbit-20261003/README.md)不计算 $c_B$；局部 injectivity 不保证实际 saddle 配对；[全字词与有限探针盲区](../research/structural-period/target-observability-20261003/README.md)有不同量词。若越过某项限制，应说明改变了哪项观测或使用了什么原规范算术信息，不能假设新增周期关系。完整 corrected coupling 已在[稳定性判据范围](#coupled-stability-interface)内接回原 $d=2$ 局部系数；其余范围仍需原输入的完整修正。
+
+**可复用的新输入。** [三维 B 行](../research/routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#b-row)、[完整返回及规范 Euler 提升](../research/routes/full-source-return-20261006/REPORT_READABLE_ZH.md)、[无损共振滤波](../research/routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#resonance-filter)及完整有限部公式已完成明确对象的推导。应用滤波时保留 $(1/3,1/2)$ 常数、原初值与恢复 scalar；使用三维行前须证明返回向量属于该 Taylor 扇区。$x=1$ 反项、B端核、value／derivative 与 inverse-Euler 半部都不能省略。
+
+**需要认证的评价。** [现有数值](../research/routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md#scope)只包括 raw 单源及 $1/3,2/3$ 反射对；N12 中须乘原权 $c_q(4)=\sqrt3(q_1-q_5)$ 才恢复 $r=4,8$ 对的贡献，其余源对未算。可先在同一路径上给该已算对的严格尾项及舍入包络，再扩展完整原输入。新的非零定理须控制所有可能原关系方向，不能由一个源对的小数外推。若转用 $d=8$ 规范配对，须通过实际交织返回原 $d$，其 Taylor 阵列与 CDT 全费用仍按原对象核算。
 
 <a id="coupled-stability-interface"></a>
 
@@ -75,6 +79,8 @@ $$
 **需要输出。** 控制原规范分量在同一实际路径上的周期行及 saddle 配对；若使用原关系，须只使用两项之和为零，不能单独将其一设零。还需建立实际采用的分量在原点全纯、其 Taylor 系数所在数域及真实分母 profile，必要扩域支付全部嵌入和新增有限处。
 
 最终给合法的同一整数 continuation word、全部函数的共同可用叶、全嵌入余项、实际换叶后完整分母及能量，满足所引用 CDT／整数范数判据。$D_M$ 只清群词前的有理系数；$\|\Pi_s\|_{\ell^1}<2^{-19}$ 不控制实际 monodromy 矩阵、解析小量或正预算。[本轮实际投影检查](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md#source-gate)证明某个实际展开 word 满足 $\|\rho(g)\|\ge4718587/5$，未给 CDT 能量下界。先核对 $(B-I)\Pi_0v=[B,\Pi_0]v$、负幂及 Taylor 算术；实际高三矩交换子尚未计算。比较系统的投影为 $\log4-\log z$，只否定一般投影自动保全纯的接法，不是实际 source 反例。
+
+[实际返回的参数原点系数](../research/routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#scalar-return)已给出 $[\xi^4]H_2$ 中非零 $-5\log^3z/(48z)$。这是实际家族的延拓点结果，补充了上述比较系统的边界；它不证明每个 primitive 样本或 $\Pi_0v_a(q)$ 都有同样障碍。对这个固定系数可减主部或施加 $(\theta+1)^4$ 修复；对原 $\xi=2/3$ 可作无损滤波。后续仍需逐个说明原关系方向的全部分量、齐次周期与 Euler 核如何保留，不能用这两项已知修复替代一般算术 Taylor 定理。
 
 ## 保留的 dense、Euler 与 Brown 接口
 

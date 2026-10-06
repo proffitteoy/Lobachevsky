@@ -1,0 +1,2352 @@
+{
+  "date": "2026-10-06",
+  "project_head_before": "45c04b0587c1e09e2c0908a151d73de51556d26f",
+  "mathematical_base": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "selected_roles": "Full proofs, original source, verifiers, exact models/results and four transport outputs. Four checkpoint logs retained to inspect otherwise unreplayed diagnostic transport; nested inherited files and identical recomputation JSON reuse one byte identity.",
+  "packages": [
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "zip_sha256": "54eeaa0f385296c7afb38a30f184079351f3988b9b4aa39e8a396aa212e4e1d9",
+      "prefix": "Lobachevsky_B_pairing_evaluation_20261006/",
+      "standalone_report": "REPORT_ZH(20261006-031551).md",
+      "standalone_report_sha256": "d77ee5cf551976e97fda8edfb09e20fe608072d43ab6c69fe6b108ffab31a3b8"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "zip_sha256": "2693270de4969e9e31091a330ca5c1c8f7c8a2e3e75ed4989774711622c1fe7a",
+      "prefix": "Lobachevsky_full_source_return_20261006/",
+      "standalone_report": "REPORT_ZH(20261006-003750).md",
+      "standalone_report_sha256": "2b627dae07ab64acbb74ed6001afbe29e308a440420052af3b214b6e4acc9e5a"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "zip_sha256": "247875c0d1e162def2b47cb5c6bcf1c89dcf99d2fc99f4b9461bdd9969245bfc",
+      "prefix": "Lobachevsky_source_lift_and_B_pairing_20261006/",
+      "standalone_report": "REPORT_ZH(20261006-012125).md",
+      "standalone_report_sha256": "040b1216b6f0178b9df164872e0143c9b8f54a120e46e1e9205580ec075d157e"
+    }
+  ],
+  "all_archive_members_covered": [
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/PROVENANCE.json",
+      "project_path": "research/routes/source-global-connection-20261006/PROVENANCE.json",
+      "bytes": 3840,
+      "sha256": "e0c1076821688ff721dbfff933820fc045616c22cfe5738ea4f7c96e11232b96"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/README.md",
+      "project_path": "research/routes/source-global-connection-20261006/README.md",
+      "bytes": 687,
+      "sha256": "5efc3511d219b16117557750596e3cf5b9fe0faac2aca953f49bfba1961763de"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/REPORT_ZH.md",
+      "project_path": "research/routes/source-global-connection-20261006/REPORT_ZH.md",
+      "bytes": 19934,
+      "sha256": "59fecbadc7f23b7be331f7a7388214a25aa397675d57d567bcd4f43fab1f3ac2"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/checks.py",
+      "project_path": "research/routes/source-global-connection-20261006/checks.py",
+      "bytes": 8398,
+      "sha256": "1aa0871b33103dc71b72f6212b7e4a52ee58a617009eddffca7bf9ddffa2b795"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/input/actual_ray_one_third.py",
+      "project_path": "research/routes/source-global-connection-20261006/input/actual_ray_one_third.py",
+      "bytes": 5987,
+      "sha256": "0b6cddb647e33d62ec3990ef8f27e18accb920b286c55e04eb8b062914813694"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/jet_explore.py",
+      "project_path": "research/routes/source-global-connection-20261006/jet_explore.py",
+      "bytes": 1479,
+      "sha256": "9c11461958fb337169e5679b07e32bf61459460a754e52c8215c17fb6dcc4c42"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/paired_test.py",
+      "project_path": "research/routes/source-global-connection-20261006/paired_test.py",
+      "bytes": 1031,
+      "sha256": "d92c1c874a3c0f19f9396f23c48422d25e9c23a64579079501cfcf9c51773b4e"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/pearson_direct.py",
+      "project_path": "research/routes/source-global-connection-20261006/pearson_direct.py",
+      "bytes": 2038,
+      "sha256": "465807ab3453d429461a8a4e70fe9b43df065abf62a2c57fbef90c09ca7451c9"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/requirements.txt",
+      "project_path": "experiments/results/2026-09-24-global-chebyshev/requirements.txt",
+      "bytes": 28,
+      "sha256": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/results.json",
+      "project_path": "research/routes/source-global-connection-20261006/results.json",
+      "bytes": 4278,
+      "sha256": "61966ec7a625b4ba73d2d536ca090fb4a01c6a5f097ec0d9d0a74d001f912fef"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "input/Lobachevsky_source_global_connection_20261006/source_jump.py",
+      "project_path": "research/routes/source-global-connection-20261006/source_jump.py",
+      "bytes": 815,
+      "sha256": "7db3ac1275eb315391b1ba1f90227c5f339c56c74bf9e1b2c035ce4745e85ff9"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "PROVENANCE.json",
+      "project_path": "research/routes/full-source-return-20261006/PROVENANCE.json",
+      "bytes": 1306,
+      "sha256": "ca863672e3d3618985012a44cdc482e39170f0e6729e0a4e433543bf8727cf30"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "README.md",
+      "project_path": "research/routes/full-source-return-20261006/README.md",
+      "bytes": 1608,
+      "sha256": "4e71fbe5fffe4caa3ad1b4f765581bb50252e2171bbb551faa7063617416b7eb"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/full-source-return-20261006/REPORT_ZH.md",
+      "bytes": 18024,
+      "sha256": "2b627dae07ab64acbb74ed6001afbe29e308a440420052af3b214b6e4acc9e5a"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "derivative_diagnostic.json",
+      "project_path": "research/routes/full-source-return-20261006/derivative_diagnostic.json",
+      "bytes": 371,
+      "sha256": "40ce8f846acf5f7d88b8d2ba6a47e11929fe9e1f8fba1722d81657b2ad9145cf"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "derive_spectral.py",
+      "project_path": "research/routes/full-source-return-20261006/derive_spectral.py",
+      "bytes": 1003,
+      "sha256": "538b65465a73c4478376f50b6f6d4f0c499f264caf9e212a533434d4d32d380b"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "euler_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/euler_checks.json",
+      "bytes": 2360,
+      "sha256": "1c5bea49bba8cb2a92e8ea4dcaad9714475c0c2a37a1839cd60be984b90d9beb"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "euler_checks.py",
+      "project_path": "research/routes/full-source-return-20261006/euler_checks.py",
+      "bytes": 1474,
+      "sha256": "bfd71da726da52c488e3496e7e9cf5dea63e72bcae74c1738c58fae748d3fb9c"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "exact_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/exact_checks.json",
+      "bytes": 331,
+      "sha256": "ba56891b7749c1a0fe5ad68710ece0c2737097d9ab5509514005a5556434c043"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "exact_checks.py",
+      "project_path": "research/routes/full-source-return-20261006/exact_checks.py",
+      "bytes": 5659,
+      "sha256": "67fec8a1470f77cf0f9d352222cc4d6f85199adef9a2af5557e0fcf43a07db76"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "numerical_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/numerical_checks.json",
+      "bytes": 3245,
+      "sha256": "ae237faad8630b45136a22fb8bd016bc8669aa34799dd386c8fc03991e136b05"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "reproduce.py",
+      "project_path": "research/routes/full-source-return-20261006/reproduce.py",
+      "bytes": 1065,
+      "sha256": "d8669e9104f0cb2d01d9eaf948c078fb5e97d4389c33e72112d36cb0c751ba95"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "requirements.txt",
+      "project_path": "research/routes/five-routes-20261005/requirements.txt",
+      "bytes": 24,
+      "sha256": "85ec3a16e14a6f6a3ca8d8bc737f2d8b794b8f1ebca8cc3477ff66d2cdbe9224"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "return_formula.py",
+      "project_path": "research/routes/full-source-return-20261006/return_formula.py",
+      "bytes": 8065,
+      "sha256": "1dd4983e7e989f79b145d08bc9c9a7f143987b9af8c0e927bd89ec9735614e18"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "run_numerics.py",
+      "project_path": "research/routes/full-source-return-20261006/run_numerics.py",
+      "bytes": 1255,
+      "sha256": "904d5ffe7313521635739793469e108276fa2244bfdb350b916b07de801fec20"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "spectral_coefficients.json",
+      "project_path": "research/routes/full-source-return-20261006/spectral_coefficients.json",
+      "bytes": 356,
+      "sha256": "e043b80c82641b5c8e7d0c23a7f20cbd626373a895f524c19f1952a828a0d857"
+    },
+    {
+      "zip": "Lobachevsky_full_source_return_20261006.zip",
+      "package": "Lobachevsky_full_source_return_20261006",
+      "archive_path": "MANIFEST.sha256",
+      "project_path": "research/routes/full-source-return-20261006/MANIFEST.sha256",
+      "bytes": 2726,
+      "sha256": "dc05febc6071fe6e046036e09d18cb049932394e2f7e64424bd3878dc87faca3"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "PROVENANCE.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/PROVENANCE.json",
+      "bytes": 1085,
+      "sha256": "f0dfa3be118f4146e08658f49c3882106ed403bcb3f300ac463b703f51079e3b"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "README.md",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/README.md",
+      "bytes": 737,
+      "sha256": "9a5626f6c04d2b6127c172100d90cf58227bafb253e2d7e024da6e77accee299"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/REPORT_ZH.md",
+      "bytes": 18388,
+      "sha256": "040b1216b6f0178b9df164872e0143c9b8f54a120e46e1e9205580ec075d157e"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "checks.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/checks.json",
+      "bytes": 2132,
+      "sha256": "c62518ee51440496ba331daa94f2d99de22e2e8713e9bc4f3320a5b9dbe75ec0"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "checks.py",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/checks.py",
+      "bytes": 8177,
+      "sha256": "9bc84738a0d527325a1f1f2aa83eb1573cf69d281aa76ca5385fae5c2babcb46"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "checks.recomputed.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/checks.json",
+      "bytes": 2132,
+      "sha256": "c62518ee51440496ba331daa94f2d99de22e2e8713e9bc4f3320a5b9dbe75ec0"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "coupling_at_exponent.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/coupling_at_exponent.json",
+      "bytes": 1713,
+      "sha256": "f5d65234465fb1e1397430d62dfa59dabd4adfa9f4224161c7eec36ebe805cf6"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "derive_filtered.py",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/derive_filtered.py",
+      "bytes": 1172,
+      "sha256": "decb25b9c06dfd632874fd46896009f867737cdb38ca4674aab2fef8a8b09405"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "explore_coupling.py",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/explore_coupling.py",
+      "bytes": 921,
+      "sha256": "dce03aa08923e0219305e08461cb606ee8697d3e357929ba49b83f4b86295ad3"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "export_pairing_kernel.py",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/export_pairing_kernel.py",
+      "bytes": 2617,
+      "sha256": "fab3f5a11642aa0926e138944464f75ac07e57593f87606fcf8752f3955e3da0"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "filtered_coupling.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/filtered_coupling.json",
+      "bytes": 10599,
+      "sha256": "8c6c1d7ddd48d1d813d5e44020afd8397849a9f731ff452b20385cfc1deec754"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "pairing_kernel_d2.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/pairing_kernel_d2.json",
+      "bytes": 7576,
+      "sha256": "26a31f51b8c919a10f229bd9373f58e304eee0cf84675bf53861b7847645b988"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "pairing_kernel_d8.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/pairing_kernel_d8.json",
+      "bytes": 7642,
+      "sha256": "fe0b9fb8853eb4f0f216371e07f624d7d2c2418323d5683975d0028767bc31cc"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "requirements.txt",
+      "project_path": "experiments/results/2026-09-23-n12-B/requirements.txt",
+      "bytes": 12,
+      "sha256": "a9029fbebed80d5530d9a770340843cfd032aac6af297d237cc24b758537ea81"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "MANIFEST.sha256",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/MANIFEST.sha256",
+      "bytes": 5106,
+      "sha256": "d6ca1c79735d577a506d86e4933cfd3b5d70bc9d270835df8394022487355a02"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/PROVENANCE.json",
+      "project_path": "research/routes/full-source-return-20261006/PROVENANCE.json",
+      "bytes": 1306,
+      "sha256": "ca863672e3d3618985012a44cdc482e39170f0e6729e0a4e433543bf8727cf30"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/README.md",
+      "project_path": "research/routes/full-source-return-20261006/README.md",
+      "bytes": 1608,
+      "sha256": "4e71fbe5fffe4caa3ad1b4f765581bb50252e2171bbb551faa7063617416b7eb"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/REPORT_ZH.md",
+      "project_path": "research/routes/full-source-return-20261006/REPORT_ZH.md",
+      "bytes": 18024,
+      "sha256": "2b627dae07ab64acbb74ed6001afbe29e308a440420052af3b214b6e4acc9e5a"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/derivative_diagnostic.json",
+      "project_path": "research/routes/full-source-return-20261006/derivative_diagnostic.json",
+      "bytes": 371,
+      "sha256": "40ce8f846acf5f7d88b8d2ba6a47e11929fe9e1f8fba1722d81657b2ad9145cf"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/derive_spectral.py",
+      "project_path": "research/routes/full-source-return-20261006/derive_spectral.py",
+      "bytes": 1003,
+      "sha256": "538b65465a73c4478376f50b6f6d4f0c499f264caf9e212a533434d4d32d380b"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/euler_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/euler_checks.json",
+      "bytes": 2360,
+      "sha256": "1c5bea49bba8cb2a92e8ea4dcaad9714475c0c2a37a1839cd60be984b90d9beb"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/euler_checks.py",
+      "project_path": "research/routes/full-source-return-20261006/euler_checks.py",
+      "bytes": 1474,
+      "sha256": "bfd71da726da52c488e3496e7e9cf5dea63e72bcae74c1738c58fae748d3fb9c"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/exact_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/exact_checks.json",
+      "bytes": 331,
+      "sha256": "ba56891b7749c1a0fe5ad68710ece0c2737097d9ab5509514005a5556434c043"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/exact_checks.py",
+      "project_path": "research/routes/full-source-return-20261006/exact_checks.py",
+      "bytes": 5659,
+      "sha256": "67fec8a1470f77cf0f9d352222cc4d6f85199adef9a2af5557e0fcf43a07db76"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/PROVENANCE.json",
+      "project_path": "research/routes/source-global-connection-20261006/PROVENANCE.json",
+      "bytes": 3840,
+      "sha256": "e0c1076821688ff721dbfff933820fc045616c22cfe5738ea4f7c96e11232b96"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/README.md",
+      "project_path": "research/routes/source-global-connection-20261006/README.md",
+      "bytes": 687,
+      "sha256": "5efc3511d219b16117557750596e3cf5b9fe0faac2aca953f49bfba1961763de"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/REPORT_ZH.md",
+      "project_path": "research/routes/source-global-connection-20261006/REPORT_ZH.md",
+      "bytes": 19934,
+      "sha256": "59fecbadc7f23b7be331f7a7388214a25aa397675d57d567bcd4f43fab1f3ac2"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/checks.py",
+      "project_path": "research/routes/source-global-connection-20261006/checks.py",
+      "bytes": 8398,
+      "sha256": "1aa0871b33103dc71b72f6212b7e4a52ee58a617009eddffca7bf9ddffa2b795"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/input/actual_ray_one_third.py",
+      "project_path": "research/routes/source-global-connection-20261006/input/actual_ray_one_third.py",
+      "bytes": 5987,
+      "sha256": "0b6cddb647e33d62ec3990ef8f27e18accb920b286c55e04eb8b062914813694"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/jet_explore.py",
+      "project_path": "research/routes/source-global-connection-20261006/jet_explore.py",
+      "bytes": 1479,
+      "sha256": "9c11461958fb337169e5679b07e32bf61459460a754e52c8215c17fb6dcc4c42"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/paired_test.py",
+      "project_path": "research/routes/source-global-connection-20261006/paired_test.py",
+      "bytes": 1031,
+      "sha256": "d92c1c874a3c0f19f9396f23c48422d25e9c23a64579079501cfcf9c51773b4e"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/pearson_direct.py",
+      "project_path": "research/routes/source-global-connection-20261006/pearson_direct.py",
+      "bytes": 2038,
+      "sha256": "465807ab3453d429461a8a4e70fe9b43df065abf62a2c57fbef90c09ca7451c9"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/requirements.txt",
+      "project_path": "experiments/results/2026-09-24-global-chebyshev/requirements.txt",
+      "bytes": 28,
+      "sha256": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/results.json",
+      "project_path": "research/routes/source-global-connection-20261006/results.json",
+      "bytes": 4278,
+      "sha256": "61966ec7a625b4ba73d2d536ca090fb4a01c6a5f097ec0d9d0a74d001f912fef"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/source_jump.py",
+      "project_path": "research/routes/source-global-connection-20261006/source_jump.py",
+      "bytes": 815,
+      "sha256": "7db3ac1275eb315391b1ba1f90227c5f339c56c74bf9e1b2c035ce4745e85ff9"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/numerical_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/numerical_checks.json",
+      "bytes": 3245,
+      "sha256": "ae237faad8630b45136a22fb8bd016bc8669aa34799dd386c8fc03991e136b05"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/reproduce.py",
+      "project_path": "research/routes/full-source-return-20261006/reproduce.py",
+      "bytes": 1065,
+      "sha256": "d8669e9104f0cb2d01d9eaf948c078fb5e97d4389c33e72112d36cb0c751ba95"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/requirements.txt",
+      "project_path": "research/routes/five-routes-20261005/requirements.txt",
+      "bytes": 24,
+      "sha256": "85ec3a16e14a6f6a3ca8d8bc737f2d8b794b8f1ebca8cc3477ff66d2cdbe9224"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/return_formula.py",
+      "project_path": "research/routes/full-source-return-20261006/return_formula.py",
+      "bytes": 8065,
+      "sha256": "1dd4983e7e989f79b145d08bc9c9a7f143987b9af8c0e927bd89ec9735614e18"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/run_numerics.py",
+      "project_path": "research/routes/full-source-return-20261006/run_numerics.py",
+      "bytes": 1255,
+      "sha256": "904d5ffe7313521635739793469e108276fa2244bfdb350b916b07de801fec20"
+    },
+    {
+      "zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+      "package": "Lobachevsky_source_lift_and_B_pairing_20261006",
+      "archive_path": "input/Lobachevsky_full_source_return_20261006/spectral_coefficients.json",
+      "project_path": "research/routes/full-source-return-20261006/spectral_coefficients.json",
+      "bytes": 356,
+      "sha256": "e043b80c82641b5c8e7d0c23a7f20cbd626373a895f524c19f1952a828a0d857"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "PROVENANCE.json",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/PROVENANCE.json",
+      "bytes": 1166,
+      "sha256": "6feb0bd7ef1687bb7b24772a4abbfdc2c0b79a9456049a9ef09445689c1946a4"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "README.md",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/README.md",
+      "bytes": 1773,
+      "sha256": "e58058f0bd6002ecf2589f1e078ed35f68a160ad41611e9a0571665ca41df5be"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/REPORT_ZH.md",
+      "bytes": 16409,
+      "sha256": "d77ee5cf551976e97fda8edfb09e20fe608072d43ab6c69fe6b108ffab31a3b8"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "exact_checks.py",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/exact_checks.py",
+      "bytes": 7520,
+      "sha256": "d479c361046d6fe08622ee84907f6d88a64ddf48ee3d9ffb7253a74ed327e72e"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "exact_results.json",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/exact_results.json",
+      "bytes": 7487,
+      "sha256": "98f31a07fbda2025a527ad5221732c3756b481944b86fbc016fe3546cd021696"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "export_ode.py",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/export_ode.py",
+      "bytes": 3251,
+      "sha256": "1f0798e3c535c7bd00d935eb37a206e5ce2c8e470a284ef2610078b3de41f64a"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "models/xi_1_3_d8.json",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/models/xi_1_3_d8.json",
+      "bytes": 14573,
+      "sha256": "6d23bc68e2a7f6d40e56c80409dee1f2462c0f82e776f859891093ed3c81bc28"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "models/xi_1_3_d8.ode",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/models/xi_1_3_d8.ode",
+      "bytes": 11978,
+      "sha256": "f6ec93ea8b9d7554a123eebb16529573f95e3209edafc2442e05d3772eeffbea"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "models/xi_1_3_d8_paired.json",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/models/xi_1_3_d8_paired.json",
+      "bytes": 14349,
+      "sha256": "7f93fc0d76bc179760b5b6f4b05dc4bdcbfe85d881766a1eef2b07d277580e25"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "models/xi_1_3_d8_paired.ode",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/models/xi_1_3_d8_paired.ode",
+      "bytes": 11732,
+      "sha256": "1d6f9941833b8eb24f83b69e39c1bc83440454a550230fa08dca6d488abf8a74"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "numerical_analysis.py",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/numerical_analysis.py",
+      "bytes": 4579,
+      "sha256": "dfc00e5e19526d6de50e94eca32d6867ee63eafbeb78bc291fad62e04fe24a21"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "numerical_results.json",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/numerical_results.json",
+      "bytes": 5836,
+      "sha256": "189cb1de26b35b873ea3d403af773fd2220ba77feca8f17dff37deb28fceb793"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "reference_asymptotic.cpp",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/reference_asymptotic.cpp",
+      "bytes": 1147,
+      "sha256": "af6b8c27ba34a29a1aa4401771f63de7136627ea0ab1c17af2f49da7611b094f"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "requirements.txt",
+      "project_path": "experiments/results/2026-09-24-n12-matrix-arithmetic/requirements.txt",
+      "bytes": 24,
+      "sha256": "6527315c9d0f711d33595f610754fe527d91012111bb409e1e3992f0aed9b42f"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/paired_high.log",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/paired_high.log",
+      "bytes": 1376,
+      "sha256": "fa37ff472f7c0e6bc4f6f49b911abd30573fbdb84b39b615af64f182adc04f92"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/paired_high.txt",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/paired_high.txt",
+      "bytes": 20325,
+      "sha256": "c3f3fa473ba4d35ca66d5597e33d52657ab98c8274051620e56cee0182e13ed7"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/paired_low.log",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/paired_low.log",
+      "bytes": 1370,
+      "sha256": "20f62d74ad6782d25b794062b3689dde25532c073ef375e1cc54afe338a81cd5"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/paired_low.txt",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/paired_low.txt",
+      "bytes": 14622,
+      "sha256": "e1c59d3d79c1fda68bac793de92bdc57182d9686966085900dc89245fbdeb8c6"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/raw_high.log",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/raw_high.log",
+      "bytes": 1435,
+      "sha256": "f7490d1003134b616d6a8aafc7a7d07e87974fc45f19c7cc9abb21879b7126bd"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/raw_high.txt",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/raw_high.txt",
+      "bytes": 20301,
+      "sha256": "87f8b3c66a4d17d19697247edbd9d5cc16098e8c0ede6747954002ce9321f8a9"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/raw_low.log",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/raw_low.log",
+      "bytes": 1418,
+      "sha256": "031ba092501e4c38ce215c14648c30663873d3edd6b428ea2c9ddc411bb97e9d"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/raw_low.txt",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/raw_low.txt",
+      "bytes": 14600,
+      "sha256": "10ea3e8733fd04ee95e0bf4f20bf75498863be30112a96ce71ec28394bf975e6"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "results/reference_asymptotic.txt",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/results/reference_asymptotic.txt",
+      "bytes": 766,
+      "sha256": "2a4e783fb60b58fa614e2a976e71cd4ef5b785f4345b131a29818f17c5768edc"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "run_transport.py",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/run_transport.py",
+      "bytes": 3197,
+      "sha256": "8e4758e5772c47c89cb1bc47c679f424d9b1c7f2854b662159ad466e12df0b2d"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "transport.cpp",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/transport.cpp",
+      "bytes": 10421,
+      "sha256": "3a1cb7ea19198c1ecc7273e14822ff8a116e73c3278ae60f3bae6846442ea241"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "verify_results.py",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/verify_results.py",
+      "bytes": 774,
+      "sha256": "931b7abcedbc018960518ce9b2cd5687b78a5bfdaebe636b97b5024855de1a35"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "MANIFEST.sha256",
+      "project_path": "research/routes/b-pairing-evaluation-20261006/MANIFEST.sha256",
+      "bytes": 8075,
+      "sha256": "8950924cbf2be6ec3d7cc4a12a29eb0569b1bb95eca35d67161d289bc48fa4e4"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/PROVENANCE.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/PROVENANCE.json",
+      "bytes": 1085,
+      "sha256": "f0dfa3be118f4146e08658f49c3882106ed403bcb3f300ac463b703f51079e3b"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/README.md",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/README.md",
+      "bytes": 737,
+      "sha256": "9a5626f6c04d2b6127c172100d90cf58227bafb253e2d7e024da6e77accee299"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/REPORT_ZH.md",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/REPORT_ZH.md",
+      "bytes": 18388,
+      "sha256": "040b1216b6f0178b9df164872e0143c9b8f54a120e46e1e9205580ec075d157e"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/checks.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/checks.json",
+      "bytes": 2132,
+      "sha256": "c62518ee51440496ba331daa94f2d99de22e2e8713e9bc4f3320a5b9dbe75ec0"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/checks.py",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/checks.py",
+      "bytes": 8177,
+      "sha256": "9bc84738a0d527325a1f1f2aa83eb1573cf69d281aa76ca5385fae5c2babcb46"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/checks.recomputed.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/checks.json",
+      "bytes": 2132,
+      "sha256": "c62518ee51440496ba331daa94f2d99de22e2e8713e9bc4f3320a5b9dbe75ec0"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/coupling_at_exponent.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/coupling_at_exponent.json",
+      "bytes": 1713,
+      "sha256": "f5d65234465fb1e1397430d62dfa59dabd4adfa9f4224161c7eec36ebe805cf6"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/derive_filtered.py",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/derive_filtered.py",
+      "bytes": 1172,
+      "sha256": "decb25b9c06dfd632874fd46896009f867737cdb38ca4674aab2fef8a8b09405"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/explore_coupling.py",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/explore_coupling.py",
+      "bytes": 921,
+      "sha256": "dce03aa08923e0219305e08461cb606ee8697d3e357929ba49b83f4b86295ad3"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/export_pairing_kernel.py",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/export_pairing_kernel.py",
+      "bytes": 2617,
+      "sha256": "fab3f5a11642aa0926e138944464f75ac07e57593f87606fcf8752f3955e3da0"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/filtered_coupling.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/filtered_coupling.json",
+      "bytes": 10599,
+      "sha256": "8c6c1d7ddd48d1d813d5e44020afd8397849a9f731ff452b20385cfc1deec754"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/PROVENANCE.json",
+      "project_path": "research/routes/full-source-return-20261006/PROVENANCE.json",
+      "bytes": 1306,
+      "sha256": "ca863672e3d3618985012a44cdc482e39170f0e6729e0a4e433543bf8727cf30"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/README.md",
+      "project_path": "research/routes/full-source-return-20261006/README.md",
+      "bytes": 1608,
+      "sha256": "4e71fbe5fffe4caa3ad1b4f765581bb50252e2171bbb551faa7063617416b7eb"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/REPORT_ZH.md",
+      "project_path": "research/routes/full-source-return-20261006/REPORT_ZH.md",
+      "bytes": 18024,
+      "sha256": "2b627dae07ab64acbb74ed6001afbe29e308a440420052af3b214b6e4acc9e5a"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/derivative_diagnostic.json",
+      "project_path": "research/routes/full-source-return-20261006/derivative_diagnostic.json",
+      "bytes": 371,
+      "sha256": "40ce8f846acf5f7d88b8d2ba6a47e11929fe9e1f8fba1722d81657b2ad9145cf"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/derive_spectral.py",
+      "project_path": "research/routes/full-source-return-20261006/derive_spectral.py",
+      "bytes": 1003,
+      "sha256": "538b65465a73c4478376f50b6f6d4f0c499f264caf9e212a533434d4d32d380b"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/euler_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/euler_checks.json",
+      "bytes": 2360,
+      "sha256": "1c5bea49bba8cb2a92e8ea4dcaad9714475c0c2a37a1839cd60be984b90d9beb"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/euler_checks.py",
+      "project_path": "research/routes/full-source-return-20261006/euler_checks.py",
+      "bytes": 1474,
+      "sha256": "bfd71da726da52c488e3496e7e9cf5dea63e72bcae74c1738c58fae748d3fb9c"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/exact_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/exact_checks.json",
+      "bytes": 331,
+      "sha256": "ba56891b7749c1a0fe5ad68710ece0c2737097d9ab5509514005a5556434c043"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/exact_checks.py",
+      "project_path": "research/routes/full-source-return-20261006/exact_checks.py",
+      "bytes": 5659,
+      "sha256": "67fec8a1470f77cf0f9d352222cc4d6f85199adef9a2af5557e0fcf43a07db76"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/PROVENANCE.json",
+      "project_path": "research/routes/source-global-connection-20261006/PROVENANCE.json",
+      "bytes": 3840,
+      "sha256": "e0c1076821688ff721dbfff933820fc045616c22cfe5738ea4f7c96e11232b96"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/README.md",
+      "project_path": "research/routes/source-global-connection-20261006/README.md",
+      "bytes": 687,
+      "sha256": "5efc3511d219b16117557750596e3cf5b9fe0faac2aca953f49bfba1961763de"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/REPORT_ZH.md",
+      "project_path": "research/routes/source-global-connection-20261006/REPORT_ZH.md",
+      "bytes": 19934,
+      "sha256": "59fecbadc7f23b7be331f7a7388214a25aa397675d57d567bcd4f43fab1f3ac2"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/checks.py",
+      "project_path": "research/routes/source-global-connection-20261006/checks.py",
+      "bytes": 8398,
+      "sha256": "1aa0871b33103dc71b72f6212b7e4a52ee58a617009eddffca7bf9ddffa2b795"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/input/actual_ray_one_third.py",
+      "project_path": "research/routes/source-global-connection-20261006/input/actual_ray_one_third.py",
+      "bytes": 5987,
+      "sha256": "0b6cddb647e33d62ec3990ef8f27e18accb920b286c55e04eb8b062914813694"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/jet_explore.py",
+      "project_path": "research/routes/source-global-connection-20261006/jet_explore.py",
+      "bytes": 1479,
+      "sha256": "9c11461958fb337169e5679b07e32bf61459460a754e52c8215c17fb6dcc4c42"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/paired_test.py",
+      "project_path": "research/routes/source-global-connection-20261006/paired_test.py",
+      "bytes": 1031,
+      "sha256": "d92c1c874a3c0f19f9396f23c48422d25e9c23a64579079501cfcf9c51773b4e"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/pearson_direct.py",
+      "project_path": "research/routes/source-global-connection-20261006/pearson_direct.py",
+      "bytes": 2038,
+      "sha256": "465807ab3453d429461a8a4e70fe9b43df065abf62a2c57fbef90c09ca7451c9"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/requirements.txt",
+      "project_path": "experiments/results/2026-09-24-global-chebyshev/requirements.txt",
+      "bytes": 28,
+      "sha256": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/results.json",
+      "project_path": "research/routes/source-global-connection-20261006/results.json",
+      "bytes": 4278,
+      "sha256": "61966ec7a625b4ba73d2d536ca090fb4a01c6a5f097ec0d9d0a74d001f912fef"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/input/Lobachevsky_source_global_connection_20261006/source_jump.py",
+      "project_path": "research/routes/source-global-connection-20261006/source_jump.py",
+      "bytes": 815,
+      "sha256": "7db3ac1275eb315391b1ba1f90227c5f339c56c74bf9e1b2c035ce4745e85ff9"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/numerical_checks.json",
+      "project_path": "research/routes/full-source-return-20261006/numerical_checks.json",
+      "bytes": 3245,
+      "sha256": "ae237faad8630b45136a22fb8bd016bc8669aa34799dd386c8fc03991e136b05"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/reproduce.py",
+      "project_path": "research/routes/full-source-return-20261006/reproduce.py",
+      "bytes": 1065,
+      "sha256": "d8669e9104f0cb2d01d9eaf948c078fb5e97d4389c33e72112d36cb0c751ba95"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/requirements.txt",
+      "project_path": "research/routes/five-routes-20261005/requirements.txt",
+      "bytes": 24,
+      "sha256": "85ec3a16e14a6f6a3ca8d8bc737f2d8b794b8f1ebca8cc3477ff66d2cdbe9224"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/return_formula.py",
+      "project_path": "research/routes/full-source-return-20261006/return_formula.py",
+      "bytes": 8065,
+      "sha256": "1dd4983e7e989f79b145d08bc9c9a7f143987b9af8c0e927bd89ec9735614e18"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/run_numerics.py",
+      "project_path": "research/routes/full-source-return-20261006/run_numerics.py",
+      "bytes": 1255,
+      "sha256": "904d5ffe7313521635739793469e108276fa2244bfdb350b916b07de801fec20"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/input/Lobachevsky_full_source_return_20261006/spectral_coefficients.json",
+      "project_path": "research/routes/full-source-return-20261006/spectral_coefficients.json",
+      "bytes": 356,
+      "sha256": "e043b80c82641b5c8e7d0c23a7f20cbd626373a895f524c19f1952a828a0d857"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/pairing_kernel_d2.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/pairing_kernel_d2.json",
+      "bytes": 7576,
+      "sha256": "26a31f51b8c919a10f229bd9373f58e304eee0cf84675bf53861b7847645b988"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/pairing_kernel_d8.json",
+      "project_path": "research/routes/source-lift-b-pairing-20261006/pairing_kernel_d8.json",
+      "bytes": 7642,
+      "sha256": "fe0b9fb8853eb4f0f216371e07f624d7d2c2418323d5683975d0028767bc31cc"
+    },
+    {
+      "zip": "Lobachevsky_B_pairing_evaluation_20261006.zip",
+      "package": "Lobachevsky_B_pairing_evaluation_20261006",
+      "archive_path": "input/source_lift/requirements.txt",
+      "project_path": "experiments/results/2026-09-23-n12-B/requirements.txt",
+      "bytes": 12,
+      "sha256": "a9029fbebed80d5530d9a770340843cfd032aac6af297d237cc24b758537ea81"
+    }
+  ],
+  "new_original_files": [
+    "research/routes/source-global-connection-20261006/PROVENANCE.json",
+    "research/routes/source-global-connection-20261006/README.md",
+    "research/routes/source-global-connection-20261006/REPORT_ZH.md",
+    "research/routes/source-global-connection-20261006/checks.py",
+    "research/routes/source-global-connection-20261006/input/actual_ray_one_third.py",
+    "research/routes/source-global-connection-20261006/jet_explore.py",
+    "research/routes/source-global-connection-20261006/paired_test.py",
+    "research/routes/source-global-connection-20261006/pearson_direct.py",
+    "research/routes/source-global-connection-20261006/results.json",
+    "research/routes/source-global-connection-20261006/source_jump.py",
+    "research/routes/full-source-return-20261006/PROVENANCE.json",
+    "research/routes/full-source-return-20261006/README.md",
+    "research/routes/full-source-return-20261006/REPORT_ZH.md",
+    "research/routes/full-source-return-20261006/derivative_diagnostic.json",
+    "research/routes/full-source-return-20261006/derive_spectral.py",
+    "research/routes/full-source-return-20261006/euler_checks.json",
+    "research/routes/full-source-return-20261006/euler_checks.py",
+    "research/routes/full-source-return-20261006/exact_checks.json",
+    "research/routes/full-source-return-20261006/exact_checks.py",
+    "research/routes/full-source-return-20261006/numerical_checks.json",
+    "research/routes/full-source-return-20261006/reproduce.py",
+    "research/routes/full-source-return-20261006/return_formula.py",
+    "research/routes/full-source-return-20261006/run_numerics.py",
+    "research/routes/full-source-return-20261006/spectral_coefficients.json",
+    "research/routes/full-source-return-20261006/MANIFEST.sha256",
+    "research/routes/source-lift-b-pairing-20261006/PROVENANCE.json",
+    "research/routes/source-lift-b-pairing-20261006/README.md",
+    "research/routes/source-lift-b-pairing-20261006/REPORT_ZH.md",
+    "research/routes/source-lift-b-pairing-20261006/checks.json",
+    "research/routes/source-lift-b-pairing-20261006/checks.py",
+    "research/routes/source-lift-b-pairing-20261006/coupling_at_exponent.json",
+    "research/routes/source-lift-b-pairing-20261006/derive_filtered.py",
+    "research/routes/source-lift-b-pairing-20261006/explore_coupling.py",
+    "research/routes/source-lift-b-pairing-20261006/export_pairing_kernel.py",
+    "research/routes/source-lift-b-pairing-20261006/filtered_coupling.json",
+    "research/routes/source-lift-b-pairing-20261006/pairing_kernel_d2.json",
+    "research/routes/source-lift-b-pairing-20261006/pairing_kernel_d8.json",
+    "research/routes/source-lift-b-pairing-20261006/MANIFEST.sha256",
+    "research/routes/b-pairing-evaluation-20261006/PROVENANCE.json",
+    "research/routes/b-pairing-evaluation-20261006/README.md",
+    "research/routes/b-pairing-evaluation-20261006/REPORT_ZH.md",
+    "research/routes/b-pairing-evaluation-20261006/exact_checks.py",
+    "research/routes/b-pairing-evaluation-20261006/exact_results.json",
+    "research/routes/b-pairing-evaluation-20261006/export_ode.py",
+    "research/routes/b-pairing-evaluation-20261006/models/xi_1_3_d8.json",
+    "research/routes/b-pairing-evaluation-20261006/models/xi_1_3_d8.ode",
+    "research/routes/b-pairing-evaluation-20261006/models/xi_1_3_d8_paired.json",
+    "research/routes/b-pairing-evaluation-20261006/models/xi_1_3_d8_paired.ode",
+    "research/routes/b-pairing-evaluation-20261006/numerical_analysis.py",
+    "research/routes/b-pairing-evaluation-20261006/numerical_results.json",
+    "research/routes/b-pairing-evaluation-20261006/reference_asymptotic.cpp",
+    "research/routes/b-pairing-evaluation-20261006/results/paired_high.log",
+    "research/routes/b-pairing-evaluation-20261006/results/paired_high.txt",
+    "research/routes/b-pairing-evaluation-20261006/results/paired_low.log",
+    "research/routes/b-pairing-evaluation-20261006/results/paired_low.txt",
+    "research/routes/b-pairing-evaluation-20261006/results/raw_high.log",
+    "research/routes/b-pairing-evaluation-20261006/results/raw_high.txt",
+    "research/routes/b-pairing-evaluation-20261006/results/raw_low.log",
+    "research/routes/b-pairing-evaluation-20261006/results/raw_low.txt",
+    "research/routes/b-pairing-evaluation-20261006/results/reference_asymptotic.txt",
+    "research/routes/b-pairing-evaluation-20261006/run_transport.py",
+    "research/routes/b-pairing-evaluation-20261006/transport.cpp",
+    "research/routes/b-pairing-evaluation-20261006/verify_results.py",
+    "research/routes/b-pairing-evaluation-20261006/MANIFEST.sha256"
+  ],
+  "unique_member_identities": 68,
+  "verification": {
+    "integrity": {
+      "mode": "integrity",
+      "python": "3.12.0rc3",
+      "runs": [],
+      "environment": {
+        "python": "3.12.0rc3",
+        "sympy": "1.14.0",
+        "mpmath": "1.3.0"
+      },
+      "members": 135,
+      "manifest_entries": 132,
+      "provenance": [
+        {
+          "path": "Lobachevsky_B_pairing_evaluation_20261006\\PROVENANCE.json",
+          "data": {
+            "date": "2026-10-06",
+            "fixed_repository_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "read_current_HEAD": false,
+            "remote_modified": false,
+            "inherited_zip": "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+            "inherited_zip_sha256": "247875c0d1e162def2b47cb5c6bcf1c89dcf99d2fc99f4b9461bdd9969245bfc",
+            "environment": {
+              "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+              "sympy": "1.14.0",
+              "mpmath": "1.3.0",
+              "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+              "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+              "arithmetic": "GMP mpf, not directed-rounding interval arithmetic"
+            },
+            "completed_runs": [
+              "raw_low",
+              "raw_high",
+              "paired_low",
+              "paired_high"
+            ],
+            "ordinary_steps_per_run": 267,
+            "exact_assertions": 187,
+            "general_conjecture_proved": false,
+            "interval_nonzero_certificate": false,
+            "full_N12_source_pairing_evaluated": false,
+            "single_pair_one_third_two_thirds_evaluated_numerically": true,
+            "independent_finite_part_quadrature_performed": false,
+            "reference_asymptotic_check": "Uncertified diagnostic of the known reference sequence only; not an auxiliary-order search."
+          }
+        },
+        {
+          "path": "Lobachevsky_B_pairing_evaluation_20261006\\input\\source_lift\\PROVENANCE.json",
+          "data": {
+            "date": "2026-10-06",
+            "frozen_repository_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+            "sympy": "1.14.0",
+            "prior_zip_sha256": "2693270de4969e9e31091a330ca5c1c8f7c8a2e3e75ed4989774711622c1fe7a",
+            "executed": [
+              "explore_coupling.py",
+              "derive_filtered.py",
+              "checks.py --freeze",
+              "checks.py",
+              "export_pairing_kernel.py --d 2",
+              "export_pairing_kernel.py --d 8"
+            ],
+            "scope": "Symbolic exact source reflection, actual resonant coupling quotient, exact ODE/endpoint export; no numerical full saddle pairing or CDT budget.",
+            "independent_review": false,
+            "remote_modified": false,
+            "primary_background": [
+              "https://dlmf.nist.gov/16.8",
+              "https://dlmf.nist.gov/5.5"
+            ],
+            "repo_read_paths": [
+              "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+              "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md"
+            ]
+          }
+        },
+        {
+          "path": "Lobachevsky_B_pairing_evaluation_20261006\\input\\source_lift\\input\\Lobachevsky_full_source_return_20261006\\PROVENANCE.json",
+          "data": {
+            "date": "2026-10-06",
+            "repository": "proffitteoy/Lobachevsky",
+            "fixed_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "fresh_remote_read_performed": false,
+            "remote_modified": false,
+            "input_zip": "Lobachevsky_source_global_connection_20261006.zip",
+            "input_zip_sha256": "2d3e29b9f89b7ee2670e826eea2071974d3122b6b712c3437f22a96a3093af6c",
+            "environment": {
+              "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+              "sympy": "1.14.0",
+              "mpmath": "1.3.0",
+              "platform": "Linux-6.18.44-x86_64-with-glibc2.41"
+            },
+            "executed": [
+              "derive_spectral.py",
+              "exact_checks.py",
+              "euler_checks.py",
+              "run_numerics.py",
+              "reproduce.py",
+              "one additional non-interval confluent derivative diagnostic"
+            ],
+            "checks": {
+              "exact_structural": 92,
+              "exact_euler_coefficients": 36,
+              "numerical_value_comparisons": 9,
+              "numerical_derivative_comparisons": 1
+            },
+            "not_executed": [
+              "independent external mathematical review",
+              "full source-to-saddle moment continuation",
+              "original conjecture proof",
+              "full prior repository replay"
+            ],
+            "web_primary_references": [
+              "https://dlmf.nist.gov/16.8",
+              "https://dlmf.nist.gov/5.11",
+              "https://dlmf.nist.gov/5.4",
+              "https://dlmf.nist.gov/5.5",
+              "https://dlmf.nist.gov/5.15"
+            ]
+          }
+        },
+        {
+          "path": "Lobachevsky_B_pairing_evaluation_20261006\\input\\source_lift\\input\\Lobachevsky_full_source_return_20261006\\input\\Lobachevsky_source_global_connection_20261006\\PROVENANCE.json",
+          "data": {
+            "repository": "proffitteoy/Lobachevsky",
+            "ref": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "read_fixed_ref_not_live_main": true,
+            "remote_writes": false,
+            "source_files": [
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+                "used_for": "actual universal coefficient identities, parameter shifts and source kernel"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+                "used_for": "inherited finiteness; no evaluated cutoff or coefficients"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+                "used_for": "direct actual Pearson updates"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+                "used_for": "source witness at xi=1/3,d=2; top 3 rows transcribed and checked"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+                "used_for": "actual homogeneous operator, B saddle and normalization scope"
+              },
+              {
+                "path": "research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+                "used_for": "original period row and half-projector blindness"
+              },
+              {
+                "path": "research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+                "used_for": "high-three-moment quotient; homogeneous ordinariness at 1/16"
+              }
+            ],
+            "external_primary_sources": [
+              "https://dlmf.nist.gov/5.15",
+              "https://dlmf.nist.gov/24.4"
+            ],
+            "exact_assertions": 114,
+            "numerical_diagnostics_not_certificates": true,
+            "independent_external_math_review": false,
+            "full_conjecture_proved": false,
+            "full_source_saddle_pairings_evaluated": false
+          }
+        },
+        {
+          "path": "Lobachevsky_full_source_return_20261006\\PROVENANCE.json",
+          "data": {
+            "date": "2026-10-06",
+            "repository": "proffitteoy/Lobachevsky",
+            "fixed_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "fresh_remote_read_performed": false,
+            "remote_modified": false,
+            "input_zip": "Lobachevsky_source_global_connection_20261006.zip",
+            "input_zip_sha256": "2d3e29b9f89b7ee2670e826eea2071974d3122b6b712c3437f22a96a3093af6c",
+            "environment": {
+              "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+              "sympy": "1.14.0",
+              "mpmath": "1.3.0",
+              "platform": "Linux-6.18.44-x86_64-with-glibc2.41"
+            },
+            "executed": [
+              "derive_spectral.py",
+              "exact_checks.py",
+              "euler_checks.py",
+              "run_numerics.py",
+              "reproduce.py",
+              "one additional non-interval confluent derivative diagnostic"
+            ],
+            "checks": {
+              "exact_structural": 92,
+              "exact_euler_coefficients": 36,
+              "numerical_value_comparisons": 9,
+              "numerical_derivative_comparisons": 1
+            },
+            "not_executed": [
+              "independent external mathematical review",
+              "full source-to-saddle moment continuation",
+              "original conjecture proof",
+              "full prior repository replay"
+            ],
+            "web_primary_references": [
+              "https://dlmf.nist.gov/16.8",
+              "https://dlmf.nist.gov/5.11",
+              "https://dlmf.nist.gov/5.4",
+              "https://dlmf.nist.gov/5.5",
+              "https://dlmf.nist.gov/5.15"
+            ]
+          }
+        },
+        {
+          "path": "Lobachevsky_full_source_return_20261006\\input\\Lobachevsky_source_global_connection_20261006\\PROVENANCE.json",
+          "data": {
+            "repository": "proffitteoy/Lobachevsky",
+            "ref": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "read_fixed_ref_not_live_main": true,
+            "remote_writes": false,
+            "source_files": [
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+                "used_for": "actual universal coefficient identities, parameter shifts and source kernel"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+                "used_for": "inherited finiteness; no evaluated cutoff or coefficients"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+                "used_for": "direct actual Pearson updates"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+                "used_for": "source witness at xi=1/3,d=2; top 3 rows transcribed and checked"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+                "used_for": "actual homogeneous operator, B saddle and normalization scope"
+              },
+              {
+                "path": "research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+                "used_for": "original period row and half-projector blindness"
+              },
+              {
+                "path": "research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+                "used_for": "high-three-moment quotient; homogeneous ordinariness at 1/16"
+              }
+            ],
+            "external_primary_sources": [
+              "https://dlmf.nist.gov/5.15",
+              "https://dlmf.nist.gov/24.4"
+            ],
+            "exact_assertions": 114,
+            "numerical_diagnostics_not_certificates": true,
+            "independent_external_math_review": false,
+            "full_conjecture_proved": false,
+            "full_source_saddle_pairings_evaluated": false
+          }
+        },
+        {
+          "path": "Lobachevsky_source_lift_and_B_pairing_20261006\\PROVENANCE.json",
+          "data": {
+            "date": "2026-10-06",
+            "frozen_repository_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+            "sympy": "1.14.0",
+            "prior_zip_sha256": "2693270de4969e9e31091a330ca5c1c8f7c8a2e3e75ed4989774711622c1fe7a",
+            "executed": [
+              "explore_coupling.py",
+              "derive_filtered.py",
+              "checks.py --freeze",
+              "checks.py",
+              "export_pairing_kernel.py --d 2",
+              "export_pairing_kernel.py --d 8"
+            ],
+            "scope": "Symbolic exact source reflection, actual resonant coupling quotient, exact ODE/endpoint export; no numerical full saddle pairing or CDT budget.",
+            "independent_review": false,
+            "remote_modified": false,
+            "primary_background": [
+              "https://dlmf.nist.gov/16.8",
+              "https://dlmf.nist.gov/5.5"
+            ],
+            "repo_read_paths": [
+              "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+              "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md"
+            ]
+          }
+        },
+        {
+          "path": "Lobachevsky_source_lift_and_B_pairing_20261006\\input\\Lobachevsky_full_source_return_20261006\\PROVENANCE.json",
+          "data": {
+            "date": "2026-10-06",
+            "repository": "proffitteoy/Lobachevsky",
+            "fixed_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "fresh_remote_read_performed": false,
+            "remote_modified": false,
+            "input_zip": "Lobachevsky_source_global_connection_20261006.zip",
+            "input_zip_sha256": "2d3e29b9f89b7ee2670e826eea2071974d3122b6b712c3437f22a96a3093af6c",
+            "environment": {
+              "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+              "sympy": "1.14.0",
+              "mpmath": "1.3.0",
+              "platform": "Linux-6.18.44-x86_64-with-glibc2.41"
+            },
+            "executed": [
+              "derive_spectral.py",
+              "exact_checks.py",
+              "euler_checks.py",
+              "run_numerics.py",
+              "reproduce.py",
+              "one additional non-interval confluent derivative diagnostic"
+            ],
+            "checks": {
+              "exact_structural": 92,
+              "exact_euler_coefficients": 36,
+              "numerical_value_comparisons": 9,
+              "numerical_derivative_comparisons": 1
+            },
+            "not_executed": [
+              "independent external mathematical review",
+              "full source-to-saddle moment continuation",
+              "original conjecture proof",
+              "full prior repository replay"
+            ],
+            "web_primary_references": [
+              "https://dlmf.nist.gov/16.8",
+              "https://dlmf.nist.gov/5.11",
+              "https://dlmf.nist.gov/5.4",
+              "https://dlmf.nist.gov/5.5",
+              "https://dlmf.nist.gov/5.15"
+            ]
+          }
+        },
+        {
+          "path": "Lobachevsky_source_lift_and_B_pairing_20261006\\input\\Lobachevsky_full_source_return_20261006\\input\\Lobachevsky_source_global_connection_20261006\\PROVENANCE.json",
+          "data": {
+            "repository": "proffitteoy/Lobachevsky",
+            "ref": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+            "read_fixed_ref_not_live_main": true,
+            "remote_writes": false,
+            "source_files": [
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+                "used_for": "actual universal coefficient identities, parameter shifts and source kernel"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+                "used_for": "inherited finiteness; no evaluated cutoff or coefficients"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+                "used_for": "direct actual Pearson updates"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+                "used_for": "source witness at xi=1/3,d=2; top 3 rows transcribed and checked"
+              },
+              {
+                "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+                "used_for": "actual homogeneous operator, B saddle and normalization scope"
+              },
+              {
+                "path": "research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+                "used_for": "original period row and half-projector blindness"
+              },
+              {
+                "path": "research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+                "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+                "used_for": "high-three-moment quotient; homogeneous ordinariness at 1/16"
+              }
+            ],
+            "external_primary_sources": [
+              "https://dlmf.nist.gov/5.15",
+              "https://dlmf.nist.gov/24.4"
+            ],
+            "exact_assertions": 114,
+            "numerical_diagnostics_not_certificates": true,
+            "independent_external_math_review": false,
+            "full_conjecture_proved": false,
+            "full_source_saddle_pairings_evaluated": false
+          }
+        }
+      ],
+      "inherited_zip_links": [
+        "Lobachevsky_source_lift_and_B_pairing_20261006.zip"
+      ],
+      "fixed_repository_ref": "995355a9c74885918bfaeea7ea8a495dbc952b1f"
+    },
+    "pre": {
+      "mode": "pre",
+      "python": "3.12.0rc3",
+      "runs": [
+        {
+          "arguments": [
+            "checks.py"
+          ],
+          "exit_code": 0,
+          "seconds": 6.953,
+          "stdout": "114 exact assertions passed. Wrote results.recomputed.json.\n",
+          "stderr": ""
+        }
+      ],
+      "frozen_environment": {
+        "python": "3.13.5",
+        "sympy": "1.14.0",
+        "mpmath": "1.3.0"
+      },
+      "actual_environment": {
+        "python": "3.12.0rc3",
+        "sympy": "1.14.0",
+        "mpmath": "1.3.0"
+      },
+      "floating_diagnostic_frozen": {
+        "digits": 45,
+        "source_half_branch_value_residual": "-2.0756734e-44",
+        "not_an_interval_certificate": true
+      },
+      "floating_diagnostic_recomputed": {
+        "digits": 45,
+        "source_half_branch_value_residual": "-2.0756734e-44",
+        "not_an_interval_certificate": true
+      },
+      "exact_count": 114,
+      "all_exact_fields_match": true
+    },
+    "first": {
+      "mode": "first",
+      "python": "3.12.0rc3",
+      "runs": [
+        {
+          "arguments": [
+            "reproduce.py"
+          ],
+          "exit_code": 0,
+          "seconds": 39.485,
+          "stdout": "[128*a**5, 64*a**4*(a + 6)/3, -8*a**3*(17*a**2 + 60*a - 420)/15, 4*a**2*(277*a**3 - 6678*a**2 + 32760*a - 30240)/945, -4*a*(29*a**4 - 960*a**3 - 20405*a**2 + 115500*a - 148050)/1575, 4*(a - 2)*(4*a**2 - 46*a + 91)]\n{\n  \"exact_assertions\": 92,\n  \"status\": \"passed\",\n  \"spectral_reconstruction\": \"symbolic eta and X, no fitting\",\n  \"scope\": \"actual source d=0..5; Euler lift identity to arbitrary fixed d>=2\",\n  \"new_trajectory_dimensions_d2_to_d5\": {\n    \"xi=1/3\": 13,\n    \"xi=1/2\": 13,\n    \"xi=2/3\": 14\n  },\n  \"period_conjecture_proved\": false\n}\nEuler lift exact coefficient checks: 36\n1/12 2 1.51399e-60\n1/4 2 7.0726e-61\n1/3 2 3.54486e-61\n5/12 2 1.40389e-61\n1/2 2 4.23111e-62\n2/3 2 1.27114e-63\n5/6 2 2.17486e-66\n1/3 3 5.00175e-61\n1/3 5 8.1707e-62\nPASS: 92 structural assertions, 36 exact Euler coefficient comparisons, 9 non-interval diagnostics.\nAll frozen exact JSON fields match. Inherited files were not executed or modified.\n",
+          "stderr": ""
+        }
+      ],
+      "numerical_frozen": {
+        "precision_digits": 95,
+        "origin_terms": 180,
+        "local_at_one_terms": 500,
+        "rigorous_interval_certificate": false,
+        "meaning": "difference between computed expressions, NOT a proven error bound",
+        "rows": [
+          {
+            "xi": "1/12",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-14.239804576058051450720929038851878441748432380339922707973327335",
+            "local_frobenius": "-14.239804576058051450720929038851878441748432380339922707973325821",
+            "absolute_computed_difference": "1.51399018679373e-60"
+          },
+          {
+            "xi": "1/4",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-8.0415471612005149378691214059816548084414702075818528921310151093",
+            "local_frobenius": "-8.041547161200514937869121405981654808441470207581852892131014402",
+            "absolute_computed_difference": "7.07260380322425e-61"
+          },
+          {
+            "xi": "1/3",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-4.7944851962997769163873329668732587843241373553766849131799757125",
+            "local_frobenius": "-4.794485196299776916387332966873258784324137355376684913179975358",
+            "absolute_computed_difference": "3.54486055760424e-61"
+          },
+          {
+            "xi": "5/12",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-2.4018720458400538861336756835216525439873198898650138081290497568",
+            "local_frobenius": "-2.4018720458400538861336756835216525439873198898650138081290496164",
+            "absolute_computed_difference": "1.40389125403739e-61"
+          },
+          {
+            "xi": "1/2",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-0.98552019480554446838589675383012657652433065991519191460606429511",
+            "local_frobenius": "-0.9855201948055444683858967538301265765243306599151919146060642528",
+            "absolute_computed_difference": "4.23111239617704e-62"
+          },
+          {
+            "xi": "2/3",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-0.075379143269587469851154122990299694280651391151319414594385802613",
+            "local_frobenius": "-0.075379143269587469851154122990299694280651391151319414594385801341",
+            "absolute_computed_difference": "1.27113833926144e-63"
+          },
+          {
+            "xi": "5/6",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-0.00086870757658695372552157893263805523619864683366991119127588574496",
+            "local_frobenius": "-0.00086870757658695372552157893263805523619864683366991119127588574278",
+            "absolute_computed_difference": "2.17486485043851e-66"
+          },
+          {
+            "xi": "1/3",
+            "d": 3,
+            "x": "1/4",
+            "origin_formula": "-0.60359469266374340602905624675958730921448447836105308516271643123",
+            "local_frobenius": "-0.60359469266374340602905624675958730921448447836105308516271593106",
+            "absolute_computed_difference": "5.00174989748707e-61"
+          },
+          {
+            "xi": "1/3",
+            "d": 5,
+            "x": "1/4",
+            "origin_formula": "-0.0010034419020460728128619223355381841219664253303889903064769892577",
+            "local_frobenius": "-0.0010034419020460728128619223355381841219664253303889903064769075507",
+            "absolute_computed_difference": "8.17070333066127e-62"
+          }
+        ],
+        "K2": "-0.39066429583830850096144717148867884145145670755730410661309324469",
+        "L2": "-14.734667403422006243862855130211756136436552874489420831381265565"
+      },
+      "numerical_recomputed": {
+        "precision_digits": 95,
+        "origin_terms": 180,
+        "local_at_one_terms": 500,
+        "rigorous_interval_certificate": false,
+        "meaning": "difference between computed expressions, NOT a proven error bound",
+        "rows": [
+          {
+            "xi": "1/12",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-14.239804576058051450720929038851878441748432380339922707973327335",
+            "local_frobenius": "-14.239804576058051450720929038851878441748432380339922707973325821",
+            "absolute_computed_difference": "1.51399018679373e-60"
+          },
+          {
+            "xi": "1/4",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-8.0415471612005149378691214059816548084414702075818528921310151093",
+            "local_frobenius": "-8.041547161200514937869121405981654808441470207581852892131014402",
+            "absolute_computed_difference": "7.07260380322425e-61"
+          },
+          {
+            "xi": "1/3",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-4.7944851962997769163873329668732587843241373553766849131799757125",
+            "local_frobenius": "-4.794485196299776916387332966873258784324137355376684913179975358",
+            "absolute_computed_difference": "3.54486055760424e-61"
+          },
+          {
+            "xi": "5/12",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-2.4018720458400538861336756835216525439873198898650138081290497568",
+            "local_frobenius": "-2.4018720458400538861336756835216525439873198898650138081290496164",
+            "absolute_computed_difference": "1.40389125403739e-61"
+          },
+          {
+            "xi": "1/2",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-0.98552019480554446838589675383012657652433065991519191460606429511",
+            "local_frobenius": "-0.9855201948055444683858967538301265765243306599151919146060642528",
+            "absolute_computed_difference": "4.23111239617704e-62"
+          },
+          {
+            "xi": "2/3",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-0.075379143269587469851154122990299694280651391151319414594385802613",
+            "local_frobenius": "-0.075379143269587469851154122990299694280651391151319414594385801341",
+            "absolute_computed_difference": "1.27113833926144e-63"
+          },
+          {
+            "xi": "5/6",
+            "d": 2,
+            "x": "1/4",
+            "origin_formula": "-0.00086870757658695372552157893263805523619864683366991119127588574496",
+            "local_frobenius": "-0.00086870757658695372552157893263805523619864683366991119127588574278",
+            "absolute_computed_difference": "2.17486485043851e-66"
+          },
+          {
+            "xi": "1/3",
+            "d": 3,
+            "x": "1/4",
+            "origin_formula": "-0.60359469266374340602905624675958730921448447836105308516271643123",
+            "local_frobenius": "-0.60359469266374340602905624675958730921448447836105308516271593106",
+            "absolute_computed_difference": "5.00174989748707e-61"
+          },
+          {
+            "xi": "1/3",
+            "d": 5,
+            "x": "1/4",
+            "origin_formula": "-0.0010034419020460728128619223355381841219664253303889903064769892577",
+            "local_frobenius": "-0.0010034419020460728128619223355381841219664253303889903064769075507",
+            "absolute_computed_difference": "8.17070333066127e-62"
+          }
+        ],
+        "K2": "-0.39066429583830850096144717148867884145145670755730410661309324469",
+        "L2": "-14.734667403422006243862855130211756136436552874489420831381265565"
+      },
+      "derivative_diagnostic_frozen_only": {
+        "xi": "2/3",
+        "d": 2,
+        "x": "1/4",
+        "precision": 75,
+        "finite_difference_step": "1e-10",
+        "analytic_confluent_formula": "1.472948873096568123078376940379640612008668991339869803",
+        "symmetric_difference": "1.472948873096568123601609497286961235803885042490416283",
+        "computed_difference": "5.232325569073206238e-19",
+        "rigorous_interval_certificate": false
+      },
+      "all_exact_fields_match": true
+    },
+    "lift": {
+      "mode": "lift",
+      "original_verifiers_exit_code": 0,
+      "comparison_first_attempt": "Byte equality failed on Windows CRLF regeneration. All normalized bytes and parsed fields compared below. Frozen originals preserved.",
+      "rebuilt": [
+        {
+          "file": "coupling_at_exponent.json",
+          "frozen_sha256": "f5d65234465fb1e1397430d62dfa59dabd4adfa9f4224161c7eec36ebe805cf6",
+          "recomputed_sha256": "6dcf2a9947d09bcdbabd24d98efb0caf048df513d0c19f61ee3bb40ef8c1cbd2",
+          "equal_after_newline_normalization": true,
+          "all_json_fields_match": true
+        },
+        {
+          "file": "filtered_coupling.json",
+          "frozen_sha256": "8c6c1d7ddd48d1d813d5e44020afd8397849a9f731ff452b20385cfc1deec754",
+          "recomputed_sha256": "1d098f61104d978a3d8e0c90b82d144d760d46ab151a37228862432ccf4115dc",
+          "equal_after_newline_normalization": true,
+          "all_json_fields_match": true
+        },
+        {
+          "file": "pairing_kernel_d2.json",
+          "frozen_sha256": "26a31f51b8c919a10f229bd9373f58e304eee0cf84675bf53861b7847645b988",
+          "recomputed_sha256": "9f24e8de6d6a23ecff707b250a04b3b0dabce92e3e093a9242175770795ad3fe",
+          "equal_after_newline_normalization": true,
+          "all_json_fields_match": true
+        },
+        {
+          "file": "pairing_kernel_d8.json",
+          "frozen_sha256": "fe0b9fb8853eb4f0f216371e07f624d7d2c2418323d5683975d0028767bc31cc",
+          "recomputed_sha256": "3dbb39708c0d8caa7e207941b3f416cfd4ab7fc174e0b45304ad5bb15476c63d",
+          "equal_after_newline_normalization": true,
+          "all_json_fields_match": true
+        },
+        {
+          "file": "checks.recomputed.json",
+          "frozen_sha256": "c62518ee51440496ba331daa94f2d99de22e2e8713e9bc4f3320a5b9dbe75ec0",
+          "recomputed_sha256": "68fe34c77e333d4d70bb1e38afae69a56ce1d0df1ba5f806957090285bd02e9e",
+          "equal_after_newline_normalization": true,
+          "all_json_fields_match": true
+        }
+      ],
+      "assertions": 290,
+      "commands": [
+        [
+          "explore_coupling.py"
+        ],
+        [
+          "derive_filtered.py"
+        ],
+        [
+          "checks.py"
+        ],
+        [
+          "export_pairing_kernel.py",
+          "--d",
+          "2"
+        ],
+        [
+          "export_pairing_kernel.py",
+          "--d",
+          "8"
+        ]
+      ]
+    },
+    "eval": {
+      "mode": "eval",
+      "original_verifiers_exit_code": 0,
+      "comparison_first_attempt": "Byte equality failed on Windows CRLF regeneration. All normalized bytes and parsed fields compared below. Frozen originals preserved.",
+      "rebuilt": [
+        {
+          "file": "models/xi_1_3_d8.json",
+          "frozen_sha256": "6d23bc68e2a7f6d40e56c80409dee1f2462c0f82e776f859891093ed3c81bc28",
+          "recomputed_sha256": "6033ab5214a86fb0272079790fecd45e0a421b273dca2fe2a0e825ab0b1c103f",
+          "equal_after_newline_normalization": true,
+          "all_json_fields_match": true
+        },
+        {
+          "file": "models/xi_1_3_d8.ode",
+          "frozen_sha256": "f6ec93ea8b9d7554a123eebb16529573f95e3209edafc2442e05d3772eeffbea",
+          "recomputed_sha256": "a99c6b6ae03cbc4c0925a8cceae00e62f3539413f5e8591aee131876dfe3e313",
+          "equal_after_newline_normalization": true
+        },
+        {
+          "file": "models/xi_1_3_d8_paired.json",
+          "frozen_sha256": "7f93fc0d76bc179760b5b6f4b05dc4bdcbfe85d881766a1eef2b07d277580e25",
+          "recomputed_sha256": "d74539c5d203ee5af5d91a63131266117253da34ce2446b4665bb27f65f48f84",
+          "equal_after_newline_normalization": true,
+          "all_json_fields_match": true
+        },
+        {
+          "file": "models/xi_1_3_d8_paired.ode",
+          "frozen_sha256": "1d6f9941833b8eb24f83b69e39c1bc83440454a550230fa08dca6d488abf8a74",
+          "recomputed_sha256": "918c512fb444f4649d6693ea910aaaa4fc4636660abde6efecab1952c18f2e33",
+          "equal_after_newline_normalization": true
+        }
+      ],
+      "assertions": 187,
+      "commands": [
+        [
+          "verify_results.py"
+        ],
+        [
+          "export_ode.py"
+        ],
+        [
+          "export_ode.py",
+          "--paired"
+        ]
+      ],
+      "numerical_frozen": {
+        "status": "NON_INTERVAL_NUMERICAL_DIAGNOSTICS",
+        "general_conjecture_proved": false,
+        "nonzero_theorem_proved": false,
+        "independent_finite_part_quadrature_performed": false,
+        "u_B": "4.0225079911549421992716775762168749193728096134390629586747080050508474483704105550174183039857",
+        "lambda_B": "385275364.70876509540226295037856116165088584575645938652157597571594389704798628384353305233067",
+        "x_B": "0.000000041528738833573276329931063549293656906795752439180571201955987125385939216601988352566812637057",
+        "C_B": "0.0036309419934524352067322535548151770895782534402230423893075244671426354186802484607979680275316",
+        "canonical_reference_pairing": {
+          "real": "0.0",
+          "imag": "0.02281388138448169917483380350769353114759581446503119083494152064590903539248085103890131413434"
+        },
+        "configuration": {
+          "low": {
+            "bits": 1280,
+            "additional_Taylor_coefficients": 128,
+            "local_terms": 300
+          },
+          "high": {
+            "bits": 1792,
+            "additional_Taylor_coefficients": 176,
+            "local_terms": 400
+          },
+          "period_reference_terms": 1000,
+          "input_kappa_mpmath_digits": 500
+        },
+        "cases": {
+          "raw": {
+            "definition": "single raw source at xi=1/3 (not an original odd source family)",
+            "eta_low": {
+              "real": "10175400.336600404413859730390595871379369891695719037810365654691532891183649395042245868409821",
+              "imag": "-1797.8648590781121670903758093225723693270639003909804007674736173303187371060848844579847520463"
+            },
+            "eta_high": {
+              "real": "10175400.336600404413859730390595871389884035429699531527309120508489277054633005394882095325273",
+              "imag": "-1797.8648590781121670903758093225772187463996865275903659187471388637885153656778747479463472217"
+            },
+            "eta_coordinate_relative_spread_high": "1.529350305209327605848128728169639463996917274828108058541938768085496078134948630730648226571e-144",
+            "between_settings_relative_difference": "1.1379016173319414064476496060092591024293458461337405101429548370263091221770856061349278870826e-36",
+            "canonical_full_pairing_high": {
+              "real": "41.016275640335956589727641180093328063159206290124562362966855631658882540015621782063150234152",
+              "imag": "232140.37631881678204996995601233973998053016829232704285316888783343608938709136905478463036744"
+            },
+            "finite_part_integral_d8_high": {
+              "real": "-36946.288382352452601939092665683973737900495689621966918723313698260334477797216886417331044308",
+              "imag": "6.5279430153791620938463377347665821476806081491638299328218274494307507670210003987194027222703"
+            },
+            "source_loop_residual_absolute_max": "1.7850237128660746099201196994390197541440099345303441223268078905066485526656867072063105400042e-182",
+            "reference_variation_coordinate_1": {
+              "real": "-1.8101713936004941610268417786978091000742390827708820010089011268049951111507029254295536569565e-155",
+              "imag": "0.0000000000000000000000000000054804878067930093417807263785644689759003595014618462536282876802633101512044909251641684673026"
+            },
+            "low_output_sha256": "10ea3e8733fd04ee95e0bf4f20bf75498863be30112a96ce71ec28394bf975e6",
+            "high_output_sha256": "87f8b3c66a4d17d19697247edbd9d5cc16098e8c0ede6747954002ce9321f8a9",
+            "source_loop_exact_zero_certified_numerically": false,
+            "normalization_and_integral_conversion": "Theorem in REPORT_ZH.md; values are numerical, not interval enclosures."
+          },
+          "paired": {
+            "definition": "actual xi=1/3,2/3 reflected source pair, weights +1,-1",
+            "eta_low": {
+              "real": "-0.000000000000000000000000000021134129691359394256510623213103577728487256262711920930679276078142441534674589369218580722083",
+              "imag": "12923.560142608879850745687475676059614297908353155342732912990567487274237126687032184969466412"
+            },
+            "eta_high": {
+              "real": "-7.2969216742707552463127689989304709456185787979499215895199224905662148130666347116107733791433e-65",
+              "imag": "12923.560142608879850745687475676050548008655747979101593939527440643928637999604815691738004128"
+            },
+            "eta_coordinate_relative_spread_high": "2.7540401411392878669391395183913683802558371272940569904114569074299450456490006048633156638022e-141",
+            "between_settings_relative_difference": "1.779441403375606063091740344306600355260706995806650176421569622052555047038629092795608904483e-33",
+            "canonical_full_pairing_high": {
+              "real": "-294.83656815869437747662946742757283899857342315052748196060788289857860515088468543552932815413",
+              "imag": "-1.6647110554866661603879833404806912424362619030947308135137847719155527032419056318834719592601e-66"
+            },
+            "finite_part_integral_d8_high": {
+              "real": "2.6494699330042937141869842255158991686863619536167516228621047927407063334469839745155010185645e-67",
+              "imag": "-46.924697226706724029602049807080801612533348460684531559963976936062061399058506985283430976071"
+            },
+            "source_loop_residual_absolute_max": "1.7850237128660746099201196994390197541440099345303441223268078905066485526656867072063105400042e-182",
+            "reference_variation_coordinate_1": {
+              "real": "-1.8101713936004941610268417786978091000742390827708820010089011268049951111507029254295536569565e-155",
+              "imag": "0.0000000000000000000000000000054804878067930093417807263785644689759003595014618462536282876802633101512044909251641684673026"
+            },
+            "low_output_sha256": "e1c59d3d79c1fda68bac793de92bdc57182d9686966085900dc89245fbdeb8c6",
+            "high_output_sha256": "c3f3fa473ba4d35ca66d5597e33d52657ab98c8274051620e56cee0182e13ed7",
+            "source_loop_exact_zero_certified_numerically": false,
+            "normalization_and_integral_conversion": "Theorem in REPORT_ZH.md; values are numerical, not interval enclosures."
+          }
+        }
+      },
+      "numerical_recomputed": {
+        "status": "NON_INTERVAL_NUMERICAL_DIAGNOSTICS",
+        "general_conjecture_proved": false,
+        "nonzero_theorem_proved": false,
+        "independent_finite_part_quadrature_performed": false,
+        "u_B": "4.0225079911549421992716775762168749193728096134390629586747080050508474483704105550174183039857",
+        "lambda_B": "385275364.70876509540226295037856116165088584575645938652157597571594389704798628384353305233067",
+        "x_B": "0.000000041528738833573276329931063549293656906795752439180571201955987125385939216601988352566812637057",
+        "C_B": "0.0036309419934524352067322535548151770895782534402230423893075244671426354186802484607979680275316",
+        "canonical_reference_pairing": {
+          "real": "0.0",
+          "imag": "0.02281388138448169917483380350769353114759581446503119083494152064590903539248085103890131413434"
+        },
+        "configuration": {
+          "low": {
+            "bits": 1280,
+            "additional_Taylor_coefficients": 128,
+            "local_terms": 300
+          },
+          "high": {
+            "bits": 1792,
+            "additional_Taylor_coefficients": 176,
+            "local_terms": 400
+          },
+          "period_reference_terms": 1000,
+          "input_kappa_mpmath_digits": 500
+        },
+        "cases": {
+          "raw": {
+            "definition": "single raw source at xi=1/3 (not an original odd source family)",
+            "eta_low": {
+              "real": "10175400.336600404413859730390595871379369891695719037810365654691532891183649395042245868409821",
+              "imag": "-1797.8648590781121670903758093225723693270639003909804007674736173303187371060848844579847520463"
+            },
+            "eta_high": {
+              "real": "10175400.336600404413859730390595871389884035429699531527309120508489277054633005394882095325273",
+              "imag": "-1797.8648590781121670903758093225772187463996865275903659187471388637885153656778747479463472217"
+            },
+            "eta_coordinate_relative_spread_high": "1.529350305209327605848128728169639463996917274828108058541938768085496078134948630730648226571e-144",
+            "between_settings_relative_difference": "1.1379016173319414064476496060092591024293458461337405101429548370263091221770856061349278870826e-36",
+            "canonical_full_pairing_high": {
+              "real": "41.016275640335956589727641180093328063159206290124562362966855631658882540015621782063150234152",
+              "imag": "232140.37631881678204996995601233973998053016829232704285316888783343608938709136905478463036744"
+            },
+            "finite_part_integral_d8_high": {
+              "real": "-36946.288382352452601939092665683973737900495689621966918723313698260334477797216886417331044308",
+              "imag": "6.5279430153791620938463377347665821476806081491638299328218274494307507670210003987194027222703"
+            },
+            "source_loop_residual_absolute_max": "1.7850237128660746099201196994390197541440099345303441223268078905066485526656867072063105400042e-182",
+            "reference_variation_coordinate_1": {
+              "real": "-1.8101713936004941610268417786978091000742390827708820010089011268049951111507029254295536569565e-155",
+              "imag": "0.0000000000000000000000000000054804878067930093417807263785644689759003595014618462536282876802633101512044909251641684673026"
+            },
+            "low_output_sha256": "10ea3e8733fd04ee95e0bf4f20bf75498863be30112a96ce71ec28394bf975e6",
+            "high_output_sha256": "87f8b3c66a4d17d19697247edbd9d5cc16098e8c0ede6747954002ce9321f8a9",
+            "source_loop_exact_zero_certified_numerically": false,
+            "normalization_and_integral_conversion": "Theorem in REPORT_ZH.md; values are numerical, not interval enclosures."
+          },
+          "paired": {
+            "definition": "actual xi=1/3,2/3 reflected source pair, weights +1,-1",
+            "eta_low": {
+              "real": "-0.000000000000000000000000000021134129691359394256510623213103577728487256262711920930679276078142441534674589369218580722083",
+              "imag": "12923.560142608879850745687475676059614297908353155342732912990567487274237126687032184969466412"
+            },
+            "eta_high": {
+              "real": "-7.2969216742707552463127689989304709456185787979499215895199224905662148130666347116107733791433e-65",
+              "imag": "12923.560142608879850745687475676050548008655747979101593939527440643928637999604815691738004128"
+            },
+            "eta_coordinate_relative_spread_high": "2.7540401411392878669391395183913683802558371272940569904114569074299450456490006048633156638022e-141",
+            "between_settings_relative_difference": "1.779441403375606063091740344306600355260706995806650176421569622052555047038629092795608904483e-33",
+            "canonical_full_pairing_high": {
+              "real": "-294.83656815869437747662946742757283899857342315052748196060788289857860515088468543552932815413",
+              "imag": "-1.6647110554866661603879833404806912424362619030947308135137847719155527032419056318834719592601e-66"
+            },
+            "finite_part_integral_d8_high": {
+              "real": "2.6494699330042937141869842255158991686863619536167516228621047927407063334469839745155010185645e-67",
+              "imag": "-46.924697226706724029602049807080801612533348460684531559963976936062061399058506985283430976071"
+            },
+            "source_loop_residual_absolute_max": "1.7850237128660746099201196994390197541440099345303441223268078905066485526656867072063105400042e-182",
+            "reference_variation_coordinate_1": {
+              "real": "-1.8101713936004941610268417786978091000742390827708820010089011268049951111507029254295536569565e-155",
+              "imag": "0.0000000000000000000000000000054804878067930093417807263785644689759003595014618462536282876802633101512044909251641684673026"
+            },
+            "low_output_sha256": "e1c59d3d79c1fda68bac793de92bdc57182d9686966085900dc89245fbdeb8c6",
+            "high_output_sha256": "c3f3fa473ba4d35ca66d5597e33d52657ab98c8274051620e56cee0182e13ed7",
+            "source_loop_exact_zero_certified_numerically": false,
+            "normalization_and_integral_conversion": "Theorem in REPORT_ZH.md; values are numerical, not interval enclosures."
+          }
+        }
+      },
+      "full_transport_replayed": false
+    },
+    "sources": [
+      {
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+        "fixed_blob": "7890ca71bad3314c89e7a5f39ec21d931a8d0bc7",
+        "fixed_sha256": "1ae31d6fd7e415bac8109cdb65686e4bee379f8ee32aa7a3976253ae89047f2b",
+        "live_sha256": "1f0d3788df8606ee915cccfa2765dc001d39ffb83a59ff51cfdd438eebc58605",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+        "fixed_blob": "31669df79412a80c8bb30c9023aa895e76d13bcd",
+        "fixed_sha256": "f09d4ae65b8644f1c50fbaf7e4037e3923a8d413bd0f68861022a2c7ce0eacdb",
+        "live_sha256": "8cc87e263d68bcc7c9aeb5bed63601815314224650149a5f81f08a95efd020e7",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+        "fixed_blob": "8196f2c8de2682442f4ead1bf0878363a0252b65",
+        "fixed_sha256": "9b598c9ea2596c587a1400321f1c6262318e83963d2782161160c08f15f8044e",
+        "live_sha256": "f3b8936e2b1002a246165ecb680a6949aacb14869e608514ee0a13b0d6bc3496",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+        "fixed_blob": "177db274c786e5bd3d3785dbf5294961678a4397",
+        "fixed_sha256": "5f7b74411eb4b28f080e34df1fbab843ff50a35b3800e4001f3799bd45cebf11",
+        "live_sha256": "a3e0671d1fb85bce4bd90d6c03fb0c87f52fb9c5e4dca248faa89589e04e5f90",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+        "fixed_blob": "6286cd65ddb8160a2193a99b09d9feebe4b8af6a",
+        "fixed_sha256": "318dd0996348df3bbe5f12bd04cb13ca1d60f6df47f54d76ad6ef54ccb889700",
+        "live_sha256": "dbf3a350cafdeed2aa0d34d5f2b151e6ecbe1cbc322e4fb63c4a75673d75d34e",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+        "fixed_blob": "cd7658fc26912b71da18ecd5ebe625c722d9dd5a",
+        "fixed_sha256": "961e8501cda6678b97ff1a8f4b9b89b7cfe006fa32cedae98e488330570a098f",
+        "live_sha256": "eae4451c21409b1358952147a0024a9b37c30e9b7c74a564d6294cf503c3bf09",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+        "fixed_blob": "2ffe30b6a1a303f5ddf28b1016e24426a31a5511",
+        "fixed_sha256": "1dfd8a73cf42011b44ff48c41408948213dfc8c3d318324b03d66285df3909b5",
+        "live_sha256": "2f01b6d3763502a19f5ed24cab118c5683cc8c578f43c3a24f294b66086d063b",
+        "equal_after_newline_normalization": true
+      }
+    ],
+    "derivative": {
+      "precision": 75,
+      "origin_terms": 180,
+      "finite_difference_step": "1e-10",
+      "analytic": "1.472948873096568123078376940379640612008668991339869803",
+      "symmetric_difference": "1.472948873096568123601609497286961235803885042490416283",
+      "difference": "5.23232556907320623795216051151e-19",
+      "analytic_frozen_absolute_tolerance": "1e-45",
+      "difference_absolute_tolerance": "1e-17",
+      "not_interval_certificate": true
+    },
+    "fixed_witness": {
+      "blob": "177db274c786e5bd3d3785dbf5294961678a4397",
+      "symbolic_top_3_by_5_equal": true,
+      "entries": 15
+    },
+    "declared_predecessor_zip_checked": {
+      "lift_prior_zip_matches_actual_first_zip": true,
+      "first_predecessor_zip_container_not_supplied": true
+    }
+  },
+  "assertion_count_including_euler_coefficients": 719,
+  "internal_review": "Maintainer source and proof inspection, not independent external mathematical review.",
+  "full_gmp_transport_replayed": false,
+  "known_execution_limit": "Existing compiler lacks GMP development headers; not installed. Four frozen outputs analysed and exact ODE models rebuilt.",
+  "originals_frozen": true,
+  "root_duplicates_retired": true,
+  "validation": {
+    "original_mapping_members": 135,
+    "protected": {
+      "proof/BLOCKER.md": {
+        "unchanged": true,
+        "sha256": "8d74a645751dbad2e8dda1b53f620384840254d01edcb0823ef2155c90daf6cf"
+      },
+      "猜想命题.md": {
+        "unchanged": true,
+        "sha256": "bcaa5efc9f112b94ed4332870f7925a822f948079e81cafc7dff48c7ceaecb94"
+      },
+      "MAIN_mathematical_body_unchanged": true
+    },
+    "formula_body_preservation": {
+      "source-global-connection-20261006": {
+        "all_original_nonblank_body_lines_retained": true
+      },
+      "full-source-return-20261006": {
+        "all_original_nonblank_body_lines_retained": true
+      },
+      "source-lift-b-pairing-20261006": {
+        "all_original_nonblank_body_lines_retained": true
+      },
+      "b-pairing-evaluation-20261006": {
+        "all_original_nonblank_body_lines_retained": true
+      }
+    },
+    "math_checks": [
+      {
+        "path": "README.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\README.md (0 display pairs, 0 inline pairs)"
+      },
+      {
+        "path": "research/status.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\research\\status.md (0 display pairs, 4 inline pairs)"
+      },
+      {
+        "path": "research/methods-overview.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\research\\methods-overview.md (1 display pairs, 56 inline pairs)"
+      },
+      {
+        "path": "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\research\\structural-period\\ACTIVE_PROOF_MAP_ZH.md (9 display pairs, 199 inline pairs)"
+      },
+      {
+        "path": "research/structural-period/README.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\research\\structural-period\\README.md (0 display pairs, 1 inline pairs)"
+      },
+      {
+        "path": "docs/research-main-direction-action.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\docs\\research-main-direction-action.md (34 display pairs, 333 inline pairs)"
+      },
+      {
+        "path": "experiments/README.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\experiments\\README.md (0 display pairs, 21 inline pairs)"
+      },
+      {
+        "path": "history/README.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\history\\README.md (0 display pairs, 14 inline pairs)"
+      },
+      {
+        "path": "literature/README.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\literature\\README.md (0 display pairs, 12 inline pairs)"
+      },
+      {
+        "path": "proof/MAIN.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\proof\\MAIN.md (16 display pairs, 53 inline pairs)"
+      },
+      {
+        "path": "history/docs/source-three-intake-2026-10-06.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\history\\docs\\source-three-intake-2026-10-06.md (0 display pairs, 31 inline pairs)"
+      },
+      {
+        "path": "research/routes/source-global-connection-20261006/REPORT_READABLE_ZH.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\source-global-connection-20261006\\REPORT_READABLE_ZH.md (47 display pairs, 3 inline pairs)"
+      },
+      {
+        "path": "research/routes/full-source-return-20261006/REPORT_READABLE_ZH.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\full-source-return-20261006\\REPORT_READABLE_ZH.md (34 display pairs, 2 inline pairs)"
+      },
+      {
+        "path": "research/routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\source-lift-b-pairing-20261006\\REPORT_READABLE_ZH.md (31 display pairs, 3 inline pairs)"
+      },
+      {
+        "path": "research/routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md",
+        "result": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\b-pairing-evaluation-20261006\\REPORT_READABLE_ZH.md (31 display pairs, 6 inline pairs)"
+      }
+    ],
+    "new_links_checked": 87,
+    "all_new_files_git_visible": true,
+    "original_byte_attributes_valid": true,
+    "restored_from_project_without_zip": true,
+    "restored_package_count": 3,
+    "restored_member_count": 135,
+    "status": "passed",
+    "restored_verifier": {
+      "command": "verify_results.py",
+      "exit_code": 0,
+      "seconds": 17.109,
+      "stdout": "Manifest matches.\n187 exact assertions passed; numerical tail certification is NOT included.\nraw between-settings relative difference: 1.1379016173319414064476496060092591024293458461337405101429548370263091221770856061349278870826e-36\npaired between-settings relative difference: 1.779441403375606063091740344306600355260706995806650176421569622052555047038629092795608904483e-33\nThese differences are NOT certified error bounds.\nStored data and exact identities checked. Numerical tail bounds remain UNPROVED.\n",
+      "stderr": "",
+      "scope": "Manifest and 187 exact checks; reanalysis of frozen outputs. Not transport replay."
+    },
+    "frozen_inputs_unchanged_after_restored_verifier": true,
+    "index_sha256_unchanged": "c83753cea94b9ee0a676c6061795bfa7ae19a2d3a3ca3eb82e8033a4254f39a2",
+    "git_diff_check_exit_code": 0,
+    "final_scope_note": "Original N12 source weight explicitly restored; unit pair is not the full q sum.",
+    "head_and_index_unchanged": true
+  },
+  "readable_presentation": [
+    {
+      "path": "research/routes/source-global-connection-20261006/REPORT_READABLE_ZH.md",
+      "initial_check_exit": 0,
+      "initial_check": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\source-global-connection-20261006\\REPORT_READABLE_ZH.md (47 display pairs, 0 inline pairs)\n",
+      "normalization": "UNCHANGED: F:\\Lobachevsky 函数值的猜想\\research\\routes\\source-global-connection-20261006\\REPORT_READABLE_ZH.md (47 display pairs, 0 inline pairs)\n",
+      "final_check": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\source-global-connection-20261006\\REPORT_READABLE_ZH.md (47 display pairs, 3 inline pairs)\n"
+    },
+    {
+      "path": "research/routes/full-source-return-20261006/REPORT_READABLE_ZH.md",
+      "initial_check_exit": 1,
+      "initial_check": "INVALID: F:\\Lobachevsky 函数值的猜想\\research\\routes\\full-source-return-20261006\\REPORT_READABLE_ZH.md\n- line 23: legacy LaTeX math delimiter remains\n- line 26: legacy LaTeX math delimiter remains\n- line 28: legacy LaTeX math delimiter remains\n- line 34: legacy LaTeX math delimiter remains\n- line 40: legacy LaTeX math delimiter remains\n- line 42: legacy LaTeX math delimiter remains\n- line 44: legacy LaTeX math delimiter remains\n- line 47: legacy LaTeX math delimiter remains\n- line 51: legacy LaTeX math delimiter remains\n- line 53: legacy LaTeX math delimiter remains\n- line 55: legacy LaTeX math delimiter remains\n- line 59: legacy LaTeX math delimiter remains\n- line 65: legacy LaTeX math delimiter remains\n- line 69: legacy LaTeX math delimiter remains\n- line 79: legacy LaTeX math delimiter remains\n- line 84: legacy LaTeX math delimiter remains\n- line 90: legacy LaTeX math delimiter remains\n- line 94: legacy LaTeX math delimiter remains\n- line 100: legacy LaTeX math delimiter remains\n- line 103: legacy LaTeX math delimiter remains\n- line 109: legacy LaTeX math delimiter remains\n- line 113: legacy LaTeX math delimiter remains\n- line 121: legacy LaTeX math delimiter remains\n- line 126: legacy LaTeX math delimiter remains\n- line 134: legacy LaTeX math delimiter remains\n- line 138: legacy LaTeX math delimiter remains\n- line 146: legacy LaTeX math delimiter remains\n- line 156: legacy LaTeX math delimiter remains\n- line 160: legacy LaTeX math delimiter remains\n- line 169: legacy LaTeX math delimiter remains\n- line 177: legacy LaTeX math delimiter remains\n- line 180: legacy LaTeX math delimiter remains\n- line 187: legacy LaTeX math delimiter remains\n- line 189: legacy LaTeX math delimiter remains\n- line 193: legacy LaTeX math delimiter remains\n- line 198: legacy LaTeX math delimiter remains\n- line 202: legacy LaTeX math delimiter remains\n- line 206: legacy LaTeX math delimiter remains\n- line 216: legacy LaTeX math delimiter remains\n- line 218: legacy LaTeX math delimiter remains\n- line 233: legacy LaTeX math delimiter remains\n- line 236: legacy LaTeX math delimiter remains\n- line 244: legacy LaTeX math delimiter remains\n- line 246: legacy LaTeX math delimiter remains\n- line 248: legacy LaTeX math delimiter remains\n- line 253: legacy LaTeX math delimiter remains\n- line 259: legacy LaTeX math delimiter remains\n- line 262: legacy LaTeX math delimiter remains\n- line 268: legacy LaTeX math delimiter remains\n- line 271: legacy LaTeX math delimiter remains\n- line 280: legacy LaTeX math delimiter remains\n- line 283: legacy LaTeX math delimiter remains\n- line 287: legacy LaTeX math delimiter remains\n- line 290: legacy LaTeX math delimiter remains\n- line 312: legacy LaTeX math delimiter remains\n- line 315: legacy LaTeX math delimiter remains\n- line 319: legacy LaTeX math delimiter remains\n- line 323: legacy LaTeX math delimiter remains\n- line 339: legacy LaTeX math delimiter remains\n- line 341: legacy LaTeX math delimiter remains\n- line 345: legacy LaTeX math delimiter remains\n- line 349: legacy LaTeX math delimiter remains\n- line 357: legacy LaTeX math delimiter remains\n- line 359: legacy LaTeX math delimiter remains\n- line 363: legacy LaTeX math delimiter remains\n- line 366: legacy LaTeX math delimiter remains\n- line 372: legacy LaTeX math delimiter remains\n- line 376: legacy LaTeX math delimiter remains\n\n",
+      "normalization": "UPDATED: F:\\Lobachevsky 函数值的猜想\\research\\routes\\full-source-return-20261006\\REPORT_READABLE_ZH.md (34 display pairs, 0 inline pairs)\n",
+      "final_check": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\full-source-return-20261006\\REPORT_READABLE_ZH.md (34 display pairs, 2 inline pairs)\n"
+    },
+    {
+      "path": "research/routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md",
+      "initial_check_exit": 1,
+      "initial_check": "INVALID: F:\\Lobachevsky 函数值的猜想\\research\\routes\\source-lift-b-pairing-20261006\\REPORT_READABLE_ZH.md\n- line 17: legacy LaTeX math delimiter remains\n- line 20: legacy LaTeX math delimiter remains\n- line 32: legacy LaTeX math delimiter remains\n- line 38: legacy LaTeX math delimiter remains\n- line 42: legacy LaTeX math delimiter remains\n- line 45: legacy LaTeX math delimiter remains\n- line 49: legacy LaTeX math delimiter remains\n- line 55: legacy LaTeX math delimiter remains\n- line 62: legacy LaTeX math delimiter remains\n- line 68: legacy LaTeX math delimiter remains\n- line 76: legacy LaTeX math delimiter remains\n- line 81: legacy LaTeX math delimiter remains\n- line 91: legacy LaTeX math delimiter remains\n- line 96: legacy LaTeX math delimiter remains\n- line 100: legacy LaTeX math delimiter remains\n- line 106: legacy LaTeX math delimiter remains\n- line 114: legacy LaTeX math delimiter remains\n- line 118: legacy LaTeX math delimiter remains\n- line 124: legacy LaTeX math delimiter remains\n- line 130: legacy LaTeX math delimiter remains\n- line 138: legacy LaTeX math delimiter remains\n- line 141: legacy LaTeX math delimiter remains\n- line 147: legacy LaTeX math delimiter remains\n- line 151: legacy LaTeX math delimiter remains\n- line 157: legacy LaTeX math delimiter remains\n- line 159: legacy LaTeX math delimiter remains\n- line 167: legacy LaTeX math delimiter remains\n- line 170: legacy LaTeX math delimiter remains\n- line 174: legacy LaTeX math delimiter remains\n- line 178: legacy LaTeX math delimiter remains\n- line 184: legacy LaTeX math delimiter remains\n- line 190: legacy LaTeX math delimiter remains\n- line 194: legacy LaTeX math delimiter remains\n- line 198: legacy LaTeX math delimiter remains\n- line 206: legacy LaTeX math delimiter remains\n- line 209: legacy LaTeX math delimiter remains\n- line 233: legacy LaTeX math delimiter remains\n- line 236: legacy LaTeX math delimiter remains\n- line 238: legacy LaTeX math delimiter remains\n- line 240: legacy LaTeX math delimiter remains\n- line 244: legacy LaTeX math delimiter remains\n- line 251: legacy LaTeX math delimiter remains\n- line 261: legacy LaTeX math delimiter remains\n- line 266: legacy LaTeX math delimiter remains\n- line 270: legacy LaTeX math delimiter remains\n- line 273: legacy LaTeX math delimiter remains\n- line 277: legacy LaTeX math delimiter remains\n- line 281: legacy LaTeX math delimiter remains\n- line 291: legacy LaTeX math delimiter remains\n- line 299: legacy LaTeX math delimiter remains\n- line 305: legacy LaTeX math delimiter remains\n- line 308: legacy LaTeX math delimiter remains\n- line 320: legacy LaTeX math delimiter remains\n- line 322: legacy LaTeX math delimiter remains\n- line 326: legacy LaTeX math delimiter remains\n- line 334: legacy LaTeX math delimiter remains\n- line 344: legacy LaTeX math delimiter remains\n- line 347: legacy LaTeX math delimiter remains\n- line 351: legacy LaTeX math delimiter remains\n- line 354: legacy LaTeX math delimiter remains\n- line 356: legacy LaTeX math delimiter remains\n- line 358: legacy LaTeX math delimiter remains\n\n",
+      "normalization": "UPDATED: F:\\Lobachevsky 函数值的猜想\\research\\routes\\source-lift-b-pairing-20261006\\REPORT_READABLE_ZH.md (31 display pairs, 0 inline pairs)\n",
+      "final_check": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\source-lift-b-pairing-20261006\\REPORT_READABLE_ZH.md (31 display pairs, 3 inline pairs)\n"
+    },
+    {
+      "path": "research/routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md",
+      "initial_check_exit": 0,
+      "initial_check": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\b-pairing-evaluation-20261006\\REPORT_READABLE_ZH.md (31 display pairs, 0 inline pairs)\n",
+      "normalization": "UNCHANGED: F:\\Lobachevsky 函数值的猜想\\research\\routes\\b-pairing-evaluation-20261006\\REPORT_READABLE_ZH.md (31 display pairs, 0 inline pairs)\n",
+      "final_check": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\b-pairing-evaluation-20261006\\REPORT_READABLE_ZH.md (31 display pairs, 6 inline pairs)\n"
+    }
+  ],
+  "retirement_ready": true,
+  "retired_root_inputs": [
+    "Lobachevsky_B_pairing_evaluation_20261006.zip",
+    "REPORT_ZH(20261006-031551).md",
+    "Lobachevsky_full_source_return_20261006.zip",
+    "REPORT_ZH(20261006-003750).md",
+    "Lobachevsky_source_lift_and_B_pairing_20261006.zip",
+    "REPORT_ZH(20261006-012125).md"
+  ],
+  "cleaned_owned_external_directories": [
+    "three-source-20261006",
+    "three-source-recovered-20261006"
+  ],
+  "cleaned_owned_helper_scripts": [
+    "inspect-three-source.py",
+    "verify-three-source.py",
+    "compare-three-source.py",
+    "finish-three-verification.py",
+    "integrate-three-source.py",
+    "update-three-docs.py",
+    "validate-three-source.py",
+    "finalize-three-source.py",
+    "retire-three-source.ps1"
+  ],
+  "completed_local_intake": true
+}

@@ -1,0 +1,245 @@
+{
+  "repository_ref": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "status": "exact finite identity checks; general statements proved in report",
+  "exact_check_count": 114,
+  "exact_check_groups": {
+    "actual initial determinant": 1,
+    "initial inverse": 1,
+    "three homogeneous sequences": 27,
+    "direct Pearson versus witness": 18,
+    "source witness identity": 6,
+    "actual paired source identity": 6,
+    "actual endpoint orders": 3,
+    "actual endpoint denominators": 3,
+    "actual scalar even jets": 9,
+    "scalar sector observability": 1,
+    "exact normalized B row": 1,
+    "B disk separation": 1,
+    "algebraic source primitive": 1,
+    "returned source Euler equation": 12,
+    "gamma return constants": 3,
+    "cubic log coefficient": 1,
+    "Euler annihilation of all logs": 1,
+    "scalar fourth jet log coefficient": 1,
+    "Fourier moment identities": 18
+  },
+  "initial_U1": [
+    [
+      "-29160",
+      "-980883/14",
+      "-484875/4"
+    ],
+    [
+      "-116640",
+      "-1964196/7",
+      "-482580"
+    ],
+    [
+      "-466560",
+      "-7843608/7",
+      "-1942710"
+    ]
+  ],
+  "initial_det": "3826375200/7",
+  "initial_inverse": [
+    [
+      "9473723/1180980",
+      "-4921603/9447840",
+      "-389609/1049760"
+    ],
+    [
+      "-5782/2187",
+      "749/4374",
+      "119/972"
+    ],
+    [
+      "-488/1215",
+      "32/1215",
+      "1/54"
+    ]
+  ],
+  "normalized_B_row_original_coordinates": [
+    [
+      "-(6244560*zeta3 + 1897344*zeta5 - 9473723)/1180980",
+      "(3235680*zeta3 + 995328*zeta5 - 4921603)/9447840",
+      "(257040*zeta3 + 77760*zeta5 - 389609)/1049760"
+    ]
+  ],
+  "scalar_observability_det": "-90775130157850578125/708588",
+  "finite_recurrence_checks": [
+    {
+      "step": 1,
+      "exact_residual": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "step": 2,
+      "exact_residual": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "step": 3,
+      "exact_residual": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "paired_source_checks": [
+    {
+      "xi": "1/3",
+      "residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ]
+    },
+    {
+      "xi": "1/4",
+      "residual": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ]
+    }
+  ],
+  "actual_forcing_endpoint_orders": [
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "actual_G2_even_jets": [
+    {
+      "k": 1,
+      "orders": [
+        0,
+        2,
+        4
+      ],
+      "coefficients": [
+        "0",
+        "0",
+        "-75/16"
+      ]
+    },
+    {
+      "k": 2,
+      "orders": [
+        0,
+        2,
+        4
+      ],
+      "coefficients": [
+        "0",
+        "0",
+        "-175/9"
+      ]
+    },
+    {
+      "k": 3,
+      "orders": [
+        0,
+        2,
+        4
+      ],
+      "coefficients": [
+        "0",
+        "0",
+        "-15015/128"
+      ]
+    }
+  ],
+  "holomorphy_rate_safe_integer": 1679616,
+  "source_return_K_derivatives": [
+    "1/4",
+    "-1/2",
+    "4 - pi**2/3",
+    "-48 + 2*pi**2 + 24*zeta(3)"
+  ],
+  "source_return_log_polynomial": "L**3/24 + L**2/4 - pi**2*L/6 + 2*L - 4*zeta(3) - pi**2/3 + 8",
+  "scalar_fourth_jet_log_polynomial": "-5*L**3/48 - 5*L**2/8 - 5*L + 5*pi**2*L/12 - 20 + 5*pi**2/6 + 10*zeta(3)",
+  "regular_source_coefficients": [
+    "1/2",
+    "16/27",
+    "15/16",
+    "224/125",
+    "35/9",
+    "3168/343",
+    "3003/128",
+    "45760/729"
+  ],
+  "floating_diagnostic_only": {
+    "digits": 45,
+    "source_half_branch_value_residual": "-2.0756734e-44",
+    "not_an_interval_certificate": true
+  },
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  }
+}

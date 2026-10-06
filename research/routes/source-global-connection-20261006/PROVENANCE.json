@@ -1,0 +1,52 @@
+{
+  "repository": "proffitteoy/Lobachevsky",
+  "ref": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "read_fixed_ref_not_live_main": true,
+  "remote_writes": false,
+  "source_files": [
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/UNIVERSAL_CAUCHY_KERNEL_AND_PERIODIC_SADDLE_PAIRING.md",
+      "used_for": "actual universal coefficient identities, parameter shifts and source kernel"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-connection-geometry-20261002/FINITE_FOURIER_SUPPORT_OF_ACTUAL_PAIRING.md",
+      "used_for": "inherited finiteness; no evaluated cutoff or coefficients"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/source_closure.py",
+      "used_for": "direct actual Pearson updates"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/symbolic-ray-d2-xi-one-third.json",
+      "used_for": "source witness at xi=1/3,d=2; top 3 rows transcribed and checked"
+    },
+    {
+      "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md",
+      "used_for": "actual homogeneous operator, B saddle and normalization scope"
+    },
+    {
+      "path": "research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/target-observability-20261003/ACTUAL_PERIOD_ROW_AND_SOURCE_BLINDNESS_ZH.md",
+      "used_for": "original period row and half-projector blindness"
+    },
+    {
+      "path": "research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/995355a9c74885918bfaeea7ea8a495dbc952b1f/research/structural-period/local-regularity-20261002/lobachevsky-global-monodromy-20261002/EXACT_THREE_MOMENT_QUOTIENT_AND_FULL_16_MONODROMY_ZH.md",
+      "used_for": "high-three-moment quotient; homogeneous ordinariness at 1/16"
+    }
+  ],
+  "external_primary_sources": [
+    "https://dlmf.nist.gov/5.15",
+    "https://dlmf.nist.gov/24.4"
+  ],
+  "exact_assertions": 114,
+  "numerical_diagnostics_not_certificates": true,
+  "independent_external_math_review": false,
+  "full_conjecture_proved": false,
+  "full_source_saddle_pairings_evaluated": false
+}

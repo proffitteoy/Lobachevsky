@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-05；接入前项目基线 `57073ba`，饱和商公共行核格、整基边界理想和原内部块递推已接入并隔离复算。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-06；接入前项目基线 `45c04b0`，原 source 返回、无损共振滤波、完整 B 配对公式及限定输入评价已接入；核格与块递推结果保持。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
 
 ## 阅读顺序
 
@@ -98,6 +98,36 @@ $$
 
 [完整 source 闭合](global-transport-20261002/README.md)给原 value／参数导数、常数边界和逆 Euler 坐标，三个实际 saddle 的齐次输入及一个非零齐次配对继续可用。新增[统一重构证明](source-retraction-20261004/PROOF_ZH.md)保留原规范源和完整耦合，产生周期敏感的基点分解；[完整分布稳定性](../routes/coupled-stability-20261004/THEOREM_ZH.md)在明确双素因子范围内补齐原局部系数单射性。两份新稿均为本地推导，尚无外部独立数学审稿。
 
+### 原返回、三维 B 行与完整有限部配对
+
+[前置证明](../routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#b-row)在原 $d=2$、零常数齐次 Taylor 扇区的有理初值基 $(V_B,V_1,V_3)$ 上给出规范 B 行 $(1,2\zeta(3),4\zeta(5))$，初值 determinant 为 $3826375200/7$。这不是整个63维齐次实现或完整带源系统的行。[实际参数原点返回](../routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#scalar-return)给 $[\xi^4]H_2$ 的最高项 $-5\log^3z/(48z)$；$\xi=0$ 是延拓参数点，不能将它说成每个 primitive 样本的反例。实际有限 Fourier 行满足两矩约束，含 $\sin(2\pi\xi)(1-\cos(2\pi\xi))^2$；剩余多项式、系数域和 cutoff 未评价。
+
+[完整 source 返回](../routes/full-source-return-20261006/REPORT_READABLE_ZH.md#full-return)在 $2\le d\le5$ 明确六个偶整数 Frobenius 分量和四个分数分量；任意原固定 $d\ge2$ 通过下限1的规范 Euler 积分提升，完整 Euler 核不删。$\xi=2/3$ 的六阶零与 Gamma 极点约消后保留非零 $K_d x^{-1/3}$，其参数导数含 $K_d x^{-1/3}(L_d-\log x/2)$。返回 source 不等于完整目标行，Gamma／polygamma 常数尚无原数域结论。
+
+[原反射与共振滤波](../routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#resonance-filter)保持原初值、驱动、高三矩及标量。反射导数保留链式负号；在 $\xi=2/3$ 用
+
+$$
+\widetilde S=(\theta+1/3)S,\qquad
+\widetilde T=(\theta+1/3)T+S/2
+$$
+
+同时杀共振 Gamma／log 块，不新增 $k=-1/3$ 极点。滤后常数为 $(1/3,1/2)$，不能省略。$d=2,\ldots,5$ 的 source 方程由15降到14阶，但未声称最小阶；滤后 value 的原点 B 循环为13维。原前缀清分母至多新增固定因子6，并非全部运输后算术的上界。
+
+[完整 canonical B 配对](../routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#full-pairing)已写为同一确定路径、匹配 source 分支和实际 adjoint 行的 Hadamard 有限部：
+
+$$
+\widehat c_B(q)
+=-\frac{2\pi i}{(m-1)!}
+\operatorname{FP}\int_\gamma\mathcal K_B(x)\mathcal F_q^-(x)\,dx,
+\qquad m=\max(21,2d+5)-2d-3.
+$$
+
+$x=1$ 端至多 $m$ 个反项，B端收敛；$d=2$ 至多14个，原固定 $d\ge8$ 至多2个。这是原目标完整扩张的公式，不是仅 source 商的公式；原 $M,q,d$ 和全部 inverse-Euler 规范继续在右端内。
+
+[限定输入评价](../routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md#numerical-results)对 raw 单个 $1/3$ source 及原 $1/3,2/3$、权 $+1,-1$ 对给出非区间运输诊断。后者的 $\eta\approx12923.56014260887985075\,i$、$I_8\approx-46.92469722670672402960\,i$、规范行约为 $-294.83656815869437747663$。$M=3$ 的原目标已由正性解决；N12中这对的原权为 $c_q(4)=\sqrt3(q_1-q_5)$、$c_q(8)=-c_q(4)$；单位权配对须乘原权才得到该对贡献，其他源对尚未评价。规范量可由实际高三矩交织解释为其他固定 $d$ 的同一 canonical 配对，但不能用 $d=8$ 的 Taylor 阵列替换原 $d$ 的算术费用。低／高设置相对差约 $1.138\cdot10^{-36}$、$1.780\cdot10^{-33}$，均不是误差界；没有严格非零、精确纯实／纯虚或一般 $q$ 的结论。
+
+**剩余接口。** 一般原关系方向上的实际配对与必要数域／分母、返回分量的原点条件、单一整数 word、共同可用叶及 CDT 全费用仍须完成。三维 B 行、原完整返回和有限部公式不再列为未求出的对象；已知公式的全局评价、认证与全部原方向的覆盖继续开放。[统一收据](../routes/b-pairing-evaluation-20261006/INTAKE_REPLAY.json)区分719项精确检查、冻结数值分析与未重跑的 GMP 路径运输。
+
 ### 原局部系数：耦合在明确范围内已经接通
 
 [恢复的局部系数](leading-coefficient-cotangent-20261002/README.md)仍按原参数维护：$d\ge3$ 的可达分支中 $t^{5/2}$ 系数消失，未证明更后项 $C(0)\ne0$。以下单射性专指 $d=2$ 的原 approach 系数，不能直接替代跨 saddle 配对。
@@ -148,7 +178,7 @@ $$
 
 $\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直接覆盖 raw 源，任意原固定 $d\ge2$ 通过 $J_d=(\theta+1)^{2d-4}$ 的精确右因子交织覆盖同一源商。原 $d$、目标及 Euler 核保持。该返回不要求先完成全模数局部首系数单射性。
 
-原关系只能给 $\ell_B(h_q)+\ell_B(s_q)=0$。普通核含边界和 Euler 方向，不能缩成三维齐次模；投影未被证明与其他 saddle monodromy 交换。$D_M$ 只清群代数系数，$\|\Pi_s\|_{\ell^1}<2^{-19}$ 也只界定展开系数。[范围复核](source-retraction-20261004/SCOPE_AUDIT_ZH.md)明确：分量各自的原点全纯性、原 Taylor 算术域、真实连接矩阵尚未建立；群代数和也不是一个合法整数 continuation word。
+原关系只能给 $\ell_B(h_q)+\ell_B(s_q)=0$。普通核含边界和 Euler 方向，不能缩成三维齐次模；投影未被证明与其他 saddle monodromy 交换。$D_M$ 只清群代数系数，$\|\Pi_s\|_{\ell^1}<2^{-19}$ 也只界定展开系数。[范围复核](source-retraction-20261004/SCOPE_AUDIT_ZH.md)保留原分量各自的原点条件和 Taylor 算术责任。上述三维 B 行、实际 source 返回、无损共振修复及有限部公式补齐了明确连接输入，尚未建立全部投影分量的原点全纯性、原数域 Taylor 和完整连接矩阵；群代数和也不是一个合法整数 continuation word。
 
 [全局接法核对](../routes/continuation-20261005/REPORT_READABLE_ZH.md#source-gate)进一步给实际投影展开支持中某个 word 的必要范数下界 $\|\rho(g)\|\ge4718587/5=943717.4$；它不是 CDT 能量下界。对原规范全纯状态 $Bv=v$，应核对 $(B-I)\Pi_0v=[B,\Pi_0]v$ 并排除负幂项，再证明 Taylor 算术及分母。报告的比较 Fuchsian 系统投影为 $\log4-\log z$，说明一般投影原理不足；它不是实际 source 的反例，实际交换子及 saddle 配对尚未算出。
 

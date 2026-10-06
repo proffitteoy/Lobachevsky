@@ -1,0 +1,58 @@
+{
+  "quotient_source_d2": {
+    "Q": "4*v**12*(v + 1)**4*(3*v - 1)*(6*v - 5)*(6*v - 1)/27",
+    "P": "(v + 1)**5*(2*v + 1)*(3*v + 1)**5*(3*v + 5)**6*(4*v + 3)*(4*v + 5)/354294",
+    "dQ": "-2*v**12*(v + 1)**4*(2*v - 1)*(6*v + 1)/3",
+    "dP": "-(v + 1)**5*(2*v + 1)*(3*v + 1)**4*(3*v + 5)**5*(3*v + 53)*(4*v + 3)*(4*v + 5)/236196"
+  },
+  "assertions": 290,
+  "categories": {
+    "reflection_initial": 1,
+    "reflection_ratio": 1,
+    "reflection_involution": 1,
+    "reflection_jet_involution": 4,
+    "reflection_coefficients": 4,
+    "reflection_derivative": 4,
+    "quotient_source_exact_division": 3,
+    "quotient_source_remainder": 3,
+    "quotient_source_remainder_value": 3,
+    "quotient_source_remainder_derivative": 3,
+    "source_sixth_order_resonance": 18,
+    "source_monomial_solution": 6,
+    "source_jet_operator_identity": 12,
+    "reduced_order_15": 4,
+    "reduced_order_14": 4,
+    "reduced_jet_factor": 12,
+    "exceptional_block_removed": 2,
+    "actual_coupling_identity": 6,
+    "raw_coupling_vanishing": 33,
+    "raw_coupling_vanishing_denominator": 6,
+    "raw_coupling_vanishing_sharp": 6,
+    "filtered_coupling_vanishing": 27,
+    "filtered_coupling_vanishing_denominator": 6,
+    "filtered_coupling_vanishing_sharp": 6,
+    "original_update_crosscheck": 18,
+    "original_forcing_preserved": 9,
+    "retained_boundary": 1,
+    "parameter_vanishing": 33,
+    "parameter_vanishing_safe": 6,
+    "moment_polynomial": 9,
+    "moment_leading_matrix": 1,
+    "moment_ordinary_at_reflection": 1,
+    "forcing_degree_bound": 6,
+    "endpoint_exponent": 5,
+    "endpoint_after_subtraction": 5,
+    "saddle_integrable": 5,
+    "finite_part_orientation": 16
+  },
+  "field": "Q; source sample xi=2/3; no unknown period set to zero",
+  "not_done": [
+    "No numerical or interval evaluation of the full B pairing integral.",
+    "No global integer word or positive CDT budget.",
+    "No independent mathematical review."
+  ],
+  "sources": {
+    "actual_frozen_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+    "prior_report_sha256": "2b627dae07ab64acbb74ed6001afbe29e308a440420052af3b214b6e4acc9e5a"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-06",
+  "frozen_repository_commit": "995355a9c74885918bfaeea7ea8a495dbc952b1f",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sympy": "1.14.0",
+  "prior_zip_sha256": "2693270de4969e9e31091a330ca5c1c8f7c8a2e3e75ed4989774711622c1fe7a",
+  "executed": [
+    "explore_coupling.py",
+    "derive_filtered.py",
+    "checks.py --freeze",
+    "checks.py",
+    "export_pairing_kernel.py --d 2",
+    "export_pairing_kernel.py --d 8"
+  ],
+  "scope": "Symbolic exact source reflection, actual resonant coupling quotient, exact ODE/endpoint export; no numerical full saddle pairing or CDT budget.",
+  "independent_review": false,
+  "remote_modified": false,
+  "primary_background": [
+    "https://dlmf.nist.gov/16.8",
+    "https://dlmf.nist.gov/5.5"
+  ],
+  "repo_read_paths": [
+    "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+    "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/ACTUAL_HOMOGENEOUS_SADDLE_TRANSPORT.md"
+  ]
+}

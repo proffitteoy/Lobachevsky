@@ -1,6 +1,6 @@
 # 当前研究状态
 
-整理：2026-10-05；接入前项目基线 `57073ba`，饱和核格与块递推材料已核对原件并隔离重放。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
+整理：2026-10-06；接入前项目基线 `45c04b0`，原 source 返回、滤波与完整 B 配对材料已接入并隔离核验，限定数值评价保留未认证范围。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
 
 ## 目标与原主证明
 
@@ -15,7 +15,7 @@
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 原初值、最终非零、局部算法、稀疏获胜阶限制；N=12 带内一重／二重约消质量必须至少约82.67%／65.34% | 这些渐近必要条件未排除无限稀疏子列；仍需同阶全部有限处及归一化成本 |
 | [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商强 Schur 率约7.437563；原 n=1 实例精确识别 cutoff 29 外全部分母范数，局部边界耦合判据 | 全阶 scalar 二次分母仍缺；必要 prime-mass 二择和所有新素数费用继续保留 |
 | [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 双变量界、质量必要条件与整数条带；公共行饱和核、1×1／2×2边界理想及块递推；固定商完整账本 | N12 成功子列须支付约4494.122046的二次补偿；固定 n=1 净证书仍大于1，缺同商无限子列充分约消 |
-| [全局 source 与局部耦合](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | source 闭合、统一重构与投影；新事件判据覆盖原范围及 (11,23)、(13,17)、(13,19) 全指数家族 | 原周期行与 saddle 配对、算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
+| [全局 source 与完整 B 配对](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 返回、规范 Euler 提升、反射相邻关系及无损共振滤波；完整 B 有限部公式，单反射对的数值评价；原局部耦合范围保持 | 全部原方向的配对与认证、返回分量的算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
 | [辅助矩形与修正余切](routes/exact-continuation-20261004/README.md) | 矩形系统任意模数的完整核及有理基；m=105 核恰九维；实际 K21 无正定自伴内积的精确证书，K105 可逆 | 稳定性判据未覆盖范围的完整 corrected coupling；全模数实际系数单射性。辅助核不等于实际余切核，不排除非对称方法 |
 | [完整 Schur／Jacobi 算术](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、真实共同因子；tensor 同一原商的无截断精算与完整分母公式 | 固定关系方向的足够约消与本族全嵌入证书；十四个有限精算样本不提供无限估计 |
 | [共同周期／moving 辅助数](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同 Apéry 周期、多源 PV／Wronskian 独立性；trace 与低 type logs；精确 transport 费用；实际 x-Hankel 非零与完整整数化 | 原关系带来的全局解析优势、合法单值 maps 和能量；原十五行及明确稀疏单 period 族受同 rank 基线支配 |
@@ -24,6 +24,8 @@
 | [Brown 双线性矩阵](structural-period/ACTIVE_PROOF_MAP_ZH.md#brown) | 周期闭合、真实共同模、对角及条件近素数层 | 同阶 moving minors 的单位条件、共同模全素数费用和本族预算 |
 
 Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、量子及几何路线继续可复用，见[方法总览](methods-overview.md)。本轮没有更换 MAIN 的构造。
+
+原 source 的[完整返回](routes/full-source-return-20261006/REPORT_READABLE_ZH.md)和[实际完整配对公式](routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#full-pairing)已补齐，不再列为未知形式。三维齐次 Taylor 扇区的规范 B 行已评价为 $(1,2\zeta(3),4\zeta(5))$，不能用于未处理的对数、负幂或 Euler 分量。[数值评价](routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md#scope)只覆盖 raw 单源和权 $+1,-1$ 的 $1/3,2/3$ 对；N12 的其他源对未算，没有一般非零定理。原 $d$ 的 Euler 核、Taylor 阵列和全部算术费用继续保留。
 
 ## 后续贡献的交付位置
 
@@ -40,6 +42,8 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 - Mellin 的压缩满秩只限制参考 Jacobi 边界修正的直接移植；Brown cofactor module 的费用仍不能冒充该商的 scalar 分母。
 - 全字词的齐次盲区与固定有限探针目录的有理盲区有不同量词；均不是主猜想反例。双奇素因子稳定性在写明范围内已接通 corrected coupling；其余范围及全局配对仍开放。
 - 新 Pi_s 仍杀掉齐次周期方向；Pi_0 保留它。群代数重构不等于单一合法 continuation word，系数范数不等于解析或能量界；实际展开 word 的范数下界943717.4也不是 CDT 能量下界，比较反例不是实际 source 反例。
+
+[本批接入与复算](../history/docs/source-three-intake-2026-10-06.md)通过114项前置检查、128项返回／Euler检查、290项滤波与配对检查和187项评价检查，共719项；9项95位返回诊断、75位共振导数和45位前置诊断另计。四份运输输出只重新分析，两套 ODE 模型从实际更新重建，没有本机 GMP 路径重放或独立有限部求积。数值设置间一致不构成误差界，Gamma 常数未获原数域认证；原猜想、N12 完整无关性和 CDT 净预算继续开放。
 
 ## 原追加节的历史位置
 

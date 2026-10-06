@@ -1,0 +1,11 @@
+{
+  "xi": "2/3",
+  "d": 2,
+  "x": "1/4",
+  "precision": 75,
+  "finite_difference_step": "1e-10",
+  "analytic_confluent_formula": "1.472948873096568123078376940379640612008668991339869803",
+  "symmetric_difference": "1.472948873096568123601609497286961235803885042490416283",
+  "computed_difference": "5.232325569073206238e-19",
+  "rigorous_interval_certificate": false
+}

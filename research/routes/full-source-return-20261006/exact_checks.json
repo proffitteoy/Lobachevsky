@@ -1,0 +1,12 @@
+{
+  "exact_assertions": 92,
+  "status": "passed",
+  "spectral_reconstruction": "symbolic eta and X, no fitting",
+  "scope": "actual source d=0..5; Euler lift identity to arbitrary fixed d>=2",
+  "new_trajectory_dimensions_d2_to_d5": {
+    "xi=1/3": 13,
+    "xi=1/2": 13,
+    "xi=2/3": 14
+  },
+  "period_conjecture_proved": false
+}

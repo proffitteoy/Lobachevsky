@@ -54,6 +54,17 @@
 
 [矩阵生成器](../routes/continuation-20261005/build_saturated.py)、[两分块验证器](../routes/continuation-20261005/verify_saturated.py)、[符号与有理检查](../routes/continuation-20261005/checks_continuation.py)、[完整精算结果](../routes/continuation-20261005/saturated_exact_results.json)和[续推结果](../routes/continuation-20261005/continuation_checks.json)已隔离重放；两个矩阵的全部整数条目相同，1102个整数残差全零，精确输出一致。运行布局按[接入／复算记录](../../history/docs/continuation-intake-2026-10-05.md)恢复；根报告、ZIP及临时重复稿在覆盖和核验后退役。固定阶净证书仍大于1，未重跑 C++／CRT，未作外部独立数学审定。
 
+## 原 source 返回与完整 B 配对证据
+
+| 对象 | 完整可读正文 | 必要原件与复核 |
+|---|---|---|
+| 前置三维 B 行、参数返回和 Fourier 两矩 | [前置证明](../routes/source-global-connection-20261006/REPORT_READABLE_ZH.md) | [原稿](../routes/source-global-connection-20261006/REPORT_ZH.md)、[Pearson](../routes/source-global-connection-20261006/pearson_direct.py)、[验证器](../routes/source-global-connection-20261006/checks.py)、[冻结结果](../routes/source-global-connection-20261006/results.json) |
+| 全部 source 返回、共振剩余项、规范 Euler 提升 | [返回证明](../routes/full-source-return-20261006/REPORT_READABLE_ZH.md) | [返回公式程序](../routes/full-source-return-20261006/return_formula.py)、[重放入口](../routes/full-source-return-20261006/reproduce.py)、[精确结果](../routes/full-source-return-20261006/exact_checks.json)、[9项诊断](../routes/full-source-return-20261006/numerical_checks.json) |
+| 原反射、无损滤波和完整有限部公式 | [配对证明](../routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md) | [滤波重建](../routes/source-lift-b-pairing-20261006/derive_filtered.py)、[验证器](../routes/source-lift-b-pairing-20261006/checks.py)、[核导出](../routes/source-lift-b-pairing-20261006/export_pairing_kernel.py)、[冻结结果](../routes/source-lift-b-pairing-20261006/checks.json) |
+| 两个限定输入的参考归一化和数值评价 | [评价正文](../routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md) | [快速验收](../routes/b-pairing-evaluation-20261006/verify_results.py)、[ODE导出](../routes/b-pairing-evaluation-20261006/export_ode.py)、[运输源码](../routes/b-pairing-evaluation-20261006/transport.cpp)、[冻结数值](../routes/b-pairing-evaluation-20261006/numerical_results.json)、[统一收据](../routes/b-pairing-evaluation-20261006/INTAKE_REPLAY.json) |
+
+135个 ZIP 文件成员对应68个字节身份，保存64份新原件，4个身份复用旧路径；嵌套前轮和相同 recomputation 结果按哈希复用。四份运输输出及检查点日志保留，供审查本机未重放的路径计算。运行原包命令须先按[外部恢复布局](../../history/docs/source-three-intake-2026-10-06.md#replay-layout)组装，冻结证据目录不直接执行会写结果的脚本。719项精确检查、模型重建与冻结输出分析通过；完整运输、区间尾界和一般方向结论仍未完成。
+
 ## 饱和商的核心算术与截断缺陷证据
 
 [完整阅读版](../routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md)、[原稿](../routes/core-arithmetic-20261005/REPORT_ZH.md)、[原包说明](../routes/core-arithmetic-20261005/README.md)、[来源](../routes/core-arithmetic-20261005/PROVENANCE.json)和[接入收据](../routes/core-arithmetic-20261005/INTAKE_REPLAY.json)保存全阶质量必要条件、真正共同理想、全部有限处账本及压缩乘法缺陷。29份新原件保持字节，21项旧输入按哈希复用前包；[复算布局](../../history/docs/core-arithmetic-intake-2026-10-05.md#replay-layout)说明如何恢复运行目录。
