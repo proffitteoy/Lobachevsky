@@ -1,0 +1,15 @@
+{
+  "status": "general conjecture NOT proved; exact arithmetic and symbolic supplementary results",
+  "files": {
+    "README.md": "c2496da3074f7ba252f7a63c6ddaab60f6363b84542e1d13576d98e7d12a2601",
+    "REPORT_ZH.md": "b3061bae4c965c524f386218ee65be925027aa2858196072ff9ffd47a1d302c5",
+    "five_term_closure.py": "86a7a28a4ab15c88d3c87a3aa79fdf471f0e9c91aadf30f6bd8c7d8b6457df7a",
+    "five_term_closure_certificate.json": "9e238f69ee2f45d9e1e47a55607cd169b815432705881ed882e4c02999eb9f61",
+    "kernel_certificates.json": "764fc37d0141a275bd639b88be3f097fd5090a3c50b232d16ee2e92b9f046364",
+    "numerical_diagnostics.json": "6086c017f1c5b3b2164e3c1047c41b1e626fd270523ce8e947e56042ccb2029e",
+    "rank_certificates.json": "2f1ab89eaccc4b9f344ed049aaf47954d8c96246163a6d32815e918ef7459523",
+    "verification_log.json": "c73ea3756226856ac754e4b2b1a4cc9a1361c1564072e3117cbe45e9b93fbf1b",
+    "verify_evidence.py": "d5f440c581159287178d67185c33995b88488da9b6b8fb7c65d463e7aaac1d8a",
+    "volume_general.py": "a6b5cc2c71a675daae869b84ecc15b512246195142c3d8357615bdada20a6db0"
+  }
+}

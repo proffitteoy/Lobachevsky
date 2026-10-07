@@ -1,0 +1,8 @@
+{
+  "N_range": [
+    3,
+    200
+  ],
+  "bernoulli_conjugation_identity_checks": 12230,
+  "warning": "identities only; CS redundancy is proved using naturality, not this finite check"
+}

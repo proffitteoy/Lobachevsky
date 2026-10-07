@@ -12,6 +12,10 @@
 
 [2026-09-28 五路线报告 §11](../../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)进一步核对：在其群谱矩阵可逆的前提下，指定实评价的有理核若对乘法群稳定，则该核已经为零。因此“单个实关系自动传播到整条轨道”在此模型中等价于目标无关性，不能当作免费桥梁。CGZ 的模幂单射仍需先建立有限处的 Bloch 类消失或幂下降；本轮没有取得该输入。
 
+## 一般体积与完整谱的当前接口
+
+2026-10-07 的[体积／补偿](general-volume-20261007/REPORT_READABLE_ZH.md)与[完整谱及接口限制](general-regulator-20261007/REPORT_READABLE_ZH.md)补齐共同核、曲率、五项补偿和诱导特征的全部谱因子。全向量下界、整数符号及双侧趋近已建；原圆分类复体积实部模有理格本已零。完整 regulator 仍不给指定坐标有理单射性，原有理核 Galois 稳定仍与目标等价；普遍实方向保零滤波的标量限制不排除其他有理算术机制。需要输出的独立箭头见[专用接口](../../docs/research-main-direction-action.md#volume-regulator-interface)。
+
 ## 特殊分母技术包
 
 [特殊分母技术报告](../../history/submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)主要研究一个分母的两个周期。分模逼近、二次数域分母公式、Catalan 正滤波下界和 Pochhammer germ 检验可用于检验方法成本；它没有提供一般分母的无限阶收尾。通用形式母函数恒等式也尚未附带所需的全嵌入 holonomy 输入。

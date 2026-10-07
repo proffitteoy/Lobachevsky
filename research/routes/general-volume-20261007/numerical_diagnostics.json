@@ -1,0 +1,54 @@
+{
+  "scope": "numerical consistency, not rigorous error certification",
+  "precision_digits": 80,
+  "finite_difference_step": "1e-18",
+  "derivatives": [
+    {
+      "N": 15,
+      "derivative_error": "1.914690301e-37",
+      "curvature_error": "4.54897934e-36",
+      "evenness_error": "0.0"
+    },
+    {
+      "N": 35,
+      "derivative_error": "1.91599e-37",
+      "curvature_error": "5.885242098e-35",
+      "evenness_error": "4.216879177e-81"
+    },
+    {
+      "N": 63,
+      "derivative_error": "2.123047257e-36",
+      "curvature_error": "3.368600575e-34",
+      "evenness_error": "0.0"
+    },
+    {
+      "N": 105,
+      "derivative_error": "3.199052846e-36",
+      "curvature_error": "1.577523245e-33",
+      "evenness_error": "4.216879177e-81"
+    }
+  ],
+  "integrals": [
+    {
+      "N": 7,
+      "quadrature_error": "0.0"
+    },
+    {
+      "N": 15,
+      "quadrature_error": "1.054219794e-81"
+    },
+    {
+      "N": 35,
+      "quadrature_error": "4.216879177e-81"
+    },
+    {
+      "N": 63,
+      "quadrature_error": "8.433758355e-81"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "runtime_seconds": 5.41
+}

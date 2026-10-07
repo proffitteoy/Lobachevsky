@@ -1,0 +1,1100 @@
+{
+  "date": "2026-10-07",
+  "project_head_before": "6dc5b9606dc7c81b2a44b6d50b16e5416f5ba5cf",
+  "selected_roles": "Full proof text/source notes, exact verifiers and generators, complete rank/kernel/sign certificates, outward dyadic direction envelopes, final diagnostics/environment and manifests. All 29 members carry required evidence/provenance; no caches or full work copies retained.",
+  "packages": [
+    {
+      "zip": "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+      "zip_sha256": "fc9361a1433ab7069e6d69f69b1635b8be2a39c3a9c34b8a8ee29fbaa6b0781c",
+      "prefix": "research/routes/catalan-determinant-20261007/",
+      "standalone_report": "REPORT_ZH(20261007-015218).md",
+      "standalone_report_sha256": "62b47c3a97b08ffa1c9116b37b964112eee2add06f92502c366a153c0383653d"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "zip_sha256": "8c151ec17bb1be1d72544e5d7bc81b5c25aaa6ff5d8d22bc8951b65cef25846f",
+      "prefix": "lobachevsky_regulator_attack_20261007/",
+      "standalone_report": "REPORT_ZH(20261007-084313).md",
+      "standalone_report_sha256": "7456d314ae137ee3e169228ebfd89263c6c843015e4235787ab326007f599232"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "zip_sha256": "ea113952c7ef3002b437543a265ed4cc6a0d4cf7ed766674178896dc15396b34",
+      "prefix": "lobachevsky_general_volume_20261007/",
+      "standalone_report": "REPORT_ZH(20261007-075032).md",
+      "standalone_report_sha256": "b3061bae4c965c524f386218ee65be925027aa2858196072ff9ffd47a1d302c5"
+    }
+  ],
+  "all_archive_members_covered": [
+    {
+      "zip": "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+      "package": "catalan-determinant-20261007",
+      "archive_path": "CHECKSUMS.json",
+      "project_path": "research/routes/catalan-determinant-20261007/CHECKSUMS.json",
+      "bytes": 465,
+      "sha256": "4deddd09930a0c06160640be63a086c6b7cdffb78af56b62d410c166acb1ddb2"
+    },
+    {
+      "zip": "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+      "package": "catalan-determinant-20261007",
+      "archive_path": "README.md",
+      "project_path": "research/routes/catalan-determinant-20261007/README.md",
+      "bytes": 715,
+      "sha256": "b71417924c0386411152e0c9e4121206d398000e0e3e5b805c4a210a39f13026"
+    },
+    {
+      "zip": "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+      "package": "catalan-determinant-20261007",
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/catalan-determinant-20261007/REPORT_ZH.md",
+      "bytes": 17135,
+      "sha256": "62b47c3a97b08ffa1c9116b37b964112eee2add06f92502c366a153c0383653d"
+    },
+    {
+      "zip": "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+      "package": "catalan-determinant-20261007",
+      "archive_path": "results/BASE_BLOCK_CERTIFICATE.md",
+      "project_path": "research/routes/catalan-determinant-20261007/results/BASE_BLOCK_CERTIFICATE.md",
+      "bytes": 1238,
+      "sha256": "d24339353b08a5ad8444e531137e7df87ad27ab79f834f5173615632c7656e14"
+    },
+    {
+      "zip": "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+      "package": "catalan-determinant-20261007",
+      "archive_path": "results/verification.json",
+      "project_path": "research/routes/catalan-determinant-20261007/results/verification.json",
+      "bytes": 20590,
+      "sha256": "603b6fe004d0810662a86f39631ce66aa999b1d67dbfb90e025e3d395b520860"
+    },
+    {
+      "zip": "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+      "package": "catalan-determinant-20261007",
+      "archive_path": "transplant.py",
+      "project_path": "research/routes/catalan-determinant-20261007/transplant.py",
+      "bytes": 14115,
+      "sha256": "053cd9bdfb344d2a29d59d3779f8e893ea63f053eaee34f82fac259bd2d74700"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "MANIFEST_SHA256.json",
+      "project_path": "research/routes/general-regulator-20261007/MANIFEST_SHA256.json",
+      "bytes": 1736,
+      "sha256": "a8c6f789d02e3289f3d51b07a8e8bc7117607b8e9af59807912264c57b3a1965"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "README.md",
+      "project_path": "research/routes/general-regulator-20261007/README.md",
+      "bytes": 995,
+      "sha256": "5eba132b4ecf98cd46329871820db519c958ecd63cf662a8574ce89b7b2974c5"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "REPLAY.json",
+      "project_path": "research/routes/general-regulator-20261007/REPLAY.json",
+      "bytes": 208,
+      "sha256": "6e16111fa4576a1cebb2227fd32eaa31e583fc8eedc9b8b6cc0e6b5fb824bb36"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/general-regulator-20261007/REPORT_ZH.md",
+      "bytes": 17957,
+      "sha256": "7456d314ae137ee3e169228ebfd89263c6c843015e4235787ab326007f599232"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "RUN.json",
+      "project_path": "research/routes/general-regulator-20261007/RUN.json",
+      "bytes": 370,
+      "sha256": "68c41043b7bf28280bde0091b0329f9f3846279c4e568954521f4636e6687a28"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "arithmetic_checks.json",
+      "project_path": "research/routes/general-regulator-20261007/arithmetic_checks.json",
+      "bytes": 356,
+      "sha256": "762447c0f418ac9ac5b1da7d5a28ae6fdb2af7b55df4569d4f175438faf1482c"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "exact_symmetry_checks.json",
+      "project_path": "research/routes/general-regulator-20261007/exact_symmetry_checks.json",
+      "bytes": 185,
+      "sha256": "126c918a8a575611b2514ef22982f25a9eb3ec6d1be53a8b7b195ed49a644eb9"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "regulator_direction_certificates.json",
+      "project_path": "research/routes/general-regulator-20261007/regulator_direction_certificates.json",
+      "bytes": 421572,
+      "sha256": "35f9a0372aa8c90e04c32720b031bbdfbaea7119d95ad2c75770f15dacdcff3b"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "regulator_experiments.py",
+      "project_path": "research/routes/general-regulator-20261007/regulator_experiments.py",
+      "bytes": 9311,
+      "sha256": "b210b5fb37949cbd77987932990a678f9e5d9c39289bf16ae7a76d7818cc314e"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "rigorous_clausen.py",
+      "project_path": "research/routes/general-regulator-20261007/rigorous_clausen.py",
+      "bytes": 7461,
+      "sha256": "d21bfb2451a1bafe6f5643b165dc78975f7e027545d5e5b2865069d38b23883b"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "spectral_diagnostics.json",
+      "project_path": "research/routes/general-regulator-20261007/spectral_diagnostics.json",
+      "bytes": 51104,
+      "sha256": "bbefbb9592b4f1b1850d6200375a35b6d9b83e6f8866094d051086cccc447906"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Regulator_20261007.zip",
+      "package": "general-regulator-20261007",
+      "archive_path": "verify_evidence.py",
+      "project_path": "research/routes/general-regulator-20261007/verify_evidence.py",
+      "bytes": 2171,
+      "sha256": "3730c98e35cf9ca3c1c40f33b1286002a7a593f4319d194c4e4b0a1fdff65510"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "MANIFEST_SHA256.json",
+      "project_path": "research/routes/general-volume-20261007/MANIFEST_SHA256.json",
+      "bytes": 1080,
+      "sha256": "8005cc823e67d5e95228005da0cf002e58a499db59877883bc5dc2788f1e21ee"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "README.md",
+      "project_path": "research/routes/general-volume-20261007/README.md",
+      "bytes": 1231,
+      "sha256": "c2496da3074f7ba252f7a63c6ddaab60f6363b84542e1d13576d98e7d12a2601"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/general-volume-20261007/REPORT_ZH.md",
+      "bytes": 18650,
+      "sha256": "b3061bae4c965c524f386218ee65be925027aa2858196072ff9ffd47a1d302c5"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "five_term_closure.py",
+      "project_path": "research/routes/general-volume-20261007/five_term_closure.py",
+      "bytes": 2437,
+      "sha256": "86a7a28a4ab15c88d3c87a3aa79fdf471f0e9c91aadf30f6bd8c7d8b6457df7a"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "five_term_closure_certificate.json",
+      "project_path": "research/routes/general-volume-20261007/five_term_closure_certificate.json",
+      "bytes": 3857,
+      "sha256": "9e238f69ee2f45d9e1e47a55607cd169b815432705881ed882e4c02999eb9f61"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "kernel_certificates.json",
+      "project_path": "research/routes/general-volume-20261007/kernel_certificates.json",
+      "bytes": 757105,
+      "sha256": "764fc37d0141a275bd639b88be3f097fd5090a3c50b232d16ee2e92b9f046364"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "numerical_diagnostics.json",
+      "project_path": "research/routes/general-volume-20261007/numerical_diagnostics.json",
+      "bytes": 1159,
+      "sha256": "6086c017f1c5b3b2164e3c1047c41b1e626fd270523ce8e947e56042ccb2029e"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "rank_certificates.json",
+      "project_path": "research/routes/general-volume-20261007/rank_certificates.json",
+      "bytes": 73091,
+      "sha256": "2f1ab89eaccc4b9f344ed049aaf47954d8c96246163a6d32815e918ef7459523"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "verification_log.json",
+      "project_path": "research/routes/general-volume-20261007/verification_log.json",
+      "bytes": 208,
+      "sha256": "c73ea3756226856ac754e4b2b1a4cc9a1361c1564072e3117cbe45e9b93fbf1b"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "verify_evidence.py",
+      "project_path": "research/routes/general-volume-20261007/verify_evidence.py",
+      "bytes": 2968,
+      "sha256": "d5f440c581159287178d67185c33995b88488da9b6b8fb7c65d463e7aaac1d8a"
+    },
+    {
+      "zip": "Lobachevsky_General_N_Volume_20261007.zip",
+      "package": "general-volume-20261007",
+      "archive_path": "volume_general.py",
+      "project_path": "research/routes/general-volume-20261007/volume_general.py",
+      "bytes": 11270,
+      "sha256": "a6b5cc2c71a675daae869b84ecc15b512246195142c3d8357615bdada20a6db0"
+    }
+  ],
+  "new_original_files": 29,
+  "reused_original_files": 0,
+  "preflight": {
+    "packages": [
+      {
+        "package": "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+        "members": 6,
+        "manifest_entries": 5,
+        "manifest": "CHECKSUMS.json",
+        "report_matches": true
+      },
+      {
+        "package": "Lobachevsky_General_N_Regulator_20261007.zip",
+        "members": 12,
+        "manifest_entries": 11,
+        "manifest": "MANIFEST_SHA256.json",
+        "report_matches": true
+      },
+      {
+        "package": "Lobachevsky_General_N_Volume_20261007.zip",
+        "members": 11,
+        "manifest_entries": 10,
+        "manifest": "MANIFEST_SHA256.json",
+        "report_matches": true
+      }
+    ],
+    "members": 29,
+    "manifest_entries": 26,
+    "volume_to_regulator_report_dependency": "b3061bae4c965c524f386218ee65be925027aa2858196072ff9ffd47a1d302c5",
+    "repository_sources": [
+      {
+        "file": "docs/problem.md",
+        "reported_blob": "ce2c3bfbb6d18ce60565ed77769ff31c15de5109",
+        "exists": true,
+        "matches_current_normalized": true,
+        "head_blob": "ce2c3bfbb6d18ce60565ed77769ff31c15de5109",
+        "reported_blob_sha256": "57402e2b8a3e537e79ce55c6ed9ba8c80758d01e7c60e1552bc263e9a1c7446e"
+      },
+      {
+        "file": "proof/MAIN.md",
+        "reported_blob": "dd9c4dbd1954a7a1de4d0688f89410a25227da6f",
+        "exists": true,
+        "matches_current_normalized": true,
+        "head_blob": "dd9c4dbd1954a7a1de4d0688f89410a25227da6f",
+        "reported_blob_sha256": "df903d1daf7c145057d4574dba254f4a6e65f5df8ea9403769590f8505e13a25"
+      },
+      {
+        "file": "proof/BLOCKER.md",
+        "reported_blob": "c77ef3c1a3fab4be08c9d46fdcc504a10fe7c51b",
+        "exists": true,
+        "matches_current_normalized": true,
+        "head_blob": "c77ef3c1a3fab4be08c9d46fdcc504a10fe7c51b",
+        "reported_blob_sha256": "82cd6be1545f4ecb28be17a7eadb82e5bcc6526b86166a046093ee1cd5f45844"
+      },
+      {
+        "file": "research/status.md",
+        "reported_blob": "3823b5f4989fa8a46cf4fe456bd72288fa4946c8",
+        "exists": true,
+        "matches_current_normalized": true,
+        "head_blob": "3823b5f4989fa8a46cf4fe456bd72288fa4946c8",
+        "reported_blob_sha256": "a9622acf788648523005440fa4104fcccf3c3a1f39f8d83183d9b8d185b6673f"
+      }
+    ]
+  },
+  "primary_source_checks": [
+    {
+      "key": "neumann-yang",
+      "url": "https://arxiv.org/pdf/math/9712225v1",
+      "sha256": "07a6d72c31b7935486a93d5e49cfb58c202d903ee2ed05061db5eb50a960ee5b",
+      "bytes": 185725,
+      "pages": 12,
+      "success": true,
+      "checked_scope": "Selected primary-source check: PDF pp.5 and 8-10, Borel statement, Corollary3.2, cyclotomic basis, Milnor single-embedding formulation, Proposition4.3; not a complete new review."
+    },
+    {
+      "key": "gun-kandhil-philippon",
+      "url": "https://arxiv.org/pdf/2212.00366v1",
+      "sha256": "2beeac6302c7d6ace44722ca18c7bf1965868695d180c191a02009ebc5eee3b3",
+      "bytes": 243912,
+      "pages": 19,
+      "success": true,
+      "checked_scope": "PDF p.6 Theorem19: secondary Okada statement, k=1, q>2, primitive half representatives over Q. Original Okada not newly read."
+    },
+    {
+      "key": "futer-gueritaud",
+      "url": "https://arxiv.org/pdf/1004.0440v2",
+      "sha256": "d96bc6cc092c5636d0e10f63fdb11768b9d5dae5fed9b6a9b34934484d79fb33",
+      "bytes": 322736,
+      "pages": 24,
+      "success": true,
+      "checked_scope": "PDF pp.16-17 Lemmas5.1/5.3 and positive angle-sum hypotheses; signed independent radial variables do not meet them."
+    },
+    {
+      "key": "he-lee",
+      "url": "https://arxiv.org/pdf/2510.21515v2",
+      "sha256": "da5b7a58956b534b8950074775f8a1ece085f8120064743f69a4db791e454408",
+      "bytes": 620104,
+      "pages": 24,
+      "success": true,
+      "checked_scope": "PDF pp.4-5 Conjecture1.3, TheoremB, Remark1.4, section1.2; single-character extraction remains conditional including weaker version."
+    },
+    {
+      "key": "catalan-fixed-nonvanishing",
+      "repository": "openai/math",
+      "blob": "0fc7c72efd7643026c914a5b77987005765544fb",
+      "path": "preprints/Catalans-constant-is-irrational-September-24-2026/build/sections/nonvanishing.tex",
+      "sha256": "5eb530e75f876ba18b90bfe9979bdcd2336443d3f100471ca797d7b5711c29b8",
+      "bytes": 16805,
+      "checked_scope": "Palindromic bases, Frobenius extraction, three fixed rational 48x48 blocks, finite exceptional-prime argument; method comparison only, not reliance on Catalan irrationality."
+    }
+  ],
+  "executions": {
+    "catalan": [
+      {
+        "script": "transplant.py",
+        "arguments": [
+          "--output",
+          "EXTERNAL_REPLAY_ROOT\\runs\\catalan\\rebuilt",
+          "--numeric"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 6.887,
+        "stdout": "Exact base-block coefficient checks: 36\nExact prime-scale entry comparisons: 162880\nIndependent modular determinant comparisons: 16\nSmall exact determinant/ideal checks: 6\nAvailable asymptotic budget upper coefficient: 22.780372305546777\nAll displayed fixed-size conditional budgets >= 1: True\nThe Milnor conjecture remains unproved by this prototype.\nReport: EXTERNAL_REPLAY_ROOT\\runs\\catalan\\rebuilt\\verification.json\n",
+        "stderr": ""
+      }
+    ],
+    "volume": [
+      {
+        "script": "verify_evidence.py",
+        "arguments": [],
+        "exit_code": 0,
+        "elapsed_seconds": 15.338,
+        "stdout": "{\n  \"verified\": \"exact arithmetic evidence, NOT the general conjecture\",\n  \"rank_certificates\": 158,\n  \"kernel_identities\": 72,\n  \"algebraic_coefficient_sign_certificates\": 298,\n  \"isolating_intervals\": 10\n}\n",
+        "stderr": ""
+      },
+      {
+        "script": "volume_general.py",
+        "arguments": [
+          "--rank-tests",
+          "--max-N",
+          "160",
+          "--output",
+          "EXTERNAL_REPLAY_ROOT\\runs\\volume\\rebuilt\\rank_certificates.json"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 3.289,
+        "stdout": "{\n  \"status\": \"finite_exact_checks_only\",\n  \"count\": 158,\n  \"exact_columns_checked\": 3902,\n  \"runtime_seconds\": 2.575\n}\nEXTERNAL_REPLAY_ROOT\\runs\\volume\\rebuilt\\rank_certificates.json\n",
+        "stderr": ""
+      },
+      {
+        "script": "volume_general.py",
+        "arguments": [
+          "--kernel-tests",
+          "--output",
+          "EXTERNAL_REPLAY_ROOT\\runs\\volume\\rebuilt\\kernel_certificates.json"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 13.853,
+        "stdout": "{\n  \"status\": \"general_conjecture_NOT_proved\",\n  \"identity_count\": 72,\n  \"positive_count\": 10,\n  \"inconclusive_count\": 10,\n  \"runtime_seconds\": 12.9\n}\nEXTERNAL_REPLAY_ROOT\\runs\\volume\\rebuilt\\kernel_certificates.json\n",
+        "stderr": ""
+      },
+      {
+        "script": "volume_general.py",
+        "arguments": [
+          "--numeric-tests",
+          "--output",
+          "EXTERNAL_REPLAY_ROOT\\runs\\volume\\rebuilt\\numerical_diagnostics.json"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 6.864,
+        "stdout": "{\n  \"runtime_seconds\": 6.201\n}\nEXTERNAL_REPLAY_ROOT\\runs\\volume\\rebuilt\\numerical_diagnostics.json\n",
+        "stderr": ""
+      },
+      {
+        "script": "five_term_closure.py",
+        "arguments": [],
+        "exit_code": 0,
+        "elapsed_seconds": 0.589,
+        "stdout": "{\n  \"exact_wedge_entries_verified\": 25,\n  \"volume_diagnostics\": 21,\n  \"output\": \"EXTERNAL_REPLAY_ROOT\\\\runs\\\\volume\\\\five_term_closure_certificate.json\"\n}\n",
+        "stderr": ""
+      }
+    ],
+    "regulator": [
+      {
+        "script": "regulator_experiments.py",
+        "arguments": [
+          "--max-N",
+          "48",
+          "--out",
+          "EXTERNAL_REPLAY_ROOT\\runs\\regulator\\rebuilt"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 7.644,
+        "stdout": "{\n  \"python\": \"3.12.0rc3\",\n  \"sympy\": \"1.14.0\",\n  \"numpy\": \"2.4.6\",\n  \"mpmath\": \"1.3.0\",\n  \"elapsed_seconds\": 5.984108399999968,\n  \"files\": [\n    \"arithmetic_checks.json\",\n    \"spectral_diagnostics.json\",\n    \"regulator_direction_certificates.json\",\n    \"exact_symmetry_checks.json\"\n  ],\n  \"not_proved\": \"Milnor conjecture / any new single-coordinate injectivity claim\"\n}\nCertified vectors: 44 strict checks: 1800\nCharacter checks: 355 max residual: 2.5782826701072052523e-74\n",
+        "stderr": ""
+      },
+      {
+        "script": "verify_evidence.py",
+        "arguments": [],
+        "exit_code": 0,
+        "elapsed_seconds": 2.883,
+        "stdout": "{\n  \"status\": \"passed\",\n  \"saved_vectors_recomputed\": 44,\n  \"strict_interval_checks\": 1800,\n  \"integer_arithmetic_checks\": 3000,\n  \"not_claimed\": \"general Milnor conjecture / single-coordinate lower bound\"\n}\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "comparisons": {
+    "comparisons": [
+      {
+        "comparison": "catalan JSON excluding only Python version",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "catalan coefficient Markdown normalized newlines",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "catalan_zero_modular_examples": [
+          {
+            "p": 37,
+            "q": [
+              1,
+              0
+            ],
+            "sqrt3_mod_p": 22
+          },
+          {
+            "p": 37,
+            "q": [
+              0,
+              1
+            ],
+            "sqrt3_mod_p": 15
+          },
+          {
+            "p": 61,
+            "q": [
+              1,
+              0
+            ],
+            "sqrt3_mod_p": 53
+          },
+          {
+            "p": 61,
+            "q": [
+              0,
+              1
+            ],
+            "sqrt3_mod_p": 8
+          }
+        ]
+      },
+      {
+        "comparison": "volume rank_certificates.json excluding environment and runtime",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "volume kernel_certificates.json excluding environment and runtime",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "volume numerical_diagnostics.json excluding environment and runtime",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "five-term JSON all fields",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "regulator arithmetic_checks.json all fields",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "regulator exact_symmetry_checks.json all fields",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "regulator regulator_direction_certificates.json all fields",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "regulator default replay result",
+        "result": "all_selected_fields_equal"
+      },
+      {
+        "comparison": "spectral all exact labels and 75-digit diagnostic strings equal; NumPy float fields absolute tolerance 1e-10",
+        "float_differences": [
+          {
+            "field": "/cases/4/singular_value_match_error_float",
+            "frozen": 4.440892098500626E-16,
+            "rebuilt": 2.220446049250313E-16,
+            "absolute_difference": 2.220446049250313E-16
+          },
+          {
+            "field": "/cases/6/minimum_singular_value_float",
+            "frozen": 0.22554257920214527,
+            "rebuilt": 0.2255425792021452,
+            "absolute_difference": 5.551115123125783E-17
+          },
+          {
+            "field": "/cases/8/minimum_singular_value_float",
+            "frozen": 1.4184189698977807,
+            "rebuilt": 1.4184189698977812,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/10/singular_value_match_error_float",
+            "frozen": 4.440892098500626E-16,
+            "rebuilt": 8.881784197001252E-16,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/10/minimum_singular_value_float",
+            "frozen": 1.382362423296772,
+            "rebuilt": 1.3823624232967722,
+            "absolute_difference": 2.220446049250313E-16
+          },
+          {
+            "field": "/cases/11/minimum_singular_value_float",
+            "frozen": 0.7619270809854459,
+            "rebuilt": 0.7619270809854457,
+            "absolute_difference": 2.220446049250313E-16
+          },
+          {
+            "field": "/cases/12/minimum_singular_value_float",
+            "frozen": 0.8119532851277227,
+            "rebuilt": 0.8119532851277228,
+            "absolute_difference": 1.1102230246251565E-16
+          },
+          {
+            "field": "/cases/13/minimum_singular_value_float",
+            "frozen": 0.22899139854430506,
+            "rebuilt": 0.22899139854430486,
+            "absolute_difference": 1.942890293094024E-16
+          },
+          {
+            "field": "/cases/14/minimum_singular_value_float",
+            "frozen": 1.566336316721127,
+            "rebuilt": 1.5663363167211266,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/15/singular_value_match_error_float",
+            "frozen": 2.220446049250313E-16,
+            "rebuilt": 1.6653345369377348E-16,
+            "absolute_difference": 5.551115123125783E-17
+          },
+          {
+            "field": "/cases/15/minimum_singular_value_float",
+            "frozen": 0.3383138688032181,
+            "rebuilt": 0.33831386880321773,
+            "absolute_difference": 3.885780586188048E-16
+          },
+          {
+            "field": "/cases/16/minimum_singular_value_float",
+            "frozen": 1.6756725038593878,
+            "rebuilt": 1.6756725038593885,
+            "absolute_difference": 6.661338147750939E-16
+          },
+          {
+            "field": "/cases/17/singular_value_match_error_float",
+            "frozen": 1.1102230246251565E-16,
+            "rebuilt": 0.0,
+            "absolute_difference": 1.1102230246251565E-16
+          },
+          {
+            "field": "/cases/17/minimum_singular_value_float",
+            "frozen": 0.6060650582734194,
+            "rebuilt": 0.6060650582734193,
+            "absolute_difference": 1.1102230246251565E-16
+          },
+          {
+            "field": "/cases/18/singular_value_match_error_float",
+            "frozen": 8.881784197001252E-16,
+            "rebuilt": 4.440892098500626E-16,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/18/minimum_singular_value_float",
+            "frozen": 0.5799666322340878,
+            "rebuilt": 0.579966632234088,
+            "absolute_difference": 1.1102230246251565E-16
+          },
+          {
+            "field": "/cases/20/singular_value_match_error_float",
+            "frozen": 1.3322676295501878E-15,
+            "rebuilt": 4.440892098500626E-16,
+            "absolute_difference": 8.881784197001252E-16
+          },
+          {
+            "field": "/cases/21/singular_value_match_error_float",
+            "frozen": 4.440892098500626E-16,
+            "rebuilt": 8.881784197001252E-16,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/21/minimum_singular_value_float",
+            "frozen": 0.2537354016024132,
+            "rebuilt": 0.25373540160241315,
+            "absolute_difference": 5.551115123125783E-17
+          },
+          {
+            "field": "/cases/22/minimum_singular_value_float",
+            "frozen": 0.21683242705387756,
+            "rebuilt": 0.2168324270538777,
+            "absolute_difference": 1.3877787807814457E-16
+          },
+          {
+            "field": "/cases/23/minimum_singular_value_float",
+            "frozen": 1.3418390486410758,
+            "rebuilt": 1.3418390486410756,
+            "absolute_difference": 2.220446049250313E-16
+          },
+          {
+            "field": "/cases/24/minimum_singular_value_float",
+            "frozen": 0.07518085973404831,
+            "rebuilt": 0.07518085973404821,
+            "absolute_difference": 9.71445146547012E-17
+          },
+          {
+            "field": "/cases/25/singular_value_match_error_float",
+            "frozen": 4.440892098500626E-16,
+            "rebuilt": 3.3306690738754696E-16,
+            "absolute_difference": 1.1102230246251565E-16
+          },
+          {
+            "field": "/cases/25/minimum_singular_value_float",
+            "frozen": 0.38096354049272285,
+            "rebuilt": 0.38096354049272296,
+            "absolute_difference": 1.1102230246251565E-16
+          },
+          {
+            "field": "/cases/26/singular_value_match_error_float",
+            "frozen": 1.7763568394002505E-15,
+            "rebuilt": 1.3322676295501878E-15,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/26/minimum_singular_value_float",
+            "frozen": 2.0124186179130303,
+            "rebuilt": 2.0124186179130317,
+            "absolute_difference": 1.3322676295501878E-15
+          },
+          {
+            "field": "/cases/27/minimum_singular_value_float",
+            "frozen": 1.217929927691584,
+            "rebuilt": 1.2179299276915843,
+            "absolute_difference": 2.220446049250313E-16
+          },
+          {
+            "field": "/cases/29/minimum_singular_value_float",
+            "frozen": 0.11449569927215199,
+            "rebuilt": 0.11449569927215207,
+            "absolute_difference": 8.326672684688674E-17
+          },
+          {
+            "field": "/cases/30/singular_value_match_error_float",
+            "frozen": 5.10702591327572E-15,
+            "rebuilt": 2.6201263381153694E-14,
+            "absolute_difference": 2.1094237467877974E-14
+          },
+          {
+            "field": "/cases/30/minimum_singular_value_float",
+            "frozen": 0.7381393501161119,
+            "rebuilt": 0.7381393501161122,
+            "absolute_difference": 3.3306690738754696E-16
+          },
+          {
+            "field": "/cases/31/minimum_singular_value_float",
+            "frozen": 1.685290374814356,
+            "rebuilt": 1.6852903748143557,
+            "absolute_difference": 2.220446049250313E-16
+          },
+          {
+            "field": "/cases/32/singular_value_match_error_float",
+            "frozen": 1.554312234475219E-14,
+            "rebuilt": 5.329070518200751E-15,
+            "absolute_difference": 1.021405182655144E-14
+          },
+          {
+            "field": "/cases/32/minimum_singular_value_float",
+            "frozen": 1.0951691396495316,
+            "rebuilt": 1.095169139649532,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/33/singular_value_match_error_float",
+            "frozen": 8.881784197001252E-16,
+            "rebuilt": 4.440892098500626E-16,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/33/minimum_singular_value_float",
+            "frozen": 0.1691569344016089,
+            "rebuilt": 0.16915693440160892,
+            "absolute_difference": 2.7755575615628914E-17
+          },
+          {
+            "field": "/cases/34/minimum_singular_value_float",
+            "frozen": 2.302391686821404,
+            "rebuilt": 2.3023916868214034,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/36/singular_value_match_error_float",
+            "frozen": 8.881784197001252E-16,
+            "rebuilt": 4.440892098500626E-16,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/36/minimum_singular_value_float",
+            "frozen": 0.6245794500982487,
+            "rebuilt": 0.6245794500982486,
+            "absolute_difference": 1.1102230246251565E-16
+          },
+          {
+            "field": "/cases/37/singular_value_match_error_float",
+            "frozen": 8.881784197001252E-16,
+            "rebuilt": 4.440892098500626E-16,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/37/minimum_singular_value_float",
+            "frozen": 0.3030325291367097,
+            "rebuilt": 0.30303252913670936,
+            "absolute_difference": 3.3306690738754696E-16
+          },
+          {
+            "field": "/cases/38/singular_value_match_error_float",
+            "frozen": 1.7763568394002505E-15,
+            "rebuilt": 1.0658141036401503E-14,
+            "absolute_difference": 8.881784197001252E-15
+          },
+          {
+            "field": "/cases/38/minimum_singular_value_float",
+            "frozen": 2.42925661856991,
+            "rebuilt": 2.4292566185699114,
+            "absolute_difference": 1.3322676295501878E-15
+          },
+          {
+            "field": "/cases/40/singular_value_match_error_float",
+            "frozen": 1.3322676295501878E-15,
+            "rebuilt": 1.7763568394002505E-15,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/40/minimum_singular_value_float",
+            "frozen": 2.2640903148113605,
+            "rebuilt": 2.264090314811361,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/41/singular_value_match_error_float",
+            "frozen": 1.3322676295501878E-15,
+            "rebuilt": 9.325873406851315E-15,
+            "absolute_difference": 7.993605777301127E-15
+          },
+          {
+            "field": "/cases/41/minimum_singular_value_float",
+            "frozen": 0.6772576422466854,
+            "rebuilt": 0.6772576422466856,
+            "absolute_difference": 2.220446049250313E-16
+          },
+          {
+            "field": "/cases/42/singular_value_match_error_float",
+            "frozen": 1.7763568394002505E-15,
+            "rebuilt": 2.6645352591003757E-15,
+            "absolute_difference": 8.881784197001252E-16
+          },
+          {
+            "field": "/cases/42/minimum_singular_value_float",
+            "frozen": 0.2706510950425744,
+            "rebuilt": 0.27065109504257456,
+            "absolute_difference": 1.6653345369377348E-16
+          },
+          {
+            "field": "/cases/43/minimum_singular_value_float",
+            "frozen": 1.6823979662755495,
+            "rebuilt": 1.6823979662755486,
+            "absolute_difference": 8.881784197001252E-16
+          },
+          {
+            "field": "/cases/44/singular_value_match_error_float",
+            "frozen": 2.6645352591003757E-15,
+            "rebuilt": 3.552713678800501E-15,
+            "absolute_difference": 8.881784197001252E-16
+          },
+          {
+            "field": "/cases/44/minimum_singular_value_float",
+            "frozen": 2.6493573709213085,
+            "rebuilt": 2.649357370921308,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/45/singular_value_match_error_float",
+            "frozen": 1.3322676295501878E-15,
+            "rebuilt": 8.881784197001252E-16,
+            "absolute_difference": 4.440892098500626E-16
+          },
+          {
+            "field": "/cases/45/minimum_singular_value_float",
+            "frozen": 0.12686770080120652,
+            "rebuilt": 0.12686770080120643,
+            "absolute_difference": 8.326672684688674E-17
+          }
+        ],
+        "max_float_difference": 2.1094237467877974E-14
+      }
+    ],
+    "environment": {
+      "python": "3.12.0rc3",
+      "sympy": "1.14.0",
+      "numpy": "2.4.6",
+      "mpmath": "1.3.0",
+      "elapsed_seconds": 5.984108399999968,
+      "files": [
+        "arithmetic_checks.json",
+        "spectral_diagnostics.json",
+        "regulator_direction_certificates.json",
+        "exact_symmetry_checks.json"
+      ],
+      "not_proved": "Milnor conjecture / any new single-coordinate injectivity claim"
+    }
+  },
+  "review": {
+    "kind": "Maintainer internal content and implementation review; not external independent review or formal proof.",
+    "catalan": "Checked normalization, A+xi I at the chosen embedding, all-direction twelve-block nonvanishing, finite E(q) exclusion and both prime ideals, denominator ideal, same-family full-place budget. Positive upper budget coefficient is not a failure theorem.",
+    "volume": "Checked common kernel, Q coefficient restriction, Okada k=1 curvature, norm-bound conditions, sign-change vs zero volume, signed Hessian, unquotiented exterior boundary and full five-term compensation.",
+    "regulator": "Checked all conductor and prime-power factors, half-representative singular-value factor, full-vector vs coordinate scope, integer rounding and r>=2 hyperplane construction, CM negative sector modulo rational lattice, real-direction group-algebra quantifier and He-Lee assumptions.",
+    "interval": "Checked outward integer rounding and reciprocal, alternating Machin pi bounds, positive atanh tail, Bernoulli zeta formula and Clausen positive-series tail using zeta(2n)<=2 and x<1/2; 256 bits, 100 log terms, 112 Clausen terms. Saved-direction acceptance does not trust float generation.",
+    "source_boundary": "Submitted authors' wider reading claims preserved. Maintainer newly retrieved four versioned PDFs and one fixed Git blob, checked only listed statements; no new Thurston/DLMF/Iwasawa full-text review.",
+    "maintenance_diagnostics": [
+      "Snapshot text preserved CRLF in some files; initial text comparison differed only by line endings, Git diff empty; original byte protection subsequently verified.",
+      "Fetched Git blob staged through a text helper gained one trailing blank line; fixed-source identity established by removing that helper-only extra newline, not by altering any submitted original.",
+      "Unmodified math checker rejected valid TeX double-backslash row spacing; isolated predicate adaptation documented and full original body/formula equality established."
+    ]
+  },
+  "readable_reports": [
+    "research/routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md",
+    "research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md",
+    "research/routes/general-volume-20261007/REPORT_READABLE_ZH.md"
+  ],
+  "protection": {
+    "main_math_body_unchanged": true,
+    "blocker_bytes_unchanged": true,
+    "user_manuscript_bytes_unchanged": true,
+    "index_unchanged": true,
+    "old_explicit_anchors_preserved": true,
+    "local_links_checked": 1714,
+    "local_link_errors": [],
+    "git_diff_check_exit": 0,
+    "bib_keys_unique": true,
+    "frozen_originals_sha256_and_text_attributes_checked": 29,
+    "protected_sha256": {
+      "proof/BLOCKER.md": "8d74a645751dbad2e8dda1b53f620384840254d01edcb0823ef2155c90daf6cf",
+      "猜想命题.md": "bcaa5efc9f112b94ed4332870f7925a822f948079e81cafc7dff48c7ceaecb94"
+    },
+    "index_sha256": "0cf0b9cef275c37b118ce41bdc169ad0abc3c2fd5a76c649429d63c0a9a33226"
+  },
+  "recovery": {
+    "status": "passed",
+    "members_restored": 29,
+    "input_source": "Official project member mapping only; root ZIPs and reports not read",
+    "executions": [
+      {
+        "package": "catalan-determinant-20261007",
+        "script": "transplant.py",
+        "arguments": [
+          "--output",
+          "EXTERNAL_REPLAY_ROOT\\recovery\\recomputed-catalan"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 7.237,
+        "stdout": "Exact base-block coefficient checks: 36\nExact prime-scale entry comparisons: 162880\nIndependent modular determinant comparisons: 16\nSmall exact determinant/ideal checks: 6\nAvailable asymptotic budget upper coefficient: 22.780372305546777\nAll displayed fixed-size conditional budgets >= 1: True\nThe Milnor conjecture remains unproved by this prototype.\nReport: EXTERNAL_REPLAY_ROOT\\recovery\\recomputed-catalan\\verification.json\n",
+        "stderr": ""
+      },
+      {
+        "package": "general-volume-20261007",
+        "script": "verify_evidence.py",
+        "arguments": [],
+        "exit_code": 0,
+        "elapsed_seconds": 15.91,
+        "stdout": "{\n  \"verified\": \"exact arithmetic evidence, NOT the general conjecture\",\n  \"rank_certificates\": 158,\n  \"kernel_identities\": 72,\n  \"algebraic_coefficient_sign_certificates\": 298,\n  \"isolating_intervals\": 10\n}\n",
+        "stderr": ""
+      },
+      {
+        "package": "general-regulator-20261007",
+        "script": "verify_evidence.py",
+        "arguments": [],
+        "exit_code": 0,
+        "elapsed_seconds": 3.341,
+        "stdout": "{\n  \"status\": \"passed\",\n  \"saved_vectors_recomputed\": 44,\n  \"strict_interval_checks\": 1800,\n  \"integer_arithmetic_checks\": 3000,\n  \"not_claimed\": \"general Milnor conjecture / single-coordinate lower bound\"\n}\n",
+        "stderr": ""
+      }
+    ],
+    "frozen_project_hashes_unchanged": true,
+    "original_container_bytes_not_reconstructed": true
+  },
+  "retired_inputs": {
+    "status": "removed_after_member_coverage_and_no_zip_recovery",
+    "coverage_verified": 29,
+    "no_zip_recovery": "passed",
+    "files": [
+      "Lobachevsky_Catalan_N12_transplant_20261007.zip",
+      "REPORT_ZH(20261007-015218).md",
+      "Lobachevsky_General_N_Regulator_20261007.zip",
+      "REPORT_ZH(20261007-084313).md",
+      "Lobachevsky_General_N_Volume_20261007.zip",
+      "REPORT_ZH(20261007-075032).md"
+    ],
+    "removed_count": 6
+  },
+  "readability": {
+    "reports": [
+      {
+        "file": "research/routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md",
+        "original_body_lines": 313,
+        "display_pairs": 38,
+        "entire_original_body_preserved": true,
+        "display_content_equal": true,
+        "commands": [
+          {
+            "mode": "--check",
+            "exit_code": 1,
+            "stdout": "",
+            "stderr": "INVALID: F:\\Lobachevsky 函数值的猜想\\research\\routes\\catalan-determinant-20261007\\REPORT_READABLE_ZH.md\n- line 43: legacy LaTeX math delimiter remains\n- line 47: legacy LaTeX math delimiter remains\n- line 51: legacy LaTeX math delimiter remains\n- line 53: legacy LaTeX math delimiter remains\n- line 57: legacy LaTeX math delimiter remains\n- line 60: legacy LaTeX math delimiter remains\n- line 64: legacy LaTeX math delimiter remains\n- line 68: legacy LaTeX math delimiter remains\n- line 84: legacy LaTeX math delimiter remains\n- line 92: legacy LaTeX math delimiter remains\n- line 96: legacy LaTeX math delimiter remains\n- line 99: legacy LaTeX math delimiter remains\n- line 103: legacy LaTeX math delimiter remains\n- line 106: legacy LaTeX math delimiter remains\n- line 118: legacy LaTeX math delimiter remains\n- line 122: legacy LaTeX math delimiter remains\n- line 126: legacy LaTeX math delimiter remains\n- line 130: legacy LaTeX math delimiter remains\n- line 142: legacy LaTeX math delimiter remains\n- line 149: legacy LaTeX math delimiter remains\n- line 155: legacy LaTeX math delimiter remains\n- line 159: legacy LaTeX math delimiter remains\n- line 167: legacy LaTeX math delimiter remains\n- line 169: legacy LaTeX math delimiter remains\n- line 177: legacy LaTeX math delimiter remains\n- line 185: legacy LaTeX math delimiter remains\n- line 195: legacy LaTeX math delimiter remains\n- line 200: legacy LaTeX math delimiter remains\n- line 204: legacy LaTeX math delimiter remains\n- line 206: legacy LaTeX math delimiter remains\n- line 208: legacy LaTeX math delimiter remains\n- line 213: legacy LaTeX math delimiter remains\n- line 225: legacy LaTeX math delimiter remains\n- line 230: legacy LaTeX math delimiter remains\n- line 240: legacy LaTeX math delimiter remains\n- line 243: legacy LaTeX math delimiter remains\n- line 259: legacy LaTeX math delimiter remains\n- line 261: legacy LaTeX math delimiter remains\n- line 267: legacy LaTeX math delimiter remains\n- line 269: legacy LaTeX math delimiter remains\n- line 273: legacy LaTeX math delimiter remains\n- line 276: legacy LaTeX math delimiter remains\n- line 282: legacy LaTeX math delimiter remains\n- line 284: legacy LaTeX math delimiter remains\n- line 288: legacy LaTeX math delimiter remains\n- line 293: legacy LaTeX math delimiter remains\n- line 299: legacy LaTeX math delimiter remains\n- line 304: legacy LaTeX math delimiter remains\n- line 308: legacy LaTeX math delimiter remains\n- line 310: legacy LaTeX math delimiter remains\n- line 322: legacy LaTeX math delimiter remains\n- line 330: legacy LaTeX math delimiter remains\n- line 334: legacy LaTeX math delimiter remains\n- line 337: legacy LaTeX math delimiter remains\n- line 343: legacy LaTeX math delimiter remains\n- line 351: legacy LaTeX math delimiter remains\n- line 355: legacy LaTeX math delimiter remains\n- line 358: legacy LaTeX math delimiter remains\n- line 364: legacy LaTeX math delimiter remains\n- line 366: legacy LaTeX math delimiter remains\n- line 370: legacy LaTeX math delimiter remains\n- line 374: legacy LaTeX math delimiter remains\n- line 378: legacy LaTeX math delimiter remains\n- line 382: legacy LaTeX math delimiter remains\n- line 396: legacy LaTeX math delimiter remains\n- line 400: legacy LaTeX math delimiter remains\n- line 404: legacy LaTeX math delimiter remains\n- line 406: legacy LaTeX math delimiter remains\n- line 410: legacy LaTeX math delimiter remains\n- line 413: legacy LaTeX math delimiter remains\n- line 417: legacy LaTeX math delimiter remains\n- line 421: legacy LaTeX math delimiter remains\n- line 427: legacy LaTeX math delimiter remains\n- line 429: legacy LaTeX math delimiter remains\n- line 433: legacy LaTeX math delimiter remains\n- line 437: legacy LaTeX math delimiter remains\n\n"
+          },
+          {
+            "mode": "--write",
+            "exit_code": 0,
+            "stdout": "UPDATED: F:\\Lobachevsky 函数值的猜想\\research\\routes\\catalan-determinant-20261007\\REPORT_READABLE_ZH.md (38 display pairs, 0 inline pairs)\n",
+            "stderr": ""
+          },
+          {
+            "mode": "--check",
+            "exit_code": 0,
+            "stdout": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\catalan-determinant-20261007\\REPORT_READABLE_ZH.md (38 display pairs, 0 inline pairs)\n",
+            "stderr": ""
+          }
+        ]
+      },
+      {
+        "file": "research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md",
+        "original_body_lines": 278,
+        "display_pairs": 37,
+        "entire_original_body_preserved": true,
+        "display_content_equal": true,
+        "commands": [
+          {
+            "mode": "--check",
+            "exit_code": 0,
+            "stdout": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\general-regulator-20261007\\REPORT_READABLE_ZH.md (37 display pairs, 128 inline pairs)\n",
+            "stderr": ""
+          },
+          {
+            "mode": "--write",
+            "exit_code": 0,
+            "stdout": "UNCHANGED: F:\\Lobachevsky 函数值的猜想\\research\\routes\\general-regulator-20261007\\REPORT_READABLE_ZH.md (37 display pairs, 128 inline pairs)\n",
+            "stderr": ""
+          },
+          {
+            "mode": "--check",
+            "exit_code": 0,
+            "stdout": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\general-regulator-20261007\\REPORT_READABLE_ZH.md (37 display pairs, 128 inline pairs)\n",
+            "stderr": ""
+          }
+        ]
+      },
+      {
+        "file": "research/routes/general-volume-20261007/REPORT_READABLE_ZH.md",
+        "original_body_lines": 276,
+        "display_pairs": 39,
+        "entire_original_body_preserved": true,
+        "display_content_equal": true,
+        "commands": [
+          {
+            "mode": "--check",
+            "exit_code": 0,
+            "stdout": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\general-volume-20261007\\REPORT_READABLE_ZH.md (39 display pairs, 137 inline pairs)\n",
+            "stderr": ""
+          },
+          {
+            "mode": "--write",
+            "exit_code": 0,
+            "stdout": "UNCHANGED: F:\\Lobachevsky 函数值的猜想\\research\\routes\\general-volume-20261007\\REPORT_READABLE_ZH.md (39 display pairs, 137 inline pairs)\n",
+            "stderr": ""
+          },
+          {
+            "mode": "--check",
+            "exit_code": 0,
+            "stdout": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\general-volume-20261007\\REPORT_READABLE_ZH.md (39 display pairs, 137 inline pairs)\n",
+            "stderr": ""
+          }
+        ]
+      }
+    ],
+    "display_pairs_total": 114,
+    "checker_adaptation": {
+      "original_checker": "C:\\Users\\84025\\.codex\\skills\\markdown-math-format\\scripts\\normalize_markdown_math.py",
+      "original_sha256": "c63103ea47e5ec78cf7a1459cd8445b0f75db55bad3f2132fa76bbd6b7f4ccd0",
+      "change": {
+        "old": "        if r\"\\[\" in visible or r\"\\]\" in visible or r\"\\(\" in visible or r\"\\)\" in visible:",
+        "new": "        if re.search(r\"(?<!\\\\)\\\\[\\[\\]()]\", visible):"
+      },
+      "adapted_sha256": "324113f7c329ebd4d346120f4157c5bedb311f3b78322a7670b017348e318054",
+      "reason": "Unmodified checker refused Catalan readable at line 87 because valid TeX row spacing (double backslash followed by [3pt]) contains a substring resembling a legacy display opener. Ignore doubled-backslash TeX row syntax only in delimiter validation; normalization and all other checks unchanged. Full body/formula equality checked separately; original skill and formula preserved.",
+      "original_refusal": {
+        "write_exit_code": 1,
+        "line": 87,
+        "file_written": false
+      }
+    },
+    "current_page_math_checks": [
+      {
+        "file": "history/docs/general-three-intake-2026-10-07.md",
+        "exit_code": 0,
+        "stdout": "OK: F:\\Lobachevsky 函数值的猜想\\history\\docs\\general-three-intake-2026-10-07.md (0 display pairs, 15 inline pairs)\n",
+        "stderr": ""
+      },
+      {
+        "file": "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+        "exit_code": 0,
+        "stdout": "OK: F:\\Lobachevsky 函数值的猜想\\research\\structural-period\\ACTIVE_PROOF_MAP_ZH.md (11 display pairs, 248 inline pairs)\n",
+        "stderr": ""
+      },
+      {
+        "file": "docs/research-main-direction-action.md",
+        "exit_code": 0,
+        "stdout": "OK: F:\\Lobachevsky 函数值的猜想\\docs\\research-main-direction-action.md (35 display pairs, 355 inline pairs)\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "temporary_work_cleanup": {
+    "owned_external_directory": "C:\\Users\\84025\\.codex\\visualizations\\2026\\10\\05\\01a10b34-14f0-7063-a1da-b103ca78fddc\\general-three-20261007",
+    "status": "removed",
+    "retained": "Formal receipt, frozen original proof/code/certificates, readable reports and external small MRS session; no full work or recovery copy retained."
+  }
+}

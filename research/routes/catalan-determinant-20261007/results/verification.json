@@ -1,0 +1,751 @@
+{
+  "status": "N12_CONJECTURE_NOT_PROVED",
+  "proven_scope": "Explicit aligned auxiliary family; exact residue compression; finite rational base-block certificate; prime-subsequence nonvanishing; valid but insufficient complete-place/Archimedean upper bounds.",
+  "python": "3.13.5",
+  "base_blocks": [
+    {
+      "v": 0,
+      "alpha": "-1493284/108056025",
+      "beta": "-611/59400",
+      "gamma": "-49/25600",
+      "signs": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "v": 1,
+      "alpha": "131085392/108056025",
+      "beta": "350047/1235520",
+      "gamma": "-49/25600",
+      "signs": [
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "v": 2,
+      "alpha": "131085392/108056025",
+      "beta": "77268619471/129859329600",
+      "gamma": "1867/25600",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 3,
+      "alpha": "27311398264/18261468225",
+      "beta": "17215143497/25971865920",
+      "gamma": "1867/25600",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 4,
+      "alpha": "27311398264/18261468225",
+      "beta": "55206716657/74205331200",
+      "gamma": "57957/627200",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 5,
+      "alpha": "204328977670924/131939107925625",
+      "beta": "709971214492031/938233656360000",
+      "gamma": "57957/627200",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 6,
+      "alpha": "204328977670924/131939107925625",
+      "beta": "709971214492031/938233656360000",
+      "gamma": "57957/627200",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 7,
+      "alpha": "3548313679121002936/2333870880096380625",
+      "beta": "49783967214284267711/66385660589408160000",
+      "gamma": "57957/627200",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 8,
+      "alpha": "3548313679121002936/2333870880096380625",
+      "beta": "508574347473979181/698796427256928000",
+      "gamma": "1748059/20070400",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 9,
+      "alpha": "31185112844722881424/21004837920867425625",
+      "beta": "502591211176891231/698796427256928000",
+      "gamma": "1748059/20070400",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 10,
+      "alpha": "31185112844722881424/21004837920867425625",
+      "beta": "305672646858548713/433893206466720000",
+      "gamma": "1014651199/12142592000",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "v": 11,
+      "alpha": "1979453534896366137955516/1344498670476803046830625",
+      "beta": "1217698087776157047187/1735816890795517530000",
+      "gamma": "1014651199/12142592000",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "prime_scale_checks": [
+    {
+      "p": 37,
+      "q": [
+        1,
+        0
+      ],
+      "sqrt3_mod_p": 15,
+      "entry_equalities": 5476,
+      "direct_modular_determinant": 11,
+      "block_product_determinant": 11,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 37,
+      "q": [
+        1,
+        0
+      ],
+      "sqrt3_mod_p": 22,
+      "entry_equalities": 5476,
+      "direct_modular_determinant": 0,
+      "block_product_determinant": 0,
+      "nonexceptional_at_this_prime_ideal": false
+    },
+    {
+      "p": 37,
+      "q": [
+        0,
+        1
+      ],
+      "sqrt3_mod_p": 15,
+      "entry_equalities": 5476,
+      "direct_modular_determinant": 0,
+      "block_product_determinant": 0,
+      "nonexceptional_at_this_prime_ideal": false
+    },
+    {
+      "p": 37,
+      "q": [
+        0,
+        1
+      ],
+      "sqrt3_mod_p": 22,
+      "entry_equalities": 5476,
+      "direct_modular_determinant": 11,
+      "block_product_determinant": 11,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 37,
+      "q": [
+        1,
+        -1
+      ],
+      "sqrt3_mod_p": 15,
+      "entry_equalities": 5476,
+      "direct_modular_determinant": 27,
+      "block_product_determinant": 27,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 37,
+      "q": [
+        1,
+        -1
+      ],
+      "sqrt3_mod_p": 22,
+      "entry_equalities": 5476,
+      "direct_modular_determinant": 27,
+      "block_product_determinant": 27,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 37,
+      "q": [
+        2,
+        -5
+      ],
+      "sqrt3_mod_p": 15,
+      "entry_equalities": 5476,
+      "direct_modular_determinant": 19,
+      "block_product_determinant": 19,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 37,
+      "q": [
+        2,
+        -5
+      ],
+      "sqrt3_mod_p": 22,
+      "entry_equalities": 5476,
+      "direct_modular_determinant": 9,
+      "block_product_determinant": 9,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 61,
+      "q": [
+        1,
+        0
+      ],
+      "sqrt3_mod_p": 8,
+      "entry_equalities": 14884,
+      "direct_modular_determinant": 24,
+      "block_product_determinant": 24,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 61,
+      "q": [
+        1,
+        0
+      ],
+      "sqrt3_mod_p": 53,
+      "entry_equalities": 14884,
+      "direct_modular_determinant": 0,
+      "block_product_determinant": 0,
+      "nonexceptional_at_this_prime_ideal": false
+    },
+    {
+      "p": 61,
+      "q": [
+        0,
+        1
+      ],
+      "sqrt3_mod_p": 8,
+      "entry_equalities": 14884,
+      "direct_modular_determinant": 0,
+      "block_product_determinant": 0,
+      "nonexceptional_at_this_prime_ideal": false
+    },
+    {
+      "p": 61,
+      "q": [
+        0,
+        1
+      ],
+      "sqrt3_mod_p": 53,
+      "entry_equalities": 14884,
+      "direct_modular_determinant": 24,
+      "block_product_determinant": 24,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 61,
+      "q": [
+        1,
+        -1
+      ],
+      "sqrt3_mod_p": 8,
+      "entry_equalities": 14884,
+      "direct_modular_determinant": 5,
+      "block_product_determinant": 5,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 61,
+      "q": [
+        1,
+        -1
+      ],
+      "sqrt3_mod_p": 53,
+      "entry_equalities": 14884,
+      "direct_modular_determinant": 5,
+      "block_product_determinant": 5,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 61,
+      "q": [
+        2,
+        -5
+      ],
+      "sqrt3_mod_p": 8,
+      "entry_equalities": 14884,
+      "direct_modular_determinant": 4,
+      "block_product_determinant": 4,
+      "nonexceptional_at_this_prime_ideal": true
+    },
+    {
+      "p": 61,
+      "q": [
+        2,
+        -5
+      ],
+      "sqrt3_mod_p": 53,
+      "entry_equalities": 14884,
+      "direct_modular_determinant": 39,
+      "block_product_determinant": 39,
+      "nonexceptional_at_this_prime_ideal": true
+    }
+  ],
+  "fixed_size_checks": [
+    {
+      "q": [
+        1,
+        -1
+      ],
+      "n": 2,
+      "delta": {
+        "rational": "-147/6400",
+        "sqrt3_coefficient": "0"
+      },
+      "denominator_ideal_norm": "40960000",
+      "integer_norm_check": "21609",
+      "conditional_budget_with_exact_denominator": "13743895347200/1521",
+      "log_conditional_budget": 22.924492574446774,
+      "budget_below_one": false,
+      "all_prime_scalar_denominator_bound": "3983377305600",
+      "all_prime_accounting": [
+        {
+          "prime": 2,
+          "scalar_denominator_exponent_bound": 12
+        },
+        {
+          "prime": 3,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 5,
+          "scalar_denominator_exponent_bound": 2
+        },
+        {
+          "prime": 7,
+          "scalar_denominator_exponent_bound": 2
+        },
+        {
+          "prime": 11,
+          "scalar_denominator_exponent_bound": 2
+        }
+      ]
+    },
+    {
+      "q": [
+        1,
+        -1
+      ],
+      "n": 4,
+      "delta": {
+        "rational": "-68843181787458380037/2045807136224051200000",
+        "sqrt3_coefficient": "0"
+      },
+      "denominator_ideal_norm": "4185326838625253583628925340221440000000000",
+      "integer_norm_check": "4739383678621041193798655684496320121369",
+      "conditional_budget_with_exact_denominator": "2898689124690950960314999697677346391376725163376640000/509083974913",
+      "log_conditional_budget": 98.44797481043581,
+      "budget_below_one": false,
+      "all_prime_scalar_denominator_bound": "694366222401193519205483176515524711486641926711583703040000000000000000",
+      "all_prime_accounting": [
+        {
+          "prime": 2,
+          "scalar_denominator_exponent_bound": 40
+        },
+        {
+          "prime": 3,
+          "scalar_denominator_exponent_bound": 24
+        },
+        {
+          "prime": 5,
+          "scalar_denominator_exponent_bound": 16
+        },
+        {
+          "prime": 7,
+          "scalar_denominator_exponent_bound": 6
+        },
+        {
+          "prime": 11,
+          "scalar_denominator_exponent_bound": 6
+        },
+        {
+          "prime": 13,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 17,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 19,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 23,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 29,
+          "scalar_denominator_exponent_bound": 2
+        },
+        {
+          "prime": 31,
+          "scalar_denominator_exponent_bound": 2
+        }
+      ]
+    },
+    {
+      "q": [
+        1,
+        -1
+      ],
+      "n": 6,
+      "delta": {
+        "rational": "-1637377277580929975477068229237475849855520978008624472767629241/43349390046864826255772561825091076617331252708507648000000000000",
+        "sqrt3_coefficient": "0"
+      },
+      "denominator_ideal_norm": "1879169617435223263483761007693719008043021327917141317461266981111662706571910855753827284813679274491904000000000000000000000000",
+      "integer_norm_check": "2681004349138337812086117142671927080975423889163400761502775747213334376377154166863141964201268669533954974380026155638236081",
+      "conditional_budget_with_exact_denominator": "827982366213658393810381168510621434226962709636763268230306837766683917113033942741133287556714393401083418177515881768678249125220013844725760000000000000000/2170543058337263683174488239702218489",
+      "log_conditional_budget": 282.254225623059,
+      "budget_below_one": false,
+      "all_prime_scalar_denominator_bound": "176903327147296444904989888596180503004753397165421077460867245881024492792386189295522762905231891654642132834320050489652772006324004848761615417344000000000000000000000000",
+      "all_prime_accounting": [
+        {
+          "prime": 2,
+          "scalar_denominator_exponent_bound": 60
+        },
+        {
+          "prime": 3,
+          "scalar_denominator_exponent_bound": 36
+        },
+        {
+          "prime": 5,
+          "scalar_denominator_exponent_bound": 24
+        },
+        {
+          "prime": 7,
+          "scalar_denominator_exponent_bound": 24
+        },
+        {
+          "prime": 11,
+          "scalar_denominator_exponent_bound": 10
+        },
+        {
+          "prime": 13,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 17,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 19,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 23,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 29,
+          "scalar_denominator_exponent_bound": 6
+        },
+        {
+          "prime": 31,
+          "scalar_denominator_exponent_bound": 6
+        },
+        {
+          "prime": 37,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 41,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 43,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 47,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 53,
+          "scalar_denominator_exponent_bound": 2
+        },
+        {
+          "prime": 59,
+          "scalar_denominator_exponent_bound": 2
+        }
+      ]
+    },
+    {
+      "q": [
+        2,
+        -5
+      ],
+      "n": 2,
+      "delta": {
+        "rational": "-4988356363/12294374400",
+        "sqrt3_coefficient": "4277/19800"
+      },
+      "denominator_ideal_norm": "151151641887375360000",
+      "integer_norm_check": "3725327433921354361",
+      "conditional_budget_with_exact_denominator": "3522088534304366788608000000/169",
+      "log_conditional_budget": 58.29895294318257,
+      "budget_below_one": false,
+      "all_prime_scalar_denominator_bound": "3983377305600",
+      "all_prime_accounting": [
+        {
+          "prime": 2,
+          "scalar_denominator_exponent_bound": 12
+        },
+        {
+          "prime": 3,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 5,
+          "scalar_denominator_exponent_bound": 2
+        },
+        {
+          "prime": 7,
+          "scalar_denominator_exponent_bound": 2
+        },
+        {
+          "prime": 11,
+          "scalar_denominator_exponent_bound": 2
+        }
+      ]
+    },
+    {
+      "q": [
+        2,
+        -5
+      ],
+      "n": 4,
+      "delta": {
+        "rational": "-146337021085606243545174702262087570687862237208839666851/5089661074953361067277228012781475405011904102400000000",
+        "sqrt3_coefficient": "336193341656501260206273894338544019039371488755930813/20253170723745186786674154680490659404864389120000000"
+      },
+      "denominator_ideal_norm": "3375919874130786801863248577549481688163172789441081433559588025007025981664828227548194376997928960000000000000000",
+      "integer_norm_check": "110975693616849145226095142353350448902238359497220873698153217279467512337462065641340545917494467365902094181721",
+      "conditional_budget_with_exact_denominator": "913323069862058180695317655558856252095807561053030816783123731341262525761098545750618622706548901283042842116096000000000000000000/509083974913",
+      "log_conditional_budget": 276.8946878494335,
+      "budget_below_one": false,
+      "all_prime_scalar_denominator_bound": "694366222401193519205483176515524711486641926711583703040000000000000000",
+      "all_prime_accounting": [
+        {
+          "prime": 2,
+          "scalar_denominator_exponent_bound": 40
+        },
+        {
+          "prime": 3,
+          "scalar_denominator_exponent_bound": 24
+        },
+        {
+          "prime": 5,
+          "scalar_denominator_exponent_bound": 16
+        },
+        {
+          "prime": 7,
+          "scalar_denominator_exponent_bound": 6
+        },
+        {
+          "prime": 11,
+          "scalar_denominator_exponent_bound": 6
+        },
+        {
+          "prime": 13,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 17,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 19,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 23,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 29,
+          "scalar_denominator_exponent_bound": 2
+        },
+        {
+          "prime": 31,
+          "scalar_denominator_exponent_bound": 2
+        }
+      ]
+    },
+    {
+      "q": [
+        2,
+        -5
+      ],
+      "n": 6,
+      "delta": {
+        "rational": "-955652747917144153542219277353645341587298401905798988101290787321074334540489811872767287811956047427238373501798307602442567721943639017383501313585999/586571026794259292153813638760750601165180262592151743016302320832842691567248466120074489814696185073770493482829015122574126874624000000000000000000",
+        "sqrt3_coefficient": "4870239712808272828134922808263471425573422678305548632504470590159627435948973783955140206076451472214457023476256230374172791142296316104906144881/5177635362104171613702007031678596972435014408662604860695252897425317588256015054676101190993437824664961177075580602580729856000000000000000000"
+      },
+      "denominator_ideal_norm": "578374222286586847765491868611379369549576050678530189297846638520745449469536264893048008900310777892908725834064320854866347150275052260221673338012683192559011994970703955720424127007013567966452103089334425440137371431841616080830283134255373867784578843652653056000000000000000000000000000000000000",
+      "integer_norm_check": "14704814423418656979834799225100190551574232771821880270485197851490471124805965557039252948537079238138437351621140827301076408485228491276090082015435045438253584274803734902975782321584806174293135641800439270344518162261396541934877703667585917747021767644989259142988462143766706744941801215504113",
+      "conditional_budget_with_exact_denominator": "33196873976120415395476222535879441131655949915287588983847156542084938117140040775689186994458502027676331164766743272329403668796406754943065678338823648119337107250834305761919009021781012809449959520137600804034040033256704535800098539906704348185071649480386018865789930500057585893706301440000000000000000000000000000000000000000/1158141194026160870477236608649",
+      "log_conditional_budget": 701.0389225904105,
+      "budget_below_one": false,
+      "all_prime_scalar_denominator_bound": "176903327147296444904989888596180503004753397165421077460867245881024492792386189295522762905231891654642132834320050489652772006324004848761615417344000000000000000000000000",
+      "all_prime_accounting": [
+        {
+          "prime": 2,
+          "scalar_denominator_exponent_bound": 60
+        },
+        {
+          "prime": 3,
+          "scalar_denominator_exponent_bound": 36
+        },
+        {
+          "prime": 5,
+          "scalar_denominator_exponent_bound": 24
+        },
+        {
+          "prime": 7,
+          "scalar_denominator_exponent_bound": 24
+        },
+        {
+          "prime": 11,
+          "scalar_denominator_exponent_bound": 10
+        },
+        {
+          "prime": 13,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 17,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 19,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 23,
+          "scalar_denominator_exponent_bound": 8
+        },
+        {
+          "prime": 29,
+          "scalar_denominator_exponent_bound": 6
+        },
+        {
+          "prime": 31,
+          "scalar_denominator_exponent_bound": 6
+        },
+        {
+          "prime": 37,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 41,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 43,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 47,
+          "scalar_denominator_exponent_bound": 4
+        },
+        {
+          "prime": 53,
+          "scalar_denominator_exponent_bound": 2
+        },
+        {
+          "prime": 59,
+          "scalar_denominator_exponent_bound": 2
+        }
+      ]
+    }
+  ],
+  "asymptotic_scalar_denominator_bound_coefficient": "145/12",
+  "asymptotic_denominator_ideal_norm_bound_coefficient": "145/6",
+  "asymptotic_archimedean_norm_upper_coefficient": "-log(4)",
+  "available_budget_upper_coefficient": 22.780372305546777,
+  "noncertifying_numerics": {
+    "precision_decimal_digits": 80,
+    "rigorous_interval_certificate": false,
+    "moment_checks": [
+      {
+        "q": [
+          1,
+          0
+        ],
+        "identity": "M=A+xi I",
+        "max_absolute_residual": "2.1084395886461046448697148102540038015419922764737015100155526050216288581939519e-81"
+      },
+      {
+        "q": [
+          0,
+          1
+        ],
+        "identity": "M=A+xi I",
+        "max_absolute_residual": "4.2168791772922092897394296205080076030839845529474030200311052100432577163879038e-81"
+      },
+      {
+        "q": [
+          2,
+          -5
+        ],
+        "identity": "M=A+xi I",
+        "max_absolute_residual": "2.2533948103655243392045077034589665628980042454812684888291218466168658421947861e-80"
+      }
+    ],
+    "cutoff_kernel_residuals": [
+      "0.0",
+      "0.0"
+    ]
+  }
+}

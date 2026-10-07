@@ -1,0 +1,50 @@
+{
+  "artifact": "General-N cyclotomic regulator attack, 2026-10-07",
+  "proof_status": "General Milnor conjecture NOT proved; derived results and their scopes in REPORT_ZH.md",
+  "files": {
+    "README.md": {
+      "sha256": "5eba132b4ecf98cd46329871820db519c958ecd63cf662a8574ce89b7b2974c5",
+      "bytes": 995
+    },
+    "REPLAY.json": {
+      "sha256": "6e16111fa4576a1cebb2227fd32eaa31e583fc8eedc9b8b6cc0e6b5fb824bb36",
+      "bytes": 208
+    },
+    "REPORT_ZH.md": {
+      "sha256": "7456d314ae137ee3e169228ebfd89263c6c843015e4235787ab326007f599232",
+      "bytes": 17957
+    },
+    "RUN.json": {
+      "sha256": "68c41043b7bf28280bde0091b0329f9f3846279c4e568954521f4636e6687a28",
+      "bytes": 370
+    },
+    "arithmetic_checks.json": {
+      "sha256": "762447c0f418ac9ac5b1da7d5a28ae6fdb2af7b55df4569d4f175438faf1482c",
+      "bytes": 356
+    },
+    "exact_symmetry_checks.json": {
+      "sha256": "126c918a8a575611b2514ef22982f25a9eb3ec6d1be53a8b7b195ed49a644eb9",
+      "bytes": 185
+    },
+    "regulator_direction_certificates.json": {
+      "sha256": "35f9a0372aa8c90e04c32720b031bbdfbaea7119d95ad2c75770f15dacdcff3b",
+      "bytes": 421572
+    },
+    "regulator_experiments.py": {
+      "sha256": "b210b5fb37949cbd77987932990a678f9e5d9c39289bf16ae7a76d7818cc314e",
+      "bytes": 9311
+    },
+    "rigorous_clausen.py": {
+      "sha256": "d21bfb2451a1bafe6f5643b165dc78975f7e027545d5e5b2865069d38b23883b",
+      "bytes": 7461
+    },
+    "spectral_diagnostics.json": {
+      "sha256": "bbefbb9592b4f1b1850d6200375a35b6d9b83e6f8866094d051086cccc447906",
+      "bytes": 51104
+    },
+    "verify_evidence.py": {
+      "sha256": "3730c98e35cf9ca3c1c40f33b1286002a7a593f4319d194c4e4b0a1fdff65510",
+      "bytes": 2171
+    }
+  }
+}

@@ -12,3 +12,7 @@
 /research/routes/full-source-return-20261006/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/source-lift-b-pairing-20261006/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/b-pairing-evaluation-20261006/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+/research/routes/catalan-determinant-20261007/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/general-volume-20261007/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/general-regulator-20261007/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,10 +1,10 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-06；接入前项目基线 `45c04b0`，原 source 返回、无损共振滤波、完整 B 配对公式及限定输入评价已接入；核格与块递推结果保持。**一般主猜想未证。** 本页按方法组织当前可用输入；连续条件性证明仍在 [MAIN](../../proof/MAIN.md)，原主线缺口仍在 [BLOCKER](../../proof/BLOCKER.md)。历史轮次见[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)，全部文件见[主题目录](README.md)。
+整理：2026-10-07；接入前项目基线 `6dc5b96`。N12 周期对齐行列式、一般径向体积／Bloch 补偿和完整 regulator 谱与接口限制已接入并复算。此前 source 和算术结果保持；主猜想仍未证明。 本页按对象维护，连续证明仍在 [MAIN](../../proof/MAIN.md)，原缺口仍在 [BLOCKER](../../proof/BLOCKER.md)，证据见[主题目录](README.md)，过程见[历史记录](../../history/README.md)。
 
 ## 阅读顺序
 
-当前对象包括[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)、[饱和有理内部](#saturated-fusion)、[全局 source transport](#transport)、[完整 Schur／Jacobi 算术](#complete-schur)与[共同周期及 moving 辅助数](#period-coupling)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
+当前对象包括[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)、[饱和有理内部](#saturated-fusion)、[全局 source transport](#transport)、[完整 Schur／Jacobi 算术](#complete-schur)、[共同周期及 moving 辅助数](#period-coupling)、[N12 新行列式](#catalan-determinant)与[一般体积／regulator](#volume-regulator)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
 
 ## 共同目标与证明协议
 
@@ -279,6 +279,51 @@ $\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直
 
 需要控制真实共同模的所有地方费用及归一化成本，并与该矩阵自己的全部嵌入余项合账。[M-step 矩阵的完整二次 Schur 率](BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md)保留为独立结果；未建立特殊化关系时，不能与双线性矩阵的共同模直接配对。该率现已核实适用于上文原域 Bézout m=0 商；这里双线性矩阵的共同模仍没有转为那个商的 scalar 分母。旧高极点矩阵、单变量 bilinear 及新双变量矩阵同样分开。
 
+<a id="catalan-determinant"></a>
+
+## N12 周期对齐行列式：无限子列非零已建，完整预算仍缺
+
+[完整推导](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)固定 $q=(q_1,q_5)\in\mathbb Z^2\setminus\{0\}$、$K=\mathbb Q(\sqrt3)$、$a=q_1+q_5,b=q_1-q_5$ 和 $\xi_q=4(q_1\Lambda(\pi/12)+q_5\Lambda(5\pi/12))$。新 $A_n$ 的对角为 $-S_2(12r;q)$，非对角为 $(S_1(12s;q)-S_1(12r;q))/(12(s-r))$；$\Delta_n=\det A_n$，实际矩核 $M_n=A_n+\xi_qI$。这是新辅助族，不套用原 Rodrigues、residual 或 source 的 B 配对费用，不共轭指定实关系。
+
+[十二基块](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md#nonvanishing)的36个有理系数经精确核验；$\sqrt3$ 系数分离证明每块对**全部**非零有理方向非零。每个固定 $q$ 有可计算有限例外 $E(q)$；充分大 $p\equiv1\pmod{12}$ 且 $p\nmid E(q)$、$n=2p$ 时，两个 $\mathfrak p\mid p$ 均有 $v_{\mathfrak p}(\Delta_{2p})=-4p$，因此有无限非零子列。冻结检查中的四个模零分支保留，不能声称每个该同余类素数都通过。
+
+[同族预算](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md#complete-budget)在关系假设下给实处范数上界；$\log\det H_n=-\log4\,n^2+O(n\log n)$，全部有限处上界为 $\log N\mathfrak d(\Delta_n)\le145n^2/6+o(n^2)$。净量二次上界 $145/6-\log4\approx22.780372>0$ 未形成整数矛盾；上界过宽不是本族失败定理。单素数 $8p\log p$ 不替代全素数账本；截断 Catalan 核引入的 $J_{01}(1/2)$ 未被原关系控制。下一步见[专用接口](../../docs/research-main-direction-action.md#catalan-determinant-interface)。
+
+<a id="volume-regulator"></a>
+
+## 一般体积／regulator：结构输入已建，指定坐标算术仍缺
+
+固定任意 $N\ge3$ 和 $0\ne q\in\mathbb Q^{I_N}$，$\Xi_N(q)=\sum_aq_a\Lambda(\pi a/N)$；$F=\mathbb Q(\zeta_N)$ 与实域 $K$ 分开使用。[实际径向体积](../routes/general-volume-20261007/REPORT_READABLE_ZH.md#radial-volume) $V_q(u)=\sum_aq_aD(e^{-u+2\pi ia/N})$ 为偶函数，$V_q(0)=2\Xi_N(q)$。Okada 的 $k=1$ 输入给 $V_q''(0)=-\frac12\sum_aq_a\cot(\pi a/N)\ne0$。若原关系成立，原点可以是孤立非退化二重零点；曲率和显式下界不排除这个零点。
+
+### 同一体积的共同核与闭合补偿
+
+[代数核](../routes/general-volume-20261007/REPORT_READABLE_ZH.md#common-kernel)给原体积的共同正权积分，$P_q\in\mathcal O_K[Y]$：
+
+$$
+2\Xi_N(q)=s\int_2^\infty\frac{P_q(Y)}{\Psi_N(Y)}
+\frac{\operatorname{arcosh}(Y/2)}{\sqrt{Y^2-4}}\,dY,\qquad s=\sin(2\pi/N).
+$$
+
+$P_q(2+X)$ 非零系数同号是**一个方向**的充分非零证书。任取两个不同 primitive 下标存在无限整数方向使核在 $[2,\infty)$ 变号，排除全部方向统一同号接法，不给零体积反例。有符号独立径向 Hessian 对混合 $q$ 为鞍点，不满足 Casson–Rivin 正向角结构严格凹性的条件。
+
+[原径向链](../routes/general-volume-20261007/REPORT_READABLE_ZH.md#bloch-boundary)在 $F(t)^\times$ 未取 Steinberg 商的有理外平方中有边界 $t\wedge\prod_a(1-t\zeta_N^a)^{q_a}$；赋值逐项读出 $q_b$，非零方向不闭合。[五项补偿](../routes/general-volume-20261007/REPORT_READABLE_ZH.md#five-term-compensation) $[tz]-[t]+[tc_z]-[c_z]=[z]$、$c_z=(1-z)/(1-tz)$ 恢复有理化零边界，也带回 $C_q(t)=2\Xi_N(q)-V_q(-\log t)$ 的完整体积。不能丢弃补偿，尚未构造正向完备流形。
+
+### 完整谱、整数方向与复体积
+
+[完整矩阵](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#full-spectrum) $R_N=(D(\zeta_N^{ab}))_{a,b\in I_N}$ 的奇特征谱，对导子 $f$ 的 $\chi^*$ 为
+
+$$
+E_N(\chi)=\frac{f}{iN}\tau(\chi^*)L(2,\overline{\chi^*})
+\prod_{\substack{p\mid N\\p\nmid f}}(1-p\chi^*(p)),
+\qquad \{\sigma_j(R_N)\}_{j=1}^r=\{|E_N(\chi)|/2:\chi(-1)=-1\}.
+$$
+
+$\|R_Nq\|_2\ge\pi^2\sqrt3\,\|q\|_2/(10N)$ 只控制全向量。整数舍入给每种符号模式；$r\ge2$ 时从两侧任意靠近第一坐标超平面的无限整数方向，其第一坐标始终非零。这排除统一角间隙与覆盖全部有理像的真闭锥，不构成主猜想反例。
+
+[圆分 Bloch 类](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#complex-volume)本来属于共轭负空间，$\rho(\beta)=iD(\beta)\pmod{\pi^2\mathbb Q}$；Chern–Simons 实部模有理格为零未新增有理约束，也不表示每种 flattening 实数严格零。[群代数限制](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#galois-filter)针对对**全部实方向**保留第一行零核的 $T\in\mathbb Q[G_N]$：其 odd 作用只能为有理标量；不排除依赖有理系数的其他算术机制。原有理核 Galois 稳定在此与目标等价；He–Lee 单特征提取保留 Conjecture1.3／弱分裂假设。
+
+严格区间与非区间诊断分别记在[本机审读与复算](../../history/docs/general-three-intake-2026-10-07.md)。下一步需要[专用接口](../../docs/research-main-direction-action.md#volume-regulator-interface)的有理系数专属单坐标机制，以上结果未改变 MAIN 或原 BLOCKER。
+
 <a id="retained"></a>
 
 ## 仍可复用的其他路线
@@ -287,7 +332,7 @@ $\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直
 |---|---|---|
 | 原高次 primitive | 目标模块、signed 实率、指定二幂范围的实际 tensor／Ext 忠实性、局部两层算法 | 同族固定阶保周期滤波限制保留；完整有限处理想与全范数尚未获胜 |
 | 量子周期／模双 | 真实非零积分、算术评价、有限 theta 连接及 Kummer 次数 | 次数仍增长，原变量整数格与固定次幂下降未完成 |
-| Hodge／regulator／几何 | 指定关系的跨实现必要约束、范围明确的实现障碍 | 全调节子结构不证明指定数值坐标单射 |
+| Hodge／regulator／几何 | [径向体积、补偿与完整谱](#volume-regulator)，既有跨实现必要约束保持 | 全调节子及复体积实部不证明指定坐标有理单射 |
 | 原 Hankel／Mellin／投影 | 完整构造、非零性、归一化及局部成本算法 | 各自完整净量仍开放，见[方法总览](../methods-overview.md) |
 
 原 primitive、几何高极点、Catalan residual 的详尽适用范围见[历史接口记录 §§1–5](../../history/docs/structural-period-proof-map-2026-10-01.md)；跨实现推导见[结构路线](../routes/structural-period-bridge.md)。数值实例仅作诊断，不组织一般目标。

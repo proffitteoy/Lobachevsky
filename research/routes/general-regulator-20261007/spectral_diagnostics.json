@@ -1,0 +1,1847 @@
+{
+  "status": "finite numerical diagnostics, NOT a proof of single-coordinate independence",
+  "range": [
+    3,
+    48
+  ],
+  "N_count": 46,
+  "odd_character_checks": 355,
+  "max_fourier_residual": "2.5782826701072052523e-74",
+  "mpmath_digits": 75,
+  "cases": [
+    {
+      "N": 3,
+      "r": 1,
+      "characters": [
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.67662773760643575001"
+        }
+      ],
+      "singular_value_match_error_float": 0.0,
+      "minimum_singular_value_float": 0.6766277376064358,
+      "universal_lower_bound_float": 0.5698218757764056
+    },
+    {
+      "N": 4,
+      "r": 1,
+      "characters": [
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.91596559417721901505"
+        }
+      ],
+      "singular_value_match_error_float": 0.0,
+      "minimum_singular_value_float": 0.915965594177219,
+      "universal_lower_bound_float": 0.4273664068323042
+    },
+    {
+      "N": 5,
+      "r": 2,
+      "characters": [
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.0841621352693895194"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.0841621352693895194"
+        }
+      ],
+      "singular_value_match_error_float": 0.0,
+      "minimum_singular_value_float": 1.0841621352693895,
+      "universal_lower_bound_float": 0.3418931254658434
+    },
+    {
+      "N": 6,
+      "r": 1,
+      "characters": [
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "1.014941606409653625"
+        }
+      ],
+      "singular_value_match_error_float": 0.0,
+      "minimum_singular_value_float": 1.0149416064096537,
+      "universal_lower_bound_float": 0.2849109378882028
+    },
+    {
+      "N": 7,
+      "r": 3,
+      "characters": [
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.2325685643716209889"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.523854161970891309"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.2325685643716209889"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 1.2325685643716207,
+      "universal_lower_bound_float": 0.24420937533274528
+    },
+    {
+      "N": 8,
+      "r": 2,
+      "characters": [
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.45798279708860950753"
+        },
+        {
+          "conductor": 8,
+          "singular_value_diagnostic": "1.5057615050117972059"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 0.45798279708860945,
+      "universal_lower_bound_float": 0.2136832034161521
+    },
+    {
+      "N": 9,
+      "r": 3,
+      "characters": [
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "1.6828992577400511157"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.22554257920214525"
+        },
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "1.6828992577400511157"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 0.22554257920214527,
+      "universal_lower_bound_float": 0.18994062525880187
+    },
+    {
+      "N": 10,
+      "r": 2,
+      "characters": [
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.2121301165468386185"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.2121301165468386185"
+        }
+      ],
+      "singular_value_match_error_float": 0.0,
+      "minimum_singular_value_float": 1.2121301165468386,
+      "universal_lower_bound_float": 0.1709465627329217
+    },
+    {
+      "N": 11,
+      "r": 5,
+      "characters": [
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "2.0397314088305146201"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.4184189698977808519"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.5082999722574318622"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.4184189698977808519"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "2.0397314088305146201"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 1.4184189698977807,
+      "universal_lower_bound_float": 0.1554059661208379
+    },
+    {
+      "N": 12,
+      "r": 2,
+      "characters": [
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.50747080320482681251"
+        },
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "1.2212874589029586867"
+        }
+      ],
+      "singular_value_match_error_float": 2.220446049250313e-16,
+      "minimum_singular_value_float": 0.5074708032048267,
+      "universal_lower_bound_float": 0.1424554689441014
+    },
+    {
+      "N": 13,
+      "r": 6,
+      "characters": [
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "2.1654550833865354363"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.9577470700606926751"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.3823624232967724556"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.3823624232967724556"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.9577470700606926751"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "2.1654550833865354363"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 1.382362423296772,
+      "universal_lower_bound_float": 0.1314973559484013
+    },
+    {
+      "N": 14,
+      "r": 3,
+      "characters": [
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.630534947581608227"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "0.76192708098544565451"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.630534947581608227"
+        }
+      ],
+      "singular_value_match_error_float": 2.220446049250313e-16,
+      "minimum_singular_value_float": 0.7619270809854459,
+      "universal_lower_bound_float": 0.12210468766637264
+    },
+    {
+      "N": 15,
+      "r": 4,
+      "characters": [
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.142807233454279685"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.142807233454279685"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.81195328512772290002"
+        },
+        {
+          "conductor": 15,
+          "singular_value_diagnostic": "2.5108911155716810007"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 0.8119532851277227,
+      "universal_lower_bound_float": 0.11396437515528113
+    },
+    {
+      "N": 16,
+      "r": 4,
+      "characters": [
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.22899139854430475376"
+        },
+        {
+          "conductor": 16,
+          "singular_value_diagnostic": "2.0340329719535773462"
+        },
+        {
+          "conductor": 8,
+          "singular_value_diagnostic": "0.75288075250589860295"
+        },
+        {
+          "conductor": 16,
+          "singular_value_diagnostic": "2.0340329719535773462"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 0.22899139854430506,
+      "universal_lower_bound_float": 0.10684160170807605
+    },
+    {
+      "N": 17,
+      "r": 8,
+      "characters": [
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "2.6512214064705926562"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "1.8929320928739847866"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "1.5663363167211267209"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "2.2872705168561439527"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "2.2872705168561439527"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "1.5663363167211267209"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "1.8929320928739847866"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "2.6512214064705926562"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 1.566336316721127,
+      "universal_lower_bound_float": 0.100556801607601
+    },
+    {
+      "N": 18,
+      "r": 3,
+      "characters": [
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "1.4574335092128598531"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.33831386880321787501"
+        },
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "1.4574335092128598531"
+        }
+      ],
+      "singular_value_match_error_float": 2.220446049250313e-16,
+      "minimum_singular_value_float": 0.3383138688032181,
+      "universal_lower_bound_float": 0.09497031262940094
+    },
+    {
+      "N": 19,
+      "r": 9,
+      "characters": [
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.8019186908986976709"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.5669176837452270113"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "1.7633642110871058066"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.0213784592972378026"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "1.6756725038593880168"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.0213784592972378026"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "1.7633642110871058066"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.5669176837452270113"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.8019186908986976709"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 1.6756725038593878,
+      "universal_lower_bound_float": 0.08997187512259036
+    },
+    {
+      "N": 20,
+      "r": 4,
+      "characters": [
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "0.60606505827341930926"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "0.60606505827341930926"
+        },
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.73277247534177521204"
+        },
+        {
+          "conductor": 20,
+          "singular_value_diagnostic": "2.5223815556856280011"
+        }
+      ],
+      "singular_value_match_error_float": 1.1102230246251565e-16,
+      "minimum_singular_value_float": 0.6060650582734194,
+      "universal_lower_bound_float": 0.08547328136646085
+    },
+    {
+      "N": 21,
+      "r": 6,
+      "characters": [
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.087023298387738818"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "2.0318055492945217454"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.087023298387738818"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.57996663223408778573"
+        },
+        {
+          "conductor": 21,
+          "singular_value_diagnostic": "2.6162705580410145771"
+        },
+        {
+          "conductor": 21,
+          "singular_value_diagnostic": "2.6162705580410145771"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 0.5799666322340878,
+      "universal_lower_bound_float": 0.08140312511091509
+    },
+    {
+      "N": 22,
+      "r": 5,
+      "characters": [
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.3545152844933706545"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.7710464653751627569"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "2.2624499583861477933"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.7710464653751627569"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.3545152844933706545"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 1.3545152844933703,
+      "universal_lower_bound_float": 0.07770298306041895
+    },
+    {
+      "N": 23,
+      "r": 11,
+      "characters": [
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "3.0493926685788140614"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.3961364849455591862"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "1.8000784700287635406"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.2468548025913415872"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.2702919115242161836"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "3.3647959325510979044"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.2702919115242161836"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.2468548025913415872"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "1.8000784700287635406"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.3961364849455591862"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "3.0493926685788140614"
+        }
+      ],
+      "singular_value_match_error_float": 1.3322676295501878e-15,
+      "minimum_singular_value_float": 1.8000784700287638,
+      "universal_lower_bound_float": 0.07432459249257464
+    },
+    {
+      "N": 24,
+      "r": 4,
+      "characters": [
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.25373540160241340626"
+        },
+        {
+          "conductor": 24,
+          "singular_value_diagnostic": "2.591086448909792748"
+        },
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.61064372945147934337"
+        },
+        {
+          "conductor": 8,
+          "singular_value_diagnostic": "1.0038410033411981373"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 0.2537354016024132,
+      "universal_lower_bound_float": 0.0712277344720507
+    },
+    {
+      "N": 25,
+      "r": 10,
+      "characters": [
+        {
+          "conductor": 25,
+          "singular_value_diagnostic": "3.0701867018339546205"
+        },
+        {
+          "conductor": 25,
+          "singular_value_diagnostic": "3.1771743356604124342"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "0.21683242705387790387"
+        },
+        {
+          "conductor": 25,
+          "singular_value_diagnostic": "1.9152266662668666921"
+        },
+        {
+          "conductor": 25,
+          "singular_value_diagnostic": "2.1548577026482476788"
+        },
+        {
+          "conductor": 25,
+          "singular_value_diagnostic": "2.1548577026482476788"
+        },
+        {
+          "conductor": 25,
+          "singular_value_diagnostic": "1.9152266662668666921"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "0.21683242705387790387"
+        },
+        {
+          "conductor": 25,
+          "singular_value_diagnostic": "3.1771743356604124342"
+        },
+        {
+          "conductor": 25,
+          "singular_value_diagnostic": "3.0701867018339546205"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 0.21683242705387756,
+      "universal_lower_bound_float": 0.06837862509316868
+    },
+    {
+      "N": 26,
+      "r": 6,
+      "characters": [
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.3418390486410755006"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "2.1888277657033760755"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "2.0108624230112045524"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "2.0108624230112045524"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "2.1888277657033760755"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.3418390486410755006"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 1.3418390486410758,
+      "universal_lower_bound_float": 0.06574867797420066
+    },
+    {
+      "N": 27,
+      "r": 9,
+      "characters": [
+        {
+          "conductor": 27,
+          "singular_value_diagnostic": "3.3796347064919025059"
+        },
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "0.56096641924668370523"
+        },
+        {
+          "conductor": 27,
+          "singular_value_diagnostic": "2.2959715089340611487"
+        },
+        {
+          "conductor": 27,
+          "singular_value_diagnostic": "2.2757803438969141834"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.075180859734048416668"
+        },
+        {
+          "conductor": 27,
+          "singular_value_diagnostic": "2.2757803438969141834"
+        },
+        {
+          "conductor": 27,
+          "singular_value_diagnostic": "2.2959715089340611487"
+        },
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "0.56096641924668370523"
+        },
+        {
+          "conductor": 27,
+          "singular_value_diagnostic": "3.3796347064919025059"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 0.07518085973404831,
+      "universal_lower_bound_float": 0.06331354175293397
+    },
+    {
+      "N": 28,
+      "r": 6,
+      "characters": [
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "0.8152674737908041135"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "0.38096354049272282726"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "0.8152674737908041135"
+        },
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "1.0468178219168217315"
+        },
+        {
+          "conductor": 28,
+          "singular_value_diagnostic": "2.7632200339963203174"
+        },
+        {
+          "conductor": 28,
+          "singular_value_diagnostic": "2.7632200339963203174"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 0.38096354049272285,
+      "universal_lower_bound_float": 0.06105234383318632
+    },
+    {
+      "N": 29,
+      "r": 14,
+      "characters": [
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "3.680635942261304938"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.895702618497564841"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "3.3249294280887944896"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.5393169845512443028"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.3177820911869037396"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.4491385291262523462"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.0124186179130318524"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.0124186179130318524"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.4491385291262523462"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.3177820911869037396"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.5393169845512443028"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "3.3249294280887944896"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "2.895702618497564841"
+        },
+        {
+          "conductor": 29,
+          "singular_value_diagnostic": "3.680635942261304938"
+        }
+      ],
+      "singular_value_match_error_float": 1.7763568394002505e-15,
+      "minimum_singular_value_float": 2.0124186179130303,
+      "universal_lower_bound_float": 0.058947090597559204
+    },
+    {
+      "N": 30,
+      "r": 4,
+      "characters": [
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.2776973295911205888"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.2776973295911205888"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "1.21792992769158435"
+        },
+        {
+          "conductor": 15,
+          "singular_value_diagnostic": "1.2554455577858405004"
+        }
+      ],
+      "singular_value_match_error_float": 2.220446049250313e-16,
+      "minimum_singular_value_float": 1.217929927691584,
+      "universal_lower_bound_float": 0.056982187577640564
+    },
+    {
+      "N": 31,
+      "r": 15,
+      "characters": [
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "3.2684717174194653487"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.6346660298151832768"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "3.8107188151508587701"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.1947862868986483038"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.9062430987028925883"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.6362570711125867545"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.0972222912984700102"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "3.4881485535850978822"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.0972222912984700102"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.6362570711125867545"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.9062430987028925883"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.1947862868986483038"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "3.8107188151508587701"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "2.6346660298151832768"
+        },
+        {
+          "conductor": 31,
+          "singular_value_diagnostic": "3.2684717174194653487"
+        }
+      ],
+      "singular_value_match_error_float": 1.3322676295501878e-15,
+      "minimum_singular_value_float": 2.0972222912984697,
+      "universal_lower_bound_float": 0.05514405249449087
+    },
+    {
+      "N": 32,
+      "r": 8,
+      "characters": [
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.11449569927215237688"
+        },
+        {
+          "conductor": 32,
+          "singular_value_diagnostic": "3.1576651343998519067"
+        },
+        {
+          "conductor": 16,
+          "singular_value_diagnostic": "1.0170164859767886731"
+        },
+        {
+          "conductor": 32,
+          "singular_value_diagnostic": "2.5125672832149842426"
+        },
+        {
+          "conductor": 8,
+          "singular_value_diagnostic": "0.37644037625294930148"
+        },
+        {
+          "conductor": 32,
+          "singular_value_diagnostic": "2.5125672832149842426"
+        },
+        {
+          "conductor": 16,
+          "singular_value_diagnostic": "1.0170164859767886731"
+        },
+        {
+          "conductor": 32,
+          "singular_value_diagnostic": "3.1576651343998519067"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 0.11449569927215199,
+      "universal_lower_bound_float": 0.053420800854038025
+    },
+    {
+      "N": 33,
+      "r": 10,
+      "characters": [
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.940533808188136982"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.8222437802829630983"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.0055333148382879081"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.8222437802829630983"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.940533808188136982"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.73813935011611172729"
+        },
+        {
+          "conductor": 33,
+          "singular_value_diagnostic": "2.5252958217853886262"
+        },
+        {
+          "conductor": 33,
+          "singular_value_diagnostic": "3.668010952494879758"
+        },
+        {
+          "conductor": 33,
+          "singular_value_diagnostic": "3.668010952494879758"
+        },
+        {
+          "conductor": 33,
+          "singular_value_diagnostic": "2.5252958217853886262"
+        }
+      ],
+      "singular_value_match_error_float": 5.10702591327572e-15,
+      "minimum_singular_value_float": 0.7381393501161119,
+      "universal_lower_bound_float": 0.05180198870694597
+    },
+    {
+      "N": 34,
+      "r": 8,
+      "characters": [
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "1.9534540776436218553"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "2.64814825527087298"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "2.1912517622303254446"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "1.6852903748143559032"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "1.6852903748143559032"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "2.1912517622303254446"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "2.64814825527087298"
+        },
+        {
+          "conductor": 17,
+          "singular_value_diagnostic": "1.9534540776436218553"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 1.685290374814356,
+      "universal_lower_bound_float": 0.0502784008038005
+    },
+    {
+      "N": 35,
+      "r": 12,
+      "characters": [
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.1296677490912006144"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.8286249943650695708"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.1296677490912006144"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.0951691396495319332"
+        },
+        {
+          "conductor": 35,
+          "singular_value_diagnostic": "4.0886055803632821276"
+        },
+        {
+          "conductor": 35,
+          "singular_value_diagnostic": "2.2035382048547230211"
+        },
+        {
+          "conductor": 35,
+          "singular_value_diagnostic": "3.1080859363006085575"
+        },
+        {
+          "conductor": 35,
+          "singular_value_diagnostic": "2.692096925987535699"
+        },
+        {
+          "conductor": 35,
+          "singular_value_diagnostic": "3.1080859363006085575"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "1.0951691396495319332"
+        },
+        {
+          "conductor": 35,
+          "singular_value_diagnostic": "2.2035382048547230211"
+        },
+        {
+          "conductor": 35,
+          "singular_value_diagnostic": "4.0886055803632821276"
+        }
+      ],
+      "singular_value_match_error_float": 1.554312234475219e-14,
+      "minimum_singular_value_float": 1.0951691396495316,
+      "universal_lower_bound_float": 0.04884187506654906
+    },
+    {
+      "N": 36,
+      "r": 6,
+      "characters": [
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "0.72871675460642992654"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.1691569344016089375"
+        },
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "0.72871675460642992654"
+        },
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.40709581963431956225"
+        },
+        {
+          "conductor": 36,
+          "singular_value_diagnostic": "2.9817798774860813228"
+        },
+        {
+          "conductor": 36,
+          "singular_value_diagnostic": "2.9817798774860813228"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 0.1691569344016089,
+      "universal_lower_bound_float": 0.04748515631470047
+    },
+    {
+      "N": 37,
+      "r": 18,
+      "characters": [
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "3.9029787681923562739"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "4.1243283864420252301"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "3.2491584224368765996"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "3.4984043624011065234"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "2.687261349387015513"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "3.1851549717568944077"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "2.3023916868214040931"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "2.4749338973924541289"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "2.4920739314160009125"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "2.4920739314160009125"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "2.4749338973924541289"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "2.3023916868214040931"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "3.1851549717568944077"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "2.687261349387015513"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "3.4984043624011065234"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "3.2491584224368765996"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "4.1243283864420252301"
+        },
+        {
+          "conductor": 37,
+          "singular_value_diagnostic": "3.9029787681923562739"
+        }
+      ],
+      "singular_value_match_error_float": 1.7763568394002505e-15,
+      "minimum_singular_value_float": 2.302391686821404,
+      "universal_lower_bound_float": 0.046201773711600454
+    },
+    {
+      "N": 38,
+      "r": 9,
+      "characters": [
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "1.5608155385836903971"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.223015923546876206"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.1039884938786234133"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.8701043323758970506"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.5135087557890820252"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.8701043323758970506"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.1039884938786234133"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "2.223015923546876206"
+        },
+        {
+          "conductor": 19,
+          "singular_value_diagnostic": "1.5608155385836903971"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 1.56081553858369,
+      "universal_lower_bound_float": 0.04498593756129518
+    },
+    {
+      "N": 39,
+      "r": 12,
+      "characters": [
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "2.6025531126214340446"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.3051647133737951167"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.6613928661570563314"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.6613928661570563314"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "1.3051647133737951167"
+        },
+        {
+          "conductor": 13,
+          "singular_value_diagnostic": "2.6025531126214340446"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.62457945009824838463"
+        },
+        {
+          "conductor": 39,
+          "singular_value_diagnostic": "2.8656867317109100304"
+        },
+        {
+          "conductor": 39,
+          "singular_value_diagnostic": "3.3180852052668399416"
+        },
+        {
+          "conductor": 39,
+          "singular_value_diagnostic": "4.2455308640838034825"
+        },
+        {
+          "conductor": 39,
+          "singular_value_diagnostic": "3.3180852052668399416"
+        },
+        {
+          "conductor": 39,
+          "singular_value_diagnostic": "2.8656867317109100304"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 0.6245794500982487,
+      "universal_lower_bound_float": 0.04383245198280043
+    },
+    {
+      "N": 40,
+      "r": 8,
+      "characters": [
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "0.30303252913670965463"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "0.30303252913670965463"
+        },
+        {
+          "conductor": 40,
+          "singular_value_diagnostic": "3.1340110395570595723"
+        },
+        {
+          "conductor": 40,
+          "singular_value_diagnostic": "3.1340110395570595723"
+        },
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.36638623767088760602"
+        },
+        {
+          "conductor": 20,
+          "singular_value_diagnostic": "1.2611907778428140005"
+        },
+        {
+          "conductor": 8,
+          "singular_value_diagnostic": "1.8069138060141566471"
+        },
+        {
+          "conductor": 40,
+          "singular_value_diagnostic": "2.9454355331694032922"
+        }
+      ],
+      "singular_value_match_error_float": 8.881784197001252e-16,
+      "minimum_singular_value_float": 0.3030325291367097,
+      "universal_lower_bound_float": 0.04273664068323042
+    },
+    {
+      "N": 41,
+      "r": 20,
+      "characters": [
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.5295640459875741244"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "4.4657003749195197899"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "3.4110303905088712618"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.4292566185699111152"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "3.5305198682628176377"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "4.0913874232823135276"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.8709762234052808049"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.8121073477331426716"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "3.7317294772665929347"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.7791530969790239163"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.7791530969790239163"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "3.7317294772665929347"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.8121073477331426716"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.8709762234052808049"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "4.0913874232823135276"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "3.5305198682628176377"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.4292566185699111152"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "3.4110303905088712618"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "4.4657003749195197899"
+        },
+        {
+          "conductor": 41,
+          "singular_value_diagnostic": "2.5295640459875741244"
+        }
+      ],
+      "singular_value_match_error_float": 1.7763568394002505e-15,
+      "minimum_singular_value_float": 2.42925661856991,
+      "universal_lower_bound_float": 0.04169428359339553
+    },
+    {
+      "N": 42,
+      "r": 6,
+      "characters": [
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.4379966584335578204"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.0159027746472608727"
+        },
+        {
+          "conductor": 7,
+          "singular_value_diagnostic": "1.4379966584335578204"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.86994994835113167859"
+        },
+        {
+          "conductor": 21,
+          "singular_value_diagnostic": "2.2657567664368082758"
+        },
+        {
+          "conductor": 21,
+          "singular_value_diagnostic": "2.2657567664368082758"
+        }
+      ],
+      "singular_value_match_error_float": 4.440892098500626e-16,
+      "minimum_singular_value_float": 0.8699499483511316,
+      "universal_lower_bound_float": 0.040701562555457545
+    },
+    {
+      "N": 43,
+      "r": 21,
+      "characters": [
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "3.069993070550688252"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "4.604208818304102194"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "3.8130050001859764152"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.8623016941021630728"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "3.2685854054494136846"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "4.0511606735661216962"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.7088333713632024476"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.6208820511239943092"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "4.0059081636253508263"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.9739705834815032958"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.2640903148113619035"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.9739705834815032958"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "4.0059081636253508263"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.6208820511239943092"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.7088333713632024476"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "4.0511606735661216962"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "3.2685854054494136846"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "2.8623016941021630728"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "3.8130050001859764152"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "4.604208818304102194"
+        },
+        {
+          "conductor": 43,
+          "singular_value_diagnostic": "3.069993070550688252"
+        }
+      ],
+      "singular_value_match_error_float": 1.3322676295501878e-15,
+      "minimum_singular_value_float": 2.2640903148113605,
+      "universal_lower_bound_float": 0.039755014589051556
+    },
+    {
+      "N": 44,
+      "r": 10,
+      "characters": [
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "0.67725764224668532726"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "0.88552323268758137844"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "1.1312249791930738966"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "0.88552323268758137844"
+        },
+        {
+          "conductor": 11,
+          "singular_value_diagnostic": "0.67725764224668532726"
+        },
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.99923519364787528915"
+        },
+        {
+          "conductor": 44,
+          "singular_value_diagnostic": "3.7428825126213350822"
+        },
+        {
+          "conductor": 44,
+          "singular_value_diagnostic": "3.0390177968401224227"
+        },
+        {
+          "conductor": 44,
+          "singular_value_diagnostic": "3.0390177968401224227"
+        },
+        {
+          "conductor": 44,
+          "singular_value_diagnostic": "3.7428825126213350822"
+        }
+      ],
+      "singular_value_match_error_float": 1.3322676295501878e-15,
+      "minimum_singular_value_float": 0.6772576422466854,
+      "universal_lower_bound_float": 0.038851491530209475
+    },
+    {
+      "N": 45,
+      "r": 12,
+      "characters": [
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "0.38093574448475989501"
+        },
+        {
+          "conductor": 5,
+          "singular_value_diagnostic": "0.38093574448475989501"
+        },
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "1.5424026471157564101"
+        },
+        {
+          "conductor": 45,
+          "singular_value_diagnostic": "2.9932269229135937109"
+        },
+        {
+          "conductor": 45,
+          "singular_value_diagnostic": "2.658160435761866245"
+        },
+        {
+          "conductor": 45,
+          "singular_value_diagnostic": "4.3009572540378309922"
+        },
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.27065109504257430001"
+        },
+        {
+          "conductor": 15,
+          "singular_value_diagnostic": "0.83696370519056033358"
+        },
+        {
+          "conductor": 45,
+          "singular_value_diagnostic": "4.3009572540378309922"
+        },
+        {
+          "conductor": 45,
+          "singular_value_diagnostic": "2.658160435761866245"
+        },
+        {
+          "conductor": 9,
+          "singular_value_diagnostic": "1.5424026471157564101"
+        },
+        {
+          "conductor": 45,
+          "singular_value_diagnostic": "2.9932269229135937109"
+        }
+      ],
+      "singular_value_match_error_float": 1.7763568394002505e-15,
+      "minimum_singular_value_float": 0.2706510950425744,
+      "universal_lower_bound_float": 0.03798812505176038
+    },
+    {
+      "N": 46,
+      "r": 11,
+      "characters": [
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "1.9495768437562349967"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.8273545851845924789"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.6757020410415501651"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "3.1010346781823188546"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.0740393217123282524"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "1.6823979662755489522"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.0740393217123282524"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "3.1010346781823188546"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.6757020410415501651"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "2.8273545851845924789"
+        },
+        {
+          "conductor": 23,
+          "singular_value_diagnostic": "1.9495768437562349967"
+        }
+      ],
+      "singular_value_match_error_float": 1.3322676295501878e-15,
+      "minimum_singular_value_float": 1.6823979662755495,
+      "universal_lower_bound_float": 0.03716229624628732
+    },
+    {
+      "N": 47,
+      "r": 23,
+      "characters": [
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "2.6920248456781301057"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.792875883782453809"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "4.7746248365037222073"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.8047870693938884456"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.0708919142600956935"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.095360878071971993"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "4.1083409373530472689"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.4711432719972976833"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "2.664635390734439507"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "2.6493573709213095643"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.5947768000603147243"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "4.9619805070390381102"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.5947768000603147243"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "2.6493573709213095643"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "2.664635390734439507"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.4711432719972976833"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "4.1083409373530472689"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.095360878071971993"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.0708919142600956935"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.8047870693938884456"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "4.7746248365037222073"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "3.792875883782453809"
+        },
+        {
+          "conductor": 47,
+          "singular_value_diagnostic": "2.6920248456781301057"
+        }
+      ],
+      "singular_value_match_error_float": 2.6645352591003757e-15,
+      "minimum_singular_value_float": 2.6493573709213085,
+      "universal_lower_bound_float": 0.036371609092111
+    },
+    {
+      "N": 48,
+      "r": 8,
+      "characters": [
+        {
+          "conductor": 3,
+          "singular_value_diagnostic": "0.12686770080120670313"
+        },
+        {
+          "conductor": 48,
+          "singular_value_diagnostic": "3.391903984634516005"
+        },
+        {
+          "conductor": 24,
+          "singular_value_diagnostic": "1.295543224454896374"
+        },
+        {
+          "conductor": 48,
+          "singular_value_diagnostic": "3.391903984634516005"
+        },
+        {
+          "conductor": 4,
+          "singular_value_diagnostic": "0.30532186472573967168"
+        },
+        {
+          "conductor": 16,
+          "singular_value_diagnostic": "2.1440590090848977707"
+        },
+        {
+          "conductor": 8,
+          "singular_value_diagnostic": "0.50192050167059906864"
+        },
+        {
+          "conductor": 16,
+          "singular_value_diagnostic": "2.1440590090848977707"
+        }
+      ],
+      "singular_value_match_error_float": 1.3322676295501878e-15,
+      "minimum_singular_value_float": 0.12686770080120652,
+      "universal_lower_bound_float": 0.03561386723602535
+    }
+  ]
+}

@@ -1,12 +1,26 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-05；接入前项目基线 `57073ba`，饱和商公共行核格、整基边界理想和原内部块递推已接入并隔离复算。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-07；接入前项目基线 `6dc5b96`。新 N12 行列式与一般体积／regulator 的全文和证书已接入。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
 正文、审读、来源清单和脚本保留原路径。下列审读链接是已有报告的定位；本次整理没有重新独立审定其数学。使用前须核对对象、冻结版本及适用范围。
 
 [后续原稿与研究包](#后续原稿与研究包)列出已同步的新增材料及所有子目录。
+
+<a id="general-three-index"></a>
+
+## N12 行列式与一般体积／regulator 证据
+
+| 对象 | 全文、程序与证书 |
+|---|---|
+| N12 周期对齐行列式 | [阅读稿](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)、[原稿](../routes/catalan-determinant-20261007/REPORT_ZH.md)、[程序](../routes/catalan-determinant-20261007/transplant.py)、[十二块](../routes/catalan-determinant-20261007/results/BASE_BLOCK_CERTIFICATE.md)、[完整结果](../routes/catalan-determinant-20261007/results/verification.json)、[清单](../routes/catalan-determinant-20261007/CHECKSUMS.json) |
+| 一般径向体积与 Bloch 补偿 | [阅读稿](../routes/general-volume-20261007/REPORT_READABLE_ZH.md)、[原稿](../routes/general-volume-20261007/REPORT_ZH.md)、[生成程序](../routes/general-volume-20261007/volume_general.py)、[验收器](../routes/general-volume-20261007/verify_evidence.py)、[五项程序](../routes/general-volume-20261007/five_term_closure.py)、[秩证书](../routes/general-volume-20261007/rank_certificates.json)、[核与符号](../routes/general-volume-20261007/kernel_certificates.json)、[补偿证书](../routes/general-volume-20261007/five_term_closure_certificate.json)、[清单](../routes/general-volume-20261007/MANIFEST_SHA256.json) |
+| 完整 regulator 谱与接口限制 | [阅读稿](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md)、[原稿](../routes/general-regulator-20261007/REPORT_ZH.md)、[生成程序](../routes/general-regulator-20261007/regulator_experiments.py)、[区间实现](../routes/general-regulator-20261007/rigorous_clausen.py)、[整数方向验收](../routes/general-regulator-20261007/verify_evidence.py)、[完整区间证书](../routes/general-regulator-20261007/regulator_direction_certificates.json)、[非区间谱诊断](../routes/general-regulator-20261007/spectral_diagnostics.json)、[原环境](../routes/general-regulator-20261007/RUN.json)、[清单](../routes/general-regulator-20261007/MANIFEST_SHA256.json) |
+
+[统一收据](../routes/general-regulator-20261007/INTAKE_REPLAY.json)覆盖29成员及26项清单；[本机审读／复算](../../history/docs/general-three-intake-2026-10-07.md)说明字段比较、一手来源范围和无 ZIP 恢复。其他诊断、README和执行元数据留在上述正式目录，没有重复复制到 experiments。维护者内部审读及有限验收不称外部独立审稿。
+
+当前结论分别进入[新 N12 行列式](ACTIVE_PROOF_MAP_ZH.md#catalan-determinant)和[一般体积／regulator](ACTIVE_PROOF_MAP_ZH.md#volume-regulator)；原稿中的提交过程不替代现行对象说明。
 
 <a id="auxiliary-package-index"></a>
 
@@ -91,6 +105,7 @@
 - [Brown 矩阵与算术](#brown-index)
 - [原 primitive](#primitive-index)
 - [量子、Nahm 与模双](#quantum-index)
+- [N12 新行列式与一般体积／regulator](#general-three-index)
 - [几何与残余矩阵](#geometry-index)
 - [跨实现与其他方法](#other-index)
 - [代码、证书及来源](#code-evidence)

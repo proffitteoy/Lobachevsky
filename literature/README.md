@@ -410,3 +410,15 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - Adolphson–Sperber，[A generalization of the Hasse-Witt matrix of a hypersurface](https://arxiv.org/pdf/1701.04509)，2017-01-17 v1；其特定hypersurface矩阵的generic invertibility并未识别本项目endpoint Cartier矩阵，也不保证固定specialization全部moving primes非零
 
 本轮只发布研究阅读稿与来源记录，不复制一手PDF。探索性higher-m phase、实际field下降和carry消元均依配套审读的严格量词引用；没有通过文献名称替代未完成的算术估计。
+
+## N12 移植与一般体积／regulator 来源边界（2026-10-07）
+
+出处全文仍在[三份原稿及阅读稿](../research/structural-period/README.md#general-three-index)，固定版本、下载SHA及实际核对范围见[统一收据](../research/routes/general-regulator-20261007/INTAKE_REPLAY.json)。提交者更广的“已读取”记录保留；下列只描述维护者此次取得原文后实际核对的选定命题。
+
+- OpenAI `openai/math` 的 `nonvanishing.tex`：[源码入口](https://github.com/openai/math/blob/main/preprints/Catalans-constant-is-irrational-September-24-2026/build/sections/nonvanishing.tex)，固定 blob `0fc7c72efd7643026c914a5b77987005765544fb`。已取得该blob并核验Git对象身份，检查回文基、Frobenius抽取、三个48×48块及有限例外；只借组织方法，不以 Catalan 无理性为前提，main 链接仅是可浏览入口。
+- Neumann–Yang，[arXiv:math/9712225v1](https://arxiv.org/pdf/math/9712225v1)，1997-12-04；复用既有 `NeumannYang1995Rationality`，正式1995年与后补arXiv年份分开。重新取得12页PDF，核第5、8–10页Borel表述、Corollary3.2、圆分基／Milnor单嵌入表述、Proposition4.3，未重新审定全部正文。CM负空间的复regulator实部模有理格为零不给新约束。
+- Gun–Kandhil–Philippon，[arXiv:2212.00366v1](https://arxiv.org/pdf/2212.00366v1)，首发2022-12-01，*On linear independence of Dirichlet L values*。核第6页Theorem19转述Okada：$k=1$、$N>2$、primitive半代表与系数域$\mathbb Q$。没有新增Okada原文审读或把weight-two猜想当定理。提交稿另列JNT244(2023),63–83，本次未重新核出版元数据。
+- Futer–Guéritaud，[arXiv:1004.0440v2](https://arxiv.org/pdf/1004.0440v2)，v2为2010-11-09。核第16–17页Lemmas5.1、5.3及正角／每四面体角和条件；有符号独立径向变量不满足严格凹性前提。提交稿另列正式2011年，本次未重新核出版元数据。
+- He–Lee，[arXiv:2510.21515v2](https://arxiv.org/pdf/2510.21515v2)，2025编号；提交稿列v2为2026-01-07。核第4–5页Conjecture1.3、TheoremB、Remark1.4与§1.2：单特征提取继续依赖分裂／线性无关假设，较弱版本也有假设。PDF未显示完整时间线，提交稿日期不冒称本次新核元数据。
+
+一手PDF只在外部审读目录暂存，正式库保留版本链接、下载指纹与命题范围。本次未重新取得Thurston、DLMF或Iwasawa全文，对应来源继续按提交者审读引用。

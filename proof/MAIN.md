@@ -1,12 +1,14 @@
 # Milnor 猜想 B：主证明（保留一个算术缺口）
 
-阅读导航整理：2026-10-06；数学主链更新：2026-09-30；主链数学材料基线：提交 `88538df`（#018），新增完整局部算法来自算法整合稿。**主猜想尚未证明。** 本文是唯一的主证明阅读入口，只展开一条条件性论证：有理约化、Rodrigues 完整和、非零整数范数、最后的分母理想命题。读完本文即可知道已建立的逻辑链和准确停点；六份引理文件保存计算细节与来源；第六份补充同一误差证书的准确首项。
+阅读导航整理：2026-10-07；数学主链更新：2026-09-30；主链数学材料基线：提交 `88538df`（#018），新增完整局部算法来自算法整合稿。**主猜想尚未证明。** 本文是唯一的主证明阅读入口，只展开一条条件性论证：有理约化、Rodrigues 完整和、非零整数范数、最后的分母理想命题。读完本文即可知道已建立的逻辑链和准确停点；六份引理文件保存计算细节与来源；第六份补充同一误差证书的准确首项。
 
 以下解析结论来自既有提交稿的全阶推导，本文重新组织其依赖，不将文档整理或有限计算视为独立审定全部证明。唯一保留的待证命题是 [B：完整分母理想的净量趋零](BLOCKER.md)。
 
 其他方法的阅读层已同步至 2026-10-06（接入前项目基线 `45c04b0`，新增[五路线续推](../research/routes/five-routes-20261005/REPORT_READABLE_ZH.md)、[双变量界与完整饱和商精算](../research/routes/continuation-20261005/REPORT_READABLE_ZH.md)、[同商核心算术](../research/routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md)、[条带与 CRT 整数表示](../research/routes/strip-reduction-20261005/REPORT_READABLE_ZH.md)及[核格与块递推](../research/routes/kernel-lattice-20261005/REPORT_READABLE_ZH.md)），涵盖原对象的稀疏阶限制、原域 Mellin 商、全局 source transport、新 Schur／Jacobi 完整算术、规范 source 重构与扩大范围的完整局部耦合、N=12 平方约消质量门槛、饱和商直接解析界，以及共同周期、moving 辅助数及[饱和内部组合新商](../research/routes/mellin-constructions.md#saturated-interior)；其输入与开放接口见[当前证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。这些构造尚未接通完整整数矛盾，本篇的数学对象、条件链与未证命题保持原式。
 
 全局 source 的[完整返回](../research/routes/full-source-return-20261006/REPORT_READABLE_ZH.md)、[无损滤波及 B 配对公式](../research/routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md)、[限定输入数值评价](../research/routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md)和必要[前置证明](../research/routes/source-global-connection-20261006/REPORT_READABLE_ZH.md)已接入，来源与复算见[三轮记录](../history/docs/source-three-intake-2026-10-06.md)。完整有限部公式属于候选 transport 方法，未证明一般配对非零或 CDT 负预算；下文 Rodrigues 数学正文及 BLOCKER 保持。
+
+候选方法的[新 N12 行列式](../research/routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)与[一般体积／regulator](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator)已于2026-10-07接入，核验见[新三轮记录](../history/docs/general-three-intake-2026-10-07.md)。新族无限子列非零仍缺完整净预算，完整谱仍缺指定坐标有理单射性；下文数学主链及 BLOCKER 保持。
 
 ## 1. 目标与有理约化
 

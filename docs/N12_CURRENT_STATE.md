@@ -1,6 +1,8 @@
 # $N=12$ 当前状态
 
-更新：2026-09-25。**$N=12$ 尚未证明。** 请从[单篇证明稿（保留缺口）](N12_PROOF_WITH_GAP.md)开始阅读：正文从 Milnor 的两个 Lobachevsky 值出发，精确约化到 $S_1/S_2$，逐步构造整数形式，给出 Route 2 的条件性完成证明，再检验正滤波、素数阶及调节子结果能否填补最后一步。
+阅读导航更新：2026-10-07；原专题数学正文：2026-09-25。**$N=12$ 尚未证明。** 请从[单篇证明稿（保留缺口）](N12_PROOF_WITH_GAP.md)开始阅读：正文从 Milnor 的两个 Lobachevsky 值出发，精确约化到 $S_1/S_2$，逐步构造整数形式，给出 Route 2 的条件性完成证明，再检验正滤波、素数阶及调节子结果能否填补最后一步。
+
+另一个辅助族的[N12 周期对齐行列式](../research/routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)已于2026-10-07接入：十二块对全部非零有理方向非零，避开方向相关有限例外后有无限非零素数子列；本族完整净上界二次系数约22.780372为正。它未完成下述 Route2 第一最小值或一般 Rodrigues 分母缺口，也未证明 N12 无关性。当前对象与验收量见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant)及[接口](research-main-direction-action.md#catalan-determinant-interface)。
 
 目前最后一步可以准确写为：对证明稿式 (14) 中由**指定两个**超几何函数产生的单调有理 Gram 矩阵，独立证明整数第一最小值 $m_d\to\infty$；或者直接构造同一无限子列上两组独立且认证上界共同趋零的整数形式；也可以构造实际非零且上界趋零的单方向形式。现有等价式 $m_d\to\infty\Longleftrightarrow S_1/S_2\notin\mathbb Q$ 只说明完成条件是什么，不能倒过来用作证明。
 

@@ -1,6 +1,6 @@
 # 当前研究状态
 
-整理：2026-10-06；接入前项目基线 `45c04b0`，原 source 返回、滤波与完整 B 配对材料已接入并隔离核验，限定数值评价保留未认证范围。**一般主猜想未证。** 本页只记录当前结论；逐轮过程见[历史记录](../history/README.md)。
+整理：2026-10-07；接入前项目基线 `6dc5b96`。N12 周期对齐行列式、一般径向体积／Bloch 补偿和完整 regulator 谱与接口限制已接入并复算。此前 source 和算术结果保持；主猜想仍未证明。本页只记当前结论，过程见[历史记录](../history/README.md)。
 
 ## 目标与原主证明
 
@@ -22,6 +22,8 @@
 | [角平分线／dense](structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) | 同周期小量、完整五状态、基本解矩阵及实际 Frobenius 层 | 有净收益的周期分离行、移动极点与全域高度 |
 | [Euler](structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) | 完整原点条件、剩余周期行、受限词族排除和真实系数域门槛 | 新实际可填闭路及全地方曲面／能量费用 |
 | [Brown 双线性矩阵](structural-period/ACTIVE_PROOF_MAP_ZH.md#brown) | 周期闭合、真实共同模、对角及条件近素数层 | 同阶 moving minors 的单位条件、共同模全素数费用和本族预算 |
+| [N12 周期对齐行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) | 十二基块全部有理方向非零、有限例外外无限素数子列非零；同族实处与全有限处上界 | 同一子列的真实理想成本／解析净负预算，当前二次上界约22.780372仍为正 |
+| [一般体积／regulator](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator) | 曲率非零、共同核、五项补偿、完整谱与全向量下界；整数符号／趋近构造 | 有理系数专属的指定体积坐标非零机制；变号、补偿与保零滤波限制保留 |
 
 Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、量子及几何路线继续可复用，见[方法总览](methods-overview.md)。本轮没有更换 MAIN 的构造。
 

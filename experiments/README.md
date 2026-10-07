@@ -1,12 +1,18 @@
 # 2026-09-30 接收与本地复算
 
+## N12 行列式、一般体积与 regulator 复算（2026-10-07）
+
+[新三轮记录](../history/docs/general-three-intake-2026-10-07.md)及[统一收据](../research/routes/general-regulator-20261007/INTAKE_REPLAY.json)连接29份原件和全部命令。Catalan：36个系数、162880项模矩阵、16次模行列式、6个小阶精确理想／范数；体积：158份秩证书／3902列、72项核身份、298项符号、10根隔离区间和25外平方坐标；regulator：3000项有理运算包含性、44方向／1800严格区间、12230项Bernoulli身份。75／80位谱、微分、积分及五项诊断另计，不升级为主猜想证明。
+
+生成器与默认验收器在项目外副本执行；精确字段及全部dyadic端点一致，NumPy谱诊断最大差约2.1094e-14，绝对容差1e-10。必要证据仅在[结构目录](../research/structural-period/README.md#general-three-index)，[无 ZIP 恢复命令](../history/docs/general-three-intake-2026-10-07.md#replay-layout)避免覆盖冻结结果。
+
 ## source 三轮接入与复算（2026-10-06）
 
 [接入记录](../history/docs/source-three-intake-2026-10-06.md)与[统一收据](../research/routes/b-pairing-evaluation-20261006/INTAKE_REPLAY.json)连接原件、继承依赖和外部恢复命令。前置114、返回128、滤波290及评价187项精确检查通过；返回9项诊断与共振导数重算，四份冻结运输输出重新分析，两套 ODE 模型重建。完整 GMP 运输未在本机执行，数值未获尾界或严格非零认证。必要证据在[结构目录](../research/structural-period/README.md)，没有复制到另一实验目录。
 
 ## 当前证据入口
 
-本目录保存冻结实验；最新结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)，没有为了分类重复复制。当前阅读层同步至 2026-10-06，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
+本目录保存冻结实验；最新结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)，没有为了分类重复复制。当前阅读层同步至 2026-10-07，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
 
 R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的代码区](../research/structural-period/README.md#code-evidence)及[R35 来源](../research/structural-period/R35_SOURCE_PROVENANCE.json)。R36 的补充 QA 与实际正文范围见[R36 来源](../research/structural-period/R36_SOURCE_PROVENANCE.json)。本次整理未覆盖或重跑这些冻结结果。2026-10-02／03 新包的独立审读、程序与来源继续由[研究包分类目录](../research/structural-period/README.md#按方法查研究包)定位；本轮未重新执行全部科学验证器。
 

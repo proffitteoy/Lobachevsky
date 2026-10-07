@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "saved_vectors_recomputed": 44,
+  "strict_interval_checks": 1800,
+  "integer_arithmetic_checks": 3000,
+  "not_claimed": "general Milnor conjecture / single-coordinate lower bound"
+}

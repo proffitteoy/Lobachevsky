@@ -1,6 +1,6 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-05；接入前项目基线 `57073ba`，饱和商公共行核格、整基边界理想和原内部块递推已接入并隔离复算。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页把已有结论作为输入，明确新贡献需要输出什么；参数仅用于固定目标数族和辅助构造。
+整理：2026-10-07；接入前项目基线 `6dc5b96`。新增 N12 行列式和一般体积／regulator 的明确验收接口。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页按数学对象给已有输入和需要输出的命题。
 
 ## 共同输入与验收规则
 
@@ -492,6 +492,32 @@ $$
 **需要输出。** 对同一真实 x-Hankel，使用原关系带来的全局解析结构，建立全部嵌入的可核界 $A_{\sigma,N}$，使同一完整清分母量 $L_N$ 满足 $|NL_N|\prod_\sigma A_{\sigma,N}<1$ 于一个已证非零的阶，或沿同一子列趋零。须处理真实单值覆盖、global monodromy、分歧和能量；标准 cut 容量的上界不能反用为 determinant 下界。
 
 纯 q-Hankel 的固定小核公式及正增长只作用于未乘真实周期的支线。[无条件 same-jet completion](../research/routes/period-coupling-20261004/x-hankel/channel-next/UNCONDITIONAL_SAME_JET_TARGET_COMPLETION_ZH.md)保留原 determinant 使用的有限 jets 和现有局部信息，因此新证明必须指出哪项真正依赖原关系的全局输入越过这条边界。它不否定全部 Hankel 方法。
+
+<a id="catalan-determinant-interface"></a>
+
+## N12 周期对齐行列式：同子列的完整净量
+
+**已有输入。** [新族](../research/routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)固定 $K=\mathbb Q(\sqrt3)$、$0\ne q\in\mathbb Z^2$、$\Delta_n=\det A_n$；只在指定实嵌入假设 $\xi_q=0$。十二块全部方向非零及 $E(q)$ 有限例外已给充分大 $p\equiv1\pmod{12}$、$p\nmid E(q)$ 的 $n=2p$ 无限非零子列。
+
+**需要输出。** 对每个固定 $q$，在同一上述无限子列给所有实嵌入界 $A_{\sigma,n}$ 与真实完整分母理想，证明
+
+$$
+N\mathfrak d(\Delta_n)\prod_{\sigma:K\hookrightarrow\mathbb R}A_{\sigma,n}\longrightarrow0.
+$$
+
+也可在已证非零的一阶给严格小于1的完整范数证书。当前 $145/6-\log4\approx22.780372$ 为净量二次**上界**，不证明真成本必然过高；单素数 $8p\log p$ 不替代完整账本。原 Rodrigues／source 费用与截断 Catalan 新周期不能免费拼接。`transplant.py --output 外部新结果目录 --numeric` 的默认精确部分只用标准库，可选80位诊断没有区间认证；冻结四个模零例外保留。
+
+<a id="volume-regulator-interface"></a>
+
+## 一般体积／regulator：有理方向的指定坐标机制
+
+**已有输入。** 任意 $N\ge3$，固定 $0\ne q\in\mathbb Q^{I_N}$；保留[实际径向体积与共同核](../research/routes/general-volume-20261007/REPORT_READABLE_ZH.md)、[完整 regulator](../research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md)、$F=\mathbb Q(\zeta_N)$ 与实域 $K$ 的区别。所有有理方向曲率非零、完整谱／全向量下界、每种整数符号以及 $r\ge2$ 双侧趋近均已建。
+
+**需要输出。** 真正依赖原 $q$ 有理性且不预设目标的零体积禁止机制，证明 $2\Xi_N(q)=(R_Nq)_1\ne0$。用共同核须覆盖混合变号方向并排除加权积分约消；同号系数证书只处理满足其条件的一个方向。用几何须构造真实正向角结构、拼接及完备性，与原有符号体积相同并核算全部补偿。有符号独立径向 Hessian 和非闭合链不满足严格凹性输入；曲率非零不排除孤立二重零。
+
+五项补偿 $C_q(t)=2\Xi_N(q)-V_q(-\log t)$ 不可丢弃；复体积实部模 $\pi^2\mathbb Q$ 本已零，不新增约束。群代数标量限制只针对**全部实方向**保零，不排除其他有理算术机制；原有理核 Galois 稳定在此与目标等价，必须另证。He–Lee 的单特征提取仍标明 Conjecture1.3或弱分裂假设。高度下界须尊重正文抽屉原理必要小值尺度，不能从全向量下界反推单坐标下界。
+
+体积 `verify_evidence.py` 验收完整整数坐标、秩子式、核及代数符号；regulator 同名入口重算冻结整数方向256位向外舍入端点，验收不依赖 NumPy 候选生成。谱／微分／积分／五项数值诊断分别保留非区间标签。所有执行进入[外部恢复目录](../history/docs/general-three-intake-2026-10-07.md#replay-layout)，不覆盖冻结证据。
 
 ## 贡献的保存与状态更新
 

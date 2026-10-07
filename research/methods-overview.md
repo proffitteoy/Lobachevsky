@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-06；接入前项目基线 `45c04b0`，原 source 返回、无损滤波、完整 B 配对公式及限定输入评价已接入，核格与块递推结果继续有效。本文供后续研究直接接续；连续的条件性证明在 [MAIN](../proof/MAIN.md)，主线最后命题在 [BLOCKER](../proof/BLOCKER.md)，可交付的数学接口在[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-07；接入前项目基线 `6dc5b96`。N12 周期对齐行列式、一般径向体积／Bloch 补偿和完整 regulator 谱与接口限制已接入并复算。此前 source 和算术结果保持；主猜想仍未证明。 连续证明仍在 [MAIN](../proof/MAIN.md)，原缺口仍在 [BLOCKER](../proof/BLOCKER.md)，输出见[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -36,10 +36,20 @@
 | [显式合流矩](routes/mellin-constructions.md) | 无需逐阶求逆的整系数族、全阶矩消去、误差与统一非零 | 真实完整求和额外约消，或突破当前一致范数证书的余项 |
 | [二维 Mellin 边界块](routes/mellin-constructions.md) | 原域周期保持正则化、共同理想成本、内部因子保留界和首层 Hankel 分解 | 较小 Smith 因子的全阶分布、正则化高度与全部有限处共同扣账 |
 | [整基联合投影](routes/cutoff-projection.md) | 固定维有理 Gram、独立分母及辅助逼近最终非零 | 同一子列上投影距离与真实理想公因子的联合增长估计 |
+| [N12 周期对齐行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) | 十二基块全部有理方向非零、有限例外外无限素数子列非零；同族实处与全有限处上界 | 同一子列的真实理想成本／解析净负预算，当前二次上界约22.780372仍为正 |
+| [一般体积／regulator](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator) | 曲率非零、共同核、五项补偿、完整谱与全向量下界；整数符号／趋近构造 | 有理系数专属的指定体积坐标非零机制；变号、补偿与保零滤波限制保留 |
 
 各行的具体输入、输出公式、程序函数和验收量在[推进接口](../docs/research-main-direction-action.md)。结构方法的当前状态由[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)统一维护，逐轮变化见[历史记录](../history/docs/structural-period-proof-map-2026-10-01.md)。这些候选未替换 MAIN；各自对象不同，不能把某族的解析率与另一族的理想成本拼接。
 
 下文保留原 Hankel、Mellin、投影和 Rodrigues 的完整已建输入，方便复用。它们的局部结论没有因新结构方法出现而失效。
+
+## N12 新行列式与一般体积／regulator 的当前定位
+
+[N12 周期对齐行列式](routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)是新 $A_n$，保持原固定有理关系；十二块的全部方向非零加有限例外排除给 $\Delta_{2p}$ 无限子列非零，完整实处／有限处净量现有二次上界约22.780372为正，未得到整数矛盾。上游 Catalan 48×48构造仅提供组织方法，不以其无理性为前提，也未替换 MAIN。
+
+[一般体积](routes/general-volume-20261007/REPORT_READABLE_ZH.md)补齐共同正权代数核、曲率和五项补偿；曲率不排除二重零，变号方向排除统一同号，补偿带回原体积。[完整 regulator](routes/general-regulator-20261007/REPORT_READABLE_ZH.md)保留全导子／素数幂谱因子并给全向量下界；整数符号／双侧趋近排除覆盖全部方向的真闭锥与统一角间隙。原圆分类复体积实部模有理格已为零，没有新增约束。
+
+普遍实方向保零的群代数滤波只能为有理标量，原有理核的 Galois 稳定仍是目标重述，依赖有理系数的其他机制继续开放。确切量词见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator)，待交付命题见[推进接口](../docs/research-main-direction-action.md#volume-regulator-interface)；有限严格区间验收未证明指定坐标单射。
 
 ## 新完整 Schur／Jacobi 与原 Mellin 商的区别
 
