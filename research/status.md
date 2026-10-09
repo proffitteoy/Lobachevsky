@@ -1,6 +1,6 @@
 # 当前研究状态
 
-整理：2026-10-07；接入前项目基线 `6dc5b96`。N12 周期对齐行列式、一般径向体积／Bloch 补偿和完整 regulator 谱与接口限制已接入并复算。此前 source 和算术结果保持；主猜想仍未证明。本页只记当前结论，过程见[历史记录](../history/README.md)。
+整理：2026-10-09；接入前项目基线 `de37a18`。自然周期矩阵的完整 Schur 补、秩一递推、二重约消实例和二次必要门槛，以及具体 Hankel 压缩与穿孔域插值限制已接入并复算。此前 N12 非零子列、体积／regulator、source 和算术输入保持；主猜想仍未证明。 本页只记当前结论，过程见[历史记录](../history/README.md)。
 
 ## 目标与原主证明
 
@@ -23,6 +23,8 @@
 | [Euler](structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) | 完整原点条件、剩余周期行、受限词族排除和真实系数域门槛 | 新实际可填闭路及全地方曲面／能量费用 |
 | [Brown 双线性矩阵](structural-period/ACTIVE_PROOF_MAP_ZH.md#brown) | 周期闭合、真实共同模、对角及条件近素数层 | 同阶 moving minors 的单位条件、共同模全素数费用和本族预算 |
 | [N12 周期对齐行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) | 十二基块全部有理方向非零、有限例外外无限素数子列非零；同族实处与全有限处上界 | 同一子列的真实理想成本／解析净负预算，当前二次上界约22.780372仍为正 |
+| [一般自然周期矩阵](structural-period/ACTIVE_PROOF_MAP_ZH.md#natural-schur) | 全部固定方向首活跃指标、完整 Schur 恒等式、秩一／位移递推；真实二重约消及二次必要门槛 | 当前 Gram 证书下的无限子列线性阶约消与全部素数费用；有限实例不提供渐近频率 |
+| [Legendre 子空间压缩与穿孔插值](structural-period/ACTIVE_PROOF_MAP_ZH.md#hankel-punctured) | 原周期保持、换基不变量、Smith 完整费用；有限覆盖限制及有效路径界 | 新族无限子列非零与完整净量，或具有全插值／高度账本的新解析构造 |
 | [一般体积／regulator](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator) | 曲率非零、共同核、五项补偿、完整谱与全向量下界；整数符号／趋近构造 | 有理系数专属的指定体积坐标非零机制；变号、补偿与保零滤波限制保留 |
 
 Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、量子及几何路线继续可复用，见[方法总览](methods-overview.md)。本轮没有更换 MAIN 的构造。
@@ -35,7 +37,9 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 
 ## 证据与限制
 
-本轮[五路线验证器](routes/five-routes-20261005/checks.py)的六组检查已在外部隔离副本完整重放，除 Python 版本外全部结果字段一致；原件哈希、五个冻结来源及量词限制见[接入记录](../history/docs/five-routes-intake-2026-10-05.md)。后续[双变量与精算包](routes/continuation-20261005/REPORT_READABLE_ZH.md)的两个验证器及矩阵重建也已通过，1102个整数残差全零，精确结果与冻结记录一致；[新接入记录](../history/docs/continuation-intake-2026-10-05.md)保存来源及可复算布局。融合限制已覆盖六组固定阶数的全部整数方向与全部有理系数，未覆盖所有阶数或代数无理系数。[核心算术核验](../history/docs/core-arithmetic-intake-2026-10-05.md)另复算完整费用、14个小素数层、实际缺陷秩136及精确乘积公式；两个内部行列式也已全量精确重算并与冻结证书一致，原始输入按哈希复用。[条带与 CRT 核验](../history/docs/strip-reduction-intake-2026-10-05.md)另验证1102个条带／重构整数等式及1102个原矩阵等式，重建八份整数数据，48项模素数行列式交叉检查通过，原完整辅助数和全部真实分母保持。新条带行列式由全阶身份与已验收原det恢复，没有重新独立做大整数行列式计算。一般量词仍按提交正文的推导及其条件使用。之前的[source／tensor](../history/docs/source-coupling-intake-2026-10-04.md)、[方法融合](../history/docs/method-fusion-intake-2026-10-04.md)和[五包核验](../history/docs/auxiliary-period-intake-2026-10-04.md)保留原证据，不重复执行。[核格与块递推核验](../history/docs/kernel-lattice-intake-2026-10-05.md)另验收两块饱和核、整基双向生成式、单位换基、完整边界理想及18项展示浮点，七份 JSON 的3477个精确叶字段一致；四个有限域分支各核对3249项投影和1083个原源坐标。默认路径验收交付基，没有从零生成全部基，也未重构 K 上完整152维末端矩阵。本地复算不独立审定全阶数学。
+本次[两轮接入](../history/docs/schur-hankel-two-intake-2026-10-09.md)完整重建自然矩阵的1044与2194局部分支、二重约消和228压缩算例，46451个精确叶字段及772个展示浮点一致；新增70项完整符号验收。全部228证书大于1、有限约消不提供无限阶增长；[统一收据](routes/schur-hankel-20261009/INTAKE_REPLAY.json)保存来源、正文保持和无ZIP恢复。
+
+此前[五路线验证器](routes/five-routes-20261005/checks.py)的六组检查已在外部隔离副本完整重放，除 Python 版本外全部结果字段一致；原件哈希、五个冻结来源及量词限制见[接入记录](../history/docs/five-routes-intake-2026-10-05.md)。后续[双变量与精算包](routes/continuation-20261005/REPORT_READABLE_ZH.md)的两个验证器及矩阵重建也已通过，1102个整数残差全零，精确结果与冻结记录一致；[新接入记录](../history/docs/continuation-intake-2026-10-05.md)保存来源及可复算布局。融合限制已覆盖六组固定阶数的全部整数方向与全部有理系数，未覆盖所有阶数或代数无理系数。[核心算术核验](../history/docs/core-arithmetic-intake-2026-10-05.md)另复算完整费用、14个小素数层、实际缺陷秩136及精确乘积公式；两个内部行列式也已全量精确重算并与冻结证书一致，原始输入按哈希复用。[条带与 CRT 核验](../history/docs/strip-reduction-intake-2026-10-05.md)另验证1102个条带／重构整数等式及1102个原矩阵等式，重建八份整数数据，48项模素数行列式交叉检查通过，原完整辅助数和全部真实分母保持。新条带行列式由全阶身份与已验收原det恢复，没有重新独立做大整数行列式计算。一般量词仍按提交正文的推导及其条件使用。之前的[source／tensor](../history/docs/source-coupling-intake-2026-10-04.md)、[方法融合](../history/docs/method-fusion-intake-2026-10-04.md)和[五包核验](../history/docs/auxiliary-period-intake-2026-10-04.md)保留原证据，不重复执行。[核格与块递推核验](../history/docs/kernel-lattice-intake-2026-10-05.md)另验收两块饱和核、整基双向生成式、单位换基、完整边界理想及18项展示浮点，七份 JSON 的3477个精确叶字段一致；四个有限域分支各核对3249项投影和1083个原源坐标。默认路径验收交付基，没有从零生成全部基，也未重构 K 上完整152维末端矩阵。本地复算不独立审定全阶数学。
 
 - 有限核验、固定精度自动性、矩阵非退化和等价改写均不证明点值无关。
 - 指定实周期关系不能作 Galois 共轭，也不能免费运输成有限处零关系。
@@ -45,7 +49,7 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 - 全字词的齐次盲区与固定有限探针目录的有理盲区有不同量词；均不是主猜想反例。双奇素因子稳定性在写明范围内已接通 corrected coupling；其余范围及全局配对仍开放。
 - 新 Pi_s 仍杀掉齐次周期方向；Pi_0 保留它。群代数重构不等于单一合法 continuation word，系数范数不等于解析或能量界；实际展开 word 的范数下界943717.4也不是 CDT 能量下界，比较反例不是实际 source 反例。
 
-[本批接入与复算](../history/docs/source-three-intake-2026-10-06.md)通过114项前置检查、128项返回／Euler检查、290项滤波与配对检查和187项评价检查，共719项；9项95位返回诊断、75位共振导数和45位前置诊断另计。四份运输输出只重新分析，两套 ODE 模型从实际更新重建，没有本机 GMP 路径重放或独立有限部求积。数值设置间一致不构成误差界，Gamma 常数未获原数域认证；原猜想、N12 完整无关性和 CDT 净预算继续开放。
+[此前 source 接入与复算](../history/docs/source-three-intake-2026-10-06.md)通过114项前置检查、128项返回／Euler检查、290项滤波与配对检查和187项评价检查，共719项；9项95位返回诊断、75位共振导数和45位前置诊断另计。四份运输输出只重新分析，两套 ODE 模型从实际更新重建，没有本机 GMP 路径重放或独立有限部求积。数值设置间一致不构成误差界，Gamma 常数未获原数域认证；原猜想、N12 完整无关性和 CDT 净预算继续开放。
 
 ## 原追加节的历史位置
 

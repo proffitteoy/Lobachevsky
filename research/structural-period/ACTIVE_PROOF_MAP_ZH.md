@@ -1,10 +1,10 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-07；接入前项目基线 `6dc5b96`。N12 周期对齐行列式、一般径向体积／Bloch 补偿和完整 regulator 谱与接口限制已接入并复算。此前 source 和算术结果保持；主猜想仍未证明。 本页按对象维护，连续证明仍在 [MAIN](../../proof/MAIN.md)，原缺口仍在 [BLOCKER](../../proof/BLOCKER.md)，证据见[主题目录](README.md)，过程见[历史记录](../../history/README.md)。
+整理：2026-10-09；接入前项目基线 `de37a18`。自然周期矩阵的完整 Schur 补、秩一递推、二重约消实例和二次必要门槛，以及具体 Hankel 压缩与穿孔域插值限制已接入并复算。此前 N12 非零子列、体积／regulator、source 和算术输入保持；主猜想仍未证明。 本页按对象维护，连续证明仍在 [MAIN](../../proof/MAIN.md)，原缺口仍在 [BLOCKER](../../proof/BLOCKER.md)，证据见[主题目录](README.md)，过程见[历史记录](../../history/README.md)。
 
 ## 阅读顺序
 
-当前对象包括[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)、[饱和有理内部](#saturated-fusion)、[全局 source transport](#transport)、[完整 Schur／Jacobi 算术](#complete-schur)、[共同周期及 moving 辅助数](#period-coupling)、[N12 新行列式](#catalan-determinant)与[一般体积／regulator](#volume-regulator)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
+当前对象包括[原 Rodrigues](#rodrigues)、[原域 Mellin 商](#mellin)、[饱和有理内部](#saturated-fusion)、[全局 source transport](#transport)、[完整 Schur／Jacobi 算术](#complete-schur)、[共同周期及 moving 辅助数](#period-coupling)、[N12 新行列式](#catalan-determinant)、[一般自然矩阵](#natural-schur)、[压缩与穿孔插值](#hankel-punctured)及[一般体积／regulator](#volume-regulator)。后续贡献的完整量词和验收公式在[推进接口](../../docs/research-main-direction-action.md)。dense、Euler、Brown 及其他输入继续在下方按各自对象维护；逐轮日志见[历史页](../../history/README.md)。
 
 ## 共同目标与证明协议
 
@@ -288,6 +288,51 @@ $\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直
 [十二基块](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md#nonvanishing)的36个有理系数经精确核验；$\sqrt3$ 系数分离证明每块对**全部**非零有理方向非零。每个固定 $q$ 有可计算有限例外 $E(q)$；充分大 $p\equiv1\pmod{12}$ 且 $p\nmid E(q)$、$n=2p$ 时，两个 $\mathfrak p\mid p$ 均有 $v_{\mathfrak p}(\Delta_{2p})=-4p$，因此有无限非零子列。冻结检查中的四个模零分支保留，不能声称每个该同余类素数都通过。
 
 [同族预算](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md#complete-budget)在关系假设下给实处范数上界；$\log\det H_n=-\log4\,n^2+O(n\log n)$，全部有限处上界为 $\log N\mathfrak d(\Delta_n)\le145n^2/6+o(n^2)$。净量二次上界 $145/6-\log4\approx22.780372>0$ 未形成整数矛盾；上界过宽不是本族失败定理。单素数 $8p\log p$ 不替代全素数账本；截断 Catalan 核引入的 $J_{01}(1/2)$ 未被原关系控制。下一步见[专用接口](../../docs/research-main-direction-action.md#catalan-determinant-interface)。
+
+<a id="natural-schur"></a>
+
+## 一般自然周期矩阵：完整约消对象与必要门槛
+
+固定偶数 $M\ge4$、$K=\mathbb Q(\zeta_M+\zeta_M^{-1})$、$r=[K:\mathbb Q]$ 和不随阶数变化的 $0\ne q\in\mathbb Z^{I_M}$。[自然矩阵全文](../routes/five-routes-20261009/REPORT_READABLE_ZH.md#fixed-object)用 $U_q(k)=\sum_aq_a(\zeta_M^{ak}-\zeta_M^{-ak})/(\zeta_M-\zeta_M^{-1})$，满足 $\mathcal M_n=A_n+\xi_qI$。$M=12$ 时与上节周期对齐矩阵的归一化一致；一般 $M$ 的非零子列不能自动继承 N12 十二块定理，也不使用原 Rodrigues 的费用。
+
+$k_0=\min\{1\le k<M/2:U_q(k)\ne0\}$ 对全部非零方向存在；$U_q(pk)=\nu_p\sigma_pU_q(k)$ 是代数恒等式，未共轭指定实零关系。排除固定有限坏素数，令 $T=M(n-1)$，在 $T/(k_0+1)<p<T/k_0$、$p>n-1$、$p^2>T$、$p>k_0$ 的首活跃带上取 $\ell_p=\lceil k_0p/M\rceil$、$R_p=n-\ell_p$。[完整局部 Schur 补](../routes/five-routes-20261009/REPORT_READABLE_ZH.md#full-schur)和[后续递推](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md#schur-recursion)给
+
+$$
+v_{\mathfrak p}(\det A_n)=-2R_p+v_{\mathfrak p}(\det\mathscr S_{p,n}),\qquad
+\overline{\mathscr S}_{p,n}=\overline{A_{\ell_p}}+
+\frac{\overline{U_q(pk_0)}}{M^2}\sum_{j=\ell_p}^{n-1}v_jv_j^{\mathsf T},
+\quad v_j=((j-a)^{-1})_{0\le a<\ell_p}.
+$$
+
+相邻合法阶仅增加秩一项；位移秩至多2，但矩阵与生成向量仍随阶数增长。[二重约消](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md#double-cancellation)在 $M=10,q=(1,-1),n=32,p=181,\zeta\equiv46$ 上精确给 $\eta=2$、$v(\det A_{32})=-24$；第二层残量为 $143-10\equiv133$，完整整数代表行列式另给 $\det B_p/p^2\equiv47$。邻阶额外赋值为零，这不是无限族。
+
+写 $\eta_{p,\mathfrak p}=v_{\mathfrak p}(\det\mathscr S_{p,n})$，在非零阶以全部剩余次数加权：
+
+$$
+\mathcal E_n=\sum_{p\ \mathrm{in\ band}}\sum_{\mathfrak p\mid p}
+f_{\mathfrak p}\min(2R_p,\eta_{p,\mathfrak p})\log p.
+$$
+
+[必要门槛](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md#cancellation-threshold)只针对现有 Gram／其他嵌入上界证书：若它沿非零无限子列给小于1的整数范数上界，则 $\mathcal E_n\ge(rM/[k_0(k_0+1)^2]-\log4)n^2+o(n^2)$。$M=10,k_0=1$ 的系数 $5-\log4$ 约3.613706，须消掉首带加权费用约72.2741%；系数非正时门槛无实质内容，其他素数尚须计入。有界额外层数只带来 $O(n)$ 收益。
+
+自然列池的[滤波高度限制](../routes/five-routes-20261009/REPORT_READABLE_ZH.md#filter-height)仅在非退化整数周期系数矩阵 $C$ 及稿内素数条件下给 $\sum_p\delta_p\log p\le\log|\det C|$，不排除低周期秩或新列池。完整成本现有二次上界 $r(M+1/M)-\log4$ 为正；改善素数计数误差不改变该证书主项，不证明真实成本下界。[专用接口](../../docs/research-main-direction-action.md#natural-schur-interface)仍开放。
+
+<a id="hankel-punctured"></a>
+
+## 具体 Hankel 压缩与穿孔插值：保留原周期后的费用
+
+[有理函数压缩族](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md#hankel-compression)固定 $d\ge2,B\ge0,A=d+B-1$，整留数矩阵 $V$ 保证 $\mathcal B=V^{\mathsf T}A_{A+1}V$、$C=V^{\mathsf T}V>0$、$\beta_{d,B}=\det\mathcal B/\det C\in K$ 只带原周期。其多项式空间恰为移位 Legendre 的 $L_B,\ldots,L_{B+d-1}$，同一空间有理换基不改变完整证书。$H_{ij}=1/(M(i+j)+1)$、$G=V^{\mathsf T}HV$、$\tau=\operatorname{tr}(C^{-1}G)$、$Q=\|q\|_1$，$C_0=(M/2-1)MQ/4,L_0=MQ/2$ 给
+
+$$
+\mathcal U_{d,B}=N\mathfrak d(\beta_{d,B})\,C_0^d
+\frac{\det G}{\det C}(C_0\tau+L_0)^{d(r-1)}.
+$$
+
+Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-ideal.md)，包含归一化新增素数；$M=10,q=(1,-2),d=3,B=1$ 的截断30外真实出现 $41^2$。本机从零重建的228例全部非零、$\mathcal U>1$，152个 $B>0$ 样本比同维 $B=0$ 更差；没有本族无限子列非零定理，也没有全参数失败定理。
+
+[生成函数](../routes/five-routes-20261009/REPORT_READABLE_ZH.md#interpolation) $F_q(1)=\xi_q$ 及 $\theta^2F_q=R_q$ 留下非零分支项；清端点积分常数不修复整函数条件。穿孔延拓的[交换子](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md#punctured-interpolation)固定低阶对数并使 $F\mapsto F+c(2\pi i)^2$，因此有限代数覆盖加低阶对数上的有理运算不能单值化非平凡的 $F$ 依赖。路径余项有 $MQ R_*\mathscr L^2/(8\delta\rho^2)$ 有效界，尚无全局插值／高度／净预算；无限覆盖、非有理变换和完整 holonomy 未被排除。
+
+一般周期级数没有特征乘性，各 $L$ 函数无零点不推出其组合无零点。CM 纯 Hodge 类不恢复混合扩张参数；完整群平均消掉奇部分，形式自由性不证明数值取值单射。这些[具体失败接口](../routes/five-routes-20261009/REPORT_READABLE_ZH.md)没有排除整个研究方向；待交付量见[压缩与插值接口](../../docs/research-main-direction-action.md#hankel-punctured-interface)。
 
 <a id="volume-regulator"></a>
 

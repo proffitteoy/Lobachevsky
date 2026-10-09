@@ -1,0 +1,1002 @@
+{
+  "date": "2026-10-09",
+  "baseline_head": "de37a1857e38ab31888d34aa87d8ce3d181a1261",
+  "skills": [
+    "math-research-solve",
+    "technical-doc-writer",
+    "markdown-math-format"
+  ],
+  "assurance": "internal mathematical review and finite exact replay; no external independent review or general-conjecture proof",
+  "selection": {
+    "keep": "two full proof reports; all frozen algorithms/dependencies, final scans/certificates, original provenance and manifests",
+    "omit": "duplicate root reports/ZIPs after hash coverage and ZIP-free recovery; owned regenerable external run copies/logs after selected results are recorded",
+    "why_all_members": "26 incoming members are necessary proof/code/final-evidence/provenance, not scratch search caches; extended_scan.json is a completed 78-case final result despite resume support",
+    "historical_scope": "bounded source and receipt lookup only; no whole-history recursive-conformity claim"
+  },
+  "packages": [
+    {
+      "zip": "lobachevsky_five_routes_20261009.zip",
+      "zip_bytes": 25503,
+      "zip_sha256": "545f3ceb3acb1a40560c1d6569daff12686c10072ab4e7210986d41fdb72ace2",
+      "root_report": "REPORT_ZH(20261009-015500).md",
+      "root_report_sha256": "aa6754b916f956256fcabc8bd3eb77a65bb0b42787e76d31d058e6e5ffa9107b"
+    },
+    {
+      "zip": "lobachevsky_deepening_20261009.zip",
+      "zip_bytes": 588834,
+      "zip_sha256": "559a41fafad643d40408ce3c19c0021956206215cb466a7673401cac59227365",
+      "root_report": "REPORT_ZH(20261009-114606).md",
+      "root_report_sha256": "360bc9d41ef1926d8cbd49331d6752cf7f8345c843a8b01df5082f59cb819a8b"
+    }
+  ],
+  "all_archive_members_covered": [
+    {
+      "package": "five-routes-20261009",
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/five-routes-20261009/REPORT_ZH.md",
+      "bytes": 19671,
+      "sha256": "aa6754b916f956256fcabc8bd3eb77a65bb0b42787e76d31d058e6e5ffa9107b"
+    },
+    {
+      "package": "five-routes-20261009",
+      "archive_path": "checks.py",
+      "project_path": "research/routes/five-routes-20261009/checks.py",
+      "bytes": 11029,
+      "sha256": "3a9f2c69feb80b847d524df47a2b505bdd7bc40d77ebbc8b21834c407895b849"
+    },
+    {
+      "package": "five-routes-20261009",
+      "archive_path": "results.json",
+      "project_path": "research/routes/five-routes-20261009/results.json",
+      "bytes": 451608,
+      "sha256": "a891e8b8f0be62f84377eaa7f6cd8ccb8375453c6beab9f5b21608f9a274d8f2"
+    },
+    {
+      "package": "five-routes-20261009",
+      "archive_path": "SOURCES.json",
+      "project_path": "research/routes/five-routes-20261009/SOURCES.json",
+      "bytes": 1244,
+      "sha256": "838e20c6a8cbef9d5a28cc23debc3818c2c3c7dccb592843687a646ea105f7c7"
+    },
+    {
+      "package": "five-routes-20261009",
+      "archive_path": "SHA256.json",
+      "project_path": "research/routes/five-routes-20261009/SHA256.json",
+      "bytes": 343,
+      "sha256": "ca8246a4ce480144f1eb4828e88accf7ad2f2f6f19148775b352a7be733fd353"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "ENVIRONMENT.json",
+      "project_path": "research/routes/schur-hankel-20261009/ENVIRONMENT.json",
+      "bytes": 161,
+      "sha256": "30bc434f822dc9f9888b6dc42f8b0f73ecea393847e8a12500a36325d112b804"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "README.md",
+      "project_path": "research/routes/schur-hankel-20261009/README.md",
+      "bytes": 1104,
+      "sha256": "2839a673efabbd60bc3ba62511aa4dca91d78fdfb9871c398cb67b6a67c31c05"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "REPORT_ZH.md",
+      "project_path": "research/routes/schur-hankel-20261009/REPORT_ZH.md",
+      "bytes": 21030,
+      "sha256": "360bc9d41ef1926d8cbd49331d6752cf7f8345c843a8b01df5082f59cb819a8b"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "SHA256.json",
+      "project_path": "research/routes/schur-hankel-20261009/SHA256.json",
+      "bytes": 1753,
+      "sha256": "03bafe620e35e63cd43b17e5a1939076dced121495b6ee389ec561905494a44e"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "SOURCES.json",
+      "project_path": "research/routes/schur-hankel-20261009/SOURCES.json",
+      "bytes": 824,
+      "sha256": "1c6c0bd8d1597264453f610fb7c0de51576989a15f24e2a11d0e4ab47ffcefca"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "double_lift.json",
+      "project_path": "research/routes/schur-hankel-20261009/double_lift.json",
+      "bytes": 969,
+      "sha256": "3d4a1acec3aa4ab6fa9ceb05b361a463659decbc7a5bf97c303c181f93e8fcd2"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "double_lift.py",
+      "project_path": "research/routes/schur-hankel-20261009/double_lift.py",
+      "bytes": 3175,
+      "sha256": "43f01b15daedd1cc5821c1ea5f137dda6b54918b24f732fa7960544889a82da9"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "explore.py",
+      "project_path": "research/routes/schur-hankel-20261009/explore.py",
+      "bytes": 4321,
+      "sha256": "1d6591ed078942d8d523fc18ac71931cfe539432a33781f8dd121c6defb9e54c"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "extended_scan.json",
+      "project_path": "research/routes/schur-hankel-20261009/extended_scan.json",
+      "bytes": 961593,
+      "sha256": "332db8ba9f76a14bc91828ab66a87a399843b2eee20eb404d5112ba0091f68d1"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "extended_scan.py",
+      "project_path": "research/routes/schur-hankel-20261009/extended_scan.py",
+      "bytes": 1055,
+      "sha256": "03b5c411a011b5dfbda3be22cc50d1c72cac4a0e1738021bcbaf0dc7bbe00776"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "local_arithmetic.py",
+      "project_path": "research/routes/schur-hankel-20261009/local_arithmetic.py",
+      "bytes": 7490,
+      "sha256": "c0d9f842d7dd0f9041753109a3275736f2312659e11d1f5f6ed76ac7e81772c9"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "requirements.txt",
+      "project_path": "research/routes/schur-hankel-20261009/requirements.txt",
+      "bytes": 12,
+      "sha256": "eeb222764358b6fc6352d30cc7be918c7ed50f0370da476c7605809d92d629da"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "scan_10.json",
+      "project_path": "research/routes/schur-hankel-20261009/scan_10.json",
+      "bytes": 71835,
+      "sha256": "85f84e1c9b57ae0eb3d04fec0c2c28665556eef0f406d7e9826f2f10ff81c743"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "scan_12.json",
+      "project_path": "research/routes/schur-hankel-20261009/scan_12.json",
+      "bytes": 67806,
+      "sha256": "433659b67b6e3ff0ba20b6a3ebba5fadc2faf6a8786d4b878416d385ee288b64"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "scan_14.json",
+      "project_path": "research/routes/schur-hankel-20261009/scan_14.json",
+      "bytes": 127907,
+      "sha256": "5ad1e1b6206b1d3b7cee346627643c5d85b415aab14cdc9231659ba7f478029b"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "scan_16.json",
+      "project_path": "research/routes/schur-hankel-20261009/scan_16.json",
+      "bytes": 126270,
+      "sha256": "3b8a3d38e5a91c1d114bd9644f8b812e520b00e7e98e59ec3f91775beb85447f"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "scan_8.json",
+      "project_path": "research/routes/schur-hankel-20261009/scan_8.json",
+      "bytes": 50714,
+      "sha256": "b207cd92d478786bca469283bce841db7544ed3801ab6994bc877a5af3871ae0"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "schur_scan.json",
+      "project_path": "research/routes/schur-hankel-20261009/schur_scan.json",
+      "bytes": 485133,
+      "sha256": "5fa68cb6a0d425bb898e1eebe7cb436d45fcd35087ebbfcf7c2a1e2c9888a1cc"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "schur_scan.py",
+      "project_path": "research/routes/schur-hankel-20261009/schur_scan.py",
+      "bytes": 4013,
+      "sha256": "2dc77f1003f01ce99536f05ba749e0acf0e9fb508f0e850dec1bc341e99c255a"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "verification.json",
+      "project_path": "research/routes/schur-hankel-20261009/verification.json",
+      "bytes": 296,
+      "sha256": "6470253cb20f4e9bbc1b45d45e062b626749ea951fc9370a38e05b3edffefc44"
+    },
+    {
+      "package": "schur-hankel-20261009",
+      "archive_path": "verify.py",
+      "project_path": "research/routes/schur-hankel-20261009/verify.py",
+      "bytes": 3429,
+      "sha256": "bf905ff6d22c7ec4822660f360384b04d924b1c2367660cfd28f2f20490b1c2a"
+    }
+  ],
+  "manifest_validation": [
+    {
+      "package": "five-routes",
+      "manifest_entries": 4,
+      "passed": true
+    },
+    {
+      "package": "deepening",
+      "manifest_entries": 20,
+      "passed": true
+    }
+  ],
+  "protected_files": {
+    "proof/MAIN.md": {
+      "sha256": "1e8fb09b98863bbb12fe90604824f118429e8dfbf2618fcaa76d640f133da222",
+      "bytes": 9241
+    },
+    "proof/BLOCKER.md": {
+      "sha256": "8d74a645751dbad2e8dda1b53f620384840254d01edcb0823ef2155c90daf6cf",
+      "bytes": 5733
+    },
+    "猜想命题.md": {
+      "sha256": "bcaa5efc9f112b94ed4332870f7925a822f948079e81cafc7dff48c7ceaecb94",
+      "bytes": 3793
+    },
+    ".git/index": {
+      "sha256": "f89d46243fbb9118fb7e8d0606bc3758b61070c1fb79f6caec77dfcd5a04e2ab",
+      "bytes": 425982
+    }
+  },
+  "environment": {
+    "python": "3.12.0rc3 (tags/v3.12.0rc3:b973ab3, Sep 19 2023, 09:39:54) [MSC v.1935 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "sympy": "1.14.0",
+    "numpy": "2.4.6",
+    "upstream_environment": "research/routes/schur-hankel-20261009/ENVIRONMENT.json"
+  },
+  "runs": [
+    {
+      "package": "five-routes",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "checks.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.515,
+      "output_sha256": "4e76b0bd362917c38e7f8f0d4a48fe337f5d765612635e647ebeabb82f83c1ca",
+      "output_tail": "\"embedding\": 1}, {\"M\": 8, \"n\": 16, \"k0\": 2, \"p\": 41, \"embedding_root_mod_p\": 3, \"active_p2_rank\": 5, \"schur_size\": 11, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -9, \"valuation_lower_bound_if_capped\": null, \"q\": [1, -1], \"embedding\": 3}, {\"M\": 10, \"n\": 24, \"k0\": 1, \"p\": 151, \"embedding_root_mod_p\": 132, \"active_p2_rank\": 8, \"schur_size\": 16, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -15, \"valuation_lower_bound_if_capped\": null, \"q\": [1, 0], \"embedding\": 1}, {\"M\": 12, \"n\": 16, \"k0\": 1, \"p\": 97, \"embedding_root_mod_p\": 16, \"active_p2_rank\": 7, \"schur_size\": 9, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -13, \"valuation_lower_bound_if_capped\": null, \"q\": [1, 0], \"embedding\": 5}, {\"M\": 12, \"n\": 12, \"k0\": 2, \"p\": 61, \"embedding_root_mod_p\": 32, \"active_p2_rank\": 1, \"schur_size\": 11, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -1, \"valuation_lower_bound_if_capped\": null, \"q\": [1, -1], \"embedding\": 1}]\nsaved C:\\Users\\84025\\.codex\\visualizations\\2026\\10\\05\\01a10b34-14f0-7063-a1da-b103ca78fddc\\two-rounds-20261009\\run\\five-routes\\results.json\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "schur_scan.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.141,
+      "output_sha256": "b6b53d24d544023608051d79b7f9702a5717bf6be833863e0e25d0a3805bc079",
+      "output_tail": "M 8 cases 376 singular 9\nM 10 cases 760 singular 13\nM 12 cases 1064 singular 17\nM 14 cases 1224 singular 18\nM 16 cases 1432 singular 23\nM 18 cases 1666 singular 24\nM 20 cases 1818 singular 24\nM 24 cases 1938 singular 24\nM 30 cases 2050 singular 25\nM 32 cases 2194 singular 25\nDONE 2194 singular 25\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "double_lift.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.797,
+      "output_sha256": "3aab5fa9694e127e59b960f0fd7a8084e5e3624e325c107d36c20836168aff62",
+      "output_tail": "{\n  \"M\": 10,\n  \"q\": [\n    1,\n    -1\n  ],\n  \"p\": 181,\n  \"root_mod_p\": 46,\n  \"real_generator_mod_p\": 168,\n  \"root_mod_p5\": 64293805722,\n  \"n\": 32,\n  \"ell\": 19,\n  \"R\": 13,\n  \"null_vector_mod_p\": [\n    53,\n    0,\n    14,\n    127,\n    49,\n    16,\n    37,\n    91,\n    122,\n    95,\n    24,\n    113,\n    93,\n    139,\n    78,\n    12,\n    23,\n    46,\n    1\n  ],\n  \"pivot_coordinate\": 18,\n  \"quadratic_c_over_p2_mod_p\": 143,\n  \"schur_correction_over_p2_mod_p\": 10,\n  \"remaining_unit_mod_p\": 133,\n  \"det_B_over_p2_mod_p_independent\": 47,\n  \"v_schur\": 2,\n  \"v_original\": -24,\n  \"neighbors\": [\n    {\n      \"n\": 29,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 30,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 31,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 32,\n      \"extra_valuation\": 2\n    },\n    {\n      \"n\": 33,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 34,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 35,\n      \"extra_valuation\": 0\n    }\n  ]\n}\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "explore.py",
+        "8"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.157,
+      "output_sha256": "c5664926d7762ee56caa08be16099e0887ff3cd1220c146f26c47964165a0411",
+      "output_tail": ".006\n8 (1, 0) 4 2 23.535091962150553 25.21480777761848 0.01\n8 (1, 0) 4 4 40.083456376568385 43.32704865982309 0.018\n8 (1, 0) 5 0 10.68797509507238 11.019755753263905 0.015\n8 (1, 0) 5 2 21.6175061799382 23.24770900726753 0.021\n8 (1, 0) 5 5 41.011478161161975 44.51737001680938 0.035\n8 (1, 0) 6 0 11.134080735204204 11.643478609227643 0.018\n8 (1, 0) 6 3 26.05497178196139 28.159691178661724 0.038\n8 (1, 0) 6 6 42.52614204148734 46.2022028788243 0.059\n8 (1, -1) 2 0 4.128800446330723 2.1383330595080277 0.003\n8 (1, -1) 2 1 7.1360917381708315 6.666636195525098 0.005\n8 (1, -1) 2 2 15.7331588094083 16.857999052466482 0.006\n8 (1, -1) 3 0 3.2285962764796516 2.3805076854984164 0.003\n8 (1, -1) 3 1 7.333655226800867 7.543481844347419 0.004\n8 (1, -1) 3 3 16.554859491329754 18.88195207477669 0.01\n8 (1, -1) 4 0 4.552910690740393 4.270273595199396 0.006\n8 (1, -1) 4 2 10.390442392766158 11.723584617954112 0.007\n8 (1, -1) 4 4 18.70143105763856 21.598449750613295 0.018\n8 (1, -1) 5 0 4.365194190791354 4.419715976758901 0.01\n8 (1, -1) 5 2 9.473376766387274 10.826320721492628 0.017\n8 (1, -1) 5 5 19.155083952317614 22.38371693574104 0.026\n8 (1, -1) 6 0 4.847653516079686 5.126002329916477 0.014\n8 (1, -1) 6 3 11.87750004283001 13.751170379343694 0.028\n8 (1, -1) 6 6 18.901258177446618 22.346269954596934 0.039\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "explore.py",
+        "10"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.265,
+      "output_sha256": "af72a5b99b37e3daf72da3b5d838be972d6d4c12f34481e06003ffaa89c4b836",
+      "output_tail": "092656443 31.007710725643307 0.01\n10 (1, 0) 4 4 48.329826681260755 51.41880332821782 0.021\n10 (1, 0) 5 0 13.4713409273873 13.649623723458838 0.016\n10 (1, 0) 5 2 26.767811026101743 28.274168642375834 0.023\n10 (1, 0) 5 5 51.11649780612073 54.50124439326423 0.036\n10 (1, 0) 6 0 14.198339584444902 14.581119960987548 0.021\n10 (1, 0) 6 3 32.0910446991941 34.09649917705903 0.044\n10 (1, 0) 6 6 53.066777334564456 56.64333855734186 0.064\n10 (1, -1) 2 0 9.321028848658422 6.915723448631314 0.003\n10 (1, -1) 2 1 23.93505692824594 23.086899941532938 0.004\n10 (1, -1) 2 2 43.92441104990757 44.70565083102265 0.006\n10 (1, -1) 3 0 12.342524685007437 11.228929347246726 0.004\n10 (1, -1) 3 1 21.21755082389753 21.18509992575573 0.005\n10 (1, -1) 3 3 47.344671195342094 49.45855893486512 0.013\n10 (1, -1) 4 0 13.38264778690942 12.905331514167715 0.007\n10 (1, -1) 4 2 30.263372612312125 31.438990655019015 0.013\n10 (1, -1) 4 4 48.80021286334489 51.54261592002198 0.027\n10 (1, -1) 5 0 13.748599799611277 13.649623723458838 0.02\n10 (1, -1) 5 2 27.645924493969893 28.875023238020002 0.026\n10 (1, -1) 5 5 51.14816129625565 54.25564901117518 0.043\n10 (1, -1) 6 0 14.429388644631551 14.581119960987548 0.022\n10 (1, -1) 6 3 32.29876735230432 34.073172769982584 0.041\n10 (1, -1) 6 6 53.126101814008976 56.47161397659974 0.064\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "explore.py",
+        "12"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.266,
+      "output_sha256": "ef87ed754acd2519dc91196087794beac86f0c75fa009d83834c1660ca204e30",
+      "output_tail": " 2 38.39342388287701 39.79075923067236 0.011\n12 (1, 0) 4 4 64.4505412668827 67.4180010908691 0.022\n12 (1, 0) 5 0 18.474238355673805 18.52961928563296 0.017\n12 (1, 0) 5 2 35.52088941354291 36.929037737426 0.027\n12 (1, 0) 5 5 66.22171212173029 69.51129615683615 0.043\n12 (1, 0) 6 0 19.449643887373448 19.73108601291124 0.023\n12 (1, 0) 6 3 41.354497610485964 43.281856342688094 0.049\n12 (1, 0) 6 6 66.94266346140196 70.4410860278467 0.07\n12 (1, -1) 2 0 7.120805263076173 4.382026634673881 0.004\n12 (1, -1) 2 1 14.016425480806165 12.86275552291982 0.005\n12 (1, -1) 2 2 24.772961553061442 25.28210142951508 0.007\n12 (1, -1) 3 0 7.306290360489935 5.979747680658409 0.004\n12 (1, -1) 3 1 11.238201205641507 11.010390464105466 0.004\n12 (1, -1) 3 3 27.19941875215774 29.145507595999806 0.013\n12 (1, -1) 4 0 6.767048370059737 6.133759919017646 0.008\n12 (1, -1) 4 2 16.716370368538097 17.767132126053472 0.008\n12 (1, -1) 4 4 28.247513417512476 30.86839965121891 0.019\n12 (1, -1) 5 0 7.849203256986508 7.627325314721687 0.014\n12 (1, -1) 5 2 15.214905306497904 16.34579475815701 0.02\n12 (1, -1) 5 5 30.577902867775816 33.590228030657705 0.032\n12 (1, -1) 6 0 8.218059906388994 8.268452971740142 0.015\n12 (1, -1) 6 3 18.934085176043165 20.630394848058653 0.033\n12 (1, -1) 6 6 30.3653089493219 33.63268245557999 0.05\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "explore.py",
+        "14"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.891,
+      "output_sha256": "310c42a675a9127f289bcbc96ccd5ae6cbbde32c3ba8aa21fd77ec42a9c7497c",
+      "output_tail": "353395 110.90050319048058 0.035\n14 (1, 0, 0) 5 0 30.51059298430946 29.786278457615303 0.028\n14 (1, 0, 0) 5 2 61.13332304869245 62.04956907351252 0.044\n14 (1, 0, 0) 5 5 113.06428295470747 115.8863388369783 0.071\n14 (1, 0, 0) 6 0 31.752015093065477 31.383792417851662 0.046\n14 (1, 0, 0) 6 3 71.92871871981959 73.46551542679643 0.101\n14 (1, 0, 0) 6 6 115.59092491447544 118.70071479614002 0.16\n14 (1, -1, 1) 2 0 22.964740834209163 17.313143763405012 0.005\n14 (1, -1, 1) 2 1 54.33741046846807 50.72972750067206 0.007\n14 (1, -1, 1) 2 2 94.18526168770765 92.51167309422777 0.009\n14 (1, -1, 1) 3 0 26.863598345493017 23.59902373690265 0.006\n14 (1, -1, 1) 3 1 49.759080039096844 47.88298584709296 0.005\n14 (1, -1, 1) 3 3 103.03836806472741 103.55905619958182 0.021\n14 (1, -1, 1) 4 0 30.01547870604598 27.92976025159733 0.011\n14 (1, -1, 1) 4 2 65.91508527996795 65.87491315750965 0.018\n14 (1, -1, 1) 4 4 108.9786320964492 110.53546308689475 0.038\n14 (1, -1, 1) 5 0 31.18551652893861 29.802034629043586 0.033\n14 (1, -1, 1) 5 2 61.84400459342559 62.101083245044784 0.05\n14 (1, -1, 1) 5 5 113.2367786826872 115.39966719175716 0.078\n14 (1, -1, 1) 6 0 32.150022977075466 31.2324941575276 0.05\n14 (1, -1, 1) 6 3 72.12871282756069 73.11620339020347 0.113\n14 (1, -1, 1) 6 6 116.2966582387059 118.85714197603642 0.159\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "explore.py",
+        "16"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.046,
+      "output_sha256": "c23488240ed8aac702309bc4988ecc8ddfba0998921eec02c8a5ecf75eb73603",
+      "output_tail": "337493 0.043\n16 (1, 0, 0, 0) 5 2 95.55115703852863 95.92638270692214 0.072\n16 (1, 0, 0, 0) 5 5 174.67303336423697 176.98592675916268 0.119\n16 (1, 0, 0, 0) 6 0 51.86036239020519 50.772318526452246 0.091\n16 (1, 0, 0, 0) 6 3 111.64706665745597 112.75769033195567 0.2\n16 (1, 0, 0, 0) 6 6 177.4236240371705 180.10994840318511 0.308\n16 (1, -1, 1, -1) 2 0 14.260860417497968 5.316386889855973 0.007\n16 (1, -1, 1, -1) 2 1 20.77632910814744 14.372993161890115 0.007\n16 (1, -1, 1, -1) 2 2 38.89369463156583 34.755718875772885 0.009\n16 (1, -1, 1, -1) 3 0 10.910376790336308 5.454162551556778 0.005\n16 (1, -1, 1, -1) 3 1 19.53606626230395 15.780110869254786 0.006\n16 (1, -1, 1, -1) 3 3 39.54413984664512 38.45705133011333 0.018\n16 (1, -1, 1, -1) 4 0 12.788795582211687 9.06040757581875 0.009\n16 (1, -1, 1, -1) 4 2 25.243287224706272 23.967029621328184 0.012\n16 (1, -1, 1, -1) 4 4 43.36072102274875 43.71675988664654 0.029\n16 (1, -1, 1, -1) 5 0 11.95258390168558 9.25532026185377 0.021\n16 (1, -1, 1, -1) 5 2 22.80233957182363 22.068529751321222 0.029\n16 (1, -1, 1, -1) 5 5 43.979464273788246 45.18332217981804 0.047\n16 (1, -1, 1, -1) 6 0 12.610818354612464 10.598578250112926 0.024\n16 (1, -1, 1, -1) 6 3 27.662486915214256 27.848914348967362 0.047\n16 (1, -1, 1, -1) 6 6 43.276985374205836 45.03911349947384 0.068\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "extended_scan.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 113.547,
+      "output_sha256": "3586884386c4283804d43ccbc7eb26e93b3115449c73dfc51f133d1e380b6cb2",
+      "output_tail": "20.940668 6.893664 2.633\n16 3 0 44.05145 0.0 0.016\n16 3 1 83.236514 0.0 0.034\n16 3 3 165.078185 9.280652 0.022\n16 6 0 52.508528 0.0 0.091\n16 6 3 112.720025 3.645967 0.21\n16 6 6 178.317756 9.389781 0.328\n16 10 0 55.855997 0.0 2.216\n16 10 5 118.749466 4.403172 11.923\n16 10 10 186.385122 9.191552 25.124\n18 3 0 34.697497 0.0 0.032\n18 3 1 66.94679 0.0 0.033\n18 3 3 136.409209 6.960489 0.04\n18 6 0 43.306419 0.0 0.11\n18 6 3 94.123672 2.734475 0.23\n18 6 6 149.115865 7.042336 0.311\n18 10 0 46.219586 0.0 1.782\n18 10 5 99.400057 3.302379 3.597\n18 10 10 155.598778 6.893664 4.89\n20 3 0 58.375052 0.0 0.022\n20 3 1 105.354498 0.0 0.018\n20 3 3 209.808224 9.280652 0.03\n20 6 0 67.792026 0.0 0.13\n20 6 3 145.507478 3.645967 0.307\n20 6 6 227.641743 9.389781 0.478\n24 3 0 71.800901 0.0 0.018\n24 3 1 130.336021 0.0 0.018\n24 3 3 248.695833 9.280652 0.032\n24 6 0 81.438457 0.0 0.139\n24 6 3 173.123957 3.645967 0.331\n24 6 6 270.111692 9.389781 0.594\n30 3 0 88.275583 0.0 0.023\n30 3 1 160.341205 0.0 0.023\n30 3 3 322.385526 9.280652 0.042\n30 6 0 102.337047 0.0 0.214\n30 6 3 219.78545 3.645967 0.542\n30 6 6 337.040977 9.389781 0.939\n32 3 0 182.208131 0.0 0.057\n32 3 1 334.253042 0.0 0.092\n32 3 3 671.534746 18.561303 0.207\n32 6 0 213.471347 0.0 5.689\n32 6 3 458.920174 7.291933 16.577\n32 6 6 719.413639 18.779563 26.185\n"
+    },
+    {
+      "package": "deepening",
+      "arguments": [
+        "py",
+        "-3.12",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.625,
+      "output_sha256": "c4028fe18b5c07417fd33be9a7589df9e3aba34b482ff719eeda71d836384987",
+      "output_tail": "{'real_field_polynomials': 10, 'partial_fraction_and_orthogonality': 350, 'basis_invariance_cases': 24, 'denominator_ideal_enumerations': 54, 'monodromy_commutator': True, 'nonzero_auxiliaries_and_positive_certificates': 228, 'compression_worse_than_same_dimension_baseline': 152}\n"
+    }
+  ],
+  "field_comparison": [
+    {
+      "exact_leaf_fields": 17371,
+      "float_fields": 10,
+      "max_abs_float_difference": 0.0,
+      "metadata": [
+        {
+          "path": "/python",
+          "original": "3.13.5",
+          "replay": "3.12.0rc3"
+        }
+      ],
+      "mismatches": [],
+      "package": "five-routes",
+      "file": "results.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 501,
+      "float_fields": 90,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "scan_8.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 510,
+      "float_fields": 90,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "scan_10.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 501,
+      "float_fields": 90,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "scan_12.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 570,
+      "float_fields": 90,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "scan_14.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 621,
+      "float_fields": 90,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "scan_16.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 1620,
+      "float_fields": 312,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "extended_scan.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 24700,
+      "float_fields": 0,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "schur_scan.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 50,
+      "float_fields": 0,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "double_lift.json",
+      "passed": true
+    },
+    {
+      "exact_leaf_fields": 7,
+      "float_fields": 0,
+      "max_abs_float_difference": 0.0,
+      "metadata": [],
+      "mismatches": [],
+      "package": "deepening",
+      "file": "verification.json",
+      "passed": true
+    }
+  ],
+  "finite_summary": {
+    "first": {
+      "cyclotomic_galois_identities_checked": 2684,
+      "local_branch_cases": 1044,
+      "scaled_det_valuation_cap3_histogram": {
+        "0": 1035,
+        "1": 9
+      },
+      "independent_integer_determinant_crosschecks": 144
+    },
+    "second": {
+      "prime_bound": 193,
+      "cases_checked": 2194,
+      "displacement_and_direct_checks": 2194,
+      "excluded_coefficient_branches": 1
+    },
+    "second_histogram": {
+      "0": 2169,
+      "1": 24,
+      "2": 1
+    },
+    "n_range": [
+      3,
+      73
+    ],
+    "first_additional_filter_omitted_prime_direction_cases": [],
+    "double_lift": {
+      "M": 10,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 181,
+      "root_mod_p": 46,
+      "real_generator_mod_p": 168,
+      "root_mod_p5": 64293805722,
+      "n": 32,
+      "ell": 19,
+      "R": 13,
+      "null_vector_mod_p": [
+        53,
+        0,
+        14,
+        127,
+        49,
+        16,
+        37,
+        91,
+        122,
+        95,
+        24,
+        113,
+        93,
+        139,
+        78,
+        12,
+        23,
+        46,
+        1
+      ],
+      "pivot_coordinate": 18,
+      "quadratic_c_over_p2_mod_p": 143,
+      "schur_correction_over_p2_mod_p": 10,
+      "remaining_unit_mod_p": 133,
+      "det_B_over_p2_mod_p_independent": 47,
+      "v_schur": 2,
+      "v_original": -24,
+      "neighbors": [
+        {
+          "n": 29,
+          "extra_valuation": 0
+        },
+        {
+          "n": 30,
+          "extra_valuation": 0
+        },
+        {
+          "n": 31,
+          "extra_valuation": 0
+        },
+        {
+          "n": 32,
+          "extra_valuation": 2
+        },
+        {
+          "n": 33,
+          "extra_valuation": 0
+        },
+        {
+          "n": 34,
+          "extra_valuation": 0
+        },
+        {
+          "n": 35,
+          "extra_valuation": 0
+        }
+      ]
+    }
+  },
+  "supplemental_verification": {
+    "symbolic_partial_fraction_identities": 70,
+    "original_point_evaluations": 210,
+    "original_orthogonality_evaluations": 140,
+    "normalization_detC": "66420",
+    "normalization_denominator_above_cutoff": "1681",
+    "verifier": "research/routes/schur-hankel-20261009/verify_intake.py"
+  },
+  "primary_sources": [
+    {
+      "name": "Catalan odd-primes",
+      "git_blob_sha": "90f5f30ec75b91e58d78d284e6c9367f737f9997",
+      "read_lines": [
+        383,
+        507
+      ],
+      "path": "preprints/Catalans-constant-is-irrational-September-24-2026/build/sections/odd-primes.tex",
+      "retrieved": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Catalans-constant-is-irrational-September-24-2026/build/sections/odd-primes.tex",
+      "sha256": "81fcbfa0b6db03d727949ea7f6de286f73c0d88ada423ccb1b3943733ec450dc",
+      "bytes": 25591
+    },
+    {
+      "name": "pi interpolation",
+      "git_blob_sha": "69dd30eac65dd0817226970299e4100e15e9ec0b",
+      "read_lines": [
+        1,
+        63
+      ],
+      "path": "preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/build/sections/interpolation.tex",
+      "retrieved": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/build/sections/interpolation.tex",
+      "sha256": "44cfa0481fce5da64a64b83347513db707257a33cd9cb4af8e5fde84b05a3fc2",
+      "bytes": 26655
+    },
+    {
+      "name": "pi determinant",
+      "git_blob_sha": "8da644f464222a8ebcd8a46e1d6e3bf6975c916f",
+      "read_lines": [
+        152,
+        229
+      ],
+      "path": "preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/build/sections/determinant.tex",
+      "retrieved": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/build/sections/determinant.tex",
+      "sha256": "719338e64a9554552f643a3ddf8463a85ab0f98684480f537d71872e4281fd89",
+      "bytes": 14595
+    },
+    {
+      "name": "quasi-Riemann paper",
+      "git_blob_sha": "268c4e3206d460c617d3d2129742a72b831b3def",
+      "read_lines": [
+        [
+          48,
+          130
+        ],
+        [
+          150,
+          245
+        ]
+      ],
+      "path": "preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex",
+      "retrieved": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex",
+      "sha256": "42a5ee0febca59fd1def55cfd6c6808c322ef4237d7726303ea52f711deac6a3",
+      "bytes": 766316
+    },
+    {
+      "name": "CM Hodge introduction",
+      "git_blob_sha": "59602fc8c2d93900eb6e2d8640d9eb8a976c2556",
+      "read_lines": [
+        1,
+        45
+      ],
+      "path": "preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/build/sections/01-introduction.tex",
+      "retrieved": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/build/sections/01-introduction.tex",
+      "sha256": "cfaf3d085e9138e9818754cf3493a55be497e57a2c0432242f4dae5089f4720a",
+      "bytes": 11886
+    },
+    {
+      "name": "Deligne-Drinfeld introduction",
+      "git_blob_sha": "11c104e7deedd05826e466b6f7f4eea1a69a01b3",
+      "read_lines": [
+        1,
+        98
+      ],
+      "path": "preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/build/sections/01-introduction.tex",
+      "retrieved": true,
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/build/sections/01-introduction.tex",
+      "sha256": "99e677b6f41d628e1e333c8f7846a3dcb6db7f61ffaea748d4b973a6114288e5",
+      "bytes": 9541
+    }
+  ],
+  "local_sources": [
+    {
+      "path": "research/status.md",
+      "git_blob": "beeca847977123511c66d1b175a341cd1d4a236b"
+    },
+    {
+      "path": "proof/lemmas/05-denominator-ideal.md",
+      "git_blob": "9a6d0f8bc2158e38f801dbe99e040bb45aaaa6c5"
+    }
+  ],
+  "source_limits": [
+    "Only stated TeX excerpts inspected; no full proof or Lean validation",
+    "Dupont and Li Lai HTML references retained from incoming report; not newly retrieved here; no reliance on main theorems"
+  ],
+  "readable_reports": [
+    {
+      "project_path": "research/routes/five-routes-20261009/REPORT_READABLE_ZH.md",
+      "source": "REPORT_ZH.md",
+      "sha256": "4ea67347c6e47f75abc788e770cca57f00317b7ee09ee55aa5c785a83c4465df",
+      "notation_corrections": [
+        {
+          "from": "u_k=",
+          "to": "\\nu_k="
+        }
+      ],
+      "anchors": [
+        "fixed-object",
+        "active-index",
+        "full-schur",
+        "filter-height",
+        "finite-checks",
+        "interpolation",
+        "quasi-riemann",
+        "cm-hodge",
+        "deligne-drinfeld",
+        "sources"
+      ],
+      "display_pairs": 31
+    },
+    {
+      "project_path": "research/routes/schur-hankel-20261009/REPORT_READABLE_ZH.md",
+      "source": "REPORT_ZH.md",
+      "sha256": "0f01298e29b6295b0113e745b2fdb065717c1a5cb1b4eef784e04d87e92785a9",
+      "notation_corrections": [
+        {
+          "from": "u=U(pk_0)",
+          "to": "\\nu=U(pk_0)"
+        }
+      ],
+      "anchors": [
+        "fixed-object",
+        "schur-recursion",
+        "double-cancellation",
+        "cancellation-threshold",
+        "hankel-compression",
+        "denominator-ideal",
+        "punctured-interpolation",
+        "finite-checks",
+        "sources"
+      ],
+      "display_pairs": 44
+    }
+  ],
+  "diagnostics": [
+    {
+      "action": "initial upstream GitHub blob API retrieval",
+      "result": "HTTP403 rate limit",
+      "resolution": "raw.githubusercontent.com files retrieved and exact Git blob identity matched"
+    },
+    {
+      "action": "external field comparison helper imported sympy",
+      "result": "own inspect.py name shadowed Python standard library inspect",
+      "resolution": "renamed external helper intake_inventory.py; field comparison and domain enumeration rerun successfully; scientific programs unaffected"
+    }
+  ],
+  "recovery": {
+    "status": "passed",
+    "uses_input_zip": false,
+    "uses_root_report": false,
+    "formal_original_members": 26,
+    "maintained_files_copied": [
+      "research/routes/schur-hankel-20261009/INTAKE_REPLAY.json",
+      "research/routes/schur-hankel-20261009/verify_intake.py",
+      "research/routes/five-routes-20261009/REPORT_READABLE_ZH.md",
+      "research/routes/schur-hankel-20261009/REPORT_READABLE_ZH.md"
+    ],
+    "commands": [
+      {
+        "arguments": [
+          "py",
+          "-3.12",
+          "-B",
+          "verify_intake.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 3.016,
+        "selected_output": "{\"original_hashes\": 26, \"symbolic_partial_fraction_identities\": 70, \"detC\": \"66420\", \"denominator_norm_above_cutoff\": \"1681\"}\n"
+      },
+      {
+        "arguments": [
+          "py",
+          "-3.12",
+          "-B",
+          "checks.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 4.25,
+        "selected_output": "M\": 8, \"n\": 16, \"k0\": 2, \"p\": 41, \"embedding_root_mod_p\": 27, \"active_p2_rank\": 5, \"schur_size\": 11, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -9, \"valuation_lower_bound_if_capped\": null, \"q\": [1, -1], \"embedding\": 1}, {\"M\": 8, \"n\": 16, \"k0\": 2, \"p\": 41, \"embedding_root_mod_p\": 3, \"active_p2_rank\": 5, \"schur_size\": 11, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -9, \"valuation_lower_bound_if_capped\": null, \"q\": [1, -1], \"embedding\": 3}, {\"M\": 10, \"n\": 24, \"k0\": 1, \"p\": 151, \"embedding_root_mod_p\": 132, \"active_p2_rank\": 8, \"schur_size\": 16, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -15, \"valuation_lower_bound_if_capped\": null, \"q\": [1, 0], \"embedding\": 1}, {\"M\": 12, \"n\": 16, \"k0\": 1, \"p\": 97, \"embedding_root_mod_p\": 16, \"active_p2_rank\": 7, \"schur_size\": 9, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -13, \"valuation_lower_bound_if_capped\": null, \"q\": [1, 0], \"embedding\": 5}, {\"M\": 12, \"n\": 12, \"k0\": 2, \"p\": 61, \"embedding_root_mod_p\": 32, \"active_p2_rank\": 1, \"schur_size\": 11, \"schur_nullity_mod_p\": 1, \"valuation_of_scaled_determinant_cap3\": 1, \"valuation_of_original_determinant\": -1, \"valuation_lower_bound_if_capped\": null, \"q\": [1, -1], \"embedding\": 1}]\nsaved C:\\Users\\84025\\.codex\\visualizations\\2026\\10\\05\\01a10b34-14f0-7063-a1da-b103ca78fddc\\two-rounds-20261009\\recovery-run\\research\\routes\\five-routes-20261009\\results.json\n"
+      },
+      {
+        "arguments": [
+          "py",
+          "-3.12",
+          "-B",
+          "schur_scan.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 2.625,
+        "selected_output": "M 8 cases 376 singular 9\nM 10 cases 760 singular 13\nM 12 cases 1064 singular 17\nM 14 cases 1224 singular 18\nM 16 cases 1432 singular 23\nM 18 cases 1666 singular 24\nM 20 cases 1818 singular 24\nM 24 cases 1938 singular 24\nM 30 cases 2050 singular 25\nM 32 cases 2194 singular 25\nDONE 2194 singular 25\n"
+      },
+      {
+        "arguments": [
+          "py",
+          "-3.12",
+          "-B",
+          "double_lift.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.907,
+        "selected_output": "{\n  \"M\": 10,\n  \"q\": [\n    1,\n    -1\n  ],\n  \"p\": 181,\n  \"root_mod_p\": 46,\n  \"real_generator_mod_p\": 168,\n  \"root_mod_p5\": 64293805722,\n  \"n\": 32,\n  \"ell\": 19,\n  \"R\": 13,\n  \"null_vector_mod_p\": [\n    53,\n    0,\n    14,\n    127,\n    49,\n    16,\n    37,\n    91,\n    122,\n    95,\n    24,\n    113,\n    93,\n    139,\n    78,\n    12,\n    23,\n    46,\n    1\n  ],\n  \"pivot_coordinate\": 18,\n  \"quadratic_c_over_p2_mod_p\": 143,\n  \"schur_correction_over_p2_mod_p\": 10,\n  \"remaining_unit_mod_p\": 133,\n  \"det_B_over_p2_mod_p_independent\": 47,\n  \"v_schur\": 2,\n  \"v_original\": -24,\n  \"neighbors\": [\n    {\n      \"n\": 29,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 30,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 31,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 32,\n      \"extra_valuation\": 2\n    },\n    {\n      \"n\": 33,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 34,\n      \"extra_valuation\": 0\n    },\n    {\n      \"n\": 35,\n      \"extra_valuation\": 0\n    }\n  ]\n}\n"
+      },
+      {
+        "arguments": [
+          "py",
+          "-3.12",
+          "-B",
+          "verify.py"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 1.546,
+        "selected_output": "{'real_field_polynomials': 10, 'partial_fraction_and_orthogonality': 350, 'basis_invariance_cases': 24, 'denominator_ideal_enumerations': 54, 'monodromy_commutator': True, 'nonzero_auxiliaries_and_positive_certificates': 228, 'compression_worse_than_same_dimension_baseline': 152}\n"
+      }
+    ],
+    "comparisons": [
+      {
+        "package": "five-routes-20261009",
+        "file": "results.json",
+        "all_data_fields_equal": true,
+        "only_excluded_field": "python"
+      },
+      {
+        "package": "schur-hankel-20261009",
+        "file": "schur_scan.json",
+        "all_data_fields_equal": true,
+        "only_excluded_field": null
+      },
+      {
+        "package": "schur-hankel-20261009",
+        "file": "double_lift.json",
+        "all_data_fields_equal": true,
+        "only_excluded_field": null
+      },
+      {
+        "package": "schur-hankel-20261009",
+        "file": "verification.json",
+        "all_data_fields_equal": true,
+        "only_excluded_field": null
+      }
+    ],
+    "limit": "selected-evidence recovery, not a full-repository handoff; full 228-case regeneration completed during first replay and not repeated"
+  },
+  "retirement": {
+    "status": "completed",
+    "authorization": "prior user instruction",
+    "removed_root_inputs": [
+      {
+        "root_path": "lobachevsky_five_routes_20261009.zip",
+        "sha256": "545f3ceb3acb1a40560c1d6569daff12686c10072ab4e7210986d41fdb72ace2",
+        "removed": true
+      },
+      {
+        "root_path": "REPORT_ZH(20261009-015500).md",
+        "sha256": "aa6754b916f956256fcabc8bd3eb77a65bb0b42787e76d31d058e6e5ffa9107b",
+        "removed": true
+      },
+      {
+        "root_path": "lobachevsky_deepening_20261009.zip",
+        "sha256": "559a41fafad643d40408ce3c19c0021956206215cb466a7673401cac59227365",
+        "removed": true
+      },
+      {
+        "root_path": "REPORT_ZH(20261009-114606).md",
+        "sha256": "360bc9d41ef1926d8cbd49331d6752cf7f8345c843a8b01df5082f59cb819a8b",
+        "removed": true
+      }
+    ],
+    "useful_original_evidence_retained": 26
+  },
+  "field_totals": {
+    "exact_leaf_fields": 46451,
+    "display_float_fields": 772
+  },
+  "navigation_validation": {
+    "protected_files": [
+      "proof/MAIN.md",
+      "proof/BLOCKER.md",
+      "猜想命题.md",
+      ".git/index"
+    ],
+    "head_and_index_unchanged": true,
+    "original_hashes_passed": 26,
+    "git_not_ignored_and_text_unset": true,
+    "readable_preservation": [
+      {
+        "path": "research/routes/five-routes-20261009/REPORT_READABLE_ZH.md",
+        "preserved_nonempty_lines": 231,
+        "display_groups": 31,
+        "sha256": "4ea67347c6e47f75abc788e770cca57f00317b7ee09ee55aa5c785a83c4465df"
+      },
+      {
+        "path": "research/routes/schur-hankel-20261009/REPORT_READABLE_ZH.md",
+        "preserved_nonempty_lines": 315,
+        "display_groups": 44,
+        "sha256": "0f01298e29b6295b0113e745b2fdb065717c1a5cb1b4eef784e04d87e92785a9"
+      }
+    ],
+    "local_links_checked": 1739,
+    "link_errors": []
+  },
+  "math_validation": [
+    {
+      "path": "README.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\README.md (0 display pairs, 0 inline pairs)\n"
+    },
+    {
+      "path": "research/status.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\research\\status.md (0 display pairs, 4 inline pairs)\n"
+    },
+    {
+      "path": "research/methods-overview.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\research\\methods-overview.md (1 display pairs, 60 inline pairs)\n"
+    },
+    {
+      "path": "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\research\\structural-period\\ACTIVE_PROOF_MAP_ZH.md (14 display pairs, 300 inline pairs)\n"
+    },
+    {
+      "path": "docs/research-main-direction-action.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\docs\\research-main-direction-action.md (35 display pairs, 368 inline pairs)\n"
+    },
+    {
+      "path": "research/structural-period/README.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\research\\structural-period\\README.md (0 display pairs, 1 inline pairs)\n"
+    },
+    {
+      "path": "experiments/README.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\experiments\\README.md (0 display pairs, 22 inline pairs)\n"
+    },
+    {
+      "path": "history/README.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\history\\README.md (0 display pairs, 14 inline pairs)\n"
+    },
+    {
+      "path": "literature/README.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\literature\\README.md (0 display pairs, 15 inline pairs)\n"
+    },
+    {
+      "path": "research/routes/five-routes-20261009/REPORT_READABLE_ZH.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\five-routes-20261009\\REPORT_READABLE_ZH.md (31 display pairs, 163 inline pairs)\n"
+    },
+    {
+      "path": "research/routes/schur-hankel-20261009/REPORT_READABLE_ZH.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\research\\routes\\schur-hankel-20261009\\REPORT_READABLE_ZH.md (44 display pairs, 181 inline pairs)\n"
+    },
+    {
+      "path": "history/docs/schur-hankel-two-intake-2026-10-09.md",
+      "exit_code": 0,
+      "output": "OK: F:\\Lobachevsky 函数值的猜想\\history\\docs\\schur-hankel-two-intake-2026-10-09.md (0 display pairs, 17 inline pairs)\n"
+    }
+  ],
+  "maintained_verifier_sha256": "fee334594cc8173f0e23b88f37264b794510c370b5b5eea490a35f526dd1365f",
+  "external_cleanup": {
+    "status": "completed",
+    "owned_directory": "C:\\Users\\84025\\.codex\\visualizations\\2026\\10\\05\\01a10b34-14f0-7063-a1da-b103ca78fddc\\two-rounds-20261009",
+    "preserve": [
+      "workflow.json",
+      "workflow.json.lock"
+    ],
+    "removed_owned_children": 38
+  },
+  "final_validation": {
+    "formal_new_files": 31,
+    "all_not_ignored": true,
+    "diff_check_passed": true,
+    "originals_preserved": 26,
+    "root_inputs_removed": 4,
+    "protected_files_unchanged": true,
+    "committed": false,
+    "pushed": false
+  }
+}

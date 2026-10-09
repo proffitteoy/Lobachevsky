@@ -1,12 +1,24 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-07；接入前项目基线 `6dc5b96`。新 N12 行列式与一般体积／regulator 的全文和证书已接入。**一般主猜想未证。** 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-09；接入前项目基线 `de37a18`。自然周期矩阵的完整 Schur 补、秩一递推、二重约消实例和二次必要门槛，以及具体 Hankel 压缩与穿孔域插值限制已接入并复算。此前 N12 非零子列、体积／regulator、source 和算术输入保持；主猜想仍未证明。 这里按方法导航，不维护另一份逐轮进度。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
 正文、审读、来源清单和脚本保留原路径。下列审读链接是已有报告的定位；本次整理没有重新独立审定其数学。使用前须核对对象、冻结版本及适用范围。
 
 [后续原稿与研究包](#后续原稿与研究包)列出已同步的新增材料及所有子目录。
+
+<a id="schur-hankel-index"></a>
+
+## 一般自然矩阵、Hankel 压缩与插值证据
+
+| 对象 | 全文、程序与冻结证据 |
+|---|---|
+| 首活跃指标、完整 Schur 补与五条移植检验 | [阅读稿](../routes/five-routes-20261009/REPORT_READABLE_ZH.md)、[原稿](../routes/five-routes-20261009/REPORT_ZH.md)、[精确程序](../routes/five-routes-20261009/checks.py)、[完整结果](../routes/five-routes-20261009/results.json)、[来源](../routes/five-routes-20261009/SOURCES.json)、[清单](../routes/five-routes-20261009/SHA256.json) |
+| Schur 递推、二重约消与二次门槛 | [阅读稿](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md)、[原稿](../routes/schur-hankel-20261009/REPORT_ZH.md)、[连续扫描](../routes/schur-hankel-20261009/schur_scan.py)、[2194分支](../routes/schur-hankel-20261009/schur_scan.json)、[二重提升](../routes/schur-hankel-20261009/double_lift.py)、[独立整数det证据](../routes/schur-hankel-20261009/double_lift.json) |
+| 完整归一化压缩与穿孔域限制 | [生成程序](../routes/schur-hankel-20261009/explore.py)、[混合方向扫描](../routes/schur-hankel-20261009/extended_scan.py)、[完整78例](../routes/schur-hankel-20261009/extended_scan.json)、[原验收器](../routes/schur-hankel-20261009/verify.py)、[冻结验收](../routes/schur-hankel-20261009/verification.json)、[补充符号验收](../routes/schur-hankel-20261009/verify_intake.py)、[复算说明](../routes/schur-hankel-20261009/README.md) |
+
+其余五份30例扫描、原局部实现和环境继续保留在第二目录；[清单](../routes/schur-hankel-20261009/SHA256.json)及[统一收据](../routes/schur-hankel-20261009/INTAKE_REPLAY.json)覆盖26项原件。[本机接入记录](../../history/docs/schur-hankel-two-intake-2026-10-09.md)区分完整重建、精确字段、展示浮点及来源范围；读取原稿过程不继承为维护者独立审稿身份。
 
 <a id="general-three-index"></a>
 

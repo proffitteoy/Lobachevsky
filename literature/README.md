@@ -422,3 +422,11 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 - He–Lee，[arXiv:2510.21515v2](https://arxiv.org/pdf/2510.21515v2)，2025编号；提交稿列v2为2026-01-07。核第4–5页Conjecture1.3、TheoremB、Remark1.4与§1.2：单特征提取继续依赖分裂／线性无关假设，较弱版本也有假设。PDF未显示完整时间线，提交稿日期不冒称本次新核元数据。
 
 一手PDF只在外部审读目录暂存，正式库保留版本链接、下载指纹与命题范围。本次未重新取得Thurston、DLMF或Iwasawa全文，对应来源继续按提交者审读引用。
+
+## 自然矩阵与压缩／插值的来源边界（2026-10-09）
+
+[第一原稿来源](../research/routes/five-routes-20261009/REPORT_READABLE_ZH.md#sources)与[后续原稿来源](../research/routes/schur-hankel-20261009/REPORT_READABLE_ZH.md#sources)保留提交者自己的阅读范围。维护者取得六份 OpenAI TeX 并匹配各自冻结 Git blob：Catalan odd-primes 383–507行；π interpolation 1–63及determinant 152–229；quasi-Riemann 48–130及150–245；CM Hodge introduction 1–45；Deligne–Drinfeld introduction 1–98。仅核对被移植接口：完整列池两层费用、对数曲线坐标互异与整函数平移、目标特征乘性、纯Hodge类及奇权形式自由性；没有审定这些手稿主定理或重建Lean。
+
+项目 `research/status.md` 和 `proof/lemmas/05-denominator-ideal.md` 的Git blob分别匹配后续来源所列 `beeca847977123511c66d1b175a341cd1d4a236b`、`9a6d0f8bc2158e38f801dbe99e040bb45aaaa6c5`；先前报告／程序的SHA也匹配。已重读一般Smith公式与既有Bézout正则化的相应段落，明确复用而非登记为新定理。
+
+Dupont 2024 的混合Tate介绍与 Li Lai 2026-10-05 手稿只按提交所给HTML定位和范围保存，维护者本批未重新获取或审定这两篇全文，未借用其重大主定理。新一般公式的支撑是提交正文及内部审读；有限复算只检验所列参数和实现。详细版本指纹、核对结果及局限见[统一收据](../research/routes/schur-hankel-20261009/INTAKE_REPLAY.json)和[接入记录](../history/docs/schur-hankel-two-intake-2026-10-09.md)。本批未新增声称外部全文已审定的BibTeX条目。

@@ -1,6 +1,6 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-07；接入前项目基线 `6dc5b96`。新增 N12 行列式和一般体积／regulator 的明确验收接口。目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页按数学对象给已有输入和需要输出的命题。
+整理：2026-10-09；接入前项目基线 `de37a18`。自然周期矩阵的完整 Schur 补、秩一递推、二重约消实例和二次必要门槛，以及具体 Hankel 压缩与穿孔域插值限制已接入并复算。此前 N12 非零子列、体积／regulator、source 和算术输入保持；主猜想仍未证明。 目标与连续证明见 [MAIN](../proof/MAIN.md)，统一进度见[方法总览](../research/methods-overview.md)。本页按数学对象给已有输入和需要输出的命题。
 
 ## 共同输入与验收规则
 
@@ -506,6 +506,26 @@ N\mathfrak d(\Delta_n)\prod_{\sigma:K\hookrightarrow\mathbb R}A_{\sigma,n}\longr
 $$
 
 也可在已证非零的一阶给严格小于1的完整范数证书。当前 $145/6-\log4\approx22.780372$ 为净量二次**上界**，不证明真成本必然过高；单素数 $8p\log p$ 不替代完整账本。原 Rodrigues／source 费用与截断 Catalan 新周期不能免费拼接。`transplant.py --output 外部新结果目录 --numeric` 的默认精确部分只用标准库，可选80位诊断没有区间认证；冻结四个模零例外保留。
+
+<a id="natural-schur-interface"></a>
+
+## 一般自然矩阵：同一无限子列的全处约消
+
+**已有输入。** [完整 Schur 补与递推](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md#natural-schur)固定 $M,q,A_n$；非例外首活跃带给精确 $\eta_{p,\mathfrak p}$ 和全部剩余次数。有限扫描已取得真实二重约消，未提供一般非零子列或渐近约消率。
+
+**需要输出。** 对每个固定可能关系方向，在同一非零无限子列控制全部素理想和所有嵌入，使 $N\mathfrak d(\det A_n)\prod_\sigma A_{\sigma,n}\to0$，或一阶完整证书严格小于1。沿用现有 Gram 证书且必要门槛主系数为正时，首带 $\mathcal E_n$ 至少达到 $(rM/[k_0(k_0+1)^2]-\log4)n^2+o(n^2)$；其他带仍须收费。线性阶加权平均约消、完整高层 Schur 补和共同子列都必须证明；固定多层精度、位移秩2或增加模零样本不足以验收。
+
+N12 的旧无限非零子列只在原量词内复用；不同一般 $M$ 或新压缩族不能据此宣称非零。若使用自然冗余列池过滤，保留实际 $C$、首层降秩及 $\log|\det C|$；改变核或周期秩时重算本族账本。quasi-Riemann 型素数误差改善不能改变现有完整上界的正二次主系数。
+
+<a id="hankel-punctured-interface"></a>
+
+## Legendre 压缩与穿孔插值：新对象的非零和完整费用
+
+**压缩输入与输出。** 固定[同一 $\beta_{d,B}$](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md#hankel-punctured)、其子空间、Gram 比值和真实 Smith 分母理想，证明本族在一个可用无限子列非零并使完整 $\mathcal U_{d,B}\to0$。若另给更强积分界或新子空间，须写完整周期身份、全部嵌入与归一化新增素数。相同子空间换基不改证书，有限228例均大于1没有排除未测试参数。
+
+**插值输入与输出。** 固定实际 $F_q$、延拓支、路径和目标零关系，给穿孔域／无限覆盖上明确的 jet 插值满射、单值性条件、解析界和全部算术高度，最终仍需同一对象的非零整数范数小于1。现有路径余项界保留 $\xi_q$ 与 $F_q'(1)\log_\gamma z$；它不替代整函数大圆估计。有限代数覆盖＋低阶对数有理运算的排除命题保留范围，形式周期的数值取值核稳定或单射不能预设。
+
+所有程序仅在[外部副本](../history/docs/schur-hankel-two-intake-2026-10-09.md#replay-layout)运行，`extended_scan.py` 完全重建前须移走副本中的已存结果；`verify.py` 是选定身份和最终比较的验收，不等同于重建全部算例。
 
 <a id="volume-regulator-interface"></a>
 

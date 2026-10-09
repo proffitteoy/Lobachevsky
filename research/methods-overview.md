@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-07；接入前项目基线 `6dc5b96`。N12 周期对齐行列式、一般径向体积／Bloch 补偿和完整 regulator 谱与接口限制已接入并复算。此前 source 和算术结果保持；主猜想仍未证明。 连续证明仍在 [MAIN](../proof/MAIN.md)，原缺口仍在 [BLOCKER](../proof/BLOCKER.md)，输出见[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-09；接入前项目基线 `de37a18`。自然周期矩阵的完整 Schur 补、秩一递推、二重约消实例和二次必要门槛，以及具体 Hankel 压缩与穿孔域插值限制已接入并复算。此前 N12 非零子列、体积／regulator、source 和算术输入保持；主猜想仍未证明。 连续证明仍在 [MAIN](../proof/MAIN.md)，原缺口仍在 [BLOCKER](../proof/BLOCKER.md)，输出见[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -37,6 +37,8 @@
 | [二维 Mellin 边界块](routes/mellin-constructions.md) | 原域周期保持正则化、共同理想成本、内部因子保留界和首层 Hankel 分解 | 较小 Smith 因子的全阶分布、正则化高度与全部有限处共同扣账 |
 | [整基联合投影](routes/cutoff-projection.md) | 固定维有理 Gram、独立分母及辅助逼近最终非零 | 同一子列上投影距离与真实理想公因子的联合增长估计 |
 | [N12 周期对齐行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) | 十二基块全部有理方向非零、有限例外外无限素数子列非零；同族实处与全有限处上界 | 同一子列的真实理想成本／解析净负预算，当前二次上界约22.780372仍为正 |
+| [一般自然周期矩阵](structural-period/ACTIVE_PROOF_MAP_ZH.md#natural-schur) | 全部固定方向首活跃指标、完整 Schur 恒等式、秩一／位移递推；真实二重约消及二次必要门槛 | 当前 Gram 证书下的无限子列线性阶约消与全部素数费用；有限实例不提供渐近频率 |
+| [Legendre 子空间压缩与穿孔插值](structural-period/ACTIVE_PROOF_MAP_ZH.md#hankel-punctured) | 原周期保持、换基不变量、Smith 完整费用；有限覆盖限制及有效路径界 | 新族无限子列非零与完整净量，或具有全插值／高度账本的新解析构造 |
 | [一般体积／regulator](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator) | 曲率非零、共同核、五项补偿、完整谱与全向量下界；整数符号／趋近构造 | 有理系数专属的指定体积坐标非零机制；变号、补偿与保零滤波限制保留 |
 
 各行的具体输入、输出公式、程序函数和验收量在[推进接口](../docs/research-main-direction-action.md)。结构方法的当前状态由[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)统一维护，逐轮变化见[历史记录](../history/docs/structural-period-proof-map-2026-10-01.md)。这些候选未替换 MAIN；各自对象不同，不能把某族的解析率与另一族的理想成本拼接。
@@ -50,6 +52,14 @@
 [一般体积](routes/general-volume-20261007/REPORT_READABLE_ZH.md)补齐共同正权代数核、曲率和五项补偿；曲率不排除二重零，变号方向排除统一同号，补偿带回原体积。[完整 regulator](routes/general-regulator-20261007/REPORT_READABLE_ZH.md)保留全导子／素数幂谱因子并给全向量下界；整数符号／双侧趋近排除覆盖全部方向的真闭锥与统一角间隙。原圆分类复体积实部模有理格已为零，没有新增约束。
 
 普遍实方向保零的群代数滤波只能为有理标量，原有理核的 Galois 稳定仍是目标重述，依赖有理系数的其他机制继续开放。确切量词见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator)，待交付命题见[推进接口](../docs/research-main-direction-action.md#volume-regulator-interface)；有限严格区间验收未证明指定坐标单射。
+
+## 自然矩阵、具体压缩与穿孔插值的当前定位
+
+[五条移植路线](routes/five-routes-20261009/REPORT_READABLE_ZH.md)将首活跃指标扩至全部固定方向，并明确局部行列式成本必须包含完整 Schur 补；[后续深入稿](routes/schur-hankel-20261009/REPORT_READABLE_ZH.md)给闭合秩一／位移递推、真实二重约消和当前 Gram 证书的二次必要门槛。局部统计不提供无限子列频率，素数计数误差改善不改变旧上界的正主项，受限列滤波必须支付周期系数矩阵高度。
+
+新 $\beta_{d,B}$ 是高阶 Legendre 子空间的有理压缩，完整 Smith 费用包含截断外归一化素数；228例非零但证书均大于1，152例压缩比同维基准更差。有限失败不外推全参数结论，同一子空间换基也不改本证书。具体对象与费用在[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#hankel-punctured)，验收量在[推进接口](../docs/research-main-direction-action.md#hankel-punctured-interface)。
+
+原目标生成函数保留分支点及中心 monodromy；有限代数覆盖加低阶对数有理运算无法单值化非平凡目标依赖，穿孔路径上已有有效界而全插值和高度仍缺。一般周期 $L$ 组合、CM 纯部分和 Deligne–Drinfeld 形式自由性各缺具体桥梁，均未成为指定点值无关性证明。原 Rodrigues 的 BLOCKER 与其他族费用保持。
 
 ## 新完整 Schur／Jacobi 与原 Mellin 商的区别
 

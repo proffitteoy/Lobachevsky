@@ -1,0 +1,60 @@
+{
+  "date": "2026-10-09",
+  "sources": [
+    {
+      "name": "Catalan odd-primes",
+      "git_blob_sha": "90f5f30ec75b91e58d78d284e6c9367f737f9997",
+      "read_lines": [
+        383,
+        507
+      ]
+    },
+    {
+      "name": "pi interpolation",
+      "git_blob_sha": "69dd30eac65dd0817226970299e4100e15e9ec0b",
+      "read_lines": [
+        1,
+        63
+      ]
+    },
+    {
+      "name": "pi determinant",
+      "git_blob_sha": "8da644f464222a8ebcd8a46e1d6e3bf6975c916f",
+      "read_lines": [
+        152,
+        229
+      ]
+    },
+    {
+      "name": "quasi-Riemann paper",
+      "git_blob_sha": "268c4e3206d460c617d3d2129742a72b831b3def",
+      "read_lines": [
+        [
+          48,
+          130
+        ],
+        [
+          150,
+          245
+        ]
+      ]
+    },
+    {
+      "name": "CM Hodge introduction",
+      "git_blob_sha": "59602fc8c2d93900eb6e2d8640d9eb8a976c2556",
+      "read_lines": [
+        1,
+        45
+      ]
+    },
+    {
+      "name": "Deligne-Drinfeld introduction",
+      "git_blob_sha": "11c104e7deedd05826e466b6f7f4eea1a69a01b3",
+      "read_lines": [
+        1,
+        98
+      ]
+    }
+  ],
+  "note": "Repository paths and URLs are in REPORT_ZH.md. No claim of whole-paper or Lean verification."
+}

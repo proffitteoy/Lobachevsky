@@ -1,0 +1,9 @@
+{
+  "real_field_polynomials": 10,
+  "partial_fraction_and_orthogonality": 350,
+  "basis_invariance_cases": 24,
+  "denominator_ideal_enumerations": 54,
+  "monodromy_commutator": true,
+  "nonzero_auxiliaries_and_positive_certificates": 228,
+  "compression_worse_than_same_dimension_baseline": 152
+}

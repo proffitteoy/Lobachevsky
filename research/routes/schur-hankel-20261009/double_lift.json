@@ -1,0 +1,72 @@
+{
+  "M": 10,
+  "q": [
+    1,
+    -1
+  ],
+  "p": 181,
+  "root_mod_p": 46,
+  "real_generator_mod_p": 168,
+  "root_mod_p5": 64293805722,
+  "n": 32,
+  "ell": 19,
+  "R": 13,
+  "null_vector_mod_p": [
+    53,
+    0,
+    14,
+    127,
+    49,
+    16,
+    37,
+    91,
+    122,
+    95,
+    24,
+    113,
+    93,
+    139,
+    78,
+    12,
+    23,
+    46,
+    1
+  ],
+  "pivot_coordinate": 18,
+  "quadratic_c_over_p2_mod_p": 143,
+  "schur_correction_over_p2_mod_p": 10,
+  "remaining_unit_mod_p": 133,
+  "det_B_over_p2_mod_p_independent": 47,
+  "v_schur": 2,
+  "v_original": -24,
+  "neighbors": [
+    {
+      "n": 29,
+      "extra_valuation": 0
+    },
+    {
+      "n": 30,
+      "extra_valuation": 0
+    },
+    {
+      "n": 31,
+      "extra_valuation": 0
+    },
+    {
+      "n": 32,
+      "extra_valuation": 2
+    },
+    {
+      "n": 33,
+      "extra_valuation": 0
+    },
+    {
+      "n": 34,
+      "extra_valuation": 0
+    },
+    {
+      "n": 35,
+      "extra_valuation": 0
+    }
+  ]
+}

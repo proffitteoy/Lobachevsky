@@ -4,10 +4,13 @@
 
 <a id="当前与历史的分界2026-10-04-整理"></a>
 
-## 当前与历史的分界（2026-10-07 整理）
+<a id="当前与历史的分界2026-10-07-整理"></a>
 
-当前阅读层已同步至 2026-10-07（接入前项目基线 `6dc5b96`，新增 N12 行列式、一般体积与完整 regulator，既有 source 和算术结果保持）；现行结论按对象维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文时态属于相应历史阶段。
+## 当前与历史的分界（2026-10-09 整理）
 
+当前阅读层已同步至 2026-10-09（接入前项目基线 `de37a18`，新增自然矩阵 Schur 约消、Hankel 压缩和穿孔插值，既有输入保持）；现行结论按对象维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文时态属于相应历史阶段。
+
+- [2026-10-09 新两轮接入](docs/schur-hankel-two-intake-2026-10-09.md)：完整 Schur 补、二重约消、228压缩算例与受限插值；26项覆盖、完整重建、全文、恢复及输入退役。
 - [2026-10-07 新三轮接入](docs/general-three-intake-2026-10-07.md)：N12 新辅助族、一般体积与 regulator；29项覆盖、生成／验收、来源、阅读稿和输入退役。
 - [2026-10-06 source 三轮接入](docs/source-three-intake-2026-10-06.md)：必要前置、完整返回、滤波与完整 B 公式、限定输入评价；来源、719项精确检查和重复容器退役。
 - [结构方法的发展记录](docs/structural-period-development-2026-10-01.md)：保留旧结构路线的 §§1–27 及 R27–R36，含纠正与桥接边界。

@@ -1,0 +1,22 @@
+{
+  "ENVIRONMENT.json": "30bc434f822dc9f9888b6dc42f8b0f73ecea393847e8a12500a36325d112b804",
+  "README.md": "2839a673efabbd60bc3ba62511aa4dca91d78fdfb9871c398cb67b6a67c31c05",
+  "REPORT_ZH.md": "360bc9d41ef1926d8cbd49331d6752cf7f8345c843a8b01df5082f59cb819a8b",
+  "SOURCES.json": "1c6c0bd8d1597264453f610fb7c0de51576989a15f24e2a11d0e4ab47ffcefca",
+  "double_lift.json": "3d4a1acec3aa4ab6fa9ceb05b361a463659decbc7a5bf97c303c181f93e8fcd2",
+  "double_lift.py": "43f01b15daedd1cc5821c1ea5f137dda6b54918b24f732fa7960544889a82da9",
+  "explore.py": "1d6591ed078942d8d523fc18ac71931cfe539432a33781f8dd121c6defb9e54c",
+  "extended_scan.json": "332db8ba9f76a14bc91828ab66a87a399843b2eee20eb404d5112ba0091f68d1",
+  "extended_scan.py": "03b5c411a011b5dfbda3be22cc50d1c72cac4a0e1738021bcbaf0dc7bbe00776",
+  "local_arithmetic.py": "c0d9f842d7dd0f9041753109a3275736f2312659e11d1f5f6ed76ac7e81772c9",
+  "requirements.txt": "eeb222764358b6fc6352d30cc7be918c7ed50f0370da476c7605809d92d629da",
+  "scan_10.json": "85f84e1c9b57ae0eb3d04fec0c2c28665556eef0f406d7e9826f2f10ff81c743",
+  "scan_12.json": "433659b67b6e3ff0ba20b6a3ebba5fadc2faf6a8786d4b878416d385ee288b64",
+  "scan_14.json": "5ad1e1b6206b1d3b7cee346627643c5d85b415aab14cdc9231659ba7f478029b",
+  "scan_16.json": "3b8a3d38e5a91c1d114bd9644f8b812e520b00e7e98e59ec3f91775beb85447f",
+  "scan_8.json": "b207cd92d478786bca469283bce841db7544ed3801ab6994bc877a5af3871ae0",
+  "schur_scan.json": "5fa68cb6a0d425bb898e1eebe7cb436d45fcd35087ebbfcf7c2a1e2c9888a1cc",
+  "schur_scan.py": "2dc77f1003f01ce99536f05ba749e0acf0e9fb508f0e850dec1bc341e99c255a",
+  "verification.json": "6470253cb20f4e9bbc1b45d45e062b626749ea951fc9370a38e05b3edffefc44",
+  "verify.py": "bf905ff6d22c7ec4822660f360384b04d924b1c2367660cfd28f2f20490b1c2a"
+}
