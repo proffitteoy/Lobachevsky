@@ -1,0 +1,121 @@
+{
+  "general_residue_field_checks": [
+    {
+      "d": 3,
+      "a": 1,
+      "b": 1,
+      "D": [
+        2,
+        1
+      ],
+      "p": 101,
+      "nullity": 2,
+      "bound": 2,
+      "equal_degree_equality": true
+    },
+    {
+      "d": 5,
+      "a": 2,
+      "b": 2,
+      "D": [
+        1,
+        -1,
+        1
+      ],
+      "p": 101,
+      "nullity": 8,
+      "bound": 8,
+      "equal_degree_equality": true
+    },
+    {
+      "d": 5,
+      "a": 3,
+      "b": 3,
+      "D": [
+        1,
+        2,
+        -2,
+        1
+      ],
+      "p": 101,
+      "nullity": 18,
+      "bound": 18,
+      "equal_degree_equality": true
+    },
+    {
+      "d": 6,
+      "a": 3,
+      "b": 2,
+      "D": [
+        1,
+        2,
+        -2,
+        1
+      ],
+      "p": 101,
+      "nullity": 4,
+      "bound": 12,
+      "equal_degree_equality": null
+    },
+    {
+      "d": 7,
+      "a": 4,
+      "b": 2,
+      "D": [
+        1,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "p": 101,
+      "nullity": 0,
+      "bound": 16,
+      "equal_degree_equality": null
+    },
+    {
+      "d": 7,
+      "a": 4,
+      "b": 4,
+      "D": [
+        1,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "p": 101,
+      "nullity": 32,
+      "bound": 32,
+      "equal_degree_equality": true
+    },
+    {
+      "d": 19,
+      "a": 4,
+      "b": 4,
+      "D": [
+        1,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "p": 3121,
+      "nullity": 32,
+      "bound": 32,
+      "equal_degree_equality": true
+    }
+  ],
+  "actual_n12": {
+    "n": 1,
+    "d": 19,
+    "p": 3121,
+    "sqrt3_mod_p": 2421,
+    "rank_G_W": 360,
+    "rank_G_S": 361,
+    "rank_stacked": 361,
+    "common_kernel_dimension": 0
+  },
+  "all_assertions_passed": true,
+  "scope": "Exact modular checks of derived all-order identities; no distribution or conjecture claim."
+}

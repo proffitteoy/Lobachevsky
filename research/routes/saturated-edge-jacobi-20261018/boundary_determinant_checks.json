@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "python": "3.12.14",
+  "arithmetic": "fractions.Fraction, exact unbounded Python integers",
+  "cases": 112,
+  "exact_identities_per_case": 2,
+  "positive_determinants": 112,
+  "h": [
+    3,
+    4,
+    6,
+    12
+  ],
+  "a": [
+    0,
+    1,
+    12,
+    120
+  ],
+  "n": [
+    0,
+    6
+  ],
+  "illustrative_double_precision_rates": {
+    "boundary_shape_gain": 2.772588722239781,
+    "coordinate_sup_rate": 2.911261650629929,
+    "coordinate_with_boundary_shape_rate": 5.68385037286971
+  },
+  "scope": "Exact finite checks support identities; asymptotics and all-order conclusions use the written proofs."
+}

@@ -1,0 +1,57 @@
+{
+  "original_model": {
+    "N": 12,
+    "q": [
+      1,
+      -2
+    ],
+    "S_shift": 3,
+    "n": 1,
+    "d": 19
+  },
+  "rank_G_W_mod_p": 360,
+  "layers": [
+    {
+      "modulus": 3121,
+      "sqrt3_residue": 2421,
+      "det_M_D_modulus": 2559,
+      "boundary_pairing": [
+        438,
+        3076,
+        3076
+      ],
+      "negative_carry_pairing": [
+        438,
+        3076,
+        3076
+      ],
+      "carry_nonzero_coordinates": 361,
+      "kernel_nonzero_coordinates": 361,
+      "full_source_row_identity_checked": true,
+      "kernel_vector_type": "primitive_residue_kernel",
+      "all_assertions_passed": true
+    },
+    {
+      "modulus": 9740641,
+      "sqrt3_residue": 1968651,
+      "det_M_D_modulus": 3476232,
+      "boundary_pairing": [
+        1366998,
+        9600196,
+        9600196
+      ],
+      "negative_carry_pairing": [
+        1366998,
+        9600196,
+        9600196
+      ],
+      "carry_nonzero_coordinates": 361,
+      "kernel_nonzero_coordinates": 361,
+      "full_source_row_identity_checked": true,
+      "kernel_vector_type": "p_times_a_lift_of_the_residue_kernel; not_a_primitive_kernel_lift",
+      "all_assertions_passed": true
+    }
+  ],
+  "scope": "Exact full-kernel source/carry identity at the actual original prime ideal, including its square. No asymptotic prime-mass conclusion.",
+  "all_assertions_passed": true
+}

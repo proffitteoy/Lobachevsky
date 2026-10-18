@@ -1,0 +1,523 @@
+{
+  "reflection": [
+    {
+      "n": 1,
+      "d": 19,
+      "p": 37,
+      "t": 10,
+      "boundary_dimension": 3,
+      "core_dimension": 100,
+      "unit_bulk_dimension": 261,
+      "normalizer": "q=(1,-2), S=S0+12D",
+      "places": [
+        {
+          "sqrt3_mod_p": 15,
+          "pE_mod_p": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "bulk_boundary_correction_mod_p": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "effective_border_mod_p": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "effective_border_is_zero": true,
+          "effective_source_nonzero_entries": 258,
+          "core_output_pC_mod_p_zero": true
+        },
+        {
+          "sqrt3_mod_p": 22,
+          "pE_mod_p": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "bulk_boundary_correction_mod_p": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "effective_border_mod_p": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "effective_border_is_zero": true,
+          "effective_source_nonzero_entries": 252,
+          "core_output_pC_mod_p_zero": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "d": 31,
+      "p": 47,
+      "t": 8,
+      "boundary_dimension": 5,
+      "core_dimension": 64,
+      "unit_bulk_dimension": 897,
+      "normalizer": "q=(1,-2), S=S0+12D",
+      "places": [
+        {
+          "sqrt3_mod_p": 12,
+          "pE_mod_p": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              24
+            ]
+          ],
+          "bulk_boundary_correction_mod_p": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              39,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              39
+            ]
+          ],
+          "effective_border_mod_p": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              32
+            ]
+          ],
+          "effective_border_is_zero": false,
+          "effective_source_nonzero_entries": 314,
+          "core_output_pC_mod_p_zero": true
+        },
+        {
+          "sqrt3_mod_p": 35,
+          "pE_mod_p": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              24
+            ]
+          ],
+          "bulk_boundary_correction_mod_p": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              39,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              39
+            ]
+          ],
+          "effective_border_mod_p": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              32
+            ]
+          ],
+          "effective_border_is_zero": false,
+          "effective_source_nonzero_entries": 312,
+          "core_output_pC_mod_p_zero": true
+        }
+      ]
+    }
+  ],
+  "actual_scalar": {
+    "n": 2,
+    "d": 31,
+    "p": 47,
+    "t": 8,
+    "normalizer": "q=(1,-2), S=S0+12D",
+    "places": [
+      {
+        "sqrt3_mod_p": 12,
+        "sqrt3_mod_p2": 1939,
+        "core_det_mod_p": 4,
+        "p_times_finite_schur_mod_p2": [
+          [
+            1598,
+            235,
+            1316,
+            235,
+            1316
+          ],
+          [
+            235,
+            1598,
+            1692,
+            752,
+            1457
+          ],
+          [
+            1316,
+            1692,
+            1865,
+            1457,
+            188
+          ],
+          [
+            235,
+            752,
+            1457,
+            1598,
+            1692
+          ],
+          [
+            1316,
+            1457,
+            188,
+            1692,
+            1865
+          ]
+        ],
+        "regular_divided_block_mod_p": [
+          [
+            34,
+            5,
+            5
+          ],
+          [
+            5,
+            34,
+            16
+          ],
+          [
+            5,
+            16,
+            34
+          ]
+        ],
+        "regular_divided_det_mod_p": 43,
+        "smith_valuations_of_p_times_schur": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "actual_denominator_valuation_of_b": 2,
+        "all_assertions_passed": true
+      },
+      {
+        "sqrt3_mod_p": 35,
+        "sqrt3_mod_p2": 270,
+        "core_det_mod_p": 1,
+        "p_times_finite_schur_mod_p2": [
+          [
+            1927,
+            658,
+            0,
+            658,
+            0
+          ],
+          [
+            658,
+            1880,
+            2115,
+            799,
+            658
+          ],
+          [
+            0,
+            2115,
+            502,
+            658,
+            564
+          ],
+          [
+            658,
+            799,
+            658,
+            1880,
+            2115
+          ],
+          [
+            0,
+            658,
+            564,
+            2115,
+            502
+          ]
+        ],
+        "regular_divided_block_mod_p": [
+          [
+            41,
+            14,
+            14
+          ],
+          [
+            14,
+            40,
+            17
+          ],
+          [
+            14,
+            17,
+            40
+          ]
+        ],
+        "regular_divided_det_mod_p": 38,
+        "smith_valuations_of_p_times_schur": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "actual_denominator_valuation_of_b": 2,
+        "all_assertions_passed": true
+      }
+    ]
+  }
+}

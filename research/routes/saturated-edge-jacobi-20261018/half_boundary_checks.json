@@ -1,0 +1,192 @@
+{
+  "eta_form": [
+    {
+      "n": 1,
+      "rank": 2,
+      "radical": 1,
+      "maximum_isotropic_dimension": 2
+    },
+    {
+      "n": 2,
+      "rank": 4,
+      "radical": 1,
+      "maximum_isotropic_dimension": 3
+    },
+    {
+      "n": 5,
+      "rank": 10,
+      "radical": 1,
+      "maximum_isotropic_dimension": 6
+    },
+    {
+      "n": 6,
+      "rank": 12,
+      "radical": 1,
+      "maximum_isotropic_dimension": 7
+    }
+  ],
+  "distribution_vectors": [
+    {
+      "M": 12,
+      "p": 3,
+      "vector": {
+        "1": 3,
+        "3": -4,
+        "5": 3
+      },
+      "ell": 12
+    },
+    {
+      "M": 18,
+      "p": 3,
+      "vector": {
+        "1": 3,
+        "3": -1,
+        "5": -3,
+        "7": 3
+      },
+      "ell": 24
+    },
+    {
+      "M": 20,
+      "p": 5,
+      "vector": {
+        "1": 5,
+        "3": -5,
+        "5": 4,
+        "7": -5,
+        "9": 5
+      },
+      "ell": 40
+    },
+    {
+      "M": 30,
+      "p": 3,
+      "vector": {
+        "1": 3,
+        "3": -1,
+        "9": -3,
+        "11": 3
+      },
+      "ell": 48
+    },
+    {
+      "M": 6,
+      "p": 3,
+      "vector": {},
+      "ell": 0
+    },
+    {
+      "M": 10,
+      "p": 5,
+      "vector": {},
+      "ell": 0
+    }
+  ],
+  "n12_kernel_identity": [
+    {
+      "q": [
+        1,
+        0
+      ],
+      "lift": [
+        -9,
+        20,
+        -15
+      ],
+      "numerator_Q_sqrt3": [
+        [
+          16,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          -88,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          16,
+          0
+        ]
+      ],
+      "ell": 0
+    },
+    {
+      "q": [
+        0,
+        1
+      ],
+      "lift": [
+        -3,
+        4,
+        3
+      ],
+      "numerator_Q_sqrt3": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          -6
+        ],
+        [
+          -8,
+          0
+        ],
+        [
+          0,
+          -6
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "ell": 0
+    },
+    {
+      "q": [
+        1,
+        -2
+      ],
+      "lift": [
+        -3,
+        12,
+        -21
+      ],
+      "numerator_Q_sqrt3": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          -72,
+          0
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "ell": 0
+    }
+  ],
+  "all_assertions_passed": true,
+  "scope": "Exact rational and quadratic-ring identities; analytic period identities proved in accompanying text."
+}

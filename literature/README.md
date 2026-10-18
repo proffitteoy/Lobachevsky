@@ -6,6 +6,8 @@
 
 本次实际查阅 NIST DLMF §18.5 与 §18.9 的正交多项式表示、递推规范；所用负 Smith 主项由显式 Legendre 系数、整格消元和中央二项式赋值直接证明，不归于 DLMF。已核查引用数据库中的既有 NIST 条目，不新增重复 BibTeX、外部 PDF 或文献优先权声明。原核心算术、连续 Hilbert、条带与核格稿均按基线 `c1415b65b05e3f5e670587fd0ad5226419b377ad` 读取，冻结数值证据保持原字节。
 
+同日[原边界与 Jacobi 持续推导](../research/routes/saturated-edge-jacobi-20261018/REPORT_ZH.md)继续给出清整最优性、全层联合 Fitting、含原边界的 Smith 反射、合法半周期源修正及新坐标整数商。完整边界行列式恒等式、两参数 Jacobi 整逆与分母清整在正文直接证明。已核查 `references.bib` 中 `nistDlmfJacobiR30`、`dlmfBinomialPrimeCounting`，并审读既有半周期合法性、齐次 Jacobi Schur 增益与整数小内部报告以区分对象；不重复新增 BibTeX。新谱／配对与坐标矩通过所列精确脚本复核，独立复核仅指本次内部推导与计算路径。原猜想的无条件证明仍未完成。
+
 ## 2026-10-18 本地成果的来源与复核边界
 
 新增10目录的正文及现存证据见[主题阅读目录](../research/structural-period/README.md#local-results-20261018)。本批整理沿用原报告所列仓库来源、方法来源和本地复核，不新增外部全文审读、文献优先权主张或BibTeX条目。各 `REVIEW_*.md` 所称“独立”是原记录描述的内部推理／程序路径，不升级为外部同行审稿；保存的审查时SHA只对其所绑定版本生效。

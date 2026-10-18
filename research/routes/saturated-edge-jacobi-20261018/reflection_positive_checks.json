@@ -1,0 +1,132 @@
+{
+  "reflection_checks": [
+    {
+      "p": 5,
+      "k": 1,
+      "c": 2,
+      "w": 1,
+      "d": 3,
+      "t": 1,
+      "quotient_equalities": 12,
+      "high_diagonal_valuations": [
+        1
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "p": 7,
+      "k": 1,
+      "c": 3,
+      "w": 2,
+      "d": 4,
+      "t": 1,
+      "quotient_equalities": 36,
+      "high_diagonal_valuations": [
+        1,
+        1
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "p": 11,
+      "k": 1,
+      "c": 4,
+      "w": 2,
+      "d": 7,
+      "t": 2,
+      "quotient_equalities": 105,
+      "high_diagonal_valuations": [
+        1,
+        1
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "p": 11,
+      "k": 1,
+      "c": 5,
+      "w": 3,
+      "d": 6,
+      "t": 2,
+      "quotient_equalities": 96,
+      "high_diagonal_valuations": [
+        1,
+        1,
+        1
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "p": 7,
+      "k": 2,
+      "c": 3,
+      "w": 2,
+      "d": 46,
+      "t": 1,
+      "quotient_equalities": 6210,
+      "high_diagonal_valuations": [
+        2,
+        2
+      ],
+      "all_checks_passed": true
+    }
+  ],
+  "digit_reflection_checks": [
+    {
+      "p": 7,
+      "d": 11,
+      "w": 2,
+      "m": 1,
+      "a": 4,
+      "t": 8,
+      "quotient_equalities": 99,
+      "all_checks_passed": true
+    },
+    {
+      "p": 11,
+      "d": 17,
+      "w": 3,
+      "m": 1,
+      "a": 6,
+      "t": 13,
+      "quotient_equalities": 272,
+      "all_checks_passed": true
+    }
+  ],
+  "actual_n12": {
+    "normalizer": "q=(1,-2), S=S0+12D",
+    "p": 37,
+    "c": 18,
+    "w": 8,
+    "t": 10,
+    "embeddings": [
+      {
+        "sqrt3_mod_p": 15,
+        "det_G10_mod_p": 18
+      },
+      {
+        "sqrt3_mod_p": 22,
+        "det_G10_mod_p": 12
+      }
+    ],
+    "all_unit": true,
+    "d_sequence": "37^k-18",
+    "n_sequence": "(37^k-25)/12"
+  },
+  "length_transfer_counterexample": {
+    "W": [
+      1,
+      1,
+      1
+    ],
+    "d": 4,
+    "w": 2,
+    "p": 7,
+    "t": 1,
+    "det_A4": "118210623874798881123153247/1275852843693507502080000",
+    "Eminus_A4": 16,
+    "Eplus_A4": 1,
+    "det_A1": "49/36",
+    "Eplus_A1": 2
+  }
+}

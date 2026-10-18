@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "all_nine_scripts_replayed": true,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "elapsed_seconds": 13.295,
+  "dependency": {
+    "path": "../saturated-carry-20261018/check_actual_local.py",
+    "sha256": "5c6f3b2a4a02b5af5c3868711269a32c4e1277f85368bf994a239d70671dcb9a",
+    "unchanged": true,
+    "usage": "rank_null only; all new matrices and source rows rebuilt"
+  },
+  "comparison": {
+    "exact_data": "strict recursive type and value equality",
+    "illustrative_float_relative_and_absolute_tolerance": 2e-12,
+    "ignored_execution_metadata": [
+      "elapsed_seconds",
+      "python",
+      "shared_lcm_followup"
+    ]
+  },
+  "checks": [
+    {
+      "script": "check_reflection_positive.py",
+      "result": "reflection_positive_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "566478b2092e1d0cc38ca42fa27a0dca72c2e6cd06996f2b58e6a15a49532ce0",
+      "reference_result_sha256": "cb194b570b7b3c6f7a6ad7cda5577933b48a773afaf7f9f2b3ded78d8553f387",
+      "elapsed_seconds": 0.61
+    },
+    {
+      "script": "check_joint_boundary.py",
+      "result": "joint_boundary_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "d70d6e3f4ebb33f43698adede3a271e0cc1f414d3af7e8e71b3660a292c6ba89",
+      "reference_result_sha256": "1a2b50904d49c426fe35dc6bfcf6e3ecc8739ba17fd39e65abc418950283483c",
+      "elapsed_seconds": 2.183
+    },
+    {
+      "script": "check_half_boundary.py",
+      "result": "half_boundary_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "ee483fec23c64603ce5ef180757da8b65eb9992150714559a2ad2fc9dc144e7b",
+      "reference_result_sha256": "2d6d07b471c8b78bcd02640009507c01524e582d194b30a9f38ad3e46d2453f3",
+      "elapsed_seconds": 0.028
+    },
+    {
+      "script": "check_shifted_jacobi.py",
+      "result": "shifted_jacobi_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "a246960e63613f725f345d96d0b08592fe207a02fa0aac81dcc74b8c5874f42e",
+      "reference_result_sha256": "7f7343bd7ab2205f1c26b67f560c905ee49c590be580d229251a17abeb87a82d",
+      "elapsed_seconds": 0.16
+    },
+    {
+      "script": "check_coordinate_jacobi.py",
+      "result": "coordinate_jacobi_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "9a6ad76150272f792c0079545219aaf3f42f3e604a93ec46657d84a0fdefc802",
+      "reference_result_sha256": "5a57e192e7f74046327d4179f4c6e85d0d7e9efe996256d5fcbd0cb64a269504",
+      "elapsed_seconds": 7.474,
+      "exact_assertion_count": 208181
+    },
+    {
+      "script": "check_boundary_determinant.py",
+      "result": "boundary_determinant_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "41a162b7f7ce9ebc2dbe5d14f67f027897f28d51751d79f34a7ca9070a63fdf8",
+      "reference_result_sha256": "3bcd8b85745b1f54c3aa8ee680fe5f6ae5c23e390c349cc5e1ef8cc923f6db6a",
+      "elapsed_seconds": 0.071
+    },
+    {
+      "script": "check_reflected_schur.py",
+      "result": "reflected_schur_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "fcd7a1d0868941088b66ab1c79a9d485ea97232828197094b36165225203e0ff",
+      "reference_result_sha256": "9907e64447dab371e6a160b85f0443c01aa812e84b2520b142402a9103089381",
+      "elapsed_seconds": 1.085
+    },
+    {
+      "script": "check_full_boundary_pairing.py",
+      "result": "full_boundary_pairing_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "3ab60ed95c7ed994a29c71de398290212b4ae4273bc9da18d92e461a2d544ff3",
+      "reference_result_sha256": "33ec6aa4a7ba203f5acaa0c8fad49583113415eccb6787a68b2fb3692010e3a5",
+      "elapsed_seconds": 1.528
+    },
+    {
+      "script": "check_half_coordinate.py",
+      "result": "half_coordinate_checks.json",
+      "status": "passed",
+      "exact_result_matches_reference": true,
+      "script_sha256": "d55c1f67405af35e97cba900d38ffa547a733d9dbe02ba8ce2a1f35c9461af7b",
+      "reference_result_sha256": "cff7387fc47592ab498381148ea20a14dead8443f58d956b6a065c16d14402c6",
+      "elapsed_seconds": 0.15
+    }
+  ],
+  "scope": "Finite exact verification of the stated identities, examples, and denominator allocations. Infinite-order claims depend on the written proofs. This is not a proof of Milnor conjecture B."
+}

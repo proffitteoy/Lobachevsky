@@ -1,0 +1,129 @@
+{
+  "status": "passed",
+  "arithmetic": "exact integer, Fraction, Q(sqrt(3))",
+  "check_counts": {
+    "jacobi_orthogonality": 252,
+    "jacobi_integral_inverse_coefficient": 147,
+    "jacobi_inverse_integer": 210,
+    "jacobi_inverse_product": 210,
+    "jacobi_expansion_independent_beta_moment": 252,
+    "jacobi_fixed_width_projection_integral": 840,
+    "n12_actual_width_tail_integral": 1062,
+    "lower_set_integral_inverse_identity": 269,
+    "cross_projection_support": 15,
+    "cross_projection_orthogonality": 220,
+    "moving_beta_divided_difference": 720,
+    "moving_beta_new_primes_scalar": 1,
+    "moving_beta_actual_projection_new_primes": 1,
+    "moving_beta_four_dimensional_determinant": 1,
+    "moving_beta_determinant_numerator_factorization": 1,
+    "n12_bezout": 1,
+    "n12_moving_R_exact_residue": 25,
+    "n12_moving_R_integer_coefficients": 25,
+    "n12_diagonal_residue_short_formula": 5,
+    "n12_polynomial_division_no_remainder": 25,
+    "n12_boundary_finite_part_degree": 25,
+    "coordinate_exact_inverse_x": 3,
+    "coordinate_exact_inverse_y": 3,
+    "coordinate_exact_jacobian": 3,
+    "coordinate_internal_independent_exact_integrals": 144,
+    "coordinate_source_independent_exact_integrals": 192,
+    "coordinate_source_high_low_degrees": 192,
+    "coordinate_free_x_source_actual_count": 1,
+    "quadratic_denominator_ideal_image_check": 40,
+    "jacobi_differential_equation_exact": 180,
+    "hardy_integration_by_parts_exact": 16,
+    "hardy_derivative_energy_bound": 16,
+    "hardy_uniform_moving_gap": 16,
+    "n12_S_lower_bound_Bernstein_identity": 1,
+    "n12_S_lower_bound_positive_certificate": 1,
+    "shared_lcm_boundary_monomial_denominators": 69932,
+    "shared_lcm_repeated_prime_multiplicity": 49830,
+    "shared_lcm_period_difference_denominators": 78912,
+    "shared_lcm_period_diagonal_squares": 4392
+  },
+  "total_checks": 208181,
+  "beta_reference_examples": {
+    "scalar_reference": "1144/99225",
+    "scalar_projection_t": "20727/36608",
+    "d2_reference_determinant": "293090394259/34086412877897318400000000",
+    "d2_numerator_primes": [
+      13,
+      17,
+      37,
+      59,
+      353,
+      1721
+    ]
+  },
+  "coordinate_examples": {
+    "sample_n48_free_x_source_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "n48_R_times_S_degree": 6
+  },
+  "scalar_finite_diagnostics": {
+    "1": {
+      "log_denominator_ideal_norm_per_m": 51.179435243061505,
+      "coefficient_degree": 12
+    },
+    "2": {
+      "log_denominator_ideal_norm_per_m": 37.838169448536014,
+      "coefficient_degree": 20
+    },
+    "5": {
+      "log_denominator_ideal_norm_per_m": 34.23475464563118,
+      "coefficient_degree": 44
+    },
+    "10": {
+      "log_denominator_ideal_norm_per_m": 33.2359476256651,
+      "coefficient_degree": 84
+    },
+    "20": {
+      "log_denominator_ideal_norm_per_m": 31.026975176909435,
+      "coefficient_degree": 164
+    },
+    "50": {
+      "log_denominator_ideal_norm_per_m": 32.17886241970176,
+      "coefficient_degree": 404
+    },
+    "100": {
+      "log_denominator_ideal_norm_per_m": 31.363745999663514,
+      "coefficient_degree": 804
+    },
+    "200": {
+      "log_denominator_ideal_norm_per_m": 31.985656052237903,
+      "coefficient_degree": 1604
+    }
+  },
+  "formula_constant_evaluations": {
+    "cross_tau1_certificate": 2484.4324659480703,
+    "containing_rectangle_h13_certificate": 8179.052177867613,
+    "cross_saving": 5694.619711919542,
+    "coordinate_boundary_certificate_exact": "681/4",
+    "coordinate_top_shared_lcm_certificate_exact": "108",
+    "coordinate_source_lcm_certificate_exact": "249/4",
+    "coordinate_boundary_independent_rows_exact": "2285/12",
+    "coordinate_shared_row_saving_exact": "121/6",
+    "coordinate_internal_certificate": 56.71131393903122,
+    "coordinate_internal_certificate_c6": 138.5045462253856,
+    "coordinate_c1_saving_over_c6": 81.7932322863544,
+    "coordinate_total_certificate_c6": 328.92121289205227,
+    "coordinate_total_certificate_c6_shared_rows": 308.75454622538564,
+    "coordinate_total_certificate_independent_rows": 247.12798060569787,
+    "coordinate_total_certificate": 226.9613139390312,
+    "coordinate_weight_sup_decay": 2.911261650629929,
+    "boundary_gram_added_decay": 2.772588722239781,
+    "coordinate_decay_with_boundary_gram": 5.68385037286971,
+    "coordinate_net_with_boundary_gram": 221.2774635661615,
+    "coordinate_uniform_Q_gap_lower_bound": 0.09549150281252627,
+    "coordinate_inverse_chebyshev_ratio": 0.8474244210726704,
+    "coordinate_low_x_tail_added_decay": 0.0015329039109213088,
+    "coordinate_decay_with_low_x_tail": 2.9127945545408505
+  },
+  "elapsed_seconds": 7.436,
+  "scope": "Finite exact verification of stated algebraic identities and examples. The asymptotic estimates are proved in CROSS_AND_COORDINATE_JACOBI_ZH.md, not by these samples. No unconditional proof of the conjecture is claimed."
+}

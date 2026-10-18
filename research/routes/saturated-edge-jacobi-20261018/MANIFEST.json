@@ -1,0 +1,198 @@
+{
+  "package": "saturated-edge-jacobi-20261018",
+  "date": "2026-10-18",
+  "repository": "proffitteoy/Lobachevsky",
+  "source_main_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "parent_research_commit": "9003d27e50f3a8f611720066e0a3f2f0afbcdc92",
+  "status": "Research theorems and finite exact certificates; conjecture not proved",
+  "scope_notes": [
+    "S3 coordinate constants and S12 reflected scalar instances are different explicitly identified objects.",
+    "All scalar gcd statements keep the complete actual numerator and denominator.",
+    "No finite sample is extrapolated to an infinite-subsequence compensation estimate.",
+    "All nine exact programs replayed from the final package; mathematical proof and verification remain distinct.",
+    "Previously committed saturated-carry package is byte-for-byte unchanged.",
+    "MANIFEST.json does not hash itself."
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "files": [
+    {
+      "path": "BOUNDARY_DETERMINANT_ZH.md",
+      "bytes": 6741,
+      "sha256": "a76282a7c2b5288b42b366d5b48121cfc4d41bb02f492500a9a6d2ff74ced569"
+    },
+    {
+      "path": "COORDINATE_ARITHMETIC_AUDIT_ZH.md",
+      "bytes": 11851,
+      "sha256": "c9e7d86ab7b56c893831d58c2637bd0b664a0fc548b62bfda037b7ebfae28ae4"
+    },
+    {
+      "path": "CROSS_AND_COORDINATE_JACOBI_ZH.md",
+      "bytes": 42846,
+      "sha256": "d80126331b465f0095e8081842d879ef48182984cf4c2dfe4b5c51ecea0efea0"
+    },
+    {
+      "path": "FULL_PAIRING_AND_HALF_COORDINATE_ZH.md",
+      "bytes": 19989,
+      "sha256": "e2768d1de6a6bc124d056206781786666350871321bfd86dcc1dd7e1fd74cd13"
+    },
+    {
+      "path": "HALF_PERIOD_ZH.md",
+      "bytes": 11605,
+      "sha256": "cae55e3335a3400bd78c6993f674216a665b19bda181f593fffc6c8e11de33d7"
+    },
+    {
+      "path": "JOINT_BOUNDARY_ZH.md",
+      "bytes": 14079,
+      "sha256": "5a6233098b4210f386465d101c8358ca8d3949414f5f744323776524faa53ead"
+    },
+    {
+      "path": "MOVING_JACOBI_ZH.md",
+      "bytes": 9896,
+      "sha256": "72e88ee2788f5d245d3e4edd9e41711195c428c152d4ae5b66d22a8bf4f0bc46"
+    },
+    {
+      "path": "REFLECTED_SCHUR_ZH.md",
+      "bytes": 13652,
+      "sha256": "c46e5af3be64e5618ee0227b9665022bceff467025700e42adeb44386025f6d6"
+    },
+    {
+      "path": "REPORT_ZH.md",
+      "bytes": 25082,
+      "sha256": "59df21d5c71d7aff11fece1336f6889782333927cf56bb3021a6b39e8abd775e"
+    },
+    {
+      "path": "SMITH_REFLECTION_ZH.md",
+      "bytes": 17923,
+      "sha256": "33739388b8517a95f125ce691c99bdeac188c131e53cbc04f1bc59f7b98eb288"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 4532,
+      "sha256": "7153b9500505116ca268f4208a3413a45e7931239a1e22decbd646c58cffb4b1"
+    },
+    {
+      "path": "boundary_determinant_checks.json",
+      "bytes": 630,
+      "sha256": "3bcd8b85745b1f54c3aa8ee680fe5f6ae5c23e390c349cc5e1ef8cc923f6db6a"
+    },
+    {
+      "path": "check_boundary_determinant.py",
+      "bytes": 2753,
+      "sha256": "41a162b7f7ce9ebc2dbe5d14f67f027897f28d51751d79f34a7ca9070a63fdf8"
+    },
+    {
+      "path": "check_coordinate_jacobi.py",
+      "bytes": 25569,
+      "sha256": "9a6ad76150272f792c0079545219aaf3f42f3e604a93ec46657d84a0fdefc802"
+    },
+    {
+      "path": "check_full_boundary_pairing.py",
+      "bytes": 6757,
+      "sha256": "3ab60ed95c7ed994a29c71de398290212b4ae4273bc9da18d92e461a2d544ff3"
+    },
+    {
+      "path": "check_half_boundary.py",
+      "bytes": 3278,
+      "sha256": "ee483fec23c64603ce5ef180757da8b65eb9992150714559a2ad2fc9dc144e7b"
+    },
+    {
+      "path": "check_half_coordinate.py",
+      "bytes": 3080,
+      "sha256": "d55c1f67405af35e97cba900d38ffa547a733d9dbe02ba8ce2a1f35c9461af7b"
+    },
+    {
+      "path": "check_joint_boundary.py",
+      "bytes": 2814,
+      "sha256": "d70d6e3f4ebb33f43698adede3a271e0cc1f414d3af7e8e71b3660a292c6ba89"
+    },
+    {
+      "path": "check_reflected_schur.py",
+      "bytes": 11810,
+      "sha256": "fcd7a1d0868941088b66ab1c79a9d485ea97232828197094b36165225203e0ff"
+    },
+    {
+      "path": "check_reflection_positive.py",
+      "bytes": 5722,
+      "sha256": "566478b2092e1d0cc38ca42fa27a0dca72c2e6cd06996f2b58e6a15a49532ce0"
+    },
+    {
+      "path": "check_shifted_jacobi.py",
+      "bytes": 3080,
+      "sha256": "a246960e63613f725f345d96d0b08592fe207a02fa0aac81dcc74b8c5874f42e"
+    },
+    {
+      "path": "coordinate_jacobi_checks.json",
+      "bytes": 4900,
+      "sha256": "5a57e192e7f74046327d4179f4c6e85d0d7e9efe996256d5fcbd0cb64a269504"
+    },
+    {
+      "path": "full_boundary_pairing_checks.json",
+      "bytes": 1370,
+      "sha256": "33ec6aa4a7ba203f5acaa0c8fad49583113415eccb6787a68b2fb3692010e3a5"
+    },
+    {
+      "path": "half_boundary_checks.json",
+      "bytes": 2608,
+      "sha256": "2d6d07b471c8b78bcd02640009507c01524e582d194b30a9f38ad3e46d2453f3"
+    },
+    {
+      "path": "half_coordinate_checks.json",
+      "bytes": 3228,
+      "sha256": "cff7387fc47592ab498381148ea20a14dead8443f58d956b6a065c16d14402c6"
+    },
+    {
+      "path": "joint_boundary_checks.json",
+      "bytes": 1855,
+      "sha256": "1a2b50904d49c426fe35dc6bfcf6e3ecc8739ba17fd39e65abc418950283483c"
+    },
+    {
+      "path": "reflected_schur_checks.json",
+      "bytes": 9225,
+      "sha256": "9907e64447dab371e6a160b85f0443c01aa812e84b2520b142402a9103089381"
+    },
+    {
+      "path": "reflection_positive_checks.json",
+      "bytes": 2197,
+      "sha256": "cb194b570b7b3c6f7a6ad7cda5577933b48a773afaf7f9f2b3ded78d8553f387"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 7144,
+      "sha256": "1d0d4c20dbfc82e9de0ea92ceac51bab03bbeacf24b9dd1e7c909d2f4dfdb37e"
+    },
+    {
+      "path": "shifted_jacobi_checks.json",
+      "bytes": 558,
+      "sha256": "7f7343bd7ab2205f1c26b67f560c905ee49c590be580d229251a17abeb87a82d"
+    }
+  ],
+  "frozen_dependencies": [
+    {
+      "path": "../saturated-carry-20261018/check_actual_local.py",
+      "sha256": "5c6f3b2a4a02b5af5c3868711269a32c4e1277f85368bf994a239d70671dcb9a"
+    }
+  ],
+  "frozen_prior_package": {
+    "research/routes/saturated-carry-20261018/check_actual_local.py": "5c6f3b2a4a02b5af5c3868711269a32c4e1277f85368bf994a239d70671dcb9a",
+    "research/routes/saturated-carry-20261018/ANALYTIC_RESIZING_ZH.md": "7977fe485de6cdafdbb158ea755fde9b7b4bc1b3310b2756edd323d92df2a45e",
+    "research/routes/saturated-carry-20261018/check_projection.py": "af9783e67b37d938562d6551264ad191257510a3f936d19030164a0cf0de54b7",
+    "research/routes/saturated-carry-20261018/REPORT_ZH.md": "4d79f50e9be4c7fe4d5ceb8fdd18f1fd977848625342a41f6899b32da5ea7d7e",
+    "research/routes/saturated-carry-20261018/projection_checks.json": "fac5e2ff6a57096a4d71402ac6a93f4ddb498317b3af1412565d27fb95d0f4c3",
+    "research/routes/saturated-carry-20261018/BOUNDARY_VISIBILITY_ZH.md": "8ab90e284f0609d6b15534d1ddd268bd89f582ee58ece9fa358dd682e3a7ff11",
+    "research/routes/saturated-carry-20261018/check_local_criterion.py": "88587a9c735a7344470fe0bb4b8231e82d6d809c692b220173482bac93495500",
+    "research/routes/saturated-carry-20261018/local_criterion_checks.json": "88201ea23ef40da7be2f4a76f26499157e5268662e7917d2d9b832db137886b7",
+    "research/routes/saturated-carry-20261018/MANIFEST.json": "a5c9ff01964a61e2639c29a0969f4e5b0a47907eb35ec8cbac5cdb4786fe3707",
+    "research/routes/saturated-carry-20261018/verify_spectral_mean.py": "f44c77273bc473b4f56e4550e426d0e149b23238356ee3ccc15799d34c52a227",
+    "research/routes/saturated-carry-20261018/actual_local_certificate.json": "57f34e596af1b732900abeb6363fc2d172a7f21779b697ba65a7aeb827a99523",
+    "research/routes/saturated-carry-20261018/reproduce.py": "005d310272f6c2f88c17788f967827876be1b25e0eff365928bdd4245bb942d5",
+    "research/routes/saturated-carry-20261018/LOCAL_SMITH_ZH.md": "2afb160c85744a440c8733fd1b8ad7b3bcfcf0a7bef2bba92783e88549282812",
+    "research/routes/saturated-carry-20261018/spectral_mean_result.json": "4592a416aa1df52dcaad814424eccef6830fa5aa8e8339995ec23d7d25bf5458",
+    "research/routes/saturated-carry-20261018/check_smith.py": "88c8964352f83f82dd6a0032cca9a9aab32a4a5b6e87d03167f902592d2d18ba",
+    "research/routes/saturated-carry-20261018/plus.det": "f1dbb1e4c052e3ea41c0f0edc7ac12faf5e39d41171dbc78bc95e063a8acaada",
+    "research/routes/saturated-carry-20261018/VALIDATION.json": "8edb695a37c16ebb607048e41df596df38251fb45b3ba6affcf52285b1c947f3",
+    "research/routes/saturated-carry-20261018/smith_checks.json": "cb5c5b16259e28d27fc2a4082d471927e1b76d87358fcf74c16c609516e3de31"
+  }
+}

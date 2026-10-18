@@ -1,0 +1,138 @@
+{
+  "two_exact_inverse_identities_pass": true,
+  "sample_normalization": {
+    "original_q": [
+      1,
+      -2
+    ],
+    "half_q": [
+      -1,
+      4,
+      -7
+    ],
+    "half_period_equals_original_period_times": 2
+  },
+  "moving_remainders": [
+    {
+      "b": 0,
+      "m": 0,
+      "actual_coefficient_denominator": 1,
+      "uniform_clearing_factor": 1,
+      "phi4_lower_bound_for_this_fixed_R": 1
+    },
+    {
+      "b": 1,
+      "m": 1,
+      "actual_coefficient_denominator": 1,
+      "uniform_clearing_factor": 2,
+      "phi4_lower_bound_for_this_fixed_R": 1
+    },
+    {
+      "b": 2,
+      "m": 2,
+      "actual_coefficient_denominator": 1,
+      "uniform_clearing_factor": 2,
+      "phi4_lower_bound_for_this_fixed_R": 1
+    },
+    {
+      "b": 3,
+      "m": 3,
+      "actual_coefficient_denominator": 1,
+      "uniform_clearing_factor": 4,
+      "phi4_lower_bound_for_this_fixed_R": 1
+    },
+    {
+      "b": 4,
+      "m": 4,
+      "actual_coefficient_denominator": 1,
+      "uniform_clearing_factor": 4,
+      "phi4_lower_bound_for_this_fixed_R": 1
+    },
+    {
+      "b": 5,
+      "m": 5,
+      "actual_coefficient_denominator": 1,
+      "uniform_clearing_factor": 8,
+      "phi4_lower_bound_for_this_fixed_R": 1
+    },
+    {
+      "b": 6,
+      "m": 6,
+      "actual_coefficient_denominator": 1,
+      "uniform_clearing_factor": 8,
+      "phi4_lower_bound_for_this_fixed_R": 1
+    },
+    {
+      "b": 7,
+      "m": 7,
+      "actual_coefficient_denominator": 2,
+      "uniform_clearing_factor": 16,
+      "phi4_lower_bound_for_this_fixed_R": 2
+    },
+    {
+      "b": 8,
+      "m": 8,
+      "actual_coefficient_denominator": 2,
+      "uniform_clearing_factor": 16,
+      "phi4_lower_bound_for_this_fixed_R": 2
+    },
+    {
+      "b": 9,
+      "m": 9,
+      "actual_coefficient_denominator": 4,
+      "uniform_clearing_factor": 32,
+      "phi4_lower_bound_for_this_fixed_R": 4
+    },
+    {
+      "b": 10,
+      "m": 10,
+      "actual_coefficient_denominator": 4,
+      "uniform_clearing_factor": 32,
+      "phi4_lower_bound_for_this_fixed_R": 4
+    },
+    {
+      "b": 11,
+      "m": 11,
+      "actual_coefficient_denominator": 8,
+      "uniform_clearing_factor": 64,
+      "phi4_lower_bound_for_this_fixed_R": 8
+    },
+    {
+      "b": 12,
+      "m": 12,
+      "actual_coefficient_denominator": 8,
+      "uniform_clearing_factor": 64,
+      "phi4_lower_bound_for_this_fixed_R": 8
+    },
+    {
+      "b": 13,
+      "m": 13,
+      "actual_coefficient_denominator": 16,
+      "uniform_clearing_factor": 128,
+      "phi4_lower_bound_for_this_fixed_R": 16
+    },
+    {
+      "b": 14,
+      "m": 14,
+      "actual_coefficient_denominator": 16,
+      "uniform_clearing_factor": 128,
+      "phi4_lower_bound_for_this_fixed_R": 16
+    },
+    {
+      "b": 15,
+      "m": 15,
+      "actual_coefficient_denominator": 32,
+      "uniform_clearing_factor": 256,
+      "phi4_lower_bound_for_this_fixed_R": 32
+    },
+    {
+      "b": 16,
+      "m": 16,
+      "actual_coefficient_denominator": 32,
+      "uniform_clearing_factor": 256,
+      "phi4_lower_bound_for_this_fixed_R": 32
+    }
+  ],
+  "all_assertions_passed": true,
+  "scope": "Exact quadratic-ring coefficient checks; no period relation is assumed numerically."
+}
