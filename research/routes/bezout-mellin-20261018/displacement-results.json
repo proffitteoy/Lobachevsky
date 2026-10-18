@@ -1,0 +1,35 @@
+{
+  "weight_degree": 28,
+  "actual_cases": [
+    {
+      "n": 1,
+      "matrix_size": 1,
+      "displacement_rank": 0,
+      "entry_equalities": 2,
+      "block_equalities": 1
+    },
+    {
+      "n": 2,
+      "matrix_size": 4,
+      "displacement_rank": 2,
+      "entry_equalities": 32,
+      "block_equalities": 16
+    },
+    {
+      "n": 3,
+      "matrix_size": 9,
+      "displacement_rank": 4,
+      "entry_equalities": 162,
+      "block_equalities": 81
+    }
+  ],
+  "reference": {
+    "M": 12,
+    "n": 2,
+    "resonant_det": "27936/17850625",
+    "whole_det": "429981696/318644812890625",
+    "intermediate_prime": 97,
+    "whole_determinant_is_unit_at_97": true
+  },
+  "scope": "exact finite QA; no asymptotic scalar denominator bound"
+}

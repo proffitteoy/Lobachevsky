@@ -291,7 +291,20 @@ $$
 \log N\mathfrak d_K(b_{n_j})\le(C_*-\varepsilon)n_j^2.
 $$
 
+[全阶余项精化](../research/routes/bezout-mellin-20261018/ANALYTIC_ZH.md)进一步给
+$\log B_s\le-C_*n^2+(4-8/M)n\log n+O_{M,q}(n)$、
+$\log C_s=s\log c_0+O_{M,q}(\log n/n)$。因而同一无限子列上的充分算术输入可放宽为
+
+$$
+\log N\mathfrak d_K(b_{n_j})
+\le C_*n_j^2-(4-8/M+\varepsilon)n_j\log n_j.
+$$
+
+这允许二次系数达到 $C_*$，但需要明确的 $n\log n$ 节省；仍是未证明的输入。$M=12$ 时系数 $4-8/M=10/3$。
+
 这条门槛只属于该 $m=0$ 商。一般 $m$、旧扩域族及 Brown 双线性共同模仍使用各自证书。
+
+[全部有限处的边界外幂公式](../research/routes/bezout-mellin-20261018/ARITHMETIC_ZH.md)已将真实局部指数写为 $\max(0,\ell s+a-v_{\mathfrak P}\mathscr L)$；$\mathscr L$ 是所有边界子集的完整加权和，$\ell$ 是同一完整矩阵的局部清分母指数。需要的是这些实际赋值在同一子列上的全局总量；逐项非零或低位移秩不能替代该估计。
 
 **新素数及实际耦合。** [固定 $n=1$ 原商](../research/routes/mellin-constructions.md#mellin-new-prime-coupling)已精确保留 cutoff 29 外的全部分母范数；它们没有自动约消。若通过内部 Smith 核研究收益，须在每个相关离散赋值环检查边界耦合量 $v^t\operatorname{adj}(E)u$，与内部非单位标量 $d$ 一起决定 $b=\det E-v^t\operatorname{adj}(E)u/d$ 的真实极点。该有限实例不能转为全阶下界，内部总赋值或正定性也不替代耦合检查。
 

@@ -1,0 +1,125 @@
+{
+  "date": "2026-10-18",
+  "base_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.39"
+  },
+  "all_three_checkers_exit_code": 0,
+  "decisive_arithmetic": "exact integers, Fraction, finite fields, and exact Q(sqrt(3)) pairs; no floating-point PASS decisions",
+  "runs": [
+    {
+      "command": [
+        "python",
+        "check_analytic.py",
+        "--output",
+        "analytic-results.json"
+      ],
+      "result_file": "analytic-results.json",
+      "summary": {
+        "passed": true,
+        "chebyshev_orders": 8,
+        "rational_product_specializations": 24,
+        "arcsine_orders": 4,
+        "reference_cases": 9,
+        "C_enclosure": [
+          "148751/20000",
+          "743757/100000"
+        ]
+      },
+      "scope": "reference arcsine and M-step matrices; generic positive A=3/2 and c0=5/3 do not stand for the actual constants of any fixed q",
+      "parameters": {
+        "chebyshev_n": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "arcsine_n": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "reference_M": [
+          4,
+          8,
+          12
+        ],
+        "reference_n": [
+          1,
+          2,
+          3
+        ],
+        "constant_enclosure": [
+          "148751/20000",
+          "743757/100000"
+        ]
+      },
+      "checker_sha256": "9d68050d4c7e6ba46a68d631162c8db205a5668577d8d083b7ffaefcf6a29cc5"
+    },
+    {
+      "command": [
+        "python",
+        "check_arithmetic.py"
+      ],
+      "result_file": "arithmetic-results.json",
+      "summary": {
+        "shifted_inverse_and_determinant_cases": 60,
+        "generic_positive_smith_mass_cases": 5,
+        "bordered_coupling_cases": 4,
+        "actual_regularizer_identity": "passed",
+        "actual_weight_branches": 6
+      },
+      "scope": "shifted Cauchy reference identities and bordered expansion; actual M=12, q=(1,-1) Bezout weight, a known nonrelation",
+      "actual_n_p": [
+        [
+          4,
+          61
+        ],
+        [
+          5,
+          73
+        ],
+        [
+          6,
+          97
+        ]
+      ],
+      "archival_conversion": "ast.literal_eval of unchanged checker stdout, then json.dumps",
+      "checker_sha256": "babc4b65278cda772e123fbec964f7224579f5c3bedec68982f790e69611dc9c"
+    },
+    {
+      "command": [
+        "python",
+        "check_displacement.py"
+      ],
+      "result_file": "displacement-results.json",
+      "summary": {
+        "actual_cases": 3,
+        "entry_equalities": 196,
+        "resonant_block_equalities": 98,
+        "actual_displacement_ranks": [
+          0,
+          2,
+          4
+        ],
+        "reference_intermediate_prime": 97
+      },
+      "scope": "actual M=12, q=(1,-2) internal W of degree 28 at n=1,2,3; separate W=1 reference example at n=2",
+      "checker_sha256": "e74dc385400005d657f29e0b3fe00da36453e31caaec6af17d3af8ea7f666669"
+    }
+  ],
+  "proof_status": "partial research results proved in companion manuscripts; complete scalar denominator bound and general Milnor conjecture B remain unproved",
+  "limitations": [
+    "Finite exact checks do not establish an infinite subsequence or an asymptotic bound.",
+    "No known or unknown zero relation is propagated to other real embeddings.",
+    "Original regularization and rational odd-denominator reduction are frozen prior inputs.",
+    "No full scalar denominator budget below the critical threshold has been obtained."
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "python_version": "3.12.14",
+  "arithmetic": "exact fractions; no floating-point PASS decisions",
+  "scope": "bounded identity checks, not an all-order denominator theorem",
+  "C_enclosure": {
+    "lower": "148751/20000",
+    "upper": "743757/100000",
+    "Catalan_terms": 1025,
+    "Machin_atan_terms": [
+      24,
+      8
+    ],
+    "log2_terms": 24
+  },
+  "chebyshev": [
+    {
+      "n": 1,
+      "reversed_chebyshev_identity": true,
+      "hyperbolic_product_rational_specializations": 3
+    },
+    {
+      "n": 2,
+      "reversed_chebyshev_identity": true,
+      "hyperbolic_product_rational_specializations": 3
+    },
+    {
+      "n": 3,
+      "reversed_chebyshev_identity": true,
+      "hyperbolic_product_rational_specializations": 3
+    },
+    {
+      "n": 4,
+      "reversed_chebyshev_identity": true,
+      "hyperbolic_product_rational_specializations": 3
+    },
+    {
+      "n": 5,
+      "reversed_chebyshev_identity": true,
+      "hyperbolic_product_rational_specializations": 3
+    },
+    {
+      "n": 6,
+      "reversed_chebyshev_identity": true,
+      "hyperbolic_product_rational_specializations": 3
+    },
+    {
+      "n": 7,
+      "reversed_chebyshev_identity": true,
+      "hyperbolic_product_rational_specializations": 3
+    },
+    {
+      "n": 8,
+      "reversed_chebyshev_identity": true,
+      "hyperbolic_product_rational_specializations": 3
+    }
+  ],
+  "arcsine": [
+    {
+      "n": 1,
+      "schur_determinant": "1/2624",
+      "det_S_omega_less_than_exp_minus_C_n_squared": true,
+      "comparison_uses_C_upper": "743757/100000"
+    },
+    {
+      "n": 2,
+      "schur_determinant": "1/20028658286592",
+      "det_S_omega_less_than_exp_minus_C_n_squared": true,
+      "comparison_uses_C_upper": "743757/100000"
+    },
+    {
+      "n": 3,
+      "schur_determinant": "1/447394448892850124438800171008",
+      "det_S_omega_less_than_exp_minus_C_n_squared": true,
+      "comparison_uses_C_upper": "743757/100000"
+    },
+    {
+      "n": 4,
+      "schur_determinant": "1/29145339250083897879356894635277874175558768580886528",
+      "det_S_omega_less_than_exp_minus_C_n_squared": true,
+      "comparison_uses_C_upper": "743757/100000"
+    }
+  ],
+  "reference": [
+    {
+      "M": 4,
+      "n": 1,
+      "schur_identity": true,
+      "trace": "2203/13275",
+      "trace_upper": "19/81",
+      "exact_bound_below_rational_AMGM_bound": true
+    },
+    {
+      "M": 4,
+      "n": 2,
+      "schur_identity": true,
+      "trace": "201407315174/9270862645347",
+      "trace_upper": "349/2601",
+      "exact_bound_below_rational_AMGM_bound": true
+    },
+    {
+      "M": 4,
+      "n": 3,
+      "schur_identity": true,
+      "trace": "1685848374445596441920554177/319355931996523980933701405625",
+      "trace_upper": "9103/95625",
+      "exact_bound_below_rational_AMGM_bound": true
+    },
+    {
+      "M": 8,
+      "n": 1,
+      "schur_identity": true,
+      "trace": "24323/246483",
+      "trace_upper": "35/289",
+      "exact_bound_below_rational_AMGM_bound": true
+    },
+    {
+      "M": 8,
+      "n": 2,
+      "schur_identity": true,
+      "trace": "3468776965538/375802918335801",
+      "trace_upper": "1205/18513",
+      "exact_bound_below_rational_AMGM_bound": true
+    },
+    {
+      "M": 8,
+      "n": 3,
+      "schur_identity": true,
+      "trace": "263987751692318599398507524455353271/159984885682411337216213304470646849375",
+      "trace_upper": "60439/1346961",
+      "exact_bound_below_rational_AMGM_bound": true
+    },
+    {
+      "M": 12,
+      "n": 1,
+      "schur_identity": true,
+      "trace": "36073/511225",
+      "trace_upper": "51/625",
+      "exact_bound_below_rational_AMGM_bound": true
+    },
+    {
+      "M": 12,
+      "n": 2,
+      "schur_identity": true,
+      "trace": "1342050662778722/235369527058150625",
+      "trace_upper": "2573/60025",
+      "exact_bound_below_rational_AMGM_bound": true
+    },
+    {
+      "M": 12,
+      "n": 3,
+      "schur_identity": true,
+      "trace": "927055977931524812607626631174167918733487/1095430074726250521230156175480072456118821575",
+      "trace_upper": "190879/6528025",
+      "exact_bound_below_rational_AMGM_bound": true
+    }
+  ]
+}

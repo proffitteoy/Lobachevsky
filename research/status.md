@@ -13,7 +13,7 @@
 | 同一对象 | 当前可用的输出 | 尚未完成 |
 |---|---|---|
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 原初值、最终非零、局部算法、稀疏获胜阶限制；N=12 带内一重／二重约消质量必须至少约82.67%／65.34% | 这些渐近必要条件未排除无限稀疏子列；仍需同阶全部有限处及归一化成本 |
-| [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商强 Schur 率约7.437563；原 n=1 实例精确识别 cutoff 29 外全部分母范数，局部边界耦合判据 | 全阶 scalar 二次分母仍缺；必要 prime-mass 二择和所有新素数费用继续保留 |
+| [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商精确主率约7.437563；[全阶余项、临界分母接口及全处耦合](routes/bezout-mellin-20261018/REPORT_ZH.md)；原内部精确位移秩与共享共振矩 | 同一无限子列的真实 scalar 分母上界仍未证明；小素数正质量与全部新素数费用继续保留 |
 | [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 双变量界、质量必要条件与整数条带；公共行饱和核、1×1／2×2边界理想及块递推；固定商完整账本 | N12 成功子列须支付约4494.122046的二次补偿；固定 n=1 净证书仍大于1，缺同商无限子列充分约消 |
 | [全局 source 与完整 B 配对](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 返回、规范 Euler 提升、反射相邻关系及无损共振滤波；完整 B 有限部公式，单反射对的数值评价；局部耦合新增 $(11,17),(11,19)$ 全指数家族 | 全部原方向的配对与认证、返回分量的算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
 | [辅助矩形与修正余切](routes/exact-continuation-20261004/README.md) | 矩形系统任意模数的完整核及有理基；m=105 核恰九维；实际 K21 无正定自伴内积的精确证书，K105 可逆 | 稳定性判据未覆盖范围的完整 corrected coupling；全模数实际系数单射性。辅助核不等于实际余切核，不排除非对称方法 |

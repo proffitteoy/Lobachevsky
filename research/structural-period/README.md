@@ -601,6 +601,7 @@ py -3.12 -B research/structural-period/check_dense_full_fundamental.py
 | 研究包 | 阅读与证据入口 |
 |---|---|
 | `bezout-mellin-schur-20261003` | [正文、审读与复算](bezout-mellin-schur-20261003/README.md) |
+| `bezout-mellin-20261018` | [同商全阶余项、临界分母接口、全处耦合及精确核验](../routes/bezout-mellin-20261018/REPORT_ZH.md) |
 | `mellin-upper-half-recursion-20261003` | [正文、审读与复算](mellin-upper-half-recursion-20261003/README.md) |
 | `mellin-compression-boundary-20261003` | [正文、审读与复算](mellin-compression-boundary-20261003/README.md) |
 | `positive-schur-phase-front`（13 文件） | [实际 relative-Gram 相变与保正的 Schur 多尺度归约](positive-schur-phase-front/ACTUAL_PHASE_FRONT_AND_POSITIVE_SCHUR_MULTISCALE_ZH.md)；[PROVENANCE.json](positive-schur-phase-front/PROVENANCE.json)；[AUDIT_PROVENANCE.json](positive-schur-phase-front/AUDIT_PROVENANCE.json)；[SHA256SUMS](positive-schur-phase-front/SHA256SUMS) |
