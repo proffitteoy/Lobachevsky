@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "arithmetic": "Python standard-library fractions.Fraction; no floating-point claims",
+  "scope": {
+    "projection_d": [
+      1,
+      8
+    ],
+    "projection_m": [
+      0,
+      40
+    ],
+    "source_d": [
+      1,
+      10
+    ],
+    "source_m": [
+      0,
+      30
+    ],
+    "source_z": "0 <= z <= min(5, d-1)"
+  },
+  "orthogonality_checks": 1476,
+  "projection_coefficient_integrality_checks": 1476,
+  "source_coefficient_integrality_checks": 30380,
+  "constants": {
+    "log2_strict_lower": "53056/76545",
+    "sqrt2_strict_lower": "707/500",
+    "sin_pi_over_8_squared_strict_upper": "293/2000"
+  },
+  "limitation": "These finite checks audit formulas and exact constants; general-n statements use the written proofs."
+}

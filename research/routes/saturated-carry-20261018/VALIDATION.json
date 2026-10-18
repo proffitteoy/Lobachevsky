@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-18",
+  "source_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "exact_scripts_replayed": [
+    "smith_checks.json",
+    "projection_checks.json",
+    "actual_local_certificate.json",
+    "local_criterion_checks.json",
+    "spectral_mean_result.json"
+  ],
+  "all_passed": true,
+  "frozen_input": {
+    "path": "plus.det",
+    "source_path": "research/routes/core-arithmetic-20261005/plus.det",
+    "git_blob_sha1": "99c34d374321e70a930df126d47929bf1b3bcdab",
+    "sha256": "f1dbb1e4c052e3ea41c0f0edc7ac12faf5e39d41171dbc78bc95e063a8acaada",
+    "byte_identical_to_source_git_blob": true
+  },
+  "int64_modular_products_bound": "18216972981043200",
+  "int64_limit": "9223372036854775808",
+  "proof_review_scope": [
+    "complete carry-band negative Smith spectrum",
+    "all-finite-place negative mass including small and bad primes",
+    "primitive-weight positive and negative index count bounds",
+    "exact denominator ledger and sufficient-condition quantifiers",
+    "arbitrary fixed truncation source clearing and certificate obstruction",
+    "actual boundary ideal decomposition and local criterion"
+  ],
+  "limits": [
+    "Internal cross-checking is not external peer review.",
+    "Finite exact computations do not establish asymptotic frequency or cancellation mass.",
+    "Milnor conjecture B is not proved; the sufficient arithmetic credit bound remains open."
+  ]
+}

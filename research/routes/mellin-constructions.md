@@ -416,30 +416,46 @@ $$
 
 $P_n$ 是小素数正 Smith 质量，$G_n$ 是原两行列式的大素数共同理想；不将前者换成小素数 gcd。$n$ 充分大时 $T_n$ 覆盖所有显示分母；$G_n$ 要求 $\Gamma_n\ne0$，在原关系假设下由已有 Gram 正定性保证。
 
-避开固定分歧素数及最高系数范数的素因子，对 $d+w<p<2d$，实际内部的负 Smith 指数恰有 $l^2$ 个 $-2$、$2l(d-l)$ 个 $-1$，$l=2d-p+w$，其余指数非负。参考矩阵负质量为 $2d(2d-p)$；负质量次可加性给 $E_{-,\mathfrak P}(\mathscr A_d)\ge2wd$。保留全部正层和其他素数，再由 Gram 下界、精确乘积公式及普通素数定理得到
+[全部中央进位带定理](saturated-carry-20261018/LOCAL_SMITH_ZH.md)把首个素数带升级为实际左归一化矩阵的完整负谱。对奇数好素数 $p>2w$、$p^2>2(d+w)$，若 $(p+1)/2\le d\bmod p\le p-w$，则 $\mathscr A_d$ 的全部负指数恰为 $-2:w^2$、$-1:2w(d-w)$，其余非负。在所有有限处有投影格上界
+
+$$
+E_{-,\mathfrak P}(\mathscr A_d)\le2d\sum_{j=d}^{d+w-1}v_{\mathfrak P}\binom{2j}{j}.
+$$
+
+端点例外素数均整除 $\prod_{j=1}^{w-1}(d+j)\prod_{j=1}^{2w-2}(2d+j)$。完整求和计入小素数、分歧与固定坏集，得到全阶定理
+
+$$
+E_-(d)=4rw\log2\,d^2+O_{K,W}(d^{3/2}\log d).
+$$
+
+证明不需要素数定理。原核心稿的首带下界仍成立，但不再是最强已知责任。令 $H_{\mathrm{small},n}$ 为原商在 $p\le T_n$ 的真实分母对数，$I(W_\sigma)$ 为已有[末列证书 §9](parity-denominator-20261004/CONTINUOUS_HILBERT_SMALL_COLUMN_CERTIFICATE_ZH.md)的双弧正弦平均。其 $O(d)$ 实主项属于继承输入；组合得到同一原商的精确账本
+
+$$
+H_{\mathrm{fin},n}+P_n+G_n-H_{\mathrm{small},n}
+=\kappa_Wd_n^2+O_{K,W}(d_n^{3/2}\log d_n),\qquad
+\kappa_W=4rw\log2+\sum_\sigma I(W_\sigma).
+$$
+
+全 N12 方向规范 $S=S_0+4QD$ 满足 $r=2,w=8,d_n=12n+7$，两嵌入 $DS\ge Q/4$、可能关系 $Q\ge3$，所以
 
 $$
 H_{\mathrm{fin},n}+P_n+G_n\ge
-\left(2rw+\sum_\sigma\log c_\sigma\right)d_n^2+o(d_n^2),
-\qquad \sigma(DS)\ge c_\sigma>0.
-$$
-
-正文还给以 $2rwd\sum_{d+w<p<2d,\ p\notin\mathcal S}\log p+d^2\sum_\sigma\log c_\sigma$ 为右端的有限形式，$\mathcal S$ 为固定坏集。这是本饱和商的二次必要条件，与原 M-step 商的三次 prime-mass 定理分别核算；没有得到真实分母下界或充分约消。
-
-在全 N12 方向规范 $S=S_0+4QD$ 中，$r=2,w=8,d_n=12n+7$，两嵌入 $DS\ge Q/4$、可能关系 $Q\ge3$，所以
-
-$$
-H_{\mathrm{fin},n}+P_n+G_n\ge
-[4608+288\log(Q/4)]n^2+o_q(n^2).
+[9216\log2+288\log(Q/4)]n^2+o_q(n^2).
 $$
 
 若同一子列达到 $H_{\mathrm{fin},n_j}\le(\mathscr C_{12}-\eta)n_j^2$、$\eta>0$，则必须支付
 
 $$
-P_{n_j}+G_{n_j}\ge(4494.122046037073\ldots+\eta)n_j^2+o_q(n_j^2).
+P_{n_j}+G_{n_j}\ge[9216\log2+288\log(3/4)-\mathscr C_{12}+\eta]n_j^2+o_q(n_j^2).
 $$
 
-两项均不可删除，达此必要门槛仍不保证赢得原范数证书。旧 $q=(1,-2),S=S_0+3D$ 对象的质量常数为4589.412905912380，需补偿约4558.387388815566；不能与一般规范的分母或常数混用。
+必要补偿系数约为 $6274.166462077529+\eta$，提高了原先约 $4494.122046$ 的首带必要值；仍未证明足量实际抵扣。旧 $q=(1,-2),S=S_0+3D$ 模型另有严格实平均区间，给 $144\kappa_W\in[6798.719015461160705161,6798.719015461160707123]$，不与全方向规范混用。
+
+[固定内容分析](saturated-carry-20261018/LOCAL_SMITH_ZH.md)给 $P_n(cW)-P_n(W)=rd_n^2\log c+O(d_n\log d_n)$，真实商仅乘 $c^{2n+1}$。当前全 N12 规范中 $q=(1,-3)$ 已有 $W=2W'$，所以未经内容处理的统一 $P_n=O_q(n\log n)$ 不成立；不声称该方向实际存在关系。每处本原 W 的正、负指数个数各至多 $2wd-w^2$，该个数界不提供长度界。
+
+[任意固定截断比例](saturated-carry-20261018/ANALYTIC_RESIZING_ZH.md)允许 $d=\tau n+O(1)$，补齐高次源投影的二项式清整、同一新商的全部有限处和其他嵌入费用。对实际源 $\deg D\ge2$，现有固定列清整加逐列 Chebyshev/Hadamard 证书对全部固定 $\tau>0$ 和合法椭圆参数仍有严格正预算，即使删去全部边界和源列清整费用。此结论只限制所写证书，不是实际分母下界，也不排除新的共同理想或更强解析机制。
+
+[实际边界共同理想](saturated-carry-20261018/BOUNDARY_VISIBILITY_ZH.md)把每处共同赋值准确写为 $u+o+\min(w,z)$，其中公共行因子对应 u，可见极点长度为 w，标量局部零点长度为 z。公共行饱和已包含于原约消，不能重复抵扣；实际亏秩及边界判据仍须全阶控制。完整定理、精确验证及尚未证明的充分净抵扣量见[本次研究补充](saturated-carry-20261018/REPORT_ZH.md)。
 
 <a id="saturated-complete-ledger"></a>
 
@@ -613,3 +629,4 @@ $$
 ## 其他已审计的迁移接口
 
 无限阶续推稿还证明：原始尾项递推在无限多个移动素数处有不可消去的极项，故不能用固定有限局部化中的有限种子 Laurent 表示覆盖整个序列；自然镜像对数伴随及指定周期加权指数级数也有显式坏系数和公分母增长下界。这些结论只限制报告定义的接法。它们没有证明个别子式、子列或不同递推无法额外约消，更没有给出原 BLOCKER 的分母下界。
+

@@ -1,6 +1,6 @@
 # 当前研究状态
 
-整理：2026-10-18；本地研究基线 `659c368`。source、自然矩阵／密集零点与体积路线的新增成果已统一整理；沿用已有本地运行结果，本次未复跑科学程序。主猜想仍未证明。本页只记当前结论，过程见[历史记录](../history/README.md)。
+整理：2026-10-18；线路③本次核查基线 `c1415b6`。其余路线沿用原有结果，饱和内部新增全有限处定理并重放五项精确证书。主猜想仍未证明。本页只记当前结论，过程见[历史记录](../history/README.md)。
 
 ## 目标与原主证明
 
@@ -14,7 +14,7 @@
 |---|---|---|
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 原初值、最终非零、局部算法、稀疏获胜阶限制；N=12 带内一重／二重约消质量必须至少约82.67%／65.34% | 这些渐近必要条件未排除无限稀疏子列；仍需同阶全部有限处及归一化成本 |
 | [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商强 Schur 率约7.437563；原 n=1 实例精确识别 cutoff 29 外全部分母范数，局部边界耦合判据 | 全阶 scalar 二次分母仍缺；必要 prime-mass 二择和所有新素数费用继续保留 |
-| [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 双变量界、质量必要条件与整数条带；公共行饱和核、1×1／2×2边界理想及块递推；固定商完整账本 | N12 成功子列须支付约4494.122046的二次补偿；固定 n=1 净证书仍大于1，缺同商无限子列充分约消 |
+| [饱和有理内部新商](routes/saturated-carry-20261018/REPORT_ZH.md) | 全有限处负 Smith 主项、精确实／算术账本；任意固定截断比例的完整源列清整与现有证书限制；边界共同理想的三项长度分解 | N12 成功子列必要补偿提高为约6274.166462；缺同商无限子列的充分净抵扣，完整猜想仍未证明 |
 | [全局 source 与完整 B 配对](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整 source 返回、规范 Euler 提升、反射相邻关系及无损共振滤波；完整 B 有限部公式，单反射对的数值评价；局部耦合新增 $(11,17),(11,19)$ 全指数家族 | 全部原方向的配对与认证、返回分量的算术 Taylor、合法整数 word、共同叶及 CDT 全费用 |
 | [辅助矩形与修正余切](routes/exact-continuation-20261004/README.md) | 矩形系统任意模数的完整核及有理基；m=105 核恰九维；实际 K21 无正定自伴内积的精确证书，K105 可逆 | 稳定性判据未覆盖范围的完整 corrected coupling；全模数实际系数单射性。辅助核不等于实际余切核，不排除非对称方法 |
 | [完整 Schur／Jacobi 算术](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、真实共同因子；tensor 同一原商的无截断精算与完整分母公式 | 固定关系方向的足够约消与本族全嵌入证书；十四个有限精算样本不提供无限估计 |
@@ -69,3 +69,4 @@ Hankel、一般滤波参数的二维 Mellin、合流矩、投影、primitive、�
 <a id="2026-10-04-已发布的完整辅助数研究"></a>
 
 - [历史登记](../history/docs/auxiliary-period-intake-2026-10-04.md#2026-10-04-已发布的完整辅助数研究)
+

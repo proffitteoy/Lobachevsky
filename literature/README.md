@@ -1,5 +1,11 @@
 # 文献导读与核查记录
 
+## 2026-10-18 饱和内部全有限处续推
+
+[线路③研究补充](../research/routes/saturated-carry-20261018/REPORT_ZH.md)证明原饱和内部的全部中央进位带负 Smith 谱及全有限处负质量主项，并给实际边界长度分解和任意固定截断比例的完整证书审查。双弧正弦实行列式主项已存在于末列证书 §9，本次仅复核并组合使用，不登记为首次证明。新推导经内部交叉复核，五项精确程序从交付目录重放；有限核验不替代正文的全阶论证。一般猜想仍未证明。
+
+本次实际查阅 NIST DLMF §18.5 与 §18.9 的正交多项式表示、递推规范；所用负 Smith 主项由显式 Legendre 系数、整格消元和中央二项式赋值直接证明，不归于 DLMF。已核查引用数据库中的既有 NIST 条目，不新增重复 BibTeX、外部 PDF 或文献优先权声明。原核心算术、连续 Hilbert、条带与核格稿均按基线 `c1415b65b05e3f5e670587fd0ad5226419b377ad` 读取，冻结数值证据保持原字节。
+
 ## 2026-10-18 本地成果的来源与复核边界
 
 新增10目录的正文及现存证据见[主题阅读目录](../research/structural-period/README.md#local-results-20261018)。本批整理沿用原报告所列仓库来源、方法来源和本地复核，不新增外部全文审读、文献优先权主张或BibTeX条目。各 `REVIEW_*.md` 所称“独立”是原记录描述的内部推理／程序路径，不升级为外部同行审稿；保存的审查时SHA只对其所绑定版本生效。
@@ -438,3 +444,4 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 项目 `research/status.md` 和 `proof/lemmas/05-denominator-ideal.md` 的Git blob分别匹配后续来源所列 `beeca847977123511c66d1b175a341cd1d4a236b`、`9a6d0f8bc2158e38f801dbe99e040bb45aaaa6c5`；先前报告／程序的SHA也匹配。已重读一般Smith公式与既有Bézout正则化的相应段落，明确复用而非登记为新定理。
 
 Dupont 2024 的混合Tate介绍与 Li Lai 2026-10-05 手稿只按提交所给HTML定位和范围保存，维护者本批未重新获取或审定这两篇全文，未借用其重大主定理。新一般公式的支撑是提交正文及内部审读；有限复算只检验所列参数和实现。详细版本指纹、核对结果及局限见[统一收据](../research/routes/schur-hankel-20261009/INTAKE_REPLAY.json)和[接入记录](../history/docs/schur-hankel-two-intake-2026-10-09.md)。本批未新增声称外部全文已审定的BibTeX条目。
+

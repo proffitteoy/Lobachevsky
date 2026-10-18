@@ -78,7 +78,9 @@ $$
 
 固定旧模型 $q=(1,-2),S=S_0+3D$ 的[有理证书](../routes/continuation-20261005/REPORT_READABLE_ZH.md#n12-certificates)取旧一变量与新双变量上界的较小值，保留 $C_n=433^{2n+1}$。[完整 $n=1,d=19$ 精算](../routes/mellin-constructions.md#saturated-exact-certificate)已得到364维原构造的商：$b_1=b_+b_-/4$，全部1102个整数残差为零；真实分母范数6467位，$\log N\mathfrak d_K(b_1)\approx14889.780630$，$\log\mathcal Q_1^{\rm sat}\approx14878.401709>0$。cutoff45外费用约14585.207900，两分块该部分互素。粗全阶上界约7140.466539仍未达门槛，固定阶精算不提供增长下界。原 $m=0$ 商、Jacobi/tensor 各自核算；接续责任见[同对象接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。
 
-[同商算术质量定理](../routes/mellin-constructions.md#saturated-arithmetic-mass)现将责任明确为 $H_{\mathrm{fin},n}+P_n+G_n\ge(2rw+\sum_\sigma\log c_\sigma)d_n^2+o(d_n^2)$：$P_n$ 为小素数正 Smith 质量，$G_n$ 为原完整行列式的大素数共同理想。全 N12 规范若达到临界解析率减去 $\eta>0$ 的分母目标，必须有 $P_n+G_n\ge(4494.122046\ldots+\eta)n^2+o_q(n^2)$。两项都保留，这是必要条件而非已获得抵扣；旧 $S_0+3D$ 对象另需约4558.387389的补偿系数。
+[全有限处负 Smith 定理](../routes/saturated-carry-20261018/LOCAL_SMITH_ZH.md)现给 $E_-(d)=4rw\log2\,d^2+O(d^{3/2}\log d)$，覆盖全部中央进位带并支付端点、小素数及固定坏集，不需要素数定理。结合仓库既有实平均主项，同一原商准确满足 $H_{\mathrm{fin},n}+P_n+G_n-H_{\mathrm{small},n}=\kappa_Wd_n^2+O(d_n^{3/2}\log d_n)$，其中 $\kappa_W=4rw\log2+\sum_\sigma I(W_\sigma)$。全 N12 规范的成功子列必要补偿提高为约 $6274.166462077529+\eta$，原约4494.122046是较弱首带下界；足量实际抵扣仍未证明。
+
+[截断比例和实际边界审查](../routes/saturated-carry-20261018/REPORT_ZH.md)补齐任意固定 $d=\tau n+O(1)$ 的新源列清整；现有固定列清整与逐列解析证书对所有合法固定参数均有正预算。局部共同理想准确包含未触及模、不可见模及标量零点费用，公共行因子不能重复扣除。固定内容可使小素数正质量增加二次主项，不能未经归一化就宣称 $P_n=O(n\log n)$。新增一般定理经内部交叉复核，五项精确程序重放通过；没有证明猜想或整个路线失败。
 
 [固定实例完整账本](../routes/mellin-constructions.md#saturated-complete-ledger)补齐两个内部 determinant 及真正共同理想：$p>45$ 的共同理想恰为单位，全部新素理想存活；$P_{\le45}=\log(2^{70}5^{12}11\cdot13^7\cdot23^4)\approx100.728075$。14个小素数包括分歧处，乘积公式由整数恒等式验收，不外推到全阶。[实际压缩缺陷](../routes/mellin-constructions.md#saturated-compression-defect)满足 $96n+8\le\operatorname{rank}E_{d_n}\le96n+40$，旧 $n=1$ 精确秩136；不能免费消公共 $S$，也不能用秩不超过 $2n+1$ 的内部修正覆盖整个缺陷。该秩不提供分母增长下界。
 
@@ -481,3 +483,4 @@ $\|R_Nq\|_2\ge\pi^2\sqrt3\,\|q\|_2/(10N)$ 只控制全向量。整数舍入给�
 <a id="15-r36实际frobenius层字段门槛与条件carry递归"></a>
 
 - [历史：15. R36：实际Frobenius层、字段门槛与条件carry递归](../../history/docs/structural-period-proof-map-2026-10-01.md#15-r36实际frobenius层字段门槛与条件carry递归)
+
