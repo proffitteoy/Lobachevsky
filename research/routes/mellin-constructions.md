@@ -216,6 +216,9 @@ $$
 
 一个足够而未证的算术输入是同一无界子列上 $\log N\mathfrak d_K(b_{n_j})\le(C_*-\varepsilon)n_j^2$，其中 $\varepsilon>0$ 可以依赖固定方向。较弱 $4\log2$ 门槛的初稿及定位纠正留在[历史记录](../../history/docs/structural-period-stage-notes-2026-10-03.md)。强率适用性不把 Brown 双线性共同模的费用变成这个 scalar 商的费用，也不自动覆盖一般 $m$。
 
+[2026-10-18 同商精化](bezout-mellin-20261018/REPORT_ZH.md)证明 $\log B_s\le-C_*n^2+(4-8/M)n\log n+O_{M,q}(n)$ 与原 $\log C_s=s\log c_0+O_{M,q}(\log n/n)$。故更弱的充分输入是同一子列上的
+$\log N\mathfrak d_K(b_{n_j})\le C_*n_j^2-(4-8/M+\varepsilon)n_j\log n_j$；这一完整分母上界尚未证明。该包保留全部有限处的外幂边界耦合公式，给原内部的精确位移与共享共振矩；三次小素数正质量的实际实例不属于可能零关系方向，不能据此否定关系专属估计。
+
 完整费用仍保留 $N\mathfrak d_K(\Gamma/\Delta)=|N\Delta|/N(\Gamma,\Delta)$，包括 $\Delta$ 分子在显示 cutoff 外产生的所有新素数。最新[上半素数带递归](../structural-period/mellin-upper-half-recursion-20261003/README.md)在原端点、坏素数条件下给
 
 $$

@@ -1,0 +1,233 @@
+{
+  "date": "2026-10-18",
+  "base_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "base_tree": "c2e6fea3624fd5cd3ff014ff9c8a7be18004a922",
+  "proof_status": "route 2 partial results; no complete scalar denominator upper bound and no proof of general Milnor conjecture B",
+  "package_files": [
+    {
+      "path": "research/routes/bezout-mellin-20261018/ANALYTIC_ZH.md",
+      "bytes": 16460,
+      "sha256": "7f5815b8c0bc45c2ce7e13359ce7420a50e0fd439a3301693ada70fca3b1c791",
+      "git_blob_sha": "ad04443c6e42d2d06e93adf5d18a9f84544da745"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/ARITHMETIC_ZH.md",
+      "bytes": 10374,
+      "sha256": "d2010e4a68323a97dd16a1cc4bd2aebf52d36da2bfbafe0b1bfd4f20b7a6a3b1",
+      "git_blob_sha": "1c2c6dd52ccda17beef963980c82c51b00f8413b"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/DISPLACEMENT_ZH.md",
+      "bytes": 9209,
+      "sha256": "02833c0003f88fe0d90c8e5be2ab2681f10b6c355946f5a2fb19518efcfecaeb",
+      "git_blob_sha": "6d9e3df72813347f30c67a5db1520bf4170576b2"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/REPORT_ZH.md",
+      "bytes": 9585,
+      "sha256": "c6aaa694f8acde2c1c75b2f0a095741ab3b876ab4112d9d96f5da0d476c8d9b2",
+      "git_blob_sha": "b71845867855a6864660df8231b4f289a82146e4"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/REVIEW.md",
+      "bytes": 3540,
+      "sha256": "dcf8b743c105b0af52470916a3feaa05c63ec36c23e7e58ee37e94deb4482c4b",
+      "git_blob_sha": "d12df6d0b848e615dfb5aa1a81392dc98dc68d74"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/SOURCES.md",
+      "bytes": 5660,
+      "sha256": "a2ae372732c8f5d38fce1d8f3cfd976d432c87b454c7c4698532855b7376ae91",
+      "git_blob_sha": "a6f9696398c29d8dec198923433fa7941c12e813"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/VALIDATION.json",
+      "bytes": 3672,
+      "sha256": "ac03c51ae070354ad0c642b982f1c4e96f5388eefd2b7818ae6eec53d3730484",
+      "git_blob_sha": "fcb4f57a0f131df8d21cb07fb965f0521cdecde6"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/analytic-results.json",
+      "bytes": 4132,
+      "sha256": "4df38d2180ca8769a6b99e615e587fcc37ce0716ba55d05d36c58a9933545774",
+      "git_blob_sha": "1f77e1fb88d4387e0b7c817afd910309f3f4a2df"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/arithmetic-results.json",
+      "bytes": 841,
+      "sha256": "1e35d7c8fbacac766e4368673a41db6a1f24acfea607de6c4a94a5249229c883",
+      "git_blob_sha": "c7ff7336a5173cf519f7f0863df42f411f999925"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/audit/REVIEW_ANALYTIC_VERIFIER.md",
+      "bytes": 2899,
+      "sha256": "d3961199e140aa79f5c916b4325d9e7cfdefd5a8108d3cf919d6da615fc49202",
+      "git_blob_sha": "36e4ec71e447f3bf8f87359c1f3ffa16367e564e"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/audit/REVIEW_ARITHMETIC_ANALYTIC.md",
+      "bytes": 4352,
+      "sha256": "524d89f6d0e5bd533c9bae7b30e66e938e2464ac67e73aeed3b42aaeef35c7cb",
+      "git_blob_sha": "f41e63daa707fe4d68481c08daaf423434226ab2"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/audit/REVIEW_ARITHMETIC_AND_DISPLACEMENT_BY_ANALYTIC.md",
+      "bytes": 3687,
+      "sha256": "60233259f53ca8a425a197a2074b0c16ed558829d39756e3dbbbf1d78b25a6f8",
+      "git_blob_sha": "7357281c83d7e90f391e1681f3cba03d1416ffa6"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/audit/REVIEW_INTEGRATED.md",
+      "bytes": 3360,
+      "sha256": "f43fe45656ac86e64f98db2de4e86944ddbf7c165cb8750a9a86526c38853aa4",
+      "git_blob_sha": "4986e488e30c15075c322ae5a4e77531a1ee9e10"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/check_analytic.py",
+      "bytes": 8632,
+      "sha256": "9d68050d4c7e6ba46a68d631162c8db205a5668577d8d083b7ffaefcf6a29cc5",
+      "git_blob_sha": "2a6ac57df898cc041f46855a85aba3abfa86892b"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/check_arithmetic.py",
+      "bytes": 7049,
+      "sha256": "babc4b65278cda772e123fbec964f7224579f5c3bedec68982f790e69611dc9c",
+      "git_blob_sha": "fe17651b127aed552e52685b229f56d597df3012"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/check_displacement.py",
+      "bytes": 6140,
+      "sha256": "e74dc385400005d657f29e0b3fe00da36453e31caaec6af17d3af8ea7f666669",
+      "git_blob_sha": "ecf781cbf9dc5cf80af84528dc009b425abe0ec8"
+    },
+    {
+      "path": "research/routes/bezout-mellin-20261018/displacement-results.json",
+      "bytes": 744,
+      "sha256": "994d519dbd1532f0cc300ea2f58d6f6e1cb4b9037c444cc0d81ebc9ca4759e69",
+      "git_blob_sha": "9b1365aacac83d00a9740fb70679a3a7c8880ff8"
+    }
+  ],
+  "navigation_changes": [
+    {
+      "path": "research/status.md",
+      "bytes": 14176,
+      "sha256": "5ae2b3927bb61a10ba28f573a9b7d09c7fa178548407e8bf329c2ac35f0b5cb3",
+      "git_blob_sha": "9bac5763126a8a7abdc245336148b80c91f71dba",
+      "base_blob_sha": "38d76d0a6680b23fa8a14a8b480f0f0e9316cd64"
+    },
+    {
+      "path": "research/routes/mellin-constructions.md",
+      "bytes": 43237,
+      "sha256": "de290e8584a038c5a96f2943bee7777455daf499b620d0ddd42a8068125de420",
+      "git_blob_sha": "9346dd78cb4b6516bb5d47a976e22e083e6416c4",
+      "base_blob_sha": "4a6551531e5ab78b3225175c0556efacdf0f0c9c"
+    },
+    {
+      "path": "research/structural-period/README.md",
+      "bytes": 102238,
+      "sha256": "3312edbcd6374ec70ce6a03272ba93e4e611703d243922bd5ca2ae66d3408ae9",
+      "git_blob_sha": "dac49343c5487686477bbc7dba90df2b5e652f94",
+      "base_blob_sha": "b904c14e99acbe70756137ef2d94c85b5c5619b4"
+    },
+    {
+      "path": "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+      "bytes": 61265,
+      "sha256": "1b3fcd00947ee57a188420955bda56724a6c48e1af522cd6a28ababdbe77968b",
+      "git_blob_sha": "1fa61cc25dce7dad6edd4d8edca94e55e324d55d",
+      "base_blob_sha": "e0aa9dec66cff54385f90ddbd969c365e24ecf4d"
+    },
+    {
+      "path": "docs/research-main-direction-action.md",
+      "bytes": 58694,
+      "sha256": "9c6235dbda9f871c4cc5b37680049be0fe8b6169a7af20a141903af1dbe4275f",
+      "git_blob_sha": "7b02e817ba3247e3a1d6eca9b3121577332df2f7",
+      "base_blob_sha": "46d016480cb3a940810b8fc51465cc8ec1d91148"
+    }
+  ],
+  "frozen_sources": [
+    {
+      "path": "proof/lemmas/01-rational-reduction.md",
+      "usage": "奇分母有理可逆约化与共同归一化",
+      "git_blob_sha": "a0e5cc793236c52d804f0ce3302915de85008b06",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/lemmas/01-rational-reduction.md"
+    },
+    {
+      "path": "experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md",
+      "usage": "全部偶 M 与非零 q 的原域 Bézout 正则化、有限矩与原商",
+      "git_blob_sha": "62d1b932b066cead9a5708ae66a9a6dffce1dafc",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md"
+    },
+    {
+      "path": "research/structural-period/BROWN_BIVARIATE_PERIOD_UNIT_SPACE_ZH.md",
+      "usage": "整可逆链基、原内部、周期配对与 Schur 对象",
+      "git_blob_sha": "e1fe3c68e6f5be04657146a7b75870de3aa9f23b",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/BROWN_BIVARIATE_PERIOD_UNIT_SPACE_ZH.md"
+    },
+    {
+      "path": "research/structural-period/BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md",
+      "usage": "既有精确 C* 主率、迹界、实际零周期嵌入计数",
+      "git_blob_sha": "86a97c6a2334057cd77c4baa079f97bef89e019d",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/BROWN_BIVARIATE_FULL_SCHUR_RATE_ZH.md"
+    },
+    {
+      "path": "research/structural-period/BROWN_BIVARIATE_FULL_SCHUR_RATE_REVIEW_ZH.md",
+      "usage": "既有主率的独立核对及准确前提",
+      "git_blob_sha": "96cee2c299a1b8ad7fea4ea2b956494f5e818c3b",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/BROWN_BIVARIATE_FULL_SCHUR_RATE_REVIEW_ZH.md"
+    },
+    {
+      "path": "research/structural-period/bezout-mellin-schur-20261003/SCHUR_QUOTIENT_CERTIFICATE_ZH.md",
+      "usage": "同一 scalar 的完全有理 B_s、C_s 与真实分母",
+      "git_blob_sha": "b6a5be13b2f42831cfb1066393c6a6c100791860",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/bezout-mellin-schur-20261003/SCHUR_QUOTIENT_CERTIFICATE_ZH.md"
+    },
+    {
+      "path": "research/structural-period/bezout-mellin-schur-20261003/PRIOR_SCHUR_RATE_COMPARISON_ZH.md",
+      "usage": "强率对原固定 m=0 商的逐项适用性",
+      "git_blob_sha": "0bdc26bf0865f50f30c5062d103924c4a35d7db6",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/bezout-mellin-schur-20261003/PRIOR_SCHUR_RATE_COMPARISON_ZH.md"
+    },
+    {
+      "path": "research/routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md",
+      "usage": "原 P、G 定义、必要三次质量转移、N12 可能关系范围及固定模数 PNT 来源",
+      "git_blob_sha": "a730fa35c269450bb8f392aa6974ca895ebecda8",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/normalized-prime-mass-20261004/NORMALIZED_PRIME_MASS_ALTERNATIVE_ZH.md"
+    },
+    {
+      "path": "research/structural-period/mellin-upper-half-recursion-20261003/ACTUAL_UPPER_HALF_TWO_LAYER_RECURSION_ZH.md",
+      "usage": "整个残数多项式、上半带真实两层 Smith 定理",
+      "git_blob_sha": "bd324aad4a35807ce540148b79d70e594c4bbaa9",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/mellin-upper-half-recursion-20261003/ACTUAL_UPPER_HALF_TWO_LAYER_RECURSION_ZH.md"
+    },
+    {
+      "path": "research/structural-period/mellin-compression-boundary-20261003/ACTUAL_MSTEP_FULL_RANK_COMPRESSION_DEFECT_ZH.md",
+      "usage": "参考 Cauchy 逆整性及实际满秩压缩缺陷",
+      "git_blob_sha": "ea1919163fb54993979e622f42889b39b08ff2be",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/mellin-compression-boundary-20261003/ACTUAL_MSTEP_FULL_RANK_COMPRESSION_DEFECT_ZH.md"
+    },
+    {
+      "path": "research/routes/mellin-constructions.md",
+      "usage": "冻结原商及已有一维边界局部耦合",
+      "git_blob_sha": "4a6551531e5ab78b3225175c0556efacdf0f0c9c",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/mellin-constructions.md"
+    },
+    {
+      "path": "research/routes/five-routes-20261005/REPORT_READABLE_ZH.md",
+      "usage": "原 M12、q=(1,-2) 正则化及有限 scalar 新素数证据",
+      "git_blob_sha": "9bef5a6b2e741f574905c6f0e3548310172a0c4a",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/five-routes-20261005/REPORT_READABLE_ZH.md"
+    }
+  ],
+  "assembly_checks": {
+    "baseline_navigation_blobs_match": true,
+    "original_gitignore_blob_matches": true,
+    "package_and_new_navigation_links_checked": 31,
+    "math_display_delimiters_balanced": true,
+    "unexpected_control_characters": 0,
+    "all_deliverable_paths_pass_git_check_ignore": true,
+    "ignored_probe_confirmed_original_rules_applied": true,
+    "changed_files_including_this_manifest": 23,
+    "proof_MAIN_and_BLOCKER_modified": false
+  },
+  "self_hash_policy": "MANIFEST.json intentionally excludes its own hash to avoid a circular fingerprint"
+}

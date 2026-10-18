@@ -51,6 +51,15 @@ $$
 
 因此一个足够但未证的输入是：对每个固定可能关系方向，存在 $\varepsilon>0$ 与同一无界子列，满足 $\log N\mathfrak d_K(b_{n_j})\le(C_*-\varepsilon)n_j^2$。详细可核对公式见[专用接口](../../docs/research-main-direction-action.md#mellin-schur-interface)。这里只沿用了已经核实属于该对象的解析率，没有移植其他 Brown 共同模的有限处费用。
 
+[2026-10-18 线路②精化](../routes/bezout-mellin-20261018/REPORT_ZH.md)对同一原商给出全阶上界 $\log B_s\le-C_*n^2+(4-8/M)n\log n+O_{M,q}(n)$，并将原 $\log C_s$ 的余项精化为 $\log C_s=s\log c_0+O_{M,q}(\log n/n)$。因此上述充分条件可以放宽为
+
+$$
+\log N\mathfrak d_K(b_{n_j})
+\le C_*n_j^2-(4-8/M+\varepsilon)n_j\log n_j.
+$$
+
+这一更弱的算术上界仍未证明。该包另给全部有限处的实际边界求和赋值公式，以及原内部秩恰为 $2n-2$ 的位移式；数据压缩没有变成完整分母上界。真正 Bézout 族中的三次小素数正质量实例只排除对所有合法方向的通用次三次估计，该实例自身已知不是可能的零关系。
+
 完整成本始终为 $N\mathfrak d_K(\Gamma/\Delta)=|N\Delta|/N(\Gamma,\Delta)$。$\Delta$ 分子在显示 cutoff 外产生的新素数不能删除。[上半带两层递归](mellin-upper-half-recursion-20261003/README.md)保留两个实际整余块的行列式赋值差；较小原 $\Gamma$ 为单位才保证相应下界，异常余块、零类及更高层仍需核算。
 
 [平方压缩边界](mellin-compression-boundary-20261003/README.md)证明实际正权的平方压缩缺陷正定、满秩 $n^2$。参考 Cauchy 逆的分母只含 $M$ 的素因子，但这一性质不能传递给实际加权张量；参考 Jacobi 的线性秩修正不能原样移植。它不排除低位移秩、其他分解或真实约消，也不控制特征值大小。
