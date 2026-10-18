@@ -1,5 +1,13 @@
 # 文献导读与核查记录
 
+## 2026-10-18 本地成果的来源与复核边界
+
+新增10目录的正文及现存证据见[主题阅读目录](../research/structural-period/README.md#local-results-20261018)。本批整理沿用原报告所列仓库来源、方法来源和本地复核，不新增外部全文审读、文献优先权主张或BibTeX条目。各 `REVIEW_*.md` 所称“独立”是原记录描述的内部推理／程序路径，不升级为外部同行审稿；保存的审查时SHA只对其所绑定版本生效。
+
+N12 的二／三阶、四阶与任意阶块是同一自然矩阵的逐步发展；密集零点平方稿之后的半周期全处界及非零性在后续算术前沿稿交付。旧复核对当时缺项的描述保留为版本事实，不用来否定后续证明。体积的特殊值来源与正矩方法仍按原稿使用；source的修复限制、原芽算术和半整数交织分属不同对象。
+
+本次静态核对41条可解析版本绑定，36条匹配、5条指向较早source稿／脚本；另记录探针47项v2缺件与现存43项结果的区别。没有用重写SHA、改原结果或重新运行来消除版本差异。具体指纹和出处见[整理清单](../history/docs/local-research-organization-2026-10-18.json)与[证据边界](../history/docs/local-research-organization-2026-10-18.md#evidence-boundary)。
+
 **2026-10-06 本地 source 三轮贡献：** [前置连接](../research/routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#sources)、[完整返回](../research/routes/full-source-return-20261006/REPORT_READABLE_ZH.md#sources)、[滤波与有限部公式](../research/routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#sources)和[限定输入评价](../research/routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md#sources)继承固定提交 `995355a` 的原核、source 更新、三矩实现及 adjoint 规范。七份前置仓库来源与固定提交一致（仅工作区换行不同），手工 witness 的完整3×5原块经符号比较。DLMF §§5.4、5.5、5.11、5.15、16.8及24.4是原稿背景来源；本轮未新增外部全文审读、独立优先权调查或 BibTeX 条目。新增公式的证明归属提交正文，有限重跑只覆盖所列程序范围；详情见[接入记录](../history/docs/source-three-intake-2026-10-06.md)。
 
 

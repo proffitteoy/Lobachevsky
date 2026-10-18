@@ -1,0 +1,94 @@
+{
+  "status": "passed",
+  "scope": "finite exact identities and local reductions only",
+  "python": "3.12.0rc3",
+  "sympy": "1.14.0",
+  "partial_fraction_checks": 4,
+  "cases": [
+    {
+      "p": 73,
+      "n": 3,
+      "q": [
+        1,
+        2
+      ],
+      "integer_clearer_checked": true,
+      "branches": [
+        {
+          "sqrt3": 21,
+          "scaled_determinant_mod_p": 9,
+          "determinant_valuation": -6
+        },
+        {
+          "sqrt3": 52,
+          "scaled_determinant_mod_p": 9,
+          "determinant_valuation": -6
+        }
+      ]
+    },
+    {
+      "p": 73,
+      "n": 3,
+      "q": [
+        1,
+        -2
+      ],
+      "integer_clearer_checked": true,
+      "branches": [
+        {
+          "sqrt3": 21,
+          "scaled_determinant_mod_p": 24,
+          "determinant_valuation": -6
+        },
+        {
+          "sqrt3": 52,
+          "scaled_determinant_mod_p": 24,
+          "determinant_valuation": -6
+        }
+      ]
+    },
+    {
+      "p": 97,
+      "n": 4,
+      "q": [
+        1,
+        2
+      ],
+      "integer_clearer_checked": true,
+      "branches": [
+        {
+          "sqrt3": 10,
+          "scaled_determinant_mod_p": 44,
+          "determinant_valuation": -8
+        },
+        {
+          "sqrt3": 87,
+          "scaled_determinant_mod_p": 44,
+          "determinant_valuation": -8
+        }
+      ]
+    },
+    {
+      "p": 97,
+      "n": 4,
+      "q": [
+        1,
+        -2
+      ],
+      "integer_clearer_checked": true,
+      "branches": [
+        {
+          "sqrt3": 10,
+          "scaled_determinant_mod_p": 70,
+          "determinant_valuation": -8
+        },
+        {
+          "sqrt3": 87,
+          "scaled_determinant_mod_p": 70,
+          "determinant_valuation": -8
+        }
+      ]
+    }
+  ],
+  "script_sha256": "291d3fef94de17c6f32f2480b932324b6e8ef1ae2e856ca08348132bd73f41b6"
+}

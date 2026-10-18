@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-09；接入前项目基线 `de37a18`。自然周期矩阵的完整 Schur 补、秩一递推、二重约消实例和二次必要门槛，以及具体 Hankel 压缩与穿孔域插值限制已接入并复算。此前 N12 非零子列、体积／regulator、source 和算术输入保持；主猜想仍未证明。 连续证明仍在 [MAIN](../proof/MAIN.md)，原缺口仍在 [BLOCKER](../proof/BLOCKER.md)，输出见[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-18；本地研究基线 `659c368`。source、自然矩阵／密集零点与体积路线的新增成果已统一整理；沿用已有本地运行结果，本次未复跑科学程序。主猜想仍未证明。连续证明见[MAIN](../proof/MAIN.md)，具体任务见[推进接口](../docs/research-main-direction-action.md)。
 
 ## 目标及已经建立的逻辑
 
@@ -11,6 +11,8 @@
 所有路线共用这一验收原则：误差、非零性、全部有限处成本必须属于同一个全局代数数和同一子列。只有代数数为零才能传播其共轭；指定实周期关系不能自动传播。一般代数系数 Fourier 变换也不保持目标实数族的有理维数。
 
 ## 当前具体推进位置
+
+当前完整正文和已有运行证据按[本地新增阅读目录](structural-period/README.md#local-results-20261018)连接。局部Schur更新、全周期双极点族、半周期整体导数与原Legendre压缩各用自己的对象和费用；原平方预算稿的半周期缺项由后续算术前沿稿补齐，不能将旧复核的范围当作对后稿的否定。source的结构、交织与未完成运输也分别记账；本次没有复跑或新增独立数学审定。
 
 原 Rodrigues 已取得获胜阶稀疏限制与同对归一化不变量，实际初值及 Newton 非零性已经补齐；原域 Mellin m=0 商已有强 Schur 率和 prime-mass 必要二择；全局 source closure 与规范源统一重构已完成；完整分布耦合在明确双奇素因子范围内给出原局部系数单射性。饱和有理内部的新商已在同一对象上组合继承 Schur 界与完整二次分母上界，仍需本商的充分约消或解析改善。新 Schur／Jacobi 族已给出完整分母上界，共同周期方法已推进到 trace／Wronskian 独立性和真实非零 moving x-Hankel。
 
@@ -36,10 +38,11 @@
 | [显式合流矩](routes/mellin-constructions.md) | 无需逐阶求逆的整系数族、全阶矩消去、误差与统一非零 | 真实完整求和额外约消，或突破当前一致范数证书的余项 |
 | [二维 Mellin 边界块](routes/mellin-constructions.md) | 原域周期保持正则化、共同理想成本、内部因子保留界和首层 Hankel 分解 | 较小 Smith 因子的全阶分布、正则化高度与全部有限处共同扣账 |
 | [整基联合投影](routes/cutoff-projection.md) | 固定维有理 Gram、独立分母及辅助逼近最终非零 | 同一子列上投影距离与真实理想公因子的联合增长估计 |
-| [N12 周期对齐行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) | 十二基块全部有理方向非零、有限例外外无限素数子列非零；同族实处与全有限处上界 | 同一子列的真实理想成本／解析净负预算，当前二次上界约22.780372仍为正 |
+| [N12 周期对齐行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) | 任意阶局部块非零；真实分母下界 $48/13$；整个逐项绝对值核方法的限制 | 须利用实际相位抵消或改变辅助构造，并证明同一对象的完整负预算 |
 | [一般自然周期矩阵](structural-period/ACTIVE_PROOF_MAP_ZH.md#natural-schur) | 全部固定方向首活跃指标、完整 Schur 恒等式、秩一／位移递推；真实二重约消及二次必要门槛 | 当前 Gram 证书下的无限子列线性阶约消与全部素数费用；有限实例不提供渐近频率 |
+| [密集零点／半周期整体导数](structural-period/ACTIVE_PROOF_MAP_ZH.md#dense-zero-hankel) | 同一原周期身份、全处局部界及明确参数下无限非零子列；两类现有平方证书均有障碍 | 本族更强解析界或真实局部内容；不把既有证书限制外推为所有构造失败 |
 | [Legendre 子空间压缩与穿孔插值](structural-period/ACTIVE_PROOF_MAP_ZH.md#hankel-punctured) | 原周期保持、换基不变量、Smith 完整费用；有限覆盖限制及有效路径界 | 新族无限子列非零与完整净量，或具有全插值／高度账本的新解析构造 |
-| [一般体积／regulator](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator) | 曲率非零、共同核、五项补偿、完整谱与全向量下界；整数符号／趋近构造 | 有理系数专属的指定体积坐标非零机制；变号、补偿与保零滤波限制保留 |
+| [一般体积／regulator](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator) | 共同核与完整谱；有限圆分乘积、增长阶滤波统一非零、二次幂采样整化；精确正矩 | 已整化非零辅助数的真实全共轭净估计；现有高度证书未获胜 |
 
 各行的具体输入、输出公式、程序函数和验收量在[推进接口](../docs/research-main-direction-action.md)。结构方法的当前状态由[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)统一维护，逐轮变化见[历史记录](../history/docs/structural-period-proof-map-2026-10-01.md)。这些候选未替换 MAIN；各自对象不同，不能把某族的解析率与另一族的理想成本拼接。
 
@@ -47,9 +50,11 @@
 
 ## N12 新行列式与一般体积／regulator 的当前定位
 
-[N12 周期对齐行列式](routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)是新 $A_n$，保持原固定有理关系；十二块的全部方向非零加有限例外排除给 $\Delta_{2p}$ 无限子列非零，完整实处／有限处净量现有二次上界约22.780372为正，未得到整数矛盾。上游 Catalan 48×48构造仅提供组织方法，不以其无理性为前提，也未替换 MAIN。
+[任意阶局部块证明](routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md)用 Abel 界、负定性和有理广义谱间隙，给全部可能关系方向的全大阶非零及 $\liminf n^{-2}\log N\mathfrak d(\det A_n)\ge48/13$。[真实四色 Cauchy 核](routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md)把实处衰减率严格提高到 $239/100$，仍低于新门槛；固定证书不能沿任何无限子列获胜。此前二至四阶精确证据及统一椭圆限制保留，原 Rodrigues 缺口未变。 [完整方法限制](routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md)用实际存在的正实单色项及密度 $6x^5$，经 Jensen 证明整个逐项逐点绝对值积分的能量高于 $-11/3$，与 $48/13$ 合账仍至少差 $1/39$。因此下一步须控制尚未取绝对值的实际相位抵消；该限制不推断实际行列式的下界。
 
 [一般体积](routes/general-volume-20261007/REPORT_READABLE_ZH.md)补齐共同正权代数核、曲率和五项补偿；曲率不排除二重零，变号方向排除统一同号，补偿带回原体积。[完整 regulator](routes/general-regulator-20261007/REPORT_READABLE_ZH.md)保留全导子／素数幂谱因子并给全向量下界；整数符号／双侧趋近排除覆盖全部方向的真闭锥与统一角间隙。原圆分类复体积实部模有理格已为零，没有新增约束。
+
+[有限圆分乘积与统一正矩](routes/volume-transforms-20261013/REPORT_ZH.md)进一步复用体积公式：中点乘积具有非零逆奇次首项，同域位移滤波具有允许增长阶的统一误差和非零定理。二次幂采样子族在适当素数阶经选择倒数后已完全整化；原体积关系下产生同一非零代数整数，待证其全部实共轭乘积的充分收缩。正矩递推及算子提供另一个接口，但不能省略代数修正或直接移植旧矩阵预算。2026-10-18 的本地核验不构成主猜想证明。
 
 普遍实方向保零的群代数滤波只能为有理标量，原有理核的 Galois 稳定仍是目标重述，依赖有理系数的其他机制继续开放。确切量词见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator)，待交付命题见[推进接口](../docs/research-main-direction-action.md#volume-regulator-interface)；有限严格区间验收未证明指定坐标单射。
 
@@ -83,11 +88,13 @@
 
 ## 原 source 的返回、完整配对与局部耦合
 
+对完整返回 $f=\operatorname{restore}(Ev_a)$，[原点差分重构定理](routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md)已排除非零的有理微分单值修复。该稿 §§6.1–6.3 转向原规范 $a_q$：固定多项式系数微分操作保持原 Taylor 算术及前缀分母指数率；全反射像的代数 Frobenius 输入把统一分离的待算量固定为 $L_{16}\varphi_B\ne0$。该判定、输出非零及全局预算未完成；其他投影分量仍需各自的算术下降。[双绕行探针的145阶递推](routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md)控制支撑随路径变化的增长，但其初始连接数据及候选顶边非零尚未确定，仍不能用于原周期无关性收尾。
+
 [统一重构与周期敏感投影](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)恢复原规范 value／参数导数源商，保留齐次周期方向。新增[前置 B 行](routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#b-row)只评价三维齐次 Taylor 扇区；[完整返回](routes/full-source-return-20261006/REPORT_READABLE_ZH.md)明确全部 source 分量并保留一般原 $d$ 的 Euler 核；[反射与无损滤波](routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#resonance-filter)在原 $\xi=2/3$ 通道消掉共振 Gamma／log 块，保持驱动、初值、高三矩与 scalar，滤后常数继续收费。
 
 [完整 B 有限部公式](routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#full-pairing)已经接通原 source 与实际目标行。[数值评价](routes/b-pairing-evaluation-20261006/REPORT_READABLE_ZH.md#scope)只覆盖 raw 单源及 $1/3,2/3$ 反射对，N12 的其余输入未评价。规范配对的实际 $d$ 交织不替换原 Taylor 阵列或 CDT 费用；设置间一致没有区间认证。一般方向的全局评价、算术 Taylor、合法整数 word 和负预算仍缺。
 
-[完整分布稳定性](routes/coupled-stability-20261004/THEOREM_ZH.md)及[事件分离](routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling)继续提供原 $d=2$ 局部首系数在明确双奇素因子范围内的全指数单射性。局部单射与上述全局配对承担不同责任，不能互相替代。饱和路线、完整理想及其固定实例费用不因这次连接进展失效。
+[完整分布稳定性](routes/coupled-stability-20261004/THEOREM_ZH.md)及[事件分离](routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling)继续提供原 $d=2$ 局部首系数在明确双奇素因子范围内的全指数单射性。[2026-10-13 相位回代](routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md)利用坏节点两条可用单位行的不同反馈质量，新增 $(11,17),(11,19)$ 的全部指数家族；$(11,13)$ 仍未覆盖。局部单射与上述全局配对承担不同责任，不能互相替代。饱和路线、完整理想及其固定实例费用不因这次连接进展失效。
 
 ## 共同周期、trace 与 moving Hankel 的接续关系
 

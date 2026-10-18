@@ -1,0 +1,167 @@
+{
+  "status": "passed",
+  "python": "3.12.0rc3",
+  "sympy": "1.14.0",
+  "checks": [
+    "source_indicial_identity",
+    "moment_indicial_identity",
+    "source_roots_1_0",
+    "source_roots_-1_1",
+    "euler_factor_identity",
+    "euler_degree_60",
+    "generic_B_Jordan_bounds",
+    "B_squared_bounds",
+    "realization_dimension_865",
+    "recurrence_degree_145",
+    "reversed_polynomial",
+    "recurrence_constant_one",
+    "support_and_top_m_0",
+    "support_and_top_m_1",
+    "support_and_top_m_2",
+    "support_and_top_m_3",
+    "support_and_top_m_4",
+    "support_and_top_m_5",
+    "support_and_top_m_6",
+    "support_and_top_m_7",
+    "support_and_top_m_8",
+    "support_and_top_m_9",
+    "support_and_top_m_10",
+    "support_and_top_m_11",
+    "support_and_top_m_12",
+    "raw_asymptotic_leading_1",
+    "raw_asymptotic_leading_2",
+    "raw_asymptotic_leading_3",
+    "raw_asymptotic_leading_4",
+    "raw_asymptotic_leading_5",
+    "raw_asymptotic_leading_6",
+    "raw_asymptotic_leading_7",
+    "raw_asymptotic_leading_8",
+    "actual_export_dimension_188",
+    "actual_16_residue_four_rows",
+    "actual_16_residue_square",
+    "actual_16_residue_rank_four",
+    "actual_moment_origin_indicial",
+    "actual_moment_infinity_indicial",
+    "actual_euler_exponents",
+    "finite_zero_bound_188L_7s_1519",
+    "actual_scalar_no_half_terms_below_5_over_2",
+    "actual_scalar_E_seed_nonzero"
+  ],
+  "check_count": 43,
+  "realization_dimension": 865,
+  "recurrence_order": 145,
+  "edge_polynomial_degree_bound": 5,
+  "source_sha256": {
+    "research/routes/source-probe-growth-20261013/verify_structure.py": "635e353d72c507e3cbeaf00c2bd46cabef2c6526f576f82187a4996b86a5b731",
+    "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md": "58e7baf4054bc358c814c4b9cb2a538c2aee8a725a3a954ae30b2fe13f82b3e9",
+    "research/structural-period/source-retraction-20261004/PROOF_ZH.md": "adc0a4cca32711bcf5c73535d73ab16e38a2f270446bf6a2228ca382384544d1",
+    "research/routes/source-probe-growth-20261013/PROOF_DRAFT_ZH.md": "56970cc548198ddb63880daa051788dbd75943b34be5a12b23f6fc6aab28ba94",
+    "research/routes/source-origin-repair-20261013/PROOF_DRAFT_ZH.md": "f5ca57d9a552f766d75a70121535cc5409dc86f2c1675c3c9c0ffb3f25d29bc2",
+    "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/full-companion-M3-d2.json": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+    "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/companion_d2.json": "9aee7de11d75dcc31c4541e1845989ebe011f92dabbcee57f49f79bc53dd4273"
+  },
+  "actual_export_residue": {
+    "dimension": 188,
+    "rank": 4,
+    "eigenvalue": "-33/2",
+    "nonzero_entries": 118,
+    "trace": "-66",
+    "active_rows_zero_based": [
+      82,
+      102,
+      123,
+      143
+    ]
+  },
+  "actual_local_frobenius": {
+    "state_exponent": "-33/2",
+    "state_terms": 27,
+    "scalar_output": "-81*state[12] = -M^4 theta^4 U_2 (M=3)",
+    "scalar_start_exponent": "5/2",
+    "seed_rows_zero_based": [
+      82,
+      102,
+      123,
+      143
+    ],
+    "q_coefficients_constant_one": [
+      "1",
+      "-8941788065/1556966864",
+      "17507642833/1556966864",
+      "-901111808/97310429",
+      "268435456/97310429"
+    ],
+    "polynomial_matrix_nonzero_counts": [
+      118,
+      847,
+      855,
+      855,
+      855
+    ],
+    "scalar_prefix_rank_lower_bound": 4,
+    "independent_scalar_indices_from_5_over_2": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "scalar_coefficients_from_5_over_2": [
+      [
+        "262144/575696351887531875",
+        "262144/8635445278312978125",
+        "4194304/575696351887531875",
+        "8388608/8635445278312978125"
+      ],
+      [
+        "224886784/181344350844572540625",
+        "8880128/108806610506743524375",
+        "3459776512/181344350844572540625",
+        "284164096/108806610506743524375"
+      ],
+      [
+        "1116256475619387392/476460807590120388745644309375",
+        "28470708798408704/186441185578742760813512990625",
+        "16325230633572007936/476460807590120388745644309375",
+        "1594410060398133248/329857482177775653746984521875"
+      ],
+      [
+        "158660901007815832600025124352/41310863579158434430722508887380764940625",
+        "2367776928716775883251851264/9533276210575023330166732820164791909375",
+        "2184735264444554207810184060928/41310863579158434430722508887380764940625",
+        "17398663358125923426280357888/2253319831590460059857591393857132633125"
+      ],
+      [
+        "214276671088573557897726953419926338776/36179800715235444420797803078086014304483404503125",
+        "4667371455969242504536980845645635048/12269671546905933325314037565611778764129154570625",
+        "35761174601922026013112359289364280124288/470337409298060777470371440015118185958284258540625",
+        "16295839841747523940284049007562181837568/1411012227894182332411114320045354557874852775621875"
+      ],
+      [
+        "2638958907269176408695362983350888763887397823098/294227582615632820081027440396407324608372682659154424359375",
+        "10613990498539234863237974531568385189252972421044/18536337704784867665104728744973661450327479007526728734640625",
+        "1326840868007920179875451656820901490585967987488/12482382292784422670104194441059704680355204718873218003125",
+        "313231313912696436770713670972362063484057184427328/18536337704784867665104728744973661450327479007526728734640625"
+      ],
+      [
+        "1783298713949469973869951912733546898270775868519150185356723/129872086138187339414369002855345338439113300435186254553684459329625000",
+        "2887708428801449619497236030149333382083810955295130874260427/3311738196523777155066409572811306130197389161097249491118953712905437500",
+        "345554099923825909190335368728914448872975295999496633165934/2319144395324773918113732193845452472127023222056897402744365345171875",
+        "268081493219417887223650079053235361375957196470551676135964/10752396741960315438527303807828916007134380393172887958178421145796875"
+      ],
+      [
+        "1020938275018857206617571747133965516572758258089507704157699826034094627/47025151704183446089254335549794742599809930892647519093623227705693042418657760000",
+        "284725355249205337909184990978351762560395440218664064174799974655502557/207463904577279909217298539190270923234455577467562584236573063407469304788196000000",
+        "15791460449847788066258792637750786743813580608371466735832791828857952231/73476799537786634514459899296554285312203017019761748583786293290145378779152750000",
+        "4186828825415173206596480622731733487073312591956234142182202564943187127/110215199306679951771689848944831427968304525529642622875679439935218068168729125000"
+      ]
+    ]
+  },
+  "finite_zero_test": {
+    "M": 3,
+    "d": 2,
+    "last_scalar_index": "188*L + 7*s + 1519",
+    "last_state_index": "188*L + 7*s + 1538",
+    "scope": "Checks the arithmetic inputs and bound; the all-order implication uses PROOF_DRAFT_ZH.md section 6.3."
+  },
+  "scope": "Exact factors, generic Jordan upper bounds, recurrence transcription, finite coefficient checks, actual M=3,d=2 residues and local Frobenius seeds, and arithmetic inputs to a finite zero test. No full 865x865 matrix, global connection pairing, period-preserving annihilator, arithmetic budget or conjecture proof is certified."
+}

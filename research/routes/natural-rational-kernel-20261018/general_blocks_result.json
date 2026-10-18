@@ -1,0 +1,14 @@
+{
+  "claim": "all fixed block sizes nonzero except v=0,m=1; v=1,m=1 requires a != 0",
+  "proof_scope": "rational directions; possible relation directions have a != 0",
+  "arithmetic": "fractions.Fraction, assertions enabled",
+  "python": "3.12.0rc3",
+  "all_checks_passed": true,
+  "S14_bound": "13/1176",
+  "positive_generalized_eigenvalue_upper": "16/243",
+  "negative_generalized_eigenvalue_absolute_lower": "3/20",
+  "liminf_denominator_rate": "48/13",
+  "gap_over_fixed_analytic_certificate": "1693/1300",
+  "proof_sha256": "e0fefd300855d167ef07ff619d7d3789318f9928e9b13e82d62d51f1211cfcad",
+  "check_sha256": "37db411199b7b1aae557c5abe883d188f3f7710e174a2bd6dfccc250aa7b574f"
+}

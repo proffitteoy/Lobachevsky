@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "scope": "finite exact checks; global conclusions require the report proofs",
+  "python": "3.12.0rc3",
+  "sympy": "1.14.0",
+  "parameter_cases": 240,
+  "local_cases": {
+    "p_le_a": 183,
+    "a_lt_p_le_half_Ma": 1654,
+    "half_Ma_lt_p": 1958
+  },
+  "exp4_partial_sum": "16319/315",
+  "strict_rational_gap": "60041/20160",
+  "half_period_derivative_checks": 9,
+  "script_sha256": "f230c7aff332c053b1af68345cd964eb4e9751ce2ba163dbdeb6340fc94e79be"
+}

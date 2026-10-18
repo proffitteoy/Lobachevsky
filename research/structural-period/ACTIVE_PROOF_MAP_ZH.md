@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-09；接入前项目基线 `de37a18`。自然周期矩阵的完整 Schur 补、秩一递推、二重约消实例和二次必要门槛，以及具体 Hankel 压缩与穿孔域插值限制已接入并复算。此前 N12 非零子列、体积／regulator、source 和算术输入保持；主猜想仍未证明。 本页按对象维护，连续证明仍在 [MAIN](../../proof/MAIN.md)，原缺口仍在 [BLOCKER](../../proof/BLOCKER.md)，证据见[主题目录](README.md)，过程见[历史记录](../../history/README.md)。
+整理：2026-10-18；本地研究基线 `659c368`。source、自然矩阵／密集零点与体积路线的新增成果已统一整理；沿用已有本地运行结果，本次未复跑科学程序。主猜想仍未证明。本页按对象维护，证据见[主题目录](README.md)，唯一主线仍在[MAIN](../../proof/MAIN.md)。
 
 ## 阅读顺序
 
@@ -100,6 +100,14 @@ $$
 
 ### 原返回、三维 B 行与完整有限部配对
 
+[原点差分重构](../routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md)在全部原固定 $M,q,d$ 上给出 $D_M f=-2E H_M(\Omega_M)\Delta_Mf$，其中 $f=\operatorname{restore}(Ev_a)$、$\Delta_M=(B_0^{2M}-I)^{10}$。故任何有理系数微分算子的原点单值输出必为零；这个完整返回的非零微分修复不再是开放接口。原 $a_q$ 或保周期分量不由此被排除。
+
+同稿 §§6.1–6.3 已给原 $a_q$ 经固定 $P\in K[z,\theta]$ 处理的 Taylor 算术和前缀分母控制，正向目标为 $Pf=0$ 且 $P\varphi_B\ne0$。完整连接在 $1/16$ 的残基满足 $A_0^2=-(33/2)A_0$，由此明确全反射像的代数 Frobenius 初值及其 $K(z)$ 最小共同消去子 $L_{16}$ 的输入；现有188维连接的精确残基检查只验证实际样例。该 `M3-d2` 输入的固定次数候选消去子可用显式有限前缀认证，候选算子仍未求得。$L_{16}\varphi_B\ne0$ 尚未判定，$Pa_q\ne0$、全局可用叶和完整预算也未证明。
+
+同稿 §6.4 已在指定 ambient derivative 半整数扇区证明 $d=8$ 到 $d=2$ 的严格交织，并保留原 $-81\theta^4U_2$ 恢复输出；这不是全局B配对的非零认证。[实际92维区间运输输入](../routes/source-origin-repair-20261013/UNIFORM_ORBIT_COMPUTATION_ZH.md)及两个 reviewed 试跑均未绕完B；旧1024-bit试跑已被原作者排除出严格误差证据。探针[现存43项结构证据](../routes/source-probe-growth-20261013/structure_checks_20261018.json)属于较早稿／脚本，原稿声称的47项v2未附，不能替代实际 seed 或全局连接数据。本次只整理这些本地证据，未复跑。
+
+[随原点双绕行变化的探针](../routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md)保留整个、奇、1周期性。完整865维实现的分层谱给 $R_w(X)=(X-1)^{128}(X+1)^5(X-w)^6(X-w^{-1})^6$，从而仅需145个初始探针确定递推，Fourier 支撑斜率至多一，候选顶边为次数至多5的多项式。初始支撑、实际连接系数及顶边非零尚未评价；全词齐次盲区、整数 word 和 CDT 全费用继续保留。精确程序只核对谱因素、递推与有限系数，未建立一般非零性。
+
 [前置证明](../routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#b-row)在原 $d=2$、零常数齐次 Taylor 扇区的有理初值基 $(V_B,V_1,V_3)$ 上给出规范 B 行 $(1,2\zeta(3),4\zeta(5))$，初值 determinant 为 $3826375200/7$。这不是整个63维齐次实现或完整带源系统的行。[实际参数原点返回](../routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#scalar-return)给 $[\xi^4]H_2$ 的最高项 $-5\log^3z/(48z)$；$\xi=0$ 是延拓参数点，不能将它说成每个 primitive 样本的反例。实际有限 Fourier 行满足两矩约束，含 $\sin(2\pi\xi)(1-\cos(2\pi\xi))^2$；剩余多项式、系数域和 cutoff 未评价。
 
 [完整 source 返回](../routes/full-source-return-20261006/REPORT_READABLE_ZH.md#full-return)在 $2\le d\le5$ 明确六个偶整数 Frobenius 分量和四个分数分量；任意原固定 $d\ge2$ 通过下限1的规范 Euler 积分提升，完整 Euler 核不删。$\xi=2/3$ 的六阶零与 Gamma 极点约消后保留非零 $K_d x^{-1/3}$，其参数导数含 $K_d x^{-1/3}(L_d-\log x/2)$。返回 source 不等于完整目标行，Gamma／polygamma 常数尚无原数域结论。
@@ -157,7 +165,9 @@ $$
 
 完整无穷反馈满足 $\|\pi_U(R_N-I)H\|_\infty\le\beta_{p,r}\varepsilon$；$\beta<1$ 给 $h\le7\eta/(1-\beta)$，原有理余切核等价与反射条件使 $\eta=0\Rightarrow q=0$。因 $\beta\le7\delta$，旧范围全部保留。新增三对的简单有理上界依次为 $859/880,62/63,709/756<1$，覆盖 $(11,23),(13,17),(13,19)$ 的全部指数。
 
-在 $p<r,p\ge11$ 中剩余 $(11,13),(11,17),(11,19)$；含3、5、7、更多奇素因子和奇导子仍不被此证明覆盖。常数7在原未加 primitive 限制矩形类中可取等，事件分离没有改变它。判据失败不等于实际有核，局部单射也不替代原周期行和 saddle 配对。详见[专用接口](../../docs/research-main-direction-action.md#coupled-stability-interface)。
+2026-10-13 的[好／坏节点相位回代](../routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md)进一步使用坏节点两条可用单位行的精确事件质量，在同一完整算子上得到 $\kappa_{11,17}\approx0.9383022221<1$、$\kappa_{11,19}\approx0.8916005005<1$；严格比较由有理数正差承担，覆盖两对的全部 $e,a,b\ge1$。推导给出非零输出下的量化稳定性，程序核验完整周期质量及剩余类身份；尚无外部独立数学审稿。
+
+在 $p<r,p\ge11$ 中剩余 $(11,13)$，其新判据仍大于1；含3、5、7、更多奇素因子和奇导子仍不被这些证明覆盖。常数7在原未加 primitive 限制矩形类中可取等，回代利用特殊反馈相位，没有否定原最优性。判据失败不等于实际有核，局部单射也不替代原周期行和 saddle 配对。详见[专用接口](../../docs/research-main-direction-action.md#coupled-stability-interface)。
 
 ### 全模数 source 重构与周期敏感分解
 
@@ -281,13 +291,17 @@ $\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直
 
 <a id="catalan-determinant"></a>
 
-## N12 周期对齐行列式：无限子列非零已建，完整预算仍缺
+## N12 周期对齐行列式：全大阶非零与明确证书的算术障碍
 
 [完整推导](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)固定 $q=(q_1,q_5)\in\mathbb Z^2\setminus\{0\}$、$K=\mathbb Q(\sqrt3)$、$a=q_1+q_5,b=q_1-q_5$ 和 $\xi_q=4(q_1\Lambda(\pi/12)+q_5\Lambda(5\pi/12))$。新 $A_n$ 的对角为 $-S_2(12r;q)$，非对角为 $(S_1(12s;q)-S_1(12r;q))/(12(s-r))$；$\Delta_n=\det A_n$，实际矩核 $M_n=A_n+\xi_qI$。这是新辅助族，不套用原 Rodrigues、residual 或 source 的 B 配对费用，不共轭指定实关系。
 
 [十二基块](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md#nonvanishing)的36个有理系数经精确核验；$\sqrt3$ 系数分离证明每块对**全部**非零有理方向非零。每个固定 $q$ 有可计算有限例外 $E(q)$；充分大 $p\equiv1\pmod{12}$ 且 $p\nmid E(q)$、$n=2p$ 时，两个 $\mathfrak p\mid p$ 均有 $v_{\mathfrak p}(\Delta_{2p})=-4p$，因此有无限非零子列。冻结检查中的四个模零分支保留，不能声称每个该同余类素数都通过。
 
-[同族预算](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md#complete-budget)在关系假设下给实处范数上界；$\log\det H_n=-\log4\,n^2+O(n\log n)$，全部有限处上界为 $\log N\mathfrak d(\Delta_n)\le145n^2/6+o(n^2)$。净量二次上界 $145/6-\log4\approx22.780372>0$ 未形成整数矛盾；上界过宽不是本族失败定理。单素数 $8p\log p$ 不替代全素数账本；截断 Catalan 核引入的 $J_{01}(1/2)$ 未被原关系控制。下一步见[专用接口](../../docs/research-main-direction-action.md#catalan-determinant-interface)。
+[原全素数推导](../routes/n12-full-certificate-20261013/REPORT_ZH.md)的一至三阶块给 $92/39$ 下界；[四阶 Bézout 证书](../routes/arithmetic-frontier-20261018/FOURTH_BLOCK_ZH.md)提高到 $35/13$。进一步的[任意阶局部块定理](../routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md)以 Abel 范数界和负定性处理 $v\ge2$，Schur 补处理 $v=0,m\ge2$，有理广义谱正负间隙处理 $v=1$。固定任意 $R$ 后，$n/R<p<12n/13$ 的全部素数、全部分支均有 $v_{\mathfrak p}(\Delta_n)=-2n$；先取 $n\to\infty$ 再取 $R\to\infty$，得到 $\liminf n^{-2}\log N\mathfrak d(\Delta_n)\ge48/13$。坏素数集可依赖 $R,q$；没有交换两个极限。所有充分大阶仍非零。
+
+[旧统一椭圆证书](../routes/n12-full-certificate-20261013/ANALYTIC_KERNEL_ZH.md)的极限率约1.875312。[真实四色核](../routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md)保持混色 Cauchy 行列式，利用第一矩惩罚和有理平方对偶，将实处率严格提高到 $239/100$；[精确常数证书](../routes/natural-rational-kernel-20261018/result.json)及[内部复核](../routes/natural-rational-kernel-20261018/REVIEW_20261018_READABLE.md)已通过。但 $48/13-239/100=1693/1300>0$，故这套固定证书仍不能沿任何无限子列获胜。任意阶块另经[内部数学复核](../routes/arithmetic-frontier-20261018/GENERAL_BLOCKS_REVIEW_ZH.md)；原二至三阶证据保持冻结。[专用接口](../../docs/research-main-direction-action.md#catalan-determinant-interface)据此调整；主猜想及原 Rodrigues 缺口保持。
+
+[整个绝对值方法的限制](../routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md)进一步取正实单色、两侧密度 $6x^5$，精算 $E_1=-38/15$、$E_{12}=-3+2\log2$，得到真实能量 $>-11/3$。该颜色在每个可能关系方向均出现；由有界密度和 Jensen 得逐项逐点绝对值积分和本身的同一下界，故完整证书的对数二次系数至少为 $48/13-11/3=1/39>0$。[内部复核及共轭补充](../routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_READABLE_ZH.md)另证实际 $\log|\det\sigma(A_n)|=O_q(n)$ 的双边界，故即使用共轭精确值也无法弥补这一差额。这排除继续仅优化此无抵消能量的方法；原积分与颜色项的相位抵消仍未控制。
 
 <a id="natural-schur"></a>
 
@@ -305,6 +319,8 @@ v_{\mathfrak p}(\det A_n)=-2R_p+v_{\mathfrak p}(\det\mathscr S_{p,n}),\qquad
 $$
 
 相邻合法阶仅增加秩一项；位移秩至多2，但矩阵与生成向量仍随阶数增长。[二重约消](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md#double-cancellation)在 $M=10,q=(1,-1),n=32,p=181,\zeta\equiv46$ 上精确给 $\eta=2$、$v(\det A_{32})=-24$；第二层残量为 $143-10\equiv133$，完整整数代表行列式另给 $\det B_p/p^2\equiv47$。邻阶额外赋值为零，这不是无限族。
+
+[完整局部更新与持续一维核平方定律](../routes/natural-schur-local-20261013/REPORT_ZH.md)（2026-10-13，本地推导与内部复核）把递推提升为 $\mathscr S_{n+1}=\mathscr S_n-\delta^{-1}ww^{\mathsf T}$，其中 $\delta$ 为局部单位，无须补矩阵可逆。一维剩余核与 Cauchy 向量配对非零恰对应下一阶可逆；连续保持一维核时，固定基下的剩余标量满足 $r_{n+1}-r_n=(\lambda/\gamma)\epsilon^2$，系数为单位、$\epsilon\in p\mathcal O$。相邻约消赋值若不同，较小者必为正偶数；一重／至少二重的状态在这种连续段内保持。25个旧奇异分支、36次 $p^5$ 相邻更新及5个原始有理矩阵重建已验收；通用局部对照允许二重变三重，因此该定律不提供高层质量界。
 
 写 $\eta_{p,\mathfrak p}=v_{\mathfrak p}(\det\mathscr S_{p,n})$，在非零阶以全部剩余次数加权：
 
@@ -334,6 +350,12 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 
 一般周期级数没有特征乘性，各 $L$ 函数无零点不推出其组合无零点。CM 纯 Hodge 类不恢复混合扩张参数；完整群平均消掉奇部分，形式自由性不证明数值取值单射。这些[具体失败接口](../routes/five-routes-20261009/REPORT_READABLE_ZH.md)没有排除整个研究方向；待交付量见[压缩与插值接口](../../docs/research-main-direction-action.md#hankel-punctured-interface)。
 
+<a id="dense-zero-hankel"></a>
+
+### 密集零点与半周期整体导数
+
+[密集整数零点高矩族](../routes/dense-zero-hankel-20261013/REPORT_ZH.md)取 $a=An,b=Bn,d=Cn$、$sB+2C\le2A$，以全周期双极点保持原 $\xi_q$。正确规范化、falling-binomial 基全部素数粗整性及 mixed-minor 下界已给；首活跃指标 $\ell$ 满足 $(\ell+1)C+\ell B/M<A$ 时，明确素数子列上有 $v_{\mathfrak p}(J_n)=-2Cn$。主嵌入全局 majorant 未认证；[平方族全参数障碍](../routes/dense-budget-20261015/REPORT_READABLE_ZH.md)证明当前局部／仿射-sech证书不能通过调整合法平方参数获胜。[半周期整体导数族](../routes/arithmetic-frontier-20261018/REPORT_ZH.md)的 rank-one Cauchy–Binet 全处界与明确条件下的无限非零子列现已补齐；其现有平方证书全参数二次费用严格为正。直接半周期 Gram 的一次周期系数矩阵有惯性 $(o,o,e-o)$，消去该周期的子空间维数至多 $\lceil m/2\rceil$；N12 可能关系方向的该周期非零，故截止量没有免费减半。它们与旧 Legendre 子空间分别记账。
+
 <a id="volume-regulator"></a>
 
 ## 一般体积／regulator：结构输入已建，指定坐标算术仍缺
@@ -352,6 +374,14 @@ $$
 $P_q(2+X)$ 非零系数同号是**一个方向**的充分非零证书。任取两个不同 primitive 下标存在无限整数方向使核在 $[2,\infty)$ 变号，排除全部方向统一同号接法，不给零体积反例。有符号独立径向 Hessian 对混合 $q$ 为鞍点，不满足 Casson–Rivin 正向角结构严格凹性的条件。
 
 [原径向链](../routes/general-volume-20261007/REPORT_READABLE_ZH.md#bloch-boundary)在 $F(t)^\times$ 未取 Steinberg 商的有理外平方中有边界 $t\wedge\prod_a(1-t\zeta_N^a)^{q_a}$；赋值逐项读出 $q_b$，非零方向不闭合。[五项补偿](../routes/general-volume-20261007/REPORT_READABLE_ZH.md#five-term-compensation) $[tz]-[t]+[tc_z]-[c_z]=[z]$、$c_z=(1-z)/(1-tz)$ 恢复有理化零边界，也带回 $C_q(t)=2\Xi_N(q)-V_q(-\log t)$ 的完整体积。不能丢弃补偿，尚未构造正向完备流形。
+
+### 有限圆分乘积与统一正矩（2026-10-18 核验）
+
+[同体积变换](../routes/volume-transforms-20261013/REPORT_ZH.md)给全正圆分乘积 $\alpha_m$ 与整数消项 $\beta_m$，在原关系下分别具有非零的 $m^{-1}$、$m^{-3}$ 首项及显式余项。素数子列的真实分母理想已精确识别；直接相对范数及真正下降到原域的共轭整数单项式会丢掉新增单位通道。固定共轭的内部零点常数不能省略，完整 regulator 还给另一个指数增长共轭。
+
+[同域位移滤波](../routes/volume-transforms-20261013/REPORT_ZH.md#same-conductor-filter)进一步给允许增长阶的统一误差；[统一非零定理](../routes/volume-transforms-20261013/REPORT_ZH.md#growing-order-nonzero)证明固定 $N,q$ 下所有 $m\ge1$、$J+1\ge L_0(N,q)$ 都满足关系假设下 $\Gamma_{J,m}\ne1$。取 $n=J+1=2^s$，在适当素数子列上选择该数或倒数，得到真正的非零代数整数 $Z_{n,p}-1$，全部有限处分母已经消除。其环境域为 $\mathbb Q(\zeta_{2nNp})^+$；剩余接口是[同一对象的真实全共轭乘积](../routes/volume-transforms-20261013/REPORT_ZH.md#filtered-norm-target)，当前逐因子高度证书仍大于 1。没有把新的整数判据视为主猜想完成。
+
+同报告的 $x=\operatorname{sech}u$ 换元给共同正 Stieltjes 权，矩满足 $k m_k=(k-1)m_{k-2}-1/(k-1)$、$m_0=2G,m_1=\log2$。算子 $\mathcal T[P]=x(1-x^2)P'+(1-2x^2)P$ 的权积分精确为 $\int P\in K$，提供两个固定常数通道的消去接口。正矩条目本身不属于已知代数数域；当 $\sum q_a(N-2a)=0$ 时，这种加法修正不能把原核变成非负非零函数。尚未接通同一辅助数的整数矛盾。
 
 ### 完整谱、整数方向与复体积
 

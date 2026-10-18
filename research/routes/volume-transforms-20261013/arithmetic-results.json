@@ -1,0 +1,172 @@
+{
+  "status": "finite_checks_passed_general_conjecture_unproved",
+  "environment": {
+    "python": "3.12.0rc3",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "platform": "Windows-11-10.0.26100-SP0"
+  },
+  "later_arithmetic": {
+    "scope": "finite exact verification of the general ideal and operator proofs",
+    "prime_unit_cases": [
+      {
+        "N": 4,
+        "m0": 1,
+        "prime": 5,
+        "noncentral_unit_factors": 4,
+        "exactly_recovered_base_factors": 1
+      },
+      {
+        "N": 4,
+        "m0": 2,
+        "prime": 5,
+        "noncentral_unit_factors": 8,
+        "exactly_recovered_base_factors": 2
+      },
+      {
+        "N": 6,
+        "m0": 1,
+        "prime": 7,
+        "noncentral_unit_factors": 6,
+        "exactly_recovered_base_factors": 1
+      },
+      {
+        "N": 6,
+        "m0": 2,
+        "prime": 7,
+        "noncentral_unit_factors": 12,
+        "exactly_recovered_base_factors": 2
+      },
+      {
+        "N": 8,
+        "m0": 1,
+        "prime": 11,
+        "noncentral_unit_factors": 20,
+        "exactly_recovered_base_factors": 2
+      },
+      {
+        "N": 8,
+        "m0": 2,
+        "prime": 11,
+        "noncentral_unit_factors": 40,
+        "exactly_recovered_base_factors": 4
+      },
+      {
+        "N": 10,
+        "m0": 1,
+        "prime": 11,
+        "noncentral_unit_factors": 20,
+        "exactly_recovered_base_factors": 2
+      },
+      {
+        "N": 10,
+        "m0": 2,
+        "prime": 11,
+        "noncentral_unit_factors": 40,
+        "exactly_recovered_base_factors": 4
+      },
+      {
+        "N": 12,
+        "m0": 1,
+        "prime": 13,
+        "noncentral_unit_factors": 24,
+        "exactly_recovered_base_factors": 2
+      },
+      {
+        "N": 12,
+        "m0": 2,
+        "prime": 13,
+        "noncentral_unit_factors": 48,
+        "exactly_recovered_base_factors": 4
+      },
+      {
+        "N": 18,
+        "m0": 1,
+        "prime": 19,
+        "noncentral_unit_factors": 54,
+        "exactly_recovered_base_factors": 3
+      },
+      {
+        "N": 18,
+        "m0": 2,
+        "prime": 19,
+        "noncentral_unit_factors": 108,
+        "exactly_recovered_base_factors": 6
+      },
+      {
+        "N": 20,
+        "m0": 1,
+        "prime": 23,
+        "noncentral_unit_factors": 88,
+        "exactly_recovered_base_factors": 4
+      },
+      {
+        "N": 20,
+        "m0": 2,
+        "prime": 23,
+        "noncentral_unit_factors": 176,
+        "exactly_recovered_base_factors": 8
+      }
+    ],
+    "relative_norm_cases": [
+      {
+        "N": 4,
+        "prime": 7,
+        "q": [
+          1
+        ],
+        "ambient_cyclotomic_degree": 24,
+        "unit_and_inverse_integral": true,
+        "relative_automorphisms": [
+          1,
+          9,
+          17,
+          25,
+          33,
+          41
+        ],
+        "relative_unit_norm_exactly_one": true,
+        "true_denominator_norm_from_proved_ideal_formula": "64"
+      },
+      {
+        "N": 6,
+        "prime": 11,
+        "q": [
+          1
+        ],
+        "ambient_cyclotomic_degree": 40,
+        "unit_and_inverse_integral": true,
+        "relative_automorphisms": [
+          1,
+          13,
+          25,
+          37,
+          49,
+          61,
+          73,
+          85,
+          97,
+          109
+        ],
+        "relative_unit_norm_exactly_one": true,
+        "true_denominator_norm_from_proved_ideal_formula": "1048576"
+      }
+    ],
+    "positive_gram_scalar_example": {
+      "N": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "bernstein_coefficients": [
+        "1",
+        "3*sqrt(3)/8 + 1",
+        "1/12 + 3*sqrt(3)/4",
+        "-7/4 + 9*sqrt(3)/8",
+        "-3/2 + 3*sqrt(3)/2"
+      ],
+      "retained_additive_algebraic_cost": 1
+    },
+    "rational_derivative_correction_exact": true
+  }
+}

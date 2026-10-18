@@ -18,3 +18,13 @@
 /research/routes/general-regulator-20261007/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/five-routes-20261009/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/schur-hankel-20261009/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/arithmetic-frontier-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/coupled-feedback-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/dense-budget-20261015/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/dense-zero-hankel-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/n12-full-certificate-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/natural-rational-kernel-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/natural-schur-local-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/source-origin-repair-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/source-probe-growth-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/volume-transforms-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

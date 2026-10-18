@@ -6,10 +6,13 @@
 
 <a id="当前与历史的分界2026-10-07-整理"></a>
 
-## 当前与历史的分界（2026-10-09 整理）
+<a id="当前与历史的分界2026-10-09-整理"></a>
 
-当前阅读层已同步至 2026-10-09（接入前项目基线 `de37a18`，新增自然矩阵 Schur 约消、Hankel 压缩和穿孔插值，既有输入保持）；现行结论按对象维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文时态属于相应历史阶段。
+## 当前与历史的分界（2026-10-18 整理）
 
+当前阅读层已同步至2026-10-18（本地研究基线 `659c368`）。本次只整理既有本地成果，不复跑；现行结论按对象维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文保留原日期与当时状态。
+
+- [2026-10-18 本地新增成果整理](docs/local-research-organization-2026-10-18.md)：10组52原件、9阅读版、静态来源与版本边界；未复跑科学程序。
 - [2026-10-09 新两轮接入](docs/schur-hankel-two-intake-2026-10-09.md)：完整 Schur 补、二重约消、228压缩算例与受限插值；26项覆盖、完整重建、全文、恢复及输入退役。
 - [2026-10-07 新三轮接入](docs/general-three-intake-2026-10-07.md)：N12 新辅助族、一般体积与 regulator；29项覆盖、生成／验收、来源、阅读稿和输入退役。
 - [2026-10-06 source 三轮接入](docs/source-three-intake-2026-10-06.md)：必要前置、完整返回、滤波与完整 B 公式、限定输入评价；来源、719项精确检查和重复容器退役。

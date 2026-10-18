@@ -1,0 +1,1063 @@
+{
+  "date": "2026-10-18",
+  "baseline_head": "659c36883c6c711a5364773a73490bda8a439524",
+  "scope": "organize existing local results and human-readable documentation",
+  "user_instruction": "those results were computed locally; no need to rerun",
+  "skills": [
+    "math-research-solve",
+    "technical-doc-writer",
+    "markdown-math-format"
+  ],
+  "scientific_replay_performed": false,
+  "scientific_programs_executed": [],
+  "recovery_replay_performed": false,
+  "external_literature_reaudited": false,
+  "assurance": "static documentation and evidence binding only; previous local runs and internal reviews retain original provenance and scope",
+  "protected": {
+    "proof/MAIN.md": {
+      "bytes": 9241,
+      "sha256": "1e8fb09b98863bbb12fe90604824f118429e8dfbf2618fcaa76d640f133da222"
+    },
+    "proof/BLOCKER.md": {
+      "bytes": 5733,
+      "sha256": "8d74a645751dbad2e8dda1b53f620384840254d01edcb0823ef2155c90daf6cf"
+    },
+    "猜想命题.md": {
+      "bytes": 3793,
+      "sha256": "bcaa5efc9f112b94ed4332870f7925a822f948079e81cafc7dff48c7ceaecb94"
+    },
+    ".git/index": {
+      "bytes": 429730,
+      "sha256": "af8d3cbd9cc41da6959ea1fda88d43ee97f4fda46834f2782c21cbca5918bbb1"
+    }
+  },
+  "initial_modified_entries": [
+    "README.md",
+    "research/status.md",
+    "research/methods-overview.md",
+    "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+    "docs/research-main-direction-action.md",
+    "research/structural-period/README.md"
+  ],
+  "originals": [
+    {
+      "path": "research/routes/arithmetic-frontier-20261018/FOURTH_BLOCK_ZH.md",
+      "bytes": 4632,
+      "sha256": "0b10d25dce58192cdeca7dbb061381d327b658f9ccf3e1c14d7c494d62273a69"
+    },
+    {
+      "path": "research/routes/arithmetic-frontier-20261018/GENERAL_BLOCKS_REVIEW_ZH.md",
+      "bytes": 5030,
+      "sha256": "3bfb4f29289a17a5a39228d1f761623158fa6145d1593f0887569c8d0173bb0b"
+    },
+    {
+      "path": "research/routes/arithmetic-frontier-20261018/REPORT_ZH.md",
+      "bytes": 13248,
+      "sha256": "a499c8f8b618ec039e2db5835834760dc95f5fd4350cc35739dd91833d4fd8b0"
+    },
+    {
+      "path": "research/routes/arithmetic-frontier-20261018/REVIEW_20261018.md",
+      "bytes": 6949,
+      "sha256": "e3a10cfa16bad891931ba5cacdd82ce74da8e2d5b93fb41ebf26b736069a96a5"
+    },
+    {
+      "path": "research/routes/arithmetic-frontier-20261018/check.py",
+      "bytes": 5328,
+      "sha256": "68f208604fd5a469c80426374e7cc65172701d58cfc07bfa4d003fe3dd6a1fc1"
+    },
+    {
+      "path": "research/routes/arithmetic-frontier-20261018/check_fourth_blocks.py",
+      "bytes": 3490,
+      "sha256": "ab732bf078a4121020e500ac862a1ecc98f68fdac6b3d5def0831015e26dc324"
+    },
+    {
+      "path": "research/routes/arithmetic-frontier-20261018/fourth_blocks.json",
+      "bytes": 13024,
+      "sha256": "e76b1f34f875908c2edc8837e8e88ee0c579fce6cc657268afa8a45eb83b13f6"
+    },
+    {
+      "path": "research/routes/arithmetic-frontier-20261018/result.json",
+      "bytes": 1935,
+      "sha256": "3c073b46dd4583b4f5a78fd48e941ca31a2c183b5c5d2d01c5444e1e98707f82"
+    },
+    {
+      "path": "research/routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md",
+      "bytes": 13099,
+      "sha256": "8f1a7459b077d86b99bb2f254e8fa2043cebf5c6c477c82b81343448cf87b4c3"
+    },
+    {
+      "path": "research/routes/coupled-feedback-20261013/exact_certificate.json",
+      "bytes": 3524,
+      "sha256": "7639f2fe5e9d4a42bc33deff6ccf0373744a101efd27c592afd008a6cd5daad9"
+    },
+    {
+      "path": "research/routes/coupled-feedback-20261013/verify_feedback.py",
+      "bytes": 7797,
+      "sha256": "2a3ff59dd9c79610dc997f459c947a80cd3e5b3b343d2c1c6606c950a3902bff"
+    },
+    {
+      "path": "research/routes/dense-budget-20261015/REPORT_ZH.md",
+      "bytes": 7827,
+      "sha256": "5feecb8710588e6cc9b1af87c658a7eab477cb9cf4c527f8f90cfa58bcfbc8e9"
+    },
+    {
+      "path": "research/routes/dense-budget-20261015/REVIEW_20261018.md",
+      "bytes": 7035,
+      "sha256": "33a0ee8f10ab0bb9236edd151a25592cec3cd974345e9e362ec2ae553b542964"
+    },
+    {
+      "path": "research/routes/dense-budget-20261015/check.py",
+      "bytes": 4485,
+      "sha256": "f230c7aff332c053b1af68345cd964eb4e9751ce2ba163dbdeb6340fc94e79be"
+    },
+    {
+      "path": "research/routes/dense-budget-20261015/result.json",
+      "bytes": 492,
+      "sha256": "9653bfcb5f13d6e8a9484e8d54f98a3f23112a8a13c1bf544382e85d262521dc"
+    },
+    {
+      "path": "research/routes/dense-zero-hankel-20261013/REPORT_ZH.md",
+      "bytes": 14198,
+      "sha256": "f0b662b6d4867392e080a7ba16553861c6b5cf009a39b28abb4609a2cc8d4f9d"
+    },
+    {
+      "path": "research/routes/dense-zero-hankel-20261013/check.py",
+      "bytes": 5724,
+      "sha256": "291d3fef94de17c6f32f2480b932324b6e8ef1ae2e856ca08348132bd73f41b6"
+    },
+    {
+      "path": "research/routes/dense-zero-hankel-20261013/result.json",
+      "bytes": 1961,
+      "sha256": "2d4f28b591f4171e98dbd64a49509f6ed8fcd29091b9057c0376b42cf3c487f2"
+    },
+    {
+      "path": "research/routes/n12-full-certificate-20261013/ANALYTIC_KERNEL_ZH.md",
+      "bytes": 8895,
+      "sha256": "ba9675d11f304027079f2b36ac93a8f41439ac187170331854b46c0d0d9fa5e2"
+    },
+    {
+      "path": "research/routes/n12-full-certificate-20261013/REPORT_ZH.md",
+      "bytes": 17619,
+      "sha256": "43e62c7a7bb9a834d34016a6995103598b6623edfd260dbba2e488c34e953b6b"
+    },
+    {
+      "path": "research/routes/n12-full-certificate-20261013/REVIEW_20261015.md",
+      "bytes": 6654,
+      "sha256": "2d763c273b6ab35d88078365920d2c6a05f2e0801d02dd310a9b09c807c08809"
+    },
+    {
+      "path": "research/routes/n12-full-certificate-20261013/check.py",
+      "bytes": 6758,
+      "sha256": "deb69e5697858f6aaa15fcfd7252d82c9825197ac7fa1cf6cf3607cd18d5c397"
+    },
+    {
+      "path": "research/routes/n12-full-certificate-20261013/result.json",
+      "bytes": 14973,
+      "sha256": "09af398be692b92f21a01e178b33515cb655f801e86a17a249b7a95c7ff4b9a4"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_ZH.md",
+      "bytes": 6741,
+      "sha256": "e0fefd300855d167ef07ff619d7d3789318f9928e9b13e82d62d51f1211cfcad"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_ZH.md",
+      "bytes": 6485,
+      "sha256": "16ae9829ea04acc7a59609ece7a06c5786bec5af8be2d5e7c48ac1f56c521433"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_ZH.md",
+      "bytes": 4545,
+      "sha256": "665be306b3a16dbd9ca260358f6019ad9694ae1a78893d009f1e62b9dfd5abb2"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/REPORT_ZH.md",
+      "bytes": 10520,
+      "sha256": "fa2fd50e21e6dae62c1e9c779482bcd95ad70a3910cc565049d4f4d24d2a98c8"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/REVIEW_20261018.md",
+      "bytes": 5394,
+      "sha256": "c0c194323fc7c372c5285f337980896fe9fb17510c0faf645ea11e50cc7c2da3"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/check.py",
+      "bytes": 3010,
+      "sha256": "4307f523c1683d4ef3f2750116055b9bf44d243ce428582803e8dfd220c3fd88"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/check_general_blocks.py",
+      "bytes": 2429,
+      "sha256": "37db411199b7b1aae557c5abe883d188f3f7710e174a2bd6dfccc250aa7b574f"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/check_method_limit.py",
+      "bytes": 2116,
+      "sha256": "2732abd5bbd91fc79c9aadad0aa0660d7c23155c815258088b8c165541166c53"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/general_blocks_result.json",
+      "bytes": 698,
+      "sha256": "4a4f5590ad4521400cac71e96fddbd0703d3f201d9804654fdcff0c6d0b8fb18"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/method_limit_result.json",
+      "bytes": 706,
+      "sha256": "36adf0f0a36b18330f3c8eae86a0b83c113bc4ac4378262188826c38fd806ed0"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/result.json",
+      "bytes": 2188,
+      "sha256": "1a2be6289433ad4871981e8a32931af3b2dbf31166ba8828d2fd26f2c8baba9d"
+    },
+    {
+      "path": "research/routes/natural-schur-local-20261013/REPORT_ZH.md",
+      "bytes": 15617,
+      "sha256": "752e0d4582f670750d0dc505cebe7a2499c97f2b2df86351d7b5ff04c9ca0046"
+    },
+    {
+      "path": "research/routes/natural-schur-local-20261013/check.py",
+      "bytes": 11550,
+      "sha256": "22b22f6b4f48829ea6dea05966e3879461ae430577dc4a45d6bf1c2e5fd941fd"
+    },
+    {
+      "path": "research/routes/natural-schur-local-20261013/result.json",
+      "bytes": 12708,
+      "sha256": "021644fcbe68314dce99173aa84053fa5701133028a945c2b36f9ba9c9c612f6"
+    },
+    {
+      "path": "research/routes/source-origin-repair-20261013/PROOF_DRAFT_ZH.md",
+      "bytes": 33874,
+      "sha256": "473263fdd5e5a1dc5e16351acc77fcb80575a3a6b9bedceed706e7de307a9f34"
+    },
+    {
+      "path": "research/routes/source-origin-repair-20261013/UNIFORM_ORBIT_COMPUTATION_ZH.md",
+      "bytes": 5453,
+      "sha256": "c7f28f3b903bb52d815b4abbb91b8381b720b71f0616d33f2ecc83e61fe63d00"
+    },
+    {
+      "path": "research/routes/source-origin-repair-20261013/certify_uniform_source_orbit.py",
+      "bytes": 13339,
+      "sha256": "4e8a87df11bc0e16348b6015dbd3bcd0a3f135a89230554f413dc0ffc9699576"
+    },
+    {
+      "path": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-1024-reviewed.json",
+      "bytes": 11201,
+      "sha256": "697b24a1c170156d77e35692b657dd050c2ed2d700e1073ae565d8a5dadf5d85"
+    },
+    {
+      "path": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-1024.json",
+      "bytes": 4721,
+      "sha256": "2cc12e5834bd5eb9bfb9c8d2704155b60c2a978ad0af23b3d50852caa4e02024"
+    },
+    {
+      "path": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-4096-reviewed.json",
+      "bytes": 35279,
+      "sha256": "8a4f58df27c701a1c0c679e5b4f1c074c6eb9e90c08c1b08e54a3063b85c05af"
+    },
+    {
+      "path": "research/routes/source-probe-growth-20261013/PROOF_DRAFT_ZH.md",
+      "bytes": 18306,
+      "sha256": "de84a8ca3e15083b302f8760957b3f8ce61dfbd913ccbf1adbd032b06c6c3d45"
+    },
+    {
+      "path": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+      "bytes": 7609,
+      "sha256": "e6aaf01396dc08b3475b7e6f1ee972dae816f1587457629cb4fe830093422598"
+    },
+    {
+      "path": "research/routes/source-probe-growth-20261013/verify_structure.py",
+      "bytes": 17542,
+      "sha256": "1f02cb96ece57c0eb14d0d1133ae096b4670665142a10a8e84ef590cbc61e7ed"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/REPORT_ZH.md",
+      "bytes": 37298,
+      "sha256": "44364b8a16301e679fc591639c613f15759e086d1a5a03b3056410e2170c2427"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/arithmetic-results.json",
+      "bytes": 3981,
+      "sha256": "4072d5c790325f4220882eb850427b676d974f07c11dd4b84489597b7e9b24ec"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/filter-results.json",
+      "bytes": 19602,
+      "sha256": "5964f676e6c5de54a1ce5fb0630fb033d9a6907ae365de76e9357f9c87d16699"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/growth-results.json",
+      "bytes": 13048,
+      "sha256": "f4954b512d76ecfa59235b7b2b5f298f5bb63bd238b8f0056542b5a42af4720c"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/results.json",
+      "bytes": 15549,
+      "sha256": "6fb28d7a93042a90810a6c94b01d0640880a544b9e19001eedd0e0edc3a6840b"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/verify.py",
+      "bytes": 25779,
+      "sha256": "a29ce83cd4becd2b47da3cdb6689e2c8790b7aba34a11d5baa17459e14a72c20"
+    }
+  ],
+  "readers": [
+    {
+      "source": "research/routes/arithmetic-frontier-20261018/REVIEW_20261018.md",
+      "path": "research/routes/arithmetic-frontier-20261018/REVIEW_20261018_READABLE.md",
+      "source_sha256": "e3a10cfa16bad891931ba5cacdd82ce74da8e2d5b93fb41ebf26b736069a96a5",
+      "sha256": "b8f75517822b74eecf90a2ac24096785ae024129ab5d41d66be0dfc02f2f4a66",
+      "format": "6 display pairs, 96 inline pairs",
+      "link_edits": [],
+      "navigation_edits": []
+    },
+    {
+      "source": "research/routes/dense-budget-20261015/REPORT_ZH.md",
+      "path": "research/routes/dense-budget-20261015/REPORT_READABLE_ZH.md",
+      "source_sha256": "5feecb8710588e6cc9b1af87c658a7eab477cb9cf4c527f8f90cfa58bcfbc8e9",
+      "sha256": "f3fbb8092f85298d0ab88ac49dca08cdaedc1e0b1104e5d2fcbea5eea89565f3",
+      "format": "17 display pairs, 104 inline pairs",
+      "link_edits": [],
+      "navigation_edits": []
+    },
+    {
+      "source": "research/routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_ZH.md",
+      "path": "research/routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md",
+      "source_sha256": "e0fefd300855d167ef07ff619d7d3789318f9928e9b13e82d62d51f1211cfcad",
+      "sha256": "9ec4c24658a77a8c697511109d4250b5355ed003ad7e180813dbf8ae11bdb1e5",
+      "format": "20 display pairs, 78 inline pairs",
+      "link_edits": [],
+      "navigation_edits": [
+        {
+          "from": "REPORT_ZH.md",
+          "to": "REPORT_READABLE_ZH.md"
+        }
+      ]
+    },
+    {
+      "source": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_ZH.md",
+      "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_READABLE_ZH.md",
+      "source_sha256": "16ae9829ea04acc7a59609ece7a06c5786bec5af8be2d5e7c48ac1f56c521433",
+      "sha256": "64622ddef224a8b52caf40f9d7964d06da6fcafbf6d33c900a777d3a37b2c52e",
+      "format": "19 display pairs, 59 inline pairs",
+      "link_edits": [],
+      "navigation_edits": [
+        {
+          "from": "METHOD_LIMIT_ZH.md",
+          "to": "METHOD_LIMIT_READABLE_ZH.md"
+        },
+        {
+          "from": "GENERAL_BLOCKS_ZH.md",
+          "to": "GENERAL_BLOCKS_READABLE_ZH.md"
+        }
+      ]
+    },
+    {
+      "source": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_ZH.md",
+      "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md",
+      "source_sha256": "665be306b3a16dbd9ca260358f6019ad9694ae1a78893d009f1e62b9dfd5abb2",
+      "sha256": "b65d86fca3d64039f0c924dd5126f315fffde3f4e0366d8cd848eb1931c8254e",
+      "format": "13 display pairs, 42 inline pairs",
+      "link_edits": [],
+      "navigation_edits": [
+        {
+          "from": "REPORT_ZH.md",
+          "to": "REPORT_READABLE_ZH.md"
+        },
+        {
+          "from": "GENERAL_BLOCKS_ZH.md",
+          "to": "GENERAL_BLOCKS_READABLE_ZH.md"
+        },
+        {
+          "from": "GENERAL_BLOCKS_ZH.md",
+          "to": "GENERAL_BLOCKS_READABLE_ZH.md"
+        }
+      ]
+    },
+    {
+      "source": "research/routes/natural-rational-kernel-20261018/REPORT_ZH.md",
+      "path": "research/routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md",
+      "source_sha256": "fa2fd50e21e6dae62c1e9c779482bcd95ad70a3910cc565049d4f4d24d2a98c8",
+      "sha256": "149a0a1adf4a8e5dea469474b7b55a058cf54af7f248985aff10b5545fefa16d",
+      "format": "31 display pairs, 97 inline pairs",
+      "link_edits": [],
+      "navigation_edits": []
+    },
+    {
+      "source": "research/routes/natural-rational-kernel-20261018/REVIEW_20261018.md",
+      "path": "research/routes/natural-rational-kernel-20261018/REVIEW_20261018_READABLE.md",
+      "source_sha256": "c0c194323fc7c372c5285f337980896fe9fb17510c0faf645ea11e50cc7c2da3",
+      "sha256": "649e2bba745cedd88073ad90ee68cb45d587c1560a7dcdbc94533f511429f7b1",
+      "format": "7 display pairs, 52 inline pairs",
+      "link_edits": [],
+      "navigation_edits": [
+        {
+          "from": "REPORT_ZH.md",
+          "to": "REPORT_READABLE_ZH.md"
+        }
+      ]
+    },
+    {
+      "source": "research/routes/source-origin-repair-20261013/PROOF_DRAFT_ZH.md",
+      "path": "research/routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md",
+      "source_sha256": "473263fdd5e5a1dc5e16351acc77fcb80575a3a6b9bedceed706e7de307a9f34",
+      "sha256": "fa3af5078de7cde04bafef0071630e36d0831566dd99d0c0dc397891a7562171",
+      "format": "59 display pairs, 385 inline pairs",
+      "link_edits": [],
+      "navigation_edits": []
+    },
+    {
+      "source": "research/routes/source-probe-growth-20261013/PROOF_DRAFT_ZH.md",
+      "path": "research/routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md",
+      "source_sha256": "de84a8ca3e15083b302f8760957b3f8ce61dfbd913ccbf1adbd032b06c6c3d45",
+      "sha256": "fc98dc1c4d8e8f2db08715a2ec630f40d1201e1364d12795f2297e0dc08669e7",
+      "format": "31 display pairs, 166 inline pairs",
+      "link_edits": [
+        {
+          "from": "[2026-10-18 复核证据](structure_checks_20261018_v2.json)",
+          "to": "[现存43项冻结证据](structure_checks_20261018.json)",
+          "reason": "referenced v2 file is absent; existing result contains 43 checks"
+        }
+      ],
+      "navigation_edits": [
+        {
+          "from": "../source-origin-repair-20261013/PROOF_DRAFT_ZH.md",
+          "to": "../source-origin-repair-20261013/PROOF_READABLE_ZH.md"
+        },
+        {
+          "from": "../source-origin-repair-20261013/PROOF_DRAFT_ZH.md#63-实际-188-维输入候选消去子的显式有限零判据",
+          "to": "../source-origin-repair-20261013/PROOF_READABLE_ZH.md#63-实际-188-维输入候选消去子的显式有限零判据"
+        }
+      ]
+    }
+  ],
+  "fingerprint_bindings": {
+    "kind": "static fingerprint binding only; no program execution or mathematical replay",
+    "checked": 41,
+    "matched": 36,
+    "version_differences": [
+      {
+        "record": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-1024-reviewed.json",
+        "field": "/script_sha256",
+        "path": "research/routes/source-origin-repair-20261013/certify_uniform_source_orbit.py",
+        "expected": "0883ec4f30e596ece61fdf707a7def94a60184c30e233c4959500961e4457736",
+        "actual": "4e8a87df11bc0e16348b6015dbd3bcd0a3f135a89230554f413dc0ffc9699576",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-4096-reviewed.json",
+        "field": "/script_sha256",
+        "path": "research/routes/source-origin-repair-20261013/certify_uniform_source_orbit.py",
+        "expected": "831ddd2c0fb0823bd06eafb58018a2431ef9fcff21ded643a44b64aabb1ef12c",
+        "actual": "4e8a87df11bc0e16348b6015dbd3bcd0a3f135a89230554f413dc0ffc9699576",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/routes/source-probe-growth-20261013/verify_structure.py",
+        "expected": "635e353d72c507e3cbeaf00c2bd46cabef2c6526f576f82187a4996b86a5b731",
+        "actual": "1f02cb96ece57c0eb14d0d1133ae096b4670665142a10a8e84ef590cbc61e7ed",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/routes/source-probe-growth-20261013/PROOF_DRAFT_ZH.md",
+        "expected": "56970cc548198ddb63880daa051788dbd75943b34be5a12b23f6fc6aab28ba94",
+        "actual": "de84a8ca3e15083b302f8760957b3f8ce61dfbd913ccbf1adbd032b06c6c3d45",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/routes/source-origin-repair-20261013/PROOF_DRAFT_ZH.md",
+        "expected": "f5ca57d9a552f766d75a70121535cc5409dc86f2c1675c3c9c0ffb3f25d29bc2",
+        "actual": "473263fdd5e5a1dc5e16351acc77fcb80575a3a6b9bedceed706e7de307a9f34",
+        "status": "different_version"
+      }
+    ],
+    "bindings": [
+      {
+        "record": "research/routes/arithmetic-frontier-20261018/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/arithmetic-frontier-20261018/REPORT_ZH.md",
+        "expected": "a499c8f8b618ec039e2db5835834760dc95f5fd4350cc35739dd91833d4fd8b0",
+        "actual": "a499c8f8b618ec039e2db5835834760dc95f5fd4350cc35739dd91833d4fd8b0",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/arithmetic-frontier-20261018/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/arithmetic-frontier-20261018/check.py",
+        "expected": "68f208604fd5a469c80426374e7cc65172701d58cfc07bfa4d003fe3dd6a1fc1",
+        "actual": "68f208604fd5a469c80426374e7cc65172701d58cfc07bfa4d003fe3dd6a1fc1",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/arithmetic-frontier-20261018/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/arithmetic-frontier-20261018/result.json",
+        "expected": "3c073b46dd4583b4f5a78fd48e941ca31a2c183b5c5d2d01c5444e1e98707f82",
+        "actual": "3c073b46dd4583b4f5a78fd48e941ca31a2c183b5c5d2d01c5444e1e98707f82",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/arithmetic-frontier-20261018/fourth_blocks.json",
+        "field": "/old_source_sha256",
+        "path": "research/routes/n12-full-certificate-20261013/REPORT_ZH.md",
+        "expected": "43e62c7a7bb9a834d34016a6995103598b6623edfd260dbba2e488c34e953b6b",
+        "actual": "43e62c7a7bb9a834d34016a6995103598b6623edfd260dbba2e488c34e953b6b",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/arithmetic-frontier-20261018/fourth_blocks.json",
+        "field": "/old_source_sha256",
+        "path": "research/routes/n12-full-certificate-20261013/check.py",
+        "expected": "deb69e5697858f6aaa15fcfd7252d82c9825197ac7fa1cf6cf3607cd18d5c397",
+        "actual": "deb69e5697858f6aaa15fcfd7252d82c9825197ac7fa1cf6cf3607cd18d5c397",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/arithmetic-frontier-20261018/fourth_blocks.json",
+        "field": "/old_source_sha256",
+        "path": "research/routes/n12-full-certificate-20261013/result.json",
+        "expected": "09af398be692b92f21a01e178b33515cb655f801e86a17a249b7a95c7ff4b9a4",
+        "actual": "09af398be692b92f21a01e178b33515cb655f801e86a17a249b7a95c7ff4b9a4",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/dense-budget-20261015/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/dense-budget-20261015/REPORT_ZH.md",
+        "expected": "5feecb8710588e6cc9b1af87c658a7eab477cb9cf4c527f8f90cfa58bcfbc8e9",
+        "actual": "5feecb8710588e6cc9b1af87c658a7eab477cb9cf4c527f8f90cfa58bcfbc8e9",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/dense-budget-20261015/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/dense-budget-20261015/check.py",
+        "expected": "f230c7aff332c053b1af68345cd964eb4e9751ce2ba163dbdeb6340fc94e79be",
+        "actual": "f230c7aff332c053b1af68345cd964eb4e9751ce2ba163dbdeb6340fc94e79be",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/dense-budget-20261015/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/dense-budget-20261015/result.json",
+        "expected": "9653bfcb5f13d6e8a9484e8d54f98a3f23112a8a13c1bf544382e85d262521dc",
+        "actual": "9653bfcb5f13d6e8a9484e8d54f98a3f23112a8a13c1bf544382e85d262521dc",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/dense-budget-20261015/result.json",
+        "field": "/script_sha256",
+        "path": "research/routes/dense-budget-20261015/check.py",
+        "expected": "f230c7aff332c053b1af68345cd964eb4e9751ce2ba163dbdeb6340fc94e79be",
+        "actual": "f230c7aff332c053b1af68345cd964eb4e9751ce2ba163dbdeb6340fc94e79be",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/dense-zero-hankel-20261013/result.json",
+        "field": "/script_sha256",
+        "path": "research/routes/dense-zero-hankel-20261013/check.py",
+        "expected": "291d3fef94de17c6f32f2480b932324b6e8ef1ae2e856ca08348132bd73f41b6",
+        "actual": "291d3fef94de17c6f32f2480b932324b6e8ef1ae2e856ca08348132bd73f41b6",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/n12-full-certificate-20261013/result.json",
+        "field": "/script_sha256",
+        "path": "research/routes/n12-full-certificate-20261013/check.py",
+        "expected": "deb69e5697858f6aaa15fcfd7252d82c9825197ac7fa1cf6cf3607cd18d5c397",
+        "actual": "deb69e5697858f6aaa15fcfd7252d82c9825197ac7fa1cf6cf3607cd18d5c397",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_ZH.md",
+        "field": "review_table",
+        "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_ZH.md",
+        "expected": "665be306b3a16dbd9ca260358f6019ad9694ae1a78893d009f1e62b9dfd5abb2",
+        "actual": "665be306b3a16dbd9ca260358f6019ad9694ae1a78893d009f1e62b9dfd5abb2",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_ZH.md",
+        "field": "review_table",
+        "path": "research/routes/natural-rational-kernel-20261018/check_method_limit.py",
+        "expected": "2732abd5bbd91fc79c9aadad0aa0660d7c23155c815258088b8c165541166c53",
+        "actual": "2732abd5bbd91fc79c9aadad0aa0660d7c23155c815258088b8c165541166c53",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_ZH.md",
+        "field": "review_table",
+        "path": "research/routes/natural-rational-kernel-20261018/method_limit_result.json",
+        "expected": "36adf0f0a36b18330f3c8eae86a0b83c113bc4ac4378262188826c38fd806ed0",
+        "actual": "36adf0f0a36b18330f3c8eae86a0b83c113bc4ac4378262188826c38fd806ed0",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_ZH.md",
+        "field": "review_table",
+        "path": "research/routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_ZH.md",
+        "expected": "e0fefd300855d167ef07ff619d7d3789318f9928e9b13e82d62d51f1211cfcad",
+        "actual": "e0fefd300855d167ef07ff619d7d3789318f9928e9b13e82d62d51f1211cfcad",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/natural-rational-kernel-20261018/REPORT_ZH.md",
+        "expected": "fa2fd50e21e6dae62c1e9c779482bcd95ad70a3910cc565049d4f4d24d2a98c8",
+        "actual": "fa2fd50e21e6dae62c1e9c779482bcd95ad70a3910cc565049d4f4d24d2a98c8",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/natural-rational-kernel-20261018/check.py",
+        "expected": "4307f523c1683d4ef3f2750116055b9bf44d243ce428582803e8dfd220c3fd88",
+        "actual": "4307f523c1683d4ef3f2750116055b9bf44d243ce428582803e8dfd220c3fd88",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/REVIEW_20261018.md",
+        "field": "review_table",
+        "path": "research/routes/natural-rational-kernel-20261018/result.json",
+        "expected": "1a2be6289433ad4871981e8a32931af3b2dbf31166ba8828d2fd26f2c8baba9d",
+        "actual": "1a2be6289433ad4871981e8a32931af3b2dbf31166ba8828d2fd26f2c8baba9d",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/general_blocks_result.json",
+        "field": "/proof_sha256",
+        "path": "research/routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_ZH.md",
+        "expected": "e0fefd300855d167ef07ff619d7d3789318f9928e9b13e82d62d51f1211cfcad",
+        "actual": "e0fefd300855d167ef07ff619d7d3789318f9928e9b13e82d62d51f1211cfcad",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/general_blocks_result.json",
+        "field": "/check_sha256",
+        "path": "research/routes/natural-rational-kernel-20261018/check_general_blocks.py",
+        "expected": "37db411199b7b1aae557c5abe883d188f3f7710e174a2bd6dfccc250aa7b574f",
+        "actual": "37db411199b7b1aae557c5abe883d188f3f7710e174a2bd6dfccc250aa7b574f",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/method_limit_result.json",
+        "field": "/proof_sha256",
+        "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_ZH.md",
+        "expected": "665be306b3a16dbd9ca260358f6019ad9694ae1a78893d009f1e62b9dfd5abb2",
+        "actual": "665be306b3a16dbd9ca260358f6019ad9694ae1a78893d009f1e62b9dfd5abb2",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/method_limit_result.json",
+        "field": "/check_sha256",
+        "path": "research/routes/natural-rational-kernel-20261018/check_method_limit.py",
+        "expected": "2732abd5bbd91fc79c9aadad0aa0660d7c23155c815258088b8c165541166c53",
+        "actual": "2732abd5bbd91fc79c9aadad0aa0660d7c23155c815258088b8c165541166c53",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/result.json",
+        "field": "/report_sha256",
+        "path": "research/routes/natural-rational-kernel-20261018/REPORT_ZH.md",
+        "expected": "fa2fd50e21e6dae62c1e9c779482bcd95ad70a3910cc565049d4f4d24d2a98c8",
+        "actual": "fa2fd50e21e6dae62c1e9c779482bcd95ad70a3910cc565049d4f4d24d2a98c8",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-rational-kernel-20261018/result.json",
+        "field": "/check_sha256",
+        "path": "research/routes/natural-rational-kernel-20261018/check.py",
+        "expected": "4307f523c1683d4ef3f2750116055b9bf44d243ce428582803e8dfd220c3fd88",
+        "actual": "4307f523c1683d4ef3f2750116055b9bf44d243ce428582803e8dfd220c3fd88",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-schur-local-20261013/result.json",
+        "field": "/sources",
+        "path": "research/routes/schur-hankel-20261009\\local_arithmetic.py",
+        "expected": "c0d9f842d7dd0f9041753109a3275736f2312659e11d1f5f6ed76ac7e81772c9",
+        "actual": "c0d9f842d7dd0f9041753109a3275736f2312659e11d1f5f6ed76ac7e81772c9",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-schur-local-20261013/result.json",
+        "field": "/sources",
+        "path": "research/routes/schur-hankel-20261009\\schur_scan.json",
+        "expected": "5fa68cb6a0d425bb898e1eebe7cb436d45fcd35087ebbfcf7c2a1e2c9888a1cc",
+        "actual": "5fa68cb6a0d425bb898e1eebe7cb436d45fcd35087ebbfcf7c2a1e2c9888a1cc",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-schur-local-20261013/result.json",
+        "field": "/sources",
+        "path": "research/routes/schur-hankel-20261009\\REPORT_READABLE_ZH.md",
+        "expected": "0f01298e29b6295b0113e745b2fdb065717c1a5cb1b4eef784e04d87e92785a9",
+        "actual": "0f01298e29b6295b0113e745b2fdb065717c1a5cb1b4eef784e04d87e92785a9",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/natural-schur-local-20261013/result.json",
+        "field": "/sources",
+        "path": "research/routes/natural-schur-local-20261013\\check.py",
+        "expected": "22b22f6b4f48829ea6dea05966e3879461ae430577dc4a45d6bf1c2e5fd941fd",
+        "actual": "22b22f6b4f48829ea6dea05966e3879461ae430577dc4a45d6bf1c2e5fd941fd",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-1024-reviewed.json",
+        "field": "/source_sha256",
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/full-companion-M3-d2.json",
+        "expected": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+        "actual": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-1024-reviewed.json",
+        "field": "/script_sha256",
+        "path": "research/routes/source-origin-repair-20261013/certify_uniform_source_orbit.py",
+        "expected": "0883ec4f30e596ece61fdf707a7def94a60184c30e233c4959500961e4457736",
+        "actual": "4e8a87df11bc0e16348b6015dbd3bcd0a3f135a89230554f413dc0ffc9699576",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-1024.json",
+        "field": "/source_sha256",
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/full-companion-M3-d2.json",
+        "expected": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+        "actual": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-4096-reviewed.json",
+        "field": "/source_sha256",
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/full-companion-M3-d2.json",
+        "expected": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+        "actual": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/source-origin-repair-20261013/uniform-source-partial-d2-4096-reviewed.json",
+        "field": "/script_sha256",
+        "path": "research/routes/source-origin-repair-20261013/certify_uniform_source_orbit.py",
+        "expected": "831ddd2c0fb0823bd06eafb58018a2431ef9fcff21ded643a44b64aabb1ef12c",
+        "actual": "4e8a87df11bc0e16348b6015dbd3bcd0a3f135a89230554f413dc0ffc9699576",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/routes/source-probe-growth-20261013/verify_structure.py",
+        "expected": "635e353d72c507e3cbeaf00c2bd46cabef2c6526f576f82187a4996b86a5b731",
+        "actual": "1f02cb96ece57c0eb14d0d1133ae096b4670665142a10a8e84ef590cbc61e7ed",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/ACTUAL_FULL_SOURCE_CLOSURE.md",
+        "expected": "58e7baf4054bc358c814c4b9cb2a538c2aee8a725a3a954ae30b2fe13f82b3e9",
+        "actual": "58e7baf4054bc358c814c4b9cb2a538c2aee8a725a3a954ae30b2fe13f82b3e9",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/structural-period/source-retraction-20261004/PROOF_ZH.md",
+        "expected": "adc0a4cca32711bcf5c73535d73ab16e38a2f270446bf6a2228ca382384544d1",
+        "actual": "adc0a4cca32711bcf5c73535d73ab16e38a2f270446bf6a2228ca382384544d1",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/routes/source-probe-growth-20261013/PROOF_DRAFT_ZH.md",
+        "expected": "56970cc548198ddb63880daa051788dbd75943b34be5a12b23f6fc6aab28ba94",
+        "actual": "de84a8ca3e15083b302f8760957b3f8ce61dfbd913ccbf1adbd032b06c6c3d45",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/routes/source-origin-repair-20261013/PROOF_DRAFT_ZH.md",
+        "expected": "f5ca57d9a552f766d75a70121535cc5409dc86f2c1675c3c9c0ffb3f25d29bc2",
+        "actual": "473263fdd5e5a1dc5e16351acc77fcb80575a3a6b9bedceed706e7de307a9f34",
+        "status": "different_version"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-full-source-closure-20261002/full-companion-M3-d2.json",
+        "expected": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+        "actual": "cd25983f94fabd04d1eaba26cc28c52917c95ef4be24a8b67cef0ab319e7ab0f",
+        "status": "matched"
+      },
+      {
+        "record": "research/routes/source-probe-growth-20261013/structure_checks_20261018.json",
+        "field": "/source_sha256",
+        "path": "research/structural-period/global-transport-20261002/lobachevsky-actual-saddle-transport-20261002/companion_d2.json",
+        "expected": "9aee7de11d75dcc31c4541e1845989ebe011f92dabbcee57f49f79bc53dd4273",
+        "actual": "9aee7de11d75dcc31c4541e1845989ebe011f92dabbcee57f49f79bc53dd4273",
+        "status": "matched"
+      }
+    ]
+  },
+  "math_checker": {
+    "original_sha256": "c63103ea47e5ec78cf7a1459cd8445b0f75db55bad3f2132fa76bbd6b7f4ccd0",
+    "adapted_sha256": "324113f7c329ebd4d346120f4157c5bedb311f3b78322a7670b017348e318054",
+    "change": "only legacy-delimiter predicate excludes escaped row-spacing commands such as double-backslash [2mm]; normalization unchanged",
+    "reason": "original checker reported valid N12 matrix row spacing as legacy math delimiters",
+    "global_skill_modified": false
+  },
+  "source_evidence_limits": {
+    "probe_record_checks": 43,
+    "probe_report_checks_claim": 47,
+    "absent_reference": "research/routes/source-probe-growth-20261013/structure_checks_20261018_v2.json",
+    "uniform_transport_status": "all three INCOMPLETE_TRANSPORT; no final scalar nonzero certificate",
+    "old_unreviewed_1024_result": "retained as historical trial; not strict error evidence"
+  },
+  "source_selection": {
+    "keep": "all 52 existing local proofs/reviews, frozen code and final or useful incomplete results; original paths and bytes",
+    "readers": "nine full derived readers only when formatting or evidence navigation requires it",
+    "no_new_package_or_research_database": true,
+    "no_whole_history_audit": true
+  },
+  "history_relocated_paragraphs": [
+    {
+      "source": "README.md",
+      "text": "2026-10-18：[完整 source 返回的原点修复限制](research/routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md)证明，对 $f=\\operatorname{restore}(Ev_a)$ 的有理微分输出，原点单值必导致输出为零；该稿 §§6.1–6.3 转向原 $a_q$，给出固定微分算子的 Taylor 分母控制及全反射像的代数 Frobenius 输入，统一方案的 $L_{16}\\varphi_B\\ne0$ 仍待判定。[双绕行探针](research/routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md)建立145阶递推及 Fourier 支撑增长界，实际连接系数非零与算术收尾仍未解决。均为本地研究结果，主猜想保持未证。"
+    },
+    {
+      "source": "README.md",
+      "text": "2026-10-13：[完整分布耦合的相位回代工作稿](research/routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md)新增 $(11,17)$、$(11,19)$ 两对素数的全部指数家族局部单射性，附精确程序和有理余量证书；$(11,13)$ 仍未覆盖。结果属于原 source 局部系数，尚未接通原周期无关性证明。"
+    },
+    {
+      "source": "research/status.md",
+      "text": "自然矩阵续推：2026-10-18；N12 任意阶局部块非零已给真实分母下界 $48/13$，四色核实处率 $239/100$ 仍不足。半周期整体导数族的全处界、明确无限非零子列及平方证书障碍已补齐。显式测度进一步证明[整个逐项逐点绝对值核方法](routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md)仍有至少 $1/39$ 的净正费用；只继续优化其能量常数不能收尾。主猜想未证，详见下表与方法入口。"
+    },
+    {
+      "source": "research/status.md",
+      "text": "体积路线于 2026-10-18 核验：[增长阶非零定理与二次幂整化](routes/volume-transforms-20261013/REPORT_ZH.md)已作用于同一个辅助数。位移规则的精确检查、80 组余项诊断、36 组符号诊断和12组二次幂全部有限赋值检查通过；全部实共轭尚无获胜估计，主猜想保持未证。"
+    },
+    {
+      "source": "research/status.md",
+      "text": "2026-10-13 的[完整分布耦合相位回代](routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md)给出本地全指数推导及精确核验：新增 $M=2^e11^a17^b$、$M=2^e11^a19^b$（$e,a,b\\ge1$）的原局部 $T_M$ 有理单射性，量化判据分别约0.9383022221、0.8916005005，严格有理余量均为正。$p<r,p\\ge11$ 的双素数范围现剩 $(11,13)$ 未覆盖；其他小素因子范围及全局 source 配对仍开放。此工作稿尚无外部独立数学审稿，不改变原周期猜想状态。"
+    },
+    {
+      "source": "research/status.md",
+      "text": "2026-10-18 的 source 续研保留[完整返回的差分重构与修复限制](routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md)：对 $f=\\operatorname{restore}(Ev_a)$，任何 $R\\in\\mathbb C(z)[\\partial_z]$ 若使 $Rf$ 原点单值，则 $Rf=0$，因此该对象不能经这种操作得到非零算术 Taylor 芽。该稿 §§6.1–6.3 已给原 $a_q$ 的固定微分操作及 Taylor 分母控制、全反射像的代数 Frobenius 输入；尚未计算最小共同消去子 $L_{16}$ 或判定 $L_{16}\\varphi_B\\ne0$，输出非零与全局预算也未补齐。[双绕行探针](routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md)的完整谱给出145阶递推、支撑增长斜率一上界及次数至多5的候选顶边多项式；实际初始连接系数、顶边非零和整数消去词仍未评价。47项精确结构检查（含既有188维连接的残基核验）与本会话数学交叉核对不替代这些缺失输入，也不证明主猜想。"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "protected_files_unchanged": true,
+    "head_and_index_unchanged": true,
+    "original_files_byte_identical": 52,
+    "json_artifacts_parsed": 18,
+    "readable_full_text_checks": [
+      {
+        "path": "research/routes/arithmetic-frontier-20261018/REVIEW_20261018_READABLE.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 6,
+        "code_fences_preserved": true
+      },
+      {
+        "path": "research/routes/dense-budget-20261015/REPORT_READABLE_ZH.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 17,
+        "code_fences_preserved": true
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 20,
+        "code_fences_preserved": true
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_READABLE_ZH.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 19,
+        "code_fences_preserved": true
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 13,
+        "code_fences_preserved": true
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 31,
+        "code_fences_preserved": true
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/REVIEW_20261018_READABLE.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 7,
+        "code_fences_preserved": true
+      },
+      {
+        "path": "research/routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 59,
+        "code_fences_preserved": true
+      },
+      {
+        "path": "research/routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md",
+        "full_body_preserved_except_declared_format_and_links": true,
+        "display_groups": 31,
+        "code_fences_preserved": true
+      }
+    ],
+    "local_navigation_links_checked": 1948,
+    "local_navigation_errors": [],
+    "old_anchors_retained": 298,
+    "math_checks": [
+      {
+        "path": "README.md",
+        "passed": true,
+        "issues": [],
+        "summary": "0 display pairs, 3 inline pairs"
+      },
+      {
+        "path": "research/status.md",
+        "passed": true,
+        "issues": [],
+        "summary": "0 display pairs, 14 inline pairs"
+      },
+      {
+        "path": "research/methods-overview.md",
+        "passed": true,
+        "issues": [],
+        "summary": "1 display pairs, 70 inline pairs"
+      },
+      {
+        "path": "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+        "passed": true,
+        "issues": [],
+        "summary": "14 display pairs, 367 inline pairs"
+      },
+      {
+        "path": "docs/research-main-direction-action.md",
+        "passed": true,
+        "issues": [],
+        "summary": "34 display pairs, 397 inline pairs"
+      },
+      {
+        "path": "research/structural-period/README.md",
+        "passed": true,
+        "issues": [],
+        "summary": "0 display pairs, 7 inline pairs"
+      },
+      {
+        "path": "experiments/README.md",
+        "passed": true,
+        "issues": [],
+        "summary": "0 display pairs, 24 inline pairs"
+      },
+      {
+        "path": "history/README.md",
+        "passed": true,
+        "issues": [],
+        "summary": "0 display pairs, 14 inline pairs"
+      },
+      {
+        "path": "literature/README.md",
+        "passed": true,
+        "issues": [],
+        "summary": "0 display pairs, 15 inline pairs"
+      },
+      {
+        "path": "research/routes/arithmetic-frontier-20261018/REVIEW_20261018_READABLE.md",
+        "passed": true,
+        "issues": [],
+        "summary": "6 display pairs, 96 inline pairs"
+      },
+      {
+        "path": "research/routes/dense-budget-20261015/REPORT_READABLE_ZH.md",
+        "passed": true,
+        "issues": [],
+        "summary": "17 display pairs, 104 inline pairs"
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md",
+        "passed": true,
+        "issues": [],
+        "summary": "20 display pairs, 78 inline pairs"
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_READABLE_ZH.md",
+        "passed": true,
+        "issues": [],
+        "summary": "19 display pairs, 59 inline pairs"
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md",
+        "passed": true,
+        "issues": [],
+        "summary": "13 display pairs, 42 inline pairs"
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md",
+        "passed": true,
+        "issues": [],
+        "summary": "31 display pairs, 97 inline pairs"
+      },
+      {
+        "path": "research/routes/natural-rational-kernel-20261018/REVIEW_20261018_READABLE.md",
+        "passed": true,
+        "issues": [],
+        "summary": "7 display pairs, 52 inline pairs"
+      },
+      {
+        "path": "research/routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md",
+        "passed": true,
+        "issues": [],
+        "summary": "59 display pairs, 385 inline pairs"
+      },
+      {
+        "path": "research/routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md",
+        "passed": true,
+        "issues": [],
+        "summary": "31 display pairs, 166 inline pairs"
+      },
+      {
+        "path": "history/docs/local-research-organization-2026-10-18.md",
+        "passed": true,
+        "issues": [],
+        "summary": "0 display pairs, 33 inline pairs"
+      }
+    ],
+    "original_link_issues_retained": [
+      {
+        "file": "research/routes/source-probe-growth-20261013/PROOF_DRAFT_ZH.md",
+        "target": "structure_checks_20261018_v2.json",
+        "reason": "missing file"
+      }
+    ],
+    "all_formal_files_not_ignored": 63,
+    "originals_git_text_unset": true,
+    "scientific_replay_performed": false
+  },
+  "final_state": {
+    "scientific_replay": false,
+    "diff_check_passed": true,
+    "originals_preserved": 52,
+    "full_readers": 9,
+    "current_local_links": 1948,
+    "old_anchors_retained": 298,
+    "original_historical_missing_reference_retained": 1,
+    "original_files_deleted": 0,
+    "owned_temporary_children_removed": 16,
+    "staged": false,
+    "committed": false,
+    "pushed": false
+  }
+}

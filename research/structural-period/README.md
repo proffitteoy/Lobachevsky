@@ -1,12 +1,27 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-09；接入前项目基线 `de37a18`。自然周期矩阵的完整 Schur 补、秩一递推、二重约消实例和二次必要门槛，以及具体 Hankel 压缩与穿孔域插值限制已接入并复算。此前 N12 非零子列、体积／regulator、source 和算术输入保持；主猜想仍未证明。 这里按方法导航，不维护另一份逐轮进度。
+整理：2026-10-18；本地研究基线 `659c368`。source、自然矩阵／密集零点与体积路线的新增成果已统一整理；沿用已有本地运行结果，本次未复跑科学程序。主猜想仍未证明。这里按数学对象列正文、复核与现存证据。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
 正文、审读、来源清单和脚本保留原路径。下列审读链接是已有报告的定位；本次整理没有重新独立审定其数学。使用前须核对对象、冻结版本及适用范围。
 
 [后续原稿与研究包](#后续原稿与研究包)列出已同步的新增材料及所有子目录。
+
+<a id="local-results-20261018"></a>
+
+## 本地新增成果的阅读顺序
+
+本批10个目录、52份原件（21稿／复核、13程序、18结果JSON）均保留原路径和字节。已有本地运行记录直接复用；本次只作内容归类、阅读排版、哈希／链接静态校验。9份阅读版保留完整数学正文；未另造一轮计算或外部审稿身份。
+
+| 阅读主题 | 建议顺序 | 当前边界 |
+|---|---|---|
+| 原 source 与探针 | [局部相位回代](../routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md) → [原点修复与原芽接口](../routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md) → [双绕行探针](../routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md) → [92维运输说明](../routes/source-origin-repair-20261013/UNIFORM_ORBIT_COMPUTATION_ZH.md) | 局部单射不等于周期无关；运输未完成，43／47项版本差异已标注 |
+| 自然矩阵与 N12 | [完整局部更新](../routes/natural-schur-local-20261013/REPORT_ZH.md) → [早期全素数及解析核](../routes/n12-full-certificate-20261013/REPORT_ZH.md) → [四阶块](../routes/arithmetic-frontier-20261018/FOURTH_BLOCK_ZH.md) → [任意阶块](../routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md) → [四色核](../routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md) → [方法限制与共轭补充](../routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_READABLE_ZH.md) | $92/39\to35/13\to48/13$ 是分母下界的发展；逐项绝对值方法仍有至少 $1/39$ 净正费用 |
+| 密集零点与半周期导数 | [全周期高矩](../routes/dense-zero-hankel-20261013/REPORT_ZH.md) → [平方预算与半周期变化](../routes/dense-budget-20261015/REPORT_READABLE_ZH.md) → [后续全处界和非零子列](../routes/arithmetic-frontier-20261018/REPORT_ZH.md) | 已补齐的半周期输入不再列为未知；现有平方证书障碍不排除全部辅助构造 |
+| 体积的两种表达 | [乘积、增长阶滤波与正矩全文](../routes/volume-transforms-20261013/REPORT_ZH.md) → [增长阶结果](../routes/volume-transforms-20261013/growth-results.json) | 同一子族已整化且非零；仍须全共轭乘积充分收缩，正矩仍有两个常数通道 |
+
+全部21份数学稿、复核以及程序／结果的主题索引继续在下方；[整理记录](../../history/docs/local-research-organization-2026-10-18.md)列明关系、版本与未完成运输，[52项静态清单](../../history/docs/local-research-organization-2026-10-18.json)绑定原件与阅读版。本批没有根ZIP或根报告需要退役。
 
 <a id="schur-hankel-index"></a>
 
@@ -16,9 +31,12 @@
 |---|---|
 | 首活跃指标、完整 Schur 补与五条移植检验 | [阅读稿](../routes/five-routes-20261009/REPORT_READABLE_ZH.md)、[原稿](../routes/five-routes-20261009/REPORT_ZH.md)、[精确程序](../routes/five-routes-20261009/checks.py)、[完整结果](../routes/five-routes-20261009/results.json)、[来源](../routes/five-routes-20261009/SOURCES.json)、[清单](../routes/five-routes-20261009/SHA256.json) |
 | Schur 递推、二重约消与二次门槛 | [阅读稿](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md)、[原稿](../routes/schur-hankel-20261009/REPORT_ZH.md)、[连续扫描](../routes/schur-hankel-20261009/schur_scan.py)、[2194分支](../routes/schur-hankel-20261009/schur_scan.json)、[二重提升](../routes/schur-hankel-20261009/double_lift.py)、[独立整数det证据](../routes/schur-hankel-20261009/double_lift.json) |
+| 完整局部 Schur 更新、核逃逸与持续支路平方定律 | [本地推导](../routes/natural-schur-local-20261013/REPORT_ZH.md)、[精确程序](../routes/natural-schur-local-20261013/check.py)、[36次更新与5个原始有理矩阵重建](../routes/natural-schur-local-20261013/result.json) |
+| 密集整数零点高矩与平方参数障碍 | [高矩推导](../routes/dense-zero-hankel-20261013/REPORT_ZH.md)、[有限验收](../routes/dense-zero-hankel-20261013/result.json)、[平方预算与半周期变化](../routes/dense-budget-20261015/REPORT_READABLE_ZH.md)、[参数证据](../routes/dense-budget-20261015/result.json) |
+| 半周期整体导数的全处界、无限非零及平方证书障碍 | [推导](../routes/arithmetic-frontier-20261018/REPORT_ZH.md)、[程序](../routes/arithmetic-frontier-20261018/check.py)、[结果](../routes/arithmetic-frontier-20261018/result.json)、[内部审读](../routes/arithmetic-frontier-20261018/REVIEW_20261018_READABLE.md) |
 | 完整归一化压缩与穿孔域限制 | [生成程序](../routes/schur-hankel-20261009/explore.py)、[混合方向扫描](../routes/schur-hankel-20261009/extended_scan.py)、[完整78例](../routes/schur-hankel-20261009/extended_scan.json)、[原验收器](../routes/schur-hankel-20261009/verify.py)、[冻结验收](../routes/schur-hankel-20261009/verification.json)、[补充符号验收](../routes/schur-hankel-20261009/verify_intake.py)、[复算说明](../routes/schur-hankel-20261009/README.md) |
 
-其余五份30例扫描、原局部实现和环境继续保留在第二目录；[清单](../routes/schur-hankel-20261009/SHA256.json)及[统一收据](../routes/schur-hankel-20261009/INTAKE_REPLAY.json)覆盖26项原件。[本机接入记录](../../history/docs/schur-hankel-two-intake-2026-10-09.md)区分完整重建、精确字段、展示浮点及来源范围；读取原稿过程不继承为维护者独立审稿身份。
+其余五份30例扫描、原局部实现和环境继续保留在第二目录；[清单](../routes/schur-hankel-20261009/SHA256.json)及[2026-10-09 收据](../routes/schur-hankel-20261009/INTAKE_REPLAY.json)仅覆盖当日26项原件，新增本地材料另列本批静态清单。[本机接入记录](../../history/docs/schur-hankel-two-intake-2026-10-09.md)区分完整重建、精确字段、展示浮点及来源范围；读取原稿过程不继承为维护者独立审稿身份。
 
 <a id="general-three-index"></a>
 
@@ -27,10 +45,15 @@
 | 对象 | 全文、程序与证书 |
 |---|---|
 | N12 周期对齐行列式 | [阅读稿](../routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md)、[原稿](../routes/catalan-determinant-20261007/REPORT_ZH.md)、[程序](../routes/catalan-determinant-20261007/transplant.py)、[十二块](../routes/catalan-determinant-20261007/results/BASE_BLOCK_CERTIFICATE.md)、[完整结果](../routes/catalan-determinant-20261007/results/verification.json)、[清单](../routes/catalan-determinant-20261007/CHECKSUMS.json) |
+| N12 全素数下界及解析证书限制 | [全阶证明](../routes/n12-full-certificate-20261013/REPORT_ZH.md)、[解析核](../routes/n12-full-certificate-20261013/ANALYTIC_KERNEL_ZH.md)、[内部审读](../routes/n12-full-certificate-20261013/REVIEW_20261015.md)、[程序](../routes/n12-full-certificate-20261013/check.py)、[精确结果](../routes/n12-full-certificate-20261013/result.json) |
+| N12 四阶与任意阶局部块 | [四阶精确证明](../routes/arithmetic-frontier-20261018/FOURTH_BLOCK_ZH.md)、[四阶证书](../routes/arithmetic-frontier-20261018/fourth_blocks.json)、[任意阶证明及48/13下界](../routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md)、[有理常数证书](../routes/natural-rational-kernel-20261018/general_blocks_result.json)、[内部审读](../routes/arithmetic-frontier-20261018/GENERAL_BLOCKS_REVIEW_ZH.md) |
+| N12 真实四色 Cauchy 核 | [推导](../routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md)、[程序](../routes/natural-rational-kernel-20261018/check.py)、[239/100证书](../routes/natural-rational-kernel-20261018/result.json)、[内部审读](../routes/natural-rational-kernel-20261018/REVIEW_20261018_READABLE.md) |
+| 整个逐项绝对值核方法的限制 | [显式测度与 Jensen 证明](../routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md)、[有理验收程序](../routes/natural-rational-kernel-20261018/check_method_limit.py)、[净正费用证书](../routes/natural-rational-kernel-20261018/method_limit_result.json)、[内部审查与共轭实际双边界](../routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_READABLE_ZH.md) |
 | 一般径向体积与 Bloch 补偿 | [阅读稿](../routes/general-volume-20261007/REPORT_READABLE_ZH.md)、[原稿](../routes/general-volume-20261007/REPORT_ZH.md)、[生成程序](../routes/general-volume-20261007/volume_general.py)、[验收器](../routes/general-volume-20261007/verify_evidence.py)、[五项程序](../routes/general-volume-20261007/five_term_closure.py)、[秩证书](../routes/general-volume-20261007/rank_certificates.json)、[核与符号](../routes/general-volume-20261007/kernel_certificates.json)、[补偿证书](../routes/general-volume-20261007/five_term_closure_certificate.json)、[清单](../routes/general-volume-20261007/MANIFEST_SHA256.json) |
 | 完整 regulator 谱与接口限制 | [阅读稿](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md)、[原稿](../routes/general-regulator-20261007/REPORT_ZH.md)、[生成程序](../routes/general-regulator-20261007/regulator_experiments.py)、[区间实现](../routes/general-regulator-20261007/rigorous_clausen.py)、[整数方向验收](../routes/general-regulator-20261007/verify_evidence.py)、[完整区间证书](../routes/general-regulator-20261007/regulator_direction_certificates.json)、[非区间谱诊断](../routes/general-regulator-20261007/spectral_diagnostics.json)、[原环境](../routes/general-regulator-20261007/RUN.json)、[清单](../routes/general-regulator-20261007/MANIFEST_SHA256.json) |
+| 体积的有限圆分乘积、增长阶非零、二次幂整化与统一正矩 | [全参数推导与全共轭缺口](../routes/volume-transforms-20261013/REPORT_ZH.md)、[验证程序](../routes/volume-transforms-20261013/verify.py)、[初始结果](../routes/volume-transforms-20261013/results.json)、[中点算术](../routes/volume-transforms-20261013/arithmetic-results.json)、[位移滤波](../routes/volume-transforms-20261013/filter-results.json)、[增长阶符号与整化](../routes/volume-transforms-20261013/growth-results.json)；本地内部核对，主猜想未证 |
 
-[统一收据](../routes/general-regulator-20261007/INTAKE_REPLAY.json)覆盖29成员及26项清单；[本机审读／复算](../../history/docs/general-three-intake-2026-10-07.md)说明字段比较、一手来源范围和无 ZIP 恢复。其他诊断、README和执行元数据留在上述正式目录，没有重复复制到 experiments。维护者内部审读及有限验收不称外部独立审稿。
+[2026-10-07 收据](../routes/general-regulator-20261007/INTAKE_REPLAY.json)仅覆盖当日29成员及26项清单，后续本地稿见本批静态清单；[本机审读／复算](../../history/docs/general-three-intake-2026-10-07.md)说明字段比较、一手来源范围和无 ZIP 恢复。其他诊断、README和执行元数据留在上述正式目录，没有重复复制到 experiments。维护者内部审读及有限验收不称外部独立审稿。
 
 当前结论分别进入[新 N12 行列式](ACTIVE_PROOF_MAP_ZH.md#catalan-determinant)和[一般体积／regulator](ACTIVE_PROOF_MAP_ZH.md#volume-regulator)；原稿中的提交过程不替代现行对象说明。
 
@@ -61,7 +84,10 @@
 | 方法与证明范围 | 原稿、程序和证据 |
 |---|---|
 | 统一规范 source 重构及周期敏感投影 | [完整证明](source-retraction-20261004/PROOF_ZH.md)、[作用空间与算术范围](source-retraction-20261004/SCOPE_AUDIT_ZH.md)、[包入口](source-retraction-20261004/README.md)、[来源](source-retraction-20261004/SOURCE_PROVENANCE.json)、[九组程序](source-retraction-20261004/verify_source_retraction.py)、[冻结结果](source-retraction-20261004/verification.json) |
+| 完整反射返回的原点差分重构与原 Taylor 芽微分分离 | [本地证明工作稿](../routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md)；完整返回的原点单值输出必零；§§6.1–6.3 给原 $a_q$ 的算术控制与全反射像 Frobenius 输入，$L_{16}\varphi_B\ne0$ 尚未判定 |
+| 原点双绕行探针的145阶递推与 Fourier 支撑增长 | [完整阅读稿](../routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md)、[当前核验程序](../routes/source-probe-growth-20261013/verify_structure.py)、[现存43项冻结结果](../routes/source-probe-growth-20261013/structure_checks_20261018.json)；原稿47项所指v2未附，版本区别见整理记录；实际连接数据及非零性未证 |
 | 完整双素数分布稳定性及原局部单射 | [完整证明](../routes/coupled-stability-20261004/THEOREM_ZH.md)、[包入口](../routes/coupled-stability-20261004/README.md)、[34项程序](../routes/coupled-stability-20261004/check_symbolic_identities.py)、[冻结证书](../routes/coupled-stability-20261004/symbolic_certificate.json)、[来源](../routes/coupled-stability-20261004/SOURCE_PROVENANCE.json) |
+| 好／坏节点相位回代：新增 $(11,17),(11,19)$ 全指数局部单射 | [本地证明工作稿](../routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md)、[精确核验程序](../routes/coupled-feedback-20261013/verify_feedback.py)、[完整周期及有理余量证书](../routes/coupled-feedback-20261013/exact_certificate.json)；$(11,13)$ 保留未覆盖，未推出原周期无关性 |
 | 辅助矩形全核、实际余切与原 tensor 完整分母 | [全对象证明与复算](../routes/exact-continuation-20261004/README.md)、[确定性证据](../routes/exact-continuation-20261004/recorded_results.json)、[来源](../routes/exact-continuation-20261004/SOURCE_PROVENANCE.json)、[十四个原商重放](../routes/exact-continuation-20261004/verify_recorded_results.py) |
 
 当前推导和余下任务见[证明地图](ACTIVE_PROOF_MAP_ZH.md#transport)及[推进接口](../../docs/research-main-direction-action.md#source-retraction-interface)。[本批接入记录](../../history/docs/source-coupling-intake-2026-10-04.md)区分原作者的有限检查、本机选定重放、全参数推导和外部局部文献审读；源稿尚无外部独立数学审稿。

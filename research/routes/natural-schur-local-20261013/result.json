@@ -1,0 +1,794 @@
+{
+  "scope": "fixed finite split-prime branches; no asymptotic or whole-denominator claim",
+  "environment": {
+    "python": "3.12.0rc3",
+    "sympy": "1.14.0",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "precision": 5,
+    "arithmetic": "Python arbitrary-precision integers and exact Fraction"
+  },
+  "sources": {
+    "schur-hankel-20261009\\local_arithmetic.py": "c0d9f842d7dd0f9041753109a3275736f2312659e11d1f5f6ed76ac7e81772c9",
+    "schur-hankel-20261009\\schur_scan.json": "5fa68cb6a0d425bb898e1eebe7cb436d45fcd35087ebbfcf7c2a1e2c9888a1cc",
+    "schur-hankel-20261009\\REPORT_READABLE_ZH.md": "0f01298e29b6295b0113e745b2fdb065717c1a5cb1b4eef784e04d87e92785a9",
+    "natural-schur-local-20261013\\check.py": "22b22f6b4f48829ea6dea05966e3879461ae430577dc4a45d6bf1c2e5fd941fd"
+  },
+  "frozen_singular_cases_rechecked": 25,
+  "distinct_full_precision_steps": 36,
+  "persistent_corank_one_steps": 1,
+  "updates": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 17,
+      "z": 9,
+      "n": 4,
+      "ell": 3,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        1
+      ],
+      "forward_pairing": 0,
+      "eta": 1,
+      "persistent": {
+        "kernel": [
+          11,
+          3,
+          1
+        ],
+        "scalar_mod_pE": [
+          240193,
+          335563
+        ],
+        "scalar_mod_p2": [
+          34,
+          34
+        ],
+        "epsilon": 254133,
+        "eta": [
+          1,
+          1
+        ],
+        "square_identity": true
+      },
+      "eta_next": 1,
+      "backward_pairing": 0
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 41,
+      "z": 3,
+      "n": 9,
+      "ell": 6,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 25
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 41,
+      "z": 3,
+      "n": 10,
+      "ell": 6,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 26,
+      "eta": 1
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 41,
+      "z": 3,
+      "n": 15,
+      "ell": 11,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 12
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 41,
+      "z": 27,
+      "n": 15,
+      "ell": 11,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 12
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 113,
+      "z": 18,
+      "n": 40,
+      "ell": 29,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 67
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 113,
+      "z": 18,
+      "n": 41,
+      "ell": 29,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 79,
+      "eta": 1
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 113,
+      "z": 69,
+      "n": 40,
+      "ell": 29,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 67
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 113,
+      "z": 69,
+      "n": 41,
+      "ell": 29,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 79,
+      "eta": 1
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 43,
+      "n": 58,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 44
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 43,
+      "n": 59,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 1,
+      "eta": 1
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 184,
+      "n": 58,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 44
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 184,
+      "n": 59,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 1,
+      "eta": 1
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 131,
+      "z": 42,
+      "n": 22,
+      "ell": 14,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 23
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 131,
+      "z": 42,
+      "n": 23,
+      "ell": 14,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 94,
+      "eta": 1
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 181,
+      "z": 56,
+      "n": 26,
+      "ell": 19,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 124
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 181,
+      "z": 56,
+      "n": 27,
+      "ell": 19,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 68,
+      "eta": 1
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 181,
+      "z": 46,
+      "n": 31,
+      "ell": 19,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 2,
+      "backward_pairing": 90
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 181,
+      "z": 46,
+      "n": 32,
+      "ell": 19,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 112,
+      "eta": 2
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 109,
+      "z": 41,
+      "n": 11,
+      "ell": 10,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 83
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 109,
+      "z": 41,
+      "n": 12,
+      "ell": 10,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 85,
+      "eta": 1
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 193,
+      "z": 49,
+      "n": 18,
+      "ell": 17,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 37,
+      "eta": 1
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 61,
+      "z": 32,
+      "n": 12,
+      "ell": 11,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 7,
+      "eta": 1
+    },
+    {
+      "M": 12,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 61,
+      "z": 40,
+      "n": 12,
+      "ell": 11,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 7,
+      "eta": 1
+    },
+    {
+      "M": 14,
+      "q": [
+        1,
+        -1,
+        1
+      ],
+      "p": 29,
+      "z": 4,
+      "n": 4,
+      "ell": 3,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 23
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 3,
+      "n": 58,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 44
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 3,
+      "n": 59,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 1,
+      "eta": 1
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 27,
+      "n": 58,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 44
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 27,
+      "n": 59,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 1,
+      "eta": 1
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 50,
+      "n": 58,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 44
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 50,
+      "n": 59,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 1,
+      "eta": 1
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 64,
+      "n": 58,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 44
+    },
+    {
+      "M": 16,
+      "q": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "p": 193,
+      "z": 64,
+      "n": 59,
+      "ell": 49,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 1,
+      "eta": 1
+    },
+    {
+      "M": 18,
+      "q": [
+        1,
+        -2,
+        3
+      ],
+      "p": 181,
+      "z": 119,
+      "n": 20,
+      "ell": 11,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 84
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "p": 151,
+      "z": 46,
+      "n": 7,
+      "ell": 6,
+      "full_precision_update": true,
+      "nullities": [
+        0,
+        1
+      ],
+      "eta_next": 1,
+      "backward_pairing": 53
+    },
+    {
+      "M": 30,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "p": 151,
+      "z": 46,
+      "n": 8,
+      "ell": 6,
+      "full_precision_update": true,
+      "nullities": [
+        1,
+        0
+      ],
+      "forward_pairing": 20,
+      "eta": 1
+    }
+  ],
+  "independent_rational_rebuilds": [
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 17,
+      "z": 9,
+      "n": 4,
+      "all_rational_entries_match": true,
+      "integer_representative_det_valuation": 1,
+      "det_over_p2_mod_p": null
+    },
+    {
+      "M": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "p": 17,
+      "z": 9,
+      "n": 5,
+      "all_rational_entries_match": true,
+      "integer_representative_det_valuation": 1,
+      "det_over_p2_mod_p": null
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 181,
+      "z": 46,
+      "n": 31,
+      "all_rational_entries_match": true,
+      "integer_representative_det_valuation": 0,
+      "det_over_p2_mod_p": null
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 181,
+      "z": 46,
+      "n": 32,
+      "all_rational_entries_match": true,
+      "integer_representative_det_valuation": 2,
+      "det_over_p2_mod_p": 47
+    },
+    {
+      "M": 10,
+      "q": [
+        1,
+        -1
+      ],
+      "p": 181,
+      "z": 46,
+      "n": 33,
+      "all_rational_entries_match": true,
+      "integer_representative_det_valuation": 0,
+      "det_over_p2_mod_p": null
+    }
+  ],
+  "higher_layer_negative_control": {
+    "p": 17,
+    "lambda": "-16/15",
+    "scalar": [
+      289,
+      4913
+    ],
+    "eta": [
+      2,
+      3
+    ],
+    "scope": "generic local algebra, not natural A_n"
+  }
+}

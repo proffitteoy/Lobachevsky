@@ -1,0 +1,13 @@
+{
+  "claim": "full termwise pointwise absolute Cauchy bound cannot close the natural determinant certificate",
+  "witness": "single positive-real color; both probability densities 6*x**5",
+  "scope_exclusion": "no conclusion about phase cancellations in the actual determinant",
+  "python": "3.12.0rc3",
+  "decision_arithmetic": "fractions.Fraction only",
+  "all_checks_passed": true,
+  "energy_lower_exact": "-64653287/17640000",
+  "gap_above_negative_11_3": "26713/17640000",
+  "certificate_log_liminf_lower": "1/39",
+  "proof_sha256": "665be306b3a16dbd9ca260358f6019ad9694ae1a78893d009f1e62b9dfd5abb2",
+  "check_sha256": "2732abd5bbd91fc79c9aadad0aa0660d7c23155c815258088b8c165541166c53"
+}
