@@ -1,0 +1,184 @@
+{
+  "definition": "even M in range, m=1..max_m, first-active index t=1 only, prime p strictly T/2<p<=T, gcd(p,M)=1; exact integer tail F",
+  "min_M": 8,
+  "max_M": 20,
+  "max_m": 20,
+  "cases": 3579,
+  "p_divides": 18,
+  "p2_divides": 0,
+  "by_M": [
+    {
+      "M": 8,
+      "cases": 320,
+      "p_divides": 2,
+      "p2_divides": 0
+    },
+    {
+      "M": 10,
+      "cases": 383,
+      "p_divides": 2,
+      "p2_divides": 0
+    },
+    {
+      "M": 12,
+      "cases": 447,
+      "p_divides": 4,
+      "p2_divides": 0
+    },
+    {
+      "M": 14,
+      "cases": 517,
+      "p_divides": 3,
+      "p2_divides": 0
+    },
+    {
+      "M": 16,
+      "cases": 576,
+      "p_divides": 4,
+      "p2_divides": 0
+    },
+    {
+      "M": 18,
+      "cases": 634,
+      "p_divides": 0,
+      "p2_divides": 0
+    },
+    {
+      "M": 20,
+      "cases": 702,
+      "p_divides": 3,
+      "p2_divides": 0
+    }
+  ],
+  "first_examples": [
+    {
+      "M": 12,
+      "m": 1,
+      "p": 19,
+      "j": 2,
+      "mod_p2": 95
+    },
+    {
+      "M": 14,
+      "m": 1,
+      "p": 19,
+      "j": 2,
+      "mod_p2": 95
+    },
+    {
+      "M": 8,
+      "m": 3,
+      "p": 43,
+      "j": 8,
+      "mod_p2": 946
+    },
+    {
+      "M": 16,
+      "m": 5,
+      "p": 103,
+      "j": 8,
+      "mod_p2": 3193
+    },
+    {
+      "M": 20,
+      "m": 6,
+      "p": 173,
+      "j": 11,
+      "mod_p2": 10380
+    },
+    {
+      "M": 12,
+      "m": 7,
+      "p": 137,
+      "j": 16,
+      "mod_p2": 16851
+    },
+    {
+      "M": 20,
+      "m": 7,
+      "p": 173,
+      "j": 10,
+      "mod_p2": 13321
+    },
+    {
+      "M": 16,
+      "m": 9,
+      "p": 223,
+      "j": 19,
+      "mod_p2": 30774
+    },
+    {
+      "M": 12,
+      "m": 10,
+      "p": 127,
+      "j": 11,
+      "mod_p2": 6096
+    },
+    {
+      "M": 14,
+      "m": 13,
+      "p": 233,
+      "j": 20,
+      "mod_p2": 3029
+    },
+    {
+      "M": 16,
+      "m": 14,
+      "p": 251,
+      "j": 17,
+      "mod_p2": 7028
+    },
+    {
+      "M": 10,
+      "m": 15,
+      "p": 283,
+      "j": 42,
+      "mod_p2": 53204
+    },
+    {
+      "M": 16,
+      "m": 16,
+      "p": 419,
+      "j": 36,
+      "mod_p2": 168438
+    },
+    {
+      "M": 8,
+      "m": 17,
+      "p": 251,
+      "j": 46,
+      "mod_p2": 57981
+    },
+    {
+      "M": 10,
+      "m": 18,
+      "p": 269,
+      "j": 36,
+      "mod_p2": 35508
+    },
+    {
+      "M": 12,
+      "m": 18,
+      "p": 331,
+      "j": 37,
+      "mod_p2": 11916
+    },
+    {
+      "M": 20,
+      "m": 19,
+      "p": 397,
+      "j": 21,
+      "mod_p2": 105999
+    },
+    {
+      "M": 14,
+      "m": 20,
+      "p": 293,
+      "j": 22,
+      "mod_p2": 84091
+    }
+  ],
+  "p2_examples": [],
+  "elapsed_seconds": 0.0,
+  "mathematical_status": "finite exact computation; cannot prove no infinite sparse winning subsequence"
+}

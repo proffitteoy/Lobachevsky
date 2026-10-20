@@ -1,0 +1,246 @@
+{
+  "research_date": "2026-10-18",
+  "proof_status": "Milnor conjecture B has not been proved in this research package.",
+  "repository": {
+    "full_name": "proffitteoy/Lobachevsky",
+    "commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+    "committed_at": "2026-10-18T03:53:09Z",
+    "commit_message": "10.18",
+    "access": "Read-only GitHub connector; no repository changes were made.",
+    "files_reviewed": [
+      "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+      "docs/research-main-direction-action.md",
+      "research/structural-period/EISENSTEIN_HOLONOMY_REVIEW_ZH.md",
+      "research/routes/regulator.md",
+      "research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md",
+      "research/routes/five-routes-20261009/REPORT_READABLE_ZH.md",
+      "experiments/results/2026-09-24-regulator-arithmetic/CHARACTER_REGULATOR_RESULTS_ZH.md",
+      "experiments/results/2026-09-25-regulator-audit/RESEARCH_NOTE_ZH.md",
+      "research/routes/volume-transforms-20261013/REPORT_ZH.md"
+    ]
+  },
+  "primary_sources": [
+    {
+      "id": "Masser",
+      "author": "David Masser",
+      "title": "Height limits, equidistribution, and dilogarithms",
+      "url": "https://ems.press/content/serial-article-files/52569",
+      "doi": "10.4171/RLM/1085",
+      "publication": "Rend. Lincei Mat. Appl. 36 (2025), 627–651; copyright 2026",
+      "used_for": "Fixed Q(X) height limit; definition of maximum Mahler integral; effective error.",
+      "locations": "Pages 628–629, main theorem and (1.4), (1.5); Section 9."
+    },
+    {
+      "id": "HV14",
+      "authors": [
+        "Jay Heumann",
+        "Vinayak Vatsal"
+      ],
+      "title": "Modular symbols, Eisenstein series, and congruences",
+      "url": "https://www.numdam.org/item/JTNB_2014__26_3_709_0.pdf",
+      "publication": "Journal de théorie des nombres de Bordeaux 26 (2014), 709–756",
+      "used_for": "Weight-three Eisenstein normalization, twisted cocycle and canonical boundary cochain.",
+      "locations": "Proposition 3.1; Proposition 3.11; Theorem 3.12; Sections 3.2.3–3.2.4; Corollary 3.18."
+    },
+    {
+      "id": "Conrad",
+      "author": "Brian Conrad",
+      "title": "Math 248B. Modular curves",
+      "url": "https://virtualmath1.stanford.edu/~conrad/248BPage/handouts/modularcurves.pdf",
+      "used_for": "Tate uniformization, analytic multiplicative model, cusp extension context.",
+      "locations": "Sections 19–20, especially pages 44 and 46."
+    },
+    {
+      "id": "Stein",
+      "author": "William Stein",
+      "title": "Modular Forms, A Computational Approach: Eisenstein Series and Bernoulli Numbers",
+      "url": "https://wstein.org/books/modform/modform/eisenstein.html",
+      "used_for": "Background for Bernoulli and Dirichlet character conventions; imprimitive factors are derived in the note."
+    },
+    {
+      "id": "Boyd-Rodriguez-Villegas",
+      "authors": [
+        "David W. Boyd",
+        "Fernando Rodriguez-Villegas"
+      ],
+      "title": "Mahler's Measure and the Dilogarithm I",
+      "url": "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/mahlers-measure-and-the-dilogarithm-i/85ADE50E3B3E825FDF7B5D9C174E44FC",
+      "publication": "Canadian Journal of Mathematics 54 (2002), 468–492",
+      "used_for": "Prior literature context; no theorem from this paper is needed for the elementary obstruction proofs."
+    },
+    {
+      "id": "Hain",
+      "author": "Richard Hain",
+      "title": "The Hodge-de Rham Theory of Modular Groups",
+      "url": "https://arxiv.org/pdf/1403.6443",
+      "used_for": "Proposition 18.7 and admissible Eisenstein extensions; no specialization injectivity theorem is inferred."
+    },
+    {
+      "id": "Hopper",
+      "author": "E. Hopper",
+      "title": "Polylogarithm Variations and Motivic Extensions of Q by Q(m)",
+      "url": "https://arxiv.org/pdf/2208.01153",
+      "used_for": "Appendix B definitions; section 9 numeric-period identification was audited against its cited source and is not used as an injectivity result."
+    },
+    {
+      "id": "Goncharov1998",
+      "author": "Alexander B. Goncharov",
+      "title": "Multiple polylogarithms, cyclotomy and modular complexes",
+      "url": "https://arxiv.org/pdf/1105.2076",
+      "used_for": "Formal dihedral space versus numeric quotient, introduction Conjecture 1.1 and equation (9)."
+    },
+    {
+      "id": "Mascot2022",
+      "author": "Nicolas Mascot",
+      "title": "Moduli-friendly Eisenstein series over the p-adics and the computation of modular Galois representations",
+      "url": "https://link.springer.com/article/10.1007/s40993-022-00329-6",
+      "used_for": "Example 2.3.4: cusp residue field and inversion in the coarse modular interpretation."
+    },
+    {
+      "id": "Conrad-q-expansion",
+      "author": "Brian Conrad",
+      "title": "Math 248B. q-expansion principle",
+      "url": "https://virtualmath1.stanford.edu/~conrad/248BPage/handouts/qexp.pdf",
+      "used_for": "Algebraic coefficient field; not used to propagate individual numeric period relations."
+    },
+    {
+      "id": "Elkies-L1",
+      "author": "Noam Elkies",
+      "title": "Formulas for L(1, chi)",
+      "url": "https://people.math.harvard.edu/~elkies/M229.22/l1x.pdf",
+      "used_for": "Primitive even-character logarithmic formula for actual cyclotomic units."
+    },
+    {
+      "id": "Montgomery-Vaughan-primitive",
+      "authors": [
+        "Hugh L. Montgomery",
+        "Robert C. Vaughan"
+      ],
+      "title": "Primitive Characters and Gauss Sums, Chapter 9",
+      "url": "https://personal.science.psu.edu/rcv4/568s20/568chapter9.pdf",
+      "used_for": "Conductors, primitive characters on coprime factors, and prime-power character groups."
+    }
+  ],
+  "independent_derivations": [
+    "Cyclotomic divisor injection for R_q(X)=product (1-X^a)^(a q_a).",
+    "Exact signed short-arc integral -2 L_N(q).",
+    "Explicit Fourier-Mobius lower bound M_N(q)>=||q||_infinity/4.",
+    "Fixed multiplicative-template reverse-estimate obstruction.",
+    "Strict Jensen obstruction for reciprocal symmetrization followed by positive Laurent averaging.",
+    "Fixed denominator 24 N^3 for the rational Eisenstein cocycle.",
+    "Canonical affine framing converted to an explicit holomorphic elliptic section.",
+    "Cusp specialization exp(-24 N^3 L_N(q)/pi).",
+    "General-N odd Bernoulli cusp matrix invertibility and the nonextendible quadratic cusp term.",
+    "Elementary classification of zero maximum Mahler measure rational functions as signed monomials; no novelty claim for the classification.",
+    "Local ramification excludes all nonconstant fixed rational postcompositions Phi_q(R_q), apart from the two explicit nonrelation vectors +e_1 and -e_1.",
+    "Real reciprocal symmetry excludes all nonconstant rational postcompositions of R_q(X) R_q(X^(-1))."
+  ],
+  "validation": {
+    "program": "verify_route9.py",
+    "output": "verification.json",
+    "arithmetic": "Exact Python integers and fractions.Fraction",
+    "levels": [
+      3,
+      5,
+      8,
+      12,
+      15
+    ],
+    "scope": "Normalization and algebraic identities only; no search for rational relations and no numerical proof of the conjecture.",
+    "external_peer_review": false,
+    "novelty_claim": "No claim of literature priority.",
+    "continuation_exact": {
+      "program": "verify_route9_extension.py",
+      "output": "verification_extension.json",
+      "dyadic_n": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "odd_weights_checked": 30,
+      "cyclotomic_remainder_order": 17,
+      "result": "PASS",
+      "scope": "Independent exact normalization audits; general statements rely on the written proofs."
+    },
+    "continuation_numeric": {
+      "program": "verify_gated_mahler.py",
+      "output": "gated_mahler_verification.json",
+      "dependency": "mpmath",
+      "scope": "Local leading constants and prime sampling plateau only; no proof or numerical search for the conjecture."
+    },
+    "continuation_cross_review": "Additive integrality, truncation nonvanishing, order of max/average, and weighted trace field/normalization formulas received an additional independent internal review. Suggested scope and terminology fixes were applied."
+  },
+  "revision": "Continuation after the first delivery; complete notes for additive filtering, weighted traces, conjugate corrections, admissible repair and non-cyclotomic sampling.",
+  "continuation_derivations": [
+    {
+      "file": "route9_scope_bridge.md",
+      "result": "Explicit invertible rational reduction from odd N to 2N."
+    },
+    {
+      "file": "route9_moving_height_note.md",
+      "result": "Full O_q(log^2 p) height of a moving cyclotomic prefix; Frobenius height gap and nonabelianity of the normalized p-th roots."
+    },
+    {
+      "file": "route9_volume_height_transfer.md",
+      "result": "Explicit all-conjugate average height for the actual repository Z_{n,p}, with n and field degree retained."
+    },
+    {
+      "file": "route9_additive_filter_note.md",
+      "result": "All suitable primes give nodewise integrality; degree-2n logarithm polynomial yields nonzero algebraic integers with two-sided smallness and logarithmic weight cost."
+    },
+    {
+      "file": "route9_weighted_trace_note.md",
+      "result": "Low-height integral weights, exact relative trace and residue formulas, real correction, Fourier-mode remainder, nonzero-kernel examples and complete normalization denominator."
+    },
+    {
+      "file": "route9_relative_conjugate_note.md",
+      "result": "Signed internal-zero correction with uniform error allowing n, sigma and p to vary."
+    },
+    {
+      "file": "route9_dyadic_weights.md",
+      "result": "All n=2^s>=4: v1/v(n-1)=3 modulo 4; exact difference valuation s+2; primitive even-character coefficient nonzero."
+    },
+    {
+      "file": "route9_correction_primepower_note.md",
+      "result": "Multiplicative independence modulo roots of unity of explicit correction units for sigma=P^k=1 modulo 2nN with P>N."
+    },
+    {
+      "file": "route9_gated_mahler_note.md",
+      "result": "Exponentially small gated Mahler defect; exact prime-grid plateau; two-scale non-cyclotomic unit nodes; Haar convergence, logarithmic uniform integrability, actual partial-root period trace and resolvent bounds."
+    },
+    {
+      "file": "route9_admissible_note.md",
+      "result": "Weight -3 admissible global VMHS, algebraic de Rham model, and exact Q(2) cusp extension; no numerical specialization injectivity inferred."
+    }
+  ],
+  "unresolved": [
+    "No proof excluding every nonzero q for every N.",
+    "The new additive algebraic integer has not yielded an all-conjugate norm below one.",
+    "The weighted relative trace requires a new bound and nonvanishing theorem for its actual Fourier-mode remainder.",
+    "The partial-root period trace gives only normalized logarithmic convergence; raw nonzero smallness and the effective conjugate budget remain unproved.",
+    "The admissible Hodge extension does not establish injectivity of the specified cusp specialization."
+  ],
+  "artifact_files": [
+    "README_route9.md",
+    "route9_height_note.md",
+    "route9_cusp_note.md",
+    "route9_scope_bridge.md",
+    "route9_moving_height_note.md",
+    "route9_volume_height_transfer.md",
+    "route9_additive_filter_note.md",
+    "route9_weighted_trace_note.md",
+    "route9_relative_conjugate_note.md",
+    "route9_dyadic_weights.md",
+    "route9_correction_primepower_note.md",
+    "route9_gated_mahler_note.md",
+    "route9_admissible_note.md",
+    "verify_route9.py",
+    "verification.json",
+    "verify_route9_extension.py",
+    "verification_extension.json",
+    "verify_gated_mahler.py",
+    "gated_mahler_verification.json",
+    "source_manifest.json"
+  ]
+}

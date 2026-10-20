@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-18；本地研究基线 `659c368`。source、自然矩阵／密集零点与体积路线的新增成果已统一整理；沿用已有本地运行结果，本次未复跑科学程序。主猜想仍未证明。本页按对象维护，证据见[主题目录](README.md)，唯一主线仍在[MAIN](../../proof/MAIN.md)。
+整理：2026-10-20；接入基线 `86d2fc3`（本地已合入 PR #4）。本次整合十条路线的13个压缩包、8份单独报告及已拉取PR；完成来源／恢复核验和5项经代码审查的精确复算。主猜想仍未证明。本页按对象维护，证据见[主题目录](README.md#ten-routes-current)。
 
 ## 阅读顺序
 
@@ -15,6 +15,8 @@
 <a id="rodrigues"></a>
 
 ## 原 Rodrigues：实际初值已补齐，获胜子列与真实约消仍开放
+
+[完整阅读与证据边界](../routes/rodrigues-basis-20261018/READING_GUIDE_ZH.md)把同一完整截止的非零性加强为每阶有理基，并给最小域稳定及首活跃 $t\mid M$。获胜子列与真实全分母仍开放；阶段扫描和Newton完整高度限制均不排除无限稀疏子列。
 
 固定 [MAIN](../../proof/MAIN.md) 的原域、非零整数方向、完整 $b_m(q)$ 和正误差证书。最新[首活跃带定理](third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)对固定偶数 $M\ge10$ 给出
 
@@ -39,6 +41,8 @@ $$
 <a id="mellin"></a>
 
 ## 原域 Bézout–Mellin：同一商的强 Schur 衰减与完整分母
+
+当前阅读以[完整阅读与证据边界](../routes/bezout-mellin-20261018/READING_GUIDE_ZH.md)为准：已合入PR #4的18份研究文件保持原字节，下文全阶余项与临界门槛可用；后续正匹配／三初值数值另列交流稿，未附新增证明和代码。
 
 本节专指原域正则化族的固定 $m=0$ 对象 $b_n=\Gamma_{n,0}/\Delta_{n,0}$。关系只在指定实嵌入成立，此时 $b_n>0$；其余嵌入保留原周期。一般 $m$ 及旧扩域族仍依各自证书，见[Mellin 路线](../routes/mellin-constructions.md)。
 
@@ -72,6 +76,8 @@ $$
 
 ## 饱和有理内部：同一个新商的 Schur 界与完整二次分母
 
+[完整阅读与证据边界](../routes/saturated-carry-20261018/READING_GUIDE_ZH.md)给实际全阶负Smith主项 $4rw(\log2)d^2$、完整二次账本与三项边界共同理想；原N12全方向规范的必要抵扣已精化到约6274.166462。下文4494.122046是此前较弱门槛；均不表示已取得约消。新半周期／Jacobi候选缺后续九份程序和日志。
+
 [方法融合稿 §§2–3](../routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)在既有 Bézout 正则化输入上给出一个构造级组合。固定原域、非零整数方向和原边界，把内部扩大为 $\mathcal I_n^{\rm sat}=(D(xy)/R(xy))K[x,y]_{\deg_x,\deg_y<d_n}$，其中 $d_n=Mn+O_{M,q}(1)$。交叉权与内部权分别约消为整多项式 $RS$、$DS$；$R$ 的实零点不造成这些内积发散。报告是本地组合推导，尚无外部独立审定；本次核对了其所用 Schur 比较和末列分母引理的适用条件，复算了有限接口。
 
 原内部包含于新内部，边界周期保持，关系下新商 $b_n^{\rm sat}>0$，继承的原 $B_s,C_s$ 继续有效。[同商双变量定理](../routes/mellin-constructions.md#saturated-bivariate-certificate)已覆盖每个固定偶 $M\ge4$ 与合法固定方向。定义
@@ -104,6 +110,8 @@ $$
 <a id="transport"></a>
 
 ## 全局 source：统一重构、完整耦合与实际周期行
+
+当前理论叙述转到[完整阅读与证据边界](../routes/source-holonomy-20261018/READING_GUIDE_ZH.md)：双探针、23维循环／20维商、整数返回、21行独立性与两列LCM均有新完整分篇。新稿报告的双支299段canonical认证缺最终附件，按来源报告使用；旧partial仍只证明其旧范围。当前责任是全局好纤维及同一映射的严格全嵌入CDT收益。下文原Ev修复限制、旧探针和规范配对的适用范围继续保留，不将新检测与原周期非零等同。
 
 [完整 source 闭合](global-transport-20261002/README.md)给原 value／参数导数、常数边界和逆 Euler 坐标，三个实际 saddle 的齐次输入及一个非零齐次配对继续可用。新增[统一重构证明](source-retraction-20261004/PROOF_ZH.md)保留原规范源和完整耦合，产生周期敏感的基点分解；[完整分布稳定性](../routes/coupled-stability-20261004/THEOREM_ZH.md)在明确双素因子范围内补齐原局部系数单射性。两份新稿均为本地推导，尚无外部独立数学审稿。
 
@@ -224,6 +232,8 @@ $\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直
 
 ## 共同周期与 moving 辅助数：独立性和非零性已建，全局解析责任已明确
 
+[完整阅读与证据边界](../routes/common-source-moving-20261018/READING_GUIDE_ZH.md)给同一具体一重LCM首Hankel的无限非零、完整Padé极点包相消及 $o(s^2)$ 移动权重费用。最新未证终点是 $\sum_\sigma\log|\sigma\Delta_p|\le-(3[K:\mathbb Q]/(2t)+\varepsilon)s_p^2$；统一trace零与绝对值容量不自动给实际负率。旧多源CDT及三LCM对象仍按各自费用阅读。
+
 [共同 Apéry／Legendre 周期包](../routes/period-coupling-20261004/README.md)在原稿固定的两个源及共同代数曲线上合并周期；原关系使指定 target cusp 的函数全阶全纯，并已由[精确 transport](../routes/period-coupling-20261004/common-apery/RETURN_CUSP_HOLOMORPHY_ZH.md)证明原 $H_{\rm rep}$ 在指定返回 lift 全阶全纯。返回值含未知 period 不妨碍全纯，也无需先证明它属于系数数域。该源族目前的有理约化只在原稿目标范围内成立，不能当作一般导子的统一构造。目标函数可填、候选基全部可填、覆盖上可填与原变量平面上单值是不同条件。
 
 | 方法输入 | 已完成 | 真正停点 |
@@ -316,6 +326,8 @@ $\Pi_0$ 保留齐次周期方向，$\Pi_s$ 恢复规范源商；$2\le d\le5$ 直
 
 ## 一般自然周期矩阵：完整约消对象与必要门槛
 
+[完整阅读与证据边界](../routes/natural-global-nonvanishing-20261018/READING_GUIDE_ZH.md)已给一般N及每个固定非零有理方向的充分大阶非零；[围道与相位全文](../routes/natural-contour-archimedean-20261018/READING_GUIDE_ZH.md)给非零周期嵌入双侧渐近、$\log16$上界与N12完整相位分解。现缺同一有符号行列式的充分相位收益与完整分母预算，有限处有理方向不与实零周期诊断混用。
+
 固定偶数 $M\ge4$、$K=\mathbb Q(\zeta_M+\zeta_M^{-1})$、$r=[K:\mathbb Q]$ 和不随阶数变化的 $0\ne q\in\mathbb Z^{I_M}$。[自然矩阵全文](../routes/five-routes-20261009/REPORT_READABLE_ZH.md#fixed-object)用 $U_q(k)=\sum_aq_a(\zeta_M^{ak}-\zeta_M^{-ak})/(\zeta_M-\zeta_M^{-1})$，满足 $\mathcal M_n=A_n+\xi_qI$。$M=12$ 时与上节周期对齐矩阵的归一化一致；一般 $M$ 的非零子列不能自动继承 N12 十二块定理，也不使用原 Rodrigues 的费用。
 
 $k_0=\min\{1\le k<M/2:U_q(k)\ne0\}$ 对全部非零方向存在；$U_q(pk)=\nu_p\sigma_pU_q(k)$ 是代数恒等式，未共轭指定实零关系。排除固定有限坏素数，令 $T=M(n-1)$，在 $T/(k_0+1)<p<T/k_0$、$p>n-1$、$p^2>T$、$p>k_0$ 的首活跃带上取 $\ell_p=\lceil k_0p/M\rceil$、$R_p=n-\ell_p$。[完整局部 Schur 补](../routes/five-routes-20261009/REPORT_READABLE_ZH.md#full-schur)和[后续递推](../routes/schur-hankel-20261009/REPORT_READABLE_ZH.md#schur-recursion)给
@@ -369,6 +381,8 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 
 ## 一般体积／regulator：结构输入已建，指定坐标算术仍缺
 
+[完整阅读与证据边界](../routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)补齐同域平方根、合法奇采样单位与奇素数整除；原关系下真实相对范数 $R_m\sim c m^{-(2J+1)}\ne0$ 已收缩。其他基域嵌入仍有实际正增长，缺的是全部嵌入的绝对整数范数收益。[加法高度支线](../routes/additive-height-20261018/READING_GUIDE_ZH.md)和下方全源滤波使用各自的新辅助对象。
+
 固定任意 $N\ge3$ 和 $0\ne q\in\mathbb Q^{I_N}$，$\Xi_N(q)=\sum_aq_a\Lambda(\pi a/N)$；$F=\mathbb Q(\zeta_N)$ 与实域 $K$ 分开使用。[实际径向体积](../routes/general-volume-20261007/REPORT_READABLE_ZH.md#radial-volume) $V_q(u)=\sum_aq_aD(e^{-u+2\pi ia/N})$ 为偶函数，$V_q(0)=2\Xi_N(q)$。Okada 的 $k=1$ 输入给 $V_q''(0)=-\frac12\sum_aq_a\cot(\pi a/N)\ne0$。若原关系成立，原点可以是孤立非退化二重零点；曲率和显式下界不排除这个零点。
 
 ### 同一体积的共同核与闭合补偿
@@ -407,6 +421,24 @@ $\|R_Nq\|_2\ge\pi^2\sqrt3\,\|q\|_2/(10N)$ 只控制全向量。整数舍入给�
 [圆分 Bloch 类](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#complex-volume)本来属于共轭负空间，$\rho(\beta)=iD(\beta)\pmod{\pi^2\mathbb Q}$；Chern–Simons 实部模有理格为零未新增有理约束，也不表示每种 flattening 实数严格零。[群代数限制](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#galois-filter)针对对**全部实方向**保留第一行零核的 $T\in\mathbb Q[G_N]$：其 odd 作用只能为有理标量；不排除依赖有理系数的其他算术机制。原有理核 Galois 稳定在此与目标等价；He–Lee 单特征提取保留 Conjecture1.3／弱分裂假设。
 
 严格区间与非区间诊断分别记在[本机审读与复算](../../history/docs/general-three-intake-2026-10-07.md)。下一步需要[专用接口](../../docs/research-main-direction-action.md#volume-regulator-interface)的有理系数专属单坐标机制，以上结果未改变 MAIN 或原 BLOCKER。
+
+<a id="source-filter"></a>
+
+## 全源正凸滤波：解析优势已完成，真实分母率开放
+
+[完整阅读与证据边界](../routes/source-filter-20261018/READING_GUIDE_ZH.md)保持一般N的原周期，在原数域中给全源指数逼近、所有嵌入收敛和最终非零。关系下 $0<|\beta_n(q)|\le e^{-\gamma(\varepsilon)n+o(n)}$，其余嵌入有界。真正缺项是同一无限子列上 $\limsup n^{-1}\log N\mathfrak d(\beta_n(q))<\gamma(\varepsilon)$。显示证书费用障碍和一个局部第二层反例不等于真实分母渐近下界。
+
+<a id="additive-height"></a>
+
+## 加法滤波与移动高度：新的整数对象与全共轭责任
+
+[完整阅读与证据边界](../routes/additive-height-20261018/READING_GUIDE_ZH.md)将巨大求积权的高度费用从 $R_n$ 降为 $\log R_n$，有非零代数整数与指定小量；双尺度非圆分单位节点保留原半圆周期极限。前者仍须获胜的全共轭范数预算，后者仍须未归一化的非零小量；权 $-3$ 几何修复也不替代指定特殊化单射。
+
+<a id="stieltjes-padic"></a>
+
+## Stieltjes 正性与完整局部调节子：两条未闭合桥梁
+
+[完整阅读与证据边界](../routes/stieltjes-padic-20261018/READING_GUIDE_ZH.md)给分布修正的完备正性证书与列明圆分塔上的完整局部有理单射；三次幂族有三阶检测，N37首层秩亏不阻止有理单射。正性半判定未证明全部primitive输入终止；局部单射未证明单个复周期零关系强制标准截面三阶整性。两个缺口均保留，不把局部无关性改称实周期无关性。
 
 <a id="retained"></a>
 

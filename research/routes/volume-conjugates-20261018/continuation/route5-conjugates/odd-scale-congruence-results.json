@@ -1,0 +1,78 @@
+{
+  "arithmetic": "Exact modular coefficient arithmetic, not floating point",
+  "cases": [
+    {
+      "N": 4,
+      "ell": 5,
+      "p": 3,
+      "J": 1,
+      "q": {
+        "1": 1
+      },
+      "conductor": 600,
+      "complex_degree": 160,
+      "coefficients": [
+        1,
+        -6,
+        5
+      ],
+      "actual_U_minus_1_divisible_by_ell": true,
+      "actual_U_minus_1_divisible_by_ell_squared": false,
+      "nonzero_mod_ell_squared_coefficient": [
+        1,
+        15
+      ],
+      "ring": "(Z/25Z)[X]/Phi_600(X)",
+      "relation_status": "No zero-period hypothesis used or asserted"
+    },
+    {
+      "N": 4,
+      "ell": 5,
+      "p": 7,
+      "J": 1,
+      "q": {
+        "1": 1
+      },
+      "conductor": 1400,
+      "complex_degree": 480,
+      "coefficients": [
+        1,
+        -6,
+        5
+      ],
+      "actual_U_minus_1_divisible_by_ell": true,
+      "actual_U_minus_1_divisible_by_ell_squared": false,
+      "nonzero_mod_ell_squared_coefficient": [
+        1,
+        20
+      ],
+      "ring": "(Z/25Z)[X]/Phi_1400(X)",
+      "relation_status": "No zero-period hypothesis used or asserted"
+    },
+    {
+      "N": 4,
+      "ell": 5,
+      "p": 3,
+      "J": 2,
+      "q": {
+        "1": 1
+      },
+      "conductor": 3000,
+      "complex_degree": 800,
+      "coefficients": [
+        -1,
+        131,
+        -755,
+        625
+      ],
+      "actual_U_minus_1_divisible_by_ell": true,
+      "actual_U_minus_1_divisible_by_ell_squared": false,
+      "nonzero_mod_ell_squared_coefficient": [
+        5,
+        10
+      ],
+      "ring": "(Z/25Z)[X]/Phi_3000(X)",
+      "relation_status": "No zero-period hypothesis used or asserted"
+    }
+  ]
+}

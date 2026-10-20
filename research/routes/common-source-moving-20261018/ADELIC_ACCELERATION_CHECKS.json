@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational and prime-field arithmetic",
+  "checks": [
+    {
+      "name": "actual_x_hankel",
+      "period": 3,
+      "first_nonzero": 1,
+      "dilations": [
+        1,
+        2
+      ],
+      "prime": 7,
+      "coordinate": "actual B_r in x",
+      "degree": 42,
+      "first_p_minus_2": 9,
+      "first_p_minus_3": 21,
+      "hankel_size": 22,
+      "scaled_hankel_determinant_mod_p": 6,
+      "hankel_p_valuation": -66,
+      "three_lcm_cleaner_verified": true,
+      "status": "PASS"
+    },
+    {
+      "name": "dense_dilations",
+      "period": 3,
+      "first_nonzero": 1,
+      "dilations": [
+        1,
+        2,
+        3
+      ],
+      "prime": 11,
+      "coordinate": "q-Wronskian",
+      "degree": 72,
+      "first_p_minus_2": 16,
+      "first_p_minus_3": 36,
+      "hankel_size": 37,
+      "scaled_hankel_determinant_mod_p": 4,
+      "hankel_p_valuation": -111,
+      "three_lcm_cleaner_verified": true,
+      "status": "PASS"
+    },
+    {
+      "name": "same_level_divisors",
+      "period": 3,
+      "first_nonzero": 1,
+      "dilations": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "prime": 13,
+      "coordinate": "q-Wronskian",
+      "degree": 96,
+      "first_p_minus_2": 24,
+      "first_p_minus_3": 48,
+      "hankel_size": 49,
+      "scaled_hankel_determinant_mod_p": 10,
+      "hankel_p_valuation": -147,
+      "three_lcm_cleaner_verified": true,
+      "status": "PASS"
+    },
+    {
+      "name": "large_divisors",
+      "period": 3,
+      "first_nonzero": 1,
+      "dilations": [
+        2,
+        3,
+        6
+      ],
+      "prime": 11,
+      "coordinate": "q-Wronskian",
+      "degree": 122,
+      "first_p_minus_2": 31,
+      "first_p_minus_3": 61,
+      "hankel_size": 62,
+      "scaled_hankel_determinant_mod_p": 2,
+      "hankel_p_valuation": -186,
+      "three_lcm_cleaner_verified": true,
+      "status": "PASS"
+    },
+    {
+      "name": "first_index_two_level_8",
+      "period": 8,
+      "first_nonzero": 2,
+      "dilations": [
+        1,
+        2
+      ],
+      "prime": 7,
+      "coordinate": "q-Wronskian",
+      "degree": 84,
+      "first_p_minus_2": 18,
+      "first_p_minus_3": 42,
+      "hankel_size": 43,
+      "scaled_hankel_determinant_mod_p": 6,
+      "hankel_p_valuation": -129,
+      "three_lcm_cleaner_verified": true,
+      "status": "PASS"
+    },
+    {
+      "name": "first_index_three_level_9",
+      "period": 9,
+      "first_nonzero": 3,
+      "dilations": [
+        1,
+        2
+      ],
+      "prime": 7,
+      "coordinate": "q-Wronskian",
+      "degree": 126,
+      "first_p_minus_2": 27,
+      "first_p_minus_3": 63,
+      "hankel_size": 64,
+      "scaled_hankel_determinant_mod_p": 1,
+      "hankel_p_valuation": -192,
+      "three_lcm_cleaner_verified": true,
+      "status": "PASS"
+    },
+    {
+      "name": "first_index_two_level_12",
+      "period": 12,
+      "first_nonzero": 2,
+      "dilations": [
+        1,
+        2,
+        3
+      ],
+      "prime": 11,
+      "coordinate": "q-Wronskian",
+      "degree": 144,
+      "first_p_minus_2": 32,
+      "first_p_minus_3": 72,
+      "hankel_size": 73,
+      "scaled_hankel_determinant_mod_p": 6,
+      "hankel_p_valuation": -219,
+      "three_lcm_cleaner_verified": true,
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Finite regressions do not prove Milnor B or any infinite-prime assertion.",
+    "The field-valued theorem and all-prime exclusions are proved in the report.",
+    "Only the first case explicitly reverses the modular coordinate; integral triangular invariance handles the theorem.",
+    "A conformal derivative is not treated as a Euclidean coefficient convergence radius.",
+    "No relation-specific archimedean Hankel smallness estimate is certified."
+  ]
+}

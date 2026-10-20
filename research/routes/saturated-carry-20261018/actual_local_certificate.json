@@ -1,0 +1,51 @@
+{
+  "object": {
+    "M": 12,
+    "q": [
+      1,
+      -2
+    ],
+    "regularizer": "S=S0+3D",
+    "n": 1,
+    "d": 19,
+    "symmetry": "plus",
+    "internal_dimension": 190,
+    "boundary_dimension": 2
+  },
+  "prime": 3121,
+  "sqrt3_mod_p": 2421,
+  "sqrt3_mod_p2": 1968651,
+  "rank_G_mod_p": 189,
+  "pivot_removed_index": 189,
+  "pivot_removed_monomial": [
+    18,
+    18
+  ],
+  "kernel_J_mod_p": [
+    438,
+    3031
+  ],
+  "delta_mod_p2": 6928620,
+  "delta_over_p_mod_p": 2220,
+  "F_effective_mod_p": [
+    438,
+    3031
+  ],
+  "E_effective_mod_p": [
+    [
+      2406,
+      639
+    ],
+    [
+      639,
+      1649
+    ]
+  ],
+  "coupling_F_adjE_F_mod_p": 608,
+  "det_regular_interior_mod_p": 465,
+  "p_times_schur_determinant_mod_p": 1698,
+  "actual_denominator_valuation_at_prime_ideal": 1,
+  "determinant_matches_frozen_mod_p2": true,
+  "all_assertions_passed": true,
+  "scope": "One fixed actual prime ideal and n=1; no asymptotic frequency or whole-route failure claimed."
+}

@@ -1,0 +1,260 @@
+{
+  "status": "exact finite audits passed",
+  "max_n": 4,
+  "note": "No tested q is assumed to be a zero relation. Floats are diagnostics, not bounds.",
+  "examples": [
+    {
+      "N": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "D": [
+        "1",
+        "0",
+        "-1/2"
+      ],
+      "U_coefficients": [
+        [
+          "-1/2"
+        ],
+        [
+          "0",
+          "3/4"
+        ]
+      ],
+      "coefficient_field": "Q(sqrt(2))",
+      "records": [
+        {
+          "n": 1,
+          "d": 4,
+          "beta_coefficients": [
+            "-21879/24256",
+            "65637/97024"
+          ],
+          "beta_float_diagnostic": 0.05471569501858142,
+          "residual_squared": "4651/13265",
+          "residual_float_diagnostic": 0.3506219374293253,
+          "christoffel_lower_bound": "2/45",
+          "rational_common_denominator_log": 11.482713649561989,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 2,
+          "d": 5,
+          "beta_coefficients": [
+            "-5611094953/6138340320",
+            "3072621803/4910672256"
+          ],
+          "beta_float_diagnostic": -0.029228693969294173,
+          "residual_squared": "174967337458/664667162775",
+          "residual_float_diagnostic": 0.2632405318889345,
+          "christoffel_lower_bound": "1/33",
+          "rational_common_denominator_log": 23.924114597497127,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 3,
+          "d": 6,
+          "beta_coefficients": [
+            "-8662004428879/8427036561984",
+            "498257729879111/719107119955968"
+          ],
+          "beta_float_diagnostic": -0.04799684380010827,
+          "residual_squared": "1276094048532049/15816494247273720",
+          "residual_float_diagnostic": 0.0806812197811793,
+          "christoffel_lower_bound": "2/91",
+          "rational_common_denominator_log": 35.30764373586033,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 4,
+          "d": 7,
+          "beta_coefficients": [
+            "-146377048999394995292417/141564548175766775031168",
+            "85824483984451884111245/125835153934014911138816"
+          ],
+          "beta_float_diagnostic": -0.06944627901043232,
+          "residual_squared": "939115283812452219746626/16606185084837016617913965",
+          "residual_float_diagnostic": 0.05655213879736601,
+          "christoffel_lower_bound": "1/60",
+          "rational_common_denominator_log": 55.38648427847727,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        }
+      ]
+    },
+    {
+      "N": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "D": [
+        "1",
+        "-1/2",
+        "-1/4"
+      ],
+      "U_coefficients": [
+        [
+          "0",
+          "5/8"
+        ],
+        [
+          "-1/2",
+          "3/8"
+        ]
+      ],
+      "coefficient_field": "Q(sqrt(5))",
+      "records": [
+        {
+          "n": 1,
+          "d": 4,
+          "beta_coefficients": [
+            "284427/395360",
+            "-284427/395360"
+          ],
+          "beta_float_diagnostic": -0.8892429852193765,
+          "residual_squared": "626699/2162125",
+          "residual_float_diagnostic": 0.289853269353067,
+          "christoffel_lower_bound": "2/45",
+          "rational_common_denominator_log": 12.887552021222437,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 2,
+          "d": 5,
+          "beta_coefficients": [
+            "18691105277/27012969888",
+            "-64924085603/90043232960"
+          ],
+          "beta_float_diagnostic": -0.9203466135591849,
+          "residual_squared": "394767450109/1392856259850",
+          "residual_float_diagnostic": 0.2834229643707194,
+          "christoffel_lower_bound": "1/33",
+          "rational_common_denominator_log": 26.32216804682809,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 3,
+          "d": 6,
+          "beta_coefficients": [
+            "13698560752805381/16576292725612032",
+            "-69022514858363929/82881463628060160"
+          ],
+          "beta_float_diagnostic": -1.0357711806648189,
+          "residual_squared": "301533109322673979/4861192095216106650",
+          "residual_float_diagnostic": 0.06202863483206359,
+          "christoffel_lower_bound": "2/91",
+          "rational_common_denominator_log": 38.9561878328709,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 4,
+          "d": 7,
+          "beta_coefficients": [
+            "15662411752751456604601/19186879733666041179648",
+            "-79980062342506531134209/95934398668330205898240"
+          ],
+          "beta_float_diagnostic": -1.0478910471551734,
+          "residual_squared": "36820147847500844952427/625197480904938386094650",
+          "residual_float_diagnostic": 0.05889362796888711,
+          "christoffel_lower_bound": "1/60",
+          "rational_common_denominator_log": 52.91795156354978,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "D": [
+        "1",
+        "0",
+        "-3/4"
+      ],
+      "U_coefficients": [
+        [
+          "-1/2"
+        ],
+        [
+          "0",
+          "3/4"
+        ]
+      ],
+      "coefficient_field": "Q(sqrt(3))",
+      "records": [
+        {
+          "n": 1,
+          "d": 4,
+          "beta_coefficients": [
+            "-80223/84208",
+            "240669/336832"
+          ],
+          "beta_float_diagnostic": 0.2848866372755382,
+          "residual_squared": "74259/184205",
+          "residual_float_diagnostic": 0.4031323796856763,
+          "christoffel_lower_bound": "2/45",
+          "rational_common_denominator_log": 12.72733956871345,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 2,
+          "d": 5,
+          "beta_coefficients": [
+            "-94265555475/100516612972",
+            "537076030101/804132903776"
+          ],
+          "beta_float_diagnostic": 0.21901669119037004,
+          "residual_squared": "3684994869826/9674723998555",
+          "residual_float_diagnostic": 0.3808888884454362,
+          "christoffel_lower_bound": "1/33",
+          "rational_common_denominator_log": 27.41303039566829,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 3,
+          "d": 6,
+          "beta_coefficients": [
+            "-806163561481381/691850843891712",
+            "522074605822801/614978527903744"
+          ],
+          "beta_float_diagnostic": 0.3051649800496212,
+          "residual_squared": "78145499753777/966158893325340",
+          "residual_float_diagnostic": 0.0808826584256909,
+          "christoffel_lower_bound": "2/91",
+          "rational_common_denominator_log": 36.24983304648413,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        },
+        {
+          "n": 4,
+          "d": 7,
+          "beta_coefficients": [
+            "-121975777493378946609077/104989716263039713452288",
+            "78491147743752711792323/93324192233813078624256"
+          ],
+          "beta_float_diagnostic": 0.29496898767855795,
+          "residual_squared": "163541479538407101488746/2052630976158256897768365",
+          "residual_float_diagnostic": 0.07967407753170248,
+          "christoffel_lower_bound": "1/60",
+          "rational_common_denominator_log": 55.08759089956385,
+          "compressed_dimension": 4,
+          "exact_direct_and_compressed": true
+        }
+      ]
+    }
+  ]
+}

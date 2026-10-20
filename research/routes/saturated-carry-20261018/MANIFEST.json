@@ -1,0 +1,76 @@
+{
+  "source_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "status": "Milnor conjecture remains unproved; full proofs of the stated route-3 results are included.",
+  "files": {
+    "ANALYTIC_RESIZING_ZH.md": {
+      "bytes": 13752,
+      "sha256": "7977fe485de6cdafdbb158ea755fde9b7b4bc1b3310b2756edd323d92df2a45e"
+    },
+    "BOUNDARY_VISIBILITY_ZH.md": {
+      "bytes": 11456,
+      "sha256": "8ab90e284f0609d6b15534d1ddd268bd89f582ee58ece9fa358dd682e3a7ff11"
+    },
+    "LOCAL_SMITH_ZH.md": {
+      "bytes": 15539,
+      "sha256": "2afb160c85744a440c8733fd1b8ad7b3bcfcf0a7bef2bba92783e88549282812"
+    },
+    "REPORT_ZH.md": {
+      "bytes": 18684,
+      "sha256": "4d79f50e9be4c7fe4d5ceb8fdd18f1fd977848625342a41f6899b32da5ea7d7e"
+    },
+    "VALIDATION.json": {
+      "bytes": 1502,
+      "sha256": "8edb695a37c16ebb607048e41df596df38251fb45b3ba6affcf52285b1c947f3"
+    },
+    "actual_local_certificate.json": {
+      "bytes": 980,
+      "sha256": "57f34e596af1b732900abeb6363fc2d172a7f21779b697ba65a7aeb827a99523"
+    },
+    "check_actual_local.py": {
+      "bytes": 4833,
+      "sha256": "5c6f3b2a4a02b5af5c3868711269a32c4e1277f85368bf994a239d70671dcb9a"
+    },
+    "check_local_criterion.py": {
+      "bytes": 2630,
+      "sha256": "88587a9c735a7344470fe0bb4b8231e82d6d809c692b220173482bac93495500"
+    },
+    "check_projection.py": {
+      "bytes": 2671,
+      "sha256": "af9783e67b37d938562d6551264ad191257510a3f936d19030164a0cf0de54b7"
+    },
+    "check_smith.py": {
+      "bytes": 5944,
+      "sha256": "88c8964352f83f82dd6a0032cca9a9aab32a4a5b6e87d03167f902592d2d18ba"
+    },
+    "local_criterion_checks.json": {
+      "bytes": 2865,
+      "sha256": "88201ea23ef40da7be2f4a76f26499157e5268662e7917d2d9b832db137886b7"
+    },
+    "plus.det": {
+      "bytes": 6728,
+      "sha256": "f1dbb1e4c052e3ea41c0f0edc7ac12faf5e39d41171dbc78bc95e063a8acaada"
+    },
+    "projection_checks.json": {
+      "bytes": 755,
+      "sha256": "fac5e2ff6a57096a4d71402ac6a93f4ddb498317b3af1412565d27fb95d0f4c3"
+    },
+    "reproduce.py": {
+      "bytes": 538,
+      "sha256": "005d310272f6c2f88c17788f967827876be1b25e0eff365928bdd4245bb942d5"
+    },
+    "smith_checks.json": {
+      "bytes": 2914,
+      "sha256": "cb5c5b16259e28d27fc2a4082d471927e1b76d87358fcf74c16c609516e3de31"
+    },
+    "spectral_mean_result.json": {
+      "bytes": 1241,
+      "sha256": "4592a416aa1df52dcaad814424eccef6830fa5aa8e8339995ec23d7d25bf5458"
+    },
+    "verify_spectral_mean.py": {
+      "bytes": 4462,
+      "sha256": "f44c77273bc473b4f56e4550e426d0e149b23238356ee3ccc15799d34c52a227"
+    }
+  },
+  "inherited_real_asymptotic": "research/routes/parity-denominator-20261004/CONTINUOUS_HILBERT_SMALL_COLUMN_CERTIFICATE_ZH.md, section 9",
+  "frozen_plus_det_source": "research/routes/core-arithmetic-20261005/plus.det"
+}

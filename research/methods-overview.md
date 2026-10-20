@@ -1,6 +1,6 @@
 # 主猜想：统一进度、已关闭的接法与开放对象
 
-整理：2026-10-18；本地研究基线 `659c368`。source、自然矩阵／密集零点与体积路线的新增成果已统一整理；沿用已有本地运行结果，本次未复跑科学程序。主猜想仍未证明。连续证明见[MAIN](../proof/MAIN.md)，具体任务见[推进接口](../docs/research-main-direction-action.md)。
+整理：2026-10-20；接入基线 `86d2fc3`（本地已合入 PR #4）。本次整合十条路线的13个压缩包、8份单独报告及已拉取PR；完成来源／恢复核验和5项经代码审查的精确复算。主猜想仍未证明。
 
 ## 目标及已经建立的逻辑
 
@@ -24,12 +24,12 @@
 
 | 构造 | 已提供的数学输出 | 待交付的内容 |
 |---|---|---|
-| [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 完整余项、初值、局部算法与稀疏阶限制；N=12 平方约消质量的渐近必要门槛 | 带内选择性平方约消、归一化及同一无限子列全部成本 |
-| [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | 同商强 Schur 界与实际上半带递归；固定原内部商新素数成本及局部耦合判据 | 全阶真实 scalar 分母低于约7.437563的二次门槛，保留所有新素数 |
-| [饱和有理内部](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 同商双变量界、安全率约30.444272及质量必要条件；公共行核格、边界理想与块递推；完整 n=1 商及全部有限处账本 | 同子列充分约消；N12 必须支付约4494.122046的二次补偿，固定阶净证书仍大于1，不给全阶下界 |
-| [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整返回、无损共振滤波与完整 B 有限部公式；单反射对非区间评价及原局部单射范围 | 一般原方向配对及认证、分量算术 Taylor、合法整数 word、共同叶和 CDT 全费用 |
+| [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 每阶原完整和的有理基、最小域稳定、首活跃指标限制；首带联合约消账本 | 同一无限稀疏子列的完整分母净量；有限扫描不排除该子列 |
+| [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | PR #4：同商全阶余项与临界 $n\log n$ 门槛、全有限处耦合及精确位移 | 同一无界子列的 scalar 分母上界；交流稿的后续数值未复现 |
+| [饱和有理内部](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 全阶负 Smith 主项、完整二次账本、实际边界共同理想；N12必要抵扣约6274.166462 | 同商充分约消；新半周期候选缺九份程序／日志，不当作已复现定理 |
+| [全局 source transport](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport) | 完整新稿的双探针、23／20维结构、整数返回和21行两列LCM | canonical最终附件未提供；原关系到全局好纤维及严格CDT收益仍缺 |
 | [完整 Schur／Jacobi](structural-period/ACTIVE_PROOF_MAP_ZH.md#complete-schur) | 连续内部、统一理想、真实共同因子、完整二次上界及 tensor 原商精算 | 同一个最终辅助数的关系方向专属约消，包含全部新素数 |
-| [共同周期／trace／moving Hankel](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 共同源、PV 独立性、低 type logs、精确 transport 费用和实际非零 x-Hankel | 实际关系专属的全局单值 maps 与能量，或同辅助数的全嵌入小值 |
+| [共同周期／trace／moving Hankel](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling) | 一重LCM实际首Hankel的无限非零、完整Padé极点包相消、无二次移动权重费用 | 同一首Hankel的严格负全共轭率；trace零与统一绝对值容量不足 |
 | [角平分线／dense](structural-period/ACTIVE_PROOF_MAP_ZH.md#bisector-dense) | 同周期小量、完整五状态、基本解矩阵全素数粗界及实际 Frobenius 层 | 有净收益的周期分离行，移动极点与全嵌入成本 |
 | [Euler](structural-period/ACTIVE_PROOF_MAP_ZH.md#euler) | 完整可填准则、剩余周期行、限定词族排除和实际字段门槛 | 新有效固定闭路及全部地方的曲面／能量预算 |
 | [Brown 双变量](structural-period/ACTIVE_PROOF_MAP_ZH.md#brown) | 周期闭合、双线性 Hilbert 补空间、共同模及条件 carry 层 | 同一固定阶的 weighted minors、共同模全素数费用与本族范数预算 |
@@ -38,17 +38,22 @@
 | [显式合流矩](routes/mellin-constructions.md) | 无需逐阶求逆的整系数族、全阶矩消去、误差与统一非零 | 真实完整求和额外约消，或突破当前一致范数证书的余项 |
 | [二维 Mellin 边界块](routes/mellin-constructions.md) | 原域周期保持正则化、共同理想成本、内部因子保留界和首层 Hankel 分解 | 较小 Smith 因子的全阶分布、正则化高度与全部有限处共同扣账 |
 | [整基联合投影](routes/cutoff-projection.md) | 固定维有理 Gram、独立分母及辅助逼近最终非零 | 同一子列上投影距离与真实理想公因子的联合增长估计 |
-| [N12 周期对齐行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) | 任意阶局部块非零；真实分母下界 $48/13$；整个逐项绝对值核方法的限制 | 须利用实际相位抵消或改变辅助构造，并证明同一对象的完整负预算 |
-| [一般自然周期矩阵](structural-period/ACTIVE_PROOF_MAP_ZH.md#natural-schur) | 全部固定方向首活跃指标、完整 Schur 恒等式、秩一／位移递推；真实二重约消及二次必要门槛 | 当前 Gram 证书下的无限子列线性阶约消与全部素数费用；有限实例不提供渐近频率 |
+| [N12 周期对齐行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) | 真实分母下界48/13及绝对值方法限制；新增原首块相位分解与全阶围道上界 | 同一有符号对象的相位收益和完整负预算，不能拼接不同测试方向 |
+| [一般自然周期矩阵](structural-period/ACTIVE_PROOF_MAP_ZH.md#natural-schur) | 一般N、每个固定非零有理方向的充分大阶非零；完整局部更新与相位输入 | 同一无限子列的真实全处费用与相位衰减；有限区间不提供渐近率 |
 | [密集零点／半周期整体导数](structural-period/ACTIVE_PROOF_MAP_ZH.md#dense-zero-hankel) | 同一原周期身份、全处局部界及明确参数下无限非零子列；两类现有平方证书均有障碍 | 本族更强解析界或真实局部内容；不把既有证书限制外推为所有构造失败 |
 | [Legendre 子空间压缩与穿孔插值](structural-period/ACTIVE_PROOF_MAP_ZH.md#hankel-punctured) | 原周期保持、换基不变量、Smith 完整费用；有限覆盖限制及有效路径界 | 新族无限子列非零与完整净量，或具有全插值／高度账本的新解析构造 |
-| [一般体积／regulator](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator) | 共同核与完整谱；有限圆分乘积、增长阶滤波统一非零、二次幂采样整化；精确正矩 | 已整化非零辅助数的真实全共轭净估计；现有高度证书未获胜 |
+| [一般体积／regulator](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator) | 同域平方根／单位、奇素数整除、完整纤维常数；真实非零相对范数收缩 | 全部基域嵌入的绝对整数范数收益；相对范数小不等于绝对范数小 |
+| [全源正凸滤波](structural-period/ACTIVE_PROOF_MAP_ZH.md#source-filter) | 一般N全源指数逼近、全部嵌入收敛和最终非零；相邻短差与真实局部约消 | 同一实际分母率严格小于本族解析率 |
+| [加法滤波与移动高度](structural-period/ACTIVE_PROOF_MAP_ZH.md#additive-height) | 非零代数整数与指定小量；权高度降为对数费用；半圆单位节点保留原周期 | 全部共轭范数预算，或未归一化非零小量与指定特殊化单射 |
+| [Stieltjes／p进检测](structural-period/ACTIVE_PROOF_MAP_ZH.md#stieltjes-padic) | 完备正性证书、列明圆分塔局部单射、三次幂三阶检测 | 全方向搜索终止，或复周期关系强制标准截面的所需局部整性 |
 
 各行的具体输入、输出公式、程序函数和验收量在[推进接口](../docs/research-main-direction-action.md)。结构方法的当前状态由[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md)统一维护，逐轮变化见[历史记录](../history/docs/structural-period-proof-map-2026-10-01.md)。这些候选未替换 MAIN；各自对象不同，不能把某族的解析率与另一族的理想成本拼接。
 
 下文保留原 Hankel、Mellin、投影和 Rodrigues 的完整已建输入，方便复用。它们的局部结论没有因新结构方法出现而失效。
 
 ## N12 新行列式与一般体积／regulator 的当前定位
+
+[完整阅读与证据边界](routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)：体积后续已给同域单位、整除与真实相对范数收缩；仍缺全部基域嵌入的绝对范数。[全源正凸滤波](routes/source-filter-20261018/READING_GUIDE_ZH.md)与[加法高度](routes/additive-height-20261018/READING_GUIDE_ZH.md)分别提供新的解析／高度优势，各自的完整范数责任仍开放。
 
 [任意阶局部块证明](routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md)用 Abel 界、负定性和有理广义谱间隙，给全部可能关系方向的全大阶非零及 $\liminf n^{-2}\log N\mathfrak d(\det A_n)\ge48/13$。[真实四色 Cauchy 核](routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md)把实处衰减率严格提高到 $239/100$，仍低于新门槛；固定证书不能沿任何无限子列获胜。此前二至四阶精确证据及统一椭圆限制保留，原 Rodrigues 缺口未变。 [完整方法限制](routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md)用实际存在的正实单色项及密度 $6x^5$，经 Jensen 证明整个逐项逐点绝对值积分的能量高于 $-11/3$，与 $48/13$ 合账仍至少差 $1/39$。因此下一步须控制尚未取绝对值的实际相位抵消；该限制不推断实际行列式的下界。
 
@@ -59,6 +64,8 @@
 普遍实方向保零的群代数滤波只能为有理标量，原有理核的 Galois 稳定仍是目标重述，依赖有理系数的其他机制继续开放。确切量词见[证明地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#volume-regulator)，待交付命题见[推进接口](../docs/research-main-direction-action.md#volume-regulator-interface)；有限严格区间验收未证明指定坐标单射。
 
 ## 自然矩阵、具体压缩与穿孔插值的当前定位
+
+[完整阅读与证据边界](routes/natural-global-nonvanishing-20261018/READING_GUIDE_ZH.md)：一般充分大阶非零已交付；[有符号围道与相位稿](routes/natural-contour-archimedean-20261018/READING_GUIDE_ZH.md)另给一般log16上界及N12原块相位分解，完整负预算仍缺。
 
 [五条移植路线](routes/five-routes-20261009/REPORT_READABLE_ZH.md)将首活跃指标扩至全部固定方向，并明确局部行列式成本必须包含完整 Schur 补；[后续深入稿](routes/schur-hankel-20261009/REPORT_READABLE_ZH.md)给闭合秩一／位移递推、真实二重约消和当前 Gram 证书的二次必要门槛。局部统计不提供无限子列频率，素数计数误差改善不改变旧上界的正主项，受限列滤波必须支付周期系数矩阵高度。
 
@@ -76,6 +83,8 @@
 
 ## 构造级组合与同周期成品融合
 
+[完整阅读与证据边界](routes/saturated-carry-20261018/READING_GUIDE_ZH.md)：全阶负Smith主项已给，当前N12必要抵扣约6274.166462。下文4494.122046是旧较弱门槛；均不证明已经获得足量共同理想。
+
 [饱和内部新族](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion)保持原域和边界，交叉权与内部权约消为整多项式。新[双变量界](routes/continuation-20261005/REPORT_READABLE_ZH.md#saturated-bivariate)直接用原完整内部，对每个固定偶 $M\ge4$ 给任意 $\varepsilon$ 的二次衰减保证；$N=12$ 安全率约30.444272、极限 limsup 率约31.025517，其他嵌入仍付线性高度。[完整364维固定商](routes/continuation-20261005/REPORT_READABLE_ZH.md#saturated-exact)已通过精确分块求解及1102个整数残差验收，真实分母范数6467位，但净证书仍大于1。一般方向正则化 $S_0+4QD$ 与固定精算旧 $S_0+3D$ 的商分别核算。[同商质量必要条件](routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md#arithmetic-mass)要求全 N12 规范达到解析门槛的子列由小素数正 Smith 与大素数共同理想合计补偿至少约4494.122046的二次系数，不能删除其中任何通道。旧固定实例的大素数共同理想精确为1，小素数正质量约100.728075，完整乘积公式按整数验收。[截断乘法缺陷](routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md#compression-defect)的秩在 $96n+8$ 与 $96n+40$ 之间，旧 $n=1$ 为136，排除免费消 $S$ 和过小内部修正。[全阶条带与整数行替换](routes/mellin-constructions.md#strip-integer-row-replacement)现将同一个辅助数写为两张线性规模整数矩阵的行列式比，前缀行相同，只替换原边界数量的末行；所有有限处仍含原清分母与固定源系数。[有限矩形 CRT](routes/mellin-constructions.md#strip-finite-crt)有32个相容条件，坐标变化费用仅为线性，全部 S 方程继续保留。全阶充分约消仍开放；维数下降、必要质量、固定阶费用及非零秩均不构成分母改善或全阶失败定理。
 
 [公共行核格与边界理想](routes/mellin-constructions.md#kernel-lattice-boundary)将原条带矩阵对的公共行因子精确提出；行饱和商是核格的对偶，一般数域须用局部基或伪基。固定旧实例已形成真正的1×1、2×2整边界矩阵，所有有限处分母不变，公共行与边界共同理想都没有 cutoff45 外因子。固定原条带坐标下，任意整基至少含1509／843位系数，交付约化基为1510／844位。[原内部块递推](routes/mellin-constructions.md#kernel-block-transfer)保持同一个完整商，N12 末端为 $96n+56$ 维、状态至多 $2wd$；推进主元只含显示范围及固定首系数坏素数，全部新素数费用转到末端行列式。默认复算验证交付基及四个模分支，没有完成本机从零求基或 K 上末端矩阵重建；固定维边界和固定块阶数都不给充分分母上界。
@@ -88,6 +97,8 @@
 
 ## 原 source 的返回、完整配对与局部耦合
 
+[完整阅读与证据边界](routes/source-holonomy-20261018/READING_GUIDE_ZH.md)：新完整稿的双探针、整数返回、21行独立性与两列LCM推进了旧接口；最终canonical JSON／checkpoint／缓存缺件，数值完成按来源报告。当前停点是全局好纤维和同对象严格CDT收益；下文旧Ev修复限制、旧探针与局部耦合保留其对象范围。
+
 对完整返回 $f=\operatorname{restore}(Ev_a)$，[原点差分重构定理](routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md)已排除非零的有理微分单值修复。该稿 §§6.1–6.3 转向原规范 $a_q$：固定多项式系数微分操作保持原 Taylor 算术及前缀分母指数率；全反射像的代数 Frobenius 输入把统一分离的待算量固定为 $L_{16}\varphi_B\ne0$。该判定、输出非零及全局预算未完成；其他投影分量仍需各自的算术下降。[双绕行探针的145阶递推](routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md)控制支撑随路径变化的增长，但其初始连接数据及候选顶边非零尚未确定，仍不能用于原周期无关性收尾。
 
 [统一重构与周期敏感投影](structural-period/ACTIVE_PROOF_MAP_ZH.md#transport)恢复原规范 value／参数导数源商，保留齐次周期方向。新增[前置 B 行](routes/source-global-connection-20261006/REPORT_READABLE_ZH.md#b-row)只评价三维齐次 Taylor 扇区；[完整返回](routes/full-source-return-20261006/REPORT_READABLE_ZH.md)明确全部 source 分量并保留一般原 $d$ 的 Euler 核；[反射与无损滤波](routes/source-lift-b-pairing-20261006/REPORT_READABLE_ZH.md#resonance-filter)在原 $\xi=2/3$ 通道消掉共振 Gamma／log 块，保持驱动、初值、高三矩与 scalar，滤后常数继续收费。
@@ -97,6 +108,8 @@
 [完整分布稳定性](routes/coupled-stability-20261004/THEOREM_ZH.md)及[事件分离](routes/five-routes-20261005/REPORT_READABLE_ZH.md#route2-coupling)继续提供原 $d=2$ 局部首系数在明确双奇素因子范围内的全指数单射性。[2026-10-13 相位回代](routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md)利用坏节点两条可用单位行的不同反馈质量，新增 $(11,17),(11,19)$ 的全部指数家族；$(11,13)$ 仍未覆盖。局部单射与上述全局配对承担不同责任，不能互相替代。饱和路线、完整理想及其固定实例费用不因这次连接进展失效。
 
 ## 共同周期、trace 与 moving Hankel 的接续关系
+
+[完整阅读与证据边界](routes/common-source-moving-20261018/READING_GUIDE_ZH.md)：当前一重LCM实际首Hankel已有无限非零和合法移动围道；缺严格负全共轭率。旧三LCM与多源CDT输入仍分别保留，不能用旧停点否定新极点包相消。
 
 [共同周期包](routes/period-coupling-20261004/README.md)已有原两源的合法 period 合并、条件 target 全阶全纯、全 PV 底场的多源独立性、Wronskian 前缀 content 和实际 scalar order。新 trace 与 type $1/3,1/5$ 的 logs 有算术窗口独立性；[指定返回 lift 的全阶全纯性](routes/period-coupling-20261004/common-apery/RETURN_CUSP_HOLOMORPHY_ZH.md)已证；全部候选基在同一 maps 上的单值全纯仍待建立。forcing germ 的尖锐前缀费用与 isogeny 塔的代数输入已接入[地图](structural-period/ACTIVE_PROOF_MAP_ZH.md#period-coupling)，各自的 whole-germ 范围及覆盖费用保留。有限代数 resolvent 尚不提供无限 period 单值性。
 
@@ -170,6 +183,8 @@ $A_m=\operatorname{CT}[x^{-3}(1+x)^4(x+2)^3]^m$。固定素数后的 Cartier 状
 无限阶续推也排除了一个精确限定的固定有限种子 Laurent 接法，并给自然镜像/周期加权指数级数的显式坏系数和分母增长。这些结果限制所定义的辅助表达式，不能转写成原 BLOCKER 的下界。[holonomy](routes/holonomy.md)、[超几何](routes/hypergeometric.md)、[regulator](routes/regulator.md)、[Legendre](routes/legendre.md)、[Chebyshev](routes/chebyshev.md)及[整数矩阵](routes/integer-matrices.md)保留已有结果和各自缺桥。
 
 ## 下一项贡献如何接入
+
+[Stieltjes／p进支线](routes/stieltjes-padic-20261018/READING_GUIDE_ZH.md)保留完备正性半判定、圆分塔局部单射和三阶检测；仍须全方向终止或合法跨实现整性传播。它没有把指定实周期关系免费传到局部。
 
 提交时先选一个[开放接口](../docs/research-main-direction-action.md)，写清同一全局对象、固定系数域和关系假设；证明新增估计覆盖的无限量词与全部有限处。若仍沿用已经排除的证书，须指出哪项假设或成本机制发生改变。数值样本、正规性、局部秩和等价改写可作为证据，但验收以完整净量为准。
 

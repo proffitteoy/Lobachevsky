@@ -1,0 +1,70 @@
+{
+  "status": "normalization diagnostics passed; no conjecture proof inferred",
+  "N": 5,
+  "original_q_on_I_N": [
+    1,
+    -1
+  ],
+  "odd_integer_n_vector": {
+    "1": 5,
+    "2": -3,
+    "3": 3,
+    "4": -5
+  },
+  "asymptotic_check": {
+    "rho": 0.9151922895126464,
+    "local_coefficient_abs": 0.1701301616704079,
+    "rows": [
+      {
+        "k": 20,
+        "defect": 0.8162482732823645,
+        "leading_term": 0.7707985963242375,
+        "ratio": 1.0589644002659917
+      },
+      {
+        "k": 40,
+        "defect": 0.13230305854192584,
+        "leading_term": 0.13097486691983204,
+        "ratio": 1.0101408129157083
+      },
+      {
+        "k": 60,
+        "defect": 0.022270980695398648,
+        "leading_term": 0.02225538012974233,
+        "ratio": 1.0007009795189015
+      },
+      {
+        "k": 80,
+        "defect": 0.003781797912494585,
+        "leading_term": 0.00378165640758007,
+        "ratio": 1.0000374187655525
+      }
+    ]
+  },
+  "height_plateau_check": [
+    {
+      "p": 11,
+      "sample_threshold": 25.21812605122514,
+      "k": 27,
+      "raw_height_defect": 0,
+      "paired_sample_count": 40,
+      "largest_period_pairing_residual": 0.0
+    },
+    {
+      "p": 31,
+      "sample_threshold": 38.48697738019827,
+      "k": 40,
+      "raw_height_defect": 0,
+      "paired_sample_count": 120,
+      "largest_period_pairing_residual": 0.0
+    },
+    {
+      "p": 101,
+      "sample_threshold": 52.797415168598626,
+      "k": 54,
+      "raw_height_defect": 0,
+      "paired_sample_count": 400,
+      "largest_period_pairing_residual": 0.0
+    }
+  ]
+}

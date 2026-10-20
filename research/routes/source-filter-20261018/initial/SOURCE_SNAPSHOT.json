@@ -1,0 +1,59 @@
+{
+  "repository": "proffitteoy/Lobachevsky",
+  "commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "scope": "Selected source files, not a full repository checkout",
+  "sources": [
+    {
+      "path": "README.md",
+      "git_blob_sha": "9c630f0903715cb6428759a1381124d379ba08e8"
+    },
+    {
+      "path": "proof/MAIN.md",
+      "git_blob_sha": "47e5186f67953e4f0d824fe6352a46841153ce21"
+    },
+    {
+      "path": "docs/research-main-direction-action.md",
+      "git_blob_sha": "46d016480cb3a940810b8fc51465cc8ec1d91148"
+    },
+    {
+      "path": "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+      "git_blob_sha": "e0aa9dec66cff54385f90ddbd969c365e24ecf4d"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/REPORT_ZH.md",
+      "git_blob_sha": "d5e32774e6bf755b30915eec30756927e5aa6275"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/verify.py",
+      "git_blob_sha": "b8de56dac096d989e3a26752d1566bf365fc57bc"
+    },
+    {
+      "path": "research/routes/general-volume-20261007/REPORT_READABLE_ZH.md",
+      "git_blob_sha": "b2d34b62b7154629ab581ddcdb3c5f90e84b6b35"
+    },
+    {
+      "path": "research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md",
+      "git_blob_sha": "d75c27c485b80fa2c3cdea397630da7152a1b905"
+    },
+    {
+      "path": "research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md",
+      "git_blob_sha": "1ffd778c60a08680adcd648a5c5111b8cd5df1dd"
+    },
+    {
+      "path": "AGENT.md",
+      "git_blob_sha": "a3c8b9cc06d66ae783b0c398cfae97e48879182f"
+    },
+    {
+      "path": "docs/problem.md",
+      "git_blob_sha": "ce2c3bfbb6d18ce60565ed77769ff31c15de5109"
+    },
+    {
+      "path": "research/status.md",
+      "git_blob_sha": "38d76d0a6680b23fa8a14a8b480f0f0e9316cd64"
+    },
+    {
+      "path": "proof/BLOCKER.md",
+      "git_blob_sha": "c77ef3c1a3fab4be08c9d46fdcc504a10fe7c51b"
+    }
+  ]
+}

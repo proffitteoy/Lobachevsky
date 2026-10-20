@@ -28,3 +28,16 @@
 /research/routes/source-origin-repair-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/source-probe-growth-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/volume-transforms-20261013/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/rodrigues-basis-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/bezout-mellin-20261018/reading/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/bezout-mellin-20261018/intake/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/bezout-mellin-20261018/SECOND_ROUND_NOTES.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/saturated-carry-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/natural-contour-archimedean-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/natural-global-nonvanishing-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/volume-conjugates-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/source-holonomy-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/common-source-moving-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/source-filter-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/additive-height-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/research/routes/stieltjes-padic-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,0 +1,29 @@
+{
+  "exact_prefix_cases": 12,
+  "finite_character_factor_cases": 60,
+  "finite_tate_formula_cases": 44,
+  "boundary_layer": [
+    {
+      "d": 50,
+      "ratio": -0.19095507407058848,
+      "limit": -0.18721085693194953
+    },
+    {
+      "d": 100,
+      "ratio": -0.18908296550126902,
+      "limit": -0.18721085693194953
+    },
+    {
+      "d": 200,
+      "ratio": -0.18814691121660929,
+      "limit": -0.18721085693194953
+    },
+    {
+      "d": 400,
+      "ratio": -0.1876788840742794,
+      "limit": -0.18721085693194953
+    }
+  ],
+  "status": "PASS",
+  "scope": "Regression of exact prefixes and finite normalizations; not a proof of Milnor B."
+}

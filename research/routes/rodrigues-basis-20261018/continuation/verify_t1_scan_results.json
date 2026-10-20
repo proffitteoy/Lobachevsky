@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "independent_exact_checks": 1899,
+  "small_scan": {
+    "cases": 3579,
+    "p_divides": 18,
+    "p2_divides": 0
+  },
+  "scope": "m<=25 direct binomial exact tails; separate direct p\u00b2 residue checks; small t=1 full scan M<=20 m<=20"
+}

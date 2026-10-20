@@ -1,0 +1,527 @@
+{
+  "status": "finite_checks_passed_general_conjecture_unproved",
+  "python": "3.12.14",
+  "scope": "Exact finite algebraic and valuation checks; Decimal evaluations are not interval certificates. No tested direction is assumed to be a zero period relation.",
+  "quadrature": [
+    {
+      "n": 1,
+      "W": 1,
+      "R": 1,
+      "weights": [
+        1
+      ],
+      "E_n": "-1/12"
+    },
+    {
+      "n": 2,
+      "W": 3,
+      "R": 5,
+      "weights": [
+        4,
+        -1
+      ],
+      "E_n": "-7/320"
+    },
+    {
+      "n": 3,
+      "W": 10,
+      "R": 38,
+      "weights": [
+        11,
+        -14,
+        13
+      ],
+      "E_n": "-205/27216"
+    },
+    {
+      "n": 4,
+      "W": 945,
+      "R": 9679,
+      "weights": [
+        920,
+        -1908,
+        4392,
+        -2459
+      ],
+      "E_n": "-20769/262144"
+    },
+    {
+      "n": 8,
+      "W": 1915538625,
+      "R": 2044992992063,
+      "weights": [
+        1444409392,
+        -7784174696,
+        36300527248,
+        -114936753076,
+        274070922032,
+        -499120696024,
+        711638406672,
+        -399697102923
+      ],
+      "E_n": "-640369320237471825/19140298416324608"
+    },
+    {
+      "n": 16,
+      "W": 28304394023345413370350078125,
+      "R": 845599790984911936740302317724694355,
+      "weights": [
+        17254798293665644579068438752,
+        -211108782976533857467214877072,
+        2053312309852222389492251492256,
+        -14613983708401601624800059213896,
+        81027860086002778973894875777632,
+        -362251327203557627429563735922352,
+        1339487854339731831609749125765920,
+        -4172368662838554862228017121920420,
+        11099659968860592383278607074047840,
+        -25483136268349177782684443373267600,
+        50896755728677195960493251219940640,
+        -88978415718913614724937982618387960,
+        136788434495212126884510567289809120,
+        -185547976027827058481612101003652400,
+        222592473170369184315957703132114080,
+        -118240908242635615083070098560066415
+      ],
+      "E_n": "-47072184738342544486686627631951043629995800810578125/1361129467683753853853498429727072845824"
+    }
+  ],
+  "node_integrality": [
+    {
+      "N": 4,
+      "n": 2,
+      "p": 3,
+      "q": [
+        -1
+      ],
+      "S": -1,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 4
+    },
+    {
+      "N": 4,
+      "n": 4,
+      "p": 7,
+      "q": [
+        -1
+      ],
+      "S": -1,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 8
+    },
+    {
+      "N": 4,
+      "n": 8,
+      "p": 17,
+      "q": [
+        -1
+      ],
+      "S": -1,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 16
+    },
+    {
+      "N": 6,
+      "n": 2,
+      "p": 5,
+      "q": [
+        -1
+      ],
+      "S": -1,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 6
+    },
+    {
+      "N": 6,
+      "n": 4,
+      "p": 7,
+      "q": [
+        -1
+      ],
+      "S": -1,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 12
+    },
+    {
+      "N": 6,
+      "n": 8,
+      "p": 17,
+      "q": [
+        -1
+      ],
+      "S": -1,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 24
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "p": 5,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -5,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 4
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "p": 7,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -5,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 8
+    },
+    {
+      "N": 8,
+      "n": 8,
+      "p": 17,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -5,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 16
+    },
+    {
+      "N": 10,
+      "n": 2,
+      "p": 7,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -5,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 6
+    },
+    {
+      "N": 10,
+      "n": 4,
+      "p": 7,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -5,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 12
+    },
+    {
+      "N": 10,
+      "n": 8,
+      "p": 17,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -5,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 24
+    },
+    {
+      "N": 12,
+      "n": 2,
+      "p": 7,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -9,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 6
+    },
+    {
+      "N": 12,
+      "n": 4,
+      "p": 7,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -9,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 12
+    },
+    {
+      "N": 12,
+      "n": 8,
+      "p": 17,
+      "q": [
+        1,
+        -2
+      ],
+      "S": -9,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 24
+    },
+    {
+      "N": 14,
+      "n": 2,
+      "p": 11,
+      "q": [
+        -1,
+        2,
+        -3
+      ],
+      "S": -10,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 6
+    },
+    {
+      "N": 14,
+      "n": 4,
+      "p": 17,
+      "q": [
+        -1,
+        2,
+        -3
+      ],
+      "S": -10,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 12
+    },
+    {
+      "N": 14,
+      "n": 8,
+      "p": 17,
+      "q": [
+        -1,
+        2,
+        -3
+      ],
+      "S": -10,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 24
+    },
+    {
+      "N": 18,
+      "n": 2,
+      "p": 11,
+      "q": [
+        -1,
+        2,
+        -3
+      ],
+      "S": -12,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 6
+    },
+    {
+      "N": 18,
+      "n": 4,
+      "p": 17,
+      "q": [
+        -1,
+        2,
+        -3
+      ],
+      "S": -12,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 12
+    },
+    {
+      "N": 18,
+      "n": 8,
+      "p": 17,
+      "q": [
+        -1,
+        2,
+        -3
+      ],
+      "S": -12,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 24
+    },
+    {
+      "N": 20,
+      "n": 2,
+      "p": 11,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "S": -20,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 6
+    },
+    {
+      "N": 20,
+      "n": 4,
+      "p": 17,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "S": -20,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 12
+    },
+    {
+      "N": 20,
+      "n": 8,
+      "p": 17,
+      "q": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "S": -20,
+      "all_node_places_nonnegative": true,
+      "checked_node_place_count": 24
+    }
+  ],
+  "additive_ring": [
+    {
+      "N": 4,
+      "n": 2,
+      "p": 3,
+      "q": [
+        -1
+      ],
+      "conductor": 48,
+      "full_field_degree": 16,
+      "real_field_degree": 8,
+      "k": 4,
+      "L_k": 12,
+      "alpha_integral_and_real": true,
+      "B_integral": true,
+      "B_nonzero_for_this_actual_direction": true,
+      "max_B_coefficient_bits": 21,
+      "exact_absolute_norm_in_real_ambient_field": "498520023198091014240661307137",
+      "non_interval_numeric_relative_residual": "1.37891249585782770610848587058053339237315519458361389918385172339784206618086666827668541135649185780203122006899476130E-118",
+      "non_interval_B_value": "-9137635.66422790516442472695958454482067694265778960416749448810266476779165380529495586964047361436887468020963322170580"
+    },
+    {
+      "N": 6,
+      "n": 2,
+      "p": 5,
+      "q": [
+        -1
+      ],
+      "conductor": 120,
+      "full_field_degree": 32,
+      "real_field_degree": 16,
+      "k": 4,
+      "L_k": 12,
+      "alpha_integral_and_real": true,
+      "B_integral": true,
+      "B_nonzero_for_this_actual_direction": true,
+      "max_B_coefficient_bits": 57,
+      "non_interval_numeric_relative_residual": "1.29564298887264803086170641492983826312574938481299300492858704881192776675320932622216024897731619984857761382039162324E-118",
+      "non_interval_B_value": "-617454041638497986.002732607503988311588137399942720932424864132954806705073101201309358679302101734595468031210140552493"
+    }
+  ],
+  "unconditional_asymptotic_diagnostics": [
+    {
+      "N": 12,
+      "n": 1,
+      "m": 16,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9993885002543359542205281709306372640823332817225727838096909726067559824671064089703"
+    },
+    {
+      "N": 12,
+      "n": 1,
+      "m": 32,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9998469300902191403319179364635943876515107230867024703770954266509590756751720133504"
+    },
+    {
+      "N": 12,
+      "n": 1,
+      "m": 64,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9999617202977913212269609425030754050919985016509469242411244210387345799723651477407"
+    },
+    {
+      "N": 12,
+      "n": 2,
+      "m": 16,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9978765345133792415762790461697980479145342250405576718901506720427988167557446460771"
+    },
+    {
+      "N": 12,
+      "n": 2,
+      "m": 32,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9994677096661506429257758039267786304667989991913744706632148902003813869416794734964"
+    },
+    {
+      "N": 12,
+      "n": 2,
+      "m": 64,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9998668379235527020090686817318095152141151968441606881732042726331594756312622715404"
+    },
+    {
+      "N": 12,
+      "n": 4,
+      "m": 16,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9915594782859459489258902130757162921391946865112450629806834081269503261088362824379"
+    },
+    {
+      "N": 12,
+      "n": 4,
+      "m": 32,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9978740670751322322354506838256164098876721801774495964439886709717305879346315158283"
+    },
+    {
+      "N": 12,
+      "n": 4,
+      "m": 64,
+      "q": [
+        1,
+        -2
+      ],
+      "quantity": "2 log Gamma(n,m) - log Gamma(n,2m), so the true volume term cancels identically",
+      "non_interval_ratio_to_proved_leading_term": "0.9994675166349767451103425786984748420694981065350142926710101934383121702924378277852"
+    }
+  ]
+}

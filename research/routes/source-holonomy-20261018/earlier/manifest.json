@@ -1,0 +1,105 @@
+{
+  "date": "2026-10-18",
+  "project": "proffitteoy/Lobachevsky",
+  "baseline_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "status": "research progress; Milnor conjecture B not proved",
+  "sections": [
+    {
+      "part": "A",
+      "title": "直接周期源、整数 monodromy 与全局积分桥梁",
+      "path": "sections/A_relation_sensitive_integral_and_monodromy.md"
+    },
+    {
+      "part": "B",
+      "title": "新积分源的 CDT 完整费用与基线",
+      "path": "sections/B_CDT_cost_and_baseline.md"
+    },
+    {
+      "part": "C",
+      "title": "原 Source 的谱隔离与有效有限导子下降",
+      "path": "sections/C_original_source_spectral_isolation.md"
+    },
+    {
+      "part": "D",
+      "title": "原完整反射返回的有限覆盖修复障碍",
+      "path": "sections/D_finite_cover_return_obstruction.md"
+    },
+    {
+      "part": "E",
+      "title": "原 raw Source 的有限处费用与受限容量",
+      "path": "sections/E_source_denominator_and_capacity.md"
+    },
+    {
+      "part": "F",
+      "title": "核验记录与证明的准确覆盖范围",
+      "path": "sections/F_verification_scope.md"
+    },
+    {
+      "part": "G",
+      "title": "尚未闭合的精确命题",
+      "path": "sections/G_remaining_proof_obligations.md"
+    }
+  ],
+  "files": [
+    {
+      "path": "LATEST_STATUS.md",
+      "sha256": "002e1a6aa8535f69191fa80bea4b31698f15f6d40bace94f7302286c569e8afe",
+      "bytes": 1351
+    },
+    {
+      "path": "README.md",
+      "sha256": "1a6687f35d1e408cdf940bac48e06b1e32b956b981356974eda8c0964357a997",
+      "bytes": 853
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "sha256": "c8e0f93fff71e5051feb1c10dd438ac8d740b6b74772b5048c4f2856fd946843",
+      "bytes": 1639
+    },
+    {
+      "path": "full_report/route6-source-holonomy-20261018.md",
+      "sha256": "96a1ff914326b85caae2a5ce53ac79c8fd15ff8169f24584d579abcfea59c040",
+      "bytes": 98974
+    },
+    {
+      "path": "sections/00_abstract_and_summary.md",
+      "sha256": "24b1f9ab9c9580b7c31f90d1887c7d93570118fe5463b80ed52b117cd9cf6f59",
+      "bytes": 7525
+    },
+    {
+      "path": "sections/A_relation_sensitive_integral_and_monodromy.md",
+      "sha256": "3a0fa7c45891b589daff469f5aae4327d507d8892385aae8542d195f7ced6675",
+      "bytes": 31040
+    },
+    {
+      "path": "sections/B_CDT_cost_and_baseline.md",
+      "sha256": "b24364a1ab35c0582726224408431033e9caa68c791c97a7420682b59934f901",
+      "bytes": 13904
+    },
+    {
+      "path": "sections/C_original_source_spectral_isolation.md",
+      "sha256": "c6ec43c43a50412091ce9b6d2bc4177834ca6bd5af7e4693af2b430220e28c6a",
+      "bytes": 20674
+    },
+    {
+      "path": "sections/D_finite_cover_return_obstruction.md",
+      "sha256": "92404f49d42d98fece71af97a8f3e6459527068c3356b86d07606dd8e6094254",
+      "bytes": 5568
+    },
+    {
+      "path": "sections/E_source_denominator_and_capacity.md",
+      "sha256": "3b1c63b9eac10d20c06923e4559d0e7069c1b49a8a7b650de7d8ec1cb09aeeb0",
+      "bytes": 17249
+    },
+    {
+      "path": "sections/F_verification_scope.md",
+      "sha256": "9eb17e52ab20db2bc45688d85dbdb2d9b72d056f2147acb0005c8d05beef6226",
+      "bytes": 1712
+    },
+    {
+      "path": "sections/G_remaining_proof_obligations.md",
+      "sha256": "169ba8821e33a76791b39249ca84e8264e05010158fe9f15e0ef54008a7d31e1",
+      "bytes": 1789
+    }
+  ]
+}

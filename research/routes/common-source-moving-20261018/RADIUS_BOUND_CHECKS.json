@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "method": "Rational arithmetic; pi from Machin identity and alternating remainders; square roots from integer-square-root bounds",
+  "meaning": "Enclosures for the proven analytic lower/upper bounds, not an approximation to the exact radius",
+  "word_samples": 47988,
+  "word_scope": "M in {8,12,16,24,48,96}, U-block length 1..3, nonzero exponents in {-3,-2,-1,1,2,3}",
+  "entries": [
+    {
+      "M": 8,
+      "proven_log_radius_lower_bound_at_least": "1.014678031604",
+      "proven_log_radius_upper_bound_at_most": "1.489121342701",
+      "coarse_bound": "log(R_M) < 120/64",
+      "finite_word_samples": 7998
+    },
+    {
+      "M": 12,
+      "proven_log_radius_lower_bound_at_least": "0.450968014046",
+      "proven_log_radius_upper_bound_at_most": "0.506963472071",
+      "coarse_bound": "log(R_M) < 120/144",
+      "finite_word_samples": 7998
+    },
+    {
+      "M": 16,
+      "proven_log_radius_lower_bound_at_least": "0.253669507901",
+      "proven_log_radius_upper_bound_at_most": "0.268658315270",
+      "coarse_bound": "log(R_M) < 120/256",
+      "finite_word_samples": 7998
+    },
+    {
+      "M": 24,
+      "proven_log_radius_lower_bound_at_least": "0.112742003511",
+      "proven_log_radius_upper_bound_at_most": "0.115331770994",
+      "coarse_bound": "log(R_M) < 120/576",
+      "finite_word_samples": 7998
+    },
+    {
+      "M": 48,
+      "proven_log_radius_lower_bound_at_least": "0.028185500877",
+      "proven_log_radius_upper_bound_at_most": "0.028330547314",
+      "coarse_bound": "log(R_M) < 120/2304",
+      "finite_word_samples": 7998
+    },
+    {
+      "M": 96,
+      "proven_log_radius_lower_bound_at_least": "0.007046375219",
+      "proven_log_radius_upper_bound_at_most": "0.007055018882",
+      "coarse_bound": "log(R_M) < 120/9216",
+      "finite_word_samples": 7998
+    }
+  ],
+  "limitations": [
+    "Finite word checks are regressions; the all-word lower bound is proved in the report.",
+    "No full CDT energy or successful norm certificate is claimed."
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "status": "All selected exact rechecks passed; no zero period was assumed.",
+  "python": "3.12.14",
+  "integrality": {
+    "python": "3.12.14",
+    "arithmetic": "exact integers and fractions",
+    "status": "Implementation checks; proof is separate; no zero period assumed.",
+    "groups": 1824,
+    "nodes_checked": 61920,
+    "old_subfamily_coordinate_checks": 480,
+    "dyadic_N_coordinate_checks": 1440,
+    "examples": [
+      {
+        "N": 8,
+        "n": 16,
+        "m": 3,
+        "degree": 128,
+        "beta_on_coordinate_directions": {
+          "1": "427723657465319794939032403362166131/4",
+          "3": "427723657465319794939032403362166131/4"
+        }
+      },
+      {
+        "N": 10,
+        "n": 8,
+        "m": 9,
+        "degree": 192,
+        "beta_on_coordinate_directions": {
+          "1": "440316010340",
+          "3": "217826417826"
+        }
+      },
+      {
+        "N": 12,
+        "n": 8,
+        "m": 6,
+        "degree": 192,
+        "beta_on_coordinate_directions": {
+          "1": "333427834007",
+          "5": "1667139170035"
+        }
+      },
+      {
+        "N": 16,
+        "n": 8,
+        "m": 21,
+        "degree": 768,
+        "beta_on_coordinate_directions": {
+          "1": "3191719397811/8",
+          "3": "6839398709595/8",
+          "5": "15958596989055/8",
+          "7": "3191719397811/8"
+        }
+      },
+      {
+        "N": 30,
+        "n": 4,
+        "m": 15,
+        "degree": 480,
+        "beta_on_coordinate_directions": {
+          "1": "2085",
+          "7": "14595",
+          "11": "22935",
+          "13": "27105"
+        }
+      }
+    ]
+  },
+  "same_field_root": {
+    "N": 4,
+    "ell": 5,
+    "J": 1,
+    "m": 1,
+    "q": [
+      1
+    ],
+    "status": "actual direction; no zero-period hypothesis",
+    "conductor": 200,
+    "real_degree": 40,
+    "filter_coefficients": [
+      1,
+      -6,
+      5
+    ],
+    "V_unit_exact": true,
+    "V_minus_one_divided_by_ell_integral_exact": true,
+    "ell_squared_divides_V_minus_one": false,
+    "first_coefficient_of_A_not_divisible_by_ell": [
+      1,
+      -14948824905922597624926
+    ],
+    "norm_V_over_first_ell_layer_exact": "1",
+    "norm_V_over_Q_exact": "1",
+    "norm_V_over_Q_method": "transitivity from explicitly computed relative norm 1",
+    "norm_A_exact": "15171197556246765308043083080345324600140385882059052909544945483776",
+    "positive_and_negative_conjugate_counts": [
+      24,
+      16
+    ],
+    "negative_labels": [
+      7,
+      19,
+      21,
+      27,
+      37,
+      39,
+      41,
+      43,
+      57,
+      59,
+      61,
+      63,
+      73,
+      79,
+      81,
+      93
+    ]
+  },
+  "coefficient_ring": {
+    "N": 4,
+    "ell": 5,
+    "p": 3,
+    "J": 1,
+    "q": {
+      "1": 1
+    },
+    "conductor": 600,
+    "complex_degree": 160,
+    "coefficients": [
+      1,
+      -6,
+      5
+    ],
+    "actual_U_minus_1_divisible_by_ell": true,
+    "actual_U_minus_1_divisible_by_ell_squared": false,
+    "nonzero_mod_ell_squared_coefficient": [
+      1,
+      15
+    ],
+    "ring": "(Z/25Z)[X]/Phi_600(X)",
+    "relation_status": "No zero-period hypothesis used or asserted"
+  },
+  "primitive_projection": [
+    {
+      "N": 8,
+      "a": 3,
+      "ell": 257,
+      "power": 1,
+      "modulus": 771,
+      "cutoff": 96,
+      "unit_count": 512,
+      "projection_denominator": 512,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        49,
+        -256
+      ],
+      "squared_numerator_norm": 19398656
+    },
+    {
+      "N": 12,
+      "a": 5,
+      "ell": 577,
+      "power": 1,
+      "modulus": 2885,
+      "cutoff": 240,
+      "unit_count": 2304,
+      "projection_denominator": 2304,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        121,
+        -1728
+      ],
+      "squared_numerator_norm": 1757085696
+    },
+    {
+      "N": 20,
+      "a": 9,
+      "ell": 41,
+      "power": 2,
+      "modulus": 15129,
+      "cutoff": 756,
+      "unit_count": 9840,
+      "projection_denominator": 123,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        10,
+        2
+      ],
+      "squared_numerator_norm": 9918720
+    }
+  ],
+  "fiber": {
+    "nonidentity_certificates": 19,
+    "signs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        10,
+        -1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        -1
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        17,
+        -1
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        20,
+        -1
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        22,
+        1
+      ],
+      [
+        24,
+        -1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,938 @@
+{
+  "status": "PASS",
+  "arithmetic": "Python integers and fractions.Fraction only",
+  "purpose": "Finite exact normalization checks, not a proof or numerical test of Milnor B",
+  "levels": [
+    3,
+    5,
+    8,
+    12,
+    15
+  ],
+  "generator_relations_and_denominators": [
+    {
+      "N": 3,
+      "labels": 9,
+      "cleared_generator_coefficients": 36,
+      "D": 648,
+      "status": "PASS"
+    },
+    {
+      "N": 5,
+      "labels": 25,
+      "cleared_generator_coefficients": 100,
+      "D": 3000,
+      "status": "PASS"
+    },
+    {
+      "N": 8,
+      "labels": 64,
+      "cleared_generator_coefficients": 256,
+      "D": 12288,
+      "status": "PASS"
+    },
+    {
+      "N": 12,
+      "labels": 144,
+      "cleared_generator_coefficients": 576,
+      "D": 41472,
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "labels": 225,
+      "cleared_generator_coefficients": 900,
+      "D": 81000,
+      "status": "PASS"
+    }
+  ],
+  "bernoulli_cusp_matrices": [
+    {
+      "N": 3,
+      "I_N": [
+        1
+      ],
+      "rank": 1,
+      "determinant_B3": "1/27",
+      "status": "PASS"
+    },
+    {
+      "N": 5,
+      "I_N": [
+        1,
+        2
+      ],
+      "rank": 2,
+      "determinant_B3": "-9/3125",
+      "status": "PASS"
+    },
+    {
+      "N": 8,
+      "I_N": [
+        1,
+        3
+      ],
+      "rank": 2,
+      "determinant_B3": "27/32768",
+      "status": "PASS"
+    },
+    {
+      "N": 12,
+      "I_N": [
+        1,
+        5
+      ],
+      "rank": 2,
+      "determinant_B3": "25/41472",
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "I_N": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "rank": 4,
+      "determinant_B3": "-17056/1423828125",
+      "status": "PASS"
+    }
+  ],
+  "rational_function_factorizations": [
+    {
+      "N": 3,
+      "q": {
+        "1": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 1
+      },
+      "degree_A": 1,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 3,
+      "q": {
+        "1": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 1
+      },
+      "degree_A": 1,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 5,
+      "q": {
+        "1": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 1
+      },
+      "degree_A": 1,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 5,
+      "q": {
+        "2": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 2,
+        "2": 2
+      },
+      "degree_A": 4,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 5,
+      "q": {
+        "1": 1,
+        "2": -2
+      },
+      "cyclotomic_exponents": {
+        "1": -3,
+        "2": -4
+      },
+      "degree_A": 0,
+      "degree_B": 7,
+      "A_coefficients_ascending": [
+        1
+      ],
+      "B_coefficients_ascending": [
+        1,
+        1,
+        -3,
+        -3,
+        3,
+        3,
+        -1,
+        -1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 8,
+      "q": {
+        "1": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 1
+      },
+      "degree_A": 1,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 8,
+      "q": {
+        "3": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 3,
+        "3": 3
+      },
+      "degree_A": 9,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        0,
+        0,
+        -3,
+        0,
+        0,
+        3,
+        0,
+        0,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 8,
+      "q": {
+        "1": 1,
+        "3": -2
+      },
+      "cyclotomic_exponents": {
+        "1": -5,
+        "3": -6
+      },
+      "degree_A": 0,
+      "degree_B": 17,
+      "A_coefficients_ascending": [
+        1
+      ],
+      "B_coefficients_ascending": [
+        1,
+        1,
+        1,
+        -5,
+        -5,
+        -5,
+        10,
+        10,
+        10,
+        -10,
+        -10,
+        -10,
+        5,
+        5,
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 12,
+      "q": {
+        "1": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 1
+      },
+      "degree_A": 1,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 12,
+      "q": {
+        "5": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 5,
+        "5": 5
+      },
+      "degree_A": 25,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -5,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        -10,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 12,
+      "q": {
+        "1": 1,
+        "5": -2
+      },
+      "cyclotomic_exponents": {
+        "1": -9,
+        "5": -10
+      },
+      "degree_A": 0,
+      "degree_B": 49,
+      "A_coefficients_ascending": [
+        1
+      ],
+      "B_coefficients_ascending": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -9,
+        -9,
+        -9,
+        -9,
+        -9,
+        36,
+        36,
+        36,
+        36,
+        36,
+        -84,
+        -84,
+        -84,
+        -84,
+        -84,
+        126,
+        126,
+        126,
+        126,
+        126,
+        -126,
+        -126,
+        -126,
+        -126,
+        -126,
+        84,
+        84,
+        84,
+        84,
+        84,
+        -36,
+        -36,
+        -36,
+        -36,
+        -36,
+        9,
+        9,
+        9,
+        9,
+        9,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "q": {
+        "1": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 1
+      },
+      "degree_A": 1,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "q": {
+        "2": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 2,
+        "2": 2
+      },
+      "degree_A": 4,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "q": {
+        "4": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 4,
+        "2": 4,
+        "4": 4
+      },
+      "degree_A": 16,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        0,
+        0,
+        0,
+        -4,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        -4,
+        0,
+        0,
+        0,
+        1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "q": {
+        "7": 1
+      },
+      "cyclotomic_exponents": {
+        "1": 7,
+        "7": 7
+      },
+      "degree_A": 49,
+      "degree_B": 0,
+      "A_coefficients_ascending": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "B_coefficients_ascending": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "q": {
+        "1": 1,
+        "2": -2,
+        "4": 3,
+        "7": -4
+      },
+      "cyclotomic_exponents": {
+        "1": -19,
+        "2": 8,
+        "4": 12,
+        "7": -28
+      },
+      "degree_A": 32,
+      "degree_B": 187,
+      "A_coefficients_ascending": [
+        1,
+        8,
+        40,
+        152,
+        472,
+        1256,
+        2936,
+        6136,
+        11612,
+        20072,
+        31912,
+        46904,
+        63976,
+        81224,
+        96184,
+        106392,
+        110022,
+        106392,
+        96184,
+        81224,
+        63976,
+        46904,
+        31912,
+        20072,
+        11612,
+        6136,
+        2936,
+        1256,
+        472,
+        152,
+        40,
+        8,
+        1
+      ],
+      "B_coefficients_ascending": [
+        1,
+        9,
+        45,
+        165,
+        495,
+        1287,
+        3003,
+        6407,
+        12618,
+        23050,
+        39138,
+        61722,
+        89934,
+        119406,
+        139968,
+        133356,
+        71801,
+        -81279,
+        -366911,
+        -820599,
+        -1454481,
+        -2232261,
+        -3040491,
+        -3662703,
+        -3765816,
+        -2911168,
+        -605448,
+        3590272,
+        9892755,
+        18086967,
+        27309045,
+        35873865,
+        41216760,
+        40036488,
+        28744100,
+        4241628,
+        -35026217,
+        -87884877,
+        -149325579,
+        -209782767,
+        -255173064,
+        -268156224,
+        -230782524,
+        -128395036,
+        45640791,
+        285103819,
+        566999769,
+        849875229,
+        1075974732,
+        1177964484,
+        1090058292,
+        762493212,
+        177414407,
+        -636659325,
+        -1595505923,
+        -2559610935,
+        -3346703415,
+        -3756581295,
+        -3606170607,
+        -2770542855,
+        -1223394762,
+        931725458,
+        3450381228,
+        5962649236,
+        8016521838,
+        9146185686,
+        8957365206,
+        7217232726,
+        3931700229,
+        -611779119,
+        -5849335231,
+        -10998730431,
+        -15166896851,
+        -17495088603,
+        -17321339151,
+        -14331478023,
+        -8661524718,
+        -927315558,
+        7829742870,
+        16278862142,
+        23003032860,
+        26741150620,
+        26628061860,
+        22378446468,
+        14377837890,
+        3661465338,
+        -8221013442,
+        -19439436522,
+        -28182883084,
+        -32975019612,
+        -32937443084,
+        -27953475564,
+        -18704922894,
+        -6574368486,
+        6574368486,
+        18704922894,
+        27953475564,
+        32937443084,
+        32975019612,
+        28182883084,
+        19439436522,
+        8221013442,
+        -3661465338,
+        -14377837890,
+        -22378446468,
+        -26628061860,
+        -26741150620,
+        -23003032860,
+        -16278862142,
+        -7829742870,
+        927315558,
+        8661524718,
+        14331478023,
+        17321339151,
+        17495088603,
+        15166896851,
+        10998730431,
+        5849335231,
+        611779119,
+        -3931700229,
+        -7217232726,
+        -8957365206,
+        -9146185686,
+        -8016521838,
+        -5962649236,
+        -3450381228,
+        -931725458,
+        1223394762,
+        2770542855,
+        3606170607,
+        3756581295,
+        3346703415,
+        2559610935,
+        1595505923,
+        636659325,
+        -177414407,
+        -762493212,
+        -1090058292,
+        -1177964484,
+        -1075974732,
+        -849875229,
+        -566999769,
+        -285103819,
+        -45640791,
+        128395036,
+        230782524,
+        268156224,
+        255173064,
+        209782767,
+        149325579,
+        87884877,
+        35026217,
+        -4241628,
+        -28744100,
+        -40036488,
+        -41216760,
+        -35873865,
+        -27309045,
+        -18086967,
+        -9892755,
+        -3590272,
+        605448,
+        2911168,
+        3765816,
+        3662703,
+        3040491,
+        2232261,
+        1454481,
+        820599,
+        366911,
+        81279,
+        -71801,
+        -133356,
+        -139968,
+        -119406,
+        -89934,
+        -61722,
+        -39138,
+        -23050,
+        -12618,
+        -6407,
+        -3003,
+        -1287,
+        -495,
+        -165,
+        -45,
+        -9,
+        -1
+      ],
+      "status": "PASS"
+    }
+  ],
+  "fourier_mobius_inversion": [
+    {
+      "N": 3,
+      "coordinates": 1,
+      "exact_bound_factor_per_coordinate": {
+        "1": "1/4"
+      },
+      "status": "PASS"
+    },
+    {
+      "N": 5,
+      "coordinates": 2,
+      "exact_bound_factor_per_coordinate": {
+        "1": "1/4",
+        "2": "1/3"
+      },
+      "status": "PASS"
+    },
+    {
+      "N": 8,
+      "coordinates": 2,
+      "exact_bound_factor_per_coordinate": {
+        "1": "1/4",
+        "3": "9/16"
+      },
+      "status": "PASS"
+    },
+    {
+      "N": 12,
+      "coordinates": 2,
+      "exact_bound_factor_per_coordinate": {
+        "1": "1/4",
+        "5": "25/24"
+      },
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "coordinates": 4,
+      "exact_bound_factor_per_coordinate": {
+        "1": "1/4",
+        "2": "1/3",
+        "4": "2/3",
+        "7": "49/32"
+      },
+      "status": "PASS"
+    }
+  ],
+  "hecke_fourier_coefficients": [
+    {
+      "N": 3,
+      "primes": [
+        2,
+        5
+      ],
+      "coefficient_identities": 24,
+      "status": "PASS"
+    },
+    {
+      "N": 5,
+      "primes": [
+        2,
+        3
+      ],
+      "coefficient_identities": 48,
+      "status": "PASS"
+    },
+    {
+      "N": 8,
+      "primes": [
+        3,
+        5
+      ],
+      "coefficient_identities": 48,
+      "status": "PASS"
+    },
+    {
+      "N": 12,
+      "primes": [
+        5,
+        7
+      ],
+      "coefficient_identities": 48,
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "primes": [
+        2,
+        7
+      ],
+      "coefficient_identities": 96,
+      "status": "PASS"
+    }
+  ],
+  "framing_boundary_formula": [
+    {
+      "N": 3,
+      "matrix_identities": 7,
+      "status": "PASS"
+    },
+    {
+      "N": 5,
+      "matrix_identities": 9,
+      "status": "PASS"
+    },
+    {
+      "N": 8,
+      "matrix_identities": 9,
+      "status": "PASS"
+    },
+    {
+      "N": 12,
+      "matrix_identities": 9,
+      "status": "PASS"
+    },
+    {
+      "N": 15,
+      "matrix_identities": 13,
+      "status": "PASS"
+    }
+  ]
+}

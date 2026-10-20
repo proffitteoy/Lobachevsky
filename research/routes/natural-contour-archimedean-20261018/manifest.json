@@ -1,0 +1,34 @@
+{
+  "baseline_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "date": "2026-10-18",
+  "route": 4,
+  "main_conjecture_proved": false,
+  "negative_complete_norm_budget_proved": false,
+  "manuscript_results": [
+    "general_nonzero_period_embedding_two_sided_asymptotic",
+    "general_log16_contour_bound",
+    "n12_complete_phase_factorization",
+    "exact_local_unit_criterion"
+  ],
+  "finite_checks": {
+    "exact_local_entries": 2112,
+    "exact_norm_valuations": 51,
+    "rigorous_integrals": 18,
+    "singular_models": 4,
+    "large_prime_order_pairs": 979,
+    "phase_orders": [
+      20,
+      60,
+      120,
+      240
+    ]
+  },
+  "separate_directions": {
+    "local_arithmetic_q": [
+      -7,
+      17
+    ],
+    "phase_q": "(-1, xi_1/xi_5), exact real zero-period direction; rationality not assumed"
+  },
+  "remote_repository_modified": false
+}

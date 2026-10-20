@@ -1,0 +1,151 @@
+{
+  "seed": 20261018,
+  "finite_field_criterion_checks": 336,
+  "exact_counterexamples": [
+    {
+      "p": 3,
+      "h": 1,
+      "case": "cancellation",
+      "pole_mass": 1,
+      "zero_mass": 1,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 3,
+      "h": 1,
+      "case": "survival",
+      "pole_mass": 1,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 1
+    },
+    {
+      "p": 3,
+      "h": 2,
+      "case": "cancellation",
+      "pole_mass": 2,
+      "zero_mass": 2,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 3,
+      "h": 2,
+      "case": "survival",
+      "pole_mass": 2,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 2
+    },
+    {
+      "p": 3,
+      "h": 5,
+      "case": "cancellation",
+      "pole_mass": 5,
+      "zero_mass": 5,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 3,
+      "h": 5,
+      "case": "survival",
+      "pole_mass": 5,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 5
+    },
+    {
+      "p": 5,
+      "h": 1,
+      "case": "cancellation",
+      "pole_mass": 1,
+      "zero_mass": 1,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 5,
+      "h": 1,
+      "case": "survival",
+      "pole_mass": 1,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 1
+    },
+    {
+      "p": 5,
+      "h": 2,
+      "case": "cancellation",
+      "pole_mass": 2,
+      "zero_mass": 2,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 5,
+      "h": 2,
+      "case": "survival",
+      "pole_mass": 2,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 2
+    },
+    {
+      "p": 5,
+      "h": 5,
+      "case": "cancellation",
+      "pole_mass": 5,
+      "zero_mass": 5,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 5,
+      "h": 5,
+      "case": "survival",
+      "pole_mass": 5,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 5
+    },
+    {
+      "p": 7,
+      "h": 1,
+      "case": "cancellation",
+      "pole_mass": 1,
+      "zero_mass": 1,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 7,
+      "h": 1,
+      "case": "survival",
+      "pole_mass": 1,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 1
+    },
+    {
+      "p": 7,
+      "h": 2,
+      "case": "cancellation",
+      "pole_mass": 2,
+      "zero_mass": 2,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 7,
+      "h": 2,
+      "case": "survival",
+      "pole_mass": 2,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 2
+    },
+    {
+      "p": 7,
+      "h": 5,
+      "case": "cancellation",
+      "pole_mass": 5,
+      "zero_mass": 5,
+      "scalar_denominator_exponent": 0
+    },
+    {
+      "p": 7,
+      "h": 5,
+      "case": "survival",
+      "pole_mass": 5,
+      "zero_mass": 0,
+      "scalar_denominator_exponent": 5
+    }
+  ],
+  "all_assertions_passed": true
+}

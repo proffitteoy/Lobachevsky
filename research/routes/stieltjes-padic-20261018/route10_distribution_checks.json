@@ -1,0 +1,22 @@
+{
+  "status": "all_passed",
+  "N12_repaired_integer_direction": [
+    1,
+    -8,
+    12,
+    12,
+    -33
+  ],
+  "N12_polynomial_coefficients": [
+    "0",
+    "115/17915904",
+    "775/497664",
+    "25/3456",
+    "0"
+  ],
+  "N12_positive_factor": "5*u*(23+5580*u+25920*u^2)/17915904",
+  "normalized_kernel_bound_checks": 2430,
+  "resolvent_algebra_checks": 48,
+  "odd_moment_distribution_checks": 126,
+  "proof_limit": "No assertion of termination for zero directions or of Milnor B."
+}

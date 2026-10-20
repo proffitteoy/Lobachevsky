@@ -1,0 +1,37 @@
+{
+  "scope": "High-precision floating point normalization diagnostics; not an interval certificate. The exact energy proof is in CONTINUATION_CONTOUR_ZH.md.",
+  "results": [
+    {
+      "a": "0.5",
+      "mass": "1.0",
+      "first_absolute_moment": "0.174849576283029888998735641059366045846519443",
+      "energy": "-0.841065613562109846510099976841965125046735971",
+      "closed_energy": "-0.841065613562109846510099976841965125046735971",
+      "max_absolute_discrepancy": "1.4274e-55"
+    },
+    {
+      "a": "1.0",
+      "mass": "1.0",
+      "first_absolute_moment": "0.110317800076325796698228216058998845491344874",
+      "energy": "-1.27258872223978123766892848583270627230200054",
+      "closed_energy": "-1.27258872223978123766892848583270627230200054",
+      "max_absolute_discrepancy": "1.6313e-55"
+    },
+    {
+      "a": "2.0",
+      "mass": "1.0",
+      "first_absolute_moment": "0.0645317762067040923005074250003672003551745689",
+      "energy": "-1.79583686600432907418573571076757711394247167",
+      "closed_energy": "-1.79583686600432907418573571076757711394247167",
+      "max_absolute_discrepancy": "1.2235e-55"
+    },
+    {
+      "a": "5.0",
+      "mass": "1.0",
+      "first_absolute_moment": "0.029017376995967611958798359307736398553462656",
+      "energy": "-2.58966161431771875070553172706962857486093765",
+      "closed_energy": "-2.58966161431771875070553172706962857486093765",
+      "max_absolute_discrepancy": "4.0783e-56"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "repository": "proffitteoy/Lobachevsky",
+  "commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "date": "2026-10-18",
+  "sources": [
+    {
+      "path": "research/routes/five-routes-20261009/REPORT_READABLE_ZH.md",
+      "blob_sha": "bd2d7eeeb9ba4040b7e9a234f10a880badabe67e"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md",
+      "blob_sha": "d1931c0454a0223941b4304cb75b3bc3ce7e3722"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_READABLE_ZH.md",
+      "blob_sha": "89bff7d226a007ffb492efdad3b010fd22316652"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_READABLE_ZH.md",
+      "blob_sha": "ca7b569fda2295a58ad153d311a5a08151ca43b4"
+    },
+    {
+      "path": "research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md",
+      "blob_sha": "d75c27c485b80fa2c3cdea397630da7152a1b905"
+    }
+  ],
+  "external_inputs": [
+    "https://dlmf.nist.gov/25.15",
+    "https://dlmf.nist.gov/27.10"
+  ],
+  "status": "General eventual nonvanishing proved in the manuscript; Milnor conjecture not proved."
+}

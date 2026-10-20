@@ -1,6 +1,6 @@
 # 结构研究目录：正文、审读与可复算证据
 
-整理：2026-10-18；本地研究基线 `659c368`。source、自然矩阵／密集零点与体积路线的新增成果已统一整理；沿用已有本地运行结果，本次未复跑科学程序。主猜想仍未证明。这里按数学对象列正文、复核与现存证据。
+整理：2026-10-20；接入基线 `86d2fc3`（本地已合入 PR #4）。本次整合十条路线的13个压缩包、8份单独报告及已拉取PR；完成来源／恢复核验和5项经代码审查的精确复算。主猜想仍未证明。这里按对象定位完整正文、来源和现存证据。
 
 先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
 
@@ -8,20 +8,44 @@
 
 [后续原稿与研究包](#后续原稿与研究包)列出已同步的新增材料及所有子目录。
 
+<a id="ten-routes-current"></a>
+
+## 十条路线的当前完整阅读
+
+[本批接入与核验](../../history/docs/ten-route-intake-2026-10-20.md)同时覆盖13包、8份单独输入与已拉取PR #4；必要原件按相同SHA复用，84份阅读版保留全文。
+
+| 对象 | 当前正文、旧版本与证据 |
+|---|---|
+| 线路① 原 Rodrigues：每阶基与真实分母 | [完整阅读与证据边界](../routes/rodrigues-basis-20261018/READING_GUIDE_ZH.md) |
+| 线路② 原域 Bézout–Mellin：已拉取 PR 与后续交流稿 | [完整阅读与证据边界](../routes/bezout-mellin-20261018/READING_GUIDE_ZH.md) |
+| 线路③ 饱和内部：全阶负 Smith 与边界共同理想 | [完整阅读与证据边界](../routes/saturated-carry-20261018/READING_GUIDE_ZH.md) |
+| 线路④ 自然矩阵：围道、相位与完整范数 | [完整阅读与证据边界](../routes/natural-contour-archimedean-20261018/READING_GUIDE_ZH.md) |
+| 线路④ 自然矩阵：一般充分大阶非零 | [完整阅读与证据边界](../routes/natural-global-nonvanishing-20261018/READING_GUIDE_ZH.md) |
+| 线路⑤ 体积乘积：同域平方根与相对范数 | [完整阅读与证据边界](../routes/volume-conjugates-20261018/READING_GUIDE_ZH.md) |
+| 线路⑥ Source／Holonomy：完整新稿与证据缺口 | [完整阅读与证据边界](../routes/source-holonomy-20261018/READING_GUIDE_ZH.md) |
+| 线路⑦ 共同源：一重 LCM 的实际 moving Hankel | [完整阅读与证据边界](../routes/common-source-moving-20261018/READING_GUIDE_ZH.md) |
+| 线路⑧ 全源滤波：全局指数逼近与真实分母 | [完整阅读与证据边界](../routes/source-filter-20261018/READING_GUIDE_ZH.md) |
+| 线路⑨ 加法滤波与移动高度 | [完整阅读与证据边界](../routes/additive-height-20261018/READING_GUIDE_ZH.md) |
+| 线路⑩ Stieltjes 正性与 p 进检测 | [完整阅读与证据边界](../routes/stieltjes-padic-20261018/READING_GUIDE_ZH.md) |
+
+线路⑥的新完整稿已替代旧ZIP的理论停点，但最终运输附件未提供；原稿声称完成与本次独立复验分开标明。线路②／③的后续交流数值也没有升级为可复现定理。
+
 <a id="local-results-20261018"></a>
 
-## 本地新增成果的阅读顺序
+<a id="本地新增成果的阅读顺序"></a>
 
-本批10个目录、52份原件（21稿／复核、13程序、18结果JSON）均保留原路径和字节。已有本地运行记录直接复用；本次只作内容归类、阅读排版、哈希／链接静态校验。9份阅读版保留完整数学正文；未另造一轮计算或外部审稿身份。
+## 前批本地成果与本批输入的前置关系
+
+2026-10-18前批10个目录、52份原件（21稿／复核、13程序、18结果JSON）均保留原路径和字节。已有本地运行记录直接复用；本次只作内容归类、阅读排版、哈希／链接静态校验。9份阅读版保留完整数学正文；未另造一轮计算或外部审稿身份。
 
 | 阅读主题 | 建议顺序 | 当前边界 |
 |---|---|---|
-| 原 source 与探针 | [局部相位回代](../routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md) → [原点修复与原芽接口](../routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md) → [双绕行探针](../routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md) → [92维运输说明](../routes/source-origin-repair-20261013/UNIFORM_ORBIT_COMPUTATION_ZH.md) | 局部单射不等于周期无关；运输未完成，43／47项版本差异已标注 |
+| 原 source 与探针 | [局部相位回代](../routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md) → [原点修复与原芽接口](../routes/source-origin-repair-20261013/PROOF_READABLE_ZH.md) → [双绕行探针](../routes/source-probe-growth-20261013/PROOF_READABLE_ZH.md) → [92维运输说明](../routes/source-origin-repair-20261013/UNIFORM_ORBIT_COMPUTATION_ZH.md) | 局部单射不等于周期无关；旧partial未完成、43／47项版本差异已标注；新完整稿报告完成而最终附件缺件 |
 | 自然矩阵与 N12 | [完整局部更新](../routes/natural-schur-local-20261013/REPORT_ZH.md) → [早期全素数及解析核](../routes/n12-full-certificate-20261013/REPORT_ZH.md) → [四阶块](../routes/arithmetic-frontier-20261018/FOURTH_BLOCK_ZH.md) → [任意阶块](../routes/natural-rational-kernel-20261018/GENERAL_BLOCKS_READABLE_ZH.md) → [四色核](../routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md) → [方法限制与共轭补充](../routes/natural-rational-kernel-20261018/METHOD_LIMIT_REVIEW_READABLE_ZH.md) | $92/39\to35/13\to48/13$ 是分母下界的发展；逐项绝对值方法仍有至少 $1/39$ 净正费用 |
 | 密集零点与半周期导数 | [全周期高矩](../routes/dense-zero-hankel-20261013/REPORT_ZH.md) → [平方预算与半周期变化](../routes/dense-budget-20261015/REPORT_READABLE_ZH.md) → [后续全处界和非零子列](../routes/arithmetic-frontier-20261018/REPORT_ZH.md) | 已补齐的半周期输入不再列为未知；现有平方证书障碍不排除全部辅助构造 |
 | 体积的两种表达 | [乘积、增长阶滤波与正矩全文](../routes/volume-transforms-20261013/REPORT_ZH.md) → [增长阶结果](../routes/volume-transforms-20261013/growth-results.json) | 同一子族已整化且非零；仍须全共轭乘积充分收缩，正矩仍有两个常数通道 |
 
-全部21份数学稿、复核以及程序／结果的主题索引继续在下方；[整理记录](../../history/docs/local-research-organization-2026-10-18.md)列明关系、版本与未完成运输，[52项静态清单](../../history/docs/local-research-organization-2026-10-18.json)绑定原件与阅读版。本批没有根ZIP或根报告需要退役。
+全部21份数学稿、复核以及程序／结果的主题索引继续在下方；[整理记录](../../history/docs/local-research-organization-2026-10-18.md)列明关系、版本与未完成运输，[52项静态清单](../../history/docs/local-research-organization-2026-10-18.json)绑定原件与阅读版。该前批当时没有根ZIP或根报告需要退役；本次新输入的退役范围另见统一接入记录。
 
 <a id="schur-hankel-index"></a>
 

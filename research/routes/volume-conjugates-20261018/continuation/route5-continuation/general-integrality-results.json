@@ -1,0 +1,65 @@
+{
+  "python": "3.12.14",
+  "arithmetic": "exact integers and fractions",
+  "status": "Implementation checks; proof is separate; no zero period assumed.",
+  "groups": 1824,
+  "nodes_checked": 61920,
+  "old_subfamily_coordinate_checks": 480,
+  "dyadic_N_coordinate_checks": 1440,
+  "examples": [
+    {
+      "N": 8,
+      "n": 16,
+      "m": 3,
+      "degree": 128,
+      "beta_on_coordinate_directions": {
+        "1": "427723657465319794939032403362166131/4",
+        "3": "427723657465319794939032403362166131/4"
+      }
+    },
+    {
+      "N": 10,
+      "n": 8,
+      "m": 9,
+      "degree": 192,
+      "beta_on_coordinate_directions": {
+        "1": "440316010340",
+        "3": "217826417826"
+      }
+    },
+    {
+      "N": 12,
+      "n": 8,
+      "m": 6,
+      "degree": 192,
+      "beta_on_coordinate_directions": {
+        "1": "333427834007",
+        "5": "1667139170035"
+      }
+    },
+    {
+      "N": 16,
+      "n": 8,
+      "m": 21,
+      "degree": 768,
+      "beta_on_coordinate_directions": {
+        "1": "3191719397811/8",
+        "3": "6839398709595/8",
+        "5": "15958596989055/8",
+        "7": "3191719397811/8"
+      }
+    },
+    {
+      "N": 30,
+      "n": 4,
+      "m": 15,
+      "degree": 480,
+      "beta_on_coordinate_directions": {
+        "1": "2085",
+        "7": "14595",
+        "11": "22935",
+        "13": "27105"
+      }
+    }
+  ]
+}

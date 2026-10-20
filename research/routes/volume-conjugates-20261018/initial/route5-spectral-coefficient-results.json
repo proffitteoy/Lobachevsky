@@ -1,0 +1,111 @@
+[
+  {
+    "N": 4,
+    "n": 2,
+    "p": 53,
+    "q": {
+      "1": 1
+    },
+    "M": 848,
+    "unit_count": 416,
+    "weights": [
+      4,
+      -1
+    ],
+    "pairs": [
+      {
+        "r": 1,
+        "t_even": 1,
+        "u_odd": 433,
+        "difference": "2"
+      }
+    ],
+    "projected_norm_squared": "5404/13",
+    "theorem_lower_bound_squared": "2",
+    "all_checks_passed": true
+  },
+  {
+    "N": 8,
+    "n": 8,
+    "p": 257,
+    "q": {
+      "1": 2,
+      "3": -1
+    },
+    "M": 32896,
+    "unit_count": 16384,
+    "weights": [
+      1444409392,
+      -7784174696,
+      36300527248,
+      -114936753076,
+      274070922032,
+      -499120696024,
+      711638406672,
+      -399697102923
+    ],
+    "pairs": [
+      {
+        "r": 1,
+        "t_even": 1,
+        "u_odd": 16641,
+        "difference": "1444409392"
+      },
+      {
+        "r": 3,
+        "t_even": 19,
+        "u_odd": 16659,
+        "difference": "36300527248"
+      },
+      {
+        "r": 5,
+        "t_even": 37,
+        "u_odd": 16677,
+        "difference": "274070922032"
+      },
+      {
+        "r": 7,
+        "t_even": 7,
+        "u_odd": 16647,
+        "difference": "711638406672"
+      }
+    ],
+    "projected_norm_squared": "855841825458215637812375040",
+    "theorem_lower_bound_squared": "291431953375553982693888",
+    "all_checks_passed": true
+  },
+  {
+    "N": 8,
+    "n": 4,
+    "p": 769,
+    "q": {
+      "1": 0,
+      "3": -2
+    },
+    "M": 49216,
+    "unit_count": 24576,
+    "weights": [
+      920,
+      -1908,
+      4392,
+      -2459
+    ],
+    "pairs": [
+      {
+        "r": 1,
+        "t_even": 3,
+        "u_odd": 24899,
+        "difference": "-2760"
+      },
+      {
+        "r": 3,
+        "t_even": 57,
+        "u_odd": 24953,
+        "difference": "-13176"
+      }
+    ],
+    "projected_norm_squared": "278360948736",
+    "theorem_lower_bound_squared": "90612288",
+    "all_checks_passed": true
+  }
+]

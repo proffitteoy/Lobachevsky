@@ -1,0 +1,50 @@
+{
+  "N": 4,
+  "ell": 5,
+  "J": 1,
+  "m": 1,
+  "q": [
+    1
+  ],
+  "status": "actual direction; no zero-period hypothesis",
+  "conductor": 200,
+  "real_degree": 40,
+  "filter_coefficients": [
+    1,
+    -6,
+    5
+  ],
+  "V_unit_exact": true,
+  "V_minus_one_divided_by_ell_integral_exact": true,
+  "ell_squared_divides_V_minus_one": false,
+  "first_coefficient_of_A_not_divisible_by_ell": [
+    1,
+    -14948824905922597624926
+  ],
+  "norm_V_over_first_ell_layer_exact": "1",
+  "norm_A_exact": "15171197556246765308043083080345324600140385882059052909544945483776",
+  "positive_and_negative_conjugate_counts": [
+    24,
+    16
+  ],
+  "negative_labels": [
+    7,
+    19,
+    21,
+    27,
+    37,
+    39,
+    41,
+    43,
+    57,
+    59,
+    61,
+    63,
+    73,
+    79,
+    81,
+    93
+  ],
+  "norm_V_over_Q_exact": "1",
+  "norm_V_over_Q_method": "transitivity from explicitly computed relative norm 1"
+}

@@ -1,0 +1,247 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Fraction in actual x coordinate",
+  "checks": [
+    {
+      "function": "H_1",
+      "prime": 17,
+      "shift": 1,
+      "coefficient_index": 18,
+      "valuation": -2,
+      "p_squared_residue": 13,
+      "predicted_residue": 13,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "H_1",
+      "prime": 19,
+      "shift": 1,
+      "coefficient_index": 20,
+      "valuation": -2,
+      "p_squared_residue": 4,
+      "predicted_residue": 4,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "H_1",
+      "prime": 23,
+      "shift": 1,
+      "coefficient_index": 24,
+      "valuation": -2,
+      "p_squared_residue": 19,
+      "predicted_residue": 19,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "theta_H_1",
+      "prime": 17,
+      "shift": 1,
+      "coefficient_index": 18,
+      "valuation": -2,
+      "p_squared_residue": 13,
+      "predicted_residue": 13,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "theta_H_1",
+      "prime": 19,
+      "shift": 1,
+      "coefficient_index": 20,
+      "valuation": -2,
+      "p_squared_residue": 4,
+      "predicted_residue": 4,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "theta_H_1",
+      "prime": 23,
+      "shift": 1,
+      "coefficient_index": 24,
+      "valuation": -2,
+      "p_squared_residue": 19,
+      "predicted_residue": 19,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "B_12",
+      "prime": 17,
+      "shift": 2,
+      "coefficient_index": 19,
+      "valuation": -2,
+      "p_squared_residue": 15,
+      "predicted_residue": 15,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "B_12",
+      "prime": 19,
+      "shift": 2,
+      "coefficient_index": 21,
+      "valuation": -2,
+      "p_squared_residue": 2,
+      "predicted_residue": 2,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "B_12",
+      "prime": 23,
+      "shift": 2,
+      "coefficient_index": 25,
+      "valuation": -2,
+      "p_squared_residue": 21,
+      "predicted_residue": 21,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "B_12_squared",
+      "prime": 17,
+      "shift": 5,
+      "coefficient_index": 22,
+      "valuation": -2,
+      "p_squared_residue": 13,
+      "predicted_residue": 13,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "B_12_squared",
+      "prime": 19,
+      "shift": 5,
+      "coefficient_index": 24,
+      "valuation": -2,
+      "p_squared_residue": 4,
+      "predicted_residue": 4,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "B_12_squared",
+      "prime": 23,
+      "shift": 5,
+      "coefficient_index": 28,
+      "valuation": -2,
+      "p_squared_residue": 19,
+      "predicted_residue": 19,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "inverse_period_polynomial_degree_4",
+      "prime": 17,
+      "shift": 5,
+      "coefficient_index": 22,
+      "valuation": -2,
+      "p_squared_residue": 2,
+      "predicted_residue": 2,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "inverse_period_polynomial_degree_4",
+      "prime": 19,
+      "shift": 5,
+      "coefficient_index": 24,
+      "valuation": -2,
+      "p_squared_residue": 5,
+      "predicted_residue": 5,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "function": "inverse_period_polynomial_degree_4",
+      "prime": 23,
+      "shift": 5,
+      "coefficient_index": 28,
+      "valuation": -2,
+      "p_squared_residue": 16,
+      "predicted_residue": 16,
+      "survives_n_powers": [
+        1,
+        2,
+        7
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "nonprimitive_zero_period_source",
+      "period": 6,
+      "values": [
+        0,
+        -1,
+        5,
+        0,
+        -5,
+        1
+      ],
+      "identity": "g_V(q)=g_chi_minus3(q^2)-g_chi_minus3(q)",
+      "order_checked": 31,
+      "status": "PASS"
+    }
+  ],
+  "limitation": "Finite checks test the symbolic shifted-prime proof; they do not prove Milnor B or a moving-degree analogue."
+}

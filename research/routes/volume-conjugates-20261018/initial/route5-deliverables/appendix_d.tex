@@ -1,0 +1,399 @@
+日期：2026-10-18。来源基线：\texttt{c1415b65b05e3f5e670587fd0ad5226419b377ad}，\texttt{research/routes/volume-transforms-20261013/REPORT\_ZH.md}。本文与
+\texttt{route5-regulator-height-lower-bound.md}、\texttt{route5-audit/DYADIC\_SQUARE\_ROOT\_ZH.md}
+配套。
+
+\textbf{结论范围。} 下面给出新推导的全阶高度下界，适用于
+\texttt{N=2\^{}e≥4}、任意二次幂滤波阶 \texttt{n≥2}，没有
+\texttt{n=o(log\ p)}
+限制。它用实际弦指数的原始特征投影，因而测量真实的全部共轭高度。它不提供全部
+\texttt{Z−1} 共轭小因子的上界，没有完成 Milnor 猜想。
+
+\hypertarget{ux7cbeux786eux5bf9ux8c61ux4e0eux5b9aux7406}{%
+\subsection{1.
+精确对象与定理}\label{ux7cbeux786eux5bf9ux8c61ux4e0eux5b9aux7406}}
+
+固定 \texttt{N=2\^{}e}，\texttt{e≥2}，非零整数方向
+\texttt{q=(q\_a)\_(a∈I\_N)}，并令
+
+\[
+\mathcal A=\{a\in I_N:q_a\ne0\},\quad
+a_0=\min\mathcal A,\quad a_1=\max\mathcal A,\quad
+A_0=\operatorname{lcm}_{a\in\mathcal A}a,\quad e_0=a_0q_{a_0}.
+\]
+
+\texttt{A\_0} 为奇数。取任意 \texttt{n=2\^{}s≥2} 和合法采样素数
+
+\[
+p\equiv\pm1\pmod{2n},\qquad p>10a_0NA_0.
+\tag{1.1}
+\]
+
+令 \texttt{w\_r}
+为原文的本原整数滤波权，\texttt{P=2nN}、\texttt{M=Pp}、\texttt{L=Q(ζ\_M)\^{}+}。令
+\texttt{Γ=Γ\_(n−1,p)} 为原文实际有限乘积，并取原有限处符号
+\texttt{ε}，使 \texttt{Z=Γ\^{}ε∈O\_L}。定义
+
+\[
+\mathscr H_\infty(Z;L)
+=\sum_{\sigma:L\hookrightarrow\mathbb R}\log^+|\sigma Z|.
+\]
+
+\hypertarget{ux5b9aux7406-1.1}{%
+\subsubsection{定理 1.1}\label{ux5b9aux7406-1.1}}
+
+上述量满足
+
+\[
+\boxed{
+\mathscr H_\infty(Z;L)
+\ge \frac{|e_0|\sqrt M}{80\log M}
+\left(\sum_{\substack{1\le r<n\\r\text{ 奇}}}w_r^2\right)^{1/2}
+\ge\frac{|e_0|\,n^2\sqrt{Np}}{40\log M}.
+}
+\tag{1.2}
+\]
+
+这不依赖 \texttt{Ξ\_1=0}；对原文能整化的两个符号选择均适用。\texttt{p}
+的阈值仅依赖固定 \texttt{N,q}，不依赖 \texttt{n}。
+
+\hypertarget{ux7cbeux786eux7684ux5f26ux7cfbux6570ux4e0eux5076ux51fdux6570}{%
+\subsection{2.
+精确的弦系数与偶函数}\label{ux7cbeux786eux7684ux5f26ux7cfbux6570ux4e0eux5076ux51fdux6570}}
+
+把每项绝对值写为 \texttt{\textbar{}1−ζ\_M\^{}t\textbar{}}。定义整数
+\texttt{c\_t}，\texttt{1≤t\textless{}M}，初始均为零；对每个活跃
+\texttt{a}、每个 \texttt{1≤r≤n} 和 \texttt{0≤k\textless{}p}，作更新
+
+\[
+\begin{aligned}
+c_{a(2nk+r)}&\mathrel{+}=a q_aw_r,\\
+c_{a(2nk+2n-r)}&\mathrel{+}=a q_aw_r.
+\end{aligned}
+\]
+
+另对每对 \texttt{a,r}，作一次更新
+
+\[
+c_{Npr}\mathrel{-}=a q_aw_r.
+\]
+
+指数全部在 \texttt{1,…,M−1} 内。分子支撑实际位于
+
+\[
+0<t\le t_{\max}=a_1(2np-1)<M/2,
+\tag{2.1}
+\]
+
+分母指数全部被 \texttt{p} 整除。取群 \texttt{G=(Z/MZ)\^{}×}，并令
+
+\[
+\ell(t)=\log|1-\zeta_M^t|,\quad
+x(b)=\log|\sigma_b\Gamma|=\sum_{t=1}^{M-1}c_t\ell(bt),\quad
+C(u)=\frac{c_u+c_{M-u}}2\quad(u\in G).
+\tag{2.2}
+\]
+
+\texttt{x}、\texttt{C} 都是 \texttt{G} 上的实偶函数。以下所有
+\texttt{\ensuremath{\ell}²(G)} 范数均用未归一化的计数测度。
+
+\hypertarget{ux539fux59cbux7279ux5f81ux6295ux5f71ux4e0eux7cbeux786eux5947ux5f02ux503c}{%
+\subsection{3.
+原始特征投影与精确奇异值}\label{ux539fux59cbux7279ux5f81ux6295ux5f71ux4e0eux7cbeux786eux5947ux5f02ux503c}}
+
+对每个群特征 \texttt{χ}，使用归一化 Fourier 系数
+
+\[
+\widehat f(\chi)=|G|^{-1/2}\sum_{b\in G}f(b)\overline{\chi(b)}.
+\]
+
+若 \texttt{χ} 是导子恰为 \texttt{M} 的原始偶特征，则
+
+\[
+\boxed{
+\widehat x(\chi)
+=-\tau(\overline\chi)L(1,\chi)\widehat C(\overline\chi).
+}
+\tag{3.1}
+\]
+
+\textbf{证明。} 若 \texttt{(t,M)\textgreater{}1}，函数 \texttt{b↦\ensuremath{\ell}(bt)}
+只依赖 \texttt{b} 在真因子 \texttt{M/(t,M)}
+上的像。原始特征不通过这个真商，故该项与 \texttt{χ} 正交。若 \texttt{t}
+为单位，换元 \texttt{v=bt} 给
+
+\[
+\sum_{b\in G}\ell(bt)\overline{\chi(b)}
+=\chi(t)\sum_{v\in G}\ell(v)\overline{\chi(v)}.
+\]
+
+对正弦对数 Fourier 级数先作 Abel 正则化，再取半径趋于 \texttt{1}。原始
+Gauss 和身份以及 \texttt{χ(−1)=1} 给
+
+\[
+\sum_{v\in G}\ell(v)\overline{\chi(v)}
+=-\tau(\overline\chi)L(1,\chi).
+\]
+
+由于 \texttt{χ} 偶，\texttt{Σc\_tχ(t)=ΣC(t)χ(t)}。这证明
+(3.1)，包括所有非单位弦的消失，而非将它们事先丢弃。
+
+令 \texttt{γ=1+M/2∈G}，并定义两个正交投影
+
+\[
+(Q_2f)(u)=\frac{f(u)-f(u+M/2)}2,
+\qquad
+Q_pf=f-\frac1{p-1}\sum_{h\in H_p}f(uh),
+\]
+
+其中 \texttt{H\_p=ker(G→(Z/PZ)\^{}×)}。因 \texttt{u} 奇，乘以 \texttt{γ}
+恰是加 \texttt{M/2}。两投影交换。
+
+写 \texttt{M=2\^{}kp}，其中 \texttt{k=s+e+1≥4}。由 CRT，特征分解为模
+\texttt{2\^{}k} 与模 \texttt{p} 的特征。\texttt{Q\_2} 留下恰在
+\texttt{2} 部分有最大导子的特征；\texttt{Q\_p} 留下恰在 \texttt{p}
+部分非主的特征。因此，在偶函数空间上
+
+\[
+\Pi=Q_pQ_2
+\]
+
+恰为导子 \texttt{M} 的全部原始偶特征投影。
+
+这些特征全部非实：模 \texttt{2\^{}k} 的实特征均通过模 \texttt{8}
+的商，不能在 \texttt{k≥4}
+时具有最大导子。Mossinghoff--Starichkova--Trudgian
+的无条件定理给出，对原始非二次特征
+
+\[
+|L(1,\chi)|\ge\frac1{9.690292\log(M/\pi)}
+>\frac1{10\log M}.
+\tag{3.2}
+\]
+
+出处：\emph{Explicit lower bounds on
+\textbar L(1,χ)\textbar{}}，arXiv:2107.09230，Theorem 1.1，作者 PDF 第 2
+页：\url{https://arxiv.org/pdf/2107.09230}。此处使用该已知无条件定理；未引入
+GRH，也未对二次实特征使用不存在的同等有效界。
+
+由 \texttt{\textbar{}τ(χ)\textbar{}=√M}、Parseval 和 (3.1)，有
+
+\[
+\boxed{
+\|x\|_{\ell^2(G)}\ge\|\Pi x\|_{\ell^2(G)}
+\ge\frac{\sqrt M}{10\log M}\|\Pi C\|_{\ell^2(G)}.
+}
+\tag{3.3}
+\]
+
+\hypertarget{ux5b9eux9645ux7cfbux6570ux6295ux5f71ux7684ux5168ux9636ux4e0bux754c}{%
+\subsection{4.
+实际系数投影的全阶下界}\label{ux5b9eux9645ux7cfbux6570ux6295ux5f71ux7684ux5168ux9636ux4e0bux754c}}
+
+\hypertarget{ux5f15ux7406-4.1}{%
+\subsubsection{引理 4.1}\label{ux5f15ux7406-4.1}}
+
+在 (1.1) 下，
+
+\[
+\boxed{
+\|\Pi C\|_{\ell^2(G)}^2
+\ge\frac{e_0^2}{8}
+\sum_{\substack{1\le r<n\\r\text{ 奇}}}w_r^2.
+}
+\tag{4.1}
+\]
+
+\textbf{证明。} 固定一个奇数 \texttt{1≤r\textless{}n}。因
+\texttt{gcd(2n,A\_0)=1}，可选
+
+\[
+0\le k_*<A_0,\qquad 2nk_*+r\equiv1\pmod{A_0}.
+\]
+
+若 \texttt{A\_0=1}，取 \texttt{k\_*=0}。置
+
+\[
+\Delta=NA_0/2,\qquad k_j=k_*+j\Delta\quad(j=0,1,2,3).
+\]
+
+它们满足
+
+\[
+k_j<(1+3N/2)A_0<p.
+\tag{4.2}
+\]
+
+四个 \texttt{2nk\_j+r} 中至多一个被 \texttt{p} 整除。否则其非零差
+\texttt{nNA\_0(j−i)} 被 \texttt{p} 整除；但
+\texttt{p\ensuremath{\nmid}nNA\_0}、\texttt{0\textless{}\textbar{}j−i\textbar{}≤3\textless{}p}。所以可选一个偶数下标
+\texttt{j\_e} 和一个奇数下标 \texttt{j\_o}，使对应两数均不被 \texttt{p}
+整除。记
+
+\[
+t_e=a_0(2nk_{j_e}+r),\qquad
+t_o=a_0(2nk_{j_o}+r),\qquad u_o=t_o+M/2.
+\]
+
+\texttt{t\_e,t\_o,u\_o} 都是 \texttt{G} 中的单位，且
+\texttt{0\textless{}t\_e,t\_o\textless{}M/2\textless{}u\_o\textless{}M}。
+
+由于 \texttt{2nk\_j+r≡1\ (mod\ A\_0)}，它与每个活跃 \texttt{a}
+互素。若某个其他活跃下标 \texttt{a} 的分子指数等于 \texttt{t\_e} 或
+\texttt{t\_o}，则 \texttt{a\textbar{}a\_0}；由 \texttt{a\_0} 最小得
+\texttt{a=a\_0}。对于这个下标，模 \texttt{2n} 的余数
+\texttt{r\textless{}n} 只对应第一条网格的同一个节点。分母指数被
+\texttt{p} 整除，不能命中这些单位。因此
+
+\[
+c_{t_e}=c_{t_o}=e_0w_r.
+\tag{4.3}
+\]
+
+另一方面，(4.2) 给
+
+\[
+t_e,t_o<a_0n\{(2+3N)A_0+1\}
+\le\tfrac{15}{4}a_0nNA_0<2np.
+\]
+
+由 \texttt{N−2a\_1≥2}，有
+
+\[
+M/2-t_{\max}=(N-2a_1)np+a_1\ge2np+a_1.
+\]
+
+因此 \texttt{M/2−t\_e} 和 \texttt{M/2−t\_o} 都超过分子支撑上端
+\texttt{t\_max}。它们仍为单位，故也不是分母指数。于是
+
+\[
+(Q_2C)(t_e)=e_0w_r/4,
+\qquad
+(Q_2C)(u_o)=-e_0w_r/4.
+\tag{4.4}
+\]
+
+\texttt{j\_o−j\_e} 为奇数，且 \texttt{a\_0,A\_0,p} 均奇，所以
+
+\[
+t_o-t_e\equiv P/2\pmod P,
+\qquad M/2\equiv P/2\pmod P,
+\qquad u_o\equiv t_e\pmod P.
+\]
+
+两点处于同一个 \texttt{H\_p} 纤维，\texttt{Q\_p}
+在两点减去同一个平均。因此
+
+\[
+(\Pi C)(t_e)-(\Pi C)(u_o)=e_0w_r/2.
+\tag{4.5}
+\]
+
+任意两个实数满足 \texttt{x²+y²≥(x−y)²/2}，故这对点对范数平方的贡献至少
+\texttt{e\_0²w\_r²/8}。
+
+最后，对不同奇节点 \texttt{r}，这些选定点全部不同。所有 \texttt{t\_e}
+均处于下半区，所有 \texttt{u\_o} 均处于上半区；同一半区中它们模
+\texttt{2n} 的余数为 \texttt{a\_0r}，由于 \texttt{a\_0} 与 \texttt{2n}
+互素而互异。逐节点求和即得 (4.1)。证毕。
+
+这一证明使用实际整数系数的两个坐标差，不依赖随机性，也不假定一个未经证明的原始特征投影非零。
+
+\hypertarget{ux4eceux6295ux5f71ux4e0bux754cux5230ux5b9eux9645-mahler-ux6d4bux5ea6}{%
+\subsection{5. 从投影下界到实际 Mahler
+测度}\label{ux4eceux6295ux5f71ux4e0bux754cux5230ux5b9eux9645-mahler-ux6d4bux5ea6}}
+
+记实嵌入对数为 \texttt{y\_σ=log\textbar{}σZ\textbar{}=εx\_σ}。因为
+\texttt{Z} 是非零代数整数，
+
+\[
+\sum_\sigma y_\sigma=\log|N_{L/\mathbb Q}(Z)|\ge0.
+\]
+
+从而
+
+\[
+\begin{aligned}
+\mathscr H_\infty(Z;L)
+&=\frac12\left(\sum_\sigma|y_\sigma|+\sum_\sigma y_\sigma\right)\\
+&\ge\frac12\|y\|_{\ell^2(\operatorname{Emb}(L))}
+=\frac1{2\sqrt2}\|x\|_{\ell^2(G)}.
+\end{aligned}
+\]
+
+最后一个 \texttt{√2} 来自 \texttt{b} 与 \texttt{−b} 表示同一实嵌入。联用
+(3.3) 与 (4.1) 即得 (1.2) 的第一个不等式。
+
+独立算术报告已证明二次幂本原权的精确赋值
+
+\[
+v_2(w_r)=s+1-v_2(r)\quad(1\le r<n).
+\]
+
+因此每个奇节点均有 \texttt{\textbar{}w\_r\textbar{}≥2n}；共有
+\texttt{n/2} 个这样的节点。所以
+
+\[
+\left(\sum_{r<n,\ r\text{ 奇}}w_r^2\right)^{1/2}
+\ge2n\sqrt{n/2},
+\]
+
+这给出 (1.2) 的第二个不等式。定理证毕。
+
+\hypertarget{ux4e0eux6307ux5b9aux5d4cux5165ux53caux5168ux5171ux8f6dux5deeux503cux8303ux6570ux7684ux5173ux7cfb}{%
+\subsection{6.
+与指定嵌入及全共轭差值范数的关系}\label{ux4e0eux6307ux5b9aux5d4cux5165ux53caux5168ux5171ux8f6dux5deeux503cux8303ux6570ux7684ux5173ux7cfb}}
+
+在原关系 \texttt{Ξ\_1=0} 与原非零阈值 \texttt{n≥L\_0(N,q)}
+下，前一报告证明指定嵌入的收缩费用满足
+
+\[
+-\log(1-e^{-|\log Z|})
+\le(2n-1)\log p+2n\log(2nC_q)+\log(2n(2n+1)),
+\tag{6.1}
+\]
+
+其中 \texttt{C\_q} 固定且为正。合法采样条件给
+\texttt{n≤(p+1)/2}，所以右侧为 \texttt{O\_(N,q)(n\ log\ p)}。而 (1.2)
+至少给 \texttt{\ensuremath{\gg}\_(N,q)n²√p/log\ p}。因此沿任意合法增长序列，在
+\texttt{N=2\^{}e} 子族中，真实高度下界与指定嵌入收缩费用之比趋于无穷。
+
+这严格表明仅控制指定嵌入、并把其他嵌入全部用高度支付的常规范数预算无法成功。它不表明实际差值范数必须增长，因为仍有精确身份
+
+\[
+\log|N(Z-1)|
+=\mathscr H_\infty(Z;L)
+-\sum_\sigma\left[-\log(1-e^{-|\log\sigma Z|})\right],
+\tag{6.2}
+\]
+
+这里使用了已证 \texttt{Z} 全正及 \texttt{Z≠1}。所有其他共轭接近
+\texttt{1} 的项仍可能提供额外收缩。定理 1.1 没有估计 (6.2)
+的完整第二项；不能将高度下界误写为 \texttt{Z−1} 的范数下界。
+
+平方根 \texttt{Y²=Z} 也不消除这一差别：它把高度精确减半，且 \texttt{Y−1}
+的小因子只来自 \texttt{σY\textgreater{}0} 的嵌入，负号嵌入改为
+\texttt{log(1+e\^{}\{−\textbar{}logσY\textbar{}\})}
+的正贡献。已有符号分流公式应保留。
+
+\hypertarget{ux4e00ux822cux5076ux6570-n-ux7684ux660eux786eux9650ux5236}{%
+\subsection{7. 一般偶数 N
+的明确限制}\label{ux4e00ux822cux5076ux6570-n-ux7684ux660eux786eux9650ux5236}}
+
+对一般偶数 \texttt{N}，式 (3.1) 对导子恰为 \texttt{M}
+的原始偶特征仍成立。不过 \texttt{Q\_pQ\_2} 不再等于这个投影：还存在来自
+\texttt{N}
+的奇素因子方向。非单位弦可能在这些较小导子的特征下有非零贡献。
+
+因此不能将定理 1.1 的结论直接推广到所有偶数
+\texttt{N}。需要对实际弦系数施加这些额外局部投影，并证明其范数下界；本报告的两个坐标差没有证明额外投影后仍保留下界。这是本谱定理的准确适用范围，而非主猜想的一般障碍定理。
+
+\hypertarget{ux72ecux7acbux6709ux9650ux6838ux5bf9}{%
+\subsection{8.
+独立有限核对}\label{ux72ecux7acbux6709ux9650ux6838ux5bf9}}
+
+配套标准库脚本 \texttt{route5-spectral-coefficient-check.py}
+直接形成全部整数弦系数，按 \texttt{mod\ P}
+纤维精确计算投影，并使用整数／有理数验证：选点的单位性、原始系数
+(4.3)、反射支撑消失、同纤维坐标差
+(4.5)、不同节点选点互异、总投影平方下界
+(4.1)。有限计算只用于实现审查；全阶证明在 §§2--5 中。

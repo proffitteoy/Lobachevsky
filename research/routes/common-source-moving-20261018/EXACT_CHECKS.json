@@ -1,0 +1,195 @@
+{
+  "purpose": "Exact finite regression of stated identities, not a proof of Milnor B",
+  "python": "3.12.14",
+  "arithmetic": "Python standard-library Fraction; no floating point",
+  "status": "PASS",
+  "test_groups": 22,
+  "checks": [
+    {
+      "name": "integer_parameter_and_theta_identity",
+      "order": 22,
+      "passed": true
+    },
+    {
+      "name": "common_ODE_and_denominator",
+      "N": 3,
+      "order": 20,
+      "passed": true
+    },
+    {
+      "name": "common_ODE_and_denominator",
+      "N": 4,
+      "order": 20,
+      "passed": true
+    },
+    {
+      "name": "common_ODE_and_denominator",
+      "N": 5,
+      "order": 20,
+      "passed": true
+    },
+    {
+      "name": "common_ODE_and_denominator",
+      "N": 7,
+      "order": 20,
+      "passed": true
+    },
+    {
+      "name": "common_ODE_and_denominator",
+      "N": 8,
+      "order": 20,
+      "passed": true
+    },
+    {
+      "name": "common_ODE_and_denominator",
+      "N": 12,
+      "order": 20,
+      "passed": true
+    },
+    {
+      "name": "common_ODE_and_denominator",
+      "N": 15,
+      "order": 20,
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 3,
+      "d0": 1,
+      "r": 2,
+      "order": 60,
+      "leading_order": 3,
+      "leading_coefficient": "4",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 3,
+      "d0": 2,
+      "r": 3,
+      "order": 60,
+      "leading_order": 14,
+      "leading_coefficient": "-384",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 3,
+      "d0": 1,
+      "r": 4,
+      "order": 60,
+      "leading_order": 15,
+      "leading_coefficient": "16128",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 5,
+      "d0": 1,
+      "r": 2,
+      "order": 60,
+      "leading_order": 3,
+      "leading_coefficient": "4",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 5,
+      "d0": 2,
+      "r": 3,
+      "order": 60,
+      "leading_order": 14,
+      "leading_coefficient": "-384",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 5,
+      "d0": 1,
+      "r": 4,
+      "order": 60,
+      "leading_order": 15,
+      "leading_coefficient": "16128",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 8,
+      "d0": 1,
+      "r": 2,
+      "order": 60,
+      "leading_order": 3,
+      "leading_coefficient": "4",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 8,
+      "d0": 2,
+      "r": 3,
+      "order": 60,
+      "leading_order": 14,
+      "leading_coefficient": "-384",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 8,
+      "d0": 1,
+      "r": 4,
+      "order": 60,
+      "leading_order": 15,
+      "leading_coefficient": "16128",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 12,
+      "d0": 1,
+      "r": 2,
+      "order": 60,
+      "leading_order": 3,
+      "leading_coefficient": "4",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 12,
+      "d0": 2,
+      "r": 3,
+      "order": 60,
+      "leading_order": 14,
+      "leading_coefficient": "-384",
+      "passed": true
+    },
+    {
+      "name": "Wronskian_nonzero_and_three_LCM_bound",
+      "N": 12,
+      "d0": 1,
+      "r": 4,
+      "order": 60,
+      "leading_order": 15,
+      "leading_coefficient": "16128",
+      "passed": true
+    },
+    {
+      "name": "independent_x_Wronskian_identity",
+      "N": 7,
+      "r": 3,
+      "order": 18,
+      "passed": true
+    },
+    {
+      "name": "finite_jet_preservation_and_cusp_cancellations",
+      "N": 11,
+      "delay": 37,
+      "order": 30,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Finite regressions do not establish general linear independence.",
+    "Integer odd-period samples check the coefficient identities; the all-cyclotomic/all-N claims are proved symbolically in the report.",
+    "Global uniformization and the missing strict arithmetic-holonomy budget are not numerically certified by this script."
+  ]
+}

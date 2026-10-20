@@ -1,0 +1,105 @@
+{
+  "repository": "proffitteoy/Lobachevsky",
+  "commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "commit_time_utc": "2026-10-18T03:53:09Z",
+  "sources": [
+    {
+      "path": "proof/MAIN.md",
+      "git_blob_sha": "47e5186f67953e4f0d824fe6352a46841153ce21",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/MAIN.md"
+    },
+    {
+      "path": "proof/BLOCKER.md",
+      "git_blob_sha": "c77ef3c1a3fab4be08c9d46fdcc504a10fe7c51b",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/BLOCKER.md"
+    },
+    {
+      "path": "proof/lemmas/01-rational-reduction.md",
+      "git_blob_sha": "a0e5cc793236c52d804f0ce3302915de85008b06",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/lemmas/01-rational-reduction.md"
+    },
+    {
+      "path": "proof/lemmas/02-algebraic-approximation.md",
+      "git_blob_sha": "ca188b85a0e72b0b54eb151947fd6e5b6e8c81e6",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/lemmas/02-algebraic-approximation.md"
+    },
+    {
+      "path": "proof/lemmas/03-rodrigues-family.md",
+      "git_blob_sha": "2ee1765df41ab2fa6af053c1444b03784c6c4b27",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/lemmas/03-rodrigues-family.md"
+    },
+    {
+      "path": "proof/lemmas/04-integer-criterion.md",
+      "git_blob_sha": "8430e254de418665716fd1b0022220e9cf641677",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/lemmas/04-integer-criterion.md"
+    },
+    {
+      "path": "proof/lemmas/05-denominator-ideal.md",
+      "git_blob_sha": "9a6d0f8bc2158e38f801dbe99e040bb45aaaa6c5",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/lemmas/05-denominator-ideal.md"
+    },
+    {
+      "path": "proof/lemmas/06-sharp-rodrigues-certificate.md",
+      "git_blob_sha": "46a9487240ceea8c753b2ff6be89d922cb4cb178",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/lemmas/06-sharp-rodrigues-certificate.md"
+    },
+    {
+      "path": "experiments/results/2026-09-26-rodrigues/REPORT_ZH.md",
+      "git_blob_sha": "0077e7f599d13c118658e121f2d114a05ccac604",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/experiments/results/2026-09-26-rodrigues/REPORT_ZH.md"
+    },
+    {
+      "path": "experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md",
+      "git_blob_sha": "daaa417ad4a9fc2099d6ae254b6cad46b2f3655c",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md"
+    },
+    {
+      "path": "experiments/results/2026-09-30-analytic-certificate/REPORT_ZH.md",
+      "git_blob_sha": "a98ffa804a08dc7d2f3b0d6f6f28a43a7ce70fd3",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/experiments/results/2026-09-30-analytic-certificate/REPORT_ZH.md"
+    },
+    {
+      "path": "research/routes/rodrigues-arithmetic.md",
+      "git_blob_sha": "d012ebd6de261c8196f150bf9199352eb8559667",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/rodrigues-arithmetic.md"
+    },
+    {
+      "path": "research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md",
+      "git_blob_sha": "81d3b55487251ebec2c34edba4a53c097b2386b8",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md"
+    },
+    {
+      "path": "research/structural-period/actual-seed-height-20261003/ACTUAL_INITIAL_SEED_AND_SPARSE_OBSTRUCTION_ZH.md",
+      "git_blob_sha": "42ddf457aecc4b5f4a0d7b9928b7eb9232aa1c61",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/actual-seed-height-20261003/ACTUAL_INITIAL_SEED_AND_SPARSE_OBSTRUCTION_ZH.md"
+    },
+    {
+      "path": "research/structural-period/diagonal-prime-coupling-20261003/DIAGONAL_PRIME_INTERPOLATION_COUPLING_ZH.md",
+      "git_blob_sha": "9df8cac9fe66226db19d205a7cdfb3c96029661f",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/diagonal-prime-coupling-20261003/DIAGONAL_PRIME_INTERPOLATION_COUPLING_ZH.md"
+    },
+    {
+      "path": "research/structural-period/seed-newton-nonvanishing-20261003/ACTUAL_SEED_SIGN_AND_NEWTON_NONVANISHING_ZH.md",
+      "git_blob_sha": "54002e6e9c5328204f0972a52bfab1aa03cd652c",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/seed-newton-nonvanishing-20261003/ACTUAL_SEED_SIGN_AND_NEWTON_NONVANISHING_ZH.md"
+    }
+  ],
+  "standard_sources": [
+    {
+      "title": "NIST DLMF: Dirichlet L-functions",
+      "url": "https://dlmf.nist.gov/25.15"
+    },
+    {
+      "title": "NIST DLMF: Dirichlet characters",
+      "url": "https://dlmf.nist.gov/27.8"
+    },
+    {
+      "title": "Kedlaya, Notes on analytic number theory, Theorem 4.12",
+      "url": "https://kskedlaya.org/ant/chap-primes-in-ap.html"
+    },
+    {
+      "title": "Flajolet–Odlyzko, Singularity analysis of generating functions (1990)",
+      "url": "https://algo.inria.fr/flajolet/Publications/FlOd90b.pdf"
+    }
+  ]
+}

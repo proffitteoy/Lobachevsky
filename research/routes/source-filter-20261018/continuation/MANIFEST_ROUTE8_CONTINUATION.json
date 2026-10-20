@@ -1,0 +1,223 @@
+{
+  "artifact": "Route 8 continuation: mathematical derivations and exact audits",
+  "created_date_utc": "2026-10-18",
+  "conjecture_status": "unproved",
+  "main_report": "REPORT_ROUTE8_CONTINUATION_ZH.md",
+  "entrypoint": "READ_FIRST_ZH.md",
+  "source_repository": "proffitteoy/Lobachevsky",
+  "source_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "source_scope": "Source dependencies are pinned by URL and blob SHA in SOURCE_REFERENCES.json.",
+  "verification_scope": "Internal independent reviews and exact algebraic checks; historical numerical diagnostics are not infinite-order proofs.",
+  "files": [
+    {
+      "path": "READ_FIRST_ZH.md",
+      "bytes": 2591,
+      "sha256": "2550d383aaa7ab073e290b312d075bb569bd63c4b5fc18ef875a605c92e2c450"
+    },
+    {
+      "path": "REPORT_ROUTE8_CONTINUATION_ZH.md",
+      "bytes": 25178,
+      "sha256": "a5fca2ad94e66f76c080e2f476868e8b2c1b6b8856a2ada3ee9e2abdf2466924"
+    },
+    {
+      "path": "REPORT_ROUTE8_ZH.md",
+      "bytes": 18251,
+      "sha256": "7992a39d83e3352ed71a2d5257eef814b3244cdec9834406d0b87e296be23b82"
+    },
+    {
+      "path": "REVIEW_ROUTE8_CONTINUATION.json",
+      "bytes": 2598,
+      "sha256": "d18f0564f10d3b6ae8c586a09b78637a22be1f5b77f47af8afece3e75cee4270"
+    },
+    {
+      "path": "SOURCE_REFERENCES.json",
+      "bytes": 10265,
+      "sha256": "3e461ace540942ee7fdfe92332cdd8b37ef3ae2e0d9611ee30ffdac5cbc0c778"
+    },
+    {
+      "path": "SOURCE_SNAPSHOT.json",
+      "bytes": 1898,
+      "sha256": "8dffde0af6650f4445ee9828bc3bc72c57868f03db071291253ffe1e8014c742"
+    },
+    {
+      "path": "audit_route8_band.py",
+      "bytes": 4940,
+      "sha256": "9bf33bfba45f16f21a0546a10fcca8e3e8c397500dfce07ea9323bd082a47f83"
+    },
+    {
+      "path": "audit_route8_contiguous_symbolic.py",
+      "bytes": 2768,
+      "sha256": "c4bef1174cf682aa132c6f00013c7bcf14bc3bf9d5b29ca70663333e952a59fc"
+    },
+    {
+      "path": "audit_route8_endpoint_filter.py",
+      "bytes": 4788,
+      "sha256": "b08ad7839b1f9621002564bd6e32b312019644552da096b1ff03d0f359b81da0"
+    },
+    {
+      "path": "audit_route8_even_band.py",
+      "bytes": 6132,
+      "sha256": "950bdd3c6debe98fe608c73af5d2ec79d307746e8ab3da28400ddf40d292f9e4"
+    },
+    {
+      "path": "audit_route8_final_exact.py",
+      "bytes": 2961,
+      "sha256": "cce25432d7d9eb75a46d0113dde664f37db2f180f741c7f73019ed69ec1b011b"
+    },
+    {
+      "path": "audit_route8_moving.py",
+      "bytes": 8730,
+      "sha256": "942bc1e013c90f2c62b9e93980d71a69cabe93053bda3d4b48c726f598326b74"
+    },
+    {
+      "path": "audit_route8_sobolev.py",
+      "bytes": 7626,
+      "sha256": "07d9c607d63dc599560b6064ee2c8812870812b2be56c88f4f93c898baf9b436"
+    },
+    {
+      "path": "norm_budget_route8.md",
+      "bytes": 5211,
+      "sha256": "ba2ccd287d018227dfd9459e853765af87c557383dd9aef6c386f097bfcd8102"
+    },
+    {
+      "path": "notes-arithmetic.md",
+      "bytes": 16325,
+      "sha256": "2e0258048774cf1667e6a9cb4851a0f3d8191bf0ebb58b9e7742015a5716bff8"
+    },
+    {
+      "path": "notes-contiguous-arithmetic.md",
+      "bytes": 12529,
+      "sha256": "6bd6bdaaf0b232ad540b9c5b90a7ac5b463f6221c1b2a80608a05f8158682dbc"
+    },
+    {
+      "path": "notes-endpoint.md",
+      "bytes": 7454,
+      "sha256": "ae6505446297e94978e7289116a367a287454b73a8514c2cd714c2a326e8f5ff"
+    },
+    {
+      "path": "notes-even-arithmetic.md",
+      "bytes": 16659,
+      "sha256": "fbe22596879ccbb5721e21ea94767624b512766459367a673035c8ffd7351cf4"
+    },
+    {
+      "path": "notes-even-band.md",
+      "bytes": 10704,
+      "sha256": "5e83d06539abc365ff43eb216fb5fdfe884968d7d3108333cf94df97ac48707d"
+    },
+    {
+      "path": "notes-filter-analysis.md",
+      "bytes": 15188,
+      "sha256": "afd8a3fca6afab887fe83cf8f73ea2c6f336dc7122f7a76e63d2e16721de1ba9"
+    },
+    {
+      "path": "notes-filter-arithmetic.md",
+      "bytes": 12968,
+      "sha256": "928092a6135510c90c3d65a2d01710401a55303a992859cb7de2c79ba262528b"
+    },
+    {
+      "path": "notes-filter-budget.md",
+      "bytes": 10522,
+      "sha256": "17f4f50e4190bcabed4e72fcbec4617e347418ddecc0dd2c641e45ec8284fca8"
+    },
+    {
+      "path": "notes-filter-integrality.md",
+      "bytes": 6403,
+      "sha256": "067da4d1a7c7f2919f79ee9ae3440813642a81c8fcd61769d86b5be26dd9cf1c"
+    },
+    {
+      "path": "notes-general-filter.md",
+      "bytes": 12875,
+      "sha256": "67a91151a82bf1229dff619f078afae3ecd6b5b93f93241d784410a7acd2368e"
+    },
+    {
+      "path": "notes-moving-analysis.md",
+      "bytes": 18641,
+      "sha256": "77ddb39d253f6195d73c3808d73560627a9d7bc91f52e6703ac22aaa070bd8a0"
+    },
+    {
+      "path": "notes-moving-arithmetic.md",
+      "bytes": 17126,
+      "sha256": "da28082f238a0c2f790204045371ce3824f28df3b14f1ed467c3d58e7bdbb5ee"
+    },
+    {
+      "path": "notes-signed-kernel.md",
+      "bytes": 38503,
+      "sha256": "ed22a2ad67040ed75402addca4395489b069fe076665ab5dbc623b128da89862"
+    },
+    {
+      "path": "notes-source-reduction.md",
+      "bytes": 16740,
+      "sha256": "7c4eaa443559cba3e5496c455b31ff3e11dcbe2ab9c3aba1818095c30bd998de"
+    },
+    {
+      "path": "notes-structural.md",
+      "bytes": 14261,
+      "sha256": "1cb600a2bf82d7a0aadee32b62ad6e235eb852c340300584c7a35bc3faec4ada"
+    },
+    {
+      "path": "notes-trace-fusion.md",
+      "bytes": 20459,
+      "sha256": "3dee54a0ba200e4f25088688f6d899cc0bfe10481ca3dcb539eab9085db19794"
+    },
+    {
+      "path": "notes-volume.md",
+      "bytes": 13565,
+      "sha256": "2af2ead047eec27e8915ed94cceeedc5ec9bc4090420a0ee360d46fae795e130"
+    },
+    {
+      "path": "root_sobolev_review.json",
+      "bytes": 7941,
+      "sha256": "3b9bb0064f8e3dd07967ec849eb2c808a434c3c6c7dd872fe5c3340aa9cf3e43"
+    },
+    {
+      "path": "route8_band_results.json",
+      "bytes": 10183,
+      "sha256": "adca1b63615f89645c29d806ca4a59edb721a1b504e49465e2a718980d84f5bd"
+    },
+    {
+      "path": "route8_checks.json",
+      "bytes": 11549,
+      "sha256": "d4a4f5ad9452eb2621b2cedb6683944d752c9d2212622dbfe86ec3e789130750"
+    },
+    {
+      "path": "route8_endpoint_filter_results.json",
+      "bytes": 3156,
+      "sha256": "350ad8965093f09e161667a64ff5d152de24150bfad6cd9b00c2c0eb0a8af28f"
+    },
+    {
+      "path": "route8_even_band_results.json",
+      "bytes": 7553,
+      "sha256": "239319aeac3e992536ef9eb7739b98bd72d67b7a8e52edf0852fc11ec2e18d31"
+    },
+    {
+      "path": "route8_moving_results.json",
+      "bytes": 12903,
+      "sha256": "9d49ee14bd5fc95c55adf69574498b6919dd5d7a186db8b2a291e2ce8312d160"
+    },
+    {
+      "path": "route8_sobolev_results.json",
+      "bytes": 119844,
+      "sha256": "385614fb48a21d3bb02fb6140a2ab7aeec2ce4ff5d7245468ad07796d8bb914c"
+    },
+    {
+      "path": "route8_sobolev_results_n128.json",
+      "bytes": 1434810,
+      "sha256": "809be1efd4fe9265375e19cdc3e840643bee2693c88a26eea156de4c9f61cae0"
+    },
+    {
+      "path": "trace_fusion_results.json",
+      "bytes": 32138,
+      "sha256": "4faf4af2767849234776a3c1ebcc827ef5a012a10953569adacb533362f708ce"
+    },
+    {
+      "path": "verify_route8.py",
+      "bytes": 12779,
+      "sha256": "3b58fadd2e790b98daab4007555e38e7772bd0748ba0c384a9521feeab1370de"
+    },
+    {
+      "path": "verify_trace_fusion.py",
+      "bytes": 9042,
+      "sha256": "a42bb42b8bfd86c4aeae16df1188798442858bdfec2ebc607cb585226e6ff860"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "all_passed",
+  "checks": {
+    "prime_valuations": 1371,
+    "height_bounds": 87,
+    "moment_triangularity": 29,
+    "log_identities": 87,
+    "block_series": 459,
+    "bernoulli_laplace": 153,
+    "scaled_prime_valuations": 711
+  },
+  "samples": [
+    {
+      "N": 5,
+      "M": 20,
+      "q": {
+        "1": 1,
+        "2": -2
+      },
+      "log_numerator": 5001.708433641985,
+      "log_denominator": 5001.591296442484,
+      "prime_lower_asymptotic_coefficient": 7.03125,
+      "log_R": "0.1171371995004849000956256426228252564796818141255155067027383259793784443265064016"
+    },
+    {
+      "N": 12,
+      "M": 20,
+      "q": {
+        "1": 1,
+        "5": -2
+      },
+      "log_numerator": 24137.884599869056,
+      "log_denominator": 24137.595311126544,
+      "prime_lower_asymptotic_coefficient": 40.5,
+      "log_R": "0.289288742513488816487693711888508992607581070706755326452553385849471059160932626"
+    },
+    {
+      "N": 24,
+      "M": 20,
+      "q": {
+        "1": 1,
+        "5": -2,
+        "7": 3,
+        "11": -4
+      },
+      "log_numerator": 167382.64716311538,
+      "log_denominator": 167381.34232365177,
+      "prime_lower_asymptotic_coefficient": 270.0,
+      "log_R": "1.30483946360686154595658463780716000838916394544731952533462268586593223447150063"
+    }
+  ]
+}

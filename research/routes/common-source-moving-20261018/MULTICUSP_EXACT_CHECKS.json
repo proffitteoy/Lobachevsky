@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "method": "exact integer and Fraction arithmetic; finite regression, not a replacement for proof",
+  "counts": {
+    "integer_J_vs_independent_Bernoulli": 1362,
+    "quadratic_B3_distribution": 1240,
+    "full_additive_cocycle_compositions": 392,
+    "half_level_twisted_cocycle_compositions": 588,
+    "same_level_neutral_repair_primitive_directions": 120
+  },
+  "N12_direction": [
+    1,
+    -5
+  ],
+  "gamma": [
+    241,
+    220,
+    264,
+    241
+  ],
+  "gamma0": [
+    -23,
+    2,
+    264,
+    -23
+  ],
+  "new_parabolic_width_2": [
+    25,
+    2,
+    -288,
+    -23
+  ],
+  "new_parabolic_width_1": [
+    13,
+    1,
+    -144,
+    -11
+  ],
+  "alpha_gamma_basis": [
+    "-5/132",
+    "-1/132"
+  ],
+  "alpha_half_level_basis": [
+    "5/144",
+    "1/144"
+  ],
+  "J_gamma_basis": [
+    -31680,
+    -6336
+  ],
+  "new_cusp": "-1/12",
+  "new_cusp_branch_under_relation": "-H",
+  "all_direction_neutral_repairs": [
+    {
+      "N": 12,
+      "n": 4,
+      "d": 3,
+      "Delta": 12,
+      "nonprimitive_frequency": 3,
+      "its_coefficient": -4
+    },
+    {
+      "N": 20,
+      "n": 4,
+      "d": 5,
+      "Delta": 40,
+      "nonprimitive_frequency": 5,
+      "its_coefficient": 4
+    },
+    {
+      "N": 24,
+      "n": 8,
+      "d": 3,
+      "Delta": 36,
+      "nonprimitive_frequency": 3,
+      "its_coefficient": -1
+    },
+    {
+      "N": 28,
+      "n": 4,
+      "d": 7,
+      "Delta": 84,
+      "nonprimitive_frequency": 7,
+      "its_coefficient": -8
+    },
+    {
+      "N": 36,
+      "n": 4,
+      "d": 9,
+      "Delta": 144,
+      "nonprimitive_frequency": 9,
+      "its_coefficient": 8
+    },
+    {
+      "N": 40,
+      "n": 8,
+      "d": 5,
+      "Delta": 120,
+      "nonprimitive_frequency": 5,
+      "its_coefficient": -1
+    },
+    {
+      "N": 44,
+      "n": 4,
+      "d": 11,
+      "Delta": 220,
+      "nonprimitive_frequency": 11,
+      "its_coefficient": -12
+    },
+    {
+      "N": 48,
+      "n": 16,
+      "d": 3,
+      "Delta": 84,
+      "nonprimitive_frequency": 3,
+      "its_coefficient": -1
+    },
+    {
+      "N": 52,
+      "n": 4,
+      "d": 13,
+      "Delta": 312,
+      "nonprimitive_frequency": 13,
+      "its_coefficient": 12
+    },
+    {
+      "N": 56,
+      "n": 8,
+      "d": 7,
+      "Delta": 252,
+      "nonprimitive_frequency": 7,
+      "its_coefficient": -8
+    },
+    {
+      "N": 60,
+      "n": 4,
+      "d": 15,
+      "Delta": 420,
+      "nonprimitive_frequency": 15,
+      "its_coefficient": -16
+    },
+    {
+      "N": 72,
+      "n": 8,
+      "d": 9,
+      "Delta": 432,
+      "nonprimitive_frequency": 9,
+      "its_coefficient": 8
+    },
+    {
+      "N": 80,
+      "n": 16,
+      "d": 5,
+      "Delta": 280,
+      "nonprimitive_frequency": 5,
+      "its_coefficient": -1
+    },
+    {
+      "N": 84,
+      "n": 4,
+      "d": 21,
+      "Delta": 840,
+      "nonprimitive_frequency": 21,
+      "its_coefficient": 20
+    }
+  ]
+}

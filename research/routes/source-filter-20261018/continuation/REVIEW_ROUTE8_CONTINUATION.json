@@ -1,0 +1,83 @@
+{
+  "date_utc": "2026-10-18",
+  "conjecture_status": "unproved",
+  "main_report": "REPORT_ROUTE8_CONTINUATION_ZH.md",
+  "review_scope": "Internal independent mathematical reviews; not external peer review or formal verification.",
+  "reviews": [
+    {
+      "area": "analytic full source and principal values",
+      "status": "passed",
+      "files": [
+        "notes-signed-kernel.md",
+        "REPORT_ROUTE8_CONTINUATION_ZH.md"
+      ],
+      "details": [
+        "S50-S57 quantitative roots and all Hilbert tails",
+        "all cut densities and signs",
+        "exact normalization and gamma"
+      ]
+    },
+    {
+      "area": "general N source and external constraints",
+      "status": "passed",
+      "files": [
+        "notes-source-reduction.md",
+        "notes-general-filter.md"
+      ],
+      "details": [
+        "R18-R34 identity at every real embedding",
+        "all conjugate denominators retained",
+        "positive rational repair and uniform eventual nonzero"
+      ]
+    },
+    {
+      "area": "arithmetic and final norm comparison",
+      "status": "passed",
+      "files": [
+        "notes-filter-arithmetic.md",
+        "notes-contiguous-arithmetic.md",
+        "notes-filter-budget.md"
+      ],
+      "details": [
+        "all-order local prime cancellation",
+        "final W and Gauss quotient",
+        "all finite costs and elementary certificate comparison"
+      ]
+    },
+    {
+      "area": "root independent review",
+      "status": "passed",
+      "details": [
+        "definitions, signs, endpoint degrees, quantifiers and every new main theorem",
+        "N=12 optimized source identified separately from general doubling source",
+        "conjecture still unproved"
+      ]
+    }
+  ],
+  "exact_checks": [
+    {
+      "script": "audit_route8_contiguous_symbolic.py",
+      "exit_code": 0,
+      "parameter_substitutions": 0,
+      "ring": "Q[m,M,j]",
+      "residual_polynomials": 0
+    },
+    {
+      "script": "audit_route8_final_exact.py",
+      "exit_code": 0,
+      "parameter_scan": false,
+      "instance": {
+        "N": 12,
+        "m": 2,
+        "M": 1,
+        "external_point": 4
+      },
+      "result": "25 beta mod 5 = sqrt(3)*(q1-q5)",
+      "asymptotic_claim": false
+    }
+  ],
+  "proof_limit": "No bound below gamma for the actual denominator ideal on an infinite subsequence has been proved.",
+  "numerical_limit": "Historical floating diagnostics are not interval certificates. Earlier endpoint-filter files use a different mixing family.",
+  "formal_verification": "Not performed; no claim of a locally compiled external Lean proof."
+}
+

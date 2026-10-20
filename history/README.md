@@ -8,10 +8,13 @@
 
 <a id="当前与历史的分界2026-10-09-整理"></a>
 
-## 当前与历史的分界（2026-10-18 整理）
+<a id="当前与历史的分界2026-10-18-整理"></a>
 
-当前阅读层已同步至2026-10-18（本地研究基线 `659c368`）。本次只整理既有本地成果，不复跑；现行结论按对象维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)和[推进接口](../docs/research-main-direction-action.md)。下文保留原日期与当时状态。
+## 当前与历史的分界（2026-10-20 整理）
 
+当前阅读层已同步至2026-10-20，本地基线 `86d2fc3` 含已拉取PR #4。当前结论按对象维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)与[推进接口](../docs/research-main-direction-action.md)；下方各批“当前／未完成”保留其原日期与版本。
+
+- [2026-10-20 十路线接入](docs/ten-route-intake-2026-10-20.md)：13包、8份单独稿、已拉取PR、Smith固定提交、84全文阅读版；5项精确复算与来源／恢复核验，缺附件范围和根输入退役逐项记录。
 - [2026-10-18 本地新增成果整理](docs/local-research-organization-2026-10-18.md)：10组52原件、9阅读版、静态来源与版本边界；未复跑科学程序。
 - [2026-10-09 新两轮接入](docs/schur-hankel-two-intake-2026-10-09.md)：完整 Schur 补、二重约消、228压缩算例与受限插值；26项覆盖、完整重建、全文、恢复及输入退役。
 - [2026-10-07 新三轮接入](docs/general-three-intake-2026-10-07.md)：N12 新辅助族、一般体积与 regulator；29项覆盖、生成／验收、来源、阅读稿和输入退役。

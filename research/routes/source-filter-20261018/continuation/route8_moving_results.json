@@ -1,0 +1,411 @@
+{
+  "status": "all exact moving arithmetic audits passed",
+  "examples": [
+    {
+      "N": 8,
+      "q": [
+        1,
+        -2
+      ],
+      "D0": [
+        "4",
+        "0",
+        "-2"
+      ],
+      "a0": 4,
+      "a1": 2,
+      "source_orders_checked": 14,
+      "moving_records": [
+        {
+          "n": 1,
+          "M": 0,
+          "d": 4,
+          "beta_star_coefficients": [
+            "-1745999/1697920",
+            "29253/48512"
+          ],
+          "actual_coefficient_denominator_log": 14.344914530491458,
+          "certificate_log": 22.02277803116967,
+          "added_certificate_log": 2.302585092994046,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 1,
+          "M": 1,
+          "d": 4,
+          "beta_star_coefficients": [
+            "-9348277/10187520",
+            "6546669/13583360"
+          ],
+          "actual_coefficient_denominator_log": 17.522968360839403,
+          "certificate_log": 29.226183552252763,
+          "added_certificate_log": 9.50599061407714,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 1,
+          "M": 2,
+          "d": 4,
+          "beta_star_coefficients": [
+            "-43905091/61125120",
+            "8431349/40750080"
+          ],
+          "actual_coefficient_denominator_log": 18.621580649507514,
+          "certificate_log": 35.3999696561547,
+          "added_certificate_log": 15.679776717979077,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 0,
+          "d": 5,
+          "beta_star_coefficients": [
+            "-1270057780909/1215391383360",
+            "268372279109/429683822400"
+          ],
+          "actual_coefficient_denominator_log": 31.381435328561185,
+          "certificate_log": 41.372933758420025,
+          "added_certificate_log": 2.6390573296152584,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 1,
+          "d": 5,
+          "beta_star_coefficients": [
+            "-256573890145061/255232190505600",
+            "515097574301/883921006080"
+          ],
+          "actual_coefficient_denominator_log": 34.55948915890913,
+          "certificate_log": 47.729041419115916,
+          "added_certificate_log": 8.99516499031115,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 3,
+          "d": 5,
+          "beta_star_coefficients": [
+            "-48595701084555497/58065323340024000",
+            "31632369044231231/77420431120032000"
+          ],
+          "actual_coefficient_denominator_log": 39.98663939730013,
+          "certificate_log": 62.485558735904746,
+          "added_certificate_log": 23.75168230709998,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 0,
+          "d": 7,
+          "beta_star_coefficients": [
+            "-18098771897035393366124912717/17004733526873105016743900160",
+            "3621007696072429480033367/5285076465228626267830272"
+          ],
+          "actual_coefficient_denominator_log": 65.69643643945464,
+          "certificate_log": 73.93391572806829,
+          "added_certificate_log": 2.4849066497880004,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 1,
+          "d": 7,
+          "beta_star_coefficients": [
+            "-1130023418254418077609615681/1062795845429569063546493760",
+            "54223357566778510371908827/79276146978429394017454080"
+          ],
+          "actual_coefficient_denominator_log": 65.69643643945464,
+          "certificate_log": 80.89615919233448,
+          "added_certificate_log": 9.447150114054207,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 5,
+          "d": 7,
+          "beta_star_coefficients": [
+            "-418424885242146958217213365573/400825861704866046823249075200",
+            "638405292218083689064898587817/935260343978020775920914508800"
+          ],
+          "actual_coefficient_denominator_log": 70.10923473279529,
+          "certificate_log": 109.46041292661353,
+          "added_certificate_log": 38.01140384833325,
+          "exact_full_clearer_pass": true
+        }
+      ],
+      "double_endpoint_jets_and_new_moments_pass": true
+    },
+    {
+      "N": 10,
+      "q": [
+        1,
+        -2
+      ],
+      "D0": [
+        "4",
+        "-2",
+        "-1"
+      ],
+      "a0": 4,
+      "a1": 1,
+      "source_orders_checked": 14,
+      "moving_records": [
+        {
+          "n": 1,
+          "M": 0,
+          "d": 4,
+          "beta_star_coefficients": [
+            "1416169/1976800",
+            "-59760147/69188000"
+          ],
+          "actual_coefficient_denominator_log": 18.05233799514595,
+          "certificate_log": 24.34390713470427,
+          "added_certificate_log": 1.6094379124341003,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 1,
+          "M": 1,
+          "d": 4,
+          "beta_star_coefficients": [
+            "117262919/166051200",
+            "-139150271/166051200"
+          ],
+          "actual_coefficient_denominator_log": 18.92780673249985,
+          "certificate_log": 30.854165475227422,
+          "added_certificate_log": 8.11969625295725,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 1,
+          "M": 2,
+          "d": 4,
+          "beta_star_coefficients": [
+            "116915221/498153600",
+            "-127330747/166051200"
+          ],
+          "actual_coefficient_denominator_log": 20.02641902116796,
+          "certificate_log": 36.33480439856941,
+          "added_certificate_log": 13.600335176299241,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 0,
+          "d": 5,
+          "beta_star_coefficients": [
+            "2658408942089/3781815784320",
+            "-539726410762403/623999604412800"
+          ],
+          "actual_coefficient_denominator_log": 34.06717085034393,
+          "certificate_log": 40.80057274218129,
+          "added_certificate_log": 1.9459101490553132,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 1,
+          "d": 5,
+          "beta_star_coefficients": [
+            "6821372656877/9724669159680",
+            "-353443223727529/415999736275200"
+          ],
+          "actual_coefficient_denominator_log": 35.85893031957198,
+          "certificate_log": 46.46353322231723,
+          "added_certificate_log": 7.60887062919126,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 3,
+          "d": 5,
+          "beta_star_coefficients": [
+            "427392316003033/374399762647680",
+            "-488319602900237/623999604412800"
+          ],
+          "actual_coefficient_denominator_log": 35.165783139012035,
+          "certificate_log": 59.833756177986174,
+          "added_certificate_log": 20.9790935848602,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 0,
+          "d": 7,
+          "beta_star_coefficients": [
+            "1107964540033948270637309/1343081581356622882575360",
+            "-39549356436913502269808343/45728730031904064811494400"
+          ],
+          "actual_coefficient_denominator_log": 62.129291435859045,
+          "certificate_log": 70.77223583258085,
+          "added_certificate_log": 1.791759469228055,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 1,
+          "d": 7,
+          "beta_star_coefficients": [
+            "54834518931175641767622407/66482538277152832687480320",
+            "-2372002579770713953907243/2743723801914243888689664"
+          ],
+          "actual_coefficient_denominator_log": 62.02393092020122,
+          "certificate_log": 77.04133211628711,
+          "added_certificate_log": 8.060855752934316,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 5,
+          "d": 7,
+          "beta_star_coefficients": [
+            "250081077867558633334790117521/114084035683594260891716229120",
+            "-103990117396782051959514233717/114084035683594260891716229120"
+          ],
+          "actual_coefficient_denominator_log": 66.90673284278759,
+          "certificate_log": 102.83299712832637,
+          "added_certificate_log": 33.85252076497358,
+          "exact_full_clearer_pass": true
+        }
+      ],
+      "double_endpoint_jets_and_new_moments_pass": true
+    },
+    {
+      "N": 12,
+      "q": [
+        1,
+        -2
+      ],
+      "D0": [
+        "4",
+        "0",
+        "-3"
+      ],
+      "a0": 4,
+      "a1": 1,
+      "source_orders_checked": 14,
+      "moving_records": [
+        {
+          "n": 1,
+          "M": 0,
+          "d": 4,
+          "beta_star_coefficients": [
+            "-1631201/1473640",
+            "216759/336832"
+          ],
+          "actual_coefficient_denominator_log": 16.282687630202865,
+          "certificate_log": 23.26740395032113,
+          "added_certificate_log": 1.6094379124341003,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 1,
+          "M": 1,
+          "d": 4,
+          "beta_star_coefficients": [
+            "-39817349/35367360",
+            "6902839/9431296"
+          ],
+          "actual_coefficient_denominator_log": 18.767594279990863,
+          "certificate_log": 29.77766229084428,
+          "added_certificate_log": 8.11969625295725,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 1,
+          "M": 2,
+          "d": 4,
+          "beta_star_coefficients": [
+            "-22247717/151574400",
+            "-206131563/235782400"
+          ],
+          "actual_coefficient_denominator_log": 21.475644481093074,
+          "certificate_log": 35.25830121418627,
+          "added_certificate_log": 13.600335176299241,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 0,
+          "d": 5,
+          "beta_star_coefficients": [
+            "-85752609668167/77397791988440",
+            "17940289675233/28144651632160"
+          ],
+          "actual_coefficient_denominator_log": 33.36627372995607,
+          "certificate_log": 42.29690019912965,
+          "added_certificate_log": 1.9459101490553132,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 1,
+          "d": 5,
+          "beta_star_coefficients": [
+            "-69593891688217/61918233590752",
+            "78373657343719/112578606528640"
+          ],
+          "actual_coefficient_denominator_log": 34.752568091075965,
+          "certificate_log": 47.959860679265596,
+          "added_certificate_log": 7.60887062919126,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 2,
+          "M": 3,
+          "d": 5,
+          "beta_star_coefficients": [
+            "-17861715613243437/5417845439190800",
+            "49879794330526019/10835690878381600"
+          ],
+          "actual_coefficient_denominator_log": 36.92162179144549,
+          "certificate_log": 61.33008363493454,
+          "added_certificate_log": 20.9790935848602,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 0,
+          "d": 7,
+          "beta_star_coefficients": [
+            "-5084830842037924338393466229/4203788239172110126629611520",
+            "371490816301568978922301/435512897091127700246528"
+          ],
+          "actual_coefficient_denominator_log": 64.29893077187312,
+          "certificate_log": 72.53641006048674,
+          "added_certificate_log": 1.791759469228055,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 1,
+          "d": 7,
+          "beta_star_coefficients": [
+            "-693695586117363025835728363/573243850796196835449492480",
+            "92147858548982559568873181/107789442030054105811015680"
+          ],
+          "actual_coefficient_denominator_log": 64.70439587998128,
+          "certificate_log": 78.805506344193,
+          "added_certificate_log": 8.060855752934316,
+          "exact_full_clearer_pass": true
+        },
+        {
+          "n": 4,
+          "M": 5,
+          "d": 7,
+          "beta_star_coefficients": [
+            "-3629572203768551520868331101049/269743078680210399792066739200",
+            "15896663798292829969369859004289/719314876480561066112177971200"
+          ],
+          "actual_coefficient_denominator_log": 69.84670899805273,
+          "certificate_log": 104.59717135623228,
+          "added_certificate_log": 33.85252076497358,
+          "exact_full_clearer_pass": true
+        }
+      ],
+      "double_endpoint_jets_and_new_moments_pass": true
+    }
+  ],
+  "note": "No tested direction is a zero relation. Exact certificates are upper clearers, not minimal denominator ideals."
+}

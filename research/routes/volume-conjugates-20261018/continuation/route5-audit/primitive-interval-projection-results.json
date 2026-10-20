@@ -1,0 +1,181 @@
+{
+  "status": "finite interval projection only; no period relation assumed",
+  "cases": [
+    {
+      "N": 8,
+      "a": 3,
+      "ell": 17,
+      "power": 1,
+      "modulus": 51,
+      "cutoff": 6,
+      "unit_count": 32,
+      "projection_denominator": 32,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        4,
+        -16
+      ],
+      "squared_numerator_norm": 4096
+    },
+    {
+      "N": 8,
+      "a": 3,
+      "ell": 17,
+      "power": 2,
+      "modulus": 867,
+      "cutoff": 108,
+      "unit_count": 544,
+      "projection_denominator": 34,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        4,
+        1
+      ],
+      "squared_numerator_norm": 92208
+    },
+    {
+      "N": 8,
+      "a": 3,
+      "ell": 257,
+      "power": 1,
+      "modulus": 771,
+      "cutoff": 96,
+      "unit_count": 512,
+      "projection_denominator": 512,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        49,
+        -256
+      ],
+      "squared_numerator_norm": 19398656
+    },
+    {
+      "N": 8,
+      "a": 3,
+      "ell": 257,
+      "power": 2,
+      "modulus": 198147,
+      "cutoff": 24768,
+      "unit_count": 131584,
+      "projection_denominator": 514,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        49,
+        1
+      ],
+      "squared_numerator_norm": 5069845168
+    },
+    {
+      "N": 12,
+      "a": 5,
+      "ell": 13,
+      "power": 1,
+      "modulus": 65,
+      "cutoff": 5,
+      "unit_count": 48,
+      "projection_denominator": 48,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        3,
+        -36
+      ],
+      "squared_numerator_norm": 13824
+    },
+    {
+      "N": 12,
+      "a": 5,
+      "ell": 13,
+      "power": 2,
+      "modulus": 845,
+      "cutoff": 70,
+      "unit_count": 624,
+      "projection_denominator": 52,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        3,
+        3
+      ],
+      "squared_numerator_norm": 242112
+    },
+    {
+      "N": 12,
+      "a": 5,
+      "ell": 577,
+      "power": 1,
+      "modulus": 2885,
+      "cutoff": 240,
+      "unit_count": 2304,
+      "projection_denominator": 2304,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        121,
+        -1728
+      ],
+      "squared_numerator_norm": 1757085696
+    },
+    {
+      "N": 20,
+      "a": 9,
+      "ell": 41,
+      "power": 1,
+      "modulus": 369,
+      "cutoff": 18,
+      "unit_count": 240,
+      "projection_denominator": 120,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        10,
+        -80
+      ],
+      "squared_numerator_norm": 230400
+    },
+    {
+      "N": 20,
+      "a": 9,
+      "ell": 41,
+      "power": 2,
+      "modulus": 15129,
+      "cutoff": 756,
+      "unit_count": 9840,
+      "projection_denominator": 123,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        10,
+        2
+      ],
+      "squared_numerator_norm": 9918720
+    },
+    {
+      "N": 4,
+      "a": 1,
+      "ell": 5,
+      "power": 1,
+      "modulus": 5,
+      "cutoff": 1,
+      "unit_count": 4,
+      "projection_denominator": 4,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        1,
+        -4
+      ],
+      "squared_numerator_norm": 64
+    },
+    {
+      "N": 4,
+      "a": 1,
+      "ell": 5,
+      "power": 2,
+      "modulus": 25,
+      "cutoff": 6,
+      "unit_count": 20,
+      "projection_denominator": 5,
+      "primitive_even_doubling_projection_nonzero": true,
+      "first_witness": [
+        1,
+        1
+      ],
+      "squared_numerator_norm": 180
+    }
+  ]
+}

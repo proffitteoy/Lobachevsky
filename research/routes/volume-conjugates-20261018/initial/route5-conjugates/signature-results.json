@@ -1,0 +1,139 @@
+{
+  "python": "3.12.14",
+  "arithmetic": "exact integer floor sums",
+  "cases": [
+    {
+      "N": 4,
+      "n": 2,
+      "p": 3,
+      "q": {
+        "1": 1
+      },
+      "S": 1,
+      "real_embeddings": 8,
+      "positive": 4,
+      "negative": 4,
+      "half_negative_theorem_applies": true,
+      "exact_conjugation_and_signature_checks": "passed"
+    },
+    {
+      "N": 4,
+      "n": 4,
+      "p": 7,
+      "q": {
+        "1": 1
+      },
+      "S": 1,
+      "real_embeddings": 48,
+      "positive": 24,
+      "negative": 24,
+      "half_negative_theorem_applies": true,
+      "exact_conjugation_and_signature_checks": "passed"
+    },
+    {
+      "N": 8,
+      "n": 2,
+      "p": 5,
+      "q": {
+        "1": 1,
+        "3": -1
+      },
+      "S": -2,
+      "real_embeddings": 32,
+      "positive": 20,
+      "negative": 12,
+      "half_negative_theorem_applies": false,
+      "exact_conjugation_and_signature_checks": "passed"
+    },
+    {
+      "N": 8,
+      "n": 4,
+      "p": 7,
+      "q": {
+        "1": 2,
+        "3": -1
+      },
+      "S": -1,
+      "real_embeddings": 96,
+      "positive": 48,
+      "negative": 48,
+      "half_negative_theorem_applies": true,
+      "exact_conjugation_and_signature_checks": "passed"
+    },
+    {
+      "N": 12,
+      "n": 4,
+      "p": 7,
+      "q": {
+        "1": 1,
+        "5": -1
+      },
+      "S": -4,
+      "real_embeddings": 96,
+      "positive": 40,
+      "negative": 56,
+      "half_negative_theorem_applies": false,
+      "exact_conjugation_and_signature_checks": "passed"
+    },
+    {
+      "N": 12,
+      "n": 4,
+      "p": 7,
+      "q": {
+        "1": 1,
+        "5": -2
+      },
+      "S": -9,
+      "real_embeddings": 96,
+      "positive": 48,
+      "negative": 48,
+      "half_negative_theorem_applies": true,
+      "exact_conjugation_and_signature_checks": "passed"
+    },
+    {
+      "N": 12,
+      "n": 4,
+      "p": 193,
+      "q": {
+        "1": 1,
+        "5": -2
+      },
+      "S": -9,
+      "real_embeddings": 3072,
+      "positive": 1536,
+      "negative": 1536,
+      "half_negative_theorem_applies": true,
+      "exact_conjugation_and_signature_checks": "passed"
+    },
+    {
+      "N": 10,
+      "n": 2,
+      "p": 7,
+      "q": {
+        "1": 1,
+        "3": -1
+      },
+      "S": -2,
+      "real_embeddings": 48,
+      "positive": 32,
+      "negative": 16,
+      "half_negative_theorem_applies": false,
+      "exact_conjugation_and_signature_checks": "passed"
+    },
+    {
+      "N": 6,
+      "n": 2,
+      "p": 5,
+      "q": {
+        "1": 1
+      },
+      "S": 1,
+      "real_embeddings": 16,
+      "positive": 12,
+      "negative": 4,
+      "half_negative_theorem_applies": false,
+      "exact_conjugation_and_signature_checks": "passed"
+    }
+  ],
+  "volume_zero_assumed_in_tests": false
+}

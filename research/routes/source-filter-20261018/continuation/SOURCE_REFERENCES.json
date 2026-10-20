@@ -1,0 +1,155 @@
+{
+  "repository": "proffitteoy/Lobachevsky",
+  "commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/README.md",
+      "upstream_git_blob_sha": "9c630f0903715cb6428759a1381124d379ba08e8",
+      "local_snapshot_git_blob_sha": "9c630f0903715cb6428759a1381124d379ba08e8",
+      "local_snapshot_sha256": "64ed53bd70990c29a97b061ef8c538f995db1807a5348fc7ea1f3375c4e3d1f4",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "proof/MAIN.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/MAIN.md",
+      "upstream_git_blob_sha": "47e5186f67953e4f0d824fe6352a46841153ce21",
+      "local_snapshot_git_blob_sha": "47e5186f67953e4f0d824fe6352a46841153ce21",
+      "local_snapshot_sha256": "3f72ef85e4e157d22c01b886dd331bbf9abf8cd90a0de1c728a278aeaec302bd",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "docs/research-main-direction-action.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/docs/research-main-direction-action.md",
+      "upstream_git_blob_sha": "46d016480cb3a940810b8fc51465cc8ec1d91148",
+      "local_snapshot_git_blob_sha": "46d016480cb3a940810b8fc51465cc8ec1d91148",
+      "local_snapshot_sha256": "2ba2c09652b49c6a31da16e707c3fda0b99e7019bd38312e4c4492d6dcc59284",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+      "upstream_git_blob_sha": "e0aa9dec66cff54385f90ddbd969c365e24ecf4d",
+      "local_snapshot_git_blob_sha": "e0aa9dec66cff54385f90ddbd969c365e24ecf4d",
+      "local_snapshot_sha256": "f92fa32000c73078f57e656246ebf0034b2b436814cf5702bb728f556df77fa9",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/REPORT_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/volume-transforms-20261013/REPORT_ZH.md",
+      "upstream_git_blob_sha": "d5e32774e6bf755b30915eec30756927e5aa6275",
+      "local_snapshot_git_blob_sha": "d5e32774e6bf755b30915eec30756927e5aa6275",
+      "local_snapshot_sha256": "44364b8a16301e679fc591639c613f15759e086d1a5a03b3056410e2170c2427",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/routes/volume-transforms-20261013/verify.py",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/volume-transforms-20261013/verify.py",
+      "upstream_git_blob_sha": "b8de56dac096d989e3a26752d1566bf365fc57bc",
+      "local_snapshot_git_blob_sha": "b8de56dac096d989e3a26752d1566bf365fc57bc",
+      "local_snapshot_sha256": "a29ce83cd4becd2b47da3cdb6689e2c8790b7aba34a11d5baa17459e14a72c20",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/routes/general-volume-20261007/REPORT_READABLE_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/general-volume-20261007/REPORT_READABLE_ZH.md",
+      "upstream_git_blob_sha": "b2d34b62b7154629ab581ddcdb3c5f90e84b6b35",
+      "local_snapshot_git_blob_sha": "b2d34b62b7154629ab581ddcdb3c5f90e84b6b35",
+      "local_snapshot_sha256": "5d23e6321fb0b675ef83329dc9270b5e1a8e6e8fefef2a5969f71c8b10370c72",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md",
+      "upstream_git_blob_sha": "d75c27c485b80fa2c3cdea397630da7152a1b905",
+      "local_snapshot_git_blob_sha": "d75c27c485b80fa2c3cdea397630da7152a1b905",
+      "local_snapshot_sha256": "015466821e0b9c3980c6de1c2bd768ca06db735fc8d697fe30f9cd8c7ac224ca",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md",
+      "upstream_git_blob_sha": "1ffd778c60a08680adcd648a5c5111b8cd5df1dd",
+      "local_snapshot_git_blob_sha": "1ffd778c60a08680adcd648a5c5111b8cd5df1dd",
+      "local_snapshot_sha256": "fb0fd87d96ddacc4025cba1b3d5daf6382a6ae3d7cd9c697fbbef5f2c689a963",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "AGENT.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/AGENT.md",
+      "upstream_git_blob_sha": "a3c8b9cc06d66ae783b0c398cfae97e48879182f",
+      "local_snapshot_git_blob_sha": "a3c8b9cc06d66ae783b0c398cfae97e48879182f",
+      "local_snapshot_sha256": "df6188cc331992038b8ba07ef1fbf33aea091307a097647e4def3f6470684577",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "docs/problem.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/docs/problem.md",
+      "upstream_git_blob_sha": "ce2c3bfbb6d18ce60565ed77769ff31c15de5109",
+      "local_snapshot_git_blob_sha": "ce2c3bfbb6d18ce60565ed77769ff31c15de5109",
+      "local_snapshot_sha256": "57402e2b8a3e537e79ce55c6ed9ba8c80758d01e7c60e1552bc263e9a1c7446e",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/status.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/status.md",
+      "upstream_git_blob_sha": "38d76d0a6680b23fa8a14a8b480f0f0e9316cd64",
+      "local_snapshot_git_blob_sha": "38d76d0a6680b23fa8a14a8b480f0f0e9316cd64",
+      "local_snapshot_sha256": "036a0ffdbc2ddb9394d92d1afb0ebb854825ac3bbed1cbdafa3440bf286f7663",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "proof/BLOCKER.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/proof/BLOCKER.md",
+      "upstream_git_blob_sha": "c77ef3c1a3fab4be08c9d46fdcc504a10fe7c51b",
+      "local_snapshot_git_blob_sha": "c77ef3c1a3fab4be08c9d46fdcc504a10fe7c51b",
+      "local_snapshot_sha256": "82cd6be1545f4ecb28be17a7eadb82e5bcc6526b86166a046093ee1cd5f45844",
+      "local_snapshot_matches_upstream_blob": true,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md",
+      "upstream_git_blob_sha": "d15f725d7807b0cc5c1699967922e9ceabfd7ede",
+      "local_snapshot_git_blob_sha": "11c94fe5c4ace31fad9ea24b275969257eb4d821",
+      "local_snapshot_sha256": "9c3d517d118268e51198c8917cd8adc9b59723a63cbca8400a55b4f825129fba",
+      "local_snapshot_matches_upstream_blob": false,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/natural-rational-kernel-20261018/REPORT_READABLE_ZH.md",
+      "upstream_git_blob_sha": "b47886f73c7c3fd242a2c2b2913a1fc9abd5fc64",
+      "local_snapshot_git_blob_sha": "2e3c9d6cc3a43104a6b4f0f8febd8d180837ca02",
+      "local_snapshot_sha256": "20427537d14219733e27a2a77c3604b77c46f8f7e70d8b252e986ea6b864e2c2",
+      "local_snapshot_matches_upstream_blob": false,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    },
+    {
+      "path": "research/routes/mellin-constructions.md",
+      "url": "https://github.com/proffitteoy/Lobachevsky/blob/c1415b65b05e3f5e670587fd0ad5226419b377ad/research/routes/mellin-constructions.md",
+      "upstream_git_blob_sha": "4a6551531e5ab78b3225175c0556efacdf0f0c9c",
+      "local_snapshot_git_blob_sha": "56a553d644feec0b782796fc01e3a3dc9aa3ed42",
+      "local_snapshot_sha256": "2582576b90efff1c4efae3677a3b88895bcae1fc6a68341067c5386440696681",
+      "local_snapshot_matches_upstream_blob": false,
+      "archive_representation": "reference metadata; view source through the pinned URL"
+    }
+  ],
+  "scope": "Pinned source provenance; a local encoding-normalized snapshot is not automatically asserted byte-identical.",
+  "external_comparison": {
+    "repository": "https://github.com/openai/math",
+    "scope": "Exploratory Catalan comparison only; no externally supplied manuscript is embedded and no local Lean build is claimed."
+  }
+}

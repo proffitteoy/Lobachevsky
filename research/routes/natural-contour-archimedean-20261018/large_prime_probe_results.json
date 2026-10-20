@@ -1,0 +1,4557 @@
+{
+  "scope": "Finite exact local residue-field ranks only; not a rational-period relation test.",
+  "results": [
+    {
+      "n": 20,
+      "direction_ab": [
+        10,
+        -24
+      ],
+      "large_prime_upper_coefficient": 17.200195222853775,
+      "rank_improved_upper_coefficient": 17.200195222853775,
+      "units": 41,
+      "primes": 41,
+      "rows": [
+        {
+          "p": 23,
+          "head": 2,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 72,
+          "rank_improved_cost_exponent": 72
+        },
+        {
+          "p": 29,
+          "head": 3,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 68,
+          "rank_improved_cost_exponent": 68
+        },
+        {
+          "p": 31,
+          "head": 3,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 68,
+          "rank_improved_cost_exponent": 68
+        },
+        {
+          "p": 37,
+          "head": 4,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 41,
+          "head": 4,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 43,
+          "head": 4,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 47,
+          "head": 4,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 53,
+          "head": 5,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 60,
+          "rank_improved_cost_exponent": 60
+        },
+        {
+          "p": 59,
+          "head": 5,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 60,
+          "rank_improved_cost_exponent": 60
+        },
+        {
+          "p": 61,
+          "head": 6,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 56,
+          "rank_improved_cost_exponent": 56
+        },
+        {
+          "p": 67,
+          "head": 6,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 56,
+          "rank_improved_cost_exponent": 56
+        },
+        {
+          "p": 71,
+          "head": 6,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 56,
+          "rank_improved_cost_exponent": 56
+        },
+        {
+          "p": 73,
+          "head": 7,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 52,
+          "rank_improved_cost_exponent": 52
+        },
+        {
+          "p": 79,
+          "head": 7,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 52,
+          "rank_improved_cost_exponent": 52
+        },
+        {
+          "p": 83,
+          "head": 7,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 52,
+          "rank_improved_cost_exponent": 52
+        },
+        {
+          "p": 89,
+          "head": 8,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 48,
+          "rank_improved_cost_exponent": 48
+        },
+        {
+          "p": 97,
+          "head": 9,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 101,
+          "head": 9,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 103,
+          "head": 9,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 107,
+          "head": 9,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 109,
+          "head": 10,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 40,
+          "rank_improved_cost_exponent": 40
+        },
+        {
+          "p": 113,
+          "head": 10,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 40,
+          "rank_improved_cost_exponent": 40
+        },
+        {
+          "p": 127,
+          "head": 11,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 36,
+          "rank_improved_cost_exponent": 36
+        },
+        {
+          "p": 131,
+          "head": 11,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 36,
+          "rank_improved_cost_exponent": 36
+        },
+        {
+          "p": 137,
+          "head": 12,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 139,
+          "head": 12,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 149,
+          "head": 13,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 28,
+          "rank_improved_cost_exponent": 28
+        },
+        {
+          "p": 151,
+          "head": 13,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 28,
+          "rank_improved_cost_exponent": 28
+        },
+        {
+          "p": 157,
+          "head": 14,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 163,
+          "head": 14,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 167,
+          "head": 14,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 173,
+          "head": 15,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 20,
+          "rank_improved_cost_exponent": 20
+        },
+        {
+          "p": 179,
+          "head": 15,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 20,
+          "rank_improved_cost_exponent": 20
+        },
+        {
+          "p": 181,
+          "head": 16,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 16,
+          "rank_improved_cost_exponent": 16
+        },
+        {
+          "p": 191,
+          "head": 16,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 16,
+          "rank_improved_cost_exponent": 16
+        },
+        {
+          "p": 193,
+          "head": 17,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 12,
+          "rank_improved_cost_exponent": 12
+        },
+        {
+          "p": 197,
+          "head": 17,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 12,
+          "rank_improved_cost_exponent": 12
+        },
+        {
+          "p": 199,
+          "head": 17,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 12,
+          "rank_improved_cost_exponent": 12
+        },
+        {
+          "p": 211,
+          "head": 18,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 8,
+          "rank_improved_cost_exponent": 8
+        },
+        {
+          "p": 223,
+          "head": 19,
+          "ranks": [
+            [
+              2,
+              20
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        },
+        {
+          "p": 227,
+          "head": 19,
+          "ranks": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              20
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        }
+      ],
+      "seconds": 0.017053776000466314
+    },
+    {
+      "n": 40,
+      "direction_ab": [
+        10,
+        -24
+      ],
+      "large_prime_upper_coefficient": 18.671633232552214,
+      "rank_improved_upper_coefficient": 18.671633232552214,
+      "units": 79,
+      "primes": 79,
+      "rows": [
+        {
+          "p": 41,
+          "head": 4,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 144,
+          "rank_improved_cost_exponent": 144
+        },
+        {
+          "p": 43,
+          "head": 4,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 144,
+          "rank_improved_cost_exponent": 144
+        },
+        {
+          "p": 47,
+          "head": 4,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 144,
+          "rank_improved_cost_exponent": 144
+        },
+        {
+          "p": 53,
+          "head": 5,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 140,
+          "rank_improved_cost_exponent": 140
+        },
+        {
+          "p": 59,
+          "head": 5,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 140,
+          "rank_improved_cost_exponent": 140
+        },
+        {
+          "p": 61,
+          "head": 6,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 136,
+          "rank_improved_cost_exponent": 136
+        },
+        {
+          "p": 67,
+          "head": 6,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 136,
+          "rank_improved_cost_exponent": 136
+        },
+        {
+          "p": 71,
+          "head": 6,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 136,
+          "rank_improved_cost_exponent": 136
+        },
+        {
+          "p": 73,
+          "head": 7,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 132,
+          "rank_improved_cost_exponent": 132
+        },
+        {
+          "p": 79,
+          "head": 7,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 132,
+          "rank_improved_cost_exponent": 132
+        },
+        {
+          "p": 83,
+          "head": 7,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 132,
+          "rank_improved_cost_exponent": 132
+        },
+        {
+          "p": 89,
+          "head": 8,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 128,
+          "rank_improved_cost_exponent": 128
+        },
+        {
+          "p": 97,
+          "head": 9,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 124,
+          "rank_improved_cost_exponent": 124
+        },
+        {
+          "p": 101,
+          "head": 9,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 124,
+          "rank_improved_cost_exponent": 124
+        },
+        {
+          "p": 103,
+          "head": 9,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 124,
+          "rank_improved_cost_exponent": 124
+        },
+        {
+          "p": 107,
+          "head": 9,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 124,
+          "rank_improved_cost_exponent": 124
+        },
+        {
+          "p": 109,
+          "head": 10,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 120,
+          "rank_improved_cost_exponent": 120
+        },
+        {
+          "p": 113,
+          "head": 10,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 120,
+          "rank_improved_cost_exponent": 120
+        },
+        {
+          "p": 127,
+          "head": 11,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 116,
+          "rank_improved_cost_exponent": 116
+        },
+        {
+          "p": 131,
+          "head": 11,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 116,
+          "rank_improved_cost_exponent": 116
+        },
+        {
+          "p": 137,
+          "head": 12,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 112,
+          "rank_improved_cost_exponent": 112
+        },
+        {
+          "p": 139,
+          "head": 12,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 112,
+          "rank_improved_cost_exponent": 112
+        },
+        {
+          "p": 149,
+          "head": 13,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 108,
+          "rank_improved_cost_exponent": 108
+        },
+        {
+          "p": 151,
+          "head": 13,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 108,
+          "rank_improved_cost_exponent": 108
+        },
+        {
+          "p": 157,
+          "head": 14,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 104,
+          "rank_improved_cost_exponent": 104
+        },
+        {
+          "p": 163,
+          "head": 14,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 104,
+          "rank_improved_cost_exponent": 104
+        },
+        {
+          "p": 167,
+          "head": 14,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 104,
+          "rank_improved_cost_exponent": 104
+        },
+        {
+          "p": 173,
+          "head": 15,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 100,
+          "rank_improved_cost_exponent": 100
+        },
+        {
+          "p": 179,
+          "head": 15,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 100,
+          "rank_improved_cost_exponent": 100
+        },
+        {
+          "p": 181,
+          "head": 16,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 96,
+          "rank_improved_cost_exponent": 96
+        },
+        {
+          "p": 191,
+          "head": 16,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 96,
+          "rank_improved_cost_exponent": 96
+        },
+        {
+          "p": 193,
+          "head": 17,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 92,
+          "rank_improved_cost_exponent": 92
+        },
+        {
+          "p": 197,
+          "head": 17,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 92,
+          "rank_improved_cost_exponent": 92
+        },
+        {
+          "p": 199,
+          "head": 17,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 92,
+          "rank_improved_cost_exponent": 92
+        },
+        {
+          "p": 211,
+          "head": 18,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 88,
+          "rank_improved_cost_exponent": 88
+        },
+        {
+          "p": 223,
+          "head": 19,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 84,
+          "rank_improved_cost_exponent": 84
+        },
+        {
+          "p": 227,
+          "head": 19,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 84,
+          "rank_improved_cost_exponent": 84
+        },
+        {
+          "p": 229,
+          "head": 20,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 80,
+          "rank_improved_cost_exponent": 80
+        },
+        {
+          "p": 233,
+          "head": 20,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 80,
+          "rank_improved_cost_exponent": 80
+        },
+        {
+          "p": 239,
+          "head": 20,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 80,
+          "rank_improved_cost_exponent": 80
+        },
+        {
+          "p": 241,
+          "head": 21,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 76,
+          "rank_improved_cost_exponent": 76
+        },
+        {
+          "p": 251,
+          "head": 21,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 76,
+          "rank_improved_cost_exponent": 76
+        },
+        {
+          "p": 257,
+          "head": 22,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 72,
+          "rank_improved_cost_exponent": 72
+        },
+        {
+          "p": 263,
+          "head": 22,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 72,
+          "rank_improved_cost_exponent": 72
+        },
+        {
+          "p": 269,
+          "head": 23,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 68,
+          "rank_improved_cost_exponent": 68
+        },
+        {
+          "p": 271,
+          "head": 23,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 68,
+          "rank_improved_cost_exponent": 68
+        },
+        {
+          "p": 277,
+          "head": 24,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 281,
+          "head": 24,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 283,
+          "head": 24,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 293,
+          "head": 25,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 60,
+          "rank_improved_cost_exponent": 60
+        },
+        {
+          "p": 307,
+          "head": 26,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 56,
+          "rank_improved_cost_exponent": 56
+        },
+        {
+          "p": 311,
+          "head": 26,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 56,
+          "rank_improved_cost_exponent": 56
+        },
+        {
+          "p": 313,
+          "head": 27,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 52,
+          "rank_improved_cost_exponent": 52
+        },
+        {
+          "p": 317,
+          "head": 27,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 52,
+          "rank_improved_cost_exponent": 52
+        },
+        {
+          "p": 331,
+          "head": 28,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 48,
+          "rank_improved_cost_exponent": 48
+        },
+        {
+          "p": 337,
+          "head": 29,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 347,
+          "head": 29,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 349,
+          "head": 30,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 40,
+          "rank_improved_cost_exponent": 40
+        },
+        {
+          "p": 353,
+          "head": 30,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 40,
+          "rank_improved_cost_exponent": 40
+        },
+        {
+          "p": 359,
+          "head": 30,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 40,
+          "rank_improved_cost_exponent": 40
+        },
+        {
+          "p": 367,
+          "head": 31,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 36,
+          "rank_improved_cost_exponent": 36
+        },
+        {
+          "p": 373,
+          "head": 32,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 379,
+          "head": 32,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 383,
+          "head": 32,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 389,
+          "head": 33,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 28,
+          "rank_improved_cost_exponent": 28
+        },
+        {
+          "p": 397,
+          "head": 34,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 401,
+          "head": 34,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 409,
+          "head": 35,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 20,
+          "rank_improved_cost_exponent": 20
+        },
+        {
+          "p": 419,
+          "head": 35,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 20,
+          "rank_improved_cost_exponent": 20
+        },
+        {
+          "p": 421,
+          "head": 36,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 16,
+          "rank_improved_cost_exponent": 16
+        },
+        {
+          "p": 431,
+          "head": 36,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 16,
+          "rank_improved_cost_exponent": 16
+        },
+        {
+          "p": 433,
+          "head": 37,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 12,
+          "rank_improved_cost_exponent": 12
+        },
+        {
+          "p": 439,
+          "head": 37,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 12,
+          "rank_improved_cost_exponent": 12
+        },
+        {
+          "p": 443,
+          "head": 37,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 12,
+          "rank_improved_cost_exponent": 12
+        },
+        {
+          "p": 449,
+          "head": 38,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 8,
+          "rank_improved_cost_exponent": 8
+        },
+        {
+          "p": 457,
+          "head": 39,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        },
+        {
+          "p": 461,
+          "head": 39,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        },
+        {
+          "p": 463,
+          "head": 39,
+          "ranks": [
+            [
+              2,
+              40
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        },
+        {
+          "p": 467,
+          "head": 39,
+          "ranks": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        }
+      ],
+      "seconds": 0.13177402299970709
+    },
+    {
+      "n": 80,
+      "direction_ab": [
+        10,
+        -24
+      ],
+      "large_prime_upper_coefficient": 19.0100130539414,
+      "rank_improved_upper_coefficient": 19.0100130539414,
+      "units": 139,
+      "primes": 139,
+      "rows": [
+        {
+          "p": 83,
+          "head": 7,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 292,
+          "rank_improved_cost_exponent": 292
+        },
+        {
+          "p": 89,
+          "head": 8,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 288,
+          "rank_improved_cost_exponent": 288
+        },
+        {
+          "p": 97,
+          "head": 9,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 284,
+          "rank_improved_cost_exponent": 284
+        },
+        {
+          "p": 101,
+          "head": 9,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 284,
+          "rank_improved_cost_exponent": 284
+        },
+        {
+          "p": 103,
+          "head": 9,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 284,
+          "rank_improved_cost_exponent": 284
+        },
+        {
+          "p": 107,
+          "head": 9,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 284,
+          "rank_improved_cost_exponent": 284
+        },
+        {
+          "p": 109,
+          "head": 10,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 280,
+          "rank_improved_cost_exponent": 280
+        },
+        {
+          "p": 113,
+          "head": 10,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 280,
+          "rank_improved_cost_exponent": 280
+        },
+        {
+          "p": 127,
+          "head": 11,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 276,
+          "rank_improved_cost_exponent": 276
+        },
+        {
+          "p": 131,
+          "head": 11,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 276,
+          "rank_improved_cost_exponent": 276
+        },
+        {
+          "p": 137,
+          "head": 12,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 272,
+          "rank_improved_cost_exponent": 272
+        },
+        {
+          "p": 139,
+          "head": 12,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 272,
+          "rank_improved_cost_exponent": 272
+        },
+        {
+          "p": 149,
+          "head": 13,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 268,
+          "rank_improved_cost_exponent": 268
+        },
+        {
+          "p": 151,
+          "head": 13,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 268,
+          "rank_improved_cost_exponent": 268
+        },
+        {
+          "p": 157,
+          "head": 14,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 264,
+          "rank_improved_cost_exponent": 264
+        },
+        {
+          "p": 163,
+          "head": 14,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 264,
+          "rank_improved_cost_exponent": 264
+        },
+        {
+          "p": 167,
+          "head": 14,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 264,
+          "rank_improved_cost_exponent": 264
+        },
+        {
+          "p": 173,
+          "head": 15,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 260,
+          "rank_improved_cost_exponent": 260
+        },
+        {
+          "p": 179,
+          "head": 15,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 260,
+          "rank_improved_cost_exponent": 260
+        },
+        {
+          "p": 181,
+          "head": 16,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 256,
+          "rank_improved_cost_exponent": 256
+        },
+        {
+          "p": 191,
+          "head": 16,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 256,
+          "rank_improved_cost_exponent": 256
+        },
+        {
+          "p": 193,
+          "head": 17,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 252,
+          "rank_improved_cost_exponent": 252
+        },
+        {
+          "p": 197,
+          "head": 17,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 252,
+          "rank_improved_cost_exponent": 252
+        },
+        {
+          "p": 199,
+          "head": 17,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 252,
+          "rank_improved_cost_exponent": 252
+        },
+        {
+          "p": 211,
+          "head": 18,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 248,
+          "rank_improved_cost_exponent": 248
+        },
+        {
+          "p": 223,
+          "head": 19,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 244,
+          "rank_improved_cost_exponent": 244
+        },
+        {
+          "p": 227,
+          "head": 19,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 244,
+          "rank_improved_cost_exponent": 244
+        },
+        {
+          "p": 229,
+          "head": 20,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 240,
+          "rank_improved_cost_exponent": 240
+        },
+        {
+          "p": 233,
+          "head": 20,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 240,
+          "rank_improved_cost_exponent": 240
+        },
+        {
+          "p": 239,
+          "head": 20,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 240,
+          "rank_improved_cost_exponent": 240
+        },
+        {
+          "p": 241,
+          "head": 21,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 236,
+          "rank_improved_cost_exponent": 236
+        },
+        {
+          "p": 251,
+          "head": 21,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 236,
+          "rank_improved_cost_exponent": 236
+        },
+        {
+          "p": 257,
+          "head": 22,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 232,
+          "rank_improved_cost_exponent": 232
+        },
+        {
+          "p": 263,
+          "head": 22,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 232,
+          "rank_improved_cost_exponent": 232
+        },
+        {
+          "p": 269,
+          "head": 23,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 228,
+          "rank_improved_cost_exponent": 228
+        },
+        {
+          "p": 271,
+          "head": 23,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 228,
+          "rank_improved_cost_exponent": 228
+        },
+        {
+          "p": 277,
+          "head": 24,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 224,
+          "rank_improved_cost_exponent": 224
+        },
+        {
+          "p": 281,
+          "head": 24,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 224,
+          "rank_improved_cost_exponent": 224
+        },
+        {
+          "p": 283,
+          "head": 24,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 224,
+          "rank_improved_cost_exponent": 224
+        },
+        {
+          "p": 293,
+          "head": 25,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 220,
+          "rank_improved_cost_exponent": 220
+        },
+        {
+          "p": 307,
+          "head": 26,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 216,
+          "rank_improved_cost_exponent": 216
+        },
+        {
+          "p": 311,
+          "head": 26,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 216,
+          "rank_improved_cost_exponent": 216
+        },
+        {
+          "p": 313,
+          "head": 27,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 212,
+          "rank_improved_cost_exponent": 212
+        },
+        {
+          "p": 317,
+          "head": 27,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 212,
+          "rank_improved_cost_exponent": 212
+        },
+        {
+          "p": 331,
+          "head": 28,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 208,
+          "rank_improved_cost_exponent": 208
+        },
+        {
+          "p": 337,
+          "head": 29,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 204,
+          "rank_improved_cost_exponent": 204
+        },
+        {
+          "p": 347,
+          "head": 29,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 204,
+          "rank_improved_cost_exponent": 204
+        },
+        {
+          "p": 349,
+          "head": 30,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 200,
+          "rank_improved_cost_exponent": 200
+        },
+        {
+          "p": 353,
+          "head": 30,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 200,
+          "rank_improved_cost_exponent": 200
+        },
+        {
+          "p": 359,
+          "head": 30,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 200,
+          "rank_improved_cost_exponent": 200
+        },
+        {
+          "p": 367,
+          "head": 31,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 196,
+          "rank_improved_cost_exponent": 196
+        },
+        {
+          "p": 373,
+          "head": 32,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 192,
+          "rank_improved_cost_exponent": 192
+        },
+        {
+          "p": 379,
+          "head": 32,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 192,
+          "rank_improved_cost_exponent": 192
+        },
+        {
+          "p": 383,
+          "head": 32,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 192,
+          "rank_improved_cost_exponent": 192
+        },
+        {
+          "p": 389,
+          "head": 33,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 188,
+          "rank_improved_cost_exponent": 188
+        },
+        {
+          "p": 397,
+          "head": 34,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 184,
+          "rank_improved_cost_exponent": 184
+        },
+        {
+          "p": 401,
+          "head": 34,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 184,
+          "rank_improved_cost_exponent": 184
+        },
+        {
+          "p": 409,
+          "head": 35,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 180,
+          "rank_improved_cost_exponent": 180
+        },
+        {
+          "p": 419,
+          "head": 35,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 180,
+          "rank_improved_cost_exponent": 180
+        },
+        {
+          "p": 421,
+          "head": 36,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 176,
+          "rank_improved_cost_exponent": 176
+        },
+        {
+          "p": 431,
+          "head": 36,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 176,
+          "rank_improved_cost_exponent": 176
+        },
+        {
+          "p": 433,
+          "head": 37,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 172,
+          "rank_improved_cost_exponent": 172
+        },
+        {
+          "p": 439,
+          "head": 37,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 172,
+          "rank_improved_cost_exponent": 172
+        },
+        {
+          "p": 443,
+          "head": 37,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 172,
+          "rank_improved_cost_exponent": 172
+        },
+        {
+          "p": 449,
+          "head": 38,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 168,
+          "rank_improved_cost_exponent": 168
+        },
+        {
+          "p": 457,
+          "head": 39,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 164,
+          "rank_improved_cost_exponent": 164
+        },
+        {
+          "p": 461,
+          "head": 39,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 164,
+          "rank_improved_cost_exponent": 164
+        },
+        {
+          "p": 463,
+          "head": 39,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 164,
+          "rank_improved_cost_exponent": 164
+        },
+        {
+          "p": 467,
+          "head": 39,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 164,
+          "rank_improved_cost_exponent": 164
+        },
+        {
+          "p": 479,
+          "head": 40,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 160,
+          "rank_improved_cost_exponent": 160
+        },
+        {
+          "p": 487,
+          "head": 41,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 156,
+          "rank_improved_cost_exponent": 156
+        },
+        {
+          "p": 491,
+          "head": 41,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 156,
+          "rank_improved_cost_exponent": 156
+        },
+        {
+          "p": 499,
+          "head": 42,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 152,
+          "rank_improved_cost_exponent": 152
+        },
+        {
+          "p": 503,
+          "head": 42,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 152,
+          "rank_improved_cost_exponent": 152
+        },
+        {
+          "p": 509,
+          "head": 43,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 148,
+          "rank_improved_cost_exponent": 148
+        },
+        {
+          "p": 521,
+          "head": 44,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 144,
+          "rank_improved_cost_exponent": 144
+        },
+        {
+          "p": 523,
+          "head": 44,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 144,
+          "rank_improved_cost_exponent": 144
+        },
+        {
+          "p": 541,
+          "head": 46,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 136,
+          "rank_improved_cost_exponent": 136
+        },
+        {
+          "p": 547,
+          "head": 46,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 136,
+          "rank_improved_cost_exponent": 136
+        },
+        {
+          "p": 557,
+          "head": 47,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 132,
+          "rank_improved_cost_exponent": 132
+        },
+        {
+          "p": 563,
+          "head": 47,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 132,
+          "rank_improved_cost_exponent": 132
+        },
+        {
+          "p": 569,
+          "head": 48,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 128,
+          "rank_improved_cost_exponent": 128
+        },
+        {
+          "p": 571,
+          "head": 48,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 128,
+          "rank_improved_cost_exponent": 128
+        },
+        {
+          "p": 577,
+          "head": 49,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 124,
+          "rank_improved_cost_exponent": 124
+        },
+        {
+          "p": 587,
+          "head": 49,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 124,
+          "rank_improved_cost_exponent": 124
+        },
+        {
+          "p": 593,
+          "head": 50,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 120,
+          "rank_improved_cost_exponent": 120
+        },
+        {
+          "p": 599,
+          "head": 50,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 120,
+          "rank_improved_cost_exponent": 120
+        },
+        {
+          "p": 601,
+          "head": 51,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 116,
+          "rank_improved_cost_exponent": 116
+        },
+        {
+          "p": 607,
+          "head": 51,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 116,
+          "rank_improved_cost_exponent": 116
+        },
+        {
+          "p": 613,
+          "head": 52,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 112,
+          "rank_improved_cost_exponent": 112
+        },
+        {
+          "p": 617,
+          "head": 52,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 112,
+          "rank_improved_cost_exponent": 112
+        },
+        {
+          "p": 619,
+          "head": 52,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 112,
+          "rank_improved_cost_exponent": 112
+        },
+        {
+          "p": 631,
+          "head": 53,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 108,
+          "rank_improved_cost_exponent": 108
+        },
+        {
+          "p": 641,
+          "head": 54,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 104,
+          "rank_improved_cost_exponent": 104
+        },
+        {
+          "p": 643,
+          "head": 54,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 104,
+          "rank_improved_cost_exponent": 104
+        },
+        {
+          "p": 647,
+          "head": 54,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 104,
+          "rank_improved_cost_exponent": 104
+        },
+        {
+          "p": 653,
+          "head": 55,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 100,
+          "rank_improved_cost_exponent": 100
+        },
+        {
+          "p": 659,
+          "head": 55,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 100,
+          "rank_improved_cost_exponent": 100
+        },
+        {
+          "p": 661,
+          "head": 56,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 96,
+          "rank_improved_cost_exponent": 96
+        },
+        {
+          "p": 673,
+          "head": 57,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 92,
+          "rank_improved_cost_exponent": 92
+        },
+        {
+          "p": 677,
+          "head": 57,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 92,
+          "rank_improved_cost_exponent": 92
+        },
+        {
+          "p": 683,
+          "head": 57,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 92,
+          "rank_improved_cost_exponent": 92
+        },
+        {
+          "p": 691,
+          "head": 58,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 88,
+          "rank_improved_cost_exponent": 88
+        },
+        {
+          "p": 701,
+          "head": 59,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 84,
+          "rank_improved_cost_exponent": 84
+        },
+        {
+          "p": 709,
+          "head": 60,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 80,
+          "rank_improved_cost_exponent": 80
+        },
+        {
+          "p": 719,
+          "head": 60,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 80,
+          "rank_improved_cost_exponent": 80
+        },
+        {
+          "p": 727,
+          "head": 61,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 76,
+          "rank_improved_cost_exponent": 76
+        },
+        {
+          "p": 733,
+          "head": 62,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 72,
+          "rank_improved_cost_exponent": 72
+        },
+        {
+          "p": 739,
+          "head": 62,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 72,
+          "rank_improved_cost_exponent": 72
+        },
+        {
+          "p": 743,
+          "head": 62,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 72,
+          "rank_improved_cost_exponent": 72
+        },
+        {
+          "p": 751,
+          "head": 63,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 68,
+          "rank_improved_cost_exponent": 68
+        },
+        {
+          "p": 757,
+          "head": 64,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 761,
+          "head": 64,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 64,
+          "rank_improved_cost_exponent": 64
+        },
+        {
+          "p": 769,
+          "head": 65,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 60,
+          "rank_improved_cost_exponent": 60
+        },
+        {
+          "p": 773,
+          "head": 65,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 60,
+          "rank_improved_cost_exponent": 60
+        },
+        {
+          "p": 787,
+          "head": 66,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 56,
+          "rank_improved_cost_exponent": 56
+        },
+        {
+          "p": 797,
+          "head": 67,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 52,
+          "rank_improved_cost_exponent": 52
+        },
+        {
+          "p": 809,
+          "head": 68,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 48,
+          "rank_improved_cost_exponent": 48
+        },
+        {
+          "p": 811,
+          "head": 68,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 48,
+          "rank_improved_cost_exponent": 48
+        },
+        {
+          "p": 821,
+          "head": 69,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 823,
+          "head": 69,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 827,
+          "head": 69,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 44,
+          "rank_improved_cost_exponent": 44
+        },
+        {
+          "p": 829,
+          "head": 70,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 40,
+          "rank_improved_cost_exponent": 40
+        },
+        {
+          "p": 839,
+          "head": 70,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 40,
+          "rank_improved_cost_exponent": 40
+        },
+        {
+          "p": 853,
+          "head": 72,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 857,
+          "head": 72,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 859,
+          "head": 72,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 863,
+          "head": 72,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 32,
+          "rank_improved_cost_exponent": 32
+        },
+        {
+          "p": 877,
+          "head": 74,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 881,
+          "head": 74,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 883,
+          "head": 74,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 887,
+          "head": 74,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 24,
+          "rank_improved_cost_exponent": 24
+        },
+        {
+          "p": 907,
+          "head": 76,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 16,
+          "rank_improved_cost_exponent": 16
+        },
+        {
+          "p": 911,
+          "head": 76,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 16,
+          "rank_improved_cost_exponent": 16
+        },
+        {
+          "p": 919,
+          "head": 77,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 12,
+          "rank_improved_cost_exponent": 12
+        },
+        {
+          "p": 929,
+          "head": 78,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 8,
+          "rank_improved_cost_exponent": 8
+        },
+        {
+          "p": 937,
+          "head": 79,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        },
+        {
+          "p": 941,
+          "head": 79,
+          "ranks": [
+            [
+              2,
+              80
+            ]
+          ],
+          "nullities": [
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        },
+        {
+          "p": 947,
+          "head": 79,
+          "ranks": [
+            [
+              1,
+              80
+            ],
+            [
+              1,
+              80
+            ]
+          ],
+          "nullities": [
+            0,
+            0
+          ],
+          "max_cost_exponent": 4,
+          "rank_improved_cost_exponent": 4
+        }
+      ],
+      "seconds": 0.8471381409999594
+    }
+  ]
+}

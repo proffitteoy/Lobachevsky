@@ -1,0 +1,79 @@
+{
+  "algorithm": "exact rational polynomial quotient ring and complete Galois orbit",
+  "cases": [
+    {
+      "N": 4,
+      "n": 2,
+      "p": 3,
+      "q": [
+        1
+      ],
+      "status": "actual direction; no zero-period hypothesis",
+      "conductor": 48,
+      "ambient_real_degree": 8,
+      "epsilon": -1,
+      "normalized_2_valuation_Z": "1/2",
+      "weights": [
+        4,
+        -1
+      ],
+      "minimal_degree_Y": 8,
+      "Y_minimal_polynomial_constant_first": [
+        4,
+        12864,
+        20784,
+        -30784,
+        -44588,
+        672,
+        6424,
+        -224,
+        1
+      ],
+      "norm_L_Y_minus_one": "-34847",
+      "norm_L_Y_plus_one": "97",
+      "norm_L_Z_minus_one": "-3380159",
+      "square_identity_exact": true
+    },
+    {
+      "N": 6,
+      "n": 2,
+      "p": 5,
+      "q": [
+        1
+      ],
+      "status": "actual direction; no zero-period hypothesis",
+      "conductor": 120,
+      "ambient_real_degree": 16,
+      "epsilon": 1,
+      "normalized_2_valuation_Z": "0",
+      "weights": [
+        4,
+        -1
+      ],
+      "minimal_degree_Y": 16,
+      "Y_minimal_polynomial_constant_first": [
+        1,
+        -2059576,
+        122115378,
+        320897464,
+        -75334826293,
+        676391391240,
+        -2067684927788,
+        1990336598432,
+        757007392725,
+        -1337177745568,
+        -6705859628,
+        182231619720,
+        -28359163573,
+        -2046216296,
+        589465938,
+        -26312056,
+        1
+      ],
+      "norm_L_Y_minus_one": "89662370121",
+      "norm_L_Y_plus_one": "-2930393976599",
+      "norm_L_Z_minus_one": "-262746069330168550798479",
+      "square_identity_exact": true
+    }
+  ]
+}

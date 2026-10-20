@@ -1,0 +1,291 @@
+日期：2026-10-18。性质：独立本地推导；不宣称 Milnor 猜想已经证明。
+
+来源基线：锁定提交中的体积变换路线原报告，尤其 §§3.2--3.3、4.4--4.5。
+
+\hypertarget{ux5bf9ux65e2ux6709ux6574ux6027ux4e0eux975eux96f6ux6027ux7684ux5ba1ux67e5ux7ed3ux8bba}{%
+\subsection{1.
+对既有整性与非零性的审查结论}\label{ux5bf9ux65e2ux6709ux6574ux6027ux4e0eux975eux96f6ux6027ux7684ux5ba1ux67e5ux7ed3ux8bba}}
+
+逐项核对后，未发现如下论证存在实质缺口：
+
+\begin{itemize}
+\tightlist
+\item
+  §3.3 中系数尾部的主导项比较对全部采样阶数 \texttt{m≥1}
+  一致；其两个显式差恒等式右端严格正。
+\item
+  所有未消偶矩的严格负号来自相邻区间配对，并且完全齐次多项式的系数非负；它给出全部高阶尾和同号，因而得到独立于
+  \texttt{m} 的非零阈值。
+\item
+  偶数 \texttt{N} 和二次幂 \texttt{n} 保证所有活跃下标 \texttt{a} 与
+  \texttt{2nN}
+  互素；素数采样条件保证唯一的中央因子恢复基准采样，其余因子均为圆分单位。
+\item
+  基准有限处赋值由根的实际阶计算。二次幂 \texttt{n} 下仅有 \texttt{2}
+  处可能非零，且各素理想处符号相同；取原辅助数或其倒数即可整化。
+\item
+  较小环境域 \texttt{L=Q(ζ\_(2nNp))\^{}+}
+  合法，因为分子两正弦的乘积属于该域，分母属于
+  \texttt{Q(ζ\_(4n))\^{}+}，而 \texttt{N} 为偶数保证
+  \texttt{4n\ \textbar{}\ 2nNp}。
+\end{itemize}
+
+这里的整性结论适用于实际定义的辅助数，不依赖体积关系。非零结论则在指定关系
+\texttt{Ξ=0} 与阈值 \texttt{n≥L0} 下成立。两者使用同一固定整数方向
+\texttt{q}。
+
+单个位移因子 \texttt{α\_p(t)}
+在指定嵌入为正，但其余嵌入可变号。以下证明二次幂滤波后的整体有更强性质。
+
+\hypertarget{ux4e8cux6b21ux5e42ux672cux539fux6743ux7684ux7cbeux786e-2-ux8d4bux503c}{%
+\subsection{2. 二次幂本原权的精确 2
+赋值}\label{ux4e8cux6b21ux5e42ux672cux539fux6743ux7684ux7cbeux786e-2-ux8d4bux503c}}
+
+令 \texttt{n=2\^{}s}，\texttt{s≥1}。原文的有理求积权按节点
+\texttt{k/n}、\texttt{0≤k\textless{}n} 排列为
+
+\[
+v_k=\int_0^1\prod_{0\le h<n,\ h\ne k}
+\frac{n^2y^2-h^2}{k^2-h^2}\,dy.
+\]
+
+令 \texttt{Z\_(2)} 表示分母为奇数的有理数环。对
+\texttt{1≤h\textless{}n}，有 \texttt{n²/h²∈4Z\_(2)}。于是
+
+\[
+v_0=\int_0^1\prod_{h=1}^{n-1}
+\left(1-\frac{n^2}{h^2}y^2\right)dy
+\in1+4\mathbb Z_{(2)}.
+\]
+
+逐项积分只除以奇数，因此 \texttt{v\_2(v\_0)=0}。
+
+对 \texttt{1≤k\textless{}n}，把 Lagrange 基函数写为
+
+\[
+C_ky^2\prod_{1\le h<n,\ h\ne k}
+\left(1-\frac{n^2}{h^2}y^2\right),
+\qquad
+C_k=(-1)^{k+1}\frac{2n^2}{k^2}
+\frac{((n-1)!)^2}{(n-1-k)!(n-1+k)!}.
+\]
+
+除去 \texttt{C\_k} 后的积分属于 \texttt{1/3+4Z\_(2)}，所以它是
+\texttt{Z\_(2)} 的单位。又因为
+
+\[
+\frac{((n-1)!)^2}{(n-1-k)!(n-1+k)!}
+=\prod_{j=1}^k\frac{n-j}{n+j-1},
+\]
+
+当 \texttt{1≤j\textless{}n} 时 \texttt{v\_2(n-j)=v\_2(j)}；当
+\texttt{2≤j≤k} 时 \texttt{v\_2(n+j-1)=v\_2(j-1)}。故上述阶乘比的 2
+赋值恰为 \texttt{v\_2(k)-s}。因此
+
+\[
+v_2(v_k)=s+1-v_2(k)\ge2\qquad(1\le k<n).
+\]
+
+全部 \texttt{v\_k} 已经属于
+\texttt{Z\_(2)}。用正的最小公分母整化后，各权仍分别具有这些 2
+赋值；中央权为奇数，除去全部整数权的共同 gcd
+不改变这些赋值。将顺序反转，原文的本原权满足
+
+\[
+\boxed{
+v_2(w_n)=0,\qquad
+v_2(w_r)=s+1-v_2(r)\ge2\quad(1\le r<n),\qquad
+W=\sum_rw_r\in2\mathbb Z+1.
+}
+\]
+
+这里使用 \texttt{v\_2(n-r)=v\_2(r)}。特别地，\textbf{所有非中央权均被 4
+整除}。
+
+独立标准库程序 \texttt{weights.py} 已在 \texttt{n=1,2,4,8,16,32}
+精确复现该公式；这些有限计算只核对实现，以上论证覆盖全部 \texttt{s≥1}。
+
+\hypertarget{ux6574ux4e2aux4e8cux6b21ux5e42ux8f85ux52a9ux6570ux5168ux6b63}{%
+\subsection{3.
+整个二次幂辅助数全正}\label{ux6574ux4e2aux4e8cux6b21ux5e42ux8f85ux52a9ux6570ux5168ux6b63}}
+
+记 \texttt{A\_r=α\_p(r/(2n))}。对 \texttt{r\textless{}n}，\texttt{w\_r}
+为偶数，故每个实嵌入下
+\texttt{σ(A\_r)\^{}\{w\_r\}\textgreater{}0}。中央因子是原中点乘积
+
+\[
+A_n=\alpha_p
+=2^{-S}\prod_{a,k}
+\left(2-\zeta_{2Np}^{a(2k-1)}-\zeta_{2Np}^{-a(2k-1)}\right)^{aq_a}.
+\]
+
+每个括号在全部实嵌入均严格为正。因此对所有嵌入 \texttt{σ:L→R}，
+
+\[
+\sigma(\Gamma_{n-1,p})>0,\qquad \sigma(Z_{n,p})>0.
+\]
+
+这补齐了整个滤波乘积的全正性；不能把这一结论直接前置到单个位移因子上。
+
+\hypertarget{ux5e73ux65b9ux6839ux8f85ux52a9ux6570ux7684ux663eux5f0fux6784ux9020}{%
+\subsection{4.
+平方根辅助数的显式构造}\label{ux5e73ux65b9ux6839ux8f85ux52a9ux6570ux7684ux663eux5f0fux6784ux9020}}
+
+令 \texttt{M=2nNp}、\texttt{ζ=ζ\_M}。由于 \texttt{n≥2}、\texttt{N}
+为偶数，有 \texttt{4Np\ \textbar{}\ M} 及
+\texttt{8\ \textbar{}\ M}，所以
+
+\[
+2\sin\frac{\pi a(2k-1)}{2Np}
+=-\zeta^{M/4}\left(
+\zeta^{(n/2)a(2k-1)}-
+\zeta^{-(n/2)a(2k-1)}\right)\in L,
+\qquad
+\sqrt2=\zeta^{M/8}+\zeta^{-M/8}\in L.
+\]
+
+此处
+\texttt{ζ\^{}(M/4)=i}；所写表达式本身为实数，因此属于最大实子域。定义
+
+\[
+C_p=(\sqrt2)^{-S}\prod_aP_p(\theta_a)^{aq_a}\in L,
+\qquad C_p^2=\alpha_p.
+\]
+
+所有量在指定嵌入均取原定义下的正值。设 \texttt{ε∈\{1,-1\}}
+为原文整化所选符号，令
+
+\[
+\boxed{
+Y_{n,p}=\left(
+C_p^{w_n}\prod_{r=1}^{n-1}A_r^{w_r/2}
+\right)^\varepsilon\in L.
+}
+\]
+
+则有精确等式 \texttt{Y²=Z}，且指定嵌入中 \texttt{Y\textgreater{}0}。
+
+因为 \texttt{Z∈O\_L}，\texttt{Y} 满足首一整系数多项式
+\texttt{T²−Z}；由整性的传递性及 \texttt{O\_L} 的整闭性得
+\texttt{Y∈O\_L}。也可逐个有限处用 \texttt{2v\_P(Y)=v\_P(Z)≥0} 直接证明。
+
+在 \texttt{Ξ=0}、\texttt{n≥L0} 下，原文已有 \texttt{Z≠1}，因此
+\texttt{Y−1} 和 \texttt{Y+1} 都是非零代数整数。并且
+
+\[
+\log Y=\tfrac12\log Z,
+\qquad
+|Y-1|\le e^{\delta_{n,p}/2}-1,
+\qquad
+h(Y)=\tfrac12h(Z).
+\]
+
+由此获得作用于更小高度辅助数的合法判据
+
+\[
+1\le\left|N_{L/\mathbb Q}(Y-1)\right|
+\le\left(e^{\delta_{n,p}/2}-1\right)
+\prod_{\sigma\ne\mathrm{id}}|\sigma(Y)-1|.
+\]
+
+它使指定对数误差和绝对高度同时减半；\textbf{它本身没有证明全共轭乘积收缩}。
+
+\hypertarget{ux5e73ux65b9ux6839ux7684ux7b26ux53f7ux4e0eux5fc5ux987bux4fddux7559ux7684ux9650ux5236}{%
+\subsection{5.
+平方根的符号与必须保留的限制}\label{ux5e73ux65b9ux6839ux7684ux7b26ux53f7ux4e0eux5fc5ux987bux4fddux7559ux7684ux9650ux5236}}
+
+非中央权 \texttt{w\_r/2} 仍为偶数，而 \texttt{w\_n} 为奇数。因此
+
+\[
+\operatorname{sgn}\sigma(Y)=\operatorname{sgn}\sigma(C_p).
+\]
+
+\texttt{Y} 不自动全正。例如
+\texttt{N=4}、\texttt{n=2}、\texttt{p=3}、\texttt{q=(1)}
+满足全部采样条件。取 \texttt{L=Q(ζ\_48)\^{}+} 的自同构
+\texttt{ζ\_48↦ζ\_48\^{}\{25\}}。它固定
+\texttt{sqrt2}，并把中点乘积内的三个正弦分别变号，故把 \texttt{C\_p}
+变为 \texttt{−C\_p}。非中央项为实数偶次幂，所以该嵌入中
+\texttt{Y\textless{}0}，而指定嵌入中
+\texttt{Y\textgreater{}0}。本例的体积严格正，并未将它当作零关系。
+
+因此不能根据 \texttt{Z} 全正推出 \texttt{Y} 全正，也不能无条件使用
+\texttt{\textbar{}N(Y+1)\textbar{}≥2\^{}{[}L:Q{]}}。正确的因子分解是
+
+\[
+N(Z-1)=N(Y-1)N(Y+1),
+\]
+
+两项都是非零整数（在关系假设及非零阈值下）。它尚未给出与次数成比例的普遍额外收益。
+
+\hypertarget{ux7cbeux786eux5168ux8f68ux9053ux6838ux67e5ux5e73ux65b9ux6839ux4e0dux80fdux7edfux4e00ux964dux5230ux771fux5b50ux57df}{%
+\subsubsection{精确全轨道核查：平方根不能统一降到真子域}\label{ux7cbeux786eux5168ux8f68ux9053ux6838ux67e5ux5e73ux65b9ux6839ux4e0dux80fdux7edfux4e00ux964dux5230ux771fux5b50ux57df}}
+
+标准库程序 \texttt{exact\_square\_root.py}
+直接在有理圆分商环中构造全部实共轭，验证平方身份，并把完整轨道逐项相乘成最小多项式。结果见
+\texttt{exact-square-root-results.json}：
+
+\begin{longtable}[]{@{}llllrrrr@{}}
+\toprule\noalign{}
+N & n & p & q & \texttt{{[}L:Q{]}} & \texttt{{[}Q(Y):Q{]}} &
+\texttt{N\_L(Y−1)} & \texttt{N\_L(Y+1)} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+4 & 2 & 3 & (1) & 8 & 8 & −34847 & 97 \\
+6 & 2 & 5 & (1) & 16 & 16 & 89662370121 & −2930393976599 \\
+\end{longtable}
+
+例如第一例的精确最小多项式为
+
+\[
+X^8-224X^7+6424X^6+672X^5-44588X^4
+-30784X^3+20784X^2+12864X+4.
+\]
+
+这两例均有 \texttt{Q(Y)=L}，因此仅凭二次幂与素数采样条件，不能统一把
+\texttt{Y} 放到次数更小的域。此外第一例满足
+\texttt{\textbar{}N(Y+1)\textbar{}=97\textless{}256=2\^{}8}，直接否定此处无条件套用全正
+AM--GM
+下界的做法。这些实际方向的体积为正，不能把它们登记成关系假设下的数值证据。
+
+第一例还否定在固定实域中继续统一开平方的做法：若 \texttt{Z=T⁴} 且
+\texttt{T∈L}，由 \texttt{Y²=Z} 得 \texttt{Y=±T²}，所以 \texttt{Y}
+在全部实嵌入中符号必须相同，与上述符号变化矛盾。同理，它不能在任何全实扩域中变成四次幂。
+
+以上范数也均不被采样素数 \texttt{p}
+整除，因此这里没有对任意方向成立的额外 \texttt{p}
+因子。关系假设若能强制特殊同余，还需要独立证明；本次未建立这样的桥梁。
+
+\hypertarget{ux539fux6709ux9650ux5904ux516cux5f0fux7ed9ux51faux7684ux8865ux5145ux4fe1ux606f}{%
+\subsection{6.
+原有限处公式给出的补充信息}\label{ux539fux6709ux9650ux5904ux516cux5f0fux7ed9ux51faux7684ux8865ux5145ux4fe1ux606f}}
+
+记
+\texttt{c=ε\ S\ B\_2(n,N)≥0}、\texttt{d={[}L:Q{]}}。原文的逐素理想公式给
+
+\[
+v_{\mathfrak P}(Z)=e(\mathfrak P/2)c\quad(\mathfrak P\mid2),
+\qquad
+v_{\mathfrak P}(Y)=\tfrac12e(\mathfrak P/2)c,
+\]
+
+其余有限处均为零。因而
+
+\[
+|N(Z)|=2^{dc},\qquad |N(Y)|=2^{dc/2}.
+\]
+
+后一式还给精确兼容条件 \texttt{dc/2∈Z}。当
+\texttt{c\textgreater{}0}，\texttt{Y−1}、\texttt{Y+1} 在所有 \texttt{2}
+上素理想均为单位，故这两个整数范数都是奇数。\texttt{c=0} 时 \texttt{Y}
+为单位。仅凭这些信息仍无法控制其它实嵌入。
+
+\hypertarget{ux5f53ux524dux7ed3ux8bba}{%
+\subsection{7. 当前结论}\label{ux5f53ux524dux7ed3ux8bba}}
+
+既有增长阶非零性与整化链条通过本次独立审查。新增的是全部二次幂权的精确 2
+赋值、整个滤波乘积的全正性，以及同一环境域内实际代数整数平方根
+\texttt{Y}。完整猜想仍要求证明同一 \texttt{Y−1} 或 \texttt{Z−1}
+的全部实共轭净乘积严格小于 1；上述结论不提供这一步。

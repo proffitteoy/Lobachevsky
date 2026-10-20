@@ -1,0 +1,280 @@
+{
+  "date": "2026-10-20",
+  "python": "3.12.0rc3",
+  "executed_scope": "Five fully inspected standard-library checkers, run from an external restored copy. No bulk attachment execution.",
+  "runs": [
+    {
+      "script": "check_analytic.py",
+      "exit_code": 0,
+      "seconds": 0.203,
+      "result": {
+        "passed": true,
+        "chebyshev_orders": 8,
+        "rational_product_specializations": 24,
+        "arcsine_orders": 4,
+        "reference_cases": 9,
+        "C_enclosure": [
+          "148751/20000",
+          "743757/100000"
+        ]
+      }
+    },
+    {
+      "script": "check_arithmetic.py",
+      "exit_code": 0,
+      "seconds": 0.219,
+      "result": {
+        "shifted_inverse_and_det_cases": 60,
+        "positive_smith_mass_cases": [
+          [
+            8,
+            4,
+            41,
+            2,
+            16
+          ],
+          [
+            8,
+            5,
+            41,
+            4,
+            40
+          ],
+          [
+            12,
+            3,
+            37,
+            2,
+            12
+          ],
+          [
+            12,
+            4,
+            61,
+            2,
+            16
+          ],
+          [
+            12,
+            5,
+            61,
+            4,
+            40
+          ]
+        ],
+        "coupling_cases": 4,
+        "actual_regularizer_identity": "passed",
+        "actual_weight_branches": [
+          [
+            4,
+            61,
+            8,
+            40,
+            16
+          ],
+          [
+            4,
+            61,
+            53,
+            23,
+            16
+          ],
+          [
+            5,
+            73,
+            21,
+            6,
+            30
+          ],
+          [
+            5,
+            73,
+            52,
+            15,
+            30
+          ],
+          [
+            6,
+            97,
+            10,
+            84,
+            36
+          ],
+          [
+            6,
+            97,
+            87,
+            37,
+            36
+          ]
+        ]
+      }
+    },
+    {
+      "script": "check_displacement.py",
+      "exit_code": 0,
+      "seconds": 0.203,
+      "result": {
+        "weight_degree": 28,
+        "actual_cases": [
+          {
+            "n": 1,
+            "matrix_size": 1,
+            "displacement_rank": 0,
+            "entry_equalities": 2,
+            "block_equalities": 1
+          },
+          {
+            "n": 2,
+            "matrix_size": 4,
+            "displacement_rank": 2,
+            "entry_equalities": 32,
+            "block_equalities": 16
+          },
+          {
+            "n": 3,
+            "matrix_size": 9,
+            "displacement_rank": 4,
+            "entry_equalities": 162,
+            "block_equalities": 81
+          }
+        ],
+        "reference": {
+          "M": 12,
+          "n": 2,
+          "resonant_det": "27936/17850625",
+          "whole_det": "429981696/318644812890625",
+          "intermediate_prime": 97,
+          "whole_determinant_is_unit_at_97": true
+        },
+        "scope": "exact finite QA; no asymptotic scalar denominator bound"
+      }
+    },
+    {
+      "script": "audit_route8_contiguous_symbolic.py",
+      "exit_code": 0,
+      "seconds": 0.109,
+      "result": {
+        "ring": "Q[m,M,j]",
+        "parameter_substitutions": 0,
+        "cleared_denominator_wz_identity": true,
+        "even_coefficient_factor_identity": true,
+        "residual_coefficients": 0
+      }
+    },
+    {
+      "script": "audit_route8_final_exact.py",
+      "exit_code": 0,
+      "seconds": 0.109,
+      "result": {
+        "domain": "exact rational polynomial arithmetic and F_5",
+        "parameter_instance": {
+          "N": 12,
+          "m": 2,
+          "M": 1,
+          "external_point": 4
+        },
+        "parameter_scan": false,
+        "raw_inverse_identities": true,
+        "contiguous_identity_and_primitive_content": true,
+        "external_zero_and_exact_division": true,
+        "final_mod_5_polynomials": true,
+        "25_beta_mod_5": "sqrt(3)*(q1-q5)",
+        "5_is_inert": true,
+        "scope": "One exact local counterexample; no asymptotic claim and not in epsilon<=1/10."
+      }
+    }
+  ],
+  "nonexecuted": "All other research generators, large scans, interval transports and full scientific validators. Original evidence retained with original attribution.",
+  "static_and_reading_validation": {
+    "source_files_and_pr_checked": 307,
+    "source_records_restorable": 331,
+    "reading_views": 84,
+    "math_display_pairs_in_checked_surfaces": 4177,
+    "formula_spans_preserved_in_full_views": 18074,
+    "math_errors": [],
+    "links_checked": 2404,
+    "missing_links": [],
+    "anchor_findings": [],
+    "body_preservation_findings": [],
+    "explicit_old_anchor_losses": [],
+    "original_manifest_member_checks": [
+      {
+        "manifest": "natural-contour-archimedean-20261018/SHA256SUMS",
+        "checked": 22,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "natural-global-nonvanishing-20261018/CHECKSUMS.json",
+        "checked": 8,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "SHA256SUMS.json",
+        "checked": 29,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "Lobachevsky-route8/MANIFEST_ROUTE8.json",
+        "checked": 26,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "Lobachevsky-route8-continuation/MANIFEST_ROUTE8_CONTINUATION.json",
+        "checked": 42,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "previous/Rodrigues_route1_2026-10-18/SHA256SUMS.txt",
+        "checked": 16,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "route5-continuation-20261018/MANIFEST.json",
+        "checked": 33,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "route5-reproducible/SHA256SUMS.txt",
+        "checked": 39,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "route6_results_20261018/manifest.json",
+        "checked": 12,
+        "external_references_not_replayed": 0
+      },
+      {
+        "manifest": "research/routes/saturated-carry-20261018/MANIFEST.json",
+        "checked": 17,
+        "external_references_not_replayed": 0
+      }
+    ],
+    "original_manifest_mismatches": [],
+    "new_scientific_python_files_parsed_without_execution": 64,
+    "changed_existing_files": [
+      ".gitattributes",
+      "README.md",
+      "docs/research-main-direction-action.md",
+      "experiments/README.md",
+      "history/README.md",
+      "literature/README.md",
+      "research/methods-overview.md",
+      "research/status.md",
+      "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+      "research/structural-period/README.md"
+    ],
+    "main_blocker_and_user_original_unchanged": true,
+    "scope": "Selected incoming members, PR and changed reading surfaces. No global history audit or scientific full replay."
+  },
+  "root_cleanup": {
+    "status": "completed",
+    "date": "2026-10-20",
+    "root_files_deleted": 21,
+    "zip_files_deleted": 13,
+    "standalone_inputs_deleted": 8,
+    "bytes_removed": 17631597,
+    "required_evidence_retained": true,
+    "source_verification_and_external_no_zip_restoration_completed_before_deletion": true
+  }
+}

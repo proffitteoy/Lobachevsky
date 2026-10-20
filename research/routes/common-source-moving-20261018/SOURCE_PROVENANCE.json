@@ -1,0 +1,151 @@
+{
+  "created_utc_date": "2026-10-18",
+  "target": "Milnor conjecture B for Lobachevsky values at all reduced rational angles",
+  "route": 7,
+  "conjecture_proved": false,
+  "repository": {
+    "url": "https://github.com/proffitteoy/Lobachevsky",
+    "branch": "main",
+    "commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+    "commit_time_utc": "2026-10-18T03:53:09Z",
+    "commit_message": "10.18",
+    "remote_modified": false,
+    "main_rechecked_and_unchanged": true
+  },
+  "proof_status": "Mathematical arguments derived and cross-reviewed in this session; finite exact checks executed. Not a proof of Milnor B, not formalized, not externally peer-reviewed.",
+  "results": [
+    "All-N integral cyclotomic encoding and common weight-three Eisenstein/Apéry source",
+    "Exact target-cusp equivalence with the original relation, on the true finite-cover parameter",
+    "Exact rank of the original differential module relative to the algebraic source rank",
+    "Conditional common single-valued disk for the specified two-parabolic subgroup",
+    "Exact Green-function conformal-radius series with effective bounds",
+    "A failure theorem for the specified direct module plus maps plus pure-LCM array, not route 7 as a whole",
+    "All-N fixed-order Wronskian nonvanishing and three-LCM integrality",
+    "Unconditional finite-cusp completion, preserved finite jets, boundary-layer growth and an unavoidable new bad cusp",
+    "All-N Eichler-class injectivity and full independent affine translation monodromy",
+    "Exact relative Wronskian order 1+2r+dim_C span(C_ij), with finite modular-form rank certificates",
+    "Fixed holonomic PV rational functions on the old disk are polynomials in H_j and theta H_j over the algebraic source field",
+    "Actual shifted-prime denominator witnesses survive every fixed polynomial factor P(n); fixed mixed CDT interfaces (8.0.3)-(8.0.5) on the old maps cannot win",
+    "Sharp three-LCM Taylor-prefix denominator rate and actual O(p) nonzero moving Hankel",
+    "Complete finite cusp parts, twisted half-level cocycle, and integer same-level neutral repair for all 4-divisible N with an odd factor",
+    "Exact relation-specific sign and full local trace for H_(3d0)-3H_d0, plus an invertible rational/integer odd-to-even transfer",
+    "Actual fixed asymmetric cusp-packet contour retaining the original jet and cancelling all enclosed rational Pade pole residues",
+    "Gauss-Pade inverse-period rational functions have matching 2s jets and subexponential exp(O(sqrt(s))) boundary weights via a fixed-mass Jacobi resolvent",
+    "All-N actual one-LCM Hankel with s_p=t*p+1 and valuation -s_p at every prime ideal over sufficiently large good p",
+    "Explicit scalar row cleaner with log D_s=(3/(2t))*s^2+o(s^2) and a fully specified, still unproved, full-conjugate negative norm endpoint"
+  ],
+  "not_established": [
+    "General Milnor conjecture B",
+    "Propagation of one complex period relation to all number-field embeddings",
+    "The strict negative full-conjugate rate for the specific one-LCM Delta_p in ROUTE7_ONE_LCM_NORM_ENDPOINT_ZH.md, condition (A)",
+    "Any alternative unconditional global mechanism that closes the original conjecture"
+  ],
+  "verification": {
+    "universal_source": "22 exact Fraction regression groups; see EXACT_CHECKS.json",
+    "radius": "Rational enclosures plus 47988 finite word regressions; see RADIUS_BOUND_CHECKS.json",
+    "finite_completion": "12 exact prefix cases, 60 floating-point character factors, 44 floating-point finite Tate formulas and 4 boundary-layer scales; see FINITE_CUSP_CHECKS.json",
+    "scope": "Finite regressions do not prove infinite-quantifier statements; symbolic arguments are in the reports",
+    "adelic_acceleration": "7 exact rational/prime-field groups; ADELIC_ACCELERATION_CHECKS.json",
+    "fixed_pv_shifted_prime": "16 exact actual-x groups; PV_SHIFTED_PRIME_CHECKS.json",
+    "cofactor_rank": "4 exact nonzero integer minor certificates, through q order 72; COFACTOR_RANK_CHECKS.json",
+    "multicusp_exact": "1362 J/B2, 1240 B3 distribution, 392 additive cocycle, 588 twisted cocycle, and 120 same-level neutral directions; MULTICUSP_EXACT_CHECKS.json",
+    "signed_return": "24 even-return and 22 odd-transfer exact groups; SIGNED_RETURN_CHECKS.json",
+    "moving_pade_hankel": "3 exact Fraction groups, including actual size-8 and size-15 Hankel determinants and row integrality; MOVING_PADE_HANKEL_CHECKS.json",
+    "latest_report_review": "Separate audit of all-N transfer, trace constants, actual contour, Jacobi bound, one-LCM window, scalar norm factor and final threshold"
+  },
+  "primary_external_sources": [
+    {
+      "url": "https://dlmf.nist.gov/20.7",
+      "use": "Theta modular transformations"
+    },
+    {
+      "url": "https://dlmf.nist.gov/20.9",
+      "use": "Theta and elliptic-integral identities"
+    },
+    {
+      "url": "https://dlmf.nist.gov/23.15",
+      "use": "Lambda function normalization"
+    },
+    {
+      "url": "https://dlmf.nist.gov/25.15",
+      "use": "Classical Dirichlet L-function nonvanishing inputs"
+    },
+    {
+      "url": "https://dlmf.nist.gov/4.22",
+      "use": "Cotangent and cosecant partial fractions"
+    },
+    {
+      "url": "https://www.math.uchicago.edu/~fcale/papers/L2chi.pdf",
+      "use": "Arithmetic holonomy theorem and capped pure-LCM array; does not prove Milnor B"
+    },
+    {
+      "url": "https://math.berkeley.edu/~ytang/ICM.pdf",
+      "use": "Theorem 2.1 statement of the capped array"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0701572",
+      "use": "Background for classical two-parabolic Schottky groups; the special Ford domain and radius are proved in the report"
+    },
+    {
+      "url": "https://people.mpim-bonn.mpg.de/zagier/files/tex/AperylikeRecEqs/fulltext.pdf",
+      "use": "Apéry-like modular-source context"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1406.2273",
+      "use": "Eichler/Eisenstein background; required injectivity proved directly in the continuation"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2205.02145",
+      "use": "Kronecker leading-Hankel rationality criterion, Corollary 2.3"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.04156",
+      "use": "Recent arithmetic-holonomy context; no general Milnor proof inferred"
+    }
+  ],
+  "project_sources": [
+    "research/structural-period/ACTIVE_PROOF_MAP_ZH.md",
+    "docs/research-main-direction-action.md",
+    "research/routes/period-coupling-20261004/README.md",
+    "research/routes/period-coupling-20261004/common-apery/new-budget/NUMBER_FIELD_RELAXED_CDT_ZH.md",
+    "research/routes/period-coupling-20261004/moving-sieve/ONE_WITNESS_PRIME_AND_EXACT_HANKEL_COMPRESSION_ZH.md",
+    "research/routes/period-coupling-20261004/x-hankel/channel-next/UNCONDITIONAL_SAME_JET_TARGET_COMPLETION_ZH.md",
+    "research/routes/period-coupling-20261004/x-hankel/cusps/STANDARD_2364_AND_C5_TRIANGULAR_REPAIR_ZH.md"
+  ],
+  "updated_utc_date": "2026-10-18",
+  "latest_primary_report": "ROUTE7_ONE_LCM_NORM_ENDPOINT_ZH.md",
+  "additional_project_sources_at_baseline": [
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/EXACT_WRONSKIAN_DIFFERENTIAL_ORDER_ZH.md",
+      "blob_sha": "1ee336e7e49c8bf6a608f1b6db0526bd0786d4ef"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/wronskian/FULL_PERIOD_PV_AND_WRONSKIAN_INDEPENDENCE_ZH.md",
+      "blob_sha": "af227d2a4ac00cd95d78bf3617c47039a3030514"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-budget/SAME_RANK_AUXILIARY_DOMINANCE_ZH.md",
+      "blob_sha": "53d7fbe35da5bc93fdf8ed798b39f5d4a7c6f774"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/new-coordinate/ARITHMETIC_WINDOW_LOG_AUXILIARIES_ZH.md",
+      "blob_sha": "ed38c6ee10ae4fb489590ad04436e71750848f7a"
+    },
+    {
+      "path": "research/structural-period/EISENSTEIN_EXPLICIT_COCYCLE_ZH.md",
+      "blob_sha": "b950a73e46fcd411d4f0ce287bf6a1ebecd1d13c"
+    },
+    {
+      "path": "research/structural-period/EISENSTEIN_RATIONAL_COCYCLE_DESCENT_ZH.md",
+      "blob_sha": "992afe6961bd18a8ef80155b94649f14ccfdf6e2"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/common-apery/CORE_PERIOD_AND_MONODROMY_LEMMAS_ZH.md",
+      "blob_sha": "990476dfe0ba04ea55e80ea20abe17804ab2d6a9"
+    },
+    {
+      "path": "research/routes/period-coupling-20261004/x-hankel/FINITE_PREFIX_GLOBAL_MONODROMY_ZH.md",
+      "blob_sha": "ccd44da84cd3e10d60c0baa5038d28f972f7bec3"
+    }
+  ]
+}

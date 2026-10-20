@@ -1,0 +1,163 @@
+{
+  "status": "exact even band audit passed",
+  "N": 12,
+  "q": [
+    1,
+    0
+  ],
+  "note": "No tested direction is a zero period relation. These are finite arithmetic diagnostics.",
+  "records": [
+    {
+      "m": 16,
+      "a": "31179934223340706385319053/42232117874648900688560525",
+      "b": "-11052183651308194303241472/42232117874648900688560525",
+      "a_float": 0.7382990906562468,
+      "b_float": -0.2617009093437533,
+      "q_m": "7368122434205462868827648/7194559551874469775",
+      "L_m": "5559060566555522/1420541793",
+      "P_complete_clearer_log_over_m": 4.0870064106161745,
+      "base_beta_coefficients": [
+        "812593041597186458972078687139821523968/665898881100816884521163249995550767125",
+        "2041031287486786630281682225408/6975267748766385682226099111625"
+      ],
+      "base_actual_denominator_log_over_m": 5.587137573538732,
+      "base_scalar_certificate_log_over_m": 6.124733469779356,
+      "explicit_cyclotomic_factor_log_over_m": 2.2658878453779763,
+      "cyclotomic_far_factor_retained": true,
+      "cyclotomic_far_factor_cancelled_log": 0.0,
+      "first_two_endpoint_correction_coefficients": [
+        "162650488025839569285179767703762247262/133179776220163376904232649999110153425",
+        "101365439864220316585990083982931/345973280338812729838414515936600"
+      ],
+      "first_two_endpoint_actual_denominator_log_over_m": 5.61651280036659,
+      "true_ideal_directions": [
+        {
+          "q": [
+            1,
+            0
+          ],
+          "true_denominator_ideal_norm_log_over_m": 11.013965812236117,
+          "scalar_squared_log_over_m": 11.174275147077465,
+          "ideal_cancellation_log_over_m": 0.16030933484134605,
+          "far_D_divides_numerator_norm": false,
+          "endpoint_corrected_true_denominator_ideal_norm_log_over_m": 11.072716265891835,
+          "endpoint_corrected_ideal_cancellation_log_over_m": 0.16030933484134605
+        },
+        {
+          "q": [
+            1,
+            -2
+          ],
+          "true_denominator_ideal_norm_log_over_m": 11.024406692527565,
+          "scalar_squared_log_over_m": 11.174275147077465,
+          "ideal_cancellation_log_over_m": 0.14986845454989817,
+          "far_D_divides_numerator_norm": false,
+          "endpoint_corrected_true_denominator_ideal_norm_log_over_m": 11.083157146183282,
+          "endpoint_corrected_ideal_cancellation_log_over_m": 0.14986845454989817
+        },
+        {
+          "q": [
+            1,
+            1
+          ],
+          "true_denominator_ideal_norm_log_over_m": 11.174275147077465,
+          "scalar_squared_log_over_m": 11.174275147077465,
+          "ideal_cancellation_log_over_m": 0.0,
+          "far_D_divides_numerator_norm": false,
+          "endpoint_corrected_true_denominator_ideal_norm_log_over_m": 10.973095408023202,
+          "endpoint_corrected_ideal_cancellation_log_over_m": 0.0
+        },
+        {
+          "q": [
+            1,
+            -1
+          ],
+          "true_denominator_ideal_norm_log_over_m": 8.808827169922237,
+          "scalar_squared_log_over_m": 8.877490437963994,
+          "ideal_cancellation_log_over_m": 0.06866326804175686,
+          "far_D_divides_numerator_norm": false,
+          "endpoint_corrected_true_denominator_ideal_norm_log_over_m": 9.210182626568605,
+          "endpoint_corrected_ideal_cancellation_log_over_m": 0.06866326804175686
+        }
+      ],
+      "arcsine_normalized_norm_squared": "1094339061634097148976652861673997853412134945543593/3567103560356478361224073564940524046921193176551250",
+      "all_exact_checks_pass": true
+    },
+    {
+      "m": 32,
+      "a": "121028466607145214464359730778265687753005600795009209/162641453173537814907335089661991426134655583952635065",
+      "b": "-41612986566392600442975358883725738381649983157625856/162641453173537814907335089661991426134655583952635065",
+      "a_float": 0.7441428015157261,
+      "b_float": -0.25585719848427385,
+      "q_m": "83225973132785200885950717767451476763299966315251712/3803410425092863427596391991922094751225",
+      "L_m": "10301051460877537453973547267842/120446312275369665",
+      "P_complete_clearer_log_over_m": 4.049629589833654,
+      "base_beta_coefficients": [
+        "190342819943011936094553976991753598197719919245967607304077163363856000036864/155885640771367338713395637961934590337911300859009624197938227586721861754275",
+        "1552538947132022575758399613625543035863033404885280281123040072704/5300660554140280566884456243647930674331434985645800842981466373125"
+      ],
+      "base_actual_denominator_log_over_m": 5.729992991833202,
+      "base_scalar_certificate_log_over_m": 5.997668064665199,
+      "explicit_cyclotomic_factor_log_over_m": 2.231556211357098,
+      "cyclotomic_far_factor_retained": true,
+      "cyclotomic_far_factor_cancelled_log": 0.0,
+      "first_two_endpoint_correction_coefficients": [
+        "12755537609050450354827694573589040801113099655344630725600723083922746764401838/10444337931681611693797507743449617552640057157553644821261861248310364737536425",
+        "47118387723293529741166728356348083177137568226347455359424032721169/160820040963350399085852936599733443855187687866385806707815055245000"
+      ],
+      "first_two_endpoint_actual_denominator_log_over_m": 5.926372184366665,
+      "true_ideal_directions": [
+        {
+          "q": [
+            1,
+            0
+          ],
+          "true_denominator_ideal_norm_log_over_m": 11.459985983666405,
+          "scalar_squared_log_over_m": 11.459985983666405,
+          "ideal_cancellation_log_over_m": 0.0,
+          "far_D_divides_numerator_norm": false,
+          "endpoint_corrected_true_denominator_ideal_norm_log_over_m": 11.85274436873333,
+          "endpoint_corrected_ideal_cancellation_log_over_m": 0.0
+        },
+        {
+          "q": [
+            1,
+            -2
+          ],
+          "true_denominator_ideal_norm_log_over_m": 11.379831316245731,
+          "scalar_squared_log_over_m": 11.459985983666405,
+          "ideal_cancellation_log_over_m": 0.08015466742067302,
+          "far_D_divides_numerator_norm": false,
+          "endpoint_corrected_true_denominator_ideal_norm_log_over_m": 11.772589701312656,
+          "endpoint_corrected_ideal_cancellation_log_over_m": 0.08015466742067302
+        },
+        {
+          "q": [
+            1,
+            1
+          ],
+          "true_denominator_ideal_norm_log_over_m": 11.108937790062244,
+          "scalar_squared_log_over_m": 11.108937790062244,
+          "ideal_cancellation_log_over_m": 0.0,
+          "far_D_divides_numerator_norm": false,
+          "endpoint_corrected_true_denominator_ideal_norm_log_over_m": 11.371731078774179,
+          "endpoint_corrected_ideal_cancellation_log_over_m": 0.0
+        },
+        {
+          "q": [
+            1,
+            -1
+          ],
+          "true_denominator_ideal_norm_log_over_m": 9.568071339932605,
+          "scalar_squared_log_over_m": 9.602402973953483,
+          "ideal_cancellation_log_over_m": 0.03433163402087843,
+          "far_D_divides_numerator_norm": false,
+          "endpoint_corrected_true_denominator_ideal_norm_log_over_m": 9.738028049659281,
+          "endpoint_corrected_ideal_cancellation_log_over_m": 0.03433163402087843
+        }
+      ],
+      "arcsine_normalized_norm_squared": "16379530380251635286625083875209177369328216843079318217215649673737025455966316743255495039547248874538417/52904484580800187528126903767671243428588125090950640402496752431026394140117805127061060070298714135108450",
+      "all_exact_checks_pass": true
+    }
+  ]
+}

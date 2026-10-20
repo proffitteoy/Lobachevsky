@@ -1,0 +1,171 @@
+{
+  "baseline_commit": "c1415b65b05e3f5e670587fd0ad5226419b377ad",
+  "status": "General Milnor conjecture B remains unproved.",
+  "files": [
+    {
+      "path": "Lobachevsky-route5/AGENT.md",
+      "bytes": 3580,
+      "sha256": "16e77eb0571c28f96107d126663db39dcd7eb8ee5f7cd469b8fb9b782bf732cc"
+    },
+    {
+      "path": "Lobachevsky-route5/proof/lemmas/01-rational-reduction.md",
+      "bytes": 1795,
+      "sha256": "62ac9bfd2b4302ab9f5acdf4a7e1f9a77273c8d8f490f66102c9c89286b69195"
+    },
+    {
+      "path": "Lobachevsky-route5/research/routes/volume-transforms-20261013/REPORT_ZH.md",
+      "bytes": 37299,
+      "sha256": "18952cf894b8ea99b09f6def1853705989f28291f6d84da3207966c6cb114d7c"
+    },
+    {
+      "path": "README_ZH.md",
+      "bytes": 11859,
+      "sha256": "9b9edff3b3daf6151feeb827d25039f4053773d01ec4e73170f066becc7f121f"
+    },
+    {
+      "path": "recheck-results.json",
+      "bytes": 5045,
+      "sha256": "dbfc8ef0af6a601849fc8e52550504e267d855c9350dfa22464c372390131954"
+    },
+    {
+      "path": "recheck.py",
+      "bytes": 3778,
+      "sha256": "42f069c0d287cb452dd7e595c362d8fab49cd221cdfd7d4f1ba089b8959b6025"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 41,
+      "sha256": "da63d93491f1e5f8a41293c3d08583f57915156dca264b07d21bae72346c3e16"
+    },
+    {
+      "path": "route5-audit/ARBITRARY_SAMPLING_AND_ROOT_DIVISIBILITY_ZH.md",
+      "bytes": 11607,
+      "sha256": "cade4fad46d25f4ac330b9535f6c7798552e0675d4d725e9e6b49ed2af5511e6"
+    },
+    {
+      "path": "route5-audit/FIBER_ASYMPTOTIC_REVIEW_ZH.md",
+      "bytes": 7528,
+      "sha256": "49cebb91424443b8678859952588b97555ddae3b4c078ad2fa2a850e2377c735"
+    },
+    {
+      "path": "route5-audit/FIBER_CONSTANT_CLASSIFICATION_REVIEW_ZH.md",
+      "bytes": 9095,
+      "sha256": "942f4bdcedc65b0433fa167dd4d7615be4b780a2c0c3ff6d58d25d95027a0bfc"
+    },
+    {
+      "path": "route5-audit/FIBER_POLYNOMIAL_FILTER_REVIEW_ZH.md",
+      "bytes": 9942,
+      "sha256": "3c3cc0ffc04b0f96ed8b722625f08c58044430955b975572f69ce65d43589ea0"
+    },
+    {
+      "path": "route5-audit/FIXED_BASE_NORM_GROWTH_REVIEW_ZH.md",
+      "bytes": 7864,
+      "sha256": "0fc5a2c4c0acf580039be0102f33f860f20c42a65667e81fb92551ba41ce595e"
+    },
+    {
+      "path": "route5-audit/exact_square_root.py",
+      "bytes": 6650,
+      "sha256": "5f34b87a358c7dd3d68e89eabafca1f8e471da2b1511aeb54d2fab0fedbf5e9c"
+    },
+    {
+      "path": "route5-audit/multisampling-exact-m5.json",
+      "bytes": 3469,
+      "sha256": "356d0f6642d19cadc1bd714dcaf8cbfa7b44965f1d162409a74a952c82c0070e"
+    },
+    {
+      "path": "route5-audit/multisampling-root-exact-m1.json",
+      "bytes": 898,
+      "sha256": "68c3e3c2c38dd1025623f7590de195e4327a471ea7ae275e9816cf3fb4b4bb10"
+    },
+    {
+      "path": "route5-audit/multisampling_exact.py",
+      "bytes": 4100,
+      "sha256": "a3239c4e9c8f67c7ed10096a677cda3f313a306f2eb6ed04f14a4d728dcad555"
+    },
+    {
+      "path": "route5-audit/multisampling_root_exact.py",
+      "bytes": 3803,
+      "sha256": "bc8ba8fff755b2f8b2c014ef703c732a4ebae753233da03ba7478c6900af1177"
+    },
+    {
+      "path": "route5-audit/primitive-interval-projection-results.json",
+      "bytes": 3769,
+      "sha256": "095dc805ef69dd25e69fb0b07743264cd20b85fa4ad745747b7ce45a9e283de3"
+    },
+    {
+      "path": "route5-audit/primitive_interval_projection.py",
+      "bytes": 2412,
+      "sha256": "6b085dc86c55eadf7467568f610bb8767da1a4f257b2128f017889a777221d5e"
+    },
+    {
+      "path": "route5-audit/weights.py",
+      "bytes": 1698,
+      "sha256": "749cb254cb257fbdcb10533ee190953469726a0f594f6f6625713d2474dcbddd"
+    },
+    {
+      "path": "route5-conjugates/FIBER_CONSTANT_CLASSIFICATION_ZH.md",
+      "bytes": 11716,
+      "sha256": "aa146f2ee0b0b6d3df1f7bc8811d622e89a8bc478e0e30cce54caeb0df551713"
+    },
+    {
+      "path": "route5-conjugates/FIXED_BASE_NORM_GROWTH_ZH.md",
+      "bytes": 14841,
+      "sha256": "8f8a206846caa66dd7d408817c0c9c53857e88594731f78957850fbeb4ac2a9a"
+    },
+    {
+      "path": "route5-conjugates/ODD_SCALE_NORM_AND_DIVISIBILITY_ZH.md",
+      "bytes": 14979,
+      "sha256": "8943d7334b552f7705c9e41b13eb1fc011371d266e7f7fcb29e5d6942e425fcb"
+    },
+    {
+      "path": "route5-conjugates/odd-scale-congruence-results.json",
+      "bytes": 1681,
+      "sha256": "ade3a04e299b258553eacc85c2e60ac3808aa96fcea1c1b3753edba30a78691c"
+    },
+    {
+      "path": "route5-conjugates/verify_odd_scale_congruence.py",
+      "bytes": 4830,
+      "sha256": "f47a31b68fb83acf205a7e7b6f6ac319dedf3979906cd182a3b8d74ab22fc741"
+    },
+    {
+      "path": "route5-continuation/GENERAL_DYADIC_INTEGRALITY_ZH.md",
+      "bytes": 5445,
+      "sha256": "2e89ef1391b071612ff990986cd74faf678ca966e197f1182a447a57459d647d"
+    },
+    {
+      "path": "route5-continuation/general-integrality-results.json",
+      "bytes": 1371,
+      "sha256": "a1d086ebb30d46ff78f82667941f6de7ca4acf94d6c74218489b1f4f3863d8f1"
+    },
+    {
+      "path": "route5-continuation/verify_general_integrality.py",
+      "bytes": 4341,
+      "sha256": "83a3fe092e9efdb8092e60ff8b4a51ccecbb1bfc358c928d9c35e044909dc69c"
+    },
+    {
+      "path": "route5-fiber-polynomial-budget.md",
+      "bytes": 12457,
+      "sha256": "39e06af9cf429a99b6c4172061c25c532e758cd52d21ca62f3273804fe9dd7c1"
+    },
+    {
+      "path": "route5-multisampling-fiber-check.py",
+      "bytes": 17086,
+      "sha256": "39bc7c2fdb5771ae874d6d1bf84fe42a85edd6189bb029a4a5347b0922aee252"
+    },
+    {
+      "path": "route5-multisampling-fiber-constants.md",
+      "bytes": 11227,
+      "sha256": "86f8f1e44dc26210c622f6c2486086be2b22acb96a8a9f4c1cf46ce94feee4e4"
+    },
+    {
+      "path": "route5-multisampling-fiber-results.json",
+      "bytes": 83268,
+      "sha256": "fa94d14477813532a3d445af1790d72570934a8e86841476fc25cfe7a89cd7bd"
+    },
+    {
+      "path": "route5-multisampling-small-conjugates.md",
+      "bytes": 10937,
+      "sha256": "6bc7ae62c8cab11ed112fdfe79f4eb630635e9eb8660f7babca9172a2d316a5c"
+    }
+  ]
+}
