@@ -1,5 +1,25 @@
 # 文献导读与核查记录
 
+## 循环分支覆盖与接近零的共轭体积（2026-11-24）
+
+- **八字结。** Porti 的例 2.6 给出子午线迹坐标下不可约特征曲线的二次方程。Hilden–Lozano–Montesinos-Amilibia 的锥多面体在角度 $2\pi/3$ 达到欧氏极限。Mednykh–Rasskazov（2006）的双曲体积积分可在作者 2010 年讲义定理 6 直接核对。利用该积分估计循环分支覆盖的共轭体积，是本项目的推导。[Porti，2017](https://numdam.org/articles/10.5802/wbln.18/) · [Hilden 等，1995，定理 6.3 及其后说明](https://www.ms.u-tokyo.ac.jp/journal/pdf/jms020301.pdf#page=50) · [Mednykh–Rasskazov，2006](https://doi.org/10.3836/tjm/1170348178) · [作者讲义，第 19 页](https://www.math.sci.hiroshima-u.ac.jp/branched/files/2010/Mednykh/PresentationVolumesKnotsLinks.pdf#page=19)
+- **结 $5_2$。** Abrosimov–Mednykh 定理 8.1 确定双曲锥角区间和欧氏端点 $\alpha_0$。Abrosimov–Kolpakov–Mednykh 定理 2.1 研究归一化极限 $\lim_{\alpha\uparrow\alpha_0}V(\alpha)/\ell(\alpha)^3$，其中 $\ell$ 是奇异核长，第 5.3 节给出 $5_2$ 的正值及最小多项式。其预印本 v1 首发于 2021-07-07，期刊卷年为 2024。Tran–Yadav 第 5.2 节给出用于辨认锥角色的 Riley 三次方程，正式版于 2026-05-25 在线发表。[Abrosimov–Mednykh，2021，定理 8.1](https://doi.org/10.4171/IRMA/33-1/20) · [归一化极限与 $5_2$ 算例](https://arxiv.org/pdf/2107.03275v1#page=8) · [2024 年期刊版](https://doi.org/10.1090/proc/16353) · [Tran–Yadav，第 5.2 节](https://link.springer.com/article/10.1007/s00031-026-09973-z)
+- **指定角色的圆分特化。** Zannier（2010）命题 2.1 给出抽出同源因子后的幂映射拉回不可约性（PB）。同文定理 2.1 说明，定义于数域的圆分闭包且满足（PB）的覆盖，在有限个真挠陪集以外的挠点有不可约纤维。一维底环面上只需排除有限个点。预印本首发于 2010-01-18。同类的 Laurent 多项式表述见 Ferretti–Zannier（2007）命题 3.1。[Zannier，两条结果同见预印本第 6 页](https://arxiv.org/pdf/1001.3079#page=6) · [2010 年期刊版](https://doi.org/10.1215/00127094-2010-027) · [Ferretti–Zannier，第 465 页](https://numdam.org/item/ASNSP_2007_5_6_3_457_0.pdf#page=9)
+
+## 闭全测地曲面、混合表示与填充核（2026-11-24）
+
+[公共闭曲面与混合流形](../research/routes/common-closed-surface.md)使用下列已定位的结果。两种切块的共同度量、覆盖次数的调整和所构造表示的体积公式见该稿的本地推导。
+
+[变形与填充](../research/routes/common-closed-surface.md#cusp-deformation-test)使用 Menal-Ferrer–Porti 推论 1.2、1.3 的完整点孤立性及外围迹局部坐标。Neumann–Zagier 的定理 1A、引理 4.1 给出几何填充的体积首项与经纬线复乘子之间的关系。一般表示上的一阶变分取自 Pitsch–Porti 定理 1，使用可微的外围三角化。Klaff–Tillmann 第 3 节也说明该微分可用于非几何分支。Francaviglia 期刊版命题 4.17 给出已下降表示在 Dehn 填充前后的体积相容性。这里推得的二次无理比属于两个填充改变量的首项。[Menal-Ferrer–Porti](https://doi.org/10.5802/ambp.306) · [Neumann–Zagier](https://doi.org/10.1016/0040-9383%2885%2990004-7) · [Pitsch–Porti，定理 1](https://arxiv.org/pdf/1704.01321#page=2) · [Klaff–Tillmann](https://arxiv.org/pdf/1309.6010v2#page=4) · [Francaviglia，第 437 页](https://www.dm.unibo.it/~francavi/lavori/art_vs_IMRN.pdf#page=13)
+
+Raimbault 构造过同体积而不共度的混合双曲流形族，预印本首发于 2011-12-12，期刊版收录于 2013 年卷。这里只用其刊物摘要定位此前工作，当前两种有尖块的次数比判据在本地稿第 5 节另证。[预印本](https://arxiv.org/abs/1112.2484) · [期刊版](https://doi.org/10.1093/imrn/rns151)
+
+- 叶圣奎报告提供了利用有限覆盖排除自交的思路。伍晓磊、叶圣奎论文 v2 推论 6.2（PDF 第 22 页）断言有限秩自由群与无限循环群的半直积具有循环子群可分离性。闭曲面的基本群需要更强的输入。Agol–Long–Reid 定理 1.1 给出 Bianchi 群的几何有限子群可分离性，同页推论 1.2、1.3 前分别记载八字结群和 Borromean 环群的指标 12、24。伍、叶首稿于 2025-04-19 提交，v2 于 2026-10-16 修订，期刊版发表于 2026 年 11 月。[伍、叶 v2](https://arxiv.org/pdf/2504.14192v2#page=22) · [期刊版](https://doi.org/10.1093/imrn/rnag260) · [Agol–Long–Reid，2001，第 600 页](https://web.ma.utexas.edu/users/areid/annals.pdf#page=2)
+- Milnor 第 7.4 节给出两个 Bianchi 例子。Chu–Reid 第 2.1 节给出符号为 $(n,1)$ 的有理二次型的各向异性与对应算术格共紧性的判据。Mila 第 2 节、定理 3.1 给出沿等距全测地边界拼接及其伴随迹域的框架。[Milnor，第 167–168 页](https://library.slmath.org/books/gt3m/PDF/7.pdf#page=14) · [Chu–Reid，2021，第 2630 页](https://math.rice.edu/~ar99/agt_Chu_R_publish.pdf#page=6) · [Mila，2019 年预印本](https://arxiv.org/pdf/1911.13157v1#page=6) · [Mila，2021 年期刊版](https://doi.org/10.1093/imrn/rnaa114)
+- Francaviglia 定理 1.1 保证尖流形同一表示的伪展开映射有相同体积。Bucher–Burger–Frigerio–Iozzi–Pagliantini–Pozzetti 定理 2 在边界分量基本群可和时给出二阶及以上相对到绝对有界上同调的等距同构；此处应用于尖端环面。Bucher–Burger–Iozzi 第 4.2 节和命题 6.1 证明前的三维公式把表示体积写成紧核相对基本类的配对。该文第 6.2 节另有同种全测地块循环拼接再折叠的实例，其表示体积是流形体积的指定有理倍数。[Francaviglia，2004](https://www.dm.unibo.it/~francavi/lavori/art_vs_IMRN.pdf) · [相对有界上同调，预印本定理 2](https://arxiv.org/pdf/1305.2612v1#page=3) · [表示体积配对与折叠实例，2021](https://doi.org/10.1007/s00208-020-02047-9)
+- James Farre 在 v3 定理 1.1 给出稠密表示的有界体积类的半范数 $v_3$。定理 4.11 的证明在稠密与离散两种表示的比较中给出可检测差异的秩二自由子群。首稿于 2018-11-30 提交，v3 于 2021-03-10 修订，期刊版收录于 2022 年卷。Breuillard–Gelander 定理 1.1 保证连通半单实李群的稠密子群含二生成稠密自由子群。[Farre，v3 第 1、27 页](https://arxiv.org/pdf/1811.12761v3#page=27) · [Farre，期刊版](https://doi.org/10.1093/imrn/rnab078) · [Breuillard–Gelander，v2 第 1 页](https://arxiv.org/pdf/math/0206236v2#page=1)
+- [钻孔尖端与填充核管的比较](../research/routes/turks-head-cone-periods.md#core-cusp-comparison)使用 Hodgson–Kerckhoff 引理 5.9 后针对锥流形给出的 Schläfli 公式。Champanerkar–Kofman–Purcell 定理 2.3 给出三股 weaving 链环连同辫轴的补空间体积，引理 3.6 的证明给出辫轴子午线的覆盖次数。[Hodgson–Kerckhoff，2008，第 1082 页](https://msp.org/gt/2008/12-2/gt-v12-n2-p09-s.pdf#page=50) · [Champanerkar–Kofman–Purcell，2016，第 3308、3315 页](https://www.math.csi.cuny.edu/~ikofman/weaving-AGT.pdf#page=8)
+
 ## 十路线与已拉取 PR 的来源边界（2026-10-20）
 
 [本批接入记录](../history/docs/ten-route-intake-2026-10-20.md)定位13包、8份单独输入、PR #4及Smith固定提交。全部来源清单、证明与原复核按确切版本保留；线路⑥完整新稿与旧ZIP分开，尚缺最终认证附件。新的Stieltjes、Borel、圆分纤维、Padé、CDT等外部引用均按原稿的定位保存，本次未重新审读外部全文，也未新增未核实BibTeX条目或文献优先权结论。科学验证只覆盖所列5份本地标准库程序，不等于外部同行审稿。
@@ -424,6 +444,14 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 本轮只发布研究阅读稿与来源记录，不复制一手PDF。探索性higher-m phase、实际field下降和carry消元均依配套审读的严格量词引用；没有通过文献名称替代未完成的算术估计。
 
 ## N12 移植与一般体积／regulator 来源边界（2026-10-07）
+
+十二分角的[链环剪拼研究稿](../research/routes/turks-head-volume.md)使用 Vesnin–Mednykh (1995) 的四个形状与两座流形的等体积定理、Neumann–Yang (1997 年预印本，1999 年出版) 定理 8.5 的填充后 Bloch 类、Futer–Kalfagianni–Purcell (2008) 定理 3.5 的体积界，以及 Neumann (1998) 定理 2.4 的普通剪拼商。具体使用范围与原文链接见研究稿末节。
+
+链环剪拼研究稿第 6 节使用 Francaviglia 期刊修订版的定理 1.2、定义 4.3 和推论 4.13，将允许退化项的拓扑理想剖分有向体积和与完整结构的体积相认。预印本 v1 于 2003-05-19 提交，期刊版发表于 2004 年。由此导出的剖分间隙与短核论证见研究稿。[作者的期刊版](https://www.dm.unibo.it/~francavi/lavori/art_vs_IMRN.pdf#page=9) · [预印本记录](https://arxiv.org/abs/math/0305275)
+
+[锥角闭路研究稿](../research/routes/turks-head-cone-periods.md)使用 Zagier (2007) 第一章 §3 对 Bloch–Wigner 函数的单值性，以及 Binyamini–Novikov–Zak (2024) 的限制 Pfaffian 分块计数。就后者核对了 2022-02-10 首发的 arXiv v1 第 2 页定理 2、基本块定义及限制 Pfaffian 结构的适用条件；期刊版于 2024-03-05 在线发表。[定理原文](https://arxiv.org/pdf/2202.05305v1#page=2) · [期刊条目](https://annals.math.princeton.edu/2024/199-2/p05)
+
+同稿第 7 节在估计宽窗口内必须使用的权重数时，使用 Jia (1996) 在 Acta Arithmetica 76，第 21 页给出的几乎所有短区间素数下界。核对了主定理中的 $1/20+\varepsilon$、例外数与素数个数的定量陈述。[论文原文](https://matwbn.icm.edu.pl/ksiazki/aa/aa76/aa7613.pdf#page=1)
 
 出处全文仍在[三份原稿及阅读稿](../research/structural-period/README.md#general-three-index)，固定版本、下载SHA及实际核对范围见[统一收据](../research/routes/general-regulator-20261007/INTAKE_REPLAY.json)。提交者更广的“已读取”记录保留；下列只描述维护者此次取得原文后实际核对的选定命题。
 

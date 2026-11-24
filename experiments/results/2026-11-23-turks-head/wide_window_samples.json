@@ -1,0 +1,12 @@
+{
+  "runtime": "Python 3.12, python-flint 0.9.0, Windows x64",
+  "orders": "Inclusive N:M; alternating k=2 and k=3 at each order.",
+  "bounds": "gs_lower applies when (A,B) != (0,0); b_lower applies when B != 0. The reported witnesses are upper bounds, not certified minima.",
+  "windows": [
+    {"window":[8,11],"rank":3,"image":[[28,28],[0,700]],"image_min_l1":56,"gs_lower":229815212,"b_lower":2422135574,"witness":{"l1":396954314,"sums":[-1661800,0],"sum_gcd":1661800,"target_gcd":14956200,"primitive_target":[-1,0]},"mixed":{"l1":4564205396,"sums":[-715051064,1316414036],"sum_gcd":28,"target_gcd":56,"primitive_target":[167169801,-47014787]}},
+    {"window":[8,15],"rank":3,"image":[[2,7],[0,14]],"image_min_l1":4,"gs_lower":7553,"b_lower":593320,"witness":{"l1":18058,"sums":[-84,0],"sum_gcd":84,"target_gcd":756,"primitive_target":[-1,0]},"mixed":{"l1":1374909,"sums":[142942,-271775],"sum_gcd":1,"target_gcd":2,"primitive_target":[-987411,271775]}},
+    {"window":[8,23],"rank":3,"image":[[1,0],[0,1]],"image_min_l1":1,"gs_lower":503,"b_lower":19785,"witness":{"l1":1457,"sums":[1,0],"sum_gcd":1,"target_gcd":9,"primitive_target":[1,0]},"mixed":{"l1":88331,"sums":[-803,1906],"sum_gcd":1,"target_gcd":1,"primitive_target":[15645,-3812],"vector":[-360,-20,50,9165,-353,1667,163,12856,-238,1092,8,-6968,-169,883,-198,3495,396,-1666,153,7646,30,-14939,-86,-10743,158,-7086,-124,6909,-279,-385,46,0]}},
+    {"window":[16,31],"rank":3,"image":[[10,127],[0,286]],"image_min_l1":52,"gs_lower":153812,"b_lower":946892,"witness":{"l1":509736,"sums":[-2860,0],"sum_gcd":2860,"target_gcd":25740,"primitive_target":[-1,0]},"mixed":{"l1":4118431,"sums":[-363370,683065],"sum_gcd":5,"target_gcd":10,"primitive_target":[492645,-136613]}},
+    {"window":[16,47],"rank":3,"image":[[1,0],[0,1]],"image_min_l1":1,"gs_lower":379,"b_lower":23788,"witness":{"l1":4091,"sums":[1,0],"sum_gcd":1,"target_gcd":9,"primitive_target":[1,0]},"mixed":{"l1":248654,"sums":[-17760,33374],"sum_gcd":74,"target_gcd":148,"primitive_target":[1626,-451]}}
+  ]
+}

@@ -381,6 +381,22 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 
 ## 一般体积／regulator：结构输入已建，指定坐标算术仍缺
 
+在十二分角的[闭全测地曲面拼接](../routes/common-closed-surface.md#signed-hybrid)中，完整双曲结构与其忠实稠密域共轭给出两类块的体积和、体积差。若两座拼接流形有共同有限盖，两类块数都必须按同一覆盖次数比缩放。各块为真双曲块，闭曲面不切尖端。两种尖点形状排除了沿整体反向对称产生的抵消；共轭表示的有界体积类有满范数，其基本类配对仍待证非零。[共同盖证明](../routes/common-closed-surface.md#commensurability) · [零体积检验](../routes/common-closed-surface.md#zero-test)
+
+固定接缝标记后，少数尖点的形变可在保持全群忠实与稠密的同时把表示体积调到精确零。保持全部外围幺幂时，指定共轭特征局部孤立。在同一簇长填充中，两种表示体积的变化有不同的二次首项，首项之比无理。未填流形的指定基本类配对仍开放。[忠实零表示](../routes/common-closed-surface.md#faithful-zero-deformation) · [两类尖点的填充比较](../routes/common-closed-surface.md#cusp-deformation-test)
+
+同阶锥填充后取 $p$ 重循环覆盖，所得光滑闭双曲流形的几何表示和忠实稠密域共轭的体积分别为 $pV_0+O(p^{-1})$ 和 $pW_0-\pi^2j^2(C_E-C_G)/p+O(p^{-3})$，其中 $C_E-C_G\ne0$。若 $W_0=0$，共轭体积按倒体积量级趋于零。$5_2$ 结上另有完整体积与 $n$ 成正比、正共轭体积为 $O(n^{-2})$ 的光滑闭例。所有闭流形上统一的倒体积正下界已被排除，原混合流形的中心配对仍待决定。[闭盖体积展开](../routes/common-closed-surface.md#closed-cone-covers) · [正的小共轭体积](../routes/closed-small-galois-volumes.md)
+
+对短核，真实未填尖端和嵌入核管的等面积比较给出总亏损的 $1-O(m^{-2})$，其余部分有严格正的 $m^{-3}$ 量级差。[局部体积比较](../routes/turks-head-cone-periods.md#core-cusp-comparison)
+
+[拓扑理想剖分的体积间隙](../routes/turks-head-volume.md#regular-cell-gap)区分流形的实际剖分与有向形状和。充分大的 $T_m$ 没有 $4m$ 块的拓扑理想三角剖分；其填充短核也排除了所有二面角有统一正下界的几何理想三角剖分族。
+
+[十二分角与 Turk’s head 剪拼](../routes/turks-head-volume.md)由链环的四个变形形状构造变号泛函。对 $m\ge17$，表示其剪拼类所需的圆分域外理想四面体在有符号整数计数下最少为 $4m$。在指定实嵌入，写 $\delta_m=4mv_3-V_m$，有 $2\delta_{2m}-\delta_m>0$ 且其首项为 $\sqrt3\pi^4/(8m^3)$。固定若干倍数后的亏损关系具有二次系数下界。
+
+[锥角闭路与实际体积](../routes/turks-head-cone-periods.md)将原函数的回程实部精确分为两个值。不同尺度的全纯函数芽在 $\mathbb C(x)$ 上代数独立；结合限制 Pfaffian 分块定理，有限个固定尺度间多项式高度的实际标量关系只能发生于对数幂数量的阶。函数芽与单个实际体积的断言分别见该稿第 2、3 节。
+
+该稿第 5–9 节从 $\pi/3,\pi/2$ 两个标准端点给出整余弦权重。相邻两阶的标准体积形式最终可定号；约分后大小等价于常数乘 $q_n/n$。形状分支点 $2\pi/3$ 迫使逼近的两支形式展开均超越，故每个充分大的 $[N,N^2]$ 至多有 30 阶满足 $q_n\le n$。对固定 $a\ge2$ 的阶数 $ap-1$，充分大素数 $p$ 上有线性下界。该族仍缺 $\liminf q_n/n=0$。宽窗口另有投影及支持数限制，五行有理解给出代价的双侧界。[分支点与计数](../routes/turks-head-reduced-denominators.md) · [素数降阶与幂塔](../routes/turks-head-prime-descent.md)
+
 [完整阅读与证据边界](../routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)补齐同域平方根、合法奇采样单位与奇素数整除；原关系下真实相对范数 $R_m\sim c m^{-(2J+1)}\ne0$ 已收缩。其他基域嵌入仍有实际正增长，缺的是全部嵌入的绝对整数范数收益。[加法高度支线](../routes/additive-height-20261018/READING_GUIDE_ZH.md)和下方全源滤波使用各自的新辅助对象。
 
 固定任意 $N\ge3$ 和 $0\ne q\in\mathbb Q^{I_N}$，$\Xi_N(q)=\sum_aq_a\Lambda(\pi a/N)$；$F=\mathbb Q(\zeta_N)$ 与实域 $K$ 分开使用。[实际径向体积](../routes/general-volume-20261007/REPORT_READABLE_ZH.md#radial-volume) $V_q(u)=\sum_aq_aD(e^{-u+2\pi ia/N})$ 为偶函数，$V_q(0)=2\Xi_N(q)$。Okada 的 $k=1$ 输入给 $V_q''(0)=-\frac12\sum_aq_a\cot(\pi a/N)\ne0$。若原关系成立，原点可以是孤立非退化二重零点；曲率和显式下界不排除这个零点。

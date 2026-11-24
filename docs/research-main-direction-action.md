@@ -568,6 +568,22 @@ N12 的旧无限非零子列只在原量词内复用；不同一般 $M$ 或新�
 
 ## 一般体积／regulator：有理方向的指定坐标机制
 
+十二分角现有一个实际的切割与拼接对象。固定同一张闭全测地边界后，任意两种块数都能在一个双曲流形上实现体积和，以及忠实稠密共轭表示的体积差。两种体积一起能恢复公共有限盖上的两类块数；不同块数比不能靠覆盖交换。要推进无理性，还需证明这个特定共轭表示在相对基本类上非零。两类尖点的不同模数域已排除反号对称；仅由像稠密、各块忠实、尖点完整来证非零的尝试已有精确零体积反例。[拼接与共同盖](../research/routes/common-closed-surface.md#commensurability) · [尖点检验与反例](../research/routes/common-closed-surface.md#zero-test)
+
+指定的真共轭在所有外围幺幂条件下局部孤立。容许有界数目的尖点失去完整性，全群忠实稠密表示的体积就能在同一个流形上穿过零。对两类尖点同时作普通长斜率填充时，两支体积改变量之比趋于二次无理数；该族两支的域关系仍开放。[忠实变形](../research/routes/common-closed-surface.md#faithful-zero-deformation) · [普通长填充](../research/routes/common-closed-surface.md#cusp-deformation-test)
+
+同阶锥填充的循环覆盖已经实现几何 holonomy 的指定域共轭。若未填中心的体积差为零，相应的正、负小体积分别以完整体积倒数的量级趋于零。$5_2$ 的闭双曲覆盖存在更小的忠实稠密共轭体积，排除了对所有闭流形使用统一倒体积下界的反证。两种构造在靶端的极限几何有区别：混合流形的靶端保留一张闭切面和两种完整秩二抛物格，$5_2$ 的靶端趋向欧氏锥退化。回到原猜想仍须在指定的完整尖点和切面条件下控制中心配对。[闭覆盖与指定共轭](../research/routes/common-closed-surface.md#closed-cone-covers) · [小体积对照](../research/routes/closed-small-galois-volumes.md)
+
+在短核方向，真实尖端与管子的等面积截断已经给出局部体积差，外部差为正且量级为 $m^{-3}$。两者的外围 holonomy 排除了沿整个环面光滑地交换这两块。[锥角稿第 10 节](../research/routes/turks-head-cone-periods.md#core-cusp-comparison)
+
+若用真实的理想四面体、八面体胞腔剖分解释趋零的填充体积亏损，每条边的角和以及完备刚性给出统一的正间隙。对 $T_m$，任何真实几何理想三角剖分还须容纳收缩的填充核。比较不同流形的体积时，应指出实际提供体积关系的拓扑操作。[剖分刚性及其适用范围](../research/routes/turks-head-volume.md#regular-cell-gap)
+
+对十二分角的 [Turk’s head 构造](../research/routes/turks-head-volume.md)，固定标准形状的五项化简及跨覆盖相消均有障碍。在指定实嵌入，第 5 节由锥角导数证明，固定若干不同倍数后，相应填充体积亏损的任何非零整数关系都需要至少 $c m^2$ 的系数绝对值和。因此同时用非负标准块体积和表示 $V_m,V_{2m},V_{3m}$ 所需的共同分母至少线性增长。任意稀疏子列上的标量关系仍开放。
+
+[锥角闭路与标准端点](../research/routes/turks-head-cone-periods.md)给出两个端点的精确 Dirichlet 矩。相邻两阶消去三个初等项后，约分所得比值最终严格从下方趋于 $v_8/v_3$，误差等价于显式正数除以 $n$。该族尚需 $\liminf q_n/n=0$，其中 $q_n$ 是既约分母。每个充分大的 $[N,N^2]$ 至多有 30 阶达到 $q_n\le n$；对任何能使 $q_n/n\to0$ 的子列，两个显式公因数的乘积还必须超过指数规模的约消门槛。[计数证明](../research/routes/turks-head-reduced-denominators.md) · [公因数的精确必要条件](../research/routes/turks-head-denominator-factors.md)
+
+固定 $c<3$ 的整数窗口 $[N,cN]$ 无法用 $o(N)$ 总权重给出非零目标。允许除去最终公因数时，五行足以实现任意指定的整数端点系数，其最优代价见锥角稿第 8 节。
+
 [完整阅读与证据边界](../research/routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)：同域单位、奇素数整除与真实非零相对范数收缩已经给出；下一项交付须覆盖全部基域嵌入的绝对范数。固定几个共轭、指定纤维或仅降低高度都不够。
 
 **已有输入。** 任意 $N\ge3$，固定 $0\ne q\in\mathbb Q^{I_N}$；保留[实际径向体积与共同核](../research/routes/general-volume-20261007/REPORT_READABLE_ZH.md)、[完整 regulator](../research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md)、$F=\mathbb Q(\zeta_N)$ 与实域 $K$ 的区别。所有有理方向曲率非零、完整谱／全向量下界、每种整数符号以及 $r\ge2$ 双侧趋近均已建。
