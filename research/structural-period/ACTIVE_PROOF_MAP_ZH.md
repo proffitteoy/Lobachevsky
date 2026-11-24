@@ -391,6 +391,10 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 
 [拓扑理想剖分的体积间隙](../routes/turks-head-volume.md#regular-cell-gap)区分流形的实际剖分与有向形状和。充分大的 $T_m$ 没有 $4m$ 块的拓扑理想三角剖分；其填充短核也排除了所有二面角有统一正下界的几何理想三角剖分族。
 
+对 Borromean 环补空间中的完整正向整数循环，每条边的截断长度按 $\nu_e-6k_e$ 加权后，所得总和的负值乘以 $\pi/6$ 给出整链亏损的上界。已有四轴候选能让该上界趋零，仍缺满足其余边长度抵消条件的全局配面。标准边星外已能配上随绕数增长的多层。四轴候选在 $\delta=O(1/k)$ 的预算下至少要用 $c k^3$ 块，且源尖点链接中围绕中心的标准六价圆盘半径有界。[多层构造](../routes/turks-head-volume.md#borromean-star-collar) · [尖点面积与块数下界](../routes/borromean-star-face-matching.md#small-cusp-scale) · [长度判据与链接限制](../routes/borromean-edge-length-balance.md)
+
+取轴端点 $1/q$、绕数 $k=q^2$，已有亏损 $O(k^{-1})$ 的连通开放链，四条中心构成源四边形。两个配面环路的交换子迹为 $18$。完整的度数一八块闭链提供另一组精确面记录，总亏损固定为正。[带四条中心边的开放链](../routes/borromean-edge-length-balance.md#connected-four-stars) · [矩阵标记的独立核对](../routes/borromean-matrix-audit.md)
+
 [十二分角与 Turk’s head 剪拼](../routes/turks-head-volume.md)由链环的四个变形形状构造变号泛函。对 $m\ge17$，表示其剪拼类所需的圆分域外理想四面体在有符号整数计数下最少为 $4m$。在指定实嵌入，写 $\delta_m=4mv_3-V_m$，有 $2\delta_{2m}-\delta_m>0$ 且其首项为 $\sqrt3\pi^4/(8m^3)$。固定若干倍数后的亏损关系具有二次系数下界。
 
 [锥角闭路与实际体积](../routes/turks-head-cone-periods.md)将原函数的回程实部精确分为两个值。不同尺度的全纯函数芽在 $\mathbb C(x)$ 上代数独立；结合限制 Pfaffian 分块定理，有限个固定尺度间多项式高度的实际标量关系只能发生于对数幂数量的阶。函数芽与单个实际体积的断言分别见该稿第 2、3 节。

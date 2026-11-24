@@ -1,5 +1,15 @@
 # 文献导读与核查记录
 
+## Borromean 环补空间中的尖点整数链（2026-11-24）
+
+Jung–Reid 在定理 1.2 的证明中记下 Borromean 环群在 $\mathrm{PSL}_2(\mathbb Z[i])$ 中的指数为 $24$。Purcell 的定理 9.20 给出用极限球面截断边长书写的理想四面体 Schläfli 公式，Futer–Guéritaud 引理 5.3 给出角坐标体积的严格凹性。由这些输入推出的整数链高绕数下界、局部边星及待证的外侧面配对条件见[研究稿 §7](../research/routes/turks-head-volume.md#borromean-integral-cycles)。[Jung–Reid，预印本第 19 页](https://arxiv.org/pdf/2003.05427v1#page=19) · [Purcell，作者版定理 9.20](https://users.monash.edu/~jpurcell/book/HypKnotTheory.pdf#page=202) · [Futer–Guéritaud，引理 5.3](https://arxiv.org/pdf/1004.0440#page=17)
+
+Fominykh 等在 §5.1 说明理想正则四面体镶嵌 $\{3,3,6\}$ 及其对称群。预印本 v1 首发于 2015-02-02，v2 修订于 2015-10-15，期刊版于 2016-04-06 在线发表。[蜂窝原文，v2 第 15–16 页](https://arxiv.org/pdf/1502.00383v2#page=15) · [期刊版](https://doi.org/10.1080/10586458.2015.1114436)
+
+本地[厚层构造](../research/routes/turks-head-volume.md#borromean-star-collar)沿这座镶嵌的轴展开，并把有限邻域的顶点移到高斯有理尖点。[不同轴的边星面配对](../research/routes/borromean-star-face-matching.md)给出直接粘合的数量限制；[完整循环的边长判据](../research/routes/borromean-edge-length-balance.md)给出四轴补面的候选。
+
+矩阵标记取自 Matsumoto 的 Borromean 群描述，2005 年讲义 §5 的三个矩阵经 $z\mapsto-z/2$ 共轭便给出 m2 的群，2006 年期刊文定理 1 已给出其坐标中的同余判据。Tiwari–Verrill 的预印本 v1 提交于 2026-09-29，v2 修订于 2026-10-14；所用五矩阵与表示在 v2 附录 A.3 的**命题 A.4**。本项目按附件的具体标记推导了三个奇偶量的公式，并对照了原始面表。[Matsumoto 讲义](https://www.math.sci.hokudai.ac.jp/~matsu/pdf/semi.pdf) · [Matsumoto，期刊版定理 1](https://www.ms.u-tokyo.ac.jp/journal/pdf/jms130101.pdf#page=9) · [Tiwari–Verrill，v2](https://arxiv.org/html/2609.36629v2) · [矩阵复核](../research/routes/borromean-matrix-audit.md)
+
 ## 循环分支覆盖与接近零的共轭体积（2026-11-24）
 
 - **八字结。** Porti 的例 2.6 给出子午线迹坐标下不可约特征曲线的二次方程。Hilden–Lozano–Montesinos-Amilibia 的锥多面体在角度 $2\pi/3$ 达到欧氏极限。Mednykh–Rasskazov（2006）的双曲体积积分可在作者 2010 年讲义定理 6 直接核对。利用该积分估计循环分支覆盖的共轭体积，是本项目的推导。[Porti，2017](https://numdam.org/articles/10.5802/wbln.18/) · [Hilden 等，1995，定理 6.3 及其后说明](https://www.ms.u-tokyo.ac.jp/journal/pdf/jms020301.pdf#page=50) · [Mednykh–Rasskazov，2006](https://doi.org/10.3836/tjm/1170348178) · [作者讲义，第 19 页](https://www.math.sci.hiroshima-u.ac.jp/branched/files/2010/Mednykh/PresentationVolumesKnotsLinks.pdf#page=19)

@@ -578,6 +578,10 @@ N12 的旧无限非零子列只在原量词内复用；不同一般 $M$ 或新�
 
 若用真实的理想四面体、八面体胞腔剖分解释趋零的填充体积亏损，每条边的角和以及完备刚性给出统一的正间隙。对 $T_m$，任何真实几何理想三角剖分还须容纳收缩的填充核。比较不同流形的体积时，应指出实际提供体积关系的拓扑操作。[剖分刚性及其适用范围](../research/routes/turks-head-volume.md#regular-cell-gap)
 
+Borromean 环补空间的 $6k\pm1$ 块边星可向外配好多层，总亏损仍趋零。不同轴的圆形星之间已给出一张实际配面，但每颗移动的圆形星只能接走标准星的有界多张外面。现有目标是在四条指定轴之间加入一般的正向过渡块，配完外面，并使其余边的带权截断长度之和为零。一旦完成，Schläfli 公式和凹性就给出整链亏损 $\pi/(6k)+O(k^{-3/2})$，足以证明 $v_8/v_3$ 无理。对这组轴，由尖点截面的面积可知任何补法至少共需 $c k^3$ 块。[多层构造](../research/routes/turks-head-volume.md#borromean-star-collar) · [尖点面积与块数下界](../research/routes/borromean-star-face-matching.md#small-cusp-scale) · [四轴补面命题](../research/routes/borromean-edge-length-balance.md#four-axes)
+
+在 m2 矩阵标记下，四条中心边已能首尾接成同一源四边形，并带有不交换的两条配面闭路。已有对全部剩余面逐一验群的公式和八块闭链对照。仍缺把这条开放链补成小总亏损循环的构造。[四星连通](../research/routes/borromean-edge-length-balance.md#connected-four-stars) · [群判据和配面对照](../research/routes/borromean-matrix-audit.md)
+
 对十二分角的 [Turk’s head 构造](../research/routes/turks-head-volume.md)，固定标准形状的五项化简及跨覆盖相消均有障碍。在指定实嵌入，第 5 节由锥角导数证明，固定若干不同倍数后，相应填充体积亏损的任何非零整数关系都需要至少 $c m^2$ 的系数绝对值和。因此同时用非负标准块体积和表示 $V_m,V_{2m},V_{3m}$ 所需的共同分母至少线性增长。任意稀疏子列上的标量关系仍开放。
 
 [锥角闭路与标准端点](../research/routes/turks-head-cone-periods.md)给出两个端点的精确 Dirichlet 矩。相邻两阶消去三个初等项后，约分所得比值最终严格从下方趋于 $v_8/v_3$，误差等价于显式正数除以 $n$。该族尚需 $\liminf q_n/n=0$，其中 $q_n$ 是既约分母。每个充分大的 $[N,N^2]$ 至多有 30 阶达到 $q_n\le n$；对任何能使 $q_n/n\to0$ 的子列，两个显式公因数的乘积还必须超过指数规模的约消门槛。[计数证明](../research/routes/turks-head-reduced-denominators.md) · [公因数的精确必要条件](../research/routes/turks-head-denominator-factors.md)

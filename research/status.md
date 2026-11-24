@@ -24,6 +24,12 @@
 
 2026-11-24 的[理想剖分刚性](routes/turks-head-volume.md#regular-cell-gap)给出与块数无关的体积间隙。对充分大的 $m$，$T_m$ 的每个拓扑理想三角剖分至少用 $4m+1$ 块；任何一列正向几何理想三角剖分的最小二面角都趋于零。填充核的短闭测地线迫使真实剖分出现退化形状。
 
+在 Borromean 环补空间中，目标是构造总亏损 $\delta=nv_3-2dv_8\to0$ 的完整整数链，从而证明十二分角的 $v_8/v_3$ 无理。小亏损迫使某条边的绕数至少为 $c/\delta$。对标准绕数 $k$ 的边星，已能配好向外增长的多层四面体并保持总亏损趋零。要将它闭合为 $\delta=O(1/k)$ 的循环，任何补法至少共需 $c k^{7/5}$ 块。[整数链与边绕数](routes/turks-head-volume.md#borromean-integral-cycles) · [多层构造](routes/turks-head-volume.md#borromean-star-collar) · [完整补法的块数下界](routes/borromean-star-face-matching.md#arbitrary-completion-growth)
+
+四条轴 $(\infty,0),(0,1),(1,1/k),(1/k,\infty)$ 的截断边长给出了更具体的目标。若能用正向四面体完成配对，并使其余边的带权截断长度之和为零，则整链亏损自动为 $\pi/(6k)+O(k^{-3/2})$。最后一条轴在一个尖点截面上的尺度迫使完整链至少用 $c k^3$ 块；每个中心的尖点链接中，完整六价三角网的半径也必须有界。四颗星之间的全局配面仍开放。[四轴与体积预算](routes/borromean-edge-length-balance.md#four-axes) · [尖点面积下界](routes/borromean-star-face-matching.md#small-cusp-scale) · [六价圆盘限制](routes/borromean-edge-length-balance.md#cusp-link-annuli)
+
+轴端点 $1/q$ 与绕数 $k$ 可独立选取。取 $k=q^2$，四条中心边已在一条连通正向开放链中首尾组成四边形，源中有两条不交换的真实配面闭路，总块数 $O(k)$、亏损 $O(1/k)$。仍有外面未配，完整循环的带权边长条件待证。m2 坐标下的群归属现可由三个奇偶量判定。附件所给八块模型的 $32$ 条有向面记录也已逐项核对，可作度数一、固定正亏损的闭链对照。[四星连通构造](routes/borromean-edge-length-balance.md#connected-four-stars) · [矩阵判据与八块对照](routes/borromean-matrix-audit.md)
+
 [锥角闭路与实际体积](routes/turks-head-cone-periods.md)给出 $E_m=2\delta_{2m}-\delta_m$ 的全部四个回程实部，其中只有原值趋零。对 $m\ge34$，其剪拼类恰需 $20m$ 个圆分域外的四面体。固定 $K$，对 $m\le M$，允许高度至多 $M^K$ 的有理系数时，能把 $E_m$ 表成两个标准体积的阶数至多为对数的固定次幂。无限稀疏子列与不受限的系数仍开放。
 
 同稿第 5–9 节的两个端点 Dirichlet 矩给出单侧有理逼近。相邻两阶消元后，约分体积形式的大小等价于显式正数乘 $q_n/n$。对每个固定 $K>0$，$n\le X$ 中满足 $q_n\le n^K$ 的阶数只有 $O_K(1+\log\log X)$ 个。固定 $a\ge2$、$p$ 遍历充分大素数时，有 $q_{ap-1}\gg_a ap-1$。是否存在 $q_n=o(n)$ 的无穷稀疏子列仍开放。更宽的整数窗口另有权重下界和五组有限证书。[小分母计数与分支点](routes/turks-head-reduced-denominators.md) · [素数子列](routes/turks-head-prime-descent.md)
