@@ -1,6 +1,6 @@
 # 当前证明地图：固定对象、可用结论与剩余接口
 
-整理：2026-10-20；接入基线 `86d2fc3`（本地已合入 PR #4）。本次整合十条路线的13个压缩包、8份单独报告及已拉取PR；完成来源／恢复核验和5项经代码审查的精确复算。主猜想仍未证明。本页按对象维护，证据见[主题目录](README.md#ten-routes-current)。
+一般分母的条件证明集中在[主证明](../../proof/MAIN.md)，其缺口是[命题 B](../../proof/BLOCKER.md)。十二分角的几何工作从[正向整数链](#borromean-capping)进入。下文记录各种辅助对象能提供的结论，对应原稿和核验证据见[主题目录](README.md)。
 
 ## 阅读顺序
 
@@ -10,7 +10,7 @@
 
 从一个固定的非零有理方向出发，只假定其指定实周期为零。不同稿中的周期记号及归一化须依其定义核对；共同乘非零因子才保持同一有理关系。逼近阶数随构造增长，关系方向保持固定。
 
-要形成证明，必须在同一个全局代数对象上同时得到：目标周期保持、关系假设下非零、指定嵌入小量、其余嵌入界、完整有限处成本，以及非零整数范数小于一。局部算术、解析率和审读结论都保留原对象与参数范围。
+走整数范数路线时，必须在同一个全局代数对象上同时得到：目标周期保持、关系假设下非零、指定嵌入小量、其余嵌入界、完整有限处成本，以及非零整数范数小于一。局部算术、解析率和审读结论都保留原对象与参数范围。
 
 <a id="rodrigues"></a>
 
@@ -377,9 +377,7 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 
 [密集整数零点高矩族](../routes/dense-zero-hankel-20261013/REPORT_ZH.md)取 $a=An,b=Bn,d=Cn$、$sB+2C\le2A$，以全周期双极点保持原 $\xi_q$。正确规范化、falling-binomial 基全部素数粗整性及 mixed-minor 下界已给；首活跃指标 $\ell$ 满足 $(\ell+1)C+\ell B/M<A$ 时，明确素数子列上有 $v_{\mathfrak p}(J_n)=-2Cn$。主嵌入全局 majorant 未认证；[平方族全参数障碍](../routes/dense-budget-20261015/REPORT_READABLE_ZH.md)证明当前局部／仿射-sech证书不能通过调整合法平方参数获胜。[半周期整体导数族](../routes/arithmetic-frontier-20261018/REPORT_ZH.md)的 rank-one Cauchy–Binet 全处界与明确条件下的无限非零子列现已补齐；其现有平方证书全参数二次费用严格为正。直接半周期 Gram 的一次周期系数矩阵有惯性 $(o,o,e-o)$，消去该周期的子空间维数至多 $\lceil m/2\rceil$；N12 可能关系方向的该周期非零，故截止量没有免费减半。它们与旧 Legendre 子空间分别记账。
 
-<a id="volume-regulator"></a>
-
-## 一般体积／regulator：结构输入已建，指定坐标算术仍缺
+## 十二分角的几何构造
 
 在十二分角的[闭全测地曲面拼接](../routes/common-closed-surface.md#signed-hybrid)中，完整双曲结构与其忠实稠密域共轭给出两类块的体积和、体积差。若两座拼接流形有共同有限盖，两类块数都必须按同一覆盖次数比缩放。各块为真双曲块，闭曲面不切尖端。两种尖点形状排除了沿整体反向对称产生的抵消；共轭表示的有界体积类有满范数，其基本类配对仍待证非零。[共同盖证明](../routes/common-closed-surface.md#commensurability) · [零体积检验](../routes/common-closed-surface.md#zero-test)
 
@@ -391,6 +389,8 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 
 [拓扑理想剖分的体积间隙](../routes/turks-head-volume.md#regular-cell-gap)区分流形的实际剖分与有向形状和。充分大的 $T_m$ 没有 $4m$ 块的拓扑理想三角剖分；其填充短核也排除了所有二面角有统一正下界的几何理想三角剖分族。
 
+<a id="borromean-capping"></a>
+
 对 Borromean 环补空间中的完整正向整数循环，每条边的截断长度按 $\nu_e-6k_e$ 加权后，所得总和的负值乘以 $\pi/6$ 给出整链亏损的上界。已有四轴候选能让该上界趋零，仍缺满足其余边长度抵消条件的全局配面。标准边星外已能配上随绕数增长的多层。四轴候选在 $\delta=O(1/k)$ 的预算下至少要用 $c k^3$ 块，且源尖点链接中围绕中心的标准六价圆盘半径有界。[多层构造](../routes/turks-head-volume.md#borromean-star-collar) · [尖点面积与块数下界](../routes/borromean-star-face-matching.md#small-cusp-scale) · [长度判据与链接限制](../routes/borromean-edge-length-balance.md)
 
 取轴端点 $1/q$、绕数 $k=q^2$，已有亏损 $O(k^{-1})$ 的连通开放链，四条中心构成源四边形。两个配面环路的交换子迹为 $18$。完整的度数一八块闭链提供另一组精确面记录，总亏损固定为正。[带四条中心边的开放链](../routes/borromean-edge-length-balance.md#connected-four-stars) · [矩阵标记的独立核对](../routes/borromean-matrix-audit.md)
@@ -400,6 +400,10 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 [锥角闭路与实际体积](../routes/turks-head-cone-periods.md)将原函数的回程实部精确分为两个值。不同尺度的全纯函数芽在 $\mathbb C(x)$ 上代数独立；结合限制 Pfaffian 分块定理，有限个固定尺度间多项式高度的实际标量关系只能发生于对数幂数量的阶。函数芽与单个实际体积的断言分别见该稿第 2、3 节。
 
 该稿第 5–9 节从 $\pi/3,\pi/2$ 两个标准端点给出整余弦权重。相邻两阶的标准体积形式最终可定号；约分后大小等价于常数乘 $q_n/n$。形状分支点 $2\pi/3$ 迫使逼近的两支形式展开均超越，故每个充分大的 $[N,N^2]$ 至多有 30 阶满足 $q_n\le n$。对固定 $a\ge2$ 的阶数 $ap-1$，充分大素数 $p$ 上有线性下界。该族仍缺 $\liminf q_n/n=0$。宽窗口另有投影及支持数限制，五行有理解给出代价的双侧界。[分支点与计数](../routes/turks-head-reduced-denominators.md) · [素数降阶与幂塔](../routes/turks-head-prime-descent.md)
+
+<a id="volume-regulator"></a>
+
+## 一般体积／regulator：结构输入已建，指定坐标算术仍缺
 
 [完整阅读与证据边界](../routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)补齐同域平方根、合法奇采样单位与奇素数整除；原关系下真实相对范数 $R_m\sim c m^{-(2J+1)}\ne0$ 已收缩。其他基域嵌入仍有实际正增长，缺的是全部嵌入的绝对整数范数收益。[加法高度支线](../routes/additive-height-20261018/READING_GUIDE_ZH.md)和下方全源滤波使用各自的新辅助对象。
 

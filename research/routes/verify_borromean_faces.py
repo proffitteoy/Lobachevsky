@@ -1,4 +1,4 @@
-"""Verify the eight-tetrahedron face table in capping-materials.zip.
+"""Verify the eight-tetrahedron face table from the repository or its source ZIP.
 
 Only exact-coordinates.txt and exact-pairings.txt are read. All geometry uses
 Gaussian rationals and the independent m2/m7 membership test in this folder.
@@ -10,6 +10,7 @@ import re
 from collections import Counter
 from fractions import Fraction
 from itertools import combinations
+from pathlib import Path
 from zipfile import ZipFile
 
 from borromean_membership import (
@@ -81,16 +82,23 @@ def cross(a, b, c, d):
     return divide(product(sub(a, c), sub(b, d)), product(sub(a, d), sub(b, c)))
 
 
-def verify(archive):
-    with ZipFile(archive) as bundle:
-        base = "capping/04-tools/"
-        points = {}
-        for line in bundle.read(base + "exact-coordinates.txt").decode().splitlines():
-            label, coords = line.split(":", 1)
-            i = int(label)
-            require(i not in points, f"duplicate tetrahedron {i}")
-            points[i] = read_expression(coords)
-        rows = bundle.read(base + "exact-pairings.txt").decode().splitlines()[3:]
+def verify(archive=None):
+    if archive is None:
+        base = Path(__file__).resolve().parents[2] / "experiments/results/borromean-eight-tetrahedra"
+        coordinates = (base / "exact-coordinates.txt").read_text(encoding="utf-8")
+        pairings = (base / "exact-pairings.txt").read_text(encoding="utf-8")
+    else:
+        with ZipFile(archive) as bundle:
+            coordinates = bundle.read("capping/04-tools/exact-coordinates.txt").decode("utf-8")
+            pairings = bundle.read("capping/04-tools/exact-pairings.txt").decode("utf-8")
+
+    points = {}
+    for line in coordinates.splitlines():
+        label, coords = line.split(":", 1)
+        i = int(label)
+        require(i not in points, f"duplicate tetrahedron {i}")
+        points[i] = read_expression(coords)
+    rows = pairings.splitlines()[3:]
     require(set(points) == set(range(8)) and all(len(p) == 4 for p in points.values()),
             "expected 8 labelled tetrahedra")
     shapes = Counter(cross(*p) for p in points.values())
@@ -166,5 +174,5 @@ def verify(archive):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("archive", help="path to capping-materials.zip")
+    parser.add_argument("archive", nargs="?", help="read the original capping-materials.zip instead of the repository tables")
     verify(parser.parse_args().archive)

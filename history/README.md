@@ -1,6 +1,6 @@
 # 历史研究库
 
-这里保存阶段性整理和用户提交正文；**一般 $N$ 的当前证明链以[proof/MAIN.md](../proof/MAIN.md)为准；特殊分母有[独立专题](../docs/N12_PROOF_WITH_GAP.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。分类导航见 [archive/](../archive/README.md)；`docs/` 保留问题、特例与兼容入口；可复算的解包材料留在 `experiments/results/`，不改清单受控内容。原 ZIP 经逐项覆盖审计后退役，其 SHA-256 记在下方。
+这里保存阶段性整理和用户提交正文；**一般 $N$ 的当前证明链以[proof/MAIN.md](../proof/MAIN.md)为准；特殊分母有[独立专题](../docs/N12_CURRENT_STATE.md)**。归档不表示否定旧结果，只表示旧文件中的“当前阻塞”“下一步”等时态已经过期。分类导航见 [archive/](../archive/README.md)；`docs/` 保留问题、特例与兼容入口；可复算的解包材料留在 `experiments/results/`，不改清单受控内容。原 ZIP 经逐项覆盖审计后退役，其 SHA-256 记在下方。
 
 <a id="当前与历史的分界2026-10-04-整理"></a>
 
@@ -12,7 +12,7 @@
 
 ## 当前与历史的分界（2026-10-20 整理）
 
-当前阅读层已同步至2026-10-20，本地基线 `86d2fc3` 含已拉取PR #4。当前结论按对象维护在[当前状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)与[推进接口](../docs/research-main-direction-action.md)；下方各批“当前／未完成”保留其原日期与版本。
+2026-10-20 的接收以 `86d2fc3` 为基线，当时已合入 PR #4。下列记录保留各批次的结论与待证项。查某一对象今天的状态，请读[当前研究状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)或[推进接口](../docs/research-main-direction-action.md)。
 
 - [2026-10-20 十路线接入](docs/ten-route-intake-2026-10-20.md)：13包、8份单独稿、已拉取PR、Smith固定提交、84全文阅读版；5项精确复算与来源／恢复核验，缺附件范围和根输入退役逐项记录。
 - [2026-10-18 本地新增成果整理](docs/local-research-organization-2026-10-18.md)：10组52原件、9阅读版、静态来源与版本边界；未复跑科学程序。

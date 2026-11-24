@@ -1,4 +1,26 @@
-# 2026-09-30 接收与本地复算
+# 实验数据与本地复算
+
+查某个实验时，从下面对应日期的记录进入原表、代码和复算说明。各批次的核验范围以该日期的记录为准。研究问题和证明进度见[仓库首页](../README.md)。
+
+<a id="borromean-eight-tetrahedra"></a>
+
+## Borromean 八块闭链的精确复算（2026-11-24）
+
+在仓库根目录用 Python 3.12 运行以下两个脚本，均只需要标准库。第一条核对群标记与成员判据；第二条读取仓内坐标和面配对表，逐行核对配面及每条边的角和。
+
+```powershell
+py -3.12 -B research/routes/borromean_membership.py
+py -3.12 -B research/routes/verify_borromean_faces.py
+```
+
+面配对表的坐标变换撤销后，32 个有向配面全部通过成员判定。八块共形成三个尖点、四条四价边和四条八价边，每条边的角和都是 $2\pi$。该闭链的亏损固定为 $8v_3-2v_8>0$。[矩阵标记、证明与几何解释](../research/routes/borromean-matrix-audit.md#baseline)
+
+两份表按原字节取自 `capping-materials.zip` 的 `capping/04-tools/`。原包 SHA-256 为 `d11d93c35cd98620b87c336f344777c8c49d2fdc4e674318c88c44c9d46d2223`。持有 ZIP 时，也可把它的路径作为第二条命令的唯一参数。
+
+| 原表 | 字节数 | SHA-256 |
+|---|---:|---|
+| [八块四面体的顶点坐标](results/borromean-eight-tetrahedra/exact-coordinates.txt) | 478 | `1ed0b2d365034c0533601ce9f9fc23d77933c9e8f52485c5e5ad3ee1dcbbe0b7` |
+| [32 个有向面配对](results/borromean-eight-tetrahedra/exact-pairings.txt) | 2357 | `65e33819af50852246c20548a2e4fdb01173da39c758f2fd04ec075363cd2ff1` |
 
 ## 十路线接入的实际验证范围（2026-10-20）
 
@@ -38,9 +60,11 @@
 
 [接入记录](../history/docs/source-three-intake-2026-10-06.md)与[统一收据](../research/routes/b-pairing-evaluation-20261006/INTAKE_REPLAY.json)连接原件、继承依赖和外部恢复命令。前置114、返回128、滤波290及评价187项精确检查通过；返回9项诊断与共振导数重算，四份冻结运输输出重新分析，两套 ODE 模型重建。完整 GMP 运输未在本机执行，数值未获尾界或严格非零认证。必要证据在[结构目录](../research/structural-period/README.md)，没有复制到另一实验目录。
 
+<a id="2026-09-30-接收与本地复算"></a>
+
 ## 当前证据入口
 
-本目录保存冻结实验；最新结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)，没有为了分类重复复制。当前阅读层同步至 2026-10-07，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
+本目录保存冻结实验。结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)。本节汇总截至 2026-10-07 的材料，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
 
 R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的代码区](../research/structural-period/README.md#code-evidence)及[R35 来源](../research/structural-period/R35_SOURCE_PROVENANCE.json)。R36 的补充 QA 与实际正文范围见[R36 来源](../research/structural-period/R36_SOURCE_PROVENANCE.json)。本次整理未覆盖或重跑这些冻结结果。2026-10-02／03 新包的独立审读、程序与来源继续由[研究包分类目录](../research/structural-period/README.md#按方法查研究包)定位；本轮未重新执行全部科学验证器。
 

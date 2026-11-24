@@ -1,10 +1,10 @@
 # 主猜想的数学推进接口
 
-整理：2026-10-20；接入基线 `86d2fc3`（本地已合入 PR #4）。本次整合十条路线的13个压缩包、8份单独报告及已拉取PR；完成来源／恢复核验和5项经代码审查的精确复算。主猜想仍未证明。
+一般分母的当前任务，是给原 Rodrigues 完整和补上[命题 B 的子列估计](../proof/BLOCKER.md)。十二分角另有一个具体的[几何补面命题](#borromean-capping)。其他候选方法的已证输入可从[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)按对象查找，十月各批的验收范围见[历史记录](../history/README.md)。
 
 ## 共同输入与验收规则
 
-固定任意偶分母 $M=2h$、对应数域 $K$ 和不随逼近阶数变化的 $0\ne q\in\mathbb Z^{I_M}$，记 $Q=\|q\|_1$。仅在指定实嵌入中反设 $\xi_q=0$。一般完成结论须覆盖全部固定对象；范围较窄的新引理须写清导子、参数及模块条件，并另给补齐一般情形的论证。常数与无限子列可以依赖 $M,q$。Euler 的具体输入依其原 level 和归一化定义，不由本页的偶分母约化自动取得其额外假设。
+一般分母的算术路线固定任意偶分母 $M=2h$、对应数域 $K$ 和不随逼近阶数变化的 $0\ne q\in\mathbb Z^{I_M}$，记 $Q=\|q\|_1$。仅在指定实嵌入中反设 $\xi_q=0$。一般完成结论须覆盖全部固定对象；范围较窄的新引理须写清导子、参数及模块条件，并另给补齐一般情形的论证。常数与无限子列可以依赖 $M,q$。Euler 的具体输入依其原 level 和归一化定义，不由本页的偶分母约化自动取得其额外假设。
 
 输出必须同时固定一个全局有限代数数、系数域、选择规则、非零性、所有嵌入界和真实完整分母理想。原构造的误差与新构造的分母不得交叉使用。无条件公共范数成本、关系带来的差额及归一化新成本均应明确计入。
 
@@ -564,9 +564,7 @@ N12 的旧无限非零子列只在原量词内复用；不同一般 $M$ 或新�
 
 所有程序仅在[外部副本](../history/docs/schur-hankel-two-intake-2026-10-09.md#replay-layout)运行，`extended_scan.py` 完全重建前须移走副本中的已存结果；`verify.py` 是选定身份和最终比较的验收，不等同于重建全部算例。
 
-<a id="volume-regulator-interface"></a>
-
-## 一般体积／regulator：有理方向的指定坐标机制
+## 十二分角的几何构造
 
 十二分角现有一个实际的切割与拼接对象。固定同一张闭全测地边界后，任意两种块数都能在一个双曲流形上实现体积和，以及忠实稠密共轭表示的体积差。两种体积一起能恢复公共有限盖上的两类块数；不同块数比不能靠覆盖交换。要推进无理性，还需证明这个特定共轭表示在相对基本类上非零。两类尖点的不同模数域已排除反号对称；仅由像稠密、各块忠实、尖点完整来证非零的尝试已有精确零体积反例。[拼接与共同盖](../research/routes/common-closed-surface.md#commensurability) · [尖点检验与反例](../research/routes/common-closed-surface.md#zero-test)
 
@@ -578,6 +576,8 @@ N12 的旧无限非零子列只在原量词内复用；不同一般 $M$ 或新�
 
 若用真实的理想四面体、八面体胞腔剖分解释趋零的填充体积亏损，每条边的角和以及完备刚性给出统一的正间隙。对 $T_m$，任何真实几何理想三角剖分还须容纳收缩的填充核。比较不同流形的体积时，应指出实际提供体积关系的拓扑操作。[剖分刚性及其适用范围](../research/routes/turks-head-volume.md#regular-cell-gap)
 
+<a id="borromean-capping"></a>
+
 Borromean 环补空间的 $6k\pm1$ 块边星可向外配好多层，总亏损仍趋零。不同轴的圆形星之间已给出一张实际配面，但每颗移动的圆形星只能接走标准星的有界多张外面。现有目标是在四条指定轴之间加入一般的正向过渡块，配完外面，并使其余边的带权截断长度之和为零。一旦完成，Schläfli 公式和凹性就给出整链亏损 $\pi/(6k)+O(k^{-3/2})$，足以证明 $v_8/v_3$ 无理。对这组轴，由尖点截面的面积可知任何补法至少共需 $c k^3$ 块。[多层构造](../research/routes/turks-head-volume.md#borromean-star-collar) · [尖点面积与块数下界](../research/routes/borromean-star-face-matching.md#small-cusp-scale) · [四轴补面命题](../research/routes/borromean-edge-length-balance.md#four-axes)
 
 在 m2 矩阵标记下，四条中心边已能首尾接成同一源四边形，并带有不交换的两条配面闭路。已有对全部剩余面逐一验群的公式和八块闭链对照。仍缺把这条开放链补成小总亏损循环的构造。[四星连通](../research/routes/borromean-edge-length-balance.md#connected-four-stars) · [群判据和配面对照](../research/routes/borromean-matrix-audit.md)
@@ -587,6 +587,10 @@ Borromean 环补空间的 $6k\pm1$ 块边星可向外配好多层，总亏损仍
 [锥角闭路与标准端点](../research/routes/turks-head-cone-periods.md)给出两个端点的精确 Dirichlet 矩。相邻两阶消去三个初等项后，约分所得比值最终严格从下方趋于 $v_8/v_3$，误差等价于显式正数除以 $n$。该族尚需 $\liminf q_n/n=0$，其中 $q_n$ 是既约分母。每个充分大的 $[N,N^2]$ 至多有 30 阶达到 $q_n\le n$；对任何能使 $q_n/n\to0$ 的子列，两个显式公因数的乘积还必须超过指数规模的约消门槛。[计数证明](../research/routes/turks-head-reduced-denominators.md) · [公因数的精确必要条件](../research/routes/turks-head-denominator-factors.md)
 
 固定 $c<3$ 的整数窗口 $[N,cN]$ 无法用 $o(N)$ 总权重给出非零目标。允许除去最终公因数时，五行足以实现任意指定的整数端点系数，其最优代价见锥角稿第 8 节。
+
+<a id="volume-regulator-interface"></a>
+
+## 一般体积／regulator：有理方向的指定坐标机制
 
 [完整阅读与证据边界](../research/routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)：同域单位、奇素数整除与真实非零相对范数收缩已经给出；下一项交付须覆盖全部基域嵌入的绝对范数。固定几个共轭、指定纤维或仅降低高度都不够。
 
