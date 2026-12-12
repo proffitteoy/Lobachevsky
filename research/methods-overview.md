@@ -28,7 +28,7 @@
 
 | 构造 | 已提供的数学输出 | 待交付的内容 |
 |---|---|---|
-| [有理级数与格点行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#gaussian-lattice) | 同余双重和、双侧有理逼近、模二非零性及零关系下的最简分母主项 | 让同一素数的多个偏移产生足量约消，检验平方层和全部分母 |
+| [有理级数与格点行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#gaussian-lattice) | 同余双重和、截断外相减、双侧逼近及同时闭路 | 控制标量的素数阶高次幂与归一化分母，或提高闭路商块的赋值 |
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 每阶原完整和的有理基、最小域稳定、首活跃指标限制；首带联合约消账本 | 同一无限稀疏子列的完整分母净量；有限扫描不排除该子列 |
 | [原域 Mellin m=0 商](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | PR #4：同商全阶余项与临界 $n\log n$ 门槛、全有限处耦合及精确位移 | 同一无界子列的 scalar 分母上界；交流稿的后续数值未复现 |
 | [饱和有理内部](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 全阶负 Smith 主项、完整二次账本、实际边界共同理想；N12必要抵扣约6274.166462 | 同商充分约消；新半周期候选缺九份程序／日志，不当作已复现定理 |

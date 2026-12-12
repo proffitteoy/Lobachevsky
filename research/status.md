@@ -50,7 +50,7 @@
 
 | 同一对象 | 当前可用的输出 | 尚未完成 |
 |---|---|---|
-| [有理双重级数与格点行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#gaussian-lattice) | 全 $N$ 有理约化。十二分角有双侧有理逼近和无穷阶模二非零性 | 零关系下平滑行列式的实际对数分母约为 $d^2/2$，衰减仅为 $\pi d^{3/2}/6$。需改变整段素数的局部主项 |
+| [有理双重级数与格点行列式](structural-period/ACTIVE_PROOF_MAP_ZH.md#gaussian-lattice) | 全 $N$ 有理约化。十二分角有两种混合权的双侧逼近和同时闭路的精确赋值 | 标量对数分母仍比实处衰减多一个 $\log d$ 因子。闭路矩阵的商块只回收一层 |
 | [原 Rodrigues](structural-period/ACTIVE_PROOF_MAP_ZH.md#rodrigues) | 每阶原完整和的有理基、最小域稳定、首活跃指标限制；首带联合约消账本 | 同一无限稀疏子列的完整分母净量；有限扫描不排除该子列 |
 | [原域 Mellin 商，固定 m=0](structural-period/ACTIVE_PROOF_MAP_ZH.md#mellin) | PR #4：同商全阶余项与临界 $n\log n$ 门槛、全有限处耦合及精确位移 | 同一无界子列的 scalar 分母上界；交流稿的后续数值未复现 |
 | [饱和有理内部新商](structural-period/ACTIVE_PROOF_MAP_ZH.md#saturated-fusion) | 全阶负 Smith 主项、完整二次账本、实际边界共同理想；N12必要抵扣约6274.166462 | 同商充分约消；新半周期候选缺九份程序／日志，不当作已复现定理 |

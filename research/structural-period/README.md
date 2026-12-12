@@ -10,7 +10,7 @@
 
 ## 格点和与有理行列式
 
-[一般分母与十二分角的推导](../routes/gaussian-lattice-20261212/README.md) · [反对角和补块](../routes/gaussian-lattice-20261212/hankel.md) · [双侧逼近与分母下界](../routes/gaussian-lattice-20261212/smooth.md) · [程序、数据和核验范围](../../experiments/README.md#gaussian-lattice)
+[一般分母与十二分角的推导](../routes/gaussian-lattice-20261212/README.md) · [反对角和补块](../routes/gaussian-lattice-20261212/hankel.md) · [双侧逼近与分母下界](../routes/gaussian-lattice-20261212/smooth.md) · [混合权与同时闭路](../routes/gaussian-lattice-20261212/cycles.md) · [程序、数据和核验范围](../../experiments/README.md#gaussian-lattice)
 
 <a id="ten-routes-current"></a>
 

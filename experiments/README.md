@@ -13,6 +13,7 @@
 ```powershell
 py -3.12 -B research/routes/gaussian-lattice-20261212/verify.py
 py -3.12 -B research/routes/gaussian-lattice-20261212/verify_smooth.py
+py -3.12 -B research/routes/gaussian-lattice-20261212/verify_cycles.py
 ```
 
 - 整数消元核对 $3\le N\le80$ 的有理矩阵和消失剩余类比例。枚举两种格点至 $n=1600$。Poisson 首项采用 90 位十进制浮点数，截到 36000 项，参数和偏差见结果中的 `poisson`，不作区间认证。
@@ -22,6 +23,10 @@ py -3.12 -B research/routes/gaussian-lattice-20261212/verify_smooth.py
 **平滑截断。** [推导与式 (18)–(33)](../research/routes/gaussian-lattice-20261212/smooth.md) · [脚本](../research/routes/gaussian-lattice-20261212/verify_smooth.py) · [结果](../research/routes/gaussian-lattice-20261212/smooth-results.json) · [记录和 SHA-256](../research/routes/gaussian-lattice-20261212/smooth-record.json)
 
 第二条命令复用第一份脚本中的整数函数。用两组各 240 项的 Euler 变换构造独立有理区间，核对五组双侧逼近、5130 次模素数平方同余和六个行列式。夹逼用精确分数比较，余弦偏差和间距展示用双精度浮点。参数和误差范围见推导第 7 节。
+
+**截断外相减与同时闭路。** [推导与式 (34)–(47)](../research/routes/gaussian-lattice-20261212/cycles.md) · [脚本](../research/routes/gaussian-lattice-20261212/verify_cycles.py) · [结果](../research/routes/gaussian-lattice-20261212/cycle-results.json) · [记录和 SHA-256](../research/routes/gaussian-lattice-20261212/cycle-record.json)
+
+第三条命令对八个素数阶计算 16 个线性和。七阶的两种比值夹住参考区间，$d=173$ 时均偏高。前四阶另作 66 次完整矩阵的模素数幂消元，其中 $(d,j,p)=(179,0,53)$ 回收四层，其余回收三层。两侧夹逼没有覆盖所有小阶。
 
 <a id="borromean-eight-tetrahedra"></a>
 

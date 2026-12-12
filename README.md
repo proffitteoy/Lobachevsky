@@ -8,7 +8,7 @@
 
 **十二分角的几何构造。** 这个特例等价于正理想八面体和正理想四面体的体积比 $v_8/v_3$ 无理。在 Borromean 环补空间，四条中心边已接成一条连通正向开放链，取轴端点 $1/q$ 和绕数 $k=q^2$，当 $q$ 增大时其总亏损为 $O(1/k)$。另有八块四面体组成的度数一闭链，32 个有向面记录可精确复核，其亏损固定为 $8v_3-2v_8>0$。下一步是把开放链剩余的面全部配好，同时使整条闭链的总亏损仍趋于零。[十二分角专题](docs/N12_CURRENT_STATE.md#geometric-capping) · [四轴构造](research/routes/borromean-edge-length-balance.md#connected-four-stars) · [八块闭链](research/routes/borromean-matrix-audit.md#baseline)
 
-**格点和与行列式。** 对一般分母，提取共同因子 $\pi^2$ 后，有理双重级数与原数族之间有有理可逆变换。十二分角的两个格点和之比可用六个有理截断从两侧夹住。平滑行列式可由模 $2$ 保证非零，但零关系假设下，其最简分母对数为二次阶，超过实处的 $d^{3/2}$ 阶衰减。[有理约化](research/routes/gaussian-lattice-20261212/README.md) · [原行列式](research/routes/gaussian-lattice-20261212/hankel.md) · [双侧逼近与分母下界](research/routes/gaussian-lattice-20261212/smooth.md)
+**格点和与行列式。** 对一般分母，提取共同因子 $\pi^2$ 后，有理双重级数与原数族之间有有理可逆变换。十二分角可用两种有理权从两侧逼近格点和之比。逐项减去截断外的值后，所选整数线性和的对数分母降至 $\Theta(\sqrt d\log d)$，与实处的 $\sqrt d$ 阶衰减仍差一个对数因子。[有理约化](research/routes/gaussian-lattice-20261212/README.md) · [平滑截断](research/routes/gaussian-lattice-20261212/smooth.md) · [截断外相减与同时闭路](research/routes/gaussian-lattice-20261212/cycles.md)
 
 ## 从这里阅读
 

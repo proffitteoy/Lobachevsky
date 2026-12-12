@@ -18,7 +18,9 @@
 
 [有理双重级数](../routes/gaussian-lattice-20261212/README.md)先在形式分布模上平移，后用奇特征证明有理矩阵可逆。十二分角上，分离两轴的矩形移位至多秩二。[第一种行列式](../routes/gaussian-lattice-20261212/hankel.md)在充分大的分裂素数阶有 $v_d(J_d)=-2d$，仅此素数已超过该稿实处估计的收益。
 
-[平滑截断](../routes/gaussian-lattice-20261212/smooth.md)在二维 Fourier 零频消去面积项，首个非零频率给出两侧有理逼近。新矩阵由模 $2$ 保证非零。格点平移控制所有截断尾部，使零关系假设下每个固定倍数区间内的大分裂素数都保留二次分母，除去权的少量例外。式 (28) 的实际分母对数为 $(1/2+o(1))d^2$。把原卷积逆放回扰动项仍产生单向偏移，[下一步](../../docs/research-main-direction-action.md#gaussian-lattice)须检验能否在同一素数处形成闭路并改变模素数的行列式。
+[平滑截断](../routes/gaussian-lattice-20261212/smooth.md)在二维 Fourier 零频消去面积项，首个非零频率给出两侧有理逼近。新矩阵由模 $2$ 保证非零。格点平移控制所有截断尾部，使零关系假设下每个固定倍数区间内的大分裂素数都保留二次分母，除去权的少量例外。式 (28) 的实际分母对数为 $(1/2+o(1))d^2$。
+
+[混合权与同时闭路](../routes/gaussian-lattice-20261212/cycles.md)利用 Bessel 函数的平移公式控制截断内的主项，再用截断外的交错消去逐项清除 $n^2$。指定线性和的对数分母从线性阶降至 $\Theta(\sqrt d\log d)$。同一批修正项分给多个素数的循环矩阵后，公共特征线保留这个低分母，但完整矩阵在零关系下仍有二次阶对数分母。[下一步](../../docs/research-main-direction-action.md#gaussian-lattice)须控制式 (43) 以后的赋值或改变商块。
 
 <a id="rodrigues"></a>
 

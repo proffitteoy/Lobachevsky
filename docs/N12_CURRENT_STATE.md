@@ -4,7 +4,7 @@
 
 ## 两平方和与有理 Hankel 行列式
 
-以 $r_2(n)$ 计有序带符号的两平方表示，令 $T_j=\frac14\sum_{n\equiv j\bmod12}r_2(n)/n^2$，$j=1,5$。则 $v_8/v_3=3(T_1+T_5)/(T_1-T_5)$。对充分大奇数 $d$，六个有理截断的极值可从两侧逼近 $T_1/T_5$，误差均为 $d^{-1/2}e^{-\pi\sqrt d/6}$ 的常数倍。平滑行列式在无穷多阶为模 $2$ 单位。若有零关系，两个极值对应的 $\log|J|\sim-\pi d^{3/2}/6$，但 $\log\operatorname{den}J\sim d^2/2$，这个构造仍不能反证。[约化及 Poisson 首项](../research/routes/gaussian-lattice-20261212/README.md) · [原行列式](../research/routes/gaussian-lattice-20261212/hankel.md) · [平滑权与分母证明](../research/routes/gaussian-lattice-20261212/smooth.md) · [复算](../experiments/README.md#gaussian-lattice)
+以 $r_2(n)$ 计有序带符号的两平方表示，令 $T_j=\frac14\sum_{n\equiv j\bmod12}r_2(n)/n^2$，$j=1,5$。则 $v_8/v_3=3(T_1+T_5)/(T_1-T_5)$。在[平滑截断](../research/routes/gaussian-lattice-20261212/smooth.md)上混合不同次数，再减去截断外的取值，沿充分大素数阶 $d$，两侧逼近 $T_1/T_5$ 的误差达到 $\asymp d^{15/4}e^{-\pi\sqrt d/3}$。所选线性和的对数分母为 $\Theta(\sqrt d\log d)$，没有得到比值的最简分母下界。若有零关系，同时闭路的完整行列式仍需 $(1/2+o(1))d^2$ 的对数分母。[有理约化](../research/routes/gaussian-lattice-20261212/README.md) · [原行列式](../research/routes/gaussian-lattice-20261212/hankel.md) · [混合权与闭路](../research/routes/gaussian-lattice-20261212/cycles.md) · [复算](../experiments/README.md#gaussian-lattice)
 
 <a id="geometric-capping"></a>
 
