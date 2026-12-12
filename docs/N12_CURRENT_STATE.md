@@ -4,7 +4,7 @@
 
 ## 两平方和与有理 Hankel 行列式
 
-以 $r_2(n)$ 计有序带符号的两平方表示，令 $T_j=\frac14\sum_{n\equiv j\bmod12}r_2(n)/n^2$，$j=1,5$。则 $v_8/v_3=3(T_1+T_5)/(T_1-T_5)$。格点级数的径向指数衰减不能直接传给截断系数。对新的有理行列式，保证非零的素数阶 $d$ 本身要求至少 $2d\log d$ 的衰减，而现有逐行法只给出主项 $\tfrac32 d\log d$。仅优化其他素数还不够。[约化及 Poisson 首项](../research/routes/gaussian-lattice-20261212/README.md) · [行列式证明](../research/routes/gaussian-lattice-20261212/hankel.md) · [复算](../experiments/README.md#gaussian-lattice)
+以 $r_2(n)$ 计有序带符号的两平方表示，令 $T_j=\frac14\sum_{n\equiv j\bmod12}r_2(n)/n^2$，$j=1,5$。则 $v_8/v_3=3(T_1+T_5)/(T_1-T_5)$。对充分大奇数 $d$，六个有理截断的极值可从两侧逼近 $T_1/T_5$，误差均为 $d^{-1/2}e^{-\pi\sqrt d/6}$ 的常数倍。平滑行列式在无穷多阶为模 $2$ 单位。若有零关系，两个极值对应的 $\log|J|\sim-\pi d^{3/2}/6$，但 $\log\operatorname{den}J\sim d^2/2$，这个构造仍不能反证。[约化及 Poisson 首项](../research/routes/gaussian-lattice-20261212/README.md) · [原行列式](../research/routes/gaussian-lattice-20261212/hankel.md) · [平滑权与分母证明](../research/routes/gaussian-lattice-20261212/smooth.md) · [复算](../experiments/README.md#gaussian-lattice)
 
 <a id="geometric-capping"></a>
 

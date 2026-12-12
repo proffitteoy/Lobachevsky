@@ -12,11 +12,16 @@
 
 ```powershell
 py -3.12 -B research/routes/gaussian-lattice-20261212/verify.py
+py -3.12 -B research/routes/gaussian-lattice-20261212/verify_smooth.py
 ```
 
 - 整数消元核对 $3\le N\le80$ 的有理矩阵和消失剩余类比例。枚举两种格点至 $n=1600$。Poisson 首项采用 90 位十进制浮点数，截到 36000 项，参数和偏差见结果中的 `poisson`，不作区间认证。
 - 对 $(a,b)=(1,-2),(2,-21)$ 及 $d=5,13,17,29,37,41,53,61,73,89,97$，用整数 Bareiss 消元核验 22 个有理行列式。全部满足式 (11) 和 (12)，并专门检查 $v_5(J_{13})=-28$ 的第一组方向。结果只对小阶保留完整分数，其余列出位长和局部数据。
 - 在式 (15) 适用的 182 个阶数、方向、素数组合中，164 个用足局部分母上界，18 个发生约分。模素数平方的补块检验在其中 16 个给出完整收益。另两个均为 $(37,41)$，式 (17) 解释其四层收益。这里覆盖的是测试参数，不能据此断言无穷素数阶的实际分母率，也没有假设样本方向给出零周期。
+
+**平滑截断。** [推导与式 (18)–(33)](../research/routes/gaussian-lattice-20261212/smooth.md) · [脚本](../research/routes/gaussian-lattice-20261212/verify_smooth.py) · [结果](../research/routes/gaussian-lattice-20261212/smooth-results.json) · [记录和 SHA-256](../research/routes/gaussian-lattice-20261212/smooth-record.json)
+
+第二条命令复用第一份脚本中的整数函数。用两组各 240 项的 Euler 变换构造独立有理区间，核对五组双侧逼近、5130 次模素数平方同余和六个行列式。夹逼用精确分数比较，余弦偏差和间距展示用双精度浮点。参数和误差范围见推导第 7 节。
 
 <a id="borromean-eight-tetrahedra"></a>
 

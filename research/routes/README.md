@@ -11,7 +11,7 @@
 
 ## 一般分母的算术与周期
 
-- [有理双重级数与十二分角格点和](gaussian-lattice-20261212/README.md) · [Hankel 行列式的素数赋值与解析限制](gaussian-lattice-20261212/hankel.md) · [有限复算](../../experiments/README.md#gaussian-lattice)
+- [有理双重级数与十二分角格点和](gaussian-lattice-20261212/README.md) · [Hankel 行列式的素数赋值与解析限制](gaussian-lattice-20261212/hankel.md) · [双侧逼近与最简分母](gaussian-lattice-20261212/smooth.md) · [有限复算](../../experiments/README.md#gaussian-lattice)
 
 原 Rodrigues 完整和的算术分析和 Mellin 商的构造各有独立正文。查其他候选方法及其适用范围，可按证明地图中的对象定位。[Rodrigues 算术](rodrigues-arithmetic.md) · [Mellin 构造](mellin-constructions.md) · [证明地图](../structural-period/ACTIVE_PROOF_MAP_ZH.md)
 
