@@ -28,13 +28,19 @@
 
 [完整阅读与证据边界](../routes/rodrigues-basis-20261018/READING_GUIDE_ZH.md)把同一完整截止的非零性加强为每阶有理基，并给最小域稳定及首活跃 $t\mid M$。获胜子列与真实全分母仍开放；阶段扫描和Newton完整高度限制均不排除无限稀疏子列。
 
-固定 [MAIN](../../proof/MAIN.md) 的原域、非零整数方向、完整 $b_m(q)$ 和正误差证书。最新[首活跃带定理](third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)对固定偶数 $M\ge10$ 给出
+固定 [MAIN](../../proof/MAIN.md) 的原域、完整 $b_m(q)$ 和正误差证书。[首活跃带定理](third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)对固定偶数 $M\ge10$ 和固定非零整数方向给出
 
 $$
 \#\{m\le X:\mathcal N_m(q)<1\}=O_{M,q}(X^{3/4}).
 $$
 
-该定理没有排除无限稀疏获胜子列。[第三素数带](third-prime-band-20261003/ACTUAL_THIRD_PRIME_BAND_THEOREM_ZH.md)及此前两个素数带各保留其明确参数范围，不能替代全素数绝对预算。
+[跨阶计数新稿](../routes/rodrigues-spacing-20261212/README.md)用实际尾和、一次矩和边界项组成三维状态。直接跨阶式把长为 $H$ 的转移所需对数高度控制在 $O_M(H\log(e m/H))$。外幂估计保证三个时刻的观测行列式非零，故三个相近阶的共同例外素数总量受限。新稿给出对所有偶数 $M\ge4$ 的统一计数
+
+$$
+\#\{m\le X:\exists q\ne0,\ \mathcal N_m(q)<1\}=O_M(\log(2X)).
+$$
+
+这是待审的必要限制，仍允许无限稀疏子列。[第三素数带](third-prime-band-20261003/ACTUAL_THIRD_PRIME_BAND_THEOREM_ZH.md)及此前两个素数带各保留其明确参数范围，不能替代全素数绝对预算。
 
 [同一系数对归一化定理](normalization-invariant-20261003/README.md)令 $b=B/A\ne0$，证明共同分式理想满足 $A\mathcal O_K+B\mathcal O_K=A\mathfrak d(b)^{-1}$。同乘标量并准确计入理想、搬运原嵌入界，原预算不变；实际整标量实现的预算不小于原预算。它只限制同一系数对及原界，不排除非比例新行、新族或更强余项界。
 

@@ -2,6 +2,14 @@
 
 查某个实验时，从下面对应日期的记录进入原表、代码和复算说明。各批次的核验范围以该日期的记录为准。研究问题和证明进度见[仓库首页](../README.md)。
 
+<a id="rodrigues-spacing"></a>
+
+## 原 Rodrigues 完整和的跨阶公式（2026-12-12）
+
+[推导](../research/routes/rodrigues-spacing-20261212/README.md) · [脚本](../research/routes/rodrigues-spacing-20261212/verify.py) · [结果](../research/routes/rodrigues-spacing-20261212/results.json) · [记录与 SHA-256](../research/routes/rodrigues-spacing-20261212/computation-record.json)
+
+在仓库根目录运行 `py -3.12 -B research/routes/rodrigues-spacing-20261212/verify.py`。使用标准库逐项核对 2155 个真实整数截断、1280 个有理转移矩阵、4480 个三时刻行列式，以及 $M=4,8$ 的素数带边界。核验范围见推导第 7 节。没有通过扫描估计无限阶计数。
+
 <a id="gaussian-lattice"></a>
 
 ## 格点级数与有理行列式（2026-12-12）

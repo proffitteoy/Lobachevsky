@@ -8,6 +8,10 @@
 
 [后续原稿与研究包](#后续原稿与研究包)列出已同步的新增材料及所有子目录。
 
+## 原 Rodrigues 完整和
+
+[跨阶转移与候选阶计数](../routes/rodrigues-spacing-20261212/README.md) · [首活跃带](third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md) · [程序、数据和核验范围](../../experiments/README.md#rodrigues-spacing)
+
 ## 格点和与有理行列式
 
 [一般分母与十二分角的推导](../routes/gaussian-lattice-20261212/README.md) · [反对角和补块](../routes/gaussian-lattice-20261212/hankel.md) · [双侧逼近与分母下界](../routes/gaussian-lattice-20261212/smooth.md) · [混合权与同时闭路](../routes/gaussian-lattice-20261212/cycles.md) · [程序、数据和核验范围](../../experiments/README.md#gaussian-lattice)

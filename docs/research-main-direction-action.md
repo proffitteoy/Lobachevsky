@@ -26,7 +26,9 @@
 
 **需要输出。** 对原共同整数在指定移动素数带内证明选择性 radical／算术导数 gcd 估计，明确它如何改善原完整分子的真实模平方约消；再联合其余素数层、[归一化分子](../research/structural-period/normalizer-cancellation-20261003/README.md)、小素数及全部嵌入，在每个可能关系方向的同一子列取得下文原 Rodrigues 净量。整个整数的高度上界收费过宽，不能直接当作足够小的带内费用。
 
-**子列限制。** [首活跃带定理](../research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)对固定偶数 $M\ge10$ 已证 $\#\{m\le X:\mathcal N_m(q)<1\}=O_{M,q}(X^{3/4})$。一般完成命题仍须覆盖全部固定对象；该范围的原获胜子列必须稀疏，尚未被排除。[同对归一化不变量](../research/structural-period/normalization-invariant-20261003/README.md)只限制搬运原嵌入界的同一系数对：准确计入共同理想后，同乘标量不改善预算。非比例新行、新族或更强余项必须重新证明完整证书。
+**子列限制。** [首活跃带定理](../research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)对固定偶数 $M\ge10$ 给出 $O_{M,q}(X^{3/4})$ 的计数。[跨阶计数新稿](../research/routes/rodrigues-spacing-20261212/README.md)对固定偶数 $M\ge4$ 把所有非零整数方向的候选阶并集限制为 $O_M(\log(2X))$。对可能关系方向，任一满足原预算条件的无界子列最终须有 $m_{j+2}>(1+\delta_M)m_j$。新稿尚待外部审读。式 (10) 只能约束三阶共有的例外素数，下一步要对一个孤立阶的实际尾和做逐阶估计。若得到的是排除所有大阶的下界，它只说明原证书不能通过该方式收尾，不能推出周期关系成立。
+
+[同对归一化不变量](../research/structural-period/normalization-invariant-20261003/README.md)只限制搬运原嵌入界的同一系数对。准确计入共同理想后，同乘标量不改善预算。非比例新行、新族或更强余项必须重新证明完整证书。
 
 **N=12 的必要质量门槛。** [原完整尾和的平方约消结果](../research/routes/rodrigues-arithmetic.md#n12-square-cancellation)将可能关系方向的首活跃权固定为1。沿无界获胜子列，在 $T_m/2<p\le T_m$、$T_m=24m+2$ 中定义总质量 $S_m$、$p\mid F_{m,p}$ 的质量 $S_{1,m}$、$p^2\mid F_{m,p}$ 的质量 $S_{2,m}$，均按 $\log p$ 加权，必须满足
 
