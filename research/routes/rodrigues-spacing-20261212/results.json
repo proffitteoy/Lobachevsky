@@ -1,0 +1,19 @@
+{
+  "transfer": {
+    "integer_cutoffs": 2155,
+    "distinct_kappa": 80,
+    "rational_jump_matrices": 1280,
+    "nonzero_observation_minors": 4480
+  },
+  "boundary": {
+    "4": [
+      2255,
+      10476,
+      5907
+    ],
+    "8_t2": [
+      2007,
+      5907
+    ]
+  }
+}

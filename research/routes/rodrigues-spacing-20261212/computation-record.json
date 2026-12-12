@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-12T04:23:10+00:00",
+  "task": {
+    "file": "README.md",
+    "sha256": "7cfa0e79a6bd7454dbab61c96e3737bbb957031d0dd6cbec41ef01b6b4356f0a",
+    "object": "原 Rodrigues 尾和跨阶公式、三时刻观测与小分母边界的有限复核",
+    "deliverables": [
+      "README.md",
+      "verify.py",
+      "results.json"
+    ]
+  },
+  "mathematical_context": {
+    "assumptions": [
+      "整数截断取 m=2..16，步长 1..min(m,6)，a=m+s..4m。",
+      "有理特化参数由 h=2..16 得到，m=24,101，步长 1..8。",
+      "M=4 和 (M,t)=(8,2) 的指定素数带取 m=4..200。"
+    ],
+    "domain": "整数、精确有理数及素数幂整除",
+    "precision": {
+      "mode": "exact",
+      "working_digits": null,
+      "target_tolerance": "有理恒等式零残差，非零性和素数幂赋值精确检查。"
+    }
+  },
+  "implementation_discovery": {
+    "mathematica": {
+      "candidate_implementations": [
+        "SeriesCoefficient",
+        "CharacteristicPolynomial",
+        "Det"
+      ],
+      "existence_evidence": "在 MCP 中展开一步转移的三次系数，因式分解特征多项式并计算观测行列式。",
+      "local_availability": "available",
+      "availability_evidence": "本次会话核对三个极限特征值及观测行列式 109032334325 κ /339738624。该代数式也可按正文直接手算。"
+    },
+    "sagemath": {
+      "candidate_implementations": [
+        "matrix(QQ)"
+      ],
+      "existence_evidence": "可选有理矩阵实现。",
+      "local_availability": "unavailable",
+      "availability_evidence": "本机后端清单未发现原生 sage。"
+    },
+    "python": {
+      "candidate_implementations": [
+        "fractions.Fraction",
+        "math.comb",
+        "math.factorial"
+      ],
+      "existence_evidence": "在 CPython 3.12 上完成全部断言及 JSON 输出。",
+      "local_availability": "available",
+      "availability_evidence": "Windows x64，py -3.12 -B 实测版本 3.12.0rc3。"
+    }
+  },
+  "decision": {
+    "selected_backend": "python",
+    "backend_version": "3.12.0rc3",
+    "selection_reason": "原始二项式和可用任意精度整数直接计算，有理矩阵可由标准库逐项比对。",
+    "fallback_reason": "not-required"
+  },
+  "execution": {
+    "status": "complete",
+    "interface": "Windows PowerShell / CPython",
+    "command_or_input": "py -3.12 -B research/routes/rodrigues-spacing-20261212/verify.py",
+    "code_artifact": "verify.py"
+  },
+  "artifacts": [
+    {
+      "path": "verify.py",
+      "role": "code",
+      "sha256": "1aa59f169687d61d3d302c5c78a71a3f9d94db4f7051d69916f7abf6f42698ed"
+    },
+    {
+      "path": "results.json",
+      "role": "result",
+      "sha256": "09995297fe87d786b508c0708da71e37b35c3296e473c71c71dd3013844a881d"
+    }
+  ],
+  "result": {
+    "status": "complete",
+    "summary": "2155 个整数截断、1280 个有理转移矩阵、4480 个观测行列式通过。另对小分母分段核验真实边界赋值与双源比值。",
+    "result_artifact": "results.json"
+  },
+  "verification": {
+    "methods": [
+      "逐项二项式求和与直接跨阶转移对照。",
+      "三个基向量上对比逐步复合与直接公式，再求三时刻行列式。",
+      "枚举 M=4 与 M=8 第二方向的素数带，逐一检验边界项。"
+    ],
+    "evidence_level": "bounded-check",
+    "residual_or_error": "全部精确相等和非零断言通过。",
+    "limitations": [
+      "有限核验不证明区间计数或具体起效阈值。",
+      "未证明存在或不存在命题 B 要求的无限子列。"
+    ]
+  }
+}
