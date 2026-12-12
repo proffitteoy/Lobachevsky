@@ -1,0 +1,800 @@
+{
+  "full_rank_and_density_N": [
+    3,
+    80
+  ],
+  "matrices": {
+    "5": [
+      [
+        "4/25",
+        "2/25"
+      ],
+      [
+        "2/25",
+        "-4/25"
+      ]
+    ],
+    "8": [
+      [
+        "5/16",
+        "-3/16"
+      ],
+      [
+        "-3/16",
+        "5/16"
+      ]
+    ],
+    "12": [
+      [
+        "5/18",
+        "-5/54"
+      ],
+      [
+        "-5/54",
+        "5/18"
+      ]
+    ],
+    "24": [
+      [
+        "109/432",
+        "-11/432",
+        "23/144",
+        "-131/432"
+      ],
+      [
+        "-11/432",
+        "109/432",
+        "-131/432",
+        "23/144"
+      ],
+      [
+        "23/144",
+        "-131/432",
+        "109/432",
+        "-11/432"
+      ],
+      [
+        "-131/432",
+        "23/144",
+        "-11/432",
+        "109/432"
+      ]
+    ]
+  },
+  "lattice_last_n": 1600,
+  "poisson": [
+    {
+      "t": "0.02",
+      "ratio": "0.638235270870407",
+      "abs_difference_from_1": "0.361764729129592"
+    },
+    {
+      "t": "0.01",
+      "ratio": "0.778028375281156",
+      "abs_difference_from_1": "0.221971624718843"
+    },
+    {
+      "t": "0.005",
+      "ratio": "0.874232995834210",
+      "abs_difference_from_1": "0.125767004165789"
+    }
+  ],
+  "hankel": [
+    {
+      "d": 5,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 2,
+      "X": 3,
+      "v_d": -10,
+      "sign": 1,
+      "denominator_bits": 32,
+      "bound_bits": 105,
+      "quotient_bits": 74,
+      "tight_primes": [
+        5
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": "153029331/2500000000"
+    },
+    {
+      "d": 5,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 2,
+      "X": 3,
+      "v_d": -10,
+      "sign": -1,
+      "denominator_bits": 26,
+      "bound_bits": 105,
+      "quotient_bits": 80,
+      "tight_primes": [
+        5
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": "-451276353/39062500"
+    },
+    {
+      "d": 13,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 3,
+      "X": 6,
+      "v_d": -26,
+      "sign": 1,
+      "denominator_bits": 273,
+      "bound_bits": 586,
+      "quotient_bits": 313,
+      "tight_primes": [
+        13,
+        17
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": "32385103936212889847624297807278895394978971246434806539202926662845442572510208/13573066580719896956057133700645243775067442410522069026535673476755619049072265625"
+    },
+    {
+      "d": 13,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 3,
+      "X": 6,
+      "v_d": -26,
+      "sign": -1,
+      "denominator_bits": 272,
+      "bound_bits": 586,
+      "quotient_bits": 315,
+      "tight_primes": [
+        13,
+        17
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": "-3185639865380297008879528978121341783216952598969730641452435918243179030657460338688/4524355526906632318685711233548414591689147470174023008845224492251873016357421875"
+    },
+    {
+      "d": 17,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 4,
+      "X": 6,
+      "v_d": -34,
+      "sign": 1,
+      "denominator_bits": 373,
+      "bound_bits": 964,
+      "quotient_bits": 591,
+      "tight_primes": [
+        17,
+        29
+      ],
+      "drops_p_nullity_gain": [
+        [
+          13,
+          1,
+          2
+        ]
+      ],
+      "second_layer_nullity": {
+        "13": 1
+      },
+      "exact_J": null
+    },
+    {
+      "d": 17,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 4,
+      "X": 6,
+      "v_d": -34,
+      "sign": 1,
+      "denominator_bits": 351,
+      "bound_bits": 964,
+      "quotient_bits": 613,
+      "tight_primes": [
+        17,
+        29
+      ],
+      "drops_p_nullity_gain": [
+        [
+          13,
+          1,
+          2
+        ]
+      ],
+      "second_layer_nullity": {
+        "13": 1
+      },
+      "exact_J": null
+    },
+    {
+      "d": 29,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 4,
+      "X": 11,
+      "v_d": -58,
+      "sign": 1,
+      "denominator_bits": 1269,
+      "bound_bits": 2661,
+      "quotient_bits": 1393,
+      "tight_primes": [
+        13,
+        17,
+        29,
+        37,
+        41
+      ],
+      "drops_p_nullity_gain": [
+        [
+          53,
+          1,
+          2
+        ]
+      ],
+      "second_layer_nullity": {
+        "53": 1
+      },
+      "exact_J": null
+    },
+    {
+      "d": 29,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 4,
+      "X": 11,
+      "v_d": -58,
+      "sign": -1,
+      "denominator_bits": 1221,
+      "bound_bits": 2661,
+      "quotient_bits": 1441,
+      "tight_primes": [
+        17,
+        29,
+        37,
+        41,
+        53
+      ],
+      "drops_p_nullity_gain": [
+        [
+          13,
+          3,
+          3
+        ]
+      ],
+      "second_layer_nullity": {
+        "13": 0
+      },
+      "exact_J": null
+    },
+    {
+      "d": 37,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 5,
+      "X": 12,
+      "v_d": -74,
+      "sign": 1,
+      "denominator_bits": 2311,
+      "bound_bits": 4084,
+      "quotient_bits": 1773,
+      "tight_primes": [
+        13,
+        17,
+        37,
+        53,
+        61,
+        73
+      ],
+      "drops_p_nullity_gain": [
+        [
+          29,
+          4,
+          8
+        ],
+        [
+          41,
+          1,
+          4
+        ]
+      ],
+      "second_layer_nullity": {
+        "29": 4,
+        "41": 1
+      },
+      "exact_J": null
+    },
+    {
+      "d": 37,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 5,
+      "X": 12,
+      "v_d": -74,
+      "sign": 1,
+      "denominator_bits": 2311,
+      "bound_bits": 4084,
+      "quotient_bits": 1773,
+      "tight_primes": [
+        13,
+        17,
+        37,
+        53,
+        61,
+        73
+      ],
+      "drops_p_nullity_gain": [
+        [
+          29,
+          4,
+          8
+        ],
+        [
+          41,
+          1,
+          4
+        ]
+      ],
+      "second_layer_nullity": {
+        "29": 4,
+        "41": 1
+      },
+      "exact_J": null
+    },
+    {
+      "d": 41,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 5,
+      "X": 13,
+      "v_d": -82,
+      "sign": 1,
+      "denominator_bits": 3054,
+      "bound_bits": 5054,
+      "quotient_bits": 2000,
+      "tight_primes": [
+        17,
+        29,
+        41,
+        53,
+        61,
+        73
+      ],
+      "drops_p_nullity_gain": [
+        [
+          37,
+          4,
+          4
+        ]
+      ],
+      "second_layer_nullity": {
+        "37": 0
+      },
+      "exact_J": null
+    },
+    {
+      "d": 41,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 5,
+      "X": 13,
+      "v_d": -82,
+      "sign": -1,
+      "denominator_bits": 3077,
+      "bound_bits": 5054,
+      "quotient_bits": 1977,
+      "tight_primes": [
+        17,
+        29,
+        37,
+        41,
+        53,
+        61,
+        73
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": null
+    },
+    {
+      "d": 53,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 5,
+      "X": 17,
+      "v_d": -106,
+      "sign": 1,
+      "denominator_bits": 5048,
+      "bound_bits": 7522,
+      "quotient_bits": 2474,
+      "tight_primes": [
+        29,
+        37,
+        53,
+        61,
+        73,
+        89,
+        97,
+        101
+      ],
+      "drops_p_nullity_gain": [
+        [
+          41,
+          1,
+          1
+        ]
+      ],
+      "second_layer_nullity": {
+        "41": 0
+      },
+      "exact_J": null
+    },
+    {
+      "d": 53,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 5,
+      "X": 17,
+      "v_d": -106,
+      "sign": -1,
+      "denominator_bits": 5065,
+      "bound_bits": 7522,
+      "quotient_bits": 2458,
+      "tight_primes": [
+        29,
+        37,
+        41,
+        53,
+        61,
+        73,
+        89,
+        97,
+        101
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": null
+    },
+    {
+      "d": 61,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 5,
+      "X": 20,
+      "v_d": -122,
+      "sign": 1,
+      "denominator_bits": 6567,
+      "bound_bits": 10454,
+      "quotient_bits": 3887,
+      "tight_primes": [
+        29,
+        37,
+        53,
+        61,
+        73,
+        89,
+        97,
+        101,
+        109,
+        113
+      ],
+      "drops_p_nullity_gain": [
+        [
+          41,
+          1,
+          1
+        ]
+      ],
+      "second_layer_nullity": {
+        "41": 0
+      },
+      "exact_J": null
+    },
+    {
+      "d": 61,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 5,
+      "X": 20,
+      "v_d": -122,
+      "sign": -1,
+      "denominator_bits": 6570,
+      "bound_bits": 10454,
+      "quotient_bits": 3884,
+      "tight_primes": [
+        29,
+        37,
+        41,
+        53,
+        61,
+        73,
+        89,
+        97,
+        101,
+        109,
+        113
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": null
+    },
+    {
+      "d": 73,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 6,
+      "X": 20,
+      "v_d": -146,
+      "sign": 1,
+      "denominator_bits": 9120,
+      "bound_bits": 14196,
+      "quotient_bits": 5077,
+      "tight_primes": [
+        29,
+        37,
+        41,
+        53,
+        61,
+        73,
+        89,
+        97,
+        101,
+        109,
+        113,
+        137
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": null
+    },
+    {
+      "d": 73,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 6,
+      "X": 20,
+      "v_d": -146,
+      "sign": -1,
+      "denominator_bits": 9016,
+      "bound_bits": 14196,
+      "quotient_bits": 5181,
+      "tight_primes": [
+        29,
+        37,
+        41,
+        53,
+        61,
+        73,
+        89,
+        97,
+        101,
+        109,
+        113,
+        137
+      ],
+      "drops_p_nullity_gain": [],
+      "second_layer_nullity": {},
+      "exact_J": null
+    },
+    {
+      "d": 89,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 6,
+      "X": 25,
+      "v_d": -178,
+      "sign": 1,
+      "denominator_bits": 13611,
+      "bound_bits": 20754,
+      "quotient_bits": 7143,
+      "tight_primes": [
+        37,
+        41,
+        53,
+        61,
+        73,
+        89,
+        101,
+        109,
+        113,
+        137,
+        149,
+        157,
+        173
+      ],
+      "drops_p_nullity_gain": [
+        [
+          29,
+          1,
+          1
+        ],
+        [
+          97,
+          1,
+          2
+        ]
+      ],
+      "second_layer_nullity": {
+        "29": 0,
+        "97": 1
+      },
+      "exact_J": null
+    },
+    {
+      "d": 89,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 6,
+      "X": 25,
+      "v_d": -178,
+      "sign": -1,
+      "denominator_bits": 13483,
+      "bound_bits": 20754,
+      "quotient_bits": 7272,
+      "tight_primes": [
+        29,
+        37,
+        41,
+        53,
+        61,
+        73,
+        89,
+        101,
+        109,
+        113,
+        137,
+        149,
+        157,
+        173
+      ],
+      "drops_p_nullity_gain": [
+        [
+          97,
+          1,
+          2
+        ]
+      ],
+      "second_layer_nullity": {
+        "97": 1
+      },
+      "exact_J": null
+    },
+    {
+      "d": 97,
+      "direction": [
+        1,
+        -2
+      ],
+      "K": 6,
+      "X": 27,
+      "v_d": -194,
+      "sign": 1,
+      "denominator_bits": 16141,
+      "bound_bits": 23738,
+      "quotient_bits": 7598,
+      "tight_primes": [
+        29,
+        37,
+        41,
+        53,
+        61,
+        73,
+        97,
+        109,
+        113,
+        137,
+        149,
+        157,
+        173,
+        181,
+        193
+      ],
+      "drops_p_nullity_gain": [
+        [
+          89,
+          4,
+          8
+        ],
+        [
+          101,
+          2,
+          4
+        ]
+      ],
+      "second_layer_nullity": {
+        "89": 4,
+        "101": 2
+      },
+      "exact_J": null
+    },
+    {
+      "d": 97,
+      "direction": [
+        2,
+        -21
+      ],
+      "K": 6,
+      "X": 27,
+      "v_d": -194,
+      "sign": -1,
+      "denominator_bits": 16018,
+      "bound_bits": 23738,
+      "quotient_bits": 7721,
+      "tight_primes": [
+        29,
+        37,
+        41,
+        53,
+        61,
+        73,
+        97,
+        109,
+        113,
+        137,
+        149,
+        157,
+        173,
+        181,
+        193
+      ],
+      "drops_p_nullity_gain": [
+        [
+          89,
+          4,
+          8
+        ],
+        [
+          101,
+          2,
+          4
+        ]
+      ],
+      "second_layer_nullity": {
+        "89": 4,
+        "101": 2
+      },
+      "exact_J": null
+    }
+  ]
+}

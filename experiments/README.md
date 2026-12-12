@@ -2,6 +2,22 @@
 
 查某个实验时，从下面对应日期的记录进入原表、代码和复算说明。各批次的核验范围以该日期的记录为准。研究问题和证明进度见[仓库首页](../README.md)。
 
+<a id="gaussian-lattice"></a>
+
+## 格点级数与有理行列式（2026-12-12）
+
+[一般分母的约化](../research/routes/gaussian-lattice-20261212/README.md) · [格点行列式及式 (8)–(17)](../research/routes/gaussian-lattice-20261212/hankel.md) · [脚本](../research/routes/gaussian-lattice-20261212/verify.py) · [结果](../research/routes/gaussian-lattice-20261212/results.json) · [环境与 SHA-256](../research/routes/gaussian-lattice-20261212/computation-record.json)
+
+在仓库根目录运行以下命令。脚本只需 Python 3.12 标准库，在标准输出写 JSON，不覆盖留存数据。
+
+```powershell
+py -3.12 -B research/routes/gaussian-lattice-20261212/verify.py
+```
+
+- 整数消元核对 $3\le N\le80$ 的有理矩阵和消失剩余类比例。枚举两种格点至 $n=1600$。Poisson 首项采用 90 位十进制浮点数，截到 36000 项，参数和偏差见结果中的 `poisson`，不作区间认证。
+- 对 $(a,b)=(1,-2),(2,-21)$ 及 $d=5,13,17,29,37,41,53,61,73,89,97$，用整数 Bareiss 消元核验 22 个有理行列式。全部满足式 (11) 和 (12)，并专门检查 $v_5(J_{13})=-28$ 的第一组方向。结果只对小阶保留完整分数，其余列出位长和局部数据。
+- 在式 (15) 适用的 182 个阶数、方向、素数组合中，164 个用足局部分母上界，18 个发生约分。模素数平方的补块检验在其中 16 个给出完整收益。另两个均为 $(37,41)$，式 (17) 解释其四层收益。这里覆盖的是测试参数，不能据此断言无穷素数阶的实际分母率，也没有假设样本方向给出零周期。
+
 <a id="borromean-eight-tetrahedra"></a>
 
 ## Borromean 八块闭链的精确复算（2026-11-24）

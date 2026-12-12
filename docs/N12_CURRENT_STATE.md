@@ -1,6 +1,10 @@
 # $N=12$ 当前状态
 
-截至 2026-11-24，**$N=12$ 仍未证明。** 记 $A=\Lambda(\pi/12)$、$B=\Lambda(5\pi/12)$，$v_3,v_8$ 分别为正理想四面体和正理想八面体的体积。分布公式给出 $4(A-B)=v_3$ 和 $6(A+B)=v_8$。因此 $A,B$ 在 $\mathbb Q$ 上线性无关，等价于 $v_8/v_3$ 无理。[两个标准体积与十二分角](../research/routes/turks-head-volume.md)
+截至 2026-12-12，**$N=12$ 仍未证明。** 记 $A=\Lambda(\pi/12)$、$B=\Lambda(5\pi/12)$，$v_3,v_8$ 分别为正理想四面体和正理想八面体的体积。分布公式给出 $4(A-B)=v_3$ 和 $6(A+B)=v_8$。因此 $A,B$ 在 $\mathbb Q$ 上线性无关，等价于 $v_8/v_3$ 无理。[两个标准体积与十二分角](../research/routes/turks-head-volume.md)
+
+## 两平方和与有理 Hankel 行列式
+
+以 $r_2(n)$ 计有序带符号的两平方表示，令 $T_j=\frac14\sum_{n\equiv j\bmod12}r_2(n)/n^2$，$j=1,5$。则 $v_8/v_3=3(T_1+T_5)/(T_1-T_5)$。格点级数的径向指数衰减不能直接传给截断系数。对新的有理行列式，保证非零的素数阶 $d$ 本身要求至少 $2d\log d$ 的衰减，而现有逐行法只给出主项 $\tfrac32 d\log d$。仅优化其他素数还不够。[约化及 Poisson 首项](../research/routes/gaussian-lattice-20261212/README.md) · [行列式证明](../research/routes/gaussian-lattice-20261212/hankel.md) · [复算](../experiments/README.md#gaussian-lattice)
 
 <a id="geometric-capping"></a>
 

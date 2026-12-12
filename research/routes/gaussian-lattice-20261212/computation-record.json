@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-12T02:51:19.071130+00:00",
+  "task": {
+    "file": "README.md",
+    "sha256": "daabb6c3382770dcf43f4431af7171aa7983254b9675e107f190725326aa292a",
+    "object": "Milnor 猜想的同余双重级数、十二分角 Poisson 首项和格点行列式的有限核验",
+    "deliverables": [
+      "README.md",
+      "hankel.md",
+      "verify.py",
+      "results.json"
+    ]
+  },
+  "mathematical_context": {
+    "assumptions": [
+      "一般分母 3 至 80。格点公式检查到 1600。",
+      "Hankel 算术取 (1,-2)、(2,-21) 和结果表中的 11 个分裂素数阶，不假设测试周期为零。",
+      "Poisson 诊断取 (1,-2)，每个 F 截至 36000 项。"
+    ],
+    "domain": "整数、精确有理数、模素数及其平方的整局部商，另有浮点首项诊断",
+    "precision": {
+      "mode": "mixed",
+      "working_digits": 90,
+      "target_tolerance": "整数和有理式精确相等。浮点只列首项偏差，不设认证容差。"
+    }
+  },
+  "implementation_discovery": {
+    "mathematica": {
+      "candidate_implementations": [
+        "Det",
+        "Sum"
+      ],
+      "existence_evidence": "MCP 精确求和与行列式实际返回结果。",
+      "local_availability": "available",
+      "availability_evidence": "本次 MCP 独立计算模 6 的低频系数 8,0,4 和 8,0,-2，以及十二分角变换行列式 50/729。未用本机 CLI。"
+    },
+    "sagemath": {
+      "candidate_implementations": [
+        "matrix(QQ)"
+      ],
+      "existence_evidence": "有理矩阵行列式可作为替代实现。",
+      "local_availability": "unavailable",
+      "availability_evidence": "本地后端清单未发现原生 sage。"
+    },
+    "python": {
+      "candidate_implementations": [
+        "fractions.Fraction",
+        "decimal.Decimal",
+        "Bareiss 整数消元"
+      ],
+      "existence_evidence": "标准库运算和验证脚本在 Python 3.12 下运行通过。",
+      "local_availability": "available",
+      "availability_evidence": "Windows x64，py -3.12 -B 运行 CPython 3.12.0rc3。"
+    }
+  },
+  "decision": {
+    "selected_backend": "python",
+    "backend_version": "3.12.0rc3",
+    "selection_reason": "与现有项目复算方式一致。整数消元、商环和分数可用标准库完整重放，无需在读者环境安装 CAS。",
+    "fallback_reason": "not-required"
+  },
+  "execution": {
+    "status": "complete",
+    "interface": "Windows PowerShell / CPython",
+    "command_or_input": "py -3.12 -B research/routes/gaussian-lattice-20261212/verify.py",
+    "code_artifact": "verify.py"
+  },
+  "artifacts": [
+    {
+      "path": "verify.py",
+      "role": "code",
+      "sha256": "3b89a97eea6b5af6f0914fbbf8bc8bbbb679932e63e676091dcce3400e4398d6"
+    },
+    {
+      "path": "results.json",
+      "role": "result",
+      "sha256": "7cd9614cb8216d5f8d923e8dc18b482353133037c9e87744f365763100de6eeb"
+    },
+    {
+      "path": "hankel.md",
+      "role": "proof",
+      "sha256": "bc66754f6f7db36c986eec62fbf39512094424cf461ecb1ccf61692fc7190907"
+    }
+  ],
+  "result": {
+    "status": "complete",
+    "summary": "78 个模数通过满秩与密度检查。22 个行列式通过分母整除与素数非零赋值核验。182 个大素数组合中 164 个用足局部上界，18 个获得约消，其中 16 个由前两层定量解释，另 2 个由式 (17) 解释。",
+    "result_artifact": "results.json"
+  },
+  "verification": {
+    "methods": [
+      "形式分布关系的无分数消元，十二分角矩阵与显式值比对。",
+      "格点直接计数与除数公式比对。",
+      "Bareiss 消元检查整除，逐素数比较补块的两层余秩与最终分数的赋值。",
+      "用相邻尺度相减消去 F(0)，对照 Poisson 首项。"
+    ],
+    "evidence_level": "bounded-check",
+    "residual_or_error": "精确断言均通过。三组 90 位浮点比值距 1 约为 0.362、0.222、0.126，未作区间认证。",
+    "limitations": [
+      "只验证表列有限范围和给定输入。",
+      "不证明一般分母猜想、无穷阶实际分母率、关系方向的解析获胜或外部同行审读。"
+    ]
+  }
+}

@@ -8,6 +8,10 @@
 
 [后续原稿与研究包](#后续原稿与研究包)列出已同步的新增材料及所有子目录。
 
+## 格点和与有理行列式
+
+[一般分母与十二分角的推导](../routes/gaussian-lattice-20261212/README.md) · [反对角和补块](../routes/gaussian-lattice-20261212/hankel.md) · [程序、数据和核验范围](../../experiments/README.md#gaussian-lattice)
+
 <a id="ten-routes-current"></a>
 
 ## 十条路线的当前完整阅读
