@@ -3,7 +3,7 @@
   "created_at_utc": "2026-12-12T03:38:30+00:00",
   "task": {
     "file": "smooth.md",
-    "sha256": "1b9c23e5270e2d70b67f316f03d602971fb7bb49bccefcf26f26e1979e31fd21",
+    "sha256": "4eaaccc1920a287136b9c38a99191928a6812311c44b15034954d4adabc10016",
     "object": "十二分角平滑双侧逼近和有理行列式的有限复核",
     "deliverables": [
       "smooth.md",
