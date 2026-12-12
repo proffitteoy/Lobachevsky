@@ -1,5 +1,13 @@
 # 文献导读与核查记录
 
+## 有理双重级数、格点和与行列式（2026-12-12）
+
+以下均按 arXiv v1 的首发日期记录。核读范围限于列出的段落，未核查后续修订与期刊发表状态。[格点和推导](../research/routes/gaussian-lattice-20261212/README.md)和[行列式估计](../research/routes/gaussian-lattice-20261212/hankel.md)由本地稿分别给出。
+
+- [Nobuo Sato，2026-11-04，定理 1.1 与第 3 页](https://arxiv.org/pdf/2611.06002v1#page=2)。虚二次域射线类和增强二对数提供格点分组的动机。所有共轭上的调节子公式不能直接搬运单个实周期关系。
+- [Morley Davidson、Aravind Raja，2026-12-02，式 (3) 和第 7 节](https://arxiv.org/pdf/2612.04171v1#page=9)。四组阶乘因子的乘积固定后，逐素数选择行列分配以估计局部秩。另行考虑的半周期线性节点需要新的反射论证。格点行列式用同余卷积消去低项，未移用该文关于 $\zeta(3)$ 的数值常数。
+- [Veekesh Kumar、Riccardo Tosi，2026-10-30，定理 1](https://arxiv.org/pdf/2610.41458v1#page=1)。随着权重范围增大给出实 Dirichlet 特征非临界值中无理值数量的下界，不能指定两个权二值的比值。
+
 ## Borromean 环补空间中的尖点整数链（2026-11-24）
 
 Jung–Reid 在定理 1.2 的证明中记下 Borromean 环群在 $\mathrm{PSL}_2(\mathbb Z[i])$ 中的指数为 $24$。Purcell 的定理 9.20 给出用极限球面截断边长书写的理想四面体 Schläfli 公式，Futer–Guéritaud 引理 5.3 给出角坐标体积的严格凹性。由这些输入推出的整数链高绕数下界、局部边星及待证的外侧面配对条件见[研究稿 §7](../research/routes/turks-head-volume.md#borromean-integral-cycles)。[Jung–Reid，预印本第 19 页](https://arxiv.org/pdf/2003.05427v1#page=19) · [Purcell，作者版定理 9.20](https://users.monash.edu/~jpurcell/book/HypKnotTheory.pdf#page=202) · [Futer–Guéritaud，引理 5.3](https://arxiv.org/pdf/1004.0440#page=17)
