@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-12T04:01:47+00:00",
+  "task": {
+    "file": "cycles.md",
+    "sha256": "5d33e623eda3489ffe434fc5c2eb022b7b595032b514fb547a21e3b021ac2aa3",
+    "object": "截断外相减、Bessel 混合权及同时闭路的有理数和素数幂检查",
+    "deliverables": [
+      "cycles.md",
+      "verify_cycles.py",
+      "cycle-results.json"
+    ]
+  },
+  "mathematical_context": {
+    "assumptions": [
+      "d=157,163,173,179,401,1601,6421,25523，每阶 j=0,169。d=163 方向 (1,-10)，其余 (1,-2)，不假设零关系。",
+      "只对前四阶检查完整矩阵。另在 157 至 899 的素数阶用 (1,-2) 筛查回归例。"
+    ],
+    "domain": "整数、精确有理数、模素数幂的局部商。比值间距仅展示时转为浮点数。",
+    "precision": {
+      "mode": "mixed",
+      "working_digits": 15,
+      "target_tolerance": "夹逼用精确的有理区间，独立参考区间宽度小于 10^-68。模 p^(h+1) 检验赋值 h 的等式。"
+    }
+  },
+  "implementation_discovery": {
+    "mathematica": {
+      "candidate_implementations": [
+        "BesselJ",
+        "Sum"
+      ],
+      "existence_evidence": "MCP 核对 J_8(13)、导数界常数与有理级数交错截断。",
+      "local_availability": "available",
+      "availability_evidence": "当前会话获得 30 位 F_8(169) 诊断和有限部分和，数学边界用有理不等式，未用本机 CLI。"
+    },
+    "sagemath": {
+      "candidate_implementations": [
+        "matrix(QQ)"
+      ],
+      "existence_evidence": "可选有理矩阵实现。",
+      "local_availability": "unavailable",
+      "availability_evidence": "本机后端清单未发现原生 sage。"
+    },
+    "python": {
+      "candidate_implementations": [
+        "fractions.Fraction",
+        "math.gcd",
+        "整数 Horner 求值及模素数幂消元"
+      ],
+      "existence_evidence": "在 CPython 3.12 上完成全部断言及 JSON 输出。",
+      "local_availability": "available",
+      "availability_evidence": "Windows x64，py -3.12 -B 实测版本 3.12.0rc3。"
+    }
+  },
+  "decision": {
+    "selected_backend": "python",
+    "backend_version": "3.12.0rc3",
+    "selection_reason": "标准库可精确核对两种权的有理夹逼、线性和分母及完整矩阵在模素数幂下的行列式。",
+    "fallback_reason": "not-required"
+  },
+  "execution": {
+    "status": "complete",
+    "interface": "Windows PowerShell / CPython",
+    "command_or_input": "py -3.12 -B research/routes/gaussian-lattice-20261212/verify_cycles.py",
+    "code_artifact": "verify_cycles.py"
+  },
+  "artifacts": [
+    {
+      "path": "verify_cycles.py",
+      "role": "code",
+      "sha256": "472726d1f532caebc4bfc9a7e84bd54014058208b672d6e16e453b6d176cca04"
+    },
+    {
+      "path": "verify_smooth.py",
+      "role": "code",
+      "sha256": "cda2f6b2931f52067a1b8e756be094d69cab416d8492807b0d58e29746a38c09"
+    },
+    {
+      "path": "verify.py",
+      "role": "code",
+      "sha256": "3b89a97eea6b5af6f0914fbbf8bc8bbbb679932e63e676091dcce3400e4398d6"
+    },
+    {
+      "path": "cycle-results.json",
+      "role": "result",
+      "sha256": "092440af8a7f94456dd7f2e68ecb7aa541f923c06737a474df953dfaa435d530"
+    }
+  ],
+  "result": {
+    "status": "complete",
+    "summary": "8 个素数阶中 7 个夹住目标比值，d=173 两种权都偏高。16 个线性和的分母等式通过，完整矩阵的 66 个局部检验均符合预测。",
+    "result_artifact": "cycle-results.json"
+  },
+  "verification": {
+    "methods": [
+      "取整由圆周率的有理区间复核。Horner 求值后逐项检查整除和最高次分母。",
+      "用原有的两组 240 项交错级数 Euler 变换比较精确有理区间。",
+      "用模 p^(h+1) 的单位主元消元直接求完整矩阵行列式，对照公共特征线与商空间的预测。"
+    ],
+    "evidence_level": "bounded-check",
+    "residual_or_error": "d=25523 两端距独立参考区间约 8.3040e-62 和 2.4010e-64。d=173 有限阶夹逼失效。65 次回收三层，(179,0,53) 回收四层。",
+    "limitations": [
+      "有限核验未给出双侧误差保证的起始阈值。四个较大阶未作完整矩阵消元。",
+      "上、下分母界针对所选线性和。没有给出比值的最简分母下界或 Milnor 猜想的证明。"
+    ]
+  }
+}
