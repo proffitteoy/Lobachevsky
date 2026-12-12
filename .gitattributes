@@ -44,3 +44,4 @@
 /research/routes/additive-height-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/stieltjes-padic-20261018/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /research/routes/gaussian-lattice-20261212/** -text
+/research/routes/rodrigues-spacing-20261212/** -text
