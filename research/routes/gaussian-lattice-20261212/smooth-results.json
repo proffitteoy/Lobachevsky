@@ -1,0 +1,206 @@
+{
+  "ratio_bounds_times_10_pow_60": [
+    "10837286227428134394873581631696664170587711368992126990022714",
+    "10837286227428134394873581631696664170587711368992126990022715"
+  ],
+  "euler_terms": 240,
+  "brackets": [
+    {
+      "d": 201,
+      "m_min": 8,
+      "m_max": 12,
+      "gap_lower": "2.36785741e-03",
+      "gap_upper": "2.45382444e-02",
+      "max_abs_normalized_deviation": "0.192693"
+    },
+    {
+      "d": 401,
+      "m_min": 13,
+      "m_max": 10,
+      "gap_lower": "1.50949525e-04",
+      "gap_upper": "5.39714100e-05",
+      "max_abs_normalized_deviation": "0.0779005"
+    },
+    {
+      "d": 1601,
+      "m_min": 24,
+      "m_max": 21,
+      "gap_lower": "1.48848684e-09",
+      "gap_upper": "8.49942782e-10",
+      "max_abs_normalized_deviation": "0.0505513"
+    },
+    {
+      "d": 6401,
+      "m_min": 46,
+      "m_max": 44,
+      "gap_lower": "3.76083137e-19",
+      "gap_upper": "3.49973114e-19",
+      "max_abs_normalized_deviation": "0.0222007"
+    },
+    {
+      "d": 25601,
+      "m_min": 86,
+      "m_max": 83,
+      "gap_lower": "1.09666249e-37",
+      "gap_upper": "9.67037594e-38",
+      "max_abs_normalized_deviation": "0.0128713"
+    }
+  ],
+  "layers": [
+    {
+      "direction": [
+        1,
+        -2
+      ],
+      "d": 137,
+      "checks": 42,
+      "zero_coefficients": 0
+    },
+    {
+      "direction": [
+        2,
+        -21
+      ],
+      "d": 137,
+      "checks": 42,
+      "zero_coefficients": 0
+    },
+    {
+      "direction": [
+        2,
+        -25
+      ],
+      "d": 137,
+      "checks": 42,
+      "zero_coefficients": 6
+    },
+    {
+      "direction": [
+        1,
+        -2
+      ],
+      "d": 1601,
+      "checks": 384,
+      "zero_coefficients": 0
+    },
+    {
+      "direction": [
+        2,
+        -21
+      ],
+      "d": 1601,
+      "checks": 384,
+      "zero_coefficients": 0
+    },
+    {
+      "direction": [
+        2,
+        -25
+      ],
+      "d": 1601,
+      "checks": 384,
+      "zero_coefficients": 24
+    },
+    {
+      "direction": [
+        1,
+        -2
+      ],
+      "d": 6401,
+      "checks": 1284,
+      "zero_coefficients": 0
+    },
+    {
+      "direction": [
+        2,
+        -21
+      ],
+      "d": 6401,
+      "checks": 1284,
+      "zero_coefficients": 0
+    },
+    {
+      "direction": [
+        2,
+        -25
+      ],
+      "d": 6401,
+      "checks": 1284,
+      "zero_coefficients": 84
+    }
+  ],
+  "matrices": [
+    {
+      "direction": [
+        1,
+        -2
+      ],
+      "n": 25,
+      "d": 49,
+      "extrema": [
+        {
+          "m": 3,
+          "v2": 0,
+          "sign": 1,
+          "den_bits": 5147,
+          "forced_part_bits": 2229
+        },
+        {
+          "m": 8,
+          "v2": 0,
+          "sign": 1,
+          "den_bits": 11401,
+          "forced_part_bits": 3605
+        }
+      ]
+    },
+    {
+      "direction": [
+        2,
+        -21
+      ],
+      "n": 17,
+      "d": 35,
+      "extrema": [
+        {
+          "m": 3,
+          "v2": 0,
+          "sign": -1,
+          "den_bits": 3325,
+          "forced_part_bits": 1443
+        },
+        {
+          "m": 8,
+          "v2": 0,
+          "sign": -1,
+          "den_bits": 7359,
+          "forced_part_bits": 2341
+        }
+      ]
+    },
+    {
+      "direction": [
+        2,
+        -25
+      ],
+      "n": 17,
+      "d": 35,
+      "extrema": [
+        {
+          "m": 3,
+          "v2": 0,
+          "sign": 1,
+          "den_bits": 3146,
+          "forced_part_bits": 1264
+        },
+        {
+          "m": 8,
+          "v2": 0,
+          "sign": -1,
+          "den_bits": 7261,
+          "forced_part_bits": 2243
+        }
+      ]
+    }
+  ]
+}

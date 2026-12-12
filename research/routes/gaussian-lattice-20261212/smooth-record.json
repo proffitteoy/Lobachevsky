@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-12T03:38:30+00:00",
+  "task": {
+    "file": "smooth.md",
+    "sha256": "1b9c23e5270e2d70b67f316f03d602971fb7bb49bccefcf26f26e1979e31fd21",
+    "object": "十二分角平滑双侧逼近和有理行列式的有限复核",
+    "deliverables": [
+      "smooth.md",
+      "verify_smooth.py",
+      "smooth-results.json"
+    ]
+  },
+  "mathematical_context": {
+    "assumptions": [
+      "奇数 d 的六个相邻次数。比值样本 d=201,401,1601,6401,25601。",
+      "模平方样本 d=137,1601,6401。行列式 d=49,35。方向 (1,-2),(2,-21),(2,-25) 均不假设零关系。"
+    ],
+    "domain": "整数、精确有理数和局部同余。相位偏差及间距展示用浮点。",
+    "precision": {
+      "mode": "mixed",
+      "working_digits": 15,
+      "target_tolerance": "有理数严格比较，参考区间宽度小于 10^-68，取整展示至小数点后 60 位。余弦归一化偏差只作 binary64 诊断。"
+    }
+  },
+  "implementation_discovery": {
+    "mathematica": {
+      "candidate_implementations": [
+        "Integrate",
+        "PolyGamma"
+      ],
+      "existence_evidence": "MCP 实际计算了积分和独立的特殊值比值。",
+      "local_availability": "available",
+      "availability_evidence": "会话内核对 m=2..8 的零频积分与原点导数，并以 45 位精度对照特殊值。未使用本地 CLI。"
+    },
+    "sagemath": {
+      "candidate_implementations": [
+        "matrix(QQ)"
+      ],
+      "existence_evidence": "可选有理矩阵实现。",
+      "local_availability": "unavailable",
+      "availability_evidence": "本机后端清单未发现原生 sage。"
+    },
+    "python": {
+      "candidate_implementations": [
+        "fractions.Fraction",
+        "math.isqrt",
+        "Bareiss 整数消元"
+      ],
+      "existence_evidence": "在 CPython 3.12 上完成全部断言及 JSON 输出。",
+      "local_availability": "available",
+      "availability_evidence": "Windows x64，py -3.12 -B 实测版本 3.12.0rc3。"
+    }
+  },
+  "decision": {
+    "selected_backend": "python",
+    "backend_version": "3.12.0rc3",
+    "selection_reason": "复用原整数验证，标准库可直接复现有理区间、模平方计算和消元。",
+    "fallback_reason": "not-required"
+  },
+  "execution": {
+    "status": "complete",
+    "interface": "Windows PowerShell / CPython",
+    "command_or_input": "py -3.12 -B research/routes/gaussian-lattice-20261212/verify_smooth.py",
+    "code_artifact": "verify_smooth.py"
+  },
+  "artifacts": [
+    {
+      "path": "verify_smooth.py",
+      "role": "code",
+      "sha256": "cda2f6b2931f52067a1b8e756be094d69cab416d8492807b0d58e29746a38c09"
+    },
+    {
+      "path": "verify.py",
+      "role": "code",
+      "sha256": "3b89a97eea6b5af6f0914fbbf8bc8bbbb679932e63e676091dcce3400e4398d6"
+    },
+    {
+      "path": "smooth-results.json",
+      "role": "result",
+      "sha256": "a41211422009a326072ba36ed9eda4cd8469ee1b71740e65a813248749776a7d"
+    }
+  ],
+  "result": {
+    "status": "complete",
+    "summary": "5 组双侧有理夹逼和 5130 次模素数平方同余通过，其中 114 次右侧有理数恰为零。6 个行列式均为模 2 单位且分母整除关系通过。",
+    "result_artifact": "smooth-results.json"
+  },
+  "verification": {
+    "methods": [
+      "两个正差分交错和各作 240 项 Euler 变换，独立夹住目标比值。",
+      "模平方逐素数比较有理数。",
+      "极值按方向直接重算后，用整数 Bareiss 消元检查模 2 非零和最简分母。"
+    ],
+    "evidence_level": "bounded-check",
+    "residual_or_error": "精确断言均通过。d=25601 两端距参考区间约 1.097e-37、9.670e-38，六个归一化误差与余弦的最大偏差约 0.01287。",
+    "limitations": [
+      "夹逼只核验表列五阶，角度和偏差的浮点展示未经区间认证。",
+      "有限实验不证明渐近式或 Milnor 猜想。"
+    ]
+  }
+}
