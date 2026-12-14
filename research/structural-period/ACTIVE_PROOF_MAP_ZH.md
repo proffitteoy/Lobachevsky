@@ -421,6 +421,8 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 
 ## 一般体积／regulator 与单嵌入周期
 
+[指定实嵌入的直接检验](../routes/single-embedding-local.md)用整数有限差分定位短区间内的可能关系，另由[双边积分](../routes/single-embedding-local.md#all-scales)排除一类跨全部分母的方向。固定分母下的[正积分](../routes/single-embedding-local.md#measure)仍需处理变号分子。以上推导不使用固定直线判据。
+
 [圆分路径证明稿](../routes/cyclotomic-fixed-line.md)给出了依赖预印本的单嵌入论证。取常数与反对称二字坐标得到二维子动机。全体嵌入只用于检验扩张非分裂，指定嵌入靠固定直线判据处理。需独立复核[外部输入及适用条件](../routes/cyclotomic-fixed-line.md#sources)。下列体积和分母估计仍保留各自的适用范围。
 
 [完整阅读与证据边界](../routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)补齐同域平方根、合法奇采样单位与奇素数整除；原关系下真实相对范数 $R_m\sim c m^{-(2J+1)}\ne0$ 已收缩。其他基域嵌入仍有实际正增长，缺的是全部嵌入的绝对整数范数收益。[加法高度支线](../routes/additive-height-20261018/READING_GUIDE_ZH.md)和下方全源滤波使用各自的新辅助对象。

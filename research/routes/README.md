@@ -11,6 +11,8 @@
 
 ## 一般分母的算术与周期
 
+- [指定实嵌入的短区间非零估计](single-embedding-local.md) · [正积分与十二分角](single-embedding-local.md#measure) · [所有尺度的符号检验](single-embedding-local.md#all-scales)
+
 - [圆分路径二维扩张与固定直线判据](cyclotomic-fixed-line.md) · [外部依赖与核读范围](cyclotomic-fixed-line.md#sources)
 
 - [原 Rodrigues 完整和的跨阶转移与候选阶计数](rodrigues-spacing-20261212/README.md) · [有限复核](../../experiments/README.md#rodrigues-spacing)

@@ -2,11 +2,15 @@
 
 截至 2026-12-14，一般分母有一份依赖新预印本的条件证明，尚待审读。原 Rodrigues 分母估计、十二分角几何补面及格点和估计各有未证步骤。
 
+## 指定实嵌入上的直接估计
+
+[短区间非零估计](routes/single-embedding-local.md#result)不依赖两份新预印本。固定支撑大小 $d$，若宽度 $W\le(\log N)^\beta$、整系数绝对值之和 $Q\le(\log N)^\alpha$ 且 $2\alpha+d\beta<1$，则充分大的 $N$ 上任意位置都没有这类非零关系。[系数多项式的符号条件](routes/single-embedding-local.md#all-scales)还给出一族适用于全部分母的方向。推导待独立审读。一般方向及[十二分角的均值无理性](routes/single-embedding-local.md#measure)仍未证明。
+
 ## 圆分路径的单嵌入判据
 
 [条件证明稿 §§1–6](routes/cyclotomic-fixed-line.md)在同一条路径上取常数和反对称二字积分。[几何表示](routes/cyclotomic-fixed-line.md#geometry)用三字环路函数将二维子动机写成光滑七维簇上同调与 Tate 线的张量子商。[扩张的调节子](routes/cyclotomic-fixed-line.md#nonsplit)为 $2Rq$，在[与 Bloch–Wigner 调节子相容的归一化](routes/cyclotomic-fixed-line.md#bloch)下对应 $2\beta_q$。全矩阵只检测扩张非分裂。还须借助[同一扩张的 $2$ 进实现](routes/cyclotomic-fixed-line.md#etale)和固定直线判据，才能回到指定嵌入。
 
-结论依赖[两份预印本](../literature/README.md#cyclotomic-fixed-line)中的推论 7.2 与引理 3.1。下一项工作是独立审读这两个输入及其圆分应用。[对称幂加强推论](routes/cyclotomic-fixed-line.md#stronger)单列，主结论不依赖它。
+结论依赖[两份预印本](../literature/README.md#cyclotomic-fixed-line)中的推论 7.2 与引理 3.1。这两个输入及其圆分应用仍待独立审读。[对称幂加强推论](routes/cyclotomic-fixed-line.md#stronger)单列，主结论不依赖它。
 
 ## 目标与原主证明
 

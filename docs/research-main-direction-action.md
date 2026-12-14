@@ -602,7 +602,9 @@ Borromean 环补空间的 $6k\pm1$ 块边星可向外配好多层，总亏损仍
 
 ## 一般体积／regulator：有理方向的指定坐标机制
 
-**优先审读[圆分路径条件证明](../research/routes/cyclotomic-fixed-line.md)。** 检查 (5) 的子动机及 (7)–(8) 的三种实现是否与 (11) 的扩张类使用同一比较，再核对 [OpenAI 两项输入](../literature/README.md#cyclotomic-fixed-line)的证明。正文只需推论 7.2 的二维情形和引理 3.1 的路径与整类相容性。第 7 节另需对称幂上的判据。
+**直接检验指定实值。** [有限差分与两端展开](../research/routes/single-embedding-local.md)给出支撑宽度和系数的限制。[正积分公式 (8)](../research/routes/single-embedding-local.md#measure)把一般问题化为固定正测度的加权矩有理线性无关性。十二分角只需证明式 (9) 的均值无理，改进有限精度的区间不能完成这一步。
+
+**[圆分路径条件证明](../research/routes/cyclotomic-fixed-line.md)的审读。** 检查 (5) 的子动机及 (7)–(8) 的三种实现是否与 (11) 的扩张类使用同一比较，再核对 [OpenAI 两项输入](../literature/README.md#cyclotomic-fixed-line)的证明。正文只需推论 7.2 的二维情形和引理 3.1 的路径与整类相容性。第 7 节另需对称幂上的判据。
 
 [完整阅读与证据边界](../research/routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)：同域单位、奇素数整除与真实非零相对范数收缩已经给出；下一项交付须覆盖全部基域嵌入的绝对范数。固定几个共轭、指定纤维或仅降低高度都不够。
 
