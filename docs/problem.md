@@ -68,6 +68,8 @@ Milnor 在原文明确称 A 与 B 为“completely equivalent”的表述，并�
 
 来源：第 7 章 §7.1，印刷页 **159**，下载的分章 PDF **第 5 页**。该页还记录了 Milnor 对小分母、小整数系数的计算搜索；未发现额外关系只是数值证据。
 
+[当前主稿](../proof/MAIN.md)对猜想 B 给出了依赖固定直线判据与实现兼容性的条件论证。上述 A/B 约化独立于这两项输入。[审读范围](../proof/BLOCKER.md)与 [Lean 已核验的结论](../formalization/README.md)分别记录。
+
 ## 4. 额外猜测与不属于本体的断言
 
 Milnor 用“Quite likely”提出另一组候选基

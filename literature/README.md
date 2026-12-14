@@ -4,13 +4,15 @@
 
 ## 圆分路径与单嵌入周期判据（2026-12-14）
 
-[一般分母条件证明稿](../research/routes/cyclotomic-fixed-line.md)使用两项新预印本输入。OpenAI 两份 TeX 的署期均为 2026-12-09，作者目录标为 12 月 11 日版，[发布记录](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026)为 12 月 12 日。核对的是发布提交 `0a7d702ba75db81ba09de7600adeefcd637588c1`，未据此认定正式发表。
+[一般分母条件证明稿](../proof/MAIN.md)使用两项新预印本输入。相应的[适用条件和待核验步骤](../proof/BLOCKER.md)分别对应 [M] 的固定直线判据和 [Z] 的实现兼容性。OpenAI 两份 TeX 的署期均为 2026-12-09，作者目录标为 12 月 11 日版，[发布记录](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026)为 12 月 12 日。核对的是发布提交 `0a7d702ba75db81ba09de7600adeefcd637588c1`，未据此认定正式发表。
 
 - [M，Monodromy and algebraic relations among periods](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/main.tex#L3176-L3202)，TeX blob `0c1be1d57179eb955a60112bd16245e8c94ee281`。核读 §§5.3、8.1 的适用条件及 §7 推论 7.2、定理 7.3 附近的论证。只用推论 7.2，未复审全部上游估计。[Lean 范围](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md#L24)未把一般周期关系定理列入 Comparator 陈述。
 - [Z，Algebraic independence of odd zeta values](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/build/main.tex#L579-L595)，TeX blob `85c9ac99bbd20b719c83c7b5bed4edcec96eb200`。采用引理 3.1 的相容性，核对 §§2–5 中路径实现、扩张单射与比较的有关部分及附录 A 的相关构造。圆分曲线和权重二的推导见本地稿 §§3、5。原文的普通多重 ζ 值定理没有直接覆盖本题。
 - [Deligne–Goncharov](https://arxiv.org/pdf/math/0302267v2)，2003-02-21 首稿，02-27 修订 v2，2005 年正式发表。沿用 `deligneGoncharov2003Tate`。核对命题 2.10、§§2.11–2.13 的有理分次与共轭、§§3–4 的路径模型与局部单值态射，以及 §§5–6 的 (5.11.4)–(5.11.5)、命题 5.17、6.6。
-- [Neumann–Yang，§2](https://arxiv.org/pdf/math/9712225v1#page=5)，1995 年发表，1997-12-04 上传 arXiv v1。沿用 `NeumannYang1995Rationality`。复核第 5 页转述的有理 Bloch 群与 $K_3$ 的维数、Bloch–Wigner 调节子及[第 9 页](https://arxiv.org/pdf/math/9712225v1#page=9)的圆分基。[路径扩张对应的因子 $2$](../research/routes/cyclotomic-fixed-line.md#bloch)由本地稿计算。
+- [Neumann–Yang，§2](https://arxiv.org/pdf/math/9712225v1#page=5)，1995 年发表，1997-12-04 上传 arXiv v1。沿用 `NeumannYang1995Rationality`。复核第 5 页转述的有理 Bloch 群与 $K_3$ 的维数、Bloch–Wigner 调节子及[第 9 页](https://arxiv.org/pdf/math/9712225v1#page=9)的圆分基。[路径扩张对应的因子 $2$](../proof/MAIN.md#bloch)由本地稿计算。
 - [Friedlander–Suslin](https://www.numdam.org/item/ASENS_2002_4_35_6_773_0.pdf#page=62)，2002 年期刊版，定理 13.6。[Voevodsky](https://arxiv.org/pdf/0805.4430v2#page=42)，2008-05-28 首稿，2010-02-09 修订 v2，2011 年正式发表，定理 6.17(1)。[Cisinski–Déglise](https://arxiv.org/pdf/1305.5361v4#page=88)，2013-05-23 首稿，2014-12-05 修订 v4，2016 年正式发表，核读 §7.1.7 和定理 7.2.24 的陈述。这些对照限于所用谱序列、有限系数比较及实现函子。
+
+[权二扩张的有限层检验](../research/dyadic-splitting.md#sources)另核对 Voevodsky 定理 6.17(1) 的次数 $0,1$，以及 Cisinski–Déglise 定理 4.5.2、推论 5.5.4–5.5.5、§7.2 的完备化、心与有理化。Quillen 的有限生成定理与 Soulé 关于奇次 $K$ 群的同构按 Weibel，*The K-book*（2013）作者网站的 [IV 定理 6.9](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.IV.pdf#page=59) 和 [V 定理 6.8](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.V.pdf#page=44)使用。这里只涉及扩张类，不覆盖主稿 §3 的图表比较。
 
 ## 有理双重级数、格点和与行列式（2026-12-12）
 
@@ -22,13 +24,13 @@
 
 ## Borromean 环补空间中的尖点整数链（2026-11-24）
 
-Jung–Reid 在定理 1.2 的证明中记下 Borromean 环群在 $\mathrm{PSL}_2(\mathbb Z[i])$ 中的指数为 $24$。Purcell 的定理 9.20 给出用极限球面截断边长书写的理想四面体 Schläfli 公式，Futer–Guéritaud 引理 5.3 给出角坐标体积的严格凹性。由这些输入推出的整数链高绕数下界、局部边星及待证的外侧面配对条件见[研究稿 §7](../research/routes/turks-head-volume.md#borromean-integral-cycles)。[Jung–Reid，预印本第 19 页](https://arxiv.org/pdf/2003.05427v1#page=19) · [Purcell，作者版定理 9.20](https://users.monash.edu/~jpurcell/book/HypKnotTheory.pdf#page=202) · [Futer–Guéritaud，引理 5.3](https://arxiv.org/pdf/1004.0440#page=17)
+Jung–Reid 在定理 1.2 的证明中记下 Borromean 环群在 $\mathrm{PSL}_2(\mathbb Z[i])$ 中的指数为 $24$。Purcell 的定理 9.20 给出用极限球面截断边长书写的理想四面体 Schläfli 公式，Futer–Guéritaud 引理 5.3 给出角坐标体积的严格凹性。由这些输入推出的整数链高绕数下界、局部边星及待证的外侧面配对条件见[研究稿 §7](../archive/routes/turks-head-volume.md#borromean-integral-cycles)。[Jung–Reid，预印本第 19 页](https://arxiv.org/pdf/2003.05427v1#page=19) · [Purcell，作者版定理 9.20](https://users.monash.edu/~jpurcell/book/HypKnotTheory.pdf#page=202) · [Futer–Guéritaud，引理 5.3](https://arxiv.org/pdf/1004.0440#page=17)
 
 Fominykh 等在 §5.1 说明理想正则四面体镶嵌 $\{3,3,6\}$ 及其对称群。预印本 v1 首发于 2015-02-02，v2 修订于 2015-10-15，期刊版于 2016-04-06 在线发表。[蜂窝原文，v2 第 15–16 页](https://arxiv.org/pdf/1502.00383v2#page=15) · [期刊版](https://doi.org/10.1080/10586458.2015.1114436)
 
-本地[厚层构造](../research/routes/turks-head-volume.md#borromean-star-collar)沿这座镶嵌的轴展开，并把有限邻域的顶点移到高斯有理尖点。[不同轴的边星面配对](../research/routes/borromean-star-face-matching.md)给出直接粘合的数量限制；[完整循环的边长判据](../research/routes/borromean-edge-length-balance.md)给出四轴补面的候选。
+本地[厚层构造](../archive/routes/turks-head-volume.md#borromean-star-collar)沿这座镶嵌的轴展开，并把有限邻域的顶点移到高斯有理尖点。[不同轴的边星面配对](../archive/routes/borromean-star-face-matching.md)给出直接粘合的数量限制；[完整循环的边长判据](../archive/routes/borromean-edge-length-balance.md)给出四轴补面的候选。
 
-矩阵标记取自 Matsumoto 的 Borromean 群描述，2005 年讲义 §5 的三个矩阵经 $z\mapsto-z/2$ 共轭便给出 m2 的群，2006 年期刊文定理 1 已给出其坐标中的同余判据。Tiwari–Verrill 的预印本 v1 提交于 2026-09-29，v2 修订于 2026-10-14；所用五矩阵与表示在 v2 附录 A.3 的**命题 A.4**。本项目按附件的具体标记推导了三个奇偶量的公式，并对照了原始面表。[Matsumoto 讲义](https://www.math.sci.hokudai.ac.jp/~matsu/pdf/semi.pdf) · [Matsumoto，期刊版定理 1](https://www.ms.u-tokyo.ac.jp/journal/pdf/jms130101.pdf#page=9) · [Tiwari–Verrill，v2](https://arxiv.org/html/2609.36629v2) · [矩阵复核](../research/routes/borromean-matrix-audit.md)
+矩阵标记取自 Matsumoto 的 Borromean 群描述，2005 年讲义 §5 的三个矩阵经 $z\mapsto-z/2$ 共轭便给出 m2 的群，2006 年期刊文定理 1 已给出其坐标中的同余判据。Tiwari–Verrill 的预印本 v1 提交于 2026-09-29，v2 修订于 2026-10-14；所用五矩阵与表示在 v2 附录 A.3 的**命题 A.4**。本项目按附件的具体标记推导了三个奇偶量的公式，并对照了原始面表。[Matsumoto 讲义](https://www.math.sci.hokudai.ac.jp/~matsu/pdf/semi.pdf) · [Matsumoto，期刊版定理 1](https://www.ms.u-tokyo.ac.jp/journal/pdf/jms130101.pdf#page=9) · [Tiwari–Verrill，v2](https://arxiv.org/html/2609.36629v2) · [矩阵复核](../archive/routes/borromean-matrix-audit.md)
 
 ## 循环分支覆盖与接近零的共轭体积（2026-11-24）
 
@@ -38,9 +40,9 @@ Fominykh 等在 §5.1 说明理想正则四面体镶嵌 $\{3,3,6\}$ 及其对称
 
 ## 闭全测地曲面、混合表示与填充核（2026-11-24）
 
-[公共闭曲面与混合流形](../research/routes/common-closed-surface.md)使用下列已定位的结果。两种切块的共同度量、覆盖次数的调整和所构造表示的体积公式见该稿的本地推导。
+[公共闭曲面与混合流形](../archive/routes/common-closed-surface.md)使用下列已定位的结果。两种切块的共同度量、覆盖次数的调整和所构造表示的体积公式见该稿的本地推导。
 
-[变形与填充](../research/routes/common-closed-surface.md#cusp-deformation-test)使用 Menal-Ferrer–Porti 推论 1.2、1.3 的完整点孤立性及外围迹局部坐标。Neumann–Zagier 的定理 1A、引理 4.1 给出几何填充的体积首项与经纬线复乘子之间的关系。一般表示上的一阶变分取自 Pitsch–Porti 定理 1，使用可微的外围三角化。Klaff–Tillmann 第 3 节也说明该微分可用于非几何分支。Francaviglia 期刊版命题 4.17 给出已下降表示在 Dehn 填充前后的体积相容性。这里推得的二次无理比属于两个填充改变量的首项。[Menal-Ferrer–Porti](https://doi.org/10.5802/ambp.306) · [Neumann–Zagier](https://doi.org/10.1016/0040-9383%2885%2990004-7) · [Pitsch–Porti，定理 1](https://arxiv.org/pdf/1704.01321#page=2) · [Klaff–Tillmann](https://arxiv.org/pdf/1309.6010v2#page=4) · [Francaviglia，第 437 页](https://www.dm.unibo.it/~francavi/lavori/art_vs_IMRN.pdf#page=13)
+[变形与填充](../archive/routes/common-closed-surface.md#cusp-deformation-test)使用 Menal-Ferrer–Porti 推论 1.2、1.3 的完整点孤立性及外围迹局部坐标。Neumann–Zagier 的定理 1A、引理 4.1 给出几何填充的体积首项与经纬线复乘子之间的关系。一般表示上的一阶变分取自 Pitsch–Porti 定理 1，使用可微的外围三角化。Klaff–Tillmann 第 3 节也说明该微分可用于非几何分支。Francaviglia 期刊版命题 4.17 给出已下降表示在 Dehn 填充前后的体积相容性。这里推得的二次无理比属于两个填充改变量的首项。[Menal-Ferrer–Porti](https://doi.org/10.5802/ambp.306) · [Neumann–Zagier](https://doi.org/10.1016/0040-9383%2885%2990004-7) · [Pitsch–Porti，定理 1](https://arxiv.org/pdf/1704.01321#page=2) · [Klaff–Tillmann](https://arxiv.org/pdf/1309.6010v2#page=4) · [Francaviglia，第 437 页](https://www.dm.unibo.it/~francavi/lavori/art_vs_IMRN.pdf#page=13)
 
 Raimbault 构造过同体积而不共度的混合双曲流形族，预印本首发于 2011-12-12，期刊版收录于 2013 年卷。这里只用其刊物摘要定位此前工作，当前两种有尖块的次数比判据在本地稿第 5 节另证。[预印本](https://arxiv.org/abs/1112.2484) · [期刊版](https://doi.org/10.1093/imrn/rns151)
 
@@ -48,7 +50,7 @@ Raimbault 构造过同体积而不共度的混合双曲流形族，预印本首�
 - Milnor 第 7.4 节给出两个 Bianchi 例子。Chu–Reid 第 2.1 节给出符号为 $(n,1)$ 的有理二次型的各向异性与对应算术格共紧性的判据。Mila 第 2 节、定理 3.1 给出沿等距全测地边界拼接及其伴随迹域的框架。[Milnor，第 167–168 页](https://library.slmath.org/books/gt3m/PDF/7.pdf#page=14) · [Chu–Reid，2021，第 2630 页](https://math.rice.edu/~ar99/agt_Chu_R_publish.pdf#page=6) · [Mila，2019 年预印本](https://arxiv.org/pdf/1911.13157v1#page=6) · [Mila，2021 年期刊版](https://doi.org/10.1093/imrn/rnaa114)
 - Francaviglia 定理 1.1 保证尖流形同一表示的伪展开映射有相同体积。Bucher–Burger–Frigerio–Iozzi–Pagliantini–Pozzetti 定理 2 在边界分量基本群可和时给出二阶及以上相对到绝对有界上同调的等距同构；此处应用于尖端环面。Bucher–Burger–Iozzi 第 4.2 节和命题 6.1 证明前的三维公式把表示体积写成紧核相对基本类的配对。该文第 6.2 节另有同种全测地块循环拼接再折叠的实例，其表示体积是流形体积的指定有理倍数。[Francaviglia，2004](https://www.dm.unibo.it/~francavi/lavori/art_vs_IMRN.pdf) · [相对有界上同调，预印本定理 2](https://arxiv.org/pdf/1305.2612v1#page=3) · [表示体积配对与折叠实例，2021](https://doi.org/10.1007/s00208-020-02047-9)
 - James Farre 在 v3 定理 1.1 给出稠密表示的有界体积类的半范数 $v_3$。定理 4.11 的证明在稠密与离散两种表示的比较中给出可检测差异的秩二自由子群。首稿于 2018-11-30 提交，v3 于 2021-03-10 修订，期刊版收录于 2022 年卷。Breuillard–Gelander 定理 1.1 保证连通半单实李群的稠密子群含二生成稠密自由子群。[Farre，v3 第 1、27 页](https://arxiv.org/pdf/1811.12761v3#page=27) · [Farre，期刊版](https://doi.org/10.1093/imrn/rnab078) · [Breuillard–Gelander，v2 第 1 页](https://arxiv.org/pdf/math/0206236v2#page=1)
-- [钻孔尖端与填充核管的比较](../research/routes/turks-head-cone-periods.md#core-cusp-comparison)使用 Hodgson–Kerckhoff 引理 5.9 后针对锥流形给出的 Schläfli 公式。Champanerkar–Kofman–Purcell 定理 2.3 给出三股 weaving 链环连同辫轴的补空间体积，引理 3.6 的证明给出辫轴子午线的覆盖次数。[Hodgson–Kerckhoff，2008，第 1082 页](https://msp.org/gt/2008/12-2/gt-v12-n2-p09-s.pdf#page=50) · [Champanerkar–Kofman–Purcell，2016，第 3308、3315 页](https://www.math.csi.cuny.edu/~ikofman/weaving-AGT.pdf#page=8)
+- [钻孔尖端与填充核管的比较](../archive/routes/turks-head-cone-periods.md#core-cusp-comparison)使用 Hodgson–Kerckhoff 引理 5.9 后针对锥流形给出的 Schläfli 公式。Champanerkar–Kofman–Purcell 定理 2.3 给出三股 weaving 链环连同辫轴的补空间体积，引理 3.6 的证明给出辫轴子午线的覆盖次数。[Hodgson–Kerckhoff，2008，第 1082 页](https://msp.org/gt/2008/12-2/gt-v12-n2-p09-s.pdf#page=50) · [Champanerkar–Kofman–Purcell，2016，第 3308、3315 页](https://www.math.csi.cuny.edu/~ikofman/weaving-AGT.pdf#page=8)
 
 ## 十路线与已拉取 PR 的来源边界（2026-10-20）
 
@@ -79,7 +81,7 @@ N12 的二／三阶、四阶与任意阶块是同一自然矩阵的逐步发展�
 
 **N=12 新报告对既有文献的使用：** [2026-09-23 接收记录](../history/docs/research-intake-n12-2026-09-23.md)引用现有 [SZ25] 的 Table 2／Guillera–Rogers 归一化及 [CDT25] Theorem 2.1 的条件。报告列明其核查范围；本轮整合没有把这些较广的核查声称追加为本仓库已独立审读的 PDF 范围，也没有新增外部文献条目。
 
-**2026-09-23 新增主线文献：** [SZ25] Zhi-Wei Sun、Yajun Zhou, *Fast converging irrational series for $L(2,(d/\cdot))$*, [arXiv:2506.01865v3](https://arxiv.org/abs/2506.01865v3)，首稿 2025-06-02，v3 2025-07-14。已保存 [20 页 PDF](sources/sun-zhou-2025-v3.pdf)，核对 Theorem 1.2(b) 与 (1.17)–(1.18)，PDF 第 3–4 页；它提供 $G$ 与 $L(2,\chi_{-3})$ 的共同级数表达，不证明其比值无理。[N=12 约化](../docs/N12_REDUCTION.md) 记载仓库推导。下文的“11 项、8 份 PDF”是 2026-09-22 首轮快照统计，不含本次新增。
+**2026-09-23 新增主线文献：** [SZ25] Zhi-Wei Sun、Yajun Zhou, *Fast converging irrational series for $L(2,(d/\cdot))$*, [arXiv:2506.01865v3](https://arxiv.org/abs/2506.01865v3)，首稿 2025-06-02，v3 2025-07-14。已保存 [20 页 PDF](sources/sun-zhou-2025-v3.pdf)，核对 Theorem 1.2(b) 与 (1.17)–(1.18)，PDF 第 3–4 页；它提供 $G$ 与 $L(2,\chi_{-3})$ 的共同级数表达，不证明其比值无理。[N=12 约化](../archive/n12/N12_REDUCTION.md) 记载仓库推导。下文的“11 项、8 份 PDF”是 2026-09-22 首轮快照统计，不含本次新增。
 
 核查日期：2026-09-22。共整理 **11 项文献（含 2 项待分辨的延伸线索），8 份公开 PDF 已保存**。全文已保存不代表已完整审查证明；下面明确记录本轮阅读范围。版本、页数和 SHA256 见 [manifest.json](manifest.json)，可引用条目见 [references.bib](references.bib)。
 
@@ -207,7 +209,7 @@ BG17 展示了值得追踪的算术几何联系，但其条件性结论不构成
 
 ## 2026-09-30 结构性周期审查
 
-[统一入口](../research/routes/structural-period-bridge.md)及各篇来源节记录CGZ有限Kummer单射、Zhang精确模异常、DG全部嵌入实现、KRS2026符号/动机同构、de Jeu函数关系常数残项、BPS/Gao–Klingler变分边界、Vlasenko–Zwegers非模反例及Boyd类Mahler正周期约束。均区分定理结论与不能移植的假设；具体版本、页码与核对范围以各报告为准，没有将单个数值调节子单射写成已有定理。
+[统一入口](../archive/routes/structural-period-bridge.md)及各篇来源节记录CGZ有限Kummer单射、Zhang精确模异常、DG全部嵌入实现、KRS2026符号/动机同构、de Jeu函数关系常数残项、BPS/Gao–Klingler变分边界、Vlasenko–Zwegers非模反例及Boyd类Mahler正周期约束。均区分定理结论与不能移植的假设；具体版本、页码与核对范围以各报告为准，没有将单个数值调节子单射写成已有定理。
 
 进一步核查：[几何来源与表示体积](../research/structural-period/GEOMETRIC_DOMINATION_ZH.md)、[Campbell–Zakharevich 2024剪拼结构](../research/structural-period/SCISSORS_2024_SCOPE_ZH.md)、[Hurwitz/Barnes与Gamma刚性边界](../research/structural-period/BARNES_PERIOD_RIGIDITY_ZH.md)。来源节分别列明实际所读预印本版本、正式发表时间与未审全文的摘要项，不将对象同构或函数级结果转写为单个特殊值单射。
 
@@ -475,11 +477,11 @@ U. Helmke、P. A. Fuhrmann，1989，Bezoutians，Linear Algebra and its Applicat
 
 ## N12 移植与一般体积／regulator 来源边界（2026-10-07）
 
-十二分角的[链环剪拼研究稿](../research/routes/turks-head-volume.md)使用 Vesnin–Mednykh (1995) 的四个形状与两座流形的等体积定理、Neumann–Yang (1997 年预印本，1999 年出版) 定理 8.5 的填充后 Bloch 类、Futer–Kalfagianni–Purcell (2008) 定理 3.5 的体积界，以及 Neumann (1998) 定理 2.4 的普通剪拼商。具体使用范围与原文链接见研究稿末节。
+十二分角的[链环剪拼研究稿](../archive/routes/turks-head-volume.md)使用 Vesnin–Mednykh (1995) 的四个形状与两座流形的等体积定理、Neumann–Yang (1997 年预印本，1999 年出版) 定理 8.5 的填充后 Bloch 类、Futer–Kalfagianni–Purcell (2008) 定理 3.5 的体积界，以及 Neumann (1998) 定理 2.4 的普通剪拼商。具体使用范围与原文链接见研究稿末节。
 
 链环剪拼研究稿第 6 节使用 Francaviglia 期刊修订版的定理 1.2、定义 4.3 和推论 4.13，将允许退化项的拓扑理想剖分有向体积和与完整结构的体积相认。预印本 v1 于 2003-05-19 提交，期刊版发表于 2004 年。由此导出的剖分间隙与短核论证见研究稿。[作者的期刊版](https://www.dm.unibo.it/~francavi/lavori/art_vs_IMRN.pdf#page=9) · [预印本记录](https://arxiv.org/abs/math/0305275)
 
-[锥角闭路研究稿](../research/routes/turks-head-cone-periods.md)使用 Zagier (2007) 第一章 §3 对 Bloch–Wigner 函数的单值性，以及 Binyamini–Novikov–Zak (2024) 的限制 Pfaffian 分块计数。就后者核对了 2022-02-10 首发的 arXiv v1 第 2 页定理 2、基本块定义及限制 Pfaffian 结构的适用条件；期刊版于 2024-03-05 在线发表。[定理原文](https://arxiv.org/pdf/2202.05305v1#page=2) · [期刊条目](https://annals.math.princeton.edu/2024/199-2/p05)
+[锥角闭路研究稿](../archive/routes/turks-head-cone-periods.md)使用 Zagier (2007) 第一章 §3 对 Bloch–Wigner 函数的单值性，以及 Binyamini–Novikov–Zak (2024) 的限制 Pfaffian 分块计数。就后者核对了 2022-02-10 首发的 arXiv v1 第 2 页定理 2、基本块定义及限制 Pfaffian 结构的适用条件；期刊版于 2024-03-05 在线发表。[定理原文](https://arxiv.org/pdf/2202.05305v1#page=2) · [期刊条目](https://annals.math.princeton.edu/2024/199-2/p05)
 
 同稿第 7 节在估计宽窗口内必须使用的权重数时，使用 Jia (1996) 在 Acta Arithmetica 76，第 21 页给出的几乎所有短区间素数下界。核对了主定理中的 $1/20+\varepsilon$、例外数与素数个数的定量陈述。[论文原文](https://matwbn.icm.edu.pl/ksiazki/aa/aa76/aa7613.pdf#page=1)
 

@@ -1,7 +1,5 @@
-# 主证明入口已迁移
+# 主证明入口
 
-一般分母的唯一主阅读入口是 [proof/MAIN.md](../proof/MAIN.md)，唯一待证算术命题在 [proof/BLOCKER.md](../proof/BLOCKER.md)。**Milnor 猜想 B 仍未证明。**
+一般分母请读[圆分路径与固定直线判据](../proof/MAIN.md)和[待核验事项](../proof/BLOCKER.md)。主稿为条件论证，外部输入及本地应用待独立审读。
 
-本页自 2026-09-27 起仅保留兼容入口，不再维护证明或追加路线日志。旧链接引用的 §§1—11、式 (1)—(32)，请查阅 [#018 完整历史快照](../archive/submissions/2026-09-26-main-proof-018.md)。
-
-候选方法与证据边界见 [research/status.md](../research/status.md)，原始提交与实验见[归档导航](../archive/README.md)。
+旧文献中关于 $b_m(q)$、真实分母理想或算术命题 B 的引用，见[Rodrigues 原主稿](../archive/rodrigues/MAIN.md)和[原缺口](../archive/rodrigues/BLOCKER.md)。2026-09-26 的 §§1–11、式 (1)–(32) 保留在 [#018 历史快照](../archive/submissions/2026-09-26-main-proof-018.md)。

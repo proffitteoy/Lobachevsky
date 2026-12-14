@@ -1,5 +1,3 @@
-# 研究状态入口已迁移
+# 研究状态入口
 
-当前状态只维护在 [research/status.md](../research/status.md)。**一般分母的 Milnor 猜想 B 仍未证明。**
-
-连续证明请直接读 [proof/MAIN.md](../proof/MAIN.md)；完整量词和唯一主线缺口见 [proof/BLOCKER.md](../proof/BLOCKER.md)。本页只保留旧路径的兼容入口。
+当前进展见[研究状态](../research/status.md)。一般分母的[圆分路径条件证明](../proof/MAIN.md)及[待核验事项](../proof/BLOCKER.md)分别维护。换线前的方法进展见[归档状态](../archive/status.md)。

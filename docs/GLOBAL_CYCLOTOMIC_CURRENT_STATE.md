@@ -1,6 +1,6 @@
 # 一般 $N$ 的圆分路线：阶段状态与证据
 
-> 阅读角色（2026-09-27）：本页保留截至 #018 的阶段日志及当时的路线判断。当前状态见 [research/status.md](../research/status.md)，唯一主线及缺口见 [MAIN](../proof/MAIN.md) 与 [BLOCKER](../proof/BLOCKER.md)。下文带旧章节和式号的引用均指历史快照。
+> 阅读角色（2026-09-27）：本页保留截至 #018 的阶段日志及当时的路线判断。当前状态见 [research/status.md](../research/status.md)，现行条件证明及待核验事项见 [MAIN](../proof/MAIN.md) 与 [BLOCKER](../proof/BLOCKER.md)。下文带旧章节和式号的引用均指历史快照。
 
 更新：2026-09-26。连续的数学论证请先读[主猜想 B 连续证明](../proof/MAIN.md)。本页保存各阶段状态与证据边界。**Milnor 猜想 B 的一般 $N$ 情形尚未证明。** 本页按时间衔接[第一轮圆分报告](../history/submissions/2026-09-24/GLOBAL_CYCLOTOMIC_RESULTS_ZH.md)、[算术及正规性续稿](../history/submissions/2026-09-24/ARITHMETIC_AND_NORMALITY_ZH.md)、[误差斜率报告](../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)、[一般分母正滤波报告](../history/submissions/2026-09-24/GLOBAL_FILTER_RESULTS_ZH.md)及[角色调节子报告](../history/submissions/2026-09-24/CHARACTER_REGULATOR_RESULTS_ZH.md)。原 ZIP 的历史 SHA-256 已登记；可运行的解包代码、数据及清单见[实验索引](../experiments/README.md)。下列“报告证明”表示提交稿给出推导，不代表本仓库已独立逐式审稿。
 
