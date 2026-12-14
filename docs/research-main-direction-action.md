@@ -1,13 +1,14 @@
-# 圆分路径主线的审读顺序
+# 圆分路径证明的审读顺序
 
-[主稿](../proof/MAIN.md)给出推导，[待核验事项](../proof/BLOCKER.md)列明所需假设。审读时可从一个容易核算的等式开始，逐步确认纸面论证和 [Lean](../formalization/README.md)说的是同一个对象。
+[主稿](../proof/MAIN.md)在每个分母上只追踪一个非零有理列 $q$。[待核验事项](../proof/BLOCKER.md)列出外部输入。审读时可按下面五个问题检查同一个 $q$ 从头到尾是否保留了原意。
 
-1. **先固定标记。** 按 [§2，式 (4)–(6)](../proof/MAIN.md#words) 写出 $f_q$，核对字的次序、符号和 $4i$。换到共轭嵌入时，保持同一个有理字向量。要区分常数线上的 $1$ 与商线的标准元。
-2. **沿几何构造检查比较。** 按 [§3](../proof/MAIN.md#geometry) 跟踪普通端点、相对上同调、光滑七维簇和切向端点。`Words.recover` 只处理式 (8a) 的字系数。还要查三种实现是否保持所有映射及子商。
-3. **对照两次求值。** 逐行核对 [§4](../proof/MAIN.md#nonsplit) 的奇特征公式、共轭比较和 $r_\infty(W_q)=2Rq$。非零行可依赖 $q$。验证 [§5](../proof/MAIN.md#etale) 的整类约化时，将扩张类与上一步的 $W_q(2)$ 对齐。
-4. **最后回到指定行。** 先验证在每个有限扩域上不分裂，再用归一化行得到轨道张成。按 [§1](../proof/MAIN.md#test) 逐条核对 [M] 的假设，确认 [§6](../proof/MAIN.md#conclusion) 只对原行使用消失假设。
+1. **为什么要指定第一行？** 代入开篇十二分角的实列 $(B,-A)^{\mathsf t}$，再看 [§1](../proof/MAIN.md#test) 需要排除的有理列。分清全矩阵可逆和单行在有理向量上的单射。
+2. **第一行读到的是否正是原来的数？** 在 [§2](../proof/MAIN.md#words) 逐项核对字的次序、常数线和商的有理标记、$F^2$ 提升以及 (6) 的 $4i$。
+3. **变换端点后还保留同一个扩张吗？** 复算 [§3 的三字恢复](../proof/MAIN.md#geometry)。再按[四步比较](../proof/MAIN.md#realization)核对上链、动机态射、子商和整类。Lean 的 `Words.recover` 只验证字系数等式。
+4. **哪一步才得到算术非分裂？** [§4](../proof/MAIN.md#nonsplit) 用共轭两侧的同一有理标记算出 $2R_Nq$。[§5](../proof/MAIN.md#etale) 还需检查逐层实现检测的是 $W_q(2)$ 的类，且限制到有限扩域后仍非零。
+5. **比较前后哪些数据固定？** [§6.2](../proof/MAIN.md#marking) 只平移有限标记。核对[组内下界](../proof/MAIN.md#sizes)只假设原行消失，[跨组上界](../proof/MAIN.md#transfer)使用同一份数据。若从[式 (E)](../proof/MAIN.md#distance)出发，另查标签的对偶方向和先固定时刻、再取尺度极限的顺序。
 
-审读结果应指出所读定理的版本、对应式号、是否已核验上游论证及结论受影响的范围。[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)列出 Lean 对应项。若只检查十二分角，可先用[显式行列式](N12_CURRENT_STATE.md)替代一般谱公式，仍需第 2–4 步的比较和判据。
+记录每项所用版本、假设、式号和核验范围。[主稿与 Lean 对照表](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)区分了已经检查的推论及仍需提供的输入。
 
 ## 旧路线索引
 
