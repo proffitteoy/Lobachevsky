@@ -9,18 +9,29 @@ open Lobachevsky
 #check PeriodData.compare
 #check PeriodData.conjugate
 #check PeriodData.split_eq
-#check PeriodData.fixed_line
+#check BandData.mk
+#check BandData.lower
+#print BandData.ImageBound
+#check BandData.bound_of_comparison
+#check BandData.transfer_of_readings
+#check PeriodData.comparison
+#check PeriodData.marked_ne_zero
 #check PeriodData.period_ne_zero
 #check milnorAt_of_periods
 #check milnorB_of_periods
 #check milnorAt_twelve_of_periods
 
+#print axioms Extension.exists_translation
 #print axioms Extension.nonsplit_on
 #print axioms Extension.orbit_span
 #print axioms Words.recover
 #print axioms period_identity
 #print axioms PeriodData.extensionRegulator_eq
 #print axioms PeriodData.nonsplit
+#print axioms BandData.lower
+#print axioms BandData.bound_of_comparison
+#print axioms BandData.transfer_of_readings
+#print axioms PeriodData.marked_ne_zero
 #print axioms PeriodData.period_ne_zero
 #print axioms milnorAt_of_periods
 #print axioms intervalIntegrable_log_two_sin

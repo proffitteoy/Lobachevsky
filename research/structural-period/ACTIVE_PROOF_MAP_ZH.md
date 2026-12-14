@@ -1,17 +1,19 @@
-# 从圆分路径到 Milnor 猜想 B
+# 圆分路径主稿与 Lean 对照
 
 [主证明](../../proof/MAIN.md) · [待核验条件](../../proof/BLOCKER.md) · [Lean 工程](../../formalization/README.md)
 
-固定 $N\ge3$ 与 $0\ne q\in\mathbb Q^{I_N}$。以下每一步都使用同一个方向。先构造带两条标记线的扩张，再分开核对它的几何来源与算术非分裂性。几何条件和算术条件同时满足时，才可以对第一行使用固定直线判据。
+以下各步固定同一个 $N\ge3$ 与 $0\ne q\in\mathbb Q^{I_N}$。右栏中的数据和比较假设须连同 [Lean 声明](../../formalization/Checks.lean)一起读。
 
 | 纸面步骤 | 需要得到的结论 | Lean 所检查的范围 |
 |---|---|---|
-| [§2，式 (4)–(6)](../../proof/MAIN.md#words) | $f_q\ne0$ 且路径值为 $2i(Rq)_b$ | `period_identity` 核算第一行的系数。实际路径比较是 `compare` 的输入 |
-| [§3，式 (7)–(8a)](../../proof/MAIN.md#geometry) | $W_q$ 是几何系统的子商 | [`Words.recover`](../../formalization/Lobachevsky/Words.lean) 核对三字恢复式 |
-| [§4，式 (9)–(10)](../../proof/MAIN.md#nonsplit) | $\det R\ne0$ 和 $r_\infty(W_q)=2Rq$ | `extensionRegulator_eq` 使用比较与共轭前提。[$N=12$](../../formalization/Lobachevsky/Twelve.lean) 已直接计算行列式符号 |
+| [§2，式 (4)–(6)](../../proof/MAIN.md#words) | $f_q\ne0$ 且路径值为 $2i(R_Nq)_b$ | `period_identity` 核算第一行的系数。实际路径比较是 `compare` 的输入 |
+| [§3，式 (7)–(8a)](../../proof/MAIN.md#geometry) | $W_q$ 是几何系统的子商 | [`Words.recover`](../../formalization/Lobachevsky/Words.lean) 核对三字恢复式。[实现相容性](../../proof/MAIN.md#realization)未形式化 |
+| [§4，式 (9)–(10)](../../proof/MAIN.md#nonsplit) | $\det R_N\ne0$ 和 $r_\infty(W_q)=2R_Nq$ | `extensionRegulator_eq` 使用比较与共轭前提。[$N=12$](../../formalization/Lobachevsky/Twelve.lean) 已直接计算行列式符号 |
 | [§5，式 (11)–(12)](../../proof/MAIN.md#etale) | 同一扩张的 $2$ 进表示非分裂 | `PeriodData.nonsplit` 用 `split_eq`、非零行列式和上一步的调节子公式排除分裂。权二实现的单射性仍在纸面上 |
-| [§1，轨道张成](../../proof/MAIN.md#test) | 归一化行在每个有限指数子群上张成对偶 | [`Extension.orbit_span`](../../formalization/Lobachevsky/Orbit.lean) 对特征零域直接证明 |
-| [§6，式 (1)](../../proof/MAIN.md#conclusion) | 指定嵌入不消去 $f_q$ | [`PeriodData.period_ne_zero` 与 `milnorB_of_periods`](../../formalization/Lobachevsky/Periods.lean) 显式使用 `fixed_line` 等前提 |
+| [有限标记 (B)](../../proof/MAIN.md#marking) | 固定扩域后仍可选取改变归一化行的纯平移 | [Orbit.lean](../../formalization/Lobachevsky/Orbit.lean) 的 `exists_translation`、`row_snd_ne` 与 `orbit_span`。有限格的标记与嵌入占比在纸面上 |
+| [组内下界 (C)](../../proof/MAIN.md#sizes) | 平移行的像在负位段上合计至少为 $2\eta$ | `BandData.lower` 使用 `total`、`cap`、`joint` 和原行总量为零 |
+| [跨组比较 (D)](../../proof/MAIN.md#transfer) | 接收组原行总量为零时，平移行总量严格小于 $2\eta$ | `BandData.ImageBound` 是所需前提。`transfer_of_readings` 验证[读数估计 (E)](../../proof/MAIN.md#distance) 足够，未证明该估计 |
+| [§6.6，式 (1)](../../proof/MAIN.md#milnor) | 指定嵌入不消去 $f_q$ | [Periods.lean](../../formalization/Lobachevsky/Periods.lean) 的 `marked_ne_zero`、`period_ne_zero` 与 `milnorB_of_periods` 使用 `PeriodData.comparison` 等前提 |
 
 [完整谱的独立推导](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#full-spectrum)与[有理分布模的约化](../../docs/problem.md)各有明确用途。前者检验全矩阵，后者从猜想 B 导出猜想 A。
 

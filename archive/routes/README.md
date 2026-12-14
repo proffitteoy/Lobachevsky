@@ -2,6 +2,12 @@
 
 现行的[圆分路径证明](../../proof/MAIN.md)另行维护。本页保留其他构造的数学正文与复算入口。旧稿中的 MAIN 和 BLOCKER 分别指[Rodrigues 证明](../rodrigues/MAIN.md)与[原算术缺口](../rodrigues/BLOCKER.md)。
 
+## 圆分路径的旁支
+
+- [一般固定直线判据 (2) 与对称幂 (13)](symmetric-powers.md)。要证明代数无关性，还须处理任意次数的对称幂。主稿只需要二维系统中的一个向量。
+- [有理 Bloch 类 (10a)](bloch-regulator.md)。核对反对称化产生的因子 $2$。主稿直接在带标记的扩张上计算 (10)。
+- [权二扩张的最小分裂次数](dyadic-splitting.md)。沿用本原整类。由指定嵌入分裂推出[次数限制](dyadic-splitting.md#boundary)仍有缺口，十二分角的[两个素理想](dyadic-splitting.md#two-primes)也只检测有限层。
+
 ## 十二分角的几何构造
 
 | 要查的构造 | 正文 |

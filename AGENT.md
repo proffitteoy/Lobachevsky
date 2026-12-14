@@ -13,13 +13,13 @@
 
 ## 阅读与维护边界
 
-- `proof/MAIN.md` 是一般分母的唯一主证明入口。2026-12-14 起采用圆分路径的二维扩张、完整调节子、权二的 $2$ 进实现与固定直线判据。§§1–6 为条件论证，必须保留有理标记和指定嵌入的区别。
+- `proof/MAIN.md` 是一般分母的唯一主证明入口。2026-12-14 起采用圆分路径的二维扩张、完整调节子、权二的 $2$ 进实现与指定路径行的二维判据。§§1–6 为条件论证，必须保留有理标记和指定嵌入的区别。
 - `proof/BLOCKER.md` 集中维护外部输入、适用性和审读范围。不得由全调节子可逆直接推出第一行上的有理单射性。两份预印本及其圆分应用的独立核验须与 Lean 核验分开记录。
-- `formalization/` 是主线的 Lean 工程。以 `Checks.lean` 显示的定理参数和公理依赖为准，区分直接定理和带前提的推论。对称幂加强推论单列于 `research/symmetric-powers.md`。
+- `formalization/` 是主线的 Lean 工程。以 `Checks.lean` 显示的定理参数和公理依赖为准，区分直接定理和带前提的推论。对称幂加强推论单列于 `archive/routes/symmetric-powers.md`，原路径保留入口。
 - 简短状态只维护在 `research/status.md`。证明与代码的对应关系见 `research/structural-period/ACTIVE_PROOF_MAP_ZH.md`，审读顺序见 `docs/research-main-direction-action.md`。更换主线时说明新旧论证的关系，并同步主稿、待核验事项、状态及阅读入口。
 - `archive/rodrigues/` 保存上一条主线、六份引理和原分母理想命题。独立稿与可迁移脚本归入 `archive/routes/`，十二分角旧方法在 `archive/n12/`。旧稿中“主线”与“命题 B”须按当时语境阅读，#018 快照停止追加。
 - `research/routes/` 下的日期目录、`research/structural-period/` 的证据、`history/` 原始提交和 `experiments/results/` 受控实验保留既有路径和指纹。旧索引的深链接通过兼容锚点进入归档。迁移独立材料须连同复算命令、输入路径与链接一起核验。
-- `docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md`、`docs/research-status.md` 仅为兼容入口。`docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md` 是阶段日志。文档分工见 `docs/research-plan.md`。
+- `docs/MAIN_CONJECTURE_PROOF_WITH_GAP.md`、`docs/research-status.md` 仅为兼容入口。阶段日志移至 `archive/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md`，原路径保留入口。文档分工见 `docs/research-plan.md`。
 
 ## 辅助技能
 

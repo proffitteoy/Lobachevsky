@@ -27,6 +27,11 @@ def Splits : Prop := ∃ c : K, ∀ g, E.u g = c * ((E.s g : K) - 1)
 /-- (1, w) 右乘表示矩阵得到的行坐标。 -/
 def row (w : K) (g : G) : K × K := (1, E.u g + (E.s g : K) * w)
 
+/-- 归一化行在非零纯平移下改变第二坐标。 -/
+theorem row_snd_ne (w : K) {g : G} (hs : E.s g = 1) (hu : E.u g ≠ 0) :
+    (E.row w g).2 ≠ w := by
+  simpa [row, hs] using hu
+
 theorem u_one : E.u 1 = 0 :=
   have h : E.u 1 = E.u 1 + E.u 1 := by simpa using E.mul 1 1
   add_left_cancel (h.symm.trans (add_zero _).symm)

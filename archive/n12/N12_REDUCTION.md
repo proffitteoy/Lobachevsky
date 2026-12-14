@@ -2,11 +2,11 @@
 
 > 2026-12-14 归档。以下保留原稿的时间和判断。现行主线见[圆分路径条件证明](../../proof/MAIN.md)。
 
-**状态（2026-09-23）：** 这是当时针对十二分角的工作底稿，不是 $N=12$ 已获证明的声明。原始问题和归一化见 [problem.md](../../docs/problem.md)；用户提出的完整路线按原字节保存为 [原方案](../../notes/n12-mainline-proposal-2026-09-23.txt)。文献公式来自 Sun–Zhou 2025，arXiv:2506.01865v3，Theorem 1.2(b)、(1.17)–(1.18)，[本地 PDF](../../literature/sources/sun-zhou-2025-v3.pdf) 第 3–4 页；以下等价变换与非零性论证是本仓库推导。
+**状态（2026-09-23）：** 这是当时针对十二分角的工作底稿，不是 $N=12$ 已获证明的声明。原始问题和归一化见 [problem.md](../../docs/problem.md)；用户提出的完整路线按原字节保存为 [原方案](n12-mainline-proposal-2026-09-23.txt)。文献公式来自 Sun–Zhou 2025，arXiv:2506.01865v3，Theorem 1.2(b)、(1.17)–(1.18)，[本地 PDF](../../literature/sources/sun-zhou-2025-v3.pdf) 第 3–4 页；以下等价变换与非零性论证是本仓库推导。
 
 ## 1. 从两个 Lobachevsky 值到周期比
 
-记 $G=L(2,\chi_{-4})$（Catalan 常数），$K=L(2,\chi_{-3})>0$。已有 [精确 Fourier 推导](../../research_derivations_zh.md) 给出
+记 $G=L(2,\chi_{-4})$（Catalan 常数），$K=L(2,\chi_{-3})>0$。已有 [精确 Fourier 推导](../submissions/research_derivations_zh.md) 给出
 
 $$
 \Lambda(\pi/12)=\frac G3+\frac{3\sqrt3}{32}K,\qquad
