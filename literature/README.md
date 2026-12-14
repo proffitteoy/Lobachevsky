@@ -1,5 +1,16 @@
 # 文献导读与核查记录
 
+<a id="cyclotomic-fixed-line"></a>
+
+## 圆分路径与单嵌入周期判据（2026-12-14）
+
+[一般分母条件证明稿](../research/routes/cyclotomic-fixed-line.md)使用两项新预印本输入。OpenAI 两份 TeX 的署期均为 2026-12-09，作者目录标为 12 月 11 日版，[发布记录](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026)为 12 月 12 日。核对的是发布提交 `0a7d702ba75db81ba09de7600adeefcd637588c1`，未据此认定正式发表。
+
+- [M，Monodromy and algebraic relations among periods](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/main.tex#L3176-L3202)，TeX blob `0c1be1d57179eb955a60112bd16245e8c94ee281`。核读 §§5.3、8.1 的适用条件及 §7 推论 7.2、定理 7.3 附近的论证。只用推论 7.2，未复审全部上游估计。[Lean 范围](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md#L24)未把一般周期关系定理列入 Comparator 陈述。
+- [Z，Algebraic independence of odd zeta values](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/build/main.tex#L579-L595)，TeX blob `85c9ac99bbd20b719c83c7b5bed4edcec96eb200`。采用引理 3.1 的相容性，核对 §§2–5 中路径实现、扩张单射与比较的有关部分及附录 A 的相关构造。圆分曲线和权重二的推导见本地稿 §§3、5。原文的普通多重 ζ 值定理没有直接覆盖本题。
+- [Deligne–Goncharov](https://arxiv.org/pdf/math/0302267v2)，2003-02-21 首稿，02-27 修订 v2，2005 年正式发表。沿用 `deligneGoncharov2003Tate`。此次增核 §§2–4 的相关实现、切向基点和 §§5–6 的 (5.11.4)–(5.11.5)、命题 5.17、6.6。
+- [Friedlander–Suslin](https://www.numdam.org/item/ASENS_2002_4_35_6_773_0.pdf#page=62)，2002 年期刊版，定理 13.6。[Voevodsky](https://arxiv.org/pdf/0805.4430v2#page=42)，2008-05-28 首稿，2010-02-09 修订 v2，2011 年正式发表，定理 6.17(1)。[Cisinski–Déglise](https://arxiv.org/pdf/1305.5361v4#page=88)，2013-05-23 首稿，2014-12-05 修订 v4，2016 年正式发表，核读 §7.1.7 和定理 7.2.24 的陈述。这些对照限于所用谱序列、有限系数比较及实现函子。
+
 ## 有理双重级数、格点和与行列式（2026-12-12）
 
 以下均按 arXiv v1 的首发日期记录。核读范围限于列出的段落，未核查后续修订与期刊发表状态。[格点和推导](../research/routes/gaussian-lattice-20261212/README.md)和[行列式估计](../research/routes/gaussian-lattice-20261212/hankel.md)由本地稿分别给出。
