@@ -34,4 +34,4 @@
 
 10 月 7 日接入的周期对齐行列式使用另一个辅助族。对每个非零有理方向，十二个基块的行列式分别非零。避开依赖于方向的有限例外后，可取得无限非零素数子列。本族完整净上界的二次系数约为 $22.780372$，仍为正。[行列式原稿](../../research/routes/catalan-determinant-20261007/REPORT_READABLE_ZH.md) · [证明地图](../routes/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant) · [所需估计](../research-main-direction-action.md#catalan-determinant-interface)
 
-原 Rodrigues 构造有独立的[连续证明](../rodrigues/MAIN.md)及[完整分母估计缺口](../rodrigues/BLOCKER.md)。专题原报告、有限复核、哈希及上一阶段的推广条件可由[实验索引](../../experiments/README.md)、[历史库](../../history/README.md)和[圆分路线阶段记录](../../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)查阅。
+原 Rodrigues 构造有独立的[连续证明](../rodrigues/MAIN.md)及[完整分母估计缺口](../rodrigues/BLOCKER.md)。专题原报告、有限复核、哈希及上一阶段的推广条件可由[实验索引](../../experiments/README.md)、[历史库](../../history/README.md)和[圆分路线阶段记录](../GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)查阅。

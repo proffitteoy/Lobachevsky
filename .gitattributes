@@ -1,4 +1,6 @@
 # Preserve saved artifact bytes and their SHA-256 records, including CRLF endings.
+/archive/submissions/research_derivations_zh.md -text
+/archive/n12/n12-mainline-proposal-2026-09-23.txt text eol=crlf
 /research/routes/five-routes-20261005/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /experiments/results/2026-09-26-final-arithmetic-attack/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /experiments/results/2026-09-27-kummer-tail-attack/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

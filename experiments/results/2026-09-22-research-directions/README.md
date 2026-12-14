@@ -1,6 +1,6 @@
 # 2026-09-22 研究方向计算复核
 
-本目录保存 `Lobachevsky_research_directions.zip` 中与计算直接相关的原始文件。文件字节保持与 ZIP 成员一致；数学推导正文保留在仓库根目录的 [research_derivations_zh.md](../../../research_derivations_zh.md)。
+本目录保存 `Lobachevsky_research_directions.zip` 中与计算直接相关的原始文件。文件字节保持与 ZIP 成员一致；数学推导正文归档于 [research_derivations_zh.md](../../../archive/submissions/research_derivations_zh.md)。
 
 ## 复现结果
 
@@ -11,7 +11,7 @@
 
 ## 证据边界
 
-`formal_basis_results.json` 的证据等级是有限范围的精确检查；它证明保存的有限矩阵秩事实，不证明函数求值映射单射。`numerical_checks.json` 是高精度数值证据，没有区间算术误差证书。drum 的全局极值、渐近和有理角分类仍以 [推导正文](../../../research_derivations_zh.md) 的数学论证及其来源为准，并等待独立审稿和优先权核查。
+`formal_basis_results.json` 的证据等级是有限范围的精确检查；它证明保存的有限矩阵秩事实，不证明函数求值映射单射。`numerical_checks.json` 是高精度数值证据，没有区间算术误差证书。drum 的全局极值、渐近和有理角分类仍以 [推导正文](../../../archive/submissions/research_derivations_zh.md) 的数学论证及其来源为准，并等待独立审稿和优先权核查。
 
 ## 运行命令
 

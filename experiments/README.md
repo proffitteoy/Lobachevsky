@@ -244,13 +244,13 @@ Python 3.12.0rc3、NumPy 2.4.6、SymPy 1.14.0、mpmath 1.3.0。16个输出JSON�
 
 2026-09-25 [调节子审计包](results/2026-09-25-regulator-audit/)与[修复包](results/2026-09-25-regulator-repair/)分别保留两轮原始材料。审计 ZIP 只有 3 项、没有清单；修复 ZIP 17 项清单已核对，三份验证器在独立副本通过。它们检验的是实关系到局部固定幂下降的候选桥梁，未证明该桥梁。
 
-2026-09-25 [核心攻坚证书包](results/2026-09-25-core-attack/README.md)：两版原 ZIP 的 CRC 与各自 SHA-256 清单均通过，v2 的 13 项清单受控文件保持原字节；v2 沿用首包主报告与证书，仅增加续审、更新 README。独立副本在 Python 3.10.11、SymPy 1.14.0 运行三份验证器，通过 15 个有理格模型、15 个 Frobenius 实例、3 个已知关系对照、19 个有限半周期基、4 个例外角色和 13 个相关极限对照。重算 JSON 的数据与原包完全一致，字节差异仅为 Windows CRLF 换行。全阶定理仍属提交稿，证明缺口见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
+2026-09-25 [核心攻坚证书包](results/2026-09-25-core-attack/README.md)：两版原 ZIP 的 CRC 与各自 SHA-256 清单均通过，v2 的 13 项清单受控文件保持原字节；v2 沿用首包主报告与证书，仅增加续审、更新 README。独立副本在 Python 3.10.11、SymPy 1.14.0 运行三份验证器，通过 15 个有理格模型、15 个 Frobenius 实例、3 个已知关系对照、19 个有限半周期基、4 个例外角色和 13 个相关极限对照。重算 JSON 的数据与原包完全一致，字节差异仅为 Windows CRLF 换行。全阶定理仍属提交稿，证明缺口见[当时的阶段记录](../archive/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
 
-2026-09-24 [角色调节子算术包](results/2026-09-24-regulator-arithmetic/README.md)：原 ZIP 的 11 项清单 SHA-256 匹配；独立副本运行验证器通过 15 组有限素数检测、42 行分裂素数数据、35 个奇表示对照与 5 组余切秩检查。85 位渐近数值仅作诊断。主猜想的实单射步骤仍未证明，见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
+2026-09-24 [角色调节子算术包](results/2026-09-24-regulator-arithmetic/README.md)：原 ZIP 的 11 项清单 SHA-256 匹配；独立副本运行验证器通过 15 组有限素数检测、42 行分裂素数数据、35 个奇表示对照与 5 组余切秩检查。85 位渐近数值仅作诊断。主猜想的实单射步骤仍未证明，见[当时的阶段记录](../archive/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
 
-2026-09-24 新增[误差斜率包](results/2026-09-24-cyclotomic-slope/README.md)与[一般分母正滤波包](results/2026-09-24-global-chebyshev/README.md)。原 ZIP 清单分别 39 项、73 项匹配；独立副本复核斜率包 19 个模型、15 份 Bernstein 证书、10 份二幂证书，以及正滤波包 57 个模型和 7 组偶部分对照。全阶证明见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)及两份原报告；有限复核不证明 Milnor B。
+2026-09-24 新增[误差斜率包](results/2026-09-24-cyclotomic-slope/README.md)与[一般分母正滤波包](results/2026-09-24-global-chebyshev/README.md)。原 ZIP 清单分别 39 项、73 项匹配；独立副本复核斜率包 19 个模型、15 份 Bernstein 证书、10 份二幂证书，以及正滤波包 57 个模型和 7 组偶部分对照。全阶证明见[当时的阶段记录](../archive/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)及两份原报告；有限复核不证明 Milnor B。
 
-2026-09-24 一般 N 圆分路线：[完整原稿与 20 份有限证书](results/2026-09-24-global-cyclotomic/README.md)。原 ZIP 的 33 项清单哈希全部匹配；独立暂存副本运行 verify_results.py 通过。结构证明、满维判据与无限阶缺口见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
+2026-09-24 一般 N 圆分路线：[完整原稿与 20 份有限证书](results/2026-09-24-global-cyclotomic/README.md)。原 ZIP 的 33 项清单哈希全部匹配；独立暂存副本运行 verify_results.py 通过。结构证明、满维判据与无限阶缺口见[当时的阶段记录](../archive/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
 
 2026-09-24 Route 2 新成果包：[卷积／Schur 结构与有限证书](results/2026-09-24-n12-route2-structural/README.md)；[无逆矩阵续推与有限证书](results/2026-09-24-n12-inverse-free-recurrence/README.md)。两包清单分别 25 项、18 项，原始提取物全部通过 SHA-256；在独立暂存副本运行三个标准库验证命令通过。全阶推导、条件性收尾及未解决的整数最小值逃逸见[完整论证稿](../archive/n12/N12_PROOF_WITH_GAP.md)。有限验证不构成 N=12 证明。
 
