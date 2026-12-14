@@ -11,6 +11,8 @@
 
 ## 一般分母的算术与周期
 
+- [圆分路径二维扩张与固定直线判据](cyclotomic-fixed-line.md) · [外部依赖与核读范围](cyclotomic-fixed-line.md#sources)
+
 - [原 Rodrigues 完整和的跨阶转移与候选阶计数](rodrigues-spacing-20261212/README.md) · [有限复核](../../experiments/README.md#rodrigues-spacing)
 
 - [有理双重级数与十二分角格点和](gaussian-lattice-20261212/README.md) · [Hankel 行列式的素数赋值与解析限制](gaussian-lattice-20261212/hankel.md) · [双侧逼近与最简分母](gaussian-lattice-20261212/smooth.md) · [截断外相减与同时闭路](gaussian-lattice-20261212/cycles.md) · [有限复算](../../experiments/README.md#gaussian-lattice)

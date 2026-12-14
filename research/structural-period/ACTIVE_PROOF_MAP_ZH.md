@@ -419,7 +419,9 @@ Smith 完整分母公式继承[原引理](../../proof/lemmas/05-denominator-idea
 
 <a id="volume-regulator"></a>
 
-## 一般体积／regulator：结构输入已建，指定坐标算术仍缺
+## 一般体积／regulator 与单嵌入周期
+
+[圆分路径证明稿](../routes/cyclotomic-fixed-line.md)给出了依赖预印本的单嵌入论证。取常数与反对称二字坐标得到二维子动机。全体嵌入只用于检验扩张非分裂，指定嵌入靠固定直线判据处理。需独立复核[外部输入及适用条件](../routes/cyclotomic-fixed-line.md#sources)。下列体积和分母估计仍保留各自的适用范围。
 
 [完整阅读与证据边界](../routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)补齐同域平方根、合法奇采样单位与奇素数整除；原关系下真实相对范数 $R_m\sim c m^{-(2J+1)}\ne0$ 已收缩。其他基域嵌入仍有实际正增长，缺的是全部嵌入的绝对整数范数收益。[加法高度支线](../routes/additive-height-20261018/READING_GUIDE_ZH.md)和下方全源滤波使用各自的新辅助对象。
 
@@ -460,7 +462,7 @@ $\|R_Nq\|_2\ge\pi^2\sqrt3\,\|q\|_2/(10N)$ 只控制全向量。整数舍入给�
 
 [圆分 Bloch 类](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#complex-volume)本来属于共轭负空间，$\rho(\beta)=iD(\beta)\pmod{\pi^2\mathbb Q}$；Chern–Simons 实部模有理格为零未新增有理约束，也不表示每种 flattening 实数严格零。[群代数限制](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#galois-filter)针对对**全部实方向**保留第一行零核的 $T\in\mathbb Q[G_N]$：其 odd 作用只能为有理标量；不排除依赖有理系数的其他算术机制。原有理核 Galois 稳定在此与目标等价；He–Lee 单特征提取保留 Conjecture1.3／弱分裂假设。
 
-严格区间与非区间诊断分别记在[本机审读与复算](../../history/docs/general-three-intake-2026-10-07.md)。下一步需要[专用接口](../../docs/research-main-direction-action.md#volume-regulator-interface)的有理系数专属单坐标机制，以上结果未改变 MAIN 或原 BLOCKER。
+严格区间与非区间诊断分别记在[本机审读与复算](../../history/docs/general-three-intake-2026-10-07.md)。单坐标机制的审读要求见[推进接口](../../docs/research-main-direction-action.md#volume-regulator-interface)。
 
 <a id="source-filter"></a>
 

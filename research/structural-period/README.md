@@ -532,6 +532,7 @@
 | [固定圆分period的G函数连接：精确缩放反检与尚缺的算术不等式](GFUNCTION_PERIOD_CONNECTION_ZH.md) | [审读](GFUNCTION_PERIOD_CONNECTION_REVIEW_ZH.md) |
 | [圆分完备化与量子径向下降：适用性审查](HABIRO_COMPLETION_SCOPE_ZH.md) | 见正文的来源与范围 |
 | [实关系真正新增了什么：权重二 Hodge 分裂与有限处之间的缺失箭头](HODGE_BRIDGE_ZH.md) | 见正文的来源与范围 |
+| [圆分路径的二维扩张与固定直线判据](../routes/cyclotomic-fixed-line.md) | [预印本依赖与核读范围](../routes/cyclotomic-fixed-line.md#sources)，待审 |
 | [Mahler 零量刚性路线：全分母精确编码及正周期约束](MAHLER_RIGIDITY_ZH.md) | 见正文的来源与范围 |
 | [多log Hermite–Padé商系统：函数满秩与共同单位处联合独立](MULTILOG_HERMITE_PADE_ZH.md) | [审读](MULTILOG_HERMITE_PADE_REVIEW_ZH.md) |
 | [单个圆分纤维的分裂不能直接套用 normal-function / Ax–Schanuel 刚性](NORMAL_FUNCTION_LIMITS_ZH.md) | 见正文的来源与范围 |

@@ -1,6 +1,6 @@
 # $N=12$ 当前状态
 
-截至 2026-12-12，**$N=12$ 仍未证明。** 记 $A=\Lambda(\pi/12)$、$B=\Lambda(5\pi/12)$，$v_3,v_8$ 分别为正理想四面体和正理想八面体的体积。分布公式给出 $4(A-B)=v_3$ 和 $6(A+B)=v_8$。因此 $A,B$ 在 $\mathbb Q$ 上线性无关，等价于 $v_8/v_3$ 无理。[两个标准体积与十二分角](../research/routes/turks-head-volume.md)
+[一般分母的条件证明 §6](../research/routes/cyclotomic-fixed-line.md#conclusion)也适用于 $N=12$。截至 2026-12-14，所依赖的两项预印本输入尚待独立核验。记 $A=\Lambda(\pi/12)$、$B=\Lambda(5\pi/12)$，$v_3,v_8$ 分别为正理想四面体和正理想八面体的体积。分布公式给出 $4(A-B)=v_3$ 和 $6(A+B)=v_8$。因此 $A,B$ 在 $\mathbb Q$ 上线性无关，等价于 $v_8/v_3$ 无理。[两个标准体积与十二分角](../research/routes/turks-head-volume.md)
 
 ## 两平方和与有理 Hankel 行列式
 

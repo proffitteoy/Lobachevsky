@@ -1,6 +1,12 @@
 # 当前研究状态
 
-截至 2026-12-12，一般分母的条件证明、十二分角的几何构造及格点和路线均有未证步骤。候选方法按所用的辅助对象列在下表。
+截至 2026-12-14，一般分母有一份依赖新预印本的条件证明，尚待审读。原 Rodrigues 分母估计、十二分角几何补面及格点和估计各有未证步骤。
+
+## 圆分路径的单嵌入判据
+
+[条件证明 §§1–6](routes/cyclotomic-fixed-line.md)在同一条路径上取常数和反对称二字积分。完整调节子矩阵保证每个非零有理方向给出非分裂扩张。核对[几何表示](routes/cyclotomic-fixed-line.md#geometry)及[有限扩域上的 $2$ 进非分裂](routes/cyclotomic-fixed-line.md#etale)后，OpenAI 的固定直线判据排除指定嵌入的零关系，覆盖每个 $N\ge3$。
+
+结论依赖[两份预印本](../literature/README.md#cyclotomic-fixed-line)中的推论 7.2 与引理 3.1。下一项工作是独立审读这两个输入及其圆分应用。[对称幂加强推论](routes/cyclotomic-fixed-line.md#stronger)单列，主结论不依赖它。
 
 ## 目标与原主证明
 

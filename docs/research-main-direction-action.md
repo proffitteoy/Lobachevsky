@@ -1,12 +1,12 @@
 # 主猜想的数学推进接口
 
-一般分母的当前任务，是给原 Rodrigues 完整和补上[命题 B 的子列估计](../proof/BLOCKER.md)。十二分角另有一个具体的[几何补面命题](#borromean-capping)。其他候选方法的已证输入可从[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)按对象查找，十月各批的验收范围见[历史记录](../history/README.md)。
+一般分母的[单嵌入证明稿](#volume-regulator-interface)待审。算术主线仍需给原 Rodrigues 完整和补上[命题 B 的子列估计](../proof/BLOCKER.md)。十二分角另有一个具体的[几何补面命题](#borromean-capping)。其他候选方法的已证输入可从[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)按对象查找，十月各批的验收范围见[历史记录](../history/README.md)。
 
 ## 共同输入与验收规则
 
 一般分母的算术路线固定任意偶分母 $M=2h$、对应数域 $K$ 和不随逼近阶数变化的 $0\ne q\in\mathbb Z^{I_M}$，记 $Q=\|q\|_1$。仅在指定实嵌入中反设 $\xi_q=0$。一般完成结论须覆盖全部固定对象；范围较窄的新引理须写清导子、参数及模块条件，并另给补齐一般情形的论证。常数与无限子列可以依赖 $M,q$。Euler 的具体输入依其原 level 和归一化定义，不由本页的偶分母约化自动取得其额外假设。
 
-输出必须同时固定一个全局有限代数数、系数域、选择规则、非零性、所有嵌入界和真实完整分母理想。原构造的误差与新构造的分母不得交叉使用。无条件公共范数成本、关系带来的差额及归一化新成本均应明确计入。
+走整数范数路线时，必须同时固定一个全局有限代数数、系数域、选择规则、非零性、所有嵌入界和真实完整分母理想。原构造的误差与新构造的分母不得交叉使用。无条件公共范数成本、关系带来的差额及归一化新成本均应明确计入。
 
 <a id="gaussian-lattice"></a>
 
@@ -601,6 +601,8 @@ Borromean 环补空间的 $6k\pm1$ 块边星可向外配好多层，总亏损仍
 <a id="volume-regulator-interface"></a>
 
 ## 一般体积／regulator：有理方向的指定坐标机制
+
+**优先审读[圆分路径条件证明](../research/routes/cyclotomic-fixed-line.md)。** 检查 (5) 的子动机及 (7)–(8) 的三种实现是否与 (11) 的扩张类使用同一比较，再核对 [OpenAI 两项输入](../literature/README.md#cyclotomic-fixed-line)的证明。正文只需推论 7.2 的二维情形和引理 3.1 的路径与整类相容性。第 7 节另需对称幂上的判据。
 
 [完整阅读与证据边界](../research/routes/volume-conjugates-20261018/READING_GUIDE_ZH.md)：同域单位、奇素数整除与真实非零相对范数收缩已经给出；下一项交付须覆盖全部基域嵌入的绝对范数。固定几个共轭、指定纤维或仅降低高度都不够。
 
