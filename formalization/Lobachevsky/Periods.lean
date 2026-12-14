@@ -83,6 +83,50 @@ theorem period_identity (hN : 3 ≤ N) (q : Index N → ℚ) :
 /-- 在稿件的有理标记基 (1, f_q) 中，商的标准提升有固定坐标。 -/
 def marked : Alg × Alg := (0, 1)
 
+/-- 指标 3 与 2 的双过滤。只记录负位段上两个行像及接收组中的原行像。
+    w、z 是两条归一化行的第二坐标。各大小和比较规律仍须由几何给出。 -/
+structure BandData (w z : ℚ_[2]) where
+  n : ℕ
+  R : ℝ
+  η : ℝ
+  upper : ℝ
+  mass : Fin n → ℝ
+  original : Fin n → ℝ
+  moved : Fin n → ℝ
+  received : Fin n → ℝ
+  positive : 0 < η
+  total : (∑ j, mass j) + upper = 4 * R - 4 + 2 * η * 3 + 2 * (1 - η) * 2
+  cap : upper ≤ 4 * R
+  joint : z ≠ w → ∀ j, mass j ≤ original j + moved j
+
+/-- 原行的负位段大小为零时，非平凡平移的行像至少有两倍的正增量。 -/
+theorem BandData.lower {w z : ℚ_[2]} (B : BandData w z) (hz : z ≠ w)
+    (h : (∑ j, B.original j) = 0) : 2 * B.η ≤ ∑ j, B.moved j :=
+  have hj : (∑ j, B.mass j) ≤ (∑ j, B.original j) + ∑ j, B.moved j :=
+    (Finset.sum_le_sum fun j _ => B.joint hz j).trans_eq Finset.sum_add_distrib
+  by linarith only [B.total, B.cap, hj, h]
+
+/-- 式 (D) 只需严格上界。组内下界不以跨组比较为前提。 -/
+def BandData.ImageBound {w z : ℚ_[2]} (B : BandData w z) : Prop :=
+  (∑ j, B.received j) = 0 → (∑ j, B.moved j) < 2 * B.η
+
+/-- [M] 给出的两个商大小相等已足够，只需其中一个方向。 -/
+theorem BandData.bound_of_comparison {w z : ℚ_[2]} (B : BandData w z)
+    (h : (∑ j, B.moved j) ≤ ∑ j, B.received j) : B.ImageBound :=
+  fun hr => lt_of_le_of_lt (h.trans_eq hr) (mul_pos two_pos B.positive)
+
+/-- 从一个时刻的两个标签商读数差推出 (D)。δ 已扣除两组共同的二次项。 -/
+theorem BandData.transfer_of_readings {w z : ℚ_[2]} (B : BandData w z)
+    (t : ℕ) (K δ₀ δ₁ : ℝ)
+    (h₀ : δ₀ + t * (∑ j, B.moved j) ≤ K)
+    (h₁ : -K ≤ δ₁ + t * (∑ j, B.received j))
+    (test : (∑ j, B.received j) = 0 → 2 * K + δ₁ - δ₀ < t * (2 * B.η)) :
+    B.ImageBound :=
+  fun hr => lt_of_not_ge fun hge =>
+    have he := (congrArg (fun v : ℝ => (t : ℝ) * v) hr).trans (mul_zero _)
+    have hp := mul_le_mul_of_nonneg_left hge (Nat.cast_nonneg t)
+    by linarith only [h₀, h₁, he, hp, test hr]
+
 /-- 所需的外部数据。两个求值映射的源使用同一组分次坐标。
     conjugate 只在有理标记向量上取复共轭。split_eq 依赖实现的单射性和比较的自然性。 -/
 structure PeriodData (G : Type*) [Group G] (hN : 3 ≤ N) (q : Index N → ℚ) where
@@ -93,10 +137,11 @@ structure PeriodData (G : Type*) [Group G] (hN : 3 ≤ N) (q : Index N → ℚ) 
   compare : ∀ b, eval b marked = period q b
   conjugate : ∀ b, evalNeg b marked = star (eval b marked)
   split_eq : rep.Splits → ∀ b, eval b = evalNeg b
-  fixed_line :
-    (∀ (H : Subgroup G) [H.FiniteIndex],
-      Submodule.span ℚ_[2] (Set.range fun g : H => rep.row w g) = ⊤) →
-    ∀ v, eval (identityIndex hN) v = 0 → v = 0
+  /-- 先固定有限层，再对单次纯平移给出测量。消失仅约束两组中的原行。 -/
+  comparison : ∃ H : Subgroup G, H.FiniteIndex ∧ ∀ g : H, rep.s g = 1 → rep.u g ≠ 0 →
+    ∃ B : BandData w (rep.row w g).2, B.ImageBound ∧
+      (eval (identityIndex hN) marked = 0 →
+        (∑ j, B.original j) = 0 ∧ (∑ j, B.received j) = 0)
 
 namespace PeriodData
 
@@ -131,15 +176,21 @@ theorem nonsplit (hR : (regulator N).det ≠ 0) (hq : q ≠ 0) : ¬ D.rep.Splits
       (hr.trans (Matrix.mulVec_zero _).symm)
     hq (funext fun a => Rat.cast_eq_zero.mp (congrFun hc a))
 
+/-- 只检验指定的 Hodge 提升，无需任意代数向量上的核判据。 -/
+theorem marked_ne_zero (hn : ¬ D.rep.Splits) : D.eval (identityIndex hN) marked ≠ 0 :=
+  fun he => D.comparison.elim fun H hH =>
+    letI : H.FiniteIndex := hH.1
+    (D.rep.exists_translation hn H).elim fun g hg =>
+      have hz := D.rep.row_snd_ne D.w hg.1 hg.2
+      (hH.2 g hg.1 hg.2).elim fun B hB =>
+        have h := hB.2 he
+        (hB.1 h.2).not_ge (B.lower hz h.1)
+
 include D in
-/-- 轨道张成和外部判据把非零性带回指定嵌入。 -/
+/-- 用同一有理标记的路径比较得到指定嵌入非零性。 -/
 theorem period_ne_zero (hR : (regulator N).det ≠ 0) (hq : q ≠ 0) :
     period q (identityIndex hN) ≠ 0 :=
-  fun hz =>
-    have hf : marked = 0 :=
-      D.fixed_line (D.rep.orbit_span (D.nonsplit hR hq) D.w) marked
-        ((D.compare _).trans hz)
-    one_ne_zero (congrArg Prod.snd hf : (1 : Alg) = 0)
+  fun hz => D.marked_ne_zero (D.nonsplit hR hq) ((D.compare _).trans hz)
 
 end PeriodData
 
