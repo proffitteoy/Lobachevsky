@@ -1,6 +1,6 @@
 # 引理 2：完整有限和给出的代数逼近
 
-本引理固定 [MAIN](../MAIN.md) 的代数对象；衰减和非零首项由[引理 3](03-rodrigues-family.md)证明。来源：[Rodrigues 报告式 (1)—(5)、(19)—(20)](../../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)。
+本引理固定 [MAIN](../MAIN.md) 的代数对象；衰减和非零首项由[引理 3](03-rodrigues-family.md)证明。来源：[Rodrigues 报告式 (1)—(5)、(19)—(20)](../../../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)。
 
 ## 系数域与级数
 
@@ -18,7 +18,7 @@ $$
 =\sum_{k\ge1}\frac{U_q(k)}{k^2}.
 $$
 
-所有 $a\in I_M$ 为奇数，故 $U_q(k+h)=-U_q(k)$。系数周期且有界，级数绝对收敛。Fourier 归一化亦见[恒等式笔记](../../notes/identities.md)。
+所有 $a\in I_M$ 为奇数，故 $U_q(k+h)=-U_q(k)$。系数周期且有界，级数绝对收敛。Fourier 归一化亦见[恒等式笔记](../../../notes/identities.md)。
 
 令 $s_j(q)=\sum_{k=1}^{hj+r}U_q(k)/k^2$ 及 $C_q(t)=\sum_{v=1}^hU_q(r+v)t^{r+v-1}$。用 $k^{-2}=\int_0^1t^{k-1}(-\log t)\,dt$ 和反周期性求整个尾项，得到
 

@@ -1,6 +1,6 @@
 # 引理 3：Rodrigues 完整余项、误差证书与非零性
 
-记号沿用[引理 2](02-algebraic-approximation.md)。本页整理 [2026-09-26 Rodrigues 报告式 (2)—(20)](../../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)的全阶推导。原报告的有限验证范围见[实验索引](../../experiments/README.md)，不作为下述全阶结论的证明依据。
+记号沿用[引理 2](02-algebraic-approximation.md)。本页整理 [2026-09-26 Rodrigues 报告式 (2)—(20)](../../../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)的全阶推导。原报告的有限验证范围见[实验索引](../../../experiments/README.md)，不作为下述全阶结论的证明依据。
 
 ## 1. 完整余项恒等式
 
@@ -164,4 +164,4 @@ $$
 
 ## 6. 独立审定与证书正首项补充
 
-2026-09-30 的[独立解析报告](../../experiments/results/2026-09-30-analytic-certificate/REPORT_ZH.md)审定上述完整恒等式、参数微分、非零首项与有理证书，并补充任意阶有理余项区间。[引理 6](06-sharp-rodrigues-certificate.md)进一步证明原固定 $\Delta_{M,m}$ 的正首项等价式，使完整分母理想的对数预算成为准确充要条件。这里没有替换本页 (R8) 的证书，也没有证明尚缺的算术估计。
+2026-09-30 的[独立解析报告](../../../experiments/results/2026-09-30-analytic-certificate/REPORT_ZH.md)审定上述完整恒等式、参数微分、非零首项与有理证书，并补充任意阶有理余项区间。[引理 6](06-sharp-rodrigues-certificate.md)进一步证明原固定 $\Delta_{M,m}$ 的正首项等价式，使完整分母理想的对数预算成为准确充要条件。这里没有替换本页 (R8) 的证书，也没有证明尚缺的算术估计。

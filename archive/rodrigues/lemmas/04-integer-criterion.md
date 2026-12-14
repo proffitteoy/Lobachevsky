@@ -1,6 +1,6 @@
 # 引理 4：非零整数范数判据
 
-这是 [MAIN](../MAIN.md) 采用的整数判据。来源：[Rodrigues 报告式 (21)](../../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)。
+这是 [MAIN](../MAIN.md) 采用的整数判据。来源：[Rodrigues 报告式 (21)](../../../experiments/results/2026-09-26-rodrigues/REPORT_ZH.md)。
 
 ## 非零整理想的范数下界
 
