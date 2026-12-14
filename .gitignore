@@ -16,5 +16,6 @@ Thumbs.db
 .DS_Store
 
 .local/
+formalization/.lake/
 notes/.obsidian/*
 !notes/.obsidian/.gitkeep
