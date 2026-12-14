@@ -4,7 +4,7 @@
 
 ## 圆分路径的单嵌入判据
 
-[条件证明 §§1–6](routes/cyclotomic-fixed-line.md)在同一条路径上取常数和反对称二字积分。完整调节子矩阵保证每个非零有理方向给出非分裂扩张。核对[几何表示](routes/cyclotomic-fixed-line.md#geometry)及[有限扩域上的 $2$ 进非分裂](routes/cyclotomic-fixed-line.md#etale)后，OpenAI 的固定直线判据排除指定嵌入的零关系，覆盖每个 $N\ge3$。
+[条件证明稿 §§1–6](routes/cyclotomic-fixed-line.md)在同一条路径上取常数和反对称二字积分。[几何表示](routes/cyclotomic-fixed-line.md#geometry)用三字环路函数将二维子动机写成光滑七维簇上同调与 Tate 线的张量子商。[扩张的调节子](routes/cyclotomic-fixed-line.md#nonsplit)为 $2Rq$，在[与 Bloch–Wigner 调节子相容的归一化](routes/cyclotomic-fixed-line.md#bloch)下对应 $2\beta_q$。全矩阵只检测扩张非分裂。还须借助[同一扩张的 $2$ 进实现](routes/cyclotomic-fixed-line.md#etale)和固定直线判据，才能回到指定嵌入。
 
 结论依赖[两份预印本](../literature/README.md#cyclotomic-fixed-line)中的推论 7.2 与引理 3.1。下一项工作是独立审读这两个输入及其圆分应用。[对称幂加强推论](routes/cyclotomic-fixed-line.md#stronger)单列，主结论不依赖它。
 
