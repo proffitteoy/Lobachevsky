@@ -12,7 +12,7 @@
 
 ## 当前与历史的分界（2026-10-20 整理）
 
-2026-10-20 的接收以 `86d2fc3` 为基线，当时已合入 PR #4。下列记录保留各批次的结论与待证项。查某一对象今天的状态，请读[当前研究状态](../research/status.md)、[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)或[推进接口](../docs/research-main-direction-action.md)。
+2026-10-20 的接收以 `86d2fc3` 为基线，当时已合入 PR #4。下列记录保留各批次的结论与待证项。现行论证见[当前状态](../research/status.md)和[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。2026-12-14 换线前的[算术主稿](../archive/rodrigues/MAIN.md)、[方法地图](../archive/routes/ACTIVE_PROOF_MAP_ZH.md)与[原待证命题](../archive/research-main-direction-action.md)已归档。
 
 - [2026-10-20 十路线接入](docs/ten-route-intake-2026-10-20.md)：13包、8份单独稿、已拉取PR、Smith固定提交、84全文阅读版；5项精确复算与来源／恢复核验，缺附件范围和根输入退役逐项记录。
 - [2026-10-18 本地新增成果整理](docs/local-research-organization-2026-10-18.md)：10组52原件、9阅读版、静态来源与版本边界；未复跑科学程序。
@@ -63,11 +63,11 @@
 | 2026-09-27 截断匹配平方权重 | [原报告及复算材料](../experiments/results/2026-09-27-cutoff-matched/README_ZH.md) | 新族在指定移动素数区间处处整；误差证书变慢，同截断有限净判据未过关。 |
 | 2026-09-28 幂次与 Banach 投影 | [原报告及复算材料](../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md) | 升幂集中、局部及全截断投影、有限秩非零性；完整净范数衰减未证。 |
 | 2026-09-28 群谱与整基联合投影 | [原报告及复算材料](../experiments/results/2026-09-28-joint-projection/lobachevsky_derivation_20260928.md)、[排版阅读版](submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md) | 新族充分大阶非零性、独立二次幂分母及有理 Gram；投影距离与真实约消的联合无限极限未证。 |
-| 2026-09-28 五路线与秩一原子 | [原报告及复算材料](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)、[方法整理](../research/routes/combined-tail-hankel.md) | 组合尾项满秩、单原子共轭界、同时边界 Padé 正规性；新子式完整分母理想的无限阶估计未证。 |
-| 2026-09-30 五轮一般主猜想续推 | [统一方法](../research/methods-overview.md)、[开放接口](../docs/research-main-direction-action.md)、[复算范围](../experiments/README.md) | 线性关系差额、合法全局归一化、合流矩全阶证书障碍、二维周期边界与固定素数自动机；完整净量仍未闭合。 |
-| 2026-09-30 算法整合续推 | [原报告](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)、[二维构造](../research/routes/mellin-constructions.md)、[原完整和算术](../research/routes/rodrigues-arithmetic.md) | 原域 Bézout 正则化、共同理想、内部 Smith 保留界、首层 Hankel 化和完整分子局部恢复；两族的无限总预算均未完成。 |
-| 2026-09-30 证明闭合核查 | [原报告](../experiments/results/2026-09-30-closure-review/CLOSURE_REVIEW_ZH.md)、[当前边界](../proof/BLOCKER.md) | 自动性桥接的一般反例；30个原主判据未过关。反例不否定主猜想，条件性约化不度量证明距离。 |
-| 2026-09-30 素数幂提升与局部极点 | [原报告](../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md)、[统一算术正文](../research/routes/rodrigues-arithmetic.md) | 指定轨道增长精度、首层全基阶非退化、精确局部分母及固定平移限制；其余有限处的总预算仍未建立。 |
+| 2026-09-28 五路线与秩一原子 | [原报告及复算材料](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)、[方法整理](../archive/routes/combined-tail-hankel.md) | 组合尾项满秩、单原子共轭界、同时边界 Padé 正规性；新子式完整分母理想的无限阶估计未证。 |
+| 2026-09-30 五轮一般主猜想续推 | [统一方法](../archive/methods-overview.md)、[开放接口](../archive/research-main-direction-action.md)、[复算范围](../experiments/README.md) | 线性关系差额、合法全局归一化、合流矩全阶证书障碍、二维周期边界与固定素数自动机；完整净量仍未闭合。 |
+| 2026-09-30 算法整合续推 | [原报告](../experiments/results/2026-09-30-arithmetic-integration/REPORT_ZH.md)、[二维构造](../archive/routes/mellin-constructions.md)、[原完整和算术](../archive/routes/rodrigues-arithmetic.md) | 原域 Bézout 正则化、共同理想、内部 Smith 保留界、首层 Hankel 化和完整分子局部恢复；两族的无限总预算均未完成。 |
+| 2026-09-30 证明闭合核查 | [原报告](../experiments/results/2026-09-30-closure-review/CLOSURE_REVIEW_ZH.md)、[当时的算术缺口](../archive/rodrigues/BLOCKER.md) | 自动性桥接的一般反例；30个原主判据未过关。反例不否定主猜想，条件性约化不度量证明距离。 |
+| 2026-09-30 素数幂提升与局部极点 | [原报告](../experiments/results/2026-09-30-prime-power-lift/prime_power_lift/REPORT_ZH.md)、[统一算术正文](../archive/routes/rodrigues-arithmetic.md) | 指定轨道增长精度、首层全基阶非退化、精确局部分母及固定平移限制；其余有限处的总预算仍未建立。 |
 
 早期[研究状态](docs/research-status.md)、[研究计划](docs/research-plan.md)、[行动文档](docs/research-main-direction-action.md)均为原样阶段内容，仅重算了移动所需的 Markdown 相对链接。用户原始《猜想命题.md》和基础推导留在仓库根目录，不作为过时阶段快照搬迁。2026-09-23 用户删除的若干原始正文和 ZIP 没有被重建；现存接收记录与计算材料按原貌保留。
 
@@ -186,7 +186,7 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 23 包逐
 
 ## 2026-09-27/28 两轮候选权重提交
 
-[截断匹配原报告](../experiments/results/2026-09-27-cutoff-matched/README_ZH.md) SHA-256 为 `e4f65f2fe50cb662f18898620b2a9540d67730fedba48130d530a898e20ac69e`；[幂次及投影原报告](../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md) SHA-256 为 `effff87226a370d9e7084d0db011cb72af77e047bb345c10f39b87edbd0713bc`。两份根目录独立报告与各自包内原件相同。首轮只证明新族在指定移动区间的整性；续轮给出投影的分母与非零性证书，均未打通主猜想的净范数收尾。数学关系及有限验证边界集中在[候选路线](../research/routes/cutoff-projection.md)。
+[截断匹配原报告](../experiments/results/2026-09-27-cutoff-matched/README_ZH.md) SHA-256 为 `e4f65f2fe50cb662f18898620b2a9540d67730fedba48130d530a898e20ac69e`；[幂次及投影原报告](../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md) SHA-256 为 `effff87226a370d9e7084d0db011cb72af77e047bb345c10f39b87edbd0713bc`。两份根目录独立报告与各自包内原件相同。首轮只证明新族在指定移动区间的整性；续轮给出投影的分母与非零性证书，均未打通主猜想的净范数收尾。数学关系及有限验证边界集中在[候选路线](../archive/routes/cutoff-projection.md)。
 
 ## 2026-09-28 群谱与整基联合投影提交
 
@@ -194,7 +194,7 @@ ZIP 本身只封装文件，不能替代脚本复算。截至本轮共 23 包逐
 
 ## 2026-09-28 五路线与秩一原子提交
 
-`Lobachevsky_all_routes_20260928.zip` 的 SHA-256 为 `e071b4adedc42e09d674b9154356ec015d6efe9ab330f8d4eac324c4f4138eb2`；22 个条目经路径、CRC、大小和包内 `SHA256.json` 逐项核对。[包内原报告](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)与根目录 `REPORT_ZH(7).md` 逐字节相同，SHA-256 为 `5535045e8f50db37378d156e5740683e85efc46b401ff80cc797a5035e9b36c0`。全部原件、脚本和冻结结果已解包保存，两个重复根目录输入随容器退役。六个验证器在隔离副本以 Python 3.12、SymPy 1.14.0、mpmath 1.3.0 重跑；11 个结果 JSON 排除运行时间等环境字段后与冻结数据相同。903 个有限净证书均不小于 1；全阶辅助推导及其缺失的完整理想极限见[新路线](../research/routes/combined-tail-hankel.md)，原主线 BLOCKER 不变。
+`Lobachevsky_all_routes_20260928.zip` 的 SHA-256 为 `e071b4adedc42e09d674b9154356ec015d6efe9ab330f8d4eac324c4f4138eb2`；22 个条目经路径、CRC、大小和包内 `SHA256.json` 逐项核对。[包内原报告](../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)与根目录 `REPORT_ZH(7).md` 逐字节相同，SHA-256 为 `5535045e8f50db37378d156e5740683e85efc46b401ff80cc797a5035e9b36c0`。全部原件、脚本和冻结结果已解包保存，两个重复根目录输入随容器退役。六个验证器在隔离副本以 Python 3.12、SymPy 1.14.0、mpmath 1.3.0 重跑；11 个结果 JSON 排除运行时间等环境字段后与冻结数据相同。903 个有限净证书均不小于 1；全阶辅助推导及其缺失的完整理想极限见[新路线](../archive/routes/combined-tail-hankel.md)，原主线 BLOCKER 不变。
 
 ## 2026-09-30 五轮提交与容器退役
 
@@ -256,13 +256,13 @@ Python 3.12.0rc3、SymPy 1.14.0在隔离副本完成本轮全部精确回归。�
 
 ## 2026-10-01 实际tensor与Brown容量、有限处续推
 
-本轮接入37份已审研究报告、独立审读与核验附件；基线提交为 `961ce488178a560e10417a008a56a218904a55ba`。内容入口见[结构路线第27节](../research/routes/structural-period-bridge.md#27-全2幂原族的固定滤波边界与brown真实容量最高层秩)。[逐文件来源记录](../research/structural-period/R26_SOURCE_PROVENANCE.json)分别列审定源稿SHA-256与仓库阅读版SHA-256；阅读版只整理文件名、相对引用、非数学状态和来源呈现，审读内的旧源稿指纹仍指其所审版本。[目录总清单](../research/structural-period/MANIFEST.sha256)核当前阅读字节。
+本轮接入37份已审研究报告、独立审读与核验附件；基线提交为 `961ce488178a560e10417a008a56a218904a55ba`。内容入口见[结构路线第27节](../archive/routes/structural-period-bridge.md#27-全2幂原族的固定滤波边界与brown真实容量最高层秩)。[逐文件来源记录](../research/structural-period/R26_SOURCE_PROVENANCE.json)分别列审定源稿SHA-256与仓库阅读版SHA-256；阅读版只整理文件名、相对引用、非数学状态和来源呈现，审读内的旧源稿指纹仍指其所审版本。[目录总清单](../research/structural-period/MANIFEST.sha256)核当前阅读字节。
 
 原degree-R primitive全2幂族的固定阶保period过滤边界、Euler限定三段返回、Brown同对象Γ／CT容量与有条件的实际最高层秩、新degree-2 bisector全M同period小量分开记录；新族9h显示格预算仍未胜。源PDF、未审候选及重复CT全norm对不重复接入。全部先前研究正文与历史纠正保留；MAIN/BLOCKER未改，一般主猜想与同一对象的全范数负净量仍未证明。
 
 ## 2026-10-01 R27 同period与实际下一层
 
-本次保留所有先前正文与纠正，MAIN/BLOCKER未改。基线为 af3cf9bf3a8764ac9209fc5cced42afce6e0173e；[来源记录](../research/structural-period/R27_SOURCE_PROVENANCE.json)区别审定源稿和阅读字节。[证明接口图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)列精确解析收益、实际新增闭路及下一Schur的剩余缺口；这些结果不构成一般主猜想证明，文件数不衡量证明进度。
+本次保留所有先前正文与纠正，MAIN/BLOCKER未改。基线为 af3cf9bf3a8764ac9209fc5cced42afce6e0173e；[来源记录](../research/structural-period/R27_SOURCE_PROVENANCE.json)区别审定源稿和阅读字节。[证明接口图](../archive/routes/ACTIVE_PROOF_MAP_ZH.md)列精确解析收益、实际新增闭路及下一Schur的剩余缺口；这些结果不构成一般主猜想证明，文件数不衡量证明进度。
 
 ## 2026-10-01 R28 实际算术接口与三段词分类
 

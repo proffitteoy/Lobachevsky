@@ -5,4 +5,4 @@
 - [2026-09-22 早期综合研究稿](../../research_derivations_zh.md)：保留原貌，含早期跨领域材料，不作为现行主证明。
 - [用户原始命题](../../猜想命题.md)：原始材料保持不变；标准化问题与出处见[问题说明](../../docs/problem.md)。
 
-当前证明只维护 [MAIN](../../proof/MAIN.md) 及其引理，当前研究状态只维护 [research/status.md](../../research/status.md)。此目录不复制已有提交原件。
+当前证明见[圆分路径主稿](../../proof/MAIN.md)，原 Rodrigues 论证与引理保存在[算术归档](../rodrigues/MAIN.md)，当前研究状态只维护 [research/status.md](../../research/status.md)。此目录不复制已有提交原件。

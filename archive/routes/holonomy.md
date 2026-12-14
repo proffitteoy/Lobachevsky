@@ -1,6 +1,6 @@
 # Holonomy：解析覆盖与分母成本
 
-角色：探索日志和方法边界，不是 [MAIN](../../proof/MAIN.md) 的证明步骤。来源为 [Legendre 报告 §§4—6](../../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)及 [Rodrigues 两路线续稿 §§2—3](../../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)。对外部 CDT 定理的核验范围见[文献目录](../../literature/README.md)。
+角色：探索日志和方法边界，不是 [MAIN](../rodrigues/MAIN.md) 的证明步骤。来源为 [Legendre 报告 §§4—6](../../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)及 [Rodrigues 两路线续稿 §§2—3](../../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)。对外部 CDT 定理的核验范围见[文献目录](../../literature/README.md)。
 
 ## 旧 Legendre 二次覆盖
 
@@ -17,7 +17,7 @@ $\mathcal E_q^L$ 在单位圆盘全纯。因此指定分支上，$\xi_q=0$ 等�
 
 ## Rodrigues：有理矩与完整残差必须分开
 
-对 [Rodrigues 核](../../proof/lemmas/03-rodrigues-family.md)，定义 $V_{n,L}(s)=\int_0^1u^{s-1}K_{n,L}(u)\,du$，以及
+对 [Rodrigues 核](../rodrigues/lemmas/03-rodrigues-family.md)，定义 $V_{n,L}(s)=\int_0^1u^{s-1}K_{n,L}(u)\,du$，以及
 
 $$
 J_{n,L}(s)=\int_0^1\frac{u^{s-1}}{1+u}K_{n,L}(u)\,du,
@@ -38,7 +38,7 @@ $$
 
 归一化母函数 $\mathcal A(z)=\sum_mA_{3m,m}z^m$ 来自 $u^3-z(1+u)^4(2+u)^3=0$ 的三个小根的留数和。续稿计算其代数次数为 **35**、函数域亏格为 **6**，正实临界值 $1/432$，延拓后的分支在 $z=0$ 还可能有 12 阶分歧。旧二次覆盖的预算不能搬到此对象。
 
-虽然关系假设使 $\mathcal B_q=-\mathcal E_q$ 在 $\Omega$ 全纯，仍缺一个同时满足 CDT 所有条件的完整有理微分空间、独立性证明、分母矩阵、亚纯拉回及正预算。本页没有提供可调用的 CDT 收尾定理。此路线若取得结果，须明确说明怎样完成[主线缺口](../../proof/BLOCKER.md)或为什么足以正式替换当前证明链。旧版详细式号见[快照 §§8—9](../../archive/submissions/2026-09-26-main-proof-018.md)。
+虽然关系假设使 $\mathcal B_q=-\mathcal E_q$ 在 $\Omega$ 全纯，仍缺一个同时满足 CDT 所有条件的完整有理微分空间、独立性证明、分母矩阵、亚纯拉回及正预算。本页没有提供可调用的 CDT 收尾定理。此路线若取得结果，须明确说明怎样完成[主线缺口](../rodrigues/BLOCKER.md)或为什么足以正式替换当前证明链。旧版详细式号见[快照 §§8—9](../submissions/2026-09-26-main-proof-018.md)。
 
 2026-09-28 的[五路线报告 §10](../../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)还直接构造 $1,F_a,\vartheta F_a$ 的 $2r+1$ 维 $K(z)$ 微分闭包，并用不同极点的单值化增量说明函数域线性无关。但这些函数在 $z=1$ 全纯；指定实点值关系不自动消去奇点。报告没有补齐 CDT 的完整分母矩阵、关系依赖拉回和正预算，因此函数级结果不能提升为点值无关性。
 

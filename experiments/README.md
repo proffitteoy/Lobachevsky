@@ -1,6 +1,6 @@
 # 实验数据与本地复算
 
-查某个实验时，从下面对应日期的记录进入原表、代码和复算说明。各批次的核验范围以该日期的记录为准。研究问题和证明进度见[仓库首页](../README.md)。
+查某个实验时，从下面对应日期的记录进入原表、代码和复算说明。各批次的核验范围以该日期的记录为准。研究问题和证明进度见[仓库首页](../README.md)。圆分路径主线的复核命令见 [Lean 工程](../formalization/README.md)。下列算术和几何实验按原批次保留。
 
 <a id="rodrigues-spacing"></a>
 
@@ -43,11 +43,11 @@ py -3.12 -B research/routes/gaussian-lattice-20261212/verify_cycles.py
 在仓库根目录用 Python 3.12 运行以下两个脚本，均只需要标准库。第一条核对群标记与成员判据；第二条读取仓内坐标和面配对表，逐行核对配面及每条边的角和。
 
 ```powershell
-py -3.12 -B research/routes/borromean_membership.py
-py -3.12 -B research/routes/verify_borromean_faces.py
+py -3.12 -B archive/routes/borromean_membership.py
+py -3.12 -B archive/routes/verify_borromean_faces.py
 ```
 
-面配对表的坐标变换撤销后，32 个有向配面全部通过成员判定。八块共形成三个尖点、四条四价边和四条八价边，每条边的角和都是 $2\pi$。该闭链的亏损固定为 $8v_3-2v_8>0$。[矩阵标记、证明与几何解释](../research/routes/borromean-matrix-audit.md#baseline)
+面配对表的坐标变换撤销后，32 个有向配面全部通过成员判定。八块共形成三个尖点、四条四价边和四条八价边，每条边的角和都是 $2\pi$。该闭链的亏损固定为 $8v_3-2v_8>0$。[矩阵标记、证明与几何解释](../archive/routes/borromean-matrix-audit.md#baseline)
 
 两份表按原字节取自 `capping-materials.zip` 的 `capping/04-tools/`。原包 SHA-256 为 `d11d93c35cd98620b87c336f344777c8c49d2fdc4e674318c88c44c9d46d2223`。持有 ZIP 时，也可把它的路径作为第二条命令的唯一参数。
 
@@ -98,11 +98,11 @@ py -3.12 -B research/routes/verify_borromean_faces.py
 
 ## 当前证据入口
 
-本目录保存冻结实验。结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)。本节汇总截至 2026-10-07 的材料，见[证明地图](../research/structural-period/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
+本目录保存冻结实验。结构方法的正文、审读、脚本及 JSON 证书保存在[结构主题目录](../research/structural-period/README.md)。本节汇总截至 2026-10-07 的材料，见[证明地图](../archive/routes/ACTIVE_PROOF_MAP_ZH.md)。下文各日期的“最新”均指当时材料。
 
 R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的代码区](../research/structural-period/README.md#code-evidence)及[R35 来源](../research/structural-period/R35_SOURCE_PROVENANCE.json)。R36 的补充 QA 与实际正文范围见[R36 来源](../research/structural-period/R36_SOURCE_PROVENANCE.json)。本次整理未覆盖或重跑这些冻结结果。2026-10-02／03 新包的独立审读、程序与来源继续由[研究包分类目录](../research/structural-period/README.md#按方法查研究包)定位；本轮未重新执行全部科学验证器。
 
-当前数学进度见[方法总览](../research/methods-overview.md)，待交付估计见[推进接口](../docs/research-main-direction-action.md)。下表只记录证据范围；全阶推导仍来自报告正文，有限重跑不审定全部证明。
+这些方法当时的进度见[原方法总览](../archive/methods-overview.md)，相应待证估计见[归档记录](../archive/research-main-direction-action.md)。下表只记录证据范围；全阶推导仍来自报告正文，有限重跑不审定全部证明。
 
 | 材料 | 原件与代码 | 本地复算范围与结果 |
 |---|---|---|
@@ -151,7 +151,7 @@ R35 的三份完整状态脚本、依赖及有限复算范围见[结构目录的
 
 ## 饱和内部与 Rodrigues／Apéry 融合的完整默认复算
 
-正文与冻结文件见[方法融合包](../research/routes/method-fusion-20261004/README.md)，当前数学对象见[Mellin 阅读页](../research/routes/mellin-constructions.md#saturated-interior)。在只含所需原脚本与输入的隔离副本运行：
+正文与冻结文件见[方法融合包](../research/routes/method-fusion-20261004/README.md)，当前数学对象见[Mellin 阅读页](../archive/routes/mellin-constructions.md#saturated-interior)。在只含所需原脚本与输入的隔离副本运行：
 
 ```powershell
 py -3.12 -B fusion_check.py
@@ -218,17 +218,17 @@ Python 3.12.0rc3、NumPy 2.4.6、SymPy 1.14.0、mpmath 1.3.0。16个输出JSON�
 
 # 较早接收记录
 
-2026-09-28 [五路线与秩一原子](results/2026-09-28-all-routes/README_ZH.md)：原 ZIP 的 22 个条目经路径、CRC、大小及包内 SHA-256 清单核对；独立报告和包内报告逐字节一致。Python 3.12、SymPy 1.14.0、mpmath 1.3.0 的隔离副本运行六个验证器，11 个结果 JSON 剔除运行时间等环境字段后与冻结数据相同。903 个精确净范数证书中 0 个小于 1；522 个素数层、49,344 个数域元素同余通过。验证器会覆盖同目录结果，复算须复制整个解包目录。全阶数学推导仍属提交稿；[方法整理](../research/routes/combined-tail-hankel.md)说明与原主线及未证极限的关系。
+2026-09-28 [五路线与秩一原子](results/2026-09-28-all-routes/README_ZH.md)：原 ZIP 的 22 个条目经路径、CRC、大小及包内 SHA-256 清单核对；独立报告和包内报告逐字节一致。Python 3.12、SymPy 1.14.0、mpmath 1.3.0 的隔离副本运行六个验证器，11 个结果 JSON 剔除运行时间等环境字段后与冻结数据相同。903 个精确净范数证书中 0 个小于 1；522 个素数层、49,344 个数域元素同余通过。验证器会覆盖同目录结果，复算须复制整个解包目录。全阶数学推导仍属提交稿；[方法整理](../archive/routes/combined-tail-hankel.md)说明与原主线及未证极限的关系。
 
-2026-09-28 [群谱与整基联合投影](results/2026-09-28-joint-projection/lobachevsky_README_20260928.md)：6 个 ZIP 条目 CRC 与解包字节、独立报告与包内报告逐字节一致。原报告另有[数学排版阅读版](../history/submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md)。Python 3.12、SymPy 1.14、mpmath 1.3 的隔离副本运行两脚本：48 个奇字符谱 JSON 与冻结结果一致；144 组投影主 JSON 的共同字段全部一致，冻结文件多 144 个当前脚本不输出的显示字段。100 位小数仅作数值诊断；144 组净范数证书全大于 1。脚本会覆盖同目录结果，复算先复制整个解包目录。数学关系与未证极限见[候选路线](../research/routes/cutoff-projection.md)。
+2026-09-28 [群谱与整基联合投影](results/2026-09-28-joint-projection/lobachevsky_README_20260928.md)：6 个 ZIP 条目 CRC 与解包字节、独立报告与包内报告逐字节一致。原报告另有[数学排版阅读版](../history/submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md)。Python 3.12、SymPy 1.14、mpmath 1.3 的隔离副本运行两脚本：48 个奇字符谱 JSON 与冻结结果一致；144 组投影主 JSON 的共同字段全部一致，冻结文件多 144 个当前脚本不输出的显示字段。100 位小数仅作数值诊断；144 组净范数证书全大于 1。脚本会覆盖同目录结果，复算先复制整个解包目录。数学关系与未证极限见[候选路线](../archive/routes/cutoff-projection.md)。
 
-2026-09-28 [幂次与 Banach 投影续稿](results/2026-09-28-powers-projection/RESULTS_ZH.md)：8 个 ZIP 条目 CRC、字节及 7 项 SHA-256 清单已核对，独立报告与包内正文相同。Python 3.12 隔离副本重跑 `verify.py`、`extra_checks.py`、`nonzero_check.py`，三个 JSON 与冻结结果语义一致。有限范围包括原权重 464 组参数、局部投影 464 组参数、45 组泛函范数比较、15 组全截断投影和 45 组非零性检查；细节以原报告 §7 为准。脚本会改写同目录 JSON，复算先复制解包目录。全截断分母上界与非零性并未给出净范数趋零；[合并路线](../research/routes/cutoff-projection.md)说明两轮关系。
+2026-09-28 [幂次与 Banach 投影续稿](results/2026-09-28-powers-projection/RESULTS_ZH.md)：8 个 ZIP 条目 CRC、字节及 7 项 SHA-256 清单已核对，独立报告与包内正文相同。Python 3.12 隔离副本重跑 `verify.py`、`extra_checks.py`、`nonzero_check.py`，三个 JSON 与冻结结果语义一致。有限范围包括原权重 464 组参数、局部投影 464 组参数、45 组泛函范数比较、15 组全截断投影和 45 组非零性检查；细节以原报告 §7 为准。脚本会改写同目录 JSON，复算先复制解包目录。全截断分母上界与非零性并未给出净范数趋零；[合并路线](../archive/routes/cutoff-projection.md)说明两轮关系。
 
 2026-09-27 [截断匹配平方权重](results/2026-09-27-cutoff-matched/README_ZH.md)：3 个 ZIP 条目的 CRC、字节及独立报告一致。Python 3.12 隔离副本重跑 `verify_cutoff.py`；除耗时外，结果与冻结 JSON 语义一致。范围为 640 组参数、24,348 个移动素数、2,368 个完整剩余类分母检查，以及 10 项真实理想范数与有理误差比较。新族在指定移动区间的整性是提交稿全阶推导；有限计算不能证明完整净预算或主猜想。复算先复制目录，脚本另写 `recomputed_results.json`。
 
-2026-09-27 [移动素数平方约消报告](results/2026-09-27-prime-square-attack/REPORT_ZH.md)：10 个 ZIP 条目及计算记录中的 9 项大小、SHA-256 与 CRC 已核对，独立正文和包内正文逐字节一致。Python 3.12、SymPy 1.14 的隔离副本重跑三个脚本：$M=8$ 的 470388 对 $(m,p)$、一般偶分母 126 组配置、增长尾长 256 组检查均通过；剔除运行时间和 Python 版本字段后，三个 JSON 与保存结果语义一致。原报告使用 Python 3.13.5，本机没有该版本。复算须先复制整个解包目录，脚本会覆盖旁边的 JSON。有限样本没有证明平方约消在每条无限子列上稀疏；数学结论与精确未证目标见 [Rodrigues 局部算术](../research/routes/rodrigues-arithmetic.md)。
+2026-09-27 [移动素数平方约消报告](results/2026-09-27-prime-square-attack/REPORT_ZH.md)：10 个 ZIP 条目及计算记录中的 9 项大小、SHA-256 与 CRC 已核对，独立正文和包内正文逐字节一致。Python 3.12、SymPy 1.14 的隔离副本重跑三个脚本：$M=8$ 的 470388 对 $(m,p)$、一般偶分母 126 组配置、增长尾长 256 组检查均通过；剔除运行时间和 Python 版本字段后，三个 JSON 与保存结果语义一致。原报告使用 Python 3.13.5，本机没有该版本。复算须先复制整个解包目录，脚本会覆盖旁边的 JSON。有限样本没有证明平方约消在每条无限子列上稀疏；数学结论与精确未证目标见 [Rodrigues 局部算术](../archive/routes/rodrigues-arithmetic.md)。
 
-2026-09-27 [Kummer 与完整尾和](results/2026-09-27-kummer-tail-attack/REPORT_ZH.md)：报告、代码、逐阶完整数据及计算记录已纳入 Git。给出 $M=8$ 全阶 2 进分母公式、大素数模平方尾和判据和固定尾长的有限例外定理；两组程序共通过 293646 项有限精确断言，主范围为 $1\le m\le128$。新增局部引理尚不能控制无限子列的完整范数预算。复现先复制目录，依次运行 `py -3.12 -B kummer_tail.py`、`py -3.12 -B tail_lemmas.py`；主程序以排他方式创建 `orders.jsonl`，应在仅含代码和 `source/` 的新副本中运行。研究入口见 [Rodrigues 局部算术](../research/routes/rodrigues-arithmetic.md)。
+2026-09-27 [Kummer 与完整尾和](results/2026-09-27-kummer-tail-attack/REPORT_ZH.md)：报告、代码、逐阶完整数据及计算记录已纳入 Git。给出 $M=8$ 全阶 2 进分母公式、大素数模平方尾和判据和固定尾长的有限例外定理；两组程序共通过 293646 项有限精确断言，主范围为 $1\le m\le128$。新增局部引理尚不能控制无限子列的完整范数预算。复现先复制目录，依次运行 `py -3.12 -B kummer_tail.py`、`py -3.12 -B tail_lemmas.py`；主程序以排他方式创建 `orders.jsonl`，应在仅含代码和 `source/` 的新副本中运行。研究入口见 [Rodrigues 局部算术](../archive/routes/rodrigues-arithmetic.md)。
 
 2026-09-26 [Rodrigues 完整和算术攻坚](results/2026-09-26-final-arithmetic-attack/REPORT_ZH.md)：此前仅在 `.local/` 的报告及其代码、结果现一并纳入 Git，作为后一轮的直接依据。包含新权重公共因子必要预算、方向算子和归一化母函数微分阶数论证；原验证器通过 3361 项精确断言，新脚本通过 3400 项精确断言，另有嵌入和奇分母数值诊断。详见报告的范围与限制；不构成主猜想证明。复算须先复制整个目录，避免改写保存结果。本次入库保持代码和计算结果的原字节，仅调整报告位置说明、相对链接和导航。
 
@@ -240,7 +240,7 @@ Python 3.12.0rc3、NumPy 2.4.6、SymPy 1.14.0、mpmath 1.3.0。16个输出JSON�
 2026-09-25 [一般分母 Legendre 包](results/2026-09-25-general-legendre/lobachevsky_general_N/README.md)：原 ZIP 的 16 项 SHA-256 清单匹配，独立正文与包内一致。两份验证器在独立副本以 Python 3.12、SymPy 1.14 通过：22 项母函数系数、26 组 Frobenius/有限基、288 条实际分母记录、24 项 Smith 枚举、65 份有理误差证书及 3 项解析映射检查。它们不证明全阶定理或主猜想。
 
 2026-09-25 [一般分母公因子包](results/2026-09-25-general-gcd/lobachevsky_gcd_completion/README.md)：原 ZIP 的 11 项清单匹配，独立正文与包内一致。独立副本验证器通过 93 份全局记录、3985 项大素数模平方检查与 1689 项含归一化素数的全层局部检查。所测整数方向并非假定的真实周期关系；有限记录不建立求和后约消的无限阶指数下界。
-2026-09-25 [特殊分母技术包](results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md)：原 ZIP 的 13 项 SHA-256 清单匹配，独立原稿与包内正文一致；在独立副本运行 verify_math.py 返回 140 个精确分母理想实例及有限核验通过。此包主要检验特殊分母的方法成本，不能当作一般 $N$ 主猜想证明；[数学主入口](../proof/MAIN.md)另列无限阶缺口。
+2026-09-25 [特殊分母技术包](results/2026-09-25-lobachevsky-attempt/lobachevsky_attempt/README.md)：原 ZIP 的 13 项 SHA-256 清单匹配，独立原稿与包内正文一致；在独立副本运行 verify_math.py 返回 140 个精确分母理想实例及有限核验通过。此包主要检验特殊分母的方法成本，不能当作一般 $N$ 主猜想证明；[原 Rodrigues 主稿](../archive/rodrigues/MAIN.md)另列无限阶缺口。
 
 2026-09-25 [调节子审计包](results/2026-09-25-regulator-audit/)与[修复包](results/2026-09-25-regulator-repair/)分别保留两轮原始材料。审计 ZIP 只有 3 项、没有清单；修复 ZIP 17 项清单已核对，三份验证器在独立副本通过。它们检验的是实关系到局部固定幂下降的候选桥梁，未证明该桥梁。
 
@@ -252,7 +252,7 @@ Python 3.12.0rc3、NumPy 2.4.6、SymPy 1.14.0、mpmath 1.3.0。16个输出JSON�
 
 2026-09-24 一般 N 圆分路线：[完整原稿与 20 份有限证书](results/2026-09-24-global-cyclotomic/README.md)。原 ZIP 的 33 项清单哈希全部匹配；独立暂存副本运行 verify_results.py 通过。结构证明、满维判据与无限阶缺口见[当前状态](../docs/GLOBAL_CYCLOTOMIC_CURRENT_STATE.md)。
 
-2026-09-24 Route 2 新成果包：[卷积／Schur 结构与有限证书](results/2026-09-24-n12-route2-structural/README.md)；[无逆矩阵续推与有限证书](results/2026-09-24-n12-inverse-free-recurrence/README.md)。两包清单分别 25 项、18 项，原始提取物全部通过 SHA-256；在独立暂存副本运行三个标准库验证命令通过。全阶推导、条件性收尾及未解决的整数最小值逃逸见[完整论证稿](../docs/N12_PROOF_WITH_GAP.md)。有限验证不构成 N=12 证明。
+2026-09-24 Route 2 新成果包：[卷积／Schur 结构与有限证书](results/2026-09-24-n12-route2-structural/README.md)；[无逆矩阵续推与有限证书](results/2026-09-24-n12-inverse-free-recurrence/README.md)。两包清单分别 25 项、18 项，原始提取物全部通过 SHA-256；在独立暂存副本运行三个标准库验证命令通过。全阶推导、条件性收尾及未解决的整数最小值逃逸见[完整论证稿](../archive/n12/N12_PROOF_WITH_GAP.md)。有限验证不构成 N=12 证明。
 
 2026-09-24 C–Type-I 嫁接成果包已落盘：[原报告与有限证书](results/2026-09-24-n12-c-typei-graft/README.md)；全阶局部结论、34 个有限失败候选与剩余实数端阻塞见[最新整理](../history/docs/N12_C_TYPEI_GRAFT_RESULTS_2026-09-24.md)。本机只读运行包内 verify_delivery.py 通过；没有重跑全量指数扫描或独立审完全阶证明。
 

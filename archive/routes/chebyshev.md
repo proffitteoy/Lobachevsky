@@ -1,10 +1,10 @@
 # Chebyshev 正滤波路线
 
-角色：保留早期一般分母构造及其适用范围。当前唯一主线见 [MAIN](../../proof/MAIN.md)，本页不作为其依赖。
+角色：保留早期一般分母构造及其适用范围。当时的算术主线见 [MAIN](../rodrigues/MAIN.md)，本页不作为其依赖。
 
 ## 构造与已得结果
 
-固定偶分母 $M$，用 [代数记号](../../proof/lemmas/02-algebraic-approximation.md)中的 $h,r,K,u_k$。对 $[0,1]$ 上非负且不恒零、满足 $R(-1)>0$ 的有理多项式，Type-I 消元矩阵为
+固定偶分母 $M$，用 [代数记号](../rodrigues/lemmas/02-algebraic-approximation.md)中的 $h,r,K,u_k$。对 $[0,1]$ 上非负且不恒零、满足 $R(-1)>0$ 的有理多项式，Type-I 消元矩阵为
 
 $$
 \mathcal A_R=\operatorname{diag}(J_R(1),\ldots,J_R(r))S_M,
@@ -27,4 +27,4 @@ $$
 
 则可得到范数矛盾。此估计未证；单个素数处的赋值只控制高度的一部分。来源：[整数行平衡报告 §3](../../history/submissions/2026-09-25/RESULTS_ZH.md)。
 
-[误差斜率报告](../../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)的全阶禁阻针对旧固定余量局部因子加逐点取模证书，在 $N\ge7$ 不能直接收尾；它不否定所有完整求和或分母理想方法。历史正文对应[旧主稿 §§3、5—6](../../archive/submissions/2026-09-26-main-proof-018.md)。
+[误差斜率报告](../../history/submissions/2026-09-24/ERROR_SLOPE_RESULTS_ZH.md)的全阶禁阻针对旧固定余量局部因子加逐点取模证书，在 $N\ge7$ 不能直接收尾；它不否定所有完整求和或分母理想方法。历史正文对应[旧主稿 §§3、5—6](../submissions/2026-09-26-main-proof-018.md)。

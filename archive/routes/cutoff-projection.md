@@ -1,6 +1,6 @@
 # 截断匹配与算术投影：候选构造的三轮推进
 
-更新：2026-09-28。此页把 [截断匹配](../../experiments/results/2026-09-27-cutoff-matched/README_ZH.md)、[幂次及逐块投影](../../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md)与[整基联合投影阅读版](../../history/submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md)接成一条可读的研究路线。**Milnor 猜想 B 未证明。** 当前主证明仍使用 [MAIN](../../proof/MAIN.md) 中固定的 $n=3m,L=m$ Rodrigues 权重；其唯一待证命题仍是 [BLOCKER](../../proof/BLOCKER.md)。候选构造的误差、分母和非零性必须各自重新核算。
+更新：2026-09-28。此页把 [截断匹配](../../experiments/results/2026-09-27-cutoff-matched/README_ZH.md)、[幂次及逐块投影](../../experiments/results/2026-09-28-powers-projection/RESULTS_ZH.md)与[整基联合投影阅读版](../../history/submissions/2026-09-28/LOBACHEVSKY_JOINT_PROJECTION_READABLE.md)接成一条可读的研究路线。**Milnor 猜想 B 未证明。** 原算术主稿仍使用 [MAIN](../rodrigues/MAIN.md) 中固定的 $n=3m,L=m$ Rodrigues 权重；其唯一待证命题仍是 [BLOCKER](../rodrigues/BLOCKER.md)。候选构造的误差、分母和非零性必须各自重新核算。
 
 ## 1. 第一次改造：预置移动素数的平方整除
 
@@ -63,7 +63,7 @@ $$
 \frac{D_m^{r-1}\rho_m}{g_m(q)}\longrightarrow0.
 $$
 
-报告未证明这个极限：目前只有 $\rho_m=O_M(1)$，也没有 $g_m(q)$ 的所需无限阶增长。这是**新族**的缺口，不能写成旧 [BLOCKER](../../proof/BLOCKER.md) 已被改写或解决。144 组有限测试中，20 组的二次目标优于逐坐标舍入，但全部净范数证书仍大于 1。低阶有 11 组矩阵未满秩，与最终非零性定理的“充分大”量词相容。
+报告未证明这个极限：目前只有 $\rho_m=O_M(1)$，也没有 $g_m(q)$ 的所需无限阶增长。这是**新族**的缺口，不能写成旧 [BLOCKER](../rodrigues/BLOCKER.md) 已被改写或解决。144 组有限测试中，20 组的二次目标优于逐坐标舍入，但全部净范数证书仍大于 1。低阶有 11 组矩阵未满秩，与最终非零性定理的“充分大”量词相容。
 
 ## 5. 证据与复算范围
 

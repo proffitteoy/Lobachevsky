@@ -1,6 +1,6 @@
 # 原始母函数的 Frobenius 分母剖面
 
-角色：独立的算术 holonomy 输入与方法障碍，不参与当前 [MAIN](../../proof/MAIN.md) 的 Rodrigues 依赖链。**主猜想和原 BLOCKER 均未完成。**
+角色：独立的算术 holonomy 输入与方法障碍，不参与原 [MAIN](../rodrigues/MAIN.md) 的 Rodrigues 依赖链。**主猜想和原 BLOCKER 均未完成。**
 
 [完整有理方向证明](../../experiments/results/2026-09-30-frobenius-denominators/REPORT_ZH.md)处理同一个原始母函数
 

@@ -1,6 +1,6 @@
 # 完整周期的超几何变换路线
 
-来源：[Rodrigues 两路线续稿](../../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)；历史衔接见[旧主稿 §9.3](../../archive/submissions/2026-09-26-main-proof-018.md)。本页记录候选算术工具，当前 [MAIN](../../proof/MAIN.md)不依赖此路线。
+来源：[Rodrigues 两路线续稿](../../history/submissions/2026-09-26/RODRIGUES_TWO_ROUTES_READABLE.md)；历史衔接见[旧主稿 §9.3](../submissions/2026-09-26-main-proof-018.md)。本页记录候选算术工具，原 [MAIN](../rodrigues/MAIN.md)不依赖此路线。
 
 ## 合法作用的对象
 
@@ -29,4 +29,4 @@ $$
 
 ## 停点
 
-合法群恒等式和有限精确验证没有提供完整代数和的新整性或公共因子增长定理。仍须证明这些变换给出的收益确实作用于 [BLOCKER](../../proof/BLOCKER.md) 中同一个 $b_m(q)$ 的全部有限处，并足以使其净量趋零。原报告与实验的核验边界见[实验索引](../../experiments/README.md)和[文献目录](../../literature/README.md)。
+合法群恒等式和有限精确验证没有提供完整代数和的新整性或公共因子增长定理。仍须证明这些变换给出的收益确实作用于 [BLOCKER](../rodrigues/BLOCKER.md) 中同一个 $b_m(q)$ 的全部有限处，并足以使其净量趋零。原报告与实验的核验边界见[实验索引](../../experiments/README.md)和[文献目录](../../literature/README.md)。

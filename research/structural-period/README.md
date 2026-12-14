@@ -1,8 +1,8 @@
-# 结构研究目录：正文、审读与可复算证据
+# 结构研究的原稿、审读与可复算证据
 
-本目录按研究对象收录结构与算术构造的原稿、审读、来源清单和复核脚本。一般分母的连续论证和剩余估计见[主证明](../../proof/MAIN.md)和[分母缺口](../../proof/BLOCKER.md)。十一月关于 Borromean 环补空间的开放链、闭链样例及补面条件见[十二分角专题](../../docs/N12_CURRENT_STATE.md#geometric-capping)。
+2026-12-14 起，一般分母沿[圆分路径主稿](../../proof/MAIN.md)推进。可对照[证明地图](ACTIVE_PROOF_MAP_ZH.md)与[审读要求](../../proof/BLOCKER.md)查阅。主稿引用的[完整谱公式](../routes/general-regulator-20261007/REPORT_READABLE_ZH.md#full-spectrum)用于验证完整矩阵可逆，[早期 Hodge 分裂推导](HODGE_BRIDGE_ZH.md)提供历史背景。
 
-先读[当前证明地图](ACTIVE_PROOF_MAP_ZH.md)了解可用输入与限制，再读[推进接口](../../docs/research-main-direction-action.md)选择待证命题。[历史发展](../../history/docs/structural-period-development-2026-10-01.md)及[阶段接口记录](../../history/docs/structural-period-proof-map-2026-10-01.md)保存旧轮次与后来修正。
+下表按对象索引各批证据。原始程序、报告和来源清单保留原路径。旧证明的依赖和限制见[归档地图](../../archive/routes/ACTIVE_PROOF_MAP_ZH.md)和[各构造的待证命题](../../archive/research-main-direction-action.md)。[阶段记录](../../history/docs/structural-period-development-2026-10-01.md)保留逐轮判断。
 
 下列审读链接指向既有报告。各报告的数学结论、可复算范围和所用原稿版本，见对应条目。
 
@@ -87,13 +87,13 @@
 
 [2026-10-07 收据](../routes/general-regulator-20261007/INTAKE_REPLAY.json)仅覆盖当日29成员及26项清单，后续本地稿见本批静态清单；[本机审读／复算](../../history/docs/general-three-intake-2026-10-07.md)说明字段比较、一手来源范围和无 ZIP 恢复。其他诊断、README和执行元数据留在上述正式目录，没有重复复制到 experiments。维护者内部审读及有限验收不称外部独立审稿。
 
-当前结论分别进入[新 N12 行列式](ACTIVE_PROOF_MAP_ZH.md#catalan-determinant)和[一般体积／regulator](ACTIVE_PROOF_MAP_ZH.md#volume-regulator)；原稿中的提交过程不替代现行对象说明。
+当前结论分别进入[新 N12 行列式](../../archive/routes/ACTIVE_PROOF_MAP_ZH.md#catalan-determinant)和[一般体积／regulator](../../archive/routes/ACTIVE_PROOF_MAP_ZH.md#volume-regulator)；原稿中的提交过程不替代现行对象说明。
 
 <a id="auxiliary-package-index"></a>
 
 ## 完整辅助数算术与共同周期研究包
 
-这五包保留发布原路径、程序、JSON 和清单；范围与当前接口在[证明地图](ACTIVE_PROOF_MAP_ZH.md#complete-schur)及[推进接口](../../docs/research-main-direction-action.md#period-coupling-interface)维护。原稿中的特定源族与导子说明是定理条件，当前目标仍是一般主猜想。
+这五包保留发布原路径、程序、JSON 和清单；范围与当前接口在[证明地图](../../archive/routes/ACTIVE_PROOF_MAP_ZH.md#complete-schur)及[推进接口](../../archive/research-main-direction-action.md#period-coupling-interface)维护。原稿中的特定源族与导子说明是定理条件，当前目标仍是一般主猜想。
 
 | 对象 | 完整正文、依赖与证据 |
 |---|---|
@@ -107,7 +107,7 @@
 
 ## 构造级方法融合：原稿与可本地复算材料
 
-[方法融合包](../routes/method-fusion-20261004/README.md)保存饱和有理内部的本地组合推导，以及同周期成品融合的有界实验。完整[原稿](../routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)、[整数混合程序](../routes/method-fusion-20261004/fusion_check.py)、[结构核验程序](../routes/method-fusion-20261004/saturated_schur_check.py)、[来源清单](../routes/method-fusion-20261004/SOURCE_MANIFEST.json)、[冻结混合结果](../routes/method-fusion-20261004/fusion_results.json)、[冻结结构结果](../routes/method-fusion-20261004/saturated_schur_results.json)和[本机重放记录](../routes/method-fusion-20261004/REPLAY_REPORT.json)均为可追踪文件。当前构造链见[Mellin 阅读页](../routes/mellin-constructions.md#saturated-interior)，开放任务见[专用接口](../../docs/research-main-direction-action.md#saturated-fusion-interface)。
+[方法融合包](../routes/method-fusion-20261004/README.md)保存饱和有理内部的本地组合推导，以及同周期成品融合的有界实验。完整[原稿](../routes/method-fusion-20261004/INTEGRATION_REPORT_ZH.md)、[整数混合程序](../routes/method-fusion-20261004/fusion_check.py)、[结构核验程序](../routes/method-fusion-20261004/saturated_schur_check.py)、[来源清单](../routes/method-fusion-20261004/SOURCE_MANIFEST.json)、[冻结混合结果](../routes/method-fusion-20261004/fusion_results.json)、[冻结结构结果](../routes/method-fusion-20261004/saturated_schur_results.json)和[本机重放记录](../routes/method-fusion-20261004/REPLAY_REPORT.json)均为可追踪文件。当前构造链见[Mellin 阅读页](../../archive/routes/mellin-constructions.md#saturated-interior)，开放任务见[专用接口](../../archive/research-main-direction-action.md#saturated-fusion-interface)。
 
 两个程序完整重放，JSON 全字段一致；原稿未获外部独立审定，该旧程序不求完整商；后续已完成固定 n=1 的完整饱和商精算，见下方新证据。无限获胜子列仍未求得。来源容器与重复根报告经覆盖核对后退役，记录见[历史页](../../history/docs/method-fusion-intake-2026-10-04.md)。
 
@@ -122,7 +122,7 @@
 | 好／坏节点相位回代：新增 $(11,17),(11,19)$ 全指数局部单射 | [本地证明工作稿](../routes/coupled-feedback-20261013/PROOF_DRAFT_ZH.md)、[精确核验程序](../routes/coupled-feedback-20261013/verify_feedback.py)、[完整周期及有理余量证书](../routes/coupled-feedback-20261013/exact_certificate.json)；$(11,13)$ 保留未覆盖，未推出原周期无关性 |
 | 辅助矩形全核、实际余切与原 tensor 完整分母 | [全对象证明与复算](../routes/exact-continuation-20261004/README.md)、[确定性证据](../routes/exact-continuation-20261004/recorded_results.json)、[来源](../routes/exact-continuation-20261004/SOURCE_PROVENANCE.json)、[十四个原商重放](../routes/exact-continuation-20261004/verify_recorded_results.py) |
 
-当前推导和余下任务见[证明地图](ACTIVE_PROOF_MAP_ZH.md#transport)及[推进接口](../../docs/research-main-direction-action.md#source-retraction-interface)。[本批接入记录](../../history/docs/source-coupling-intake-2026-10-04.md)区分原作者的有限检查、本机选定重放、全参数推导和外部局部文献审读；源稿尚无外部独立数学审稿。
+当前推导和余下任务见[证明地图](../../archive/routes/ACTIVE_PROOF_MAP_ZH.md#transport)及[推进接口](../../archive/research-main-direction-action.md#source-retraction-interface)。[本批接入记录](../../history/docs/source-coupling-intake-2026-10-04.md)区分原作者的有限检查、本机选定重放、全参数推导和外部局部文献审读；源稿尚无外部独立数学审稿。
 
 ## 五路线续推：同对象解析界与适用边界
 
@@ -153,7 +153,7 @@
 
 [完整阅读版](../routes/core-arithmetic-20261005/REPORT_READABLE_ZH.md)、[原稿](../routes/core-arithmetic-20261005/REPORT_ZH.md)、[原包说明](../routes/core-arithmetic-20261005/README.md)、[来源](../routes/core-arithmetic-20261005/PROVENANCE.json)和[接入收据](../routes/core-arithmetic-20261005/INTAKE_REPLAY.json)保存全阶质量必要条件、真正共同理想、全部有限处账本及压缩乘法缺陷。29份新原件保持字节，21项旧输入按哈希复用前包；[复算布局](../../history/docs/core-arithmetic-intake-2026-10-05.md#replay-layout)说明如何恢复运行目录。
 
-[核心验证器](../routes/core-arithmetic-20261005/core_checks.py)、[上半带两层](../routes/core-arithmetic-20261005/local_mass_check.py)、[小素数层程序](../routes/core-arithmetic-20261005/small_prime_audit.py)、[整数乘积核验](../routes/core-arithmetic-20261005/verify_ledger.py)、[Python 全量行列式验证器](../routes/core-arithmetic-20261005/verify_determinants.py)、[核心结果](../routes/core-arithmetic-20261005/core_results.json)及[完整账本](../routes/core-arithmetic-20261005/mass_ledger.json)均可追踪。当前结论按[Mellin 方法页](../routes/mellin-constructions.md#saturated-arithmetic-mass)维护，过程、编译环境限制及复算边界见[接入历史](../../history/docs/core-arithmetic-intake-2026-10-05.md)。未获得全阶充分分母上界，未作外部独立数学审稿。
+[核心验证器](../routes/core-arithmetic-20261005/core_checks.py)、[上半带两层](../routes/core-arithmetic-20261005/local_mass_check.py)、[小素数层程序](../routes/core-arithmetic-20261005/small_prime_audit.py)、[整数乘积核验](../routes/core-arithmetic-20261005/verify_ledger.py)、[Python 全量行列式验证器](../routes/core-arithmetic-20261005/verify_determinants.py)、[核心结果](../routes/core-arithmetic-20261005/core_results.json)及[完整账本](../routes/core-arithmetic-20261005/mass_ledger.json)均可追踪。当前结论按[Mellin 方法页](../../archive/routes/mellin-constructions.md#saturated-arithmetic-mass)维护，过程、编译环境限制及复算边界见[接入历史](../../history/docs/core-arithmetic-intake-2026-10-05.md)。未获得全阶充分分母上界，未作外部独立数学审稿。
 
 ## 同一饱和商的整数条带与 CRT 证据
 
@@ -532,7 +532,7 @@
 | [固定圆分period的G函数连接：精确缩放反检与尚缺的算术不等式](GFUNCTION_PERIOD_CONNECTION_ZH.md) | [审读](GFUNCTION_PERIOD_CONNECTION_REVIEW_ZH.md) |
 | [圆分完备化与量子径向下降：适用性审查](HABIRO_COMPLETION_SCOPE_ZH.md) | 见正文的来源与范围 |
 | [实关系真正新增了什么：权重二 Hodge 分裂与有限处之间的缺失箭头](HODGE_BRIDGE_ZH.md) | 见正文的来源与范围 |
-| [圆分路径的二维扩张与固定直线判据](../routes/cyclotomic-fixed-line.md) | [预印本依赖与核读范围](../routes/cyclotomic-fixed-line.md#sources)，待审 |
+| [圆分路径的二维扩张与固定直线判据](../../proof/MAIN.md) | [预印本依赖与核读范围](../../proof/MAIN.md#sources)，待审 |
 | [Mahler 零量刚性路线：全分母精确编码及正周期约束](MAHLER_RIGIDITY_ZH.md) | 见正文的来源与范围 |
 | [多log Hermite–Padé商系统：函数满秩与共同单位处联合独立](MULTILOG_HERMITE_PADE_ZH.md) | [审读](MULTILOG_HERMITE_PADE_REVIEW_ZH.md) |
 | [单个圆分纤维的分裂不能直接套用 normal-function / Ax–Schanuel 刚性](NORMAL_FUNCTION_LIMITS_ZH.md) | 见正文的来源与范围 |

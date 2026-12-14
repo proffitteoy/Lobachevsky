@@ -1,6 +1,6 @@
 # 组合尾项、秩一原子与同时 Padé
 
-本页整理 [2026-09-28 原报告](../../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)中能继续使用的两种新构造。它们都针对一般偶分母的 Milnor 猜想 B，但不是 [MAIN](../../proof/MAIN.md) 的 Rodrigues 有限和；原构造的 [命题 B](../../proof/BLOCKER.md) 仍未证。下述全阶论证为提交稿推导，有限复算只核对列出的模型。
+本页整理 [2026-09-28 原报告](../../experiments/results/2026-09-28-all-routes/REPORT_ZH.md)中能继续使用的两种新构造。它们都针对一般偶分母的 Milnor 猜想 B，但不是 [MAIN](../rodrigues/MAIN.md) 的 Rodrigues 有限和；原构造的 [命题 B](../rodrigues/BLOCKER.md) 仍未证。下述全阶论证为提交稿推导，有限复算只核对列出的模型。
 
 ## 固定对象与代数化
 
@@ -70,4 +70,4 @@ $$
 
 ## 复算与后续选择
 
-[冻结报告、六个验证器和结果](../../experiments/results/2026-09-28-all-routes/README_ZH.md)保存最初构造的有限测试。新增带边框轮次完成 60 个模型、1,478 个大素数层及 75 个 Smith 算法对照；跨领域轮次完成 8 个完整算术模型。有限净证书均未小于 1，测试方向也不是已知关系。下一步需要控制**同一个全局归一化对象的完整成本与关系差额之差**。显式合流矩、其证书层面的全阶障碍，以及二维低秩周期块统一见 [Mellin 路线](mellin-constructions.md)；具体验收式集中在[推进接口](../../docs/research-main-direction-action.md)。
+[冻结报告、六个验证器和结果](../../experiments/results/2026-09-28-all-routes/README_ZH.md)保存最初构造的有限测试。新增带边框轮次完成 60 个模型、1,478 个大素数层及 75 个 Smith 算法对照；跨领域轮次完成 8 个完整算术模型。有限净证书均未小于 1，测试方向也不是已知关系。下一步需要控制**同一个全局归一化对象的完整成本与关系差额之差**。显式合流矩、其证书层面的全阶障碍，以及二维低秩周期块统一见 [Mellin 路线](mellin-constructions.md)；具体验收式集中在[推进接口](../research-main-direction-action.md)。

@@ -1,6 +1,6 @@
 # Rodrigues 完整和：局部算术与自动机接口
 
-更新：2026-10-03。本页维护原 [MAIN](../../proof/MAIN.md) 所用固定构造的算术工具；完整目标与量词见 [BLOCKER](../../proof/BLOCKER.md)。仍需对每个固定可能关系方向，在同一无限子列控制完整有限和的真实分母理想净量。
+更新：2026-10-03。本页维护原 [MAIN](../rodrigues/MAIN.md) 所用固定构造的算术工具；完整目标与量词见 [BLOCKER](../rodrigues/BLOCKER.md)。仍需对每个固定可能关系方向，在同一无限子列控制完整有限和的真实分母理想净量。
 
 ## 完整求和后的局部式
 
@@ -64,7 +64,7 @@ $$
 v_pN\mathfrak d(b_m)=\sum_{i=1}^r\bigl(c-\min(c,s_i)\bigr).
 $$
 
-因此模 $p^c$ 已足够精确恢复局部分母成本，包括分裂与分歧分支、完整求和约消及归一化重叠。多层消元须对完整 Schur 余块逐层除以 $p$；精度封顶的零剩余类只说明赋值至少达到精度。[引理 5](../../proof/lemmas/05-denominator-ideal.md)给出其与主证明一般 Smith 公式的关系。
+因此模 $p^c$ 已足够精确恢复局部分母成本，包括分裂与分歧分支、完整求和约消及归一化重叠。多层消元须对完整 Schur 余块逐层除以 $p$；精度封顶的零剩余类只说明赋值至少达到精度。[引理 5](../rodrigues/lemmas/05-denominator-ideal.md)给出其与主证明一般 Smith 公式的关系。
 
 程序接口为 [algorithms.py](../../experiments/results/2026-09-30-arithmetic-integration/algorithms.py) 的 `rodrigues_local(C,q,m,p)` 与 `smith_profile(A,p,precision)`。全局支持包含所有 $p\le T$ 及 $A_m$ 的全部素因子，后者可大于 $T$。算法对每个有限阶有效；它尚未给出随 $m$ 改变的有界状态自动机。
 
@@ -174,7 +174,7 @@ $$
 
 若 $V=DB_m\in\mathcal O_K$，则 $C_m=N(DA_m,V)/N(D,V)$，可由两次整基 HNF 求得，无需分解 $A_m$；它包括全部分歧分支及 $p>T$ 的归一化素因子。归一化成本 $r\log A_m-\log C_m$ 非负，不能以有理范数 gcd 替代。
 
-对全部 $\sqrt T<p\le T$、$p\nmid M$，$B_m$ 的局部分母只需完整求和后的模 $p^2$ Smith 资料。其余 LCM 小素数成本为 $O_M(\sqrt T\log T)=o(m)$，得到 $H_K(b_m)=L_m+r\log A_m-\log C_m+S_m$，其中 $L_m$ 是全部上述移动素数成本、$0\le S_m=o(m)$。这仍未估计 $L_m-\log C_m$ 的所需无限阶增长。由 [引理 6 的误差首项](../../proof/lemmas/06-sharp-rodrigues-certificate.md)，原判据成功子列必要地满足
+对全部 $\sqrt T<p\le T$、$p\nmid M$，$B_m$ 的局部分母只需完整求和后的模 $p^2$ Smith 资料。其余 LCM 小素数成本为 $O_M(\sqrt T\log T)=o(m)$，得到 $H_K(b_m)=L_m+r\log A_m-\log C_m+S_m$，其中 $L_m$ 是全部上述移动素数成本、$0\le S_m=o(m)$。这仍未估计 $L_m-\log C_m$ 的所需无限阶增长。由 [引理 6 的误差首项](../rodrigues/lemmas/06-sharp-rodrigues-certificate.md)，原判据成功子列必要地满足
 
 $$
 \liminf_m\frac{\log C_m-H_K(B_m)}m\ge r\log432-\log4096.
@@ -188,7 +188,7 @@ $$
 
 ## 首活跃带：获胜阶计数与同对归一化
 
-[首活跃带定理](../structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)继续使用同一个 $b_m(q)$、数域和原正误差证书。对固定偶数 $M\ge10$，首活跃权 $t_*=\min\{t\ge1:U_q(t)\ne0\}\le r$，并有
+[首活跃带定理](../../research/structural-period/third-prime-band-20261003/FIRST_ACTIVE_BAND_DENSITY_OBSTRUCTION_ZH.md)继续使用同一个 $b_m(q)$、数域和原正误差证书。对固定偶数 $M\ge10$，首活跃权 $t_*=\min\{t\ge1:U_q(t)\ne0\}\le r$，并有
 
 $$
 \log N\mathfrak d(b_m)\ge C_{M,q}m+o(m)-Z_m,\qquad
@@ -196,9 +196,9 @@ C_{M,q}=\frac{8rh}{t_*(t_*+1)}\ge\frac{80}{7}>\log4096,
 \qquad \sum_{m\le X}Z_m=O_{M,q}(X^{7/4}).
 $$
 
-因此原预算的 $\mathcal N_m(q)<1$ 阶数计数至多 $O_{M,q}(X^{3/4})$。定理不假定周期关系，不要求相关归一化因子为单位；原 BLOCKER 的无限稀疏子列仍开放。此前[上半带](../structural-period/moving-tail-zero-counts/README.md)、[第二带](../structural-period/second-prime-band/README.md)及新增[第三带](../structural-period/third-prime-band-20261003/ACTUAL_THIRD_PRIME_BAND_THEOREM_ZH.md)各自的平均差额范围不能替代完整费用。
+因此原预算的 $\mathcal N_m(q)<1$ 阶数计数至多 $O_{M,q}(X^{3/4})$。定理不假定周期关系，不要求相关归一化因子为单位；原 BLOCKER 的无限稀疏子列仍开放。此前[上半带](../../research/structural-period/moving-tail-zero-counts/README.md)、[第二带](../../research/structural-period/second-prime-band/README.md)及新增[第三带](../../research/structural-period/third-prime-band-20261003/ACTUAL_THIRD_PRIME_BAND_THEOREM_ZH.md)各自的平均差额范围不能替代完整费用。
 
-[归一化不变量](../structural-period/normalization-invariant-20261003/README.md)逐阶对原系数对 $A=A_m,B=A_mb_m$ 证明
+[归一化不变量](../../research/structural-period/normalization-invariant-20261003/README.md)逐阶对原系数对 $A=A_m,B=A_mb_m$ 证明
 
 $$
 A\mathcal O_K+B\mathcal O_K=A\mathfrak d(b_m)^{-1}.
@@ -210,7 +210,7 @@ $$
 
 ### N=12：无界获胜子列的平方约消质量
 
-[五路线续稿 §3](five-routes-20261005/REPORT_READABLE_ZH.md#route3-rodrigues)继续使用原完整和与固定误差证书。对 $q=(q_1,q_5)$，若 $q_1+q_5=0$ 且 $q\ne0$，二倍分布给 $\xi_q=2q_1\Lambda(\pi/6)\ne0$。因此每个可能关系方向都有首活跃权 $t_*=1$。
+[五路线续稿 §3](../../research/routes/five-routes-20261005/REPORT_READABLE_ZH.md#route3-rodrigues)继续使用原完整和与固定误差证书。对 $q=(q_1,q_5)$，若 $q_1+q_5=0$ 且 $q\ne0$，二倍分布给 $\xi_q=2q_1\Lambda(\pi/6)\ne0$。因此每个可能关系方向都有首活跃权 $t_*=1$。
 
 令 $T_m=24m+2$，只在移动带 $T_m/2<p\le T_m$ 内求和，剔除依赖固定方向的有限坏素数；充分大阶时它们已离开该带。原完整整数尾和为
 
@@ -239,11 +239,11 @@ $$
 
 ## 实际初值、斜线共同整数与选带算术
 
-[实际初值归约](../structural-period/actual-seed-height-20261003/README.md)把真实首活跃带尾和及其模平方修正化为固定有理序列与一阶导数，并证明全阶 $O_M(\ell+1)$ 对数高度及统一 LCM 九次方共同分母。[Newton 共同整数](../structural-period/diagonal-prime-coupling-20261003/README.md)在同一固定阶耦合实际异常素数，保留带内 radical／算术导数 gcd 的精确公式。
+[实际初值归约](../../research/structural-period/actual-seed-height-20261003/README.md)把真实首活跃带尾和及其模平方修正化为固定有理序列与一阶导数，并证明全阶 $O_M(\ell+1)$ 对数高度及统一 LCM 九次方共同分母。[Newton 共同整数](../../research/structural-period/diagonal-prime-coupling-20261003/README.md)在同一固定阶耦合实际异常素数，保留带内 radical／算术导数 gcd 的精确公式。
 
-[原初值非零性](../structural-period/seed-newton-nonvanishing-20261003/README.md)已证明实际平方根主连接非零、Newton 外插在充分大阶非零及准确指数率。最终非零输入已完成；允许改变初值的递推解族限制不作用于这个实际初值。
+[原初值非零性](../../research/structural-period/seed-newton-nonvanishing-20261003/README.md)已证明实际平方根主连接非零、Newton 外插在充分大阶非零及准确指数率。最终非零输入已完成；允许改变初值的递推解族限制不作用于这个实际初值。
 
-当前应估计共同整数**在指定移动素数带内**的选择性 radical／gcd。整个整数高度收费过宽，不能直接给足够小的带质量；固定方向的[归一化分子约消渐近](../structural-period/normalizer-cancellation-20261003/README.md)也未证明。两者与其余有限处须作用于同一阶数、同一子列，见[原对象接口](../../docs/research-main-direction-action.md#actual-row-content)。
+当前应估计共同整数**在指定移动素数带内**的选择性 radical／gcd。整个整数高度收费过宽，不能直接给足够小的带质量；固定方向的[归一化分子约消渐近](../../research/structural-period/normalizer-cancellation-20261003/README.md)也未证明。两者与其余有限处须作用于同一阶数、同一子列，见[原对象接口](../research-main-direction-action.md#actual-row-content)。
 
 ## 距离收尾仍差什么
 
@@ -253,4 +253,4 @@ $$
 
 闭合核查另外以原 R7/R8 误差证书与真实分母检查30个有限主判据，均未小于1，140位诊断仅检查误差界。有限结果不能排除真正关系方向或稀疏子列。将正成本基线减去共同理想收益的式子视为全局成本下界，同样不合法；其他有限处可能给负贡献，详见[二维路线的预算边界](mellin-constructions.md)。
 
-原稿、代码与冻结结果的复算边界见[实验索引](../../experiments/README.md)，接收哈希见[历史记录](../../history/README.md)。新贡献直接接入[数学推进接口](../../docs/research-main-direction-action.md)，明确同一个完整有限和、全部有限处和同一无限子列。
+原稿、代码与冻结结果的复算边界见[实验索引](../../experiments/README.md)，接收哈希见[历史记录](../../history/README.md)。新贡献直接接入[数学推进接口](../research-main-direction-action.md)，明确同一个完整有限和、全部有限处和同一无限子列。

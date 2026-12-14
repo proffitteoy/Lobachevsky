@@ -1,6 +1,6 @@
 # Legendre 正核与求和后约消
 
-角色：保存旧核的算术路线及其精确停止位置；当前主线使用另一个固定构造，见 [MAIN](../../proof/MAIN.md)。本页记号限定于 Legendre 族。
+角色：保存旧核的算术路线及其精确停止位置；当时的算术主线使用另一个固定构造，见 [MAIN](../rodrigues/MAIN.md)。本页记号限定于 Legendre 族。
 
 ## 核、误差和每阶分母
 
@@ -20,7 +20,7 @@ $$
 
 $A_n^L\asymp\rho^n/\sqrt n$，故误差上界的量级为 $\sqrt n\,\rho^{-n}$。来源：[Legendre 报告 §3](../../history/submissions/2026-09-25/GENERAL_N_LEGENDRE_REPORT_ZH.md)。
 
-令 $\mathscr L_n=\operatorname{lcm}(1,\ldots,hn+r)$、$D_n=A_n^L\mathscr L_n^2$、$X_n=D_n\beta_n$、$C_n=\log N(D_n,X_n)$。[Smith 公式](../../proof/lemmas/05-denominator-ideal.md)给出 $H_{\mathrm{fin}}(\beta_n)=r\log D_n-C_n$。
+令 $\mathscr L_n=\operatorname{lcm}(1,\ldots,hn+r)$、$D_n=A_n^L\mathscr L_n^2$、$X_n=D_n\beta_n$、$C_n=\log N(D_n,X_n)$。[Smith 公式](../rodrigues/lemmas/05-denominator-ideal.md)给出 $H_{\mathrm{fin}}(\beta_n)=r\log D_n-C_n$。
 
 ## 真实未证条件
 
@@ -68,4 +68,4 @@ H_{\mathrm{fin}}(\beta_n(q))-\log A_n^L
 \ge\log(\mathscr L_n^2/c_n)-\log|se|.
 $$
 
-故该范数法成功的必要条件是 $c_n/\mathscr L_n^2\to\infty$。尚未由实关系推出它，也未证明它不可能。这个必要条件限于旧权重。历史正文见[旧主稿 §§3、6](../../archive/submissions/2026-09-26-main-proof-018.md)；解析成本另见 [holonomy](holonomy.md)。
+故该范数法成功的必要条件是 $c_n/\mathscr L_n^2\to\infty$。尚未由实关系推出它，也未证明它不可能。这个必要条件限于旧权重。历史正文见[旧主稿 §§3、6](../submissions/2026-09-26-main-proof-018.md)；解析成本另见 [holonomy](holonomy.md)。

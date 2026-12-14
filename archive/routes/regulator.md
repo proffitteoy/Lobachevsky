@@ -1,6 +1,6 @@
 # Regulator 路线与特例方法审查
 
-角色：保存有价值的替代路线与失败接法，供重新研究；不参与当前 [MAIN](../../proof/MAIN.md) 的依赖链。
+角色：保存有价值的替代路线与失败接法，供重新研究；不参与原 [MAIN](../rodrigues/MAIN.md) 的依赖链。
 
 ## 已得结构与缺桥
 
@@ -14,10 +14,10 @@
 
 ## 一般体积与完整谱的当前接口
 
-2026-10-07 的[体积／补偿](general-volume-20261007/REPORT_READABLE_ZH.md)与[完整谱及接口限制](general-regulator-20261007/REPORT_READABLE_ZH.md)补齐共同核、曲率、五项补偿和诱导特征的全部谱因子。全向量下界、整数符号及双侧趋近已建；原圆分类复体积实部模有理格本已零。完整 regulator 仍不给指定坐标有理单射性，原有理核 Galois 稳定仍与目标等价；普遍实方向保零滤波的标量限制不排除其他有理算术机制。需要输出的独立箭头见[专用接口](../../docs/research-main-direction-action.md#volume-regulator-interface)。
+2026-10-07 的[体积／补偿](../../research/routes/general-volume-20261007/REPORT_READABLE_ZH.md)与[完整谱及接口限制](../../research/routes/general-regulator-20261007/REPORT_READABLE_ZH.md)补齐共同核、曲率、五项补偿和诱导特征的全部谱因子。全向量下界、整数符号及双侧趋近已建；原圆分类复体积实部模有理格本已零。完整 regulator 仍不给指定坐标有理单射性，原有理核 Galois 稳定仍与目标等价；普遍实方向保零滤波的标量限制不排除其他有理算术机制。需要输出的独立箭头见[专用接口](../research-main-direction-action.md#volume-regulator-interface)。
 
 ## 特殊分母技术包
 
 [特殊分母技术报告](../../history/submissions/2026-09-25/LOBACHEVSKY_ATTEMPT_REPORT_ZH.md)主要研究一个分母的两个周期。分模逼近、二次数域分母公式、Catalan 正滤波下界和 Pochhammer germ 检验可用于检验方法成本；它没有提供一般分母的无限阶收尾。通用形式母函数恒等式也尚未附带所需的全嵌入 holonomy 输入。
 
-该包和 [$N=12$ 专题](../../archive/n12/README.md)保留各自范围。历史正文及式号见[旧主稿 §10](../../archive/submissions/2026-09-26-main-proof-018.md)，有限验证范围见[实验索引](../../experiments/README.md)。
+该包和 [$N=12$ 专题](../n12/README.md)保留各自范围。历史正文及式号见[旧主稿 §10](../submissions/2026-09-26-main-proof-018.md)，有限验证范围见[实验索引](../../experiments/README.md)。
